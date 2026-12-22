@@ -1,0 +1,125 @@
+{
+  "maelstrom": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大漩涡；大动乱",
+          "en": "a powerful whirlpool; a situation of great confusion or violent change"
+        },
+        "sentences": [
+          {
+            "en": "The small boat was pulled into a maelstrom near the rocks.",
+            "role": "basic",
+            "zh": "小船被卷入了岩石附近的大漩涡。"
+          },
+          {
+            "en": "After the election, the country was caught in a political maelstrom that lasted for months.",
+            "role": "ext",
+            "zh": "选举之后，这个国家陷入了一场持续数月的政治大动乱。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmeɪlstrɒm/",
+      "us": "/ˈmeɪlstrəm/"
+    },
+    "topic": "nature",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maelstroms": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大漩涡；混乱动荡的局面（maelstrom 的复数）",
+          "en": "plural of maelstrom: powerful whirlpools, or situations of great confusion and disorder"
+        },
+        "sentences": [
+          {
+            "en": "The small boat was pulled into one of the maelstroms near the rocks.",
+            "role": "basic",
+            "zh": "小船被卷入了岩石附近的一个大漩涡。"
+          },
+          {
+            "en": "After the election, the country was caught in one of the worst political maelstroms in its history.",
+            "role": "ext",
+            "zh": "选举之后，这个国家陷入了其历史上最严重的政治动荡之一。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeɪlstrəmz/"
+    },
+    "topic": "nature",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maestro": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "音乐大师；指挥名家",
+          "en": "a highly skilled or famous conductor, composer, or musician"
+        },
+        "sentences": [
+          {
+            "en": "The young pianist was praised by a famous maestro.",
+            "role": "basic",
+            "zh": "这位年轻钢琴家受到了一位著名音乐大师的称赞。"
+          },
+          {
+            "en": "After the concert, the audience stood and applauded the maestro for several minutes.",
+            "role": "ext",
+            "zh": "音乐会结束后，观众起立为这位指挥名家鼓掌数分钟。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmaɪstrəʊ/",
+      "us": "/ˈmaɪstroʊ/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maestros": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大师们；音乐大师们",
+          "en": "masters, especially distinguished conductors or musicians"
+        },
+        "sentences": [
+          {
+            "en": "The maestros played beautiful music together.",
+            "role": "basic",
+            "zh": "这些音乐大师一起演奏了美妙的音乐。"
+          },
+          {
+            "en": "Several famous maestros were invited to lead the orchestra during the festival.",
+            "role": "ext",
+            "zh": "音乐节期间，几位著名的大师受邀指挥这支管弦乐队。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/maɪˈstrəʊz/",
+      "us": "/maɪˈstroʊz/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

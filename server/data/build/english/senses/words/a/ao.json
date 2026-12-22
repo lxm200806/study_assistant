@@ -1,0 +1,145 @@
+{
+  "aob": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "任何其他业务（会议议程中的“其他事项”）",
+          "en": "any other business; the final item on a meeting agenda for matters not listed separately"
+        },
+        "sentences": [
+          {
+            "en": "AOB is the last item on the meeting agenda.",
+            "role": "basic",
+            "zh": "AOB 是会议议程上的最后一项。"
+          },
+          {
+            "en": "Please send any items for AOB to the chair before Friday.",
+            "role": "ext",
+            "zh": "请在周五前把需要列入“其他事项”的内容发给会议主席。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌeɪ əʊ ˈbiː/",
+      "us": "/ˌeɪ oʊ ˈbiː/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aooooow": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "哎哟（表示疼痛）",
+          "en": "used to express sudden pain"
+        },
+        "sentences": [
+          {
+            "en": "Ouch! That hurt!",
+            "role": "basic",
+            "zh": "哎哟！好疼！"
+          }
+        ],
+        "pos": "interj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aʊtʃ/"
+    },
+    "topic": "health",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aorta": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "主动脉",
+          "en": "the main artery that carries blood from the heart to the rest of the body"
+        },
+        "sentences": [
+          {
+            "en": "The aorta carries blood away from the heart.",
+            "role": "basic",
+            "zh": "主动脉把血液从心脏输送出去。"
+          },
+          {
+            "en": "The doctor explained that the aorta is the body's largest artery.",
+            "role": "ext",
+            "zh": "医生解释说，主动脉是人体最大的动脉。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/eɪˈɔːtə/",
+      "us": "/eɪˈɔːrtə/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aortas": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "主动脉（aorta 的复数形式，指人体内输送血液离开心脏的主干动脉）",
+          "en": "the plural of aorta; the main arteries that carry blood away from the heart"
+        },
+        "sentences": [
+          {
+            "en": "The doctor studied the aortas in the medical images.",
+            "role": "basic",
+            "zh": "医生研究了医学影像中的主动脉。"
+          },
+          {
+            "en": "In the anatomy class, students compared the aortas of several mammals to understand how their circulatory systems differ.",
+            "role": "ext",
+            "zh": "在解剖课上，学生们比较了几种哺乳动物的主动脉，以了解它们的循环系统有何不同。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/eɪˈɔːtəz/",
+      "us": "/eɪˈɔːrtəz/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aouda": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "奥达（《八十天环游地球》中的人物名）",
+          "en": "Aouda, a character in Around the World in Eighty Days"
+        },
+        "sentences": [
+          {
+            "en": "Aouda travels with Phileas Fogg in the novel.",
+            "role": "basic",
+            "zh": "在小说中，奥达与菲利亚斯·福格一起旅行。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aʊˈdɑː/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

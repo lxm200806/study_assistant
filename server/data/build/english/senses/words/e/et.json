@@ -1,0 +1,1437 @@
+{
+  "e-ticket": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电子票；电子客票",
+          "en": "a ticket stored electronically, often shown on a phone or printed from an email"
+        },
+        "sentences": [
+          {
+            "en": "I bought an e-ticket for the train.",
+            "role": "basic",
+            "zh": "我买了一张火车电子票。"
+          },
+          {
+            "en": "Please show your e-ticket at the entrance before you go in.",
+            "role": "ext",
+            "zh": "进入前请在入口处出示你的电子票。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈiː tɪkɪt/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "eta": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "预计到达时间",
+          "en": "the estimated time of arrival"
+        },
+        "sentences": [
+          {
+            "en": "The app shows the ETA for your bus.",
+            "role": "basic",
+            "zh": "这个应用显示你乘坐的公交车的预计到达时间。"
+          },
+          {
+            "en": "Please text me your ETA so I know when to leave for the station.",
+            "role": "ext",
+            "zh": "请把你的预计到达时间发短信告诉我，这样我就知道什么时候出发去车站。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌiː tiː ˈeɪ/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "etailer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "网络零售商；电子零售商",
+          "en": "a retailer that sells goods or services online"
+        },
+        "sentences": [
+          {
+            "en": "This etailer sells shoes online.",
+            "role": "basic",
+            "zh": "这家网络零售商在网上销售鞋子。"
+          },
+          {
+            "en": "The etailer offers free delivery on orders over fifty dollars.",
+            "role": "ext",
+            "zh": "这家网络零售商对超过五十美元的订单提供免费配送。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈiːteɪlə/",
+      "us": "/ˈiːteɪlər/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "etailers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "网络零售商；电商",
+          "en": "a retailer that sells goods or services online"
+        },
+        "sentences": [
+          {
+            "en": "This e-tailer sells shoes online.",
+            "role": "basic",
+            "zh": "这家网络零售商在网上卖鞋。"
+          },
+          {
+            "en": "Many e-tailers offer free delivery to attract more customers.",
+            "role": "ext",
+            "zh": "许多网络零售商提供免费送货服务以吸引更多顾客。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈiːteɪlə(r)/",
+      "us": "/ˈiːteɪlər/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "etailing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电子零售；网络零售",
+          "en": "the business of selling goods or services online"
+        },
+        "sentences": [
+          {
+            "en": "E-tailing lets people buy things from home.",
+            "role": "basic",
+            "zh": "电子零售让人们可以在家购物。"
+          },
+          {
+            "en": "The growth of e-tailing has changed how small shops reach customers.",
+            "role": "ext",
+            "zh": "电子零售的发展改变了小商店接触顾客的方式。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈiːteɪlɪŋ/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "etc": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "等等；诸如此类",
+          "en": "used at the end of a list to mean 'and other similar things'"
+        },
+        "sentences": [
+          {
+            "en": "We need pens, paper, notebooks, etc.",
+            "role": "basic",
+            "zh": "我们需要钢笔、纸、笔记本等等。"
+          },
+          {
+            "en": "The shop sells fruit, vegetables, bread, etc., but it does not sell meat.",
+            "role": "ext",
+            "zh": "这家店卖水果、蔬菜、面包等等，但不卖肉。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌet ˈsetərə/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "etc.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "等等；以及其他（拉丁语 et cetera 的缩写）",
+          "en": "and other similar things; and so on (abbreviation of Latin et cetera)"
+        },
+        "sentences": [
+          {
+            "en": "We need pens, paper, notebooks, etc.",
+            "role": "basic",
+            "zh": "我们需要钢笔、纸、笔记本等等。"
+          },
+          {
+            "en": "The form asks for your name, address, phone number, etc., so please fill it in carefully.",
+            "role": "ext",
+            "zh": "表格要求填写姓名、地址、电话号码等，所以请仔细填写。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/et ˈsetərə/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "etcetera": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "等等；诸如此类",
+          "en": "used at the end of a list to mean 'and other similar things'"
+        },
+        "sentences": [
+          {
+            "en": "We bought apples, bananas, oranges, etcetera.",
+            "role": "basic",
+            "zh": "我们买了苹果、香蕉、橙子等等。"
+          },
+          {
+            "en": "The report lists the main causes of the problem—poor planning, lack of funding, etcetera—but offers few solutions.",
+            "role": "ext",
+            "zh": "这份报告列出了问题的主要原因——规划不善、资金不足等等——但几乎没有提出解决办法。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/etˈsetərə/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "etch": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蚀刻；凿刻；铭刻",
+          "en": "to cut or carve a design or words into a hard surface, especially using acid"
+        },
+        "sentences": [
+          {
+            "en": "The artist etched a flower on the glass.",
+            "role": "basic",
+            "zh": "这位艺术家在玻璃上蚀刻了一朵花。"
+          },
+          {
+            "en": "The date of the victory was etched into the stone monument.",
+            "role": "ext",
+            "zh": "胜利的日期被凿刻在石碑上。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "使铭记；深深印在",
+          "en": "to make a strong, lasting impression on someone's mind or memory"
+        },
+        "sentences": [
+          {
+            "en": "That day is etched in my memory.",
+            "role": "basic",
+            "zh": "那一天深深印在我的记忆中。"
+          },
+          {
+            "en": "The image of the old house was etched vividly in her mind.",
+            "role": "ext",
+            "zh": "那座老房子的形象鲜明地印在她的脑海里。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/etʃ/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "etched": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蚀刻的；刻有图案或文字的",
+          "en": "having a design or words cut into a surface"
+        },
+        "sentences": [
+          {
+            "en": "The glass has an etched flower on it.",
+            "role": "basic",
+            "zh": "这块玻璃上刻有一朵花。"
+          },
+          {
+            "en": "Her name was etched into the silver cup as a prize for the winner.",
+            "role": "ext",
+            "zh": "她的名字被刻在银杯上，作为给获胜者的奖品。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/etʃt/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "etches": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蚀刻；刻出（etch 的第三人称单数形式）",
+          "en": "third-person singular of etch: to cut or wear a pattern or words into a surface"
+        },
+        "sentences": [
+          {
+            "en": "The artist etches a small flower on the glass.",
+            "role": "basic",
+            "zh": "这位艺术家在玻璃上刻出一朵小花。"
+          },
+          {
+            "en": "Acid etches the metal surface so that the design becomes clearly visible.",
+            "role": "ext",
+            "zh": "酸蚀刻金属表面，使图案清晰可见。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈetʃɪz/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "etching": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蚀刻术；蚀刻品；蚀刻画",
+          "en": "the art or process of cutting a design into a metal plate with acid, or a print made from such a plate"
+        },
+        "sentences": [
+          {
+            "en": "This etching shows a quiet street in an old town.",
+            "role": "basic",
+            "zh": "这幅蚀刻画描绘了一座老城里安静的街道。"
+          },
+          {
+            "en": "The museum is displaying a collection of etchings by a nineteenth-century artist.",
+            "role": "ext",
+            "zh": "博物馆正在展出一位十九世纪艺术家的蚀刻画收藏。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈetʃɪŋ/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "etchings": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蚀刻画；蚀刻版画（etching 的复数）",
+          "en": "prints made by etching a design into a metal plate"
+        },
+        "sentences": [
+          {
+            "en": "The museum has many old etchings on the wall.",
+            "role": "basic",
+            "zh": "博物馆的墙上挂着许多古老的蚀刻画。"
+          },
+          {
+            "en": "She collected etchings by local artists and displayed them in her study.",
+            "role": "ext",
+            "zh": "她收藏了当地艺术家的蚀刻画，并把它们陈列在书房里。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈetʃɪŋz/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "etd": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "预计出发时间",
+          "en": "estimated time of departure"
+        },
+        "sentences": [
+          {
+            "en": "The ETD for the flight is 9:30 a.m.",
+            "role": "basic",
+            "zh": "该航班的预计出发时间是上午9点30分。"
+          },
+          {
+            "en": "Please check the ETD on the ticket before you leave for the airport.",
+            "role": "ext",
+            "zh": "去机场前请查看机票上的预计出发时间。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌiː tiː ˈdiː/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "etemally": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "永恒地；永远地；无休止地",
+          "en": "forever; for all time; without end"
+        },
+        "sentences": [
+          {
+            "en": "They promised to love each other eternally.",
+            "role": "basic",
+            "zh": "他们承诺永远相爱。"
+          },
+          {
+            "en": "The old story has been told eternally, yet each generation finds new meaning in it.",
+            "role": "ext",
+            "zh": "这个古老的故事被讲了无数遍，但每一代人仍能从中发现新的意义。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪˈtɜːnəli/",
+      "us": "/ɪˈtɜːrnəli/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "eternal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "永恒的",
+          "en": "lasting forever"
+        },
+        "sentences": [
+          {
+            "en": "They promised eternal friendship to each other.",
+            "role": "basic",
+            "zh": "他们彼此承诺永恒的友谊。"
+          },
+          {
+            "en": "Many ancient cultures used monumental architecture to express hopes for eternal life and preserve collective memories.",
+            "role": "ext",
+            "zh": "许多古代文化通过宏伟建筑表达对永生的期盼，并保存集体记忆。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪˈtɜːn(ə)l/",
+      "us": "/ɪˈtɜːrn(ə)l/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "eternally": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "永远地；永恒地",
+          "en": "forever; for all time"
+        },
+        "sentences": [
+          {
+            "en": "She will remember that day eternally.",
+            "role": "basic",
+            "zh": "她会永远记得那一天。"
+          },
+          {
+            "en": "The poem describes a love that is eternally young and unchanging.",
+            "role": "ext",
+            "zh": "这首诗描绘了一种永远年轻、永不改变的爱。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪˈtɜːnəli/",
+      "us": "/ɪˈtɜːrnəli/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "eternity": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "永恒；永生",
+          "en": "time without end; endless time"
+        },
+        "sentences": [
+          {
+            "en": "The stars seem to shine for eternity.",
+            "role": "basic",
+            "zh": "星星似乎永远在闪耀。"
+          },
+          {
+            "en": "Many religions promise believers eternal life in eternity.",
+            "role": "ext",
+            "zh": "许多宗教许诺信徒在永恒中获得永生。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪˈtɜːnəti/",
+      "us": "/ɪˈtɜːrnəti/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "ethan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "伊桑（男子名）",
+          "en": "a male given name"
+        },
+        "sentences": [
+          {
+            "en": "Ethan is my new classmate.",
+            "role": "basic",
+            "zh": "伊桑是我的新同学。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈiːθən/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ethanol": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乙醇；酒精",
+          "en": "a colorless alcohol used in fuels, drinks, and industry"
+        },
+        "sentences": [
+          {
+            "en": "Ethanol is a kind of alcohol.",
+            "role": "basic",
+            "zh": "乙醇是一种酒精。"
+          },
+          {
+            "en": "Many cars can run on fuel that contains ethanol.",
+            "role": "ext",
+            "zh": "许多汽车可以使用含有乙醇的燃料。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈeθənɒl/",
+      "us": "/ˈeθənoʊl/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ether": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "醚；乙醚；以太（旧时被认为传播光、声音等的介质）",
+          "en": "a chemical compound used as a solvent or anesthetic; (historical) a medium once believed to fill space and carry light or sound"
+        },
+        "sentences": [
+          {
+            "en": "The doctor used ether to help the patient sleep during the operation.",
+            "role": "basic",
+            "zh": "医生在手术中使用乙醚帮助病人入睡。"
+          },
+          {
+            "en": "In the past, scientists believed that light traveled through a substance called ether.",
+            "role": "ext",
+            "zh": "过去，科学家认为光是通过一种叫作以太的物质传播的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈiːθə(r)/",
+      "us": "/ˈiːθər/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ethereal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "轻飘的；缥缈的；空灵的",
+          "en": "light and delicate in a way that seems not quite of this world"
+        },
+        "sentences": [
+          {
+            "en": "The singer's voice sounded ethereal in the quiet hall.",
+            "role": "basic",
+            "zh": "歌手的声音在安静的大厅里听起来空灵缥缈。"
+          },
+          {
+            "en": "Morning mist gave the old temple an ethereal beauty that seemed to fade as soon as the sun rose.",
+            "role": "ext",
+            "zh": "晨雾赋予古寺一种空灵之美，仿佛太阳一升起便消散了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪˈθɪəriəl/",
+      "us": "/ɪˈθɪriəl/"
+    },
+    "topic": "arts",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ethic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "道德规范；伦理标准",
+          "en": "a set of moral principles or beliefs that guide behavior"
+        },
+        "sentences": [
+          {
+            "en": "Honesty is an important ethic in our family.",
+            "role": "basic",
+            "zh": "诚实是我们家重要的道德准则。"
+          },
+          {
+            "en": "The company's work ethic is reflected in how employees treat their customers.",
+            "role": "ext",
+            "zh": "这家公司的工作伦理体现在员工对待客户的方式上。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈeθɪk/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ethical": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "道德的；伦理的",
+          "en": "relating to beliefs about what is morally right or wrong"
+        },
+        "sentences": [
+          {
+            "en": "Doctors follow ethical rules in their work.",
+            "role": "basic",
+            "zh": "医生在工作中遵守道德规范。"
+          },
+          {
+            "en": "The company was criticized for not considering the ethical implications of its new technology.",
+            "role": "ext",
+            "zh": "这家公司因未考虑其新技术的伦理影响而受到批评。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈeθɪkəl/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "ethically": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "伦理上；道德上；合乎道德地",
+          "en": "in a way that is morally right or acceptable"
+        },
+        "sentences": [
+          {
+            "en": "The company tries to act ethically.",
+            "role": "basic",
+            "zh": "这家公司努力以合乎道德的方式行事。"
+          },
+          {
+            "en": "Researchers must consider whether it is ethically acceptable to use personal data in this way.",
+            "role": "ext",
+            "zh": "研究人员必须考虑以这种方式使用个人数据在伦理上是否可以接受。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈeθɪkli/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ethics": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "伦理学；道德准则",
+          "en": "the study of what is morally right and wrong, or a set of moral principles"
+        },
+        "sentences": [
+          {
+            "en": "Doctors must study medical ethics.",
+            "role": "basic"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈeθɪks/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "ethiopia": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "埃塞俄比亚（非洲东部国家）",
+          "en": "a country in eastern Africa"
+        },
+        "sentences": [
+          {
+            "en": "Ethiopia is a country in Africa.",
+            "role": "basic",
+            "zh": "埃塞俄比亚是非洲的一个国家。"
+          },
+          {
+            "en": "Ethiopia is known for its coffee and rich cultural history.",
+            "role": "ext",
+            "zh": "埃塞俄比亚以咖啡和丰富的文化历史而闻名。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌiːθiˈəʊpiə/",
+      "us": "/ˌiːθiˈoʊpiə/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ethiopian": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "埃塞俄比亚的；埃塞俄比亚人的；埃塞俄比亚语的",
+          "en": "relating to Ethiopia, its people, or its language"
+        },
+        "sentences": [
+          {
+            "en": "She is an Ethiopian student.",
+            "role": "basic",
+            "zh": "她是一名埃塞俄比亚学生。"
+          },
+          {
+            "en": "Ethiopian coffee is famous around the world for its rich flavor.",
+            "role": "ext",
+            "zh": "埃塞俄比亚咖啡因其浓郁的风味而闻名世界。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "埃塞俄比亚人；埃塞俄比亚裔人",
+          "en": "a person from Ethiopia or of Ethiopian origin"
+        },
+        "sentences": [
+          {
+            "en": "My neighbor is an Ethiopian.",
+            "role": "basic",
+            "zh": "我的邻居是埃塞俄比亚人。"
+          },
+          {
+            "en": "Many Ethiopians live and work in cities around the world.",
+            "role": "ext",
+            "zh": "许多埃塞俄比亚人在世界各地的城市生活和工作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌiːθiˈəʊpiən/",
+      "us": "/ˌiːθiˈoʊpiən/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ethiopians": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "埃塞俄比亚人（复数）",
+          "en": "people from Ethiopia"
+        },
+        "sentences": [
+          {
+            "en": "Many Ethiopians live in Addis Ababa.",
+            "role": "basic",
+            "zh": "许多埃塞俄比亚人住在亚的斯亚贝巴。"
+          },
+          {
+            "en": "Ethiopians are known for their rich coffee culture and long-distance running traditions.",
+            "role": "ext",
+            "zh": "埃塞俄比亚人以其丰富的咖啡文化和长跑传统而闻名。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌiːθiˈəʊpiənz/",
+      "us": "/ˌiːθiˈoʊpiənz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ethnic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "族群的；民族的",
+          "en": "relating to a group of people who share a common culture, origin, or identity"
+        },
+        "sentences": [
+          {
+            "en": "The city has many ethnic restaurants.",
+            "role": "basic",
+            "zh": "这座城市有许多民族风味餐馆。"
+          },
+          {
+            "en": "The school encourages students to learn about different ethnic groups and their traditions.",
+            "role": "ext",
+            "zh": "学校鼓励学生了解不同的族群及其传统。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈeθnɪk/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "ethnically": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "人种上；民族上",
+          "en": "in terms of ethnicity or ethnic group"
+        },
+        "sentences": [
+          {
+            "en": "The city is ethnically diverse.",
+            "role": "basic",
+            "zh": "这座城市在民族构成上很多元。"
+          },
+          {
+            "en": "The school encourages students to learn about ethnically different communities in their area.",
+            "role": "ext",
+            "zh": "学校鼓励学生了解所在地区不同民族的社区。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈeθnɪkli/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ethnicities": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "民族；族裔群体（ethnicity 的复数）",
+          "en": "different ethnic groups or the fact of belonging to them"
+        },
+        "sentences": [
+          {
+            "en": "The city is home to people of many ethnicities.",
+            "role": "basic",
+            "zh": "这座城市居住着许多不同族裔的人。"
+          },
+          {
+            "en": "The survey asked participants to identify their ethnicities so that the results could reflect the diversity of the local population.",
+            "role": "ext",
+            "zh": "这项调查要求参与者说明自己的族裔，以便结果能反映当地人口的多样性。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌeθˈnɪsətiz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ethnicity": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "族裔；民族身份",
+          "en": "the fact of belonging to a particular ethnic group, or the group itself"
+        },
+        "sentences": [
+          {
+            "en": "The form asks for your age, gender, and ethnicity.",
+            "role": "basic",
+            "zh": "这张表格要求填写你的年龄、性别和族裔。"
+          },
+          {
+            "en": "The survey shows that people of different ethnicities have different views on the issue.",
+            "role": "ext",
+            "zh": "这项调查显示，不同族裔的人对这个问题有不同看法。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/eθˈnɪsəti/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ethnobotany": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "民族植物学；人类植物学",
+          "en": "the study of how different cultures use plants, especially for food, medicine, and tools"
+        },
+        "sentences": [
+          {
+            "en": "Ethnobotany studies how people use plants.",
+            "role": "basic",
+            "zh": "民族植物学研究人们如何使用植物。"
+          },
+          {
+            "en": "She chose ethnobotany because she wanted to understand how local communities use medicinal plants.",
+            "role": "ext",
+            "zh": "她选择民族植物学，是因为她想了解当地社区如何使用药用植物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌeθnəʊˈbɒtəni/",
+      "us": "/ˌeθnoʊˈbɑːtəni/"
+    },
+    "topic": "science",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ethnocentric": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "种族（或民族）中心主义的；以本民族为中心的",
+          "en": "judging other cultures by the standards of one's own culture"
+        },
+        "sentences": [
+          {
+            "en": "His ethnocentric view made it hard for him to understand other cultures.",
+            "role": "basic",
+            "zh": "他的民族中心主义观点使他难以理解其他文化。"
+          },
+          {
+            "en": "The report criticized the company's ethnocentric approach to global marketing, which ignored local customs.",
+            "role": "ext",
+            "zh": "该报告批评了公司以本民族为中心的全球营销方式，这种方式忽视了当地习俗。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌeθnəʊˈsentrɪk/",
+      "us": "/ˌeθnoʊˈsentrɪk/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ethnographic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "民族志的；人种志的",
+          "en": "relating to the study and description of different cultures and peoples"
+        },
+        "sentences": [
+          {
+            "en": "The researcher wrote an ethnographic report about a small village.",
+            "role": "basic",
+            "zh": "这位研究者写了一篇关于一个小村庄的民族志报告。"
+          },
+          {
+            "en": "Her ethnographic fieldwork involved living with the community for several months and recording their daily practices.",
+            "role": "ext",
+            "zh": "她的民族志田野调查包括与这个社区共同生活数月，并记录他们的日常习俗。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌeθnəˈɡræfɪk/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ethnography": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "民族志；人种志",
+          "en": "the study and detailed description of a particular culture or community, usually based on observation and interviews"
+        },
+        "sentences": [
+          {
+            "en": "She studied ethnography at university.",
+            "role": "basic",
+            "zh": "她在大学学习民族志。"
+          },
+          {
+            "en": "The researcher used ethnography to understand how the villagers organized their daily lives.",
+            "role": "ext",
+            "zh": "这位研究者运用民族志来了解村民如何安排日常生活。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/eθˈnɒɡrəfi/",
+      "us": "/eθˈnɑːɡrəfi/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ethology": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "动物行为学",
+          "en": "the scientific study of animal behavior, especially in natural conditions"
+        },
+        "sentences": [
+          {
+            "en": "Ethology is the study of how animals behave.",
+            "role": "basic",
+            "zh": "动物行为学是研究动物如何行为的学科。"
+          },
+          {
+            "en": "Her research in ethology focuses on how wild birds communicate with each other.",
+            "role": "ext",
+            "zh": "她在动物行为学方面的研究重点是野生鸟类如何相互交流。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/iˈθɒlədʒi/",
+      "us": "/iˈθɑːlədʒi/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ethos": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（群体或组织的）精神特质，理念，信条",
+          "en": "the set of beliefs and attitudes that characterize a group or organization"
+        },
+        "sentences": [
+          {
+            "en": "Hard work is part of the school ethos.",
+            "role": "basic",
+            "zh": "勤奋是学校精神特质的一部分。"
+          },
+          {
+            "en": "The company's ethos of innovation attracts many young engineers.",
+            "role": "ext",
+            "zh": "这家公司崇尚创新的理念吸引了许多年轻工程师。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈiːθɒs/",
+      "us": "/ˈiːθɑːs/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "etiologies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "病因；病因学（etiology 的复数）",
+          "en": "the causes of diseases or conditions; the study of causes, especially of diseases"
+        },
+        "sentences": [
+          {
+            "en": "Doctors are still studying the etiologies of this rare disease.",
+            "role": "basic",
+            "zh": "医生们仍在研究这种罕见病的病因。"
+          },
+          {
+            "en": "The report compares the etiologies of heart disease in different age groups.",
+            "role": "ext",
+            "zh": "该报告比较了不同年龄组心脏病的病因。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌiːtiˈɒlədʒiz/",
+      "us": "/ˌiːtiˈɑːlədʒiz/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "etiology": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "病因学；病原学；原因论",
+          "en": "the study of the causes of a disease or of why something happens"
+        },
+        "sentences": [
+          {
+            "en": "The doctor studied the etiology of the disease.",
+            "role": "basic",
+            "zh": "医生研究了这种疾病的病因。"
+          },
+          {
+            "en": "Researchers are still investigating the etiology of the rare condition, which remains poorly understood.",
+            "role": "ext",
+            "zh": "研究人员仍在调查这种罕见疾病的病因，目前对此了解甚少。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌiːtiˈɒlədʒi/",
+      "us": "/ˌitiˈɑːlədʒi/"
+    },
+    "topic": "health",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "etiquette": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "礼仪；礼节",
+          "en": "the rules of polite behavior in social or official situations"
+        },
+        "sentences": [
+          {
+            "en": "Good etiquette is important at dinner.",
+            "role": "basic",
+            "zh": "良好的餐桌礼仪很重要。"
+          },
+          {
+            "en": "Learning local etiquette can help international students avoid misunderstandings and build stronger relationships with their hosts.",
+            "role": "ext",
+            "zh": "学习当地礼仪可以帮助留学生避免误会，并与接待他们的人建立更好的关系。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈetɪket/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "etta": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "埃塔（西班牙巴斯克分离主义组织）",
+          "en": "ETA, a Basque separatist organization in Spain"
+        },
+        "sentences": [
+          {
+            "en": "ETA announced a permanent ceasefire in 2011.",
+            "role": "basic",
+            "zh": "埃塔于2011年宣布永久停火。"
+          },
+          {
+            "en": "The Spanish government welcomed ETA's decision to disarm.",
+            "role": "ext",
+            "zh": "西班牙政府对埃塔解除武装的决定表示欢迎。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈetə/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "etymological": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "词源学的；词源的",
+          "en": "relating to the study of the origin and history of words"
+        },
+        "sentences": [
+          {
+            "en": "The dictionary gives the etymological history of each word.",
+            "role": "basic",
+            "zh": "这本词典给出了每个单词的词源历史。"
+          },
+          {
+            "en": "Her etymological research revealed that the two words share a common root.",
+            "role": "ext",
+            "zh": "她的词源研究揭示这两个词有共同的词根。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌetɪməˈlɒdʒɪkl/",
+      "us": "/ˌetəməˈlɑːdʒɪkəl/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "etymologies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "词源（复数）；词语的起源及演变历史",
+          "en": "the origins and historical development of words, especially as studied or listed for multiple words"
+        },
+        "sentences": [
+          {
+            "en": "The dictionary lists the etymologies of many common words.",
+            "role": "basic",
+            "zh": "这本词典列出了许多常用词的词源。"
+          },
+          {
+            "en": "Comparing the etymologies of related languages can reveal how words changed over centuries.",
+            "role": "ext",
+            "zh": "比较相关语言的词源可以揭示词语在数百年间如何变化。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌetɪˈmɒlədʒiz/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "etymology": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "词源学；词源",
+          "en": "the study of the origin and history of words, or the origin of a particular word"
+        },
+        "sentences": [
+          {
+            "en": "The etymology of this word is very interesting.",
+            "role": "basic",
+            "zh": "这个词的词源非常有趣。"
+          },
+          {
+            "en": "The dictionary gives the etymology of each entry, which helps learners understand how the word has changed over time.",
+            "role": "ext",
+            "zh": "这本词典给出了每个词条的词源，帮助学习者了解这个词是如何随时间变化的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌetɪˈmɒlədʒi/",
+      "us": "/ˌetɪˈmɑlədʒi/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

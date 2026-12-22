@@ -1,0 +1,984 @@
+{
+  "repaint the kitchen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重新粉刷厨房",
+          "en": "to paint the kitchen again"
+        },
+        "sentences": [
+          {
+            "en": "We plan to repaint the kitchen this weekend.",
+            "role": "basic",
+            "zh": "我们打算这个周末重新粉刷厨房。"
+          },
+          {
+            "en": "Before we repaint the kitchen, we need to cover the furniture and fill in the cracks in the walls.",
+            "role": "ext",
+            "zh": "在重新粉刷厨房之前，我们需要盖好家具并填补墙上的裂缝。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/riːˈpeɪnt ðə ˈkɪtʃɪn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "repair shop": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "修理店",
+          "en": "a shop where things are repaired"
+        },
+        "sentences": [
+          {
+            "en": "There is a repair shop near my home.",
+            "role": "basic",
+            "zh": "我家附近有一家修理店。"
+          },
+          {
+            "en": "I took my broken watch to a repair shop in the city center.",
+            "role": "ext",
+            "zh": "我把坏掉的手表拿到市中心的一家修理店。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈpeə ʃɒp/",
+      "us": "/rɪˈper ʃɑp/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "repair the house": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "修理房子",
+          "en": "to fix or mend a house"
+        },
+        "sentences": [
+          {
+            "en": "We need to repair the house before winter.",
+            "role": "basic",
+            "zh": "我们需要在冬天前修好房子。"
+          },
+          {
+            "en": "They spent the summer repairing the house after the storm damaged the roof.",
+            "role": "ext",
+            "zh": "暴风雨损坏屋顶后，他们花了一个夏天修理房子。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈpeə ðə haʊs/",
+      "us": "/rɪˈper ðə haʊs/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "repair things": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "修理物品",
+          "en": "to fix or mend objects that are broken or damaged"
+        },
+        "sentences": [
+          {
+            "en": "My father likes to repair things at home.",
+            "role": "basic",
+            "zh": "我父亲喜欢在家里修理东西。"
+          },
+          {
+            "en": "Instead of throwing away broken items, she tries to repair things whenever possible.",
+            "role": "ext",
+            "zh": "她不会把坏掉的东西扔掉，而是尽可能修理它们。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈpeə θɪŋz/",
+      "us": "/rɪˈper θɪŋz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "repeat offender": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "惯犯；累犯",
+          "en": "a person who has been convicted of a crime more than once"
+        },
+        "sentences": [
+          {
+            "en": "The judge gave the repeat offender a longer sentence.",
+            "role": "basic",
+            "zh": "法官对这名惯犯判处了更长的刑期。"
+          },
+          {
+            "en": "Because he was a repeat offender, the court refused to grant him bail.",
+            "role": "ext",
+            "zh": "由于他是累犯，法院拒绝给予他保释。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈpiːt əˈfendə(r)/",
+      "us": "/rɪˈpiːt əˈfendər/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "repeat offenders": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "惯犯；屡次违法者",
+          "en": "people who have committed crimes or offences more than once"
+        },
+        "sentences": [
+          {
+            "en": "The police keep a list of repeat offenders.",
+            "role": "basic",
+            "zh": "警方保存着一份惯犯名单。"
+          },
+          {
+            "en": "Repeat offenders often face harsher punishments than first-time lawbreakers.",
+            "role": "ext",
+            "zh": "惯犯通常比初犯面临更严厉的惩罚。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈpiːt əˈfendəz/",
+      "us": "/rɪˈpiːt əˈfendərz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "repeat prescription": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "续方；重复处方（医生允许患者再次配取同一药物的处方）",
+          "en": "a prescription that allows a patient to get the same medicine again without seeing the doctor each time"
+        },
+        "sentences": [
+          {
+            "en": "I need a repeat prescription for my medicine.",
+            "role": "basic",
+            "zh": "我需要一份续方来配我的药。"
+          },
+          {
+            "en": "The doctor gave her a repeat prescription so she could collect her tablets from the pharmacy each month.",
+            "role": "ext",
+            "zh": "医生给她开了续方，这样她每个月都能去药房取药片。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈpiːt prɪˈskrɪpʃn/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "repeat prescriptions": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重复处方（可续配的处方）",
+          "en": "a prescription that allows a patient to get the same medicine again without seeing the doctor each time"
+        },
+        "sentences": [
+          {
+            "en": "I need to order my repeat prescriptions from the clinic.",
+            "role": "basic",
+            "zh": "我需要向诊所续订我的重复处方药。"
+          },
+          {
+            "en": "Patients with long-term conditions can usually request repeat prescriptions online, which saves them a trip to the doctor.",
+            "role": "ext",
+            "zh": "患有长期疾病的病人通常可以在网上申请续配处方药，这能省去他们跑一趟医生那里。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈpiːt prɪˈskrɪpʃənz/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "repeated order": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重复订单；续订订单",
+          "en": "an order placed again for the same goods or service"
+        },
+        "sentences": [
+          {
+            "en": "The shop received a repeated order from the same customer.",
+            "role": "basic",
+            "zh": "这家商店收到了同一位顾客的重复订单。"
+          },
+          {
+            "en": "Because the first delivery was damaged, the company placed a repeated order and asked for careful packing.",
+            "role": "ext",
+            "zh": "由于第一批货物受损，公司下了重复订单，并要求仔细包装。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈpiːtɪd ˈɔːdə/",
+      "us": "/rɪˈpiːtɪd ˈɔːrdər/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "repetitive strain injury": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重复性劳损（因长期重复同一动作造成的肌肉或肌腱损伤，常缩写为 RSI）",
+          "en": "damage to muscles or tendons caused by repeating the same movement many times, often abbreviated as RSI"
+        },
+        "sentences": [
+          {
+            "en": "Typing for hours every day can cause repetitive strain injury.",
+            "role": "basic",
+            "zh": "每天长时间打字可能导致重复性劳损。"
+          },
+          {
+            "en": "The company introduced ergonomic keyboards to reduce the risk of repetitive strain injury among its staff.",
+            "role": "ext",
+            "zh": "公司引入了人体工学键盘，以降低员工患重复性劳损的风险。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˌpetətɪv ˈstreɪn ˌɪndʒəri/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "replace ... with ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用…替换…；以…取代…",
+          "en": "to use something new or different instead of something else"
+        },
+        "sentences": [
+          {
+            "en": "Please replace the old battery with a new one.",
+            "role": "basic",
+            "zh": "请用新电池替换旧电池。"
+          },
+          {
+            "en": "The company decided to replace paper forms with an online system to save time.",
+            "role": "ext",
+            "zh": "公司决定用在线系统取代纸质表格，以节省时间。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈpleɪs wɪð/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "replace a with b": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用B替换A；把A换成B",
+          "en": "to use B instead of A"
+        },
+        "sentences": [
+          {
+            "en": "Please replace A with B in this sentence.",
+            "role": "basic",
+            "zh": "请把这个句子里的A换成B。"
+          },
+          {
+            "en": "The editor decided to replace A with B because the new term was clearer for readers.",
+            "role": "ext",
+            "zh": "编辑决定用B替换A，因为新术语对读者来说更清楚。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈpleɪs ˈeɪ wɪð ˈbiː/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "replacement value": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重置价值；替换价值（重新购置或替换某物所需的金额）",
+          "en": "the amount of money needed to replace something with a new one of the same kind"
+        },
+        "sentences": [
+          {
+            "en": "The replacement value of the old computer is about 3,000 yuan.",
+            "role": "basic",
+            "zh": "这台旧电脑的重置价值大约是三千元。"
+          },
+          {
+            "en": "For insurance purposes, the company calculated the replacement value of all its office equipment.",
+            "role": "ext",
+            "zh": "为了保险起见，公司计算了所有办公设备的重置价值。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈpleɪsmənt ˈvæljuː/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reply to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "回答；回复",
+          "en": "to answer someone or something"
+        },
+        "sentences": [
+          {
+            "en": "Please reply to my email today.",
+            "role": "basic",
+            "zh": "请今天回复我的电子邮件。"
+          },
+          {
+            "en": "She replied to the customer's question politely and clearly.",
+            "role": "ext",
+            "zh": "她礼貌而清楚地回复了客户的问题。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈplaɪ tuː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "report card": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "成绩单；学生成绩报告单",
+          "en": "a school document that shows a student's grades and progress"
+        },
+        "sentences": [
+          {
+            "en": "My report card shows that I did well in math.",
+            "role": "basic",
+            "zh": "我的成绩单显示我数学学得不错。"
+          },
+          {
+            "en": "After the report card arrived, my parents talked with me about how to improve my English.",
+            "role": "ext",
+            "zh": "成绩单寄到后，父母和我讨论了如何提高英语成绩。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈpɔːt kɑːd/",
+      "us": "/rɪˈpɔːrt kɑːrd/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "report cards": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "成绩单",
+          "en": "school documents that show a student's grades and progress"
+        },
+        "sentences": [
+          {
+            "en": "My parents read my report cards at the end of each term.",
+            "role": "basic",
+            "zh": "我父母每学期末都会看我的成绩单。"
+          },
+          {
+            "en": "The school sends report cards home so that parents can see how their children are doing.",
+            "role": "ext",
+            "zh": "学校把成绩单寄回家，让家长了解孩子的学习情况。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈpɔːt kɑːdz/",
+      "us": "/rɪˈpɔːrt kɑːrdz/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "report sth. to sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "向某人报告某事；向某人举报某事",
+          "en": "to tell someone officially or formally about something, especially a problem or crime"
+        },
+        "sentences": [
+          {
+            "en": "Please report the problem to your teacher.",
+            "role": "basic",
+            "zh": "请把这个问题报告给你的老师。"
+          },
+          {
+            "en": "The employee reported the safety problem to the manager immediately.",
+            "role": "ext",
+            "zh": "这名员工立即把安全问题报告给了经理。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈpɔːt ˈsʌmθɪŋ tuː ˈsʌmbədi/",
+      "us": "/rɪˈpɔːrt ˈsʌmθɪŋ tuː ˈsʌmbədi/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "report structure": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "报告结构",
+          "en": "the way a report is organized, including its sections and their order"
+        },
+        "sentences": [
+          {
+            "en": "The report structure is clear and easy to follow.",
+            "role": "basic",
+            "zh": "这份报告的结构清晰，容易理解。"
+          },
+          {
+            "en": "Before writing, the team agreed on a report structure that included an introduction, findings, and recommendations.",
+            "role": "ext",
+            "zh": "动笔之前，团队商定了一个包含引言、调查结果和建议的报告结构。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈpɔːt ˈstrʌktʃə/",
+      "us": "/rɪˈpɔːrt ˈstrʌktʃər/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "report structures": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "报告结构",
+          "en": "the way a report is organized, including its sections and their order"
+        },
+        "sentences": [
+          {
+            "en": "Our teacher explained the report structures we should use.",
+            "role": "basic",
+            "zh": "老师讲解了我们应当使用的报告结构。"
+          },
+          {
+            "en": "Before writing the annual review, the team compared several report structures to decide which one would present the findings most clearly.",
+            "role": "ext",
+            "zh": "在撰写年度评估之前，团队比较了几种报告结构，以决定哪一种能最清楚地呈现调查结果。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈpɔːt ˈstrʌktʃəz/",
+      "us": "/rɪˈpɔːrt ˈstrʌktʃərz/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "report to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "向……报告；向……汇报（工作等）",
+          "en": "to give information or an account of work to someone, especially a manager or authority"
+        },
+        "sentences": [
+          {
+            "en": "I report to the sales manager every Monday.",
+            "role": "basic",
+            "zh": "我每周一向销售经理汇报。"
+          },
+          {
+            "en": "All new employees report to the head of the department during their first month.",
+            "role": "ext",
+            "zh": "所有新员工在第一个月都要向部门负责人汇报。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈpɔːt tuː/",
+      "us": "/rɪˈpɔːrt tuː/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reported clause": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "间接引语从句；被引述句",
+          "en": "a clause that reports what someone said, rather than quoting their exact words"
+        },
+        "sentences": [
+          {
+            "en": "In the sentence 'She said that she was tired,' the reported clause is 'that she was tired.'",
+            "role": "basic",
+            "zh": "在句子“She said that she was tired”中，间接引语从句是“that she was tired”。"
+          },
+          {
+            "en": "When you change direct speech into a reported clause, you often need to adjust the tense and pronouns.",
+            "role": "ext",
+            "zh": "把直接引语改成间接引语从句时，通常需要调整时态和代词。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈpɔːtɪd klɔːz/",
+      "us": "/rɪˈpɔːrtɪd klɔːz/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reported clauses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "间接引语从句；转述从句",
+          "en": "a clause used to report what someone said, often introduced by 'that' or a question word"
+        },
+        "sentences": [
+          {
+            "en": "Reported clauses often begin with 'that'.",
+            "role": "basic",
+            "zh": "转述从句常以 that 开头。"
+          },
+          {
+            "en": "In reported clauses, the tense often changes to match the time of reporting.",
+            "role": "ext",
+            "zh": "在转述从句中，时态常会变化以与转述的时间一致。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈpɔːtɪd ˈklɔːzɪz/",
+      "us": "/rɪˈpɔːrtɪd ˈklɔːzɪz/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reported question": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "间接疑问句",
+          "en": "a question reported indirectly in a sentence, often introduced by if or whether"
+        },
+        "sentences": [
+          {
+            "en": "A reported question often begins with if or whether.",
+            "role": "basic",
+            "zh": "间接疑问句通常以 if 或 whether 开头。"
+          },
+          {
+            "en": "In the reported question, the word order changes from question form to statement form.",
+            "role": "ext",
+            "zh": "在间接疑问句中，语序从疑问句形式变为陈述句形式。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˌpɔːtɪd ˈkwestʃən/",
+      "us": "/rɪˌpɔːrtɪd ˈkwestʃən/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reported questions": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "间接疑问句；转述疑问句",
+          "en": "questions that are reported indirectly rather than asked directly"
+        },
+        "sentences": [
+          {
+            "en": "Reported questions often begin with 'if' or 'whether'.",
+            "role": "basic",
+            "zh": "间接疑问句常以 if 或 whether 开头。"
+          },
+          {
+            "en": "When turning direct questions into reported questions, we usually change the word order and tense.",
+            "role": "ext",
+            "zh": "把直接疑问句变成间接疑问句时，我们通常要改变语序和时态。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈpɔːtɪd ˈkwestʃənz/",
+      "us": "/rɪˈpɔːrtɪd ˈkwestʃənz/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reported speech": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "间接引语；转述语",
+          "en": "speech that reports what someone said without using their exact words"
+        },
+        "sentences": [
+          {
+            "en": "In reported speech, we often change the tense of the verb.",
+            "role": "basic",
+            "zh": "在间接引语中，我们经常要改变动词的时态。"
+          },
+          {
+            "en": "The teacher asked us to rewrite the dialogue in reported speech, paying attention to pronouns and time expressions.",
+            "role": "ext",
+            "zh": "老师让我们把对话改写成间接引语，并注意代词和时间表达。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈpɔːtɪd ˈspiːtʃ/",
+      "us": "/rɪˈpɔːrtɪd ˈspiːtʃ/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reporting clause": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "引述句；引出间接引语的主句",
+          "en": "a clause, such as 'He said', that introduces reported speech"
+        },
+        "sentences": [
+          {
+            "en": "In the sentence 'She said that she was tired', 'She said' is the reporting clause.",
+            "role": "basic",
+            "zh": "在句子“She said that she was tired”中，“She said”是引述句。"
+          },
+          {
+            "en": "When you change direct speech into indirect speech, you often need to adjust the tense in the reporting clause and the reported clause.",
+            "role": "ext",
+            "zh": "把直接引语改为间接引语时，你常常需要调整引述句和转述句中的时态。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈpɔːtɪŋ klɔːz/",
+      "us": "/rɪˈpɔːrtɪŋ klɔːz/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reporting clauses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "引述分句；转述分句（用于引出间接引语的动词分句，如 He said that... 中的 He said）",
+          "en": "A clause, usually containing a reporting verb, that introduces reported speech, as in 'He said that...'."
+        },
+        "sentences": [
+          {
+            "en": "In the sentence 'She said that she was tired', 'She said' is a reporting clause.",
+            "role": "basic",
+            "zh": "在句子“She said that she was tired”中，“She said”是引述分句。"
+          },
+          {
+            "en": "When you write a news report, you often put the reporting clause after the quoted words to make the story flow more naturally.",
+            "role": "ext",
+            "zh": "写新闻报道时，你常把引述分句放在引语之后，使叙述更自然流畅。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈpɔːtɪŋ klɔːzɪz/",
+      "us": "/rɪˈpɔːrtɪŋ klɔːzɪz/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "repossession order": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "收回令；收楼令（法院允许收回未还清贷款物品或房产的命令）",
+          "en": "a court order allowing a lender to take back property because payments have not been made"
+        },
+        "sentences": [
+          {
+            "en": "The bank got a repossession order for the house.",
+            "role": "basic",
+            "zh": "银行拿到了收回这栋房子的命令。"
+          },
+          {
+            "en": "After months of missed payments, the family received a repossession order and had to leave their home.",
+            "role": "ext",
+            "zh": "拖欠还款数月后，这家人收到了收楼令，不得不搬离住所。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌriːpəˈzeʃn ˈɔːdə/",
+      "us": "/ˌriːpəˈzeʃn ˈɔːrdər/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "repossession orders": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "收回令（法院允许债权人收回抵押物的命令）",
+          "en": "court orders allowing a creditor to take back property, especially a home, when payments are not made"
+        },
+        "sentences": [
+          {
+            "en": "The bank asked the court for repossession orders.",
+            "role": "basic",
+            "zh": "银行向法院申请收回令。"
+          },
+          {
+            "en": "After months of missed payments, the lender obtained repossession orders for several properties.",
+            "role": "ext",
+            "zh": "在数月未还款后，贷款机构获得了针对多处房产的收回令。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌriːpəˈzeʃn ˈɔːdəz/",
+      "us": "/ˌriːpəˈzeʃn ˈɔːrdərz/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reproductive system": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "生殖系统",
+          "en": "the organs and structures in the body that are involved in producing offspring"
+        },
+        "sentences": [
+          {
+            "en": "The reproductive system includes the organs that produce offspring.",
+            "role": "basic",
+            "zh": "生殖系统包括产生后代的器官。"
+          },
+          {
+            "en": "In biology class, we learned how the reproductive system differs between males and females.",
+            "role": "ext",
+            "zh": "在生物课上，我们学习了男性和女性的生殖系统有何不同。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːprəˈdʌktɪv ˈsɪstəm/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reptile house": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "爬行动物馆",
+          "en": "a building or section in a zoo where reptiles are kept and displayed"
+        },
+        "sentences": [
+          {
+            "en": "The reptile house is next to the zoo entrance.",
+            "role": "basic",
+            "zh": "爬行动物馆在动物园入口旁边。"
+          },
+          {
+            "en": "Visitors waited quietly outside the reptile house before the keeper began feeding the snakes.",
+            "role": "ext",
+            "zh": "饲养员开始喂蛇之前，游客们在爬行动物馆外安静地等候。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈreptaɪl haʊs/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "republican party": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（美国）共和党",
+          "en": "one of the two major political parties in the United States"
+        },
+        "sentences": [
+          {
+            "en": "The Republican Party is one of the two main parties in the United States.",
+            "role": "basic",
+            "zh": "共和党是美国两大主要政党之一。"
+          },
+          {
+            "en": "During the election campaign, the Republican Party focused on tax cuts and national security.",
+            "role": "ext",
+            "zh": "在竞选期间，共和党把重点放在减税和国家安全上。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈpʌblɪkən ˈpɑːti/",
+      "us": "/rɪˈpʌblɪkən ˈpɑːrti/"
+    },
+    "topic": "government",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

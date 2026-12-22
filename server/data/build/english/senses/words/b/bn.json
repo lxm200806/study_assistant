@@ -1,0 +1,32 @@
+{
+  "bn.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "十亿（billion 的缩写）",
+          "en": "abbreviation for billion"
+        },
+        "sentences": [
+          {
+            "en": "The company earned $2 bn last year.",
+            "role": "basic",
+            "zh": "这家公司去年赚了20亿美元。"
+          },
+          {
+            "en": "The government plans to spend 5 bn on new railways.",
+            "role": "ext",
+            "zh": "政府计划在新铁路上投入50亿。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbiː.en/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

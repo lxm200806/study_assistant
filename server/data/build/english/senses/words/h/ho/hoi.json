@@ -1,0 +1,161 @@
+{
+  "hoist": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吊起，升起",
+          "en": "to raise or lift something heavy, often using ropes or equipment"
+        },
+        "sentences": [
+          {
+            "en": "Workers hoist the piano to the floor.",
+            "role": "basic",
+            "zh": "工人们把钢琴吊到楼层上。"
+          },
+          {
+            "en": "Construction workers use specialised equipment to hoist heavy materials safely, reducing physical strain and workplace injuries.",
+            "role": "ext",
+            "zh": "建筑工人使用专用设备安全吊起重物，以减轻身体负担并减少工伤。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/hɔɪst/"
+    },
+    "topic": "work",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "hoisted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "举起；吊起；升起（hoist 的过去式和过去分词）",
+          "en": "past tense and past participle of hoist; lifted or raised, especially with ropes or a device"
+        },
+        "sentences": [
+          {
+            "en": "They hoisted the flag at sunrise.",
+            "role": "basic",
+            "zh": "他们在日出时升起了旗帜。"
+          },
+          {
+            "en": "The workers hoisted the heavy equipment onto the roof with a crane.",
+            "role": "ext",
+            "zh": "工人们用起重机把沉重的设备吊到了屋顶上。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "被吊起的；被升起的",
+          "en": "lifted or raised, especially by ropes or a device"
+        },
+        "sentences": [
+          {
+            "en": "The hoisted sail caught the wind.",
+            "role": "basic",
+            "zh": "升起的船帆迎风鼓起。"
+          },
+          {
+            "en": "A hoisted warning sign was clearly visible above the entrance.",
+            "role": "ext",
+            "zh": "入口上方高高吊起的警示牌清晰可见。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhɔɪstɪd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hoisting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "提升（在编程中指变量或函数声明的提升）",
+          "en": "the process in programming by which variable or function declarations are moved to the top of their scope"
+        },
+        "sentences": [
+          {
+            "en": "Hoisting means that declarations are moved to the top of their scope.",
+            "role": "basic",
+            "zh": "提升是指声明被移到其作用域的顶部。"
+          },
+          {
+            "en": "Because of hoisting, a function declaration can be called before it appears in the code.",
+            "role": "ext",
+            "zh": "由于提升，函数声明可以在代码中出现之前就被调用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhɔɪstɪŋ/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hoists": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "举起；升起；吊起",
+          "en": "to lift or raise something, especially using ropes or equipment"
+        },
+        "sentences": [
+          {
+            "en": "They hoist the flag every morning.",
+            "role": "basic",
+            "zh": "他们每天早上升旗。"
+          },
+          {
+            "en": "The workers used a crane to hoist the heavy steel beam onto the roof.",
+            "role": "ext",
+            "zh": "工人们用起重机把沉重的钢梁吊到屋顶上。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "起重机；提升装置",
+          "en": "a device used for lifting heavy things"
+        },
+        "sentences": [
+          {
+            "en": "The hoist is broken, so we cannot lift the boxes.",
+            "role": "basic",
+            "zh": "提升装置坏了，所以我们无法吊起这些箱子。"
+          },
+          {
+            "en": "A small electric hoist was installed above the workshop door to move heavy equipment safely.",
+            "role": "ext",
+            "zh": "车间门上方安装了一台小型电动提升装置，以便安全搬运重型设备。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/hɔɪst/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

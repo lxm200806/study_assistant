@@ -1,0 +1,504 @@
+{
+  "segment": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "部分；片段；段",
+          "en": "one of the parts into which something is divided or naturally separates"
+        },
+        "sentences": [
+          {
+            "en": "This segment of the road is under repair.",
+            "role": "basic",
+            "zh": "这段路正在维修。"
+          },
+          {
+            "en": "Companies often segment their customers by age to develop more effective advertising strategies.",
+            "role": "ext",
+            "zh": "企业常按年龄划分顾客群体，以制定更有效的广告策略。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseɡmənt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "segmentation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "分割；分段；划分",
+          "en": "the act or process of dividing something into separate parts or sections"
+        },
+        "sentences": [
+          {
+            "en": "The segmentation of the market helps companies understand different customer groups.",
+            "role": "basic",
+            "zh": "市场细分有助于公司了解不同的客户群体。"
+          },
+          {
+            "en": "In biology, segmentation refers to the division of an organism's body into repeated sections.",
+            "role": "ext",
+            "zh": "在生物学中，分节是指生物体被分成重复的体节。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌseɡmenˈteɪʃn/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "segmented": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "分割的；分段的；分节的",
+          "en": "divided into separate parts or sections"
+        },
+        "sentences": [
+          {
+            "en": "The orange is segmented into easy-to-eat pieces.",
+            "role": "basic",
+            "zh": "这个橙子被分成容易吃的几瓣。"
+          },
+          {
+            "en": "The company uses a segmented approach to serve different customer groups.",
+            "role": "ext",
+            "zh": "这家公司采用细分的方法来服务不同的客户群体。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseɡmentɪd/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "segmenting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "分割；划分（segment 的现在分词）",
+          "en": "the present participle of segment; dividing something into separate parts or sections"
+        },
+        "sentences": [
+          {
+            "en": "The teacher is segmenting the long text into short parts.",
+            "role": "basic",
+            "zh": "老师正在把这篇长文本分成几个短的部分。"
+          },
+          {
+            "en": "By segmenting the market into smaller groups, the company was able to design more targeted products.",
+            "role": "ext",
+            "zh": "通过把市场划分为更小的群体，这家公司得以设计出更有针对性的产品。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseɡmentɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "segments": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "段；片段；部分（segment 的复数）",
+          "en": "parts or sections into which something is divided"
+        },
+        "sentences": [
+          {
+            "en": "The orange has eight segments.",
+            "role": "basic",
+            "zh": "这个橙子有八瓣。"
+          },
+          {
+            "en": "The documentary is divided into several segments, each focusing on a different aspect of city life.",
+            "role": "ext",
+            "zh": "这部纪录片分为几个片段，每个片段聚焦城市生活的一个不同方面。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseɡmənts/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "segreg-ationists": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "种族隔离主义者（复数）",
+          "en": "people who support racial segregation"
+        },
+        "sentences": [
+          {
+            "en": "The segregationists wanted black and white students to attend separate schools.",
+            "role": "basic",
+            "zh": "种族隔离主义者希望黑人和白人学生上不同的学校。"
+          },
+          {
+            "en": "During the civil rights movement, segregationists tried to block efforts to end racial separation in public places.",
+            "role": "ext",
+            "zh": "在民权运动期间，种族隔离主义者试图阻止在公共场所结束种族隔离的努力。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌseɡrɪˈɡeɪʃənɪsts/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "segregate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "隔离；分开（尤指按种族、性别等将人群分开）",
+          "en": "to separate people or things, especially by race, sex, or other group"
+        },
+        "sentences": [
+          {
+            "en": "Do not segregate the new students.",
+            "role": "basic",
+            "zh": "不要隔离新来的学生。"
+          },
+          {
+            "en": "Schools that segregate pupils by social background may reinforce inequality rather than promote mutual understanding.",
+            "role": "ext",
+            "zh": "按社会背景隔离学生的学校可能会加剧不平等，而非促进相互理解。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseɡrɪɡeɪt/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "segregated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "隔离的；分开的",
+          "en": "kept separate from other people or groups, especially because of race, sex, or religion"
+        },
+        "sentences": [
+          {
+            "en": "The school was segregated by race.",
+            "role": "basic",
+            "zh": "这所学校曾按种族隔离。"
+          },
+          {
+            "en": "In many cities, segregated neighborhoods still reflect long-standing social divisions.",
+            "role": "ext",
+            "zh": "在许多城市，隔离的社区仍然反映出长期存在的社会分化。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseɡrɪɡeɪtɪd/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "segregates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "隔离；使分离",
+          "en": "to separate people or things from others, often unfairly"
+        },
+        "sentences": [
+          {
+            "en": "The school segregates boys and girls in some classes.",
+            "role": "basic",
+            "zh": "这所学校在一些课上把男生和女生分开。"
+          },
+          {
+            "en": "The new policy segregates waste into different categories before recycling.",
+            "role": "ext",
+            "zh": "新政策要求在回收前将垃圾分成不同类别。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseɡrɪɡeɪts/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "segregating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "分隔；隔离；使分开",
+          "en": "to separate people or things from others, often by race, sex, or type"
+        },
+        "sentences": [
+          {
+            "en": "The school is segregating boys and girls in some classes.",
+            "role": "basic",
+            "zh": "这所学校在一些班级里把男生和女生分开。"
+          },
+          {
+            "en": "Critics say the new housing policy is segregating poorer families from the rest of the city.",
+            "role": "ext",
+            "zh": "批评者说，新的住房政策正在把较贫困的家庭与城市其他居民隔离开来。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseɡrɪɡeɪtɪŋ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "segregation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "隔离；分离（尤指种族、性别等的强制隔离）",
+          "en": "the act or policy of separating people or things from others, especially by race or sex"
+        },
+        "sentences": [
+          {
+            "en": "Racial segregation was once common in many countries.",
+            "role": "basic",
+            "zh": "种族隔离曾经在许多国家很普遍。"
+          },
+          {
+            "en": "The segregation of waste into different categories helps recycling.",
+            "role": "ext",
+            "zh": "将废物分类隔离有助于回收利用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌseɡrɪˈɡeɪʃn/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "book:cet6"
+  },
+  "segregationist": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "种族隔离主义者",
+          "en": "a person who supports or practices racial segregation"
+        },
+        "sentences": [
+          {
+            "en": "The segregationist refused to let Black students enter the school.",
+            "role": "basic",
+            "zh": "那名种族隔离主义者拒绝让黑人学生进入学校。"
+          },
+          {
+            "en": "During the civil rights movement, segregationists tried to block efforts to end racial separation in public places.",
+            "role": "ext",
+            "zh": "在民权运动期间，种族隔离主义者试图阻止在公共场所结束种族隔离的努力。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌseɡrɪˈɡeɪʃənɪst/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "segue": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（直接）转到，接入（另一首曲子、另一段对话等）",
+          "en": "to move smoothly from one topic, piece of music, or part of a conversation to another"
+        },
+        "sentences": [
+          {
+            "en": "The DJ segued from a slow song into a fast one.",
+            "role": "basic",
+            "zh": "DJ 从一首慢歌直接过渡到一首快歌。"
+          },
+          {
+            "en": "After a brief pause, the speaker segued into a discussion of the company's future plans.",
+            "role": "ext",
+            "zh": "短暂停顿后，演讲者自然地转入了对公司未来计划的讨论。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseɡweɪ/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "segued": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（顺畅地）转入，过渡到；（音乐）无缝衔接",
+          "en": "moved smoothly from one topic, activity, or piece of music to another"
+        },
+        "sentences": [
+          {
+            "en": "The speaker segued from the introduction into the main topic.",
+            "role": "basic",
+            "zh": "演讲者从引言顺畅地过渡到了主要话题。"
+          },
+          {
+            "en": "After discussing the budget, she segued into a more sensitive question about staffing.",
+            "role": "ext",
+            "zh": "讨论完预算后，她顺势转入了一个更敏感的人员配置问题。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɪˈɡjuːd/",
+      "us": "/sɪˈɡjud/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "segueing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（话题、音乐等）自然过渡，衔接",
+          "en": "moving smoothly from one topic, piece of music, etc. to another without a break"
+        },
+        "sentences": [
+          {
+            "en": "The speaker is segueing from one topic to the next.",
+            "role": "basic",
+            "zh": "演讲者正从一个话题自然过渡到下一个话题。"
+          },
+          {
+            "en": "By segueing smoothly between interviews and music, the radio host kept listeners engaged throughout the show.",
+            "role": "ext",
+            "zh": "电台主持人通过在访谈和音乐之间流畅衔接，让听众在整个节目中始终保持兴趣。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/səˈɡiːɪŋ/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "segues": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（音乐、谈话等的）平滑过渡；衔接",
+          "en": "a smooth transition from one thing to another, especially in music or speech"
+        },
+        "sentences": [
+          {
+            "en": "The DJ used short segues between the songs.",
+            "role": "basic",
+            "zh": "DJ 在歌曲之间使用了简短的过渡。"
+          },
+          {
+            "en": "Her speech was full of smooth segues from one topic to the next.",
+            "role": "ext",
+            "zh": "她的演讲从一个话题到下一个话题的过渡十分流畅。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "平滑地过渡（到另一话题、音乐等）",
+          "en": "to move smoothly from one thing to another, especially in speech or music"
+        },
+        "sentences": [
+          {
+            "en": "He segues from work to family life in his talk.",
+            "role": "basic",
+            "zh": "他在谈话中从工作平滑过渡到家庭生活。"
+          },
+          {
+            "en": "The presenter segues effortlessly into the next segment after the break.",
+            "role": "ext",
+            "zh": "主持人在广告后毫不费力地过渡到下一个环节。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseɡweɪz/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

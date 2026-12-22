@@ -1,0 +1,94 @@
+{
+  "km": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "千米，公里（kilometre 的缩写）",
+          "en": "kilometre(s); a unit of length equal to 1,000 metres"
+        },
+        "sentences": [
+          {
+            "en": "The next town is 20 km away.",
+            "role": "basic",
+            "zh": "下一个城镇在20公里外。"
+          },
+          {
+            "en": "The car was travelling at 80 km per hour.",
+            "role": "ext",
+            "zh": "这辆车正以每小时80公里的速度行驶。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkɪləmiːtə/",
+      "us": "/kɪˈlɑːmɪtər/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "book:mse-ket"
+  },
+  "km(kilometre)": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "千米；公里",
+          "en": "a unit of length equal to 1,000 metres"
+        },
+        "sentences": [
+          {
+            "en": "The school is two kilometres from my home.",
+            "role": "basic",
+            "zh": "学校离我家两公里。"
+          },
+          {
+            "en": "The sign says the next town is 15 km away, so we should reach it before dark.",
+            "role": "ext",
+            "zh": "路牌显示下一个镇还有15公里，所以我们天黑前应该能到。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌkɪləˈmiːtə/",
+      "us": "/ˈkɪləˌmiːtər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "kms": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "密钥管理系统（Key Management System），用于生成、存储、分发、更新、撤销和销毁密钥的系统",
+          "en": "Key Management System: a system for generating, storing, distributing, updating, revoking, and destroying cryptographic keys"
+        },
+        "sentences": [
+          {
+            "en": "The company uses a KMS to protect its encryption keys.",
+            "role": "basic",
+            "zh": "这家公司使用密钥管理系统来保护其加密密钥。"
+          },
+          {
+            "en": "Before moving sensitive data to the cloud, the team configured the KMS so that only authorized staff could access the keys.",
+            "role": "ext",
+            "zh": "在将敏感数据迁移到云端之前，团队配置了密钥管理系统，以确保只有授权人员才能访问密钥。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/keɪ em es/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

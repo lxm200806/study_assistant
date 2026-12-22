@@ -1,0 +1,1070 @@
+{
+  "sedan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "四门轿车",
+          "en": "a car with four doors and a separate trunk"
+        },
+        "sentences": [
+          {
+            "en": "My father drives a blue sedan to work.",
+            "role": "basic",
+            "zh": "我父亲开一辆蓝色四门轿车去上班。"
+          },
+          {
+            "en": "The company replaced its old vans with more fuel-efficient sedans for sales staff.",
+            "role": "ext",
+            "zh": "公司为销售人员用更省油的四门轿车替换了旧面包车。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sɪˈdæn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sedans": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "轿车（sedan 的复数）",
+          "en": "a car with a closed body and a separate trunk, especially a four-door car"
+        },
+        "sentences": [
+          {
+            "en": "There are three sedans in the parking lot.",
+            "role": "basic",
+            "zh": "停车场里有三辆轿车。"
+          },
+          {
+            "en": "The company plans to replace its old sedans with electric models next year.",
+            "role": "ext",
+            "zh": "这家公司计划明年用电动车型替换旧轿车。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sɪˈdæn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sedate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "镇静的；平静的",
+          "en": "calm, quiet, and not exciting"
+        },
+        "sentences": [
+          {
+            "en": "The sedate town is very quiet.",
+            "role": "basic",
+            "zh": "这个平静的小镇非常安静。"
+          },
+          {
+            "en": "She remained sedate despite the chaos around her.",
+            "role": "ext",
+            "zh": "尽管周围一片混乱，她仍然保持镇静。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sɪˈdeɪt/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "sedated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "处于镇静状态的；被施以镇静剂的",
+          "en": "calm or sleepy because of a drug that reduces anxiety or pain"
+        },
+        "sentences": [
+          {
+            "en": "The patient was sedated before the operation.",
+            "role": "basic",
+            "zh": "病人在手术前被施以镇静剂。"
+          },
+          {
+            "en": "After the accident, he was heavily sedated and could not remember what had happened.",
+            "role": "ext",
+            "zh": "事故发生后，他被大量使用镇静剂，记不起发生了什么。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sɪˈdeɪtɪd/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sedately": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "从容地；安详地；不慌不忙地",
+          "en": "in a calm, unhurried, and dignified way"
+        },
+        "sentences": [
+          {
+            "en": "The old man walked sedately along the river.",
+            "role": "basic",
+            "zh": "那位老人沿着河边从容地走着。"
+          },
+          {
+            "en": "After the ceremony, the guests moved sedately toward the dining hall, chatting in low voices.",
+            "role": "ext",
+            "zh": "仪式结束后，宾客们低声交谈着，不慌不忙地走向宴会厅。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sɪˈdeɪtli/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sedates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使镇静；使平静；缓和",
+          "en": "to make someone calm or sleepy, especially with a drug; to make something less intense"
+        },
+        "sentences": [
+          {
+            "en": "The doctor sedates the patient before the operation.",
+            "role": "basic",
+            "zh": "医生在手术前给病人使用镇静剂。"
+          },
+          {
+            "en": "The medicine sedates him quickly, so he usually falls asleep within minutes.",
+            "role": "ext",
+            "zh": "这种药很快使他镇静下来，所以他通常几分钟内就睡着了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sɪˈdeɪt/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sedating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "镇静的；使人镇静的",
+          "en": "causing a person or animal to become calm or sleepy, especially by using a drug"
+        },
+        "sentences": [
+          {
+            "en": "The doctor gave him a sedating medicine.",
+            "role": "basic",
+            "zh": "医生给了他一种有镇静作用的药。"
+          },
+          {
+            "en": "Because the sedating effect of the drug can last for hours, patients are advised not to drive after taking it.",
+            "role": "ext",
+            "zh": "由于这种药物的镇静作用可能持续数小时，建议患者服药后不要开车。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/səˈdeɪtɪŋ/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sedation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "镇静（状态）；使用镇静剂",
+          "en": "the state of being calm or sleepy, especially after taking a drug"
+        },
+        "sentences": [
+          {
+            "en": "The doctor gave him sedation before the operation.",
+            "role": "basic",
+            "zh": "医生在手术前给他用了镇静剂。"
+          },
+          {
+            "en": "The patient was kept under sedation until the pain eased.",
+            "role": "ext",
+            "zh": "病人一直处于镇静状态，直到疼痛缓解。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɪˈdeɪʃn/",
+      "us": "/sɪˈdeɪʃən/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sedative": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "镇静的；起镇静作用的",
+          "en": "having a calming effect; making someone feel calm or sleepy"
+        },
+        "sentences": [
+          {
+            "en": "The doctor gave him a sedative medicine to help him relax.",
+            "role": "basic",
+            "zh": "医生给他开了一种镇静药，帮助他放松。"
+          },
+          {
+            "en": "The sedative effect of the tea made her feel sleepy after dinner.",
+            "role": "ext",
+            "zh": "这种茶的镇静作用让她晚饭后感到困倦。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "镇静剂",
+          "en": "a drug that makes a person calm or sleepy"
+        },
+        "sentences": [
+          {
+            "en": "The nurse gave the patient a sedative before the operation.",
+            "role": "basic",
+            "zh": "护士在手术前给病人用了镇静剂。"
+          },
+          {
+            "en": "Doctors should be careful when prescribing a sedative to elderly patients.",
+            "role": "ext",
+            "zh": "医生给老年患者开镇静剂时应格外谨慎。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsedətɪv/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sedatives": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "镇静剂（sedative 的复数）",
+          "en": "drugs that make a person calm or sleepy"
+        },
+        "sentences": [
+          {
+            "en": "The doctor gave him sedatives to help him sleep.",
+            "role": "basic",
+            "zh": "医生给他开了镇静剂帮助他入睡。"
+          },
+          {
+            "en": "Because sedatives can cause drowsiness, patients are advised not to drive after taking them.",
+            "role": "ext",
+            "zh": "由于镇静剂可能引起嗜睡，建议患者在服用后不要开车。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsedətɪvz/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sedchair": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "轿子；肩舆",
+          "en": "a covered chair carried on poles by two or more people, used in the past as a means of transport"
+        },
+        "sentences": [
+          {
+            "en": "In the past, rich people traveled in a sedan chair.",
+            "role": "basic",
+            "zh": "过去，富人乘坐轿子出行。"
+          },
+          {
+            "en": "The museum displays an old sedan chair that was once used by a local official.",
+            "role": "ext",
+            "zh": "博物馆展出了一顶旧轿子，它曾由当地官员使用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɪˈdæn tʃeə(r)/",
+      "us": "/sɪˈdæn tʃer/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sedentary": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "需要久坐的；惯于久坐不动的",
+          "en": "involving a lot of sitting and little physical activity; tending to sit a lot"
+        },
+        "sentences": [
+          {
+            "en": "A sedentary job means sitting at a desk for most of the day.",
+            "role": "basic",
+            "zh": "久坐的工作意味着一天中大部分时间都坐在办公桌前。"
+          },
+          {
+            "en": "Doctors warn that a sedentary lifestyle can increase the risk of heart disease.",
+            "role": "ext",
+            "zh": "医生警告说，久坐不动的生活方式会增加患心脏病的风险。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsed(ə)ntri/",
+      "us": "/ˈsed(ə)nteri/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sedge": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "莎草（生长于湿地或沼泽的草本植物）",
+          "en": "a grasslike plant that grows in wet ground or marshes"
+        },
+        "sentences": [
+          {
+            "en": "Sedge grows along the edge of the pond.",
+            "role": "basic",
+            "zh": "莎草生长在池塘边。"
+          },
+          {
+            "en": "The wetland is covered with sedge, which provides shelter for many small birds.",
+            "role": "ext",
+            "zh": "这片湿地长满了莎草，为许多小鸟提供了栖息处。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sedʒ/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sedges": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "莎草（复数）",
+          "en": "grasslike plants that grow in wet places"
+        },
+        "sentences": [
+          {
+            "en": "Sedges grow near the water.",
+            "role": "basic",
+            "zh": "莎草生长在水边。"
+          },
+          {
+            "en": "The wetland is covered with sedges and other marsh plants.",
+            "role": "ext",
+            "zh": "这片湿地长满了莎草和其他沼泽植物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsedʒɪz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sediment": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "沉积物；沉淀物",
+          "en": "matter that settles at the bottom of a liquid or is carried and deposited by water or wind"
+        },
+        "sentences": [
+          {
+            "en": "A thick layer of sediment covered the bottom of the pond.",
+            "role": "basic",
+            "zh": "池塘底部覆盖着一层厚厚的沉积物。"
+          },
+          {
+            "en": "Scientists studied the sediment from the riverbed to learn about the area's history.",
+            "role": "ext",
+            "zh": "科学家研究了河床的沉积物，以了解该地区的历史。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "（液体）沉淀；沉积",
+          "en": "to settle as sediment at the bottom of a liquid"
+        },
+        "sentences": [
+          {
+            "en": "The sand slowly sedimented to the bottom of the glass.",
+            "role": "basic",
+            "zh": "沙子慢慢沉淀到玻璃杯底部。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsedɪmənt/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sedimentary": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "沉积的；由沉积物形成的",
+          "en": "formed from material that has settled at the bottom of water"
+        },
+        "sentences": [
+          {
+            "en": "Sandstone is a sedimentary rock.",
+            "role": "basic",
+            "zh": "砂岩是一种沉积岩。"
+          },
+          {
+            "en": "The cliffs are made of sedimentary layers that formed over millions of years.",
+            "role": "ext",
+            "zh": "这些悬崖由数百万年间形成的沉积层构成。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌsedɪˈmentri/",
+      "us": "/ˌsedəˈmentəri/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sedimentation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "沉积；沉淀",
+          "en": "the process by which solid particles settle to the bottom of a liquid or are deposited as sediment"
+        },
+        "sentences": [
+          {
+            "en": "Sedimentation happens when sand and mud settle at the bottom of the river.",
+            "role": "basic",
+            "zh": "当沙子和泥土沉到河底时，就会发生沉积。"
+          },
+          {
+            "en": "Engineers studied sedimentation in the reservoir to estimate how quickly it would lose capacity.",
+            "role": "ext",
+            "zh": "工程师研究了水库中的沉积情况，以估计其库容会以多快的速度减少。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌsedɪmenˈteɪʃn/",
+      "us": "/ˌsedəmənˈteɪʃən/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sediments": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "沉积物（sediment 的复数）",
+          "en": "solid material that settles at the bottom of a liquid or is carried and deposited by water, wind, or ice"
+        },
+        "sentences": [
+          {
+            "en": "The river carries sediments to the sea.",
+            "role": "basic",
+            "zh": "河流把沉积物带到海里。"
+          },
+          {
+            "en": "Scientists studied the sediments at the bottom of the lake to learn about past climates.",
+            "role": "ext",
+            "zh": "科学家研究了湖底的沉积物，以了解过去的气候。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsedɪmənts/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sedition": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "煽动叛乱；煽动行为",
+          "en": "the act of encouraging people to oppose or rebel against authority"
+        },
+        "sentences": [
+          {
+            "en": "He was arrested for sedition after calling for people to rebel.",
+            "role": "basic",
+            "zh": "他因号召人们反叛而以煽动叛乱罪被捕。"
+          },
+          {
+            "en": "The newspaper was accused of sedition for publishing articles that encouraged resistance to the government.",
+            "role": "ext",
+            "zh": "这家报纸因刊登鼓励反抗政府的文章而被指控煽动叛乱。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɪˈdɪʃən/",
+      "us": "/sɪˈdɪʃn/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "seditious": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "煽动叛乱的；煽动反政府的",
+          "en": "encouraging or causing rebellion against authority or government"
+        },
+        "sentences": [
+          {
+            "en": "The police arrested the man for writing seditious articles.",
+            "role": "basic",
+            "zh": "警方因该男子撰写煽动性文章而逮捕了他。"
+          },
+          {
+            "en": "The government banned the newspaper after it published seditious material calling for the overthrow of the state.",
+            "role": "ext",
+            "zh": "该报纸刊登了呼吁推翻国家的煽动性材料后，政府将其查禁。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sɪˈdɪʃəs/"
+    },
+    "topic": "government",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "seduce": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "引诱；诱惑（尤指使做错事或发生性关系）",
+          "en": "to persuade someone to do something wrong or to have sex, often by charm or attraction"
+        },
+        "sentences": [
+          {
+            "en": "Ads try to seduce young buyers.",
+            "role": "basic",
+            "zh": "广告试图引诱年轻买家。"
+          },
+          {
+            "en": "He was seduced by the promise of easy money.",
+            "role": "ext",
+            "zh": "他被轻松赚钱的承诺所诱惑。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɪˈdjuːs/",
+      "us": "/sɪˈduːs/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "seduced": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "引诱；诱惑；使沉迷",
+          "en": "to persuade someone to do something wrong or unwise, often by attraction or temptation; to make someone strongly attracted to something"
+        },
+        "sentences": [
+          {
+            "en": "The advertisement seduced many young people into buying the expensive phone.",
+            "role": "basic",
+            "zh": "这则广告引诱许多年轻人购买了那部昂贵的手机。"
+          },
+          {
+            "en": "She was seduced by the promise of a high salary and accepted the job without checking the company carefully.",
+            "role": "ext",
+            "zh": "她被高薪的承诺所诱惑，没有仔细调查公司就接受了这份工作。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/səˈdjuːst/",
+      "us": "/səˈduːst/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "seducer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "(通常指男性)诱奸者，勾引者",
+          "en": "a person, usually a man, who persuades someone into a sexual relationship"
+        },
+        "sentences": [
+          {
+            "en": "The novel's main character is a seducer who tricks young women.",
+            "role": "basic",
+            "zh": "这部小说的主人公是一个欺骗年轻女性的勾引者。"
+          },
+          {
+            "en": "She warned her friend that the charming stranger was a seducer and not to be trusted.",
+            "role": "ext",
+            "zh": "她警告朋友说，那个迷人的陌生人是个勾引者，不可信任。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɪˈdjuːsə(r)/",
+      "us": "/sɪˈduːsər/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "seducers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "诱惑者；勾引者",
+          "en": "people who persuade or tempt others, especially into sexual relationships or wrongdoing"
+        },
+        "sentences": [
+          {
+            "en": "The story warns young people to be careful of seducers.",
+            "role": "basic",
+            "zh": "这个故事提醒年轻人要提防诱惑者。"
+          },
+          {
+            "en": "In the novel, several seducers use charm to manipulate vulnerable characters.",
+            "role": "ext",
+            "zh": "在这部小说中，几个诱惑者利用魅力操纵脆弱的人物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/səˈduːsəz/",
+      "us": "/səˈduːsərz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "seduces": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "引诱；诱惑；诱使",
+          "en": "to persuade or attract someone to do something, often something unwise or wrong"
+        },
+        "sentences": [
+          {
+            "en": "The advertisement seduces people into buying things they do not need.",
+            "role": "basic",
+            "zh": "这则广告诱使人们购买他们不需要的东西。"
+          },
+          {
+            "en": "He was seduced by the promise of easy money and ignored the risks.",
+            "role": "ext",
+            "zh": "他被轻松赚钱的承诺所诱惑，忽视了其中的风险。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɪˈdjuːs/",
+      "us": "/sɪˈduːs/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "seducing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "引诱；诱惑（seduce 的现在分词/动名词形式）",
+          "en": "attracting or persuading someone to do something, often by charm or temptation; the present participle of seduce"
+        },
+        "sentences": [
+          {
+            "en": "He is seducing her with sweet words.",
+            "role": "basic",
+            "zh": "他正用甜言蜜语引诱她。"
+          },
+          {
+            "en": "The advertisement is seducing young people into buying products they do not need.",
+            "role": "ext",
+            "zh": "这则广告正在诱惑年轻人购买他们并不需要的产品。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɪˈdjuːsɪŋ/",
+      "us": "/sɪˈduːsɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "seduction": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "诱惑；引诱；吸引力",
+          "en": "the act of persuading someone to do something, especially something they should not do; the quality of being attractive"
+        },
+        "sentences": [
+          {
+            "en": "The advertisement uses the seduction of low prices to attract shoppers.",
+            "role": "basic",
+            "zh": "这则广告利用低价的诱惑来吸引购物者。"
+          },
+          {
+            "en": "He resisted the seduction of a well-paid job that would have required him to move abroad.",
+            "role": "ext",
+            "zh": "他抵制住了一份高薪工作的诱惑，因为那份工作要求他移居国外。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɪˈdʌkʃn/",
+      "us": "/sɪˈdʌkʃən/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "seductions": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "诱惑；引诱（seduction 的复数）",
+          "en": "things that tempt or attract someone, especially into doing something unwise or wrong"
+        },
+        "sentences": [
+          {
+            "en": "The city's seductions include bright lights, music, and late-night shopping.",
+            "role": "basic",
+            "zh": "这座城市的诱惑包括明亮的灯光、音乐和深夜购物。"
+          },
+          {
+            "en": "He resisted the seductions of easy money and chose to work honestly.",
+            "role": "ext",
+            "zh": "他抵制了轻松赚钱的诱惑，选择诚实工作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sɪˈdʌkʃənz/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "seductive": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "诱人的；有魅力的；有诱惑力的",
+          "en": "attractive or appealing in a way that makes people want to have or do something"
+        },
+        "sentences": [
+          {
+            "en": "The shop window looked very seductive.",
+            "role": "basic",
+            "zh": "商店橱窗看起来非常诱人。"
+          },
+          {
+            "en": "The advertisement uses seductive images to make the product seem more attractive.",
+            "role": "ext",
+            "zh": "这则广告用诱人的图片让产品显得更有吸引力。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sɪˈdʌktɪv/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "seductively": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "诱人地；媚惑地",
+          "en": "in a way that is attractive or tempting, often in a sexual or persuasive manner"
+        },
+        "sentences": [
+          {
+            "en": "She smiled seductively at him.",
+            "role": "basic",
+            "zh": "她妩媚地朝他笑了笑。"
+          },
+          {
+            "en": "The advertisement presents the perfume seductively, suggesting luxury and desire.",
+            "role": "ext",
+            "zh": "这则广告以诱人的方式展示这款香水，暗示奢华与欲望。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sɪˈdʌktɪvli/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "seductress": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "诱惑男人的女人；女诱惑者",
+          "en": "a woman who seduces or tempts men"
+        },
+        "sentences": [
+          {
+            "en": "The novel describes her as a seductress who uses charm to control men.",
+            "role": "basic",
+            "zh": "这部小说把她描写成一个用魅力控制男人的女诱惑者。"
+          },
+          {
+            "en": "In the film, the seductress is not simply evil; her motives are gradually revealed through a series of tense conversations.",
+            "role": "ext",
+            "zh": "在这部电影中，这个女诱惑者并非单纯的恶人；她的一系列紧张对话逐渐揭示出她的动机。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sɪˈdʌktrəs/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "seductresses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "女诱惑者；妖妇（seductress 的复数）",
+          "en": "women who seduce or entice others, especially in a sexual or manipulative way"
+        },
+        "sentences": [
+          {
+            "en": "The story is about two seductresses who trick a rich man.",
+            "role": "basic",
+            "zh": "这个故事讲的是两个女诱惑者欺骗一个富人的事。"
+          },
+          {
+            "en": "In the novel, the seductresses use charm and lies to gain power over the men around them.",
+            "role": "ext",
+            "zh": "在这部小说中，那些女诱惑者利用魅力和谎言来操控身边的男人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sɪˈdʌktrɪsɪz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sedulous": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "勤勉的；一丝不苟的",
+          "en": "showing great care, effort, and persistence in work or study"
+        },
+        "sentences": [
+          {
+            "en": "She is a sedulous student who checks every answer carefully.",
+            "role": "basic",
+            "zh": "她是个勤勉的学生，会仔细检查每一个答案。"
+          },
+          {
+            "en": "His sedulous attention to detail helped the team avoid several costly mistakes.",
+            "role": "ext",
+            "zh": "他对细节一丝不苟的关注帮助团队避免了几处代价高昂的错误。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsedʒələs/"
+    },
+    "topic": "work",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sedulously": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "孜孜不倦地；勤勉地",
+          "en": "in a careful and persistent way; diligently"
+        },
+        "sentences": [
+          {
+            "en": "She sedulously checked every answer before handing in the paper.",
+            "role": "basic",
+            "zh": "她在交卷前孜孜不倦地检查了每一个答案。"
+          },
+          {
+            "en": "The researchers sedulously recorded the data for months, knowing that even a small error could affect the final conclusion.",
+            "role": "ext",
+            "zh": "研究人员连续数月勤勉地记录数据，因为他们知道哪怕一个小错误也可能影响最终结论。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsedʒələsli/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

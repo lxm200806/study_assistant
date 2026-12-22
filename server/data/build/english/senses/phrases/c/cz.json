@@ -1,0 +1,32 @@
+{
+  "czech republic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "捷克共和国（中欧国家）",
+          "en": "a country in central Europe"
+        },
+        "sentences": [
+          {
+            "en": "Prague is the capital of the Czech Republic.",
+            "role": "basic",
+            "zh": "布拉格是捷克共和国的首都。"
+          },
+          {
+            "en": "The Czech Republic has been a member of the European Union since 2004.",
+            "role": "ext",
+            "zh": "捷克共和国自2004年起成为欧盟成员国。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌtʃek rɪˈpʌblɪk/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

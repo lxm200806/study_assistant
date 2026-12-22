@@ -1,0 +1,92 @@
+{
+  "mv": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "音乐视频（music video 的缩写）",
+          "en": "abbreviation for music video"
+        },
+        "sentences": [
+          {
+            "en": "I watched a new MV on my phone.",
+            "role": "basic",
+            "zh": "我在手机上看了一个新的音乐视频。"
+          },
+          {
+            "en": "The singer's latest MV was filmed in a small coastal town.",
+            "role": "ext",
+            "zh": "这位歌手最新的音乐视频是在一个小海滨城镇拍摄的。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌem ˈviː/"
+    },
+    "topic": "media",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mvp": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最有价值球员（Most Valuable Player）",
+          "en": "the player judged most valuable in a game, tournament, or season"
+        },
+        "sentences": [
+          {
+            "en": "He was named MVP after the final game.",
+            "role": "basic",
+            "zh": "决赛后他被评为最有价值球员。"
+          },
+          {
+            "en": "Although she missed part of the season, her consistent scoring and leadership earned her the MVP award.",
+            "role": "ext",
+            "zh": "尽管她缺席了部分赛季，但稳定的得分和领导力使她赢得了最有价值球员奖。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌem viː ˈpiː/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mvps": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最有价值球员（MVP 的复数形式，常指体育比赛中表现最突出的球员或运动员）",
+          "en": "plural of MVP; most valuable players, especially players or athletes judged the most outstanding in a game, season, or league"
+        },
+        "sentences": [
+          {
+            "en": "The two MVPs stood together for a photo after the game.",
+            "role": "basic",
+            "zh": "比赛结束后，两位最有价值球员站在一起合影。"
+          },
+          {
+            "en": "Fans voted online to choose the MVPs of the season, and the results were announced at the awards ceremony.",
+            "role": "ext",
+            "zh": "球迷们在线投票选出本赛季的最有价值球员，结果在颁奖典礼上公布。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌem viː ˈpiːz/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

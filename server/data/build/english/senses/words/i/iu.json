@@ -1,0 +1,62 @@
+{
+  "iud": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "宫内节育器",
+          "en": "a small device placed inside the uterus to prevent pregnancy"
+        },
+        "sentences": [
+          {
+            "en": "An IUD is a form of birth control.",
+            "role": "basic",
+            "zh": "宫内节育器是一种避孕方式。"
+          },
+          {
+            "en": "After discussing the options with her doctor, she decided that an IUD was the most convenient method for her.",
+            "role": "ext",
+            "zh": "和医生讨论各种选择后，她认为宫内节育器对她来说是最方便的方法。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌaɪ juː ˈdiː/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "iuds": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "宫内节育器（IUD 的复数形式）",
+          "en": "intrauterine devices; small devices placed in the uterus to prevent pregnancy"
+        },
+        "sentences": [
+          {
+            "en": "IUDs are a common form of birth control.",
+            "role": "basic",
+            "zh": "宫内节育器是一种常见的避孕方式。"
+          },
+          {
+            "en": "Before choosing between IUDs, patients should discuss the benefits and possible side effects with a doctor.",
+            "role": "ext",
+            "zh": "在选择不同类型的宫内节育器之前，患者应与医生讨论其益处和可能的副作用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌaɪ juː ˈdiːz/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

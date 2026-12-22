@@ -1,0 +1,646 @@
+{
+  "in half": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "分成两半；一半",
+          "en": "into two equal parts; by half"
+        },
+        "sentences": [
+          {
+            "en": "Please cut the apple in half.",
+            "role": "basic",
+            "zh": "请把苹果切成两半。"
+          },
+          {
+            "en": "The price of the tickets was reduced in half after the festival ended.",
+            "role": "ext",
+            "zh": "节日结束后，票价降了一半。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪn hɑːf/",
+      "us": "/ɪn hæf/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in half an hour": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "半小时后；三十分钟后",
+          "en": "after thirty minutes; in thirty minutes' time"
+        },
+        "sentences": [
+          {
+            "en": "The bus will arrive in half an hour.",
+            "role": "basic",
+            "zh": "公交车半小时后到。"
+          },
+          {
+            "en": "Please wait here; the doctor will see you in half an hour.",
+            "role": "ext",
+            "zh": "请在这里等候，医生半小时后给您看诊。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪn hɑːf ən ˈaʊə/",
+      "us": "/ɪn hæf ən ˈaʊr/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in hand": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在手中；在手头；在进行中",
+          "en": "in one's possession or control; being dealt with or in progress"
+        },
+        "sentences": [
+          {
+            "en": "I have the key in hand.",
+            "role": "basic",
+            "zh": "钥匙在我手里。"
+          },
+          {
+            "en": "With the report in hand, she was ready to answer the manager's questions.",
+            "role": "ext",
+            "zh": "报告在手，她准备好回答经理的问题了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn hænd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in hard times": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在艰难时期；在困难时期",
+          "en": "during a period of difficulty or hardship"
+        },
+        "sentences": [
+          {
+            "en": "In hard times, we should help each other.",
+            "role": "basic",
+            "zh": "在艰难时期，我们应该互相帮助。"
+          },
+          {
+            "en": "In hard times, small acts of kindness can make a big difference to people who are struggling.",
+            "role": "ext",
+            "zh": "在艰难时期，小小的善举也能给正在苦苦挣扎的人带来很大不同。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪn hɑːd taɪmz/",
+      "us": "/ɪn hɑrd taɪmz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in harmony": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "和睦；协调；和谐地",
+          "en": "in a peaceful and agreeing way; in a way that fits well together"
+        },
+        "sentences": [
+          {
+            "en": "The two families live in harmony.",
+            "role": "basic",
+            "zh": "这两家人和睦相处。"
+          },
+          {
+            "en": "The new building is in harmony with the old town around it.",
+            "role": "ext",
+            "zh": "这座新建筑与周围的老城区十分协调。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪn ˈhɑːməni/",
+      "us": "/ɪn ˈhɑːrməni/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in harmony with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "与……协调一致；与……和谐相处",
+          "en": "in agreement or peaceful balance with something or someone"
+        },
+        "sentences": [
+          {
+            "en": "The new building is in harmony with the old houses around it.",
+            "role": "basic",
+            "zh": "这座新建筑与周围的旧房子很协调。"
+          },
+          {
+            "en": "The company tries to work in harmony with local communities rather than against them.",
+            "role": "ext",
+            "zh": "这家公司努力与当地社区和谐合作，而不是与之对立。"
+          }
+        ],
+        "pos": "prep."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪn ˈhɑːməni wɪð/",
+      "us": "/ɪn ˈhɑːrməni wɪð/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in heaven": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在天堂；非常开心，像在天堂一样",
+          "en": "in heaven; extremely happy, as if in paradise"
+        },
+        "sentences": [
+          {
+            "en": "Grandma is in heaven now.",
+            "role": "basic",
+            "zh": "奶奶现在在天堂。"
+          },
+          {
+            "en": "After passing the exam, he felt like he was in heaven.",
+            "role": "ext",
+            "zh": "考试通过后，他觉得自己像在天堂一样开心。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn ˈhev(ə)n/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in her class": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在她的班里；在她的班级中",
+          "en": "in the class that she belongs to or teaches"
+        },
+        "sentences": [
+          {
+            "en": "Lily is in her class.",
+            "role": "basic",
+            "zh": "莉莉在她的班里。"
+          },
+          {
+            "en": "There are thirty students in her class, and she knows all of them.",
+            "role": "ext",
+            "zh": "她的班里有三十名学生，她认识他们所有人。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪn hɜː ˈklɑːs/",
+      "us": "/ɪn hɜːr ˈklæs/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in high spirits": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "兴高采烈；情绪高涨",
+          "en": "happy and cheerful; in a good mood"
+        },
+        "sentences": [
+          {
+            "en": "The children were in high spirits after the game.",
+            "role": "basic",
+            "zh": "比赛结束后，孩子们兴高采烈。"
+          },
+          {
+            "en": "Despite the long journey, everyone remained in high spirits when we finally arrived.",
+            "role": "ext",
+            "zh": "尽管旅途漫长，我们最终到达时大家仍然情绪高涨。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn haɪ ˈspɪrɪts/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in his early thirties": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "三十出头（指男性年龄在30至33岁左右）",
+          "en": "aged between about 30 and 33 (used of a man)"
+        },
+        "sentences": [
+          {
+            "en": "My uncle is in his early thirties.",
+            "role": "basic",
+            "zh": "我叔叔三十出头。"
+          },
+          {
+            "en": "When he was in his early thirties, he moved to a new city to start a business.",
+            "role": "ext",
+            "zh": "他三十出头时搬到一座新城市创业。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪn hɪz ˈɜːli ˈθɜːtiːz/",
+      "us": "/ɪn hɪz ˈɜːrli ˈθɜːrtiːz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in his twenties": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在他二十多岁时",
+          "en": "when he was between 20 and 29 years old"
+        },
+        "sentences": [
+          {
+            "en": "He learned to drive in his twenties.",
+            "role": "basic",
+            "zh": "他在二十多岁时学会了开车。"
+          },
+          {
+            "en": "In his twenties, he worked in several cities before settling down.",
+            "role": "ext",
+            "zh": "他在二十多岁时曾在几个城市工作，后来才安定下来。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn hɪz ˈtwentiz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in history": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在历史上；有史以来",
+          "en": "at any time in the past; in the course of history"
+        },
+        "sentences": [
+          {
+            "en": "This is the coldest winter in history.",
+            "role": "basic",
+            "zh": "这是有史以来最冷的冬天。"
+          },
+          {
+            "en": "The invention of the printing press was one of the most important developments in history.",
+            "role": "ext",
+            "zh": "印刷机的发明是历史上最重要的发展之一。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn ˈhɪstri/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in honor of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "向……表示敬意；为祝贺……",
+          "en": "to show respect or admiration for someone or something, or to celebrate an occasion"
+        },
+        "sentences": [
+          {
+            "en": "The school held a party in honor of the retiring teacher.",
+            "role": "basic",
+            "zh": "学校为这位即将退休的老师举办了一场聚会，以表示敬意。"
+          },
+          {
+            "en": "A statue was built in honor of the doctor who had saved so many lives during the epidemic.",
+            "role": "ext",
+            "zh": "人们为那位在疫情期间挽救了许多生命的医生立了一座雕像，以表示敬意。"
+          }
+        ],
+        "pos": "prep."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪn ˈɒnə əv/",
+      "us": "/ɪn ˈɑːnər əv/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in honour of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "为纪念；为庆祝；向……表示敬意",
+          "en": "in order to show respect for or celebrate someone or something"
+        },
+        "sentences": [
+          {
+            "en": "The school held a party in honour of the new teachers.",
+            "role": "basic",
+            "zh": "学校为新老师们举办了一场聚会。"
+          },
+          {
+            "en": "A statue was built in honour of the doctor who had helped the village for many years.",
+            "role": "ext",
+            "zh": "人们为纪念那位多年来帮助村庄的医生而建了一座雕像。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪn ˈɒnə əv/",
+      "us": "/ɪn ˈɑːnər əv/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in hopes of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "希望；怀着……的希望",
+          "en": "hoping that something will happen or be possible"
+        },
+        "sentences": [
+          {
+            "en": "She went to the library in hopes of finding a quiet place to study.",
+            "role": "basic",
+            "zh": "她去图书馆，希望找到一个安静的学习地方。"
+          },
+          {
+            "en": "The company changed its marketing strategy in hopes of attracting younger customers.",
+            "role": "ext",
+            "zh": "公司改变了营销策略，希望吸引更年轻的顾客。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪn həʊps əv/",
+      "us": "/ɪn hoʊps əv/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in hospital": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "住院；在医院接受治疗",
+          "en": "receiving medical treatment in a hospital as a patient"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather is in hospital.",
+            "role": "basic",
+            "zh": "我爷爷住院了。"
+          },
+          {
+            "en": "She has been in hospital for a week since her operation.",
+            "role": "ext",
+            "zh": "她手术后已经住院一周了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪn ˈhɒspɪt(ə)l/",
+      "us": "/ɪn ˈhɑːspɪt(ə)l/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in hot water": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有麻烦；陷于困境",
+          "en": "in trouble or in a difficult situation"
+        },
+        "sentences": [
+          {
+            "en": "Tom is in hot water because he broke the window.",
+            "role": "basic",
+            "zh": "汤姆因为打破了窗户而惹上了麻烦。"
+          },
+          {
+            "en": "The company found itself in hot water after the manager's careless remarks were made public.",
+            "role": "ext",
+            "zh": "经理的轻率言论被公开后，公司陷入了麻烦。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪn hɒt ˈwɔːtə(r)/",
+      "us": "/ɪn hɑːt ˈwɔːtər/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in huge quantities": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大量地；以巨大数量",
+          "en": "in very large amounts or numbers"
+        },
+        "sentences": [
+          {
+            "en": "The factory produces shoes in huge quantities.",
+            "role": "basic",
+            "zh": "这家工厂大量生产鞋子。"
+          },
+          {
+            "en": "During the holiday season, online stores sell gifts in huge quantities, which puts great pressure on delivery services.",
+            "role": "ext",
+            "zh": "节假日期间，网店大量售出礼物，这给配送服务带来了很大压力。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪn hjuːdʒ ˈkwɒntətiz/",
+      "us": "/ɪn hjuːdʒ ˈkwɑːntətiz/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in hunger": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "处于饥饿中；挨饿",
+          "en": "in a state of hunger; suffering from hunger"
+        },
+        "sentences": [
+          {
+            "en": "Many children in the village live in hunger.",
+            "role": "basic",
+            "zh": "这个村子里的许多孩子生活在饥饿中。"
+          },
+          {
+            "en": "The charity works to help families in hunger during the winter.",
+            "role": "ext",
+            "zh": "这家慈善机构致力于在冬季帮助挨饿的家庭。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪn ˈhʌŋɡə(r)/",
+      "us": "/ɪn ˈhʌŋɡər/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inheritance tax": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "遗产税；继承税",
+          "en": "a tax paid on money or property received from someone who has died"
+        },
+        "sentences": [
+          {
+            "en": "The family had to pay inheritance tax after the grandfather died.",
+            "role": "basic",
+            "zh": "祖父去世后，这家人不得不缴纳遗产税。"
+          },
+          {
+            "en": "Because the house was worth a lot, the heirs needed advice on how to reduce their inheritance tax bill.",
+            "role": "ext",
+            "zh": "由于这栋房子价值很高，继承人需要咨询如何减少遗产税账单。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈherɪtəns tæks/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inheritance taxes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "遗产税（对继承的遗产征收的税）",
+          "en": "taxes paid on money or property received from someone who has died"
+        },
+        "sentences": [
+          {
+            "en": "Inheritance taxes are paid when someone receives money or property from a dead relative.",
+            "role": "basic",
+            "zh": "当某人从去世的亲属那里继承钱财或财产时，需要缴纳遗产税。"
+          },
+          {
+            "en": "The government plans to raise inheritance taxes on very large estates while keeping the rate low for ordinary families.",
+            "role": "ext",
+            "zh": "政府计划提高对巨额遗产征收的遗产税，同时为普通家庭保持较低的税率。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈherɪtəns ˈtæksɪz/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

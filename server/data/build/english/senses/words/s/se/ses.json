@@ -1,0 +1,93 @@
+{
+  "sesame": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "芝麻；芝麻籽",
+          "en": "small flat seeds used as food, often on bread or in cooking"
+        },
+        "sentences": [
+          {
+            "en": "She put some sesame on the bread.",
+            "role": "basic",
+            "zh": "她在面包上撒了一些芝麻。"
+          },
+          {
+            "en": "Sesame seeds are often used in Asian cooking and baking.",
+            "role": "ext",
+            "zh": "芝麻籽常用于亚洲烹饪和烘焙。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsesəmi/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "session": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一段时间（用于特定活动）；会议；课程",
+          "en": "a period of time used for a particular activity, such as a class or meeting"
+        },
+        "sentences": [
+          {
+            "en": "The class session lasts one hour.",
+            "role": "basic",
+            "zh": "这节课持续一个小时。"
+          },
+          {
+            "en": "Regular revision sessions help students retain information more effectively than studying intensively just before examinations.",
+            "role": "ext",
+            "zh": "定期复习比临考前突击学习更能帮助学生有效记住知识。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseʃn/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "sessions": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "会议；课程；会话；一段时间（session 的复数）",
+          "en": "plural of session: meetings, classes, or periods of activity"
+        },
+        "sentences": [
+          {
+            "en": "The school offers two English sessions every week.",
+            "role": "basic",
+            "zh": "学校每周提供两次英语课程。"
+          },
+          {
+            "en": "After several training sessions, the new staff felt more confident in their roles.",
+            "role": "ext",
+            "zh": "经过几次培训课程后，新员工对自己的工作更有信心了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseʃənz/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

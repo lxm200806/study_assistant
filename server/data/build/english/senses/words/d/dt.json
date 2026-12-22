@@ -1,0 +1,92 @@
+{
+  "dtp": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "桌面出版（Desktop Publishing）",
+          "en": "the use of computers to design and produce printed documents"
+        },
+        "sentences": [
+          {
+            "en": "She learned DTP to make posters for her school club.",
+            "role": "basic",
+            "zh": "她学习桌面出版，为学校社团制作海报。"
+          },
+          {
+            "en": "The small company uses DTP software to produce its monthly newsletter.",
+            "role": "ext",
+            "zh": "这家小公司使用桌面出版软件制作每月简报。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdiː tiː ˈpiː/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "震颤性谵妄（delirium tremens 的缩写，常因严重酒精戒断引起）",
+          "en": "abbreviation for delirium tremens, a severe condition caused by alcohol withdrawal"
+        },
+        "sentences": [
+          {
+            "en": "The doctor said the patient had DTs.",
+            "role": "basic",
+            "zh": "医生说这位病人出现了震颤性谵妄。"
+          },
+          {
+            "en": "After years of heavy drinking, he was hospitalized with DTs and needed urgent medical care.",
+            "role": "ext",
+            "zh": "多年大量饮酒后，他因震颤性谵妄住院，需要紧急医疗护理。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdiː ˈtiːz/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dt’s": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "震颤性谵妄（delirium tremens 的缩写，常作 the DTs 或 DT’s）",
+          "en": "delirium tremens, a severe condition caused by alcohol withdrawal, often written as the DTs or DT’s"
+        },
+        "sentences": [
+          {
+            "en": "He was taken to hospital with the DTs after he stopped drinking suddenly.",
+            "role": "basic",
+            "zh": "他突然戒酒后出现震颤性谵妄，被送进了医院。"
+          },
+          {
+            "en": "The doctor warned that untreated alcohol withdrawal could lead to DT’s, which requires urgent medical care.",
+            "role": "ext",
+            "zh": "医生警告说，未经治疗的酒精戒断可能导致震颤性谵妄，需要紧急医疗护理。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdiː ˈtiːz/"
+    },
+    "topic": "health",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

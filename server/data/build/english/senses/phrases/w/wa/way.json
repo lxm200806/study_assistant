@@ -1,0 +1,419 @@
+{
+  "way in": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "入口；进入的方法或途径",
+          "en": "an entrance, or a way of getting into a place or situation"
+        },
+        "sentences": [
+          {
+            "en": "The way in is at the back of the building.",
+            "role": "basic",
+            "zh": "入口在大楼的后面。"
+          },
+          {
+            "en": "For many young people, part-time work is a way in to the industry.",
+            "role": "ext",
+            "zh": "对许多年轻人来说，兼职工作是进入这个行业的一条途径。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/weɪ ɪn/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "way of doing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "做某事的方式",
+          "en": "a method or manner of doing something"
+        },
+        "sentences": [
+          {
+            "en": "This is a good way of doing the job.",
+            "role": "basic",
+            "zh": "这是做这项工作的好方法。"
+          },
+          {
+            "en": "There is more than one way of doing this, so we should compare the options before deciding.",
+            "role": "ext",
+            "zh": "做这件事不止一种方式，所以我们应该在决定前比较各种选择。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/weɪ əv ˈduːɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "way of learning": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "学习的方式",
+          "en": "a particular method or manner of learning"
+        },
+        "sentences": [
+          {
+            "en": "Group work is a good way of learning for many students.",
+            "role": "basic",
+            "zh": "小组合作对许多学生来说是一种很好的学习方式。"
+          },
+          {
+            "en": "Online courses offer a flexible way of learning that fits around a busy schedule.",
+            "role": "ext",
+            "zh": "在线课程提供了一种灵活的学习方式，可以适应繁忙的日程安排。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/weɪ əv ˈlɜːnɪŋ/",
+      "us": "/weɪ əv ˈlɜːrnɪŋ/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "way of life": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "生活方式",
+          "en": "the way a person or group usually lives and behaves"
+        },
+        "sentences": [
+          {
+            "en": "Their way of life is simple and quiet.",
+            "role": "basic",
+            "zh": "他们的生活方式简单而安静。"
+          },
+          {
+            "en": "Moving to the countryside changed her way of life completely.",
+            "role": "ext",
+            "zh": "搬到乡下彻底改变了她的生活方式。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌweɪ əv ˈlaɪf/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "way of payment": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "付款方式",
+          "en": "a method or manner of paying for something"
+        },
+        "sentences": [
+          {
+            "en": "Cash is a simple way of payment.",
+            "role": "basic",
+            "zh": "现金是一种简单的付款方式。"
+          },
+          {
+            "en": "Online shopping offers customers several ways of payment, including credit cards and mobile wallets.",
+            "role": "ext",
+            "zh": "网上购物为顾客提供多种付款方式，包括信用卡和移动钱包。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/weɪ əv ˈpeɪmənt/"
+    },
+    "topic": "economy",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "way of thinking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "思考方式；思维方式",
+          "en": "a particular way of thinking about or understanding something"
+        },
+        "sentences": [
+          {
+            "en": "Her way of thinking is different from mine.",
+            "role": "basic",
+            "zh": "她的思考方式和我不同。"
+          },
+          {
+            "en": "Working abroad gave him a new way of thinking about teamwork.",
+            "role": "ext",
+            "zh": "在国外工作让他对团队合作有了新的思考方式。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/weɪ əv ˈθɪŋkɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "way of traveling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "旅行的方式",
+          "en": "a method or manner of traveling"
+        },
+        "sentences": [
+          {
+            "en": "Taking the train is a cheap way of traveling.",
+            "role": "basic",
+            "zh": "坐火车是一种便宜的旅行方式。"
+          },
+          {
+            "en": "For many young people, backpacking is a popular way of traveling because it is flexible and inexpensive.",
+            "role": "ext",
+            "zh": "对许多年轻人来说，背包旅行是一种受欢迎的旅行方式，因为它灵活又便宜。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/weɪ əv ˈtrævəlɪŋ/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "way out": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "出口；摆脱困境的办法",
+          "en": "an exit, or a way to escape from a difficult situation"
+        },
+        "sentences": [
+          {
+            "en": "The sign shows the way out of the building.",
+            "role": "basic",
+            "zh": "这个标志指明了离开大楼的出口。"
+          },
+          {
+            "en": "After months of debt, the family finally found a way out of their financial trouble.",
+            "role": "ext",
+            "zh": "在负债数月之后，这家人终于找到了摆脱财务困境的办法。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌweɪ ˈaʊt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "way round": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "绕行路线；绕过去的方式",
+          "en": "a route or way of going around something"
+        },
+        "sentences": [
+          {
+            "en": "There is a way round the lake.",
+            "role": "basic",
+            "zh": "有一条绕过湖的路。"
+          },
+          {
+            "en": "Because the main road was closed, we had to find a way round the accident.",
+            "role": "ext",
+            "zh": "因为主路封闭了，我们不得不找一条绕过事故现场的路。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/weɪ raʊnd/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "way station": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（长途旅程中供中途停留休息的）小站；（铁路上的）中途站",
+          "en": "a small station where travelers can stop and rest during a long journey; a minor railway station between larger ones"
+        },
+        "sentences": [
+          {
+            "en": "The bus stopped at a small way station for a short rest.",
+            "role": "basic",
+            "zh": "公交车在一个小站停下，让大家短暂休息。"
+          },
+          {
+            "en": "The old way station by the railway has been turned into a café for travelers.",
+            "role": "ext",
+            "zh": "铁路旁的那座旧中途站已被改造成供旅客休息的咖啡馆。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈweɪ ˌsteɪʃn/",
+      "us": "/ˈweɪ ˌsteɪʃən/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "way stations": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "中途站；驿站",
+          "en": "places where travelers or vehicles stop during a journey"
+        },
+        "sentences": [
+          {
+            "en": "The old road had several way stations for tired travelers.",
+            "role": "basic",
+            "zh": "这条老路上有几处供疲惫旅人歇脚的中途站。"
+          },
+          {
+            "en": "In the past, way stations along the trade route provided food, shelter, and fresh horses for merchants.",
+            "role": "ext",
+            "zh": "过去，贸易路线上的驿站为商人提供食物、住宿和换乘的马匹。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈweɪ ˌsteɪʃənz/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "way too": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "太过；非常（用于强调程度过高）",
+          "en": "much too; far too (used to emphasize an excessive degree)"
+        },
+        "sentences": [
+          {
+            "en": "This soup is way too hot.",
+            "role": "basic",
+            "zh": "这汤太烫了。"
+          },
+          {
+            "en": "The meeting ran way too long, so we missed the last bus home.",
+            "role": "ext",
+            "zh": "会议开得太久了，所以我们错过了回家的末班车。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/weɪ tuː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "wayne gretzky": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "韦恩·格雷茨基（加拿大著名冰球运动员）",
+          "en": "Wayne Gretzky, a famous Canadian ice hockey player"
+        },
+        "sentences": [
+          {
+            "en": "Wayne Gretzky is a famous Canadian ice hockey player.",
+            "role": "basic",
+            "zh": "韦恩·格雷茨基是一位著名的加拿大冰球运动员。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/weɪn ˈɡretski/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ways of life": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "生活方式（复数，指不同群体或社会的习惯、传统与生活模式）",
+          "en": "the different habits, customs, and ways of living of people or groups"
+        },
+        "sentences": [
+          {
+            "en": "People in different countries have different ways of life.",
+            "role": "basic",
+            "zh": "不同国家的人有不同的生活方式。"
+          },
+          {
+            "en": "Urban development can change traditional ways of life in rural communities.",
+            "role": "ext",
+            "zh": "城市发展可能会改变农村社区的传统生活方式。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌweɪz əv ˈlaɪf/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

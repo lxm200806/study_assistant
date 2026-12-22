@@ -1,0 +1,640 @@
+{
+  "inimical": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "敌意的；有害的",
+          "en": "unfriendly or harmful to someone or something"
+        },
+        "sentences": [
+          {
+            "en": "The new rule is inimical to small businesses.",
+            "role": "basic",
+            "zh": "这项新规定对小企业有害。"
+          },
+          {
+            "en": "His hostile attitude was inimical to cooperation, so the talks soon broke down.",
+            "role": "ext",
+            "zh": "他的敌对态度不利于合作，因此谈判很快破裂了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪˈnɪmɪk(ə)l/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inimitable": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不能模仿的；无与伦比的",
+          "en": "so good or unusual that it cannot be copied or imitated"
+        },
+        "sentences": [
+          {
+            "en": "Her singing style is inimitable.",
+            "role": "basic",
+            "zh": "她的演唱风格是独一无二的。"
+          },
+          {
+            "en": "The chef's inimitable way of combining spices makes every dish memorable.",
+            "role": "ext",
+            "zh": "这位厨师独特的香料搭配方式让每道菜都令人难忘。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪˈnɪmɪtəbl/",
+      "us": "/ɪˈnɪmɪtəbəl/"
+    },
+    "topic": "arts",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "iniquities": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不公正的行为；邪恶之事（iniquity 的复数）",
+          "en": "acts of great injustice or wickedness; plural of iniquity"
+        },
+        "sentences": [
+          {
+            "en": "The old story describes the iniquities of a cruel king.",
+            "role": "basic",
+            "zh": "这个古老的故事描述了一位残忍国王的种种恶行。"
+          },
+          {
+            "en": "The report exposed the iniquities of a system that punished the poor while protecting the rich.",
+            "role": "ext",
+            "zh": "这份报告揭露了一个惩罚穷人却保护富人的制度中的种种不公。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪˈnɪkwɪtiz/",
+      "us": "/ɪˈnɪkwətiz/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "iniquitous": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "极不公正的；邪恶的",
+          "en": "extremely unfair or morally wrong"
+        },
+        "sentences": [
+          {
+            "en": "The judge called the old law iniquitous.",
+            "role": "basic",
+            "zh": "法官称这项旧法律极不公正。"
+          },
+          {
+            "en": "Many workers protested against the iniquitous practice of paying women less for the same job.",
+            "role": "ext",
+            "zh": "许多工人抗议这种同工不同酬的不公正做法。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪˈnɪkwɪtəs/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "iniquity": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不公正；邪恶；罪恶",
+          "en": "great injustice or wickedness; an immoral act"
+        },
+        "sentences": [
+          {
+            "en": "The old law was full of iniquity and treated poor people unfairly.",
+            "role": "basic",
+            "zh": "那条旧法律充满不公，对穷人很不公平。"
+          },
+          {
+            "en": "The novel exposes the iniquity of a system that protects the rich while punishing the weak.",
+            "role": "ext",
+            "zh": "这部小说揭露了一个保护富人、惩罚弱者的制度中的不公。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪˈnɪkwəti/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "initial": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "开始的，最初的",
+          "en": "Happening or existing at the beginning"
+        },
+        "sentences": [
+          {
+            "en": "My initial excitement faded after I saw the price.",
+            "role": "basic",
+            "zh": "看到价格后，我最初的兴奋消退了。"
+          },
+          {
+            "en": "Although the initial cost of solar panels is high, households may save money over the longer term.",
+            "role": "ext",
+            "zh": "虽然太阳能电池板的初期费用较高，但从长远看，家庭可能节省开支。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪˈnɪʃəl/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "initialise": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "初始化（计算机程序、设备或系统）",
+          "en": "to set a computer program, device, or system to its starting state"
+        },
+        "sentences": [
+          {
+            "en": "Please initialise the new printer before you use it.",
+            "role": "basic",
+            "zh": "使用新打印机前，请先将其初始化。"
+          },
+          {
+            "en": "The software automatically initialises the database when it starts for the first time.",
+            "role": "ext",
+            "zh": "该软件首次启动时会自动初始化数据库。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪˈnɪʃəlaɪz/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "initialled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "已用姓名首字母签名的",
+          "en": "signed with one's initials"
+        },
+        "sentences": [
+          {
+            "en": "The initialled page is at the front of the file.",
+            "role": "basic",
+            "zh": "已用姓名首字母签名的那一页在文件的最前面。"
+          },
+          {
+            "en": "Please return the initialled contract to the office by Friday.",
+            "role": "ext",
+            "zh": "请在周五前把已用姓名首字母签名的合同送回办公室。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪˈnɪʃəld/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "initialling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在文件上签姓名首字母（以示确认或批准）",
+          "en": "the act of writing your initials on a document to show approval or agreement"
+        },
+        "sentences": [
+          {
+            "en": "Initialling each page helps prevent later changes to the contract.",
+            "role": "basic",
+            "zh": "在每一页上签姓名首字母有助于防止合同日后被改动。"
+          },
+          {
+            "en": "After initialling the amendment, both parties returned the document to their lawyers for final review.",
+            "role": "ext",
+            "zh": "在修正案上签姓名首字母后，双方将文件交回各自的律师进行最终审阅。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪˈnɪʃəlɪŋ/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "initially": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最初；起初",
+          "en": "at the beginning; at first"
+        },
+        "sentences": [
+          {
+            "en": "Initially, the plan seemed too difficult.",
+            "role": "basic",
+            "zh": "起初，这个计划似乎太难了。"
+          },
+          {
+            "en": "The company initially focused on local customers before expanding overseas.",
+            "role": "ext",
+            "zh": "这家公司最初专注于本地客户，后来才向海外扩张。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪˈnɪʃəli/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "initials": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "姓名首字母（常用复数，指姓名各词的首字母）",
+          "en": "the first letters of a person's names, often used as a short signature"
+        },
+        "sentences": [
+          {
+            "en": "Please write your initials at the top of the page.",
+            "role": "basic",
+            "zh": "请在这页纸的顶部写上你姓名的首字母。"
+          },
+          {
+            "en": "The manager signed the document with her initials instead of her full name.",
+            "role": "ext",
+            "zh": "经理在文件上签了她姓名的首字母，而不是全名。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪˈnɪʃəlz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "initiate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发起；开始；创始",
+          "en": "to start or cause to start"
+        },
+        "sentences": [
+          {
+            "en": "They initiate a new reading club at school.",
+            "role": "basic",
+            "zh": "得有人先开口谈谈噪声问题。"
+          },
+          {
+            "en": "Local authorities should initiate programmes that encourage residents to recycle household waste more effectively.",
+            "role": "ext",
+            "zh": "地方政府应启动相关项目，鼓励居民更有效地回收生活垃圾。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪˈnɪʃieɪt/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "initiated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "开始；发起；启动（initiate 的过去式和过去分词）",
+          "en": "started or caused something to begin (past tense and past participle of initiate)"
+        },
+        "sentences": [
+          {
+            "en": "The school initiated a new reading program last month.",
+            "role": "basic",
+            "zh": "学校上个月启动了一个新的阅读项目。"
+          },
+          {
+            "en": "The government initiated an investigation after residents reported problems with the water supply.",
+            "role": "ext",
+            "zh": "居民反映供水问题后，政府启动了调查。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪˈnɪʃieɪtɪd/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "initiates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "开始；发起；使初步了解",
+          "en": "to start something or introduce someone to a new activity or subject"
+        },
+        "sentences": [
+          {
+            "en": "The school initiates a new reading program every autumn.",
+            "role": "basic",
+            "zh": "学校每年秋天都会启动一项新的阅读计划。"
+          },
+          {
+            "en": "The company initiates regular training sessions to help new employees understand its safety rules.",
+            "role": "ext",
+            "zh": "公司定期开展培训，帮助新员工了解安全规定。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪˈnɪʃieɪts/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "initiating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发起，开始（initiate 的现在分词/动名词形式）",
+          "en": "starting or causing something to begin (present participle/gerund of initiate)"
+        },
+        "sentences": [
+          {
+            "en": "She is initiating a new project at work.",
+            "role": "basic",
+            "zh": "她正在工作中发起一个新项目。"
+          },
+          {
+            "en": "By initiating the discussion early, the team avoided a serious misunderstanding later.",
+            "role": "ext",
+            "zh": "通过尽早发起讨论，团队避免了之后的一场严重误解。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪˈnɪʃieɪtɪŋ/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "initiation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "开始；启动；入门；入会仪式",
+          "en": "the act of starting something, or the process of introducing someone to a new activity or group"
+        },
+        "sentences": [
+          {
+            "en": "The initiation of the new project took place last week.",
+            "role": "basic",
+            "zh": "新项目于上周启动。"
+          },
+          {
+            "en": "After a short initiation, new members are allowed to join the club's activities.",
+            "role": "ext",
+            "zh": "经过简短的入门介绍后，新成员就可以参加俱乐部的活动了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪˌnɪʃɪˈeɪʃən/",
+      "us": "/ɪˌnɪʃiˈeɪʃən/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "initiations": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "开始；启动；入会仪式；启蒙",
+          "en": "the act of starting something; a ceremony or process of introducing someone into a group or activity"
+        },
+        "sentences": [
+          {
+            "en": "The initiations of new members take place every spring.",
+            "role": "basic",
+            "zh": "新成员的入会仪式每年春天举行。"
+          },
+          {
+            "en": "The company announced several initiations of new projects this year.",
+            "role": "ext",
+            "zh": "公司今年宣布启动了几个新项目。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪˌnɪʃiˈeɪʃnz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "initiative": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "主动性；积极性；倡议；新措施",
+          "en": "the ability to act independently and make decisions without being told what to do; a new plan or action intended to solve a problem"
+        },
+        "sentences": [
+          {
+            "en": "She showed great initiative by organizing the meeting herself.",
+            "role": "basic",
+            "zh": "她主动组织会议，表现出很强的主动性。"
+          },
+          {
+            "en": "The government launched a new initiative to reduce plastic waste.",
+            "role": "ext",
+            "zh": "政府发起了一项减少塑料垃圾的新倡议。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪˈnɪʃətɪv/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "book:cet4"
+  },
+  "initiatives": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "倡议；主动行动；新方案（initiative 的复数）",
+          "en": "plans or actions taken to solve a problem or achieve a goal; the plural of initiative"
+        },
+        "sentences": [
+          {
+            "en": "The school has several new initiatives to help students read more.",
+            "role": "basic",
+            "zh": "学校有几项新倡议，帮助学生多读书。"
+          },
+          {
+            "en": "Local initiatives to reduce plastic waste have been welcomed by many residents.",
+            "role": "ext",
+            "zh": "减少塑料垃圾的地方倡议受到了许多居民的欢迎。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪˈnɪʃətɪvz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "initiator": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发起者；创始者",
+          "en": "a person who starts or causes something to begin"
+        },
+        "sentences": [
+          {
+            "en": "She was the initiator of the school garden project.",
+            "role": "basic",
+            "zh": "她是学校花园项目的发起者。"
+          },
+          {
+            "en": "As the initiator of the reform, he had to explain its goals to the public.",
+            "role": "ext",
+            "zh": "作为这项改革的发起者，他必须向公众解释其目标。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪˈnɪʃieɪtə(r)/",
+      "us": "/ɪˈnɪʃieɪtər/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "initiators": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发起者；创始者；倡议者",
+          "en": "people who start or introduce something new"
+        },
+        "sentences": [
+          {
+            "en": "The initiators of the project met for the first time today.",
+            "role": "basic",
+            "zh": "这个项目的发起者今天第一次见面。"
+          },
+          {
+            "en": "As the initiators of the reform, they faced strong criticism from local officials.",
+            "role": "ext",
+            "zh": "作为改革的发起者，他们遭到了当地官员的强烈批评。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪˈnɪʃieɪtəz/",
+      "us": "/ɪˈnɪʃieɪtərz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

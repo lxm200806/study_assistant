@@ -1,0 +1,64 @@
+{
+  "ex-serviceman": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "退役军人",
+          "en": "a person who has served in the armed forces and is no longer serving"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather is an ex-serviceman.",
+            "role": "basic",
+            "zh": "我的祖父是一名退役军人。"
+          },
+          {
+            "en": "The local council offers free training courses to help ex-servicemen find civilian jobs.",
+            "role": "ext",
+            "zh": "当地议会提供免费培训课程，帮助退役军人找到文职工作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌeksˈsɜːvɪsmən/",
+      "us": "/ˌeksˈsɜːrvɪsmən/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ex-servicemen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "退伍军人",
+          "en": "people who have served in the armed forces and are no longer serving"
+        },
+        "sentences": [
+          {
+            "en": "The town held a ceremony to thank the ex-servicemen.",
+            "role": "basic",
+            "zh": "这个镇举行了一场仪式来感谢退伍军人。"
+          },
+          {
+            "en": "Several ex-servicemen volunteered to help organize the community event.",
+            "role": "ext",
+            "zh": "几位退伍军人自愿帮忙组织这次社区活动。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌeks ˈsɜːvɪsmən/",
+      "us": "/ˌeks ˈsɜːrvɪsmən/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

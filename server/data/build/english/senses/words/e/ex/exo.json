@@ -1,0 +1,871 @@
+{
+  "exodus": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大批离去；成群撤离",
+          "en": "a large number of people leaving a place at the same time"
+        },
+        "sentences": [
+          {
+            "en": "The war caused an exodus of families from the city.",
+            "role": "basic",
+            "zh": "战争导致许多家庭大批离开这座城市。"
+          },
+          {
+            "en": "After the factory closed, the town saw a steady exodus of young workers seeking jobs elsewhere.",
+            "role": "ext",
+            "zh": "工厂关闭后，镇上的年轻工人不断成群离开，到别处寻找工作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈeksədəs/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "exoergic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "放能的；释放能量的",
+          "en": "releasing energy, especially in a nuclear reaction"
+        },
+        "sentences": [
+          {
+            "en": "An exoergic reaction releases energy.",
+            "role": "basic",
+            "zh": "放能反应会释放能量。"
+          },
+          {
+            "en": "The scientists measured the heat produced by the exoergic process.",
+            "role": "ext",
+            "zh": "科学家们测量了这个放能过程产生的热量。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌeksəʊˈɜːdʒɪk/",
+      "us": "/ˌeksoʊˈɜːrdʒɪk/"
+    },
+    "topic": "science",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "exogamy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "外族通婚；异族通婚",
+          "en": "the custom or practice of marrying outside one's own group, clan, or community"
+        },
+        "sentences": [
+          {
+            "en": "Exogamy means marrying someone from outside your own group.",
+            "role": "basic",
+            "zh": "外族通婚是指与自己群体以外的人结婚。"
+          },
+          {
+            "en": "In many traditional societies, exogamy helps strengthen ties between different clans.",
+            "role": "ext",
+            "zh": "在许多传统社会中，外族通婚有助于加强不同宗族之间的联系。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ekˈsɒɡəmi/",
+      "us": "/ekˈsɑːɡəmi/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "exogenous": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "外源的；外生的",
+          "en": "coming from outside a system, organism, or process"
+        },
+        "sentences": [
+          {
+            "en": "The disease has an exogenous cause.",
+            "role": "basic",
+            "zh": "这种疾病有一个外源性病因。"
+          },
+          {
+            "en": "Economists often study exogenous shocks, such as sudden changes in oil prices.",
+            "role": "ext",
+            "zh": "经济学家常常研究外生冲击，例如油价的突然变化。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ekˈsɒdʒənəs/",
+      "us": "/ekˈsɑːdʒənəs/"
+    },
+    "topic": "science",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "exonerate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "宣布无罪；证明清白；免除（罪责）",
+          "en": "to officially declare someone not guilty or free from blame"
+        },
+        "sentences": [
+          {
+            "en": "The court exonerated the man after new evidence appeared.",
+            "role": "basic",
+            "zh": "新证据出现后，法庭宣布这名男子无罪。"
+          },
+          {
+            "en": "The investigation exonerated the manager of any wrongdoing, but the damage to her reputation was already done.",
+            "role": "ext",
+            "zh": "调查证明这位经理没有任何不当行为，但她的名誉已经受损。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪɡˈzɒnəreɪt/",
+      "us": "/ɪɡˈzɑːnəreɪt/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "exonerated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被宣告无罪的；被证明无责任的",
+          "en": "officially cleared of blame or guilt"
+        },
+        "sentences": [
+          {
+            "en": "The man was exonerated after the new evidence appeared.",
+            "role": "basic",
+            "zh": "新证据出现后，这名男子被宣告无罪。"
+          },
+          {
+            "en": "Although he had been exonerated by the court, many people still doubted his innocence.",
+            "role": "ext",
+            "zh": "尽管法院已经证明他无罪，许多人仍然怀疑他的清白。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪɡˈzɒnəreɪtɪd/",
+      "us": "/ɪɡˈzɑːnəreɪtɪd/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "exonerates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使无罪；免除责任",
+          "en": "to officially clear someone of blame or a criminal charge"
+        },
+        "sentences": [
+          {
+            "en": "The new evidence exonerates the man.",
+            "role": "basic",
+            "zh": "新证据证明这名男子无罪。"
+          },
+          {
+            "en": "The investigation exonerates the company from any responsibility for the accident.",
+            "role": "ext",
+            "zh": "调查免除了该公司对事故的任何责任。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪɡˈzɒnəreɪts/",
+      "us": "/ɪɡˈzɑːnəreɪts/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "exonerating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使免罪的；证明无罪的；为……开脱罪责的",
+          "en": "showing or proving that someone is not guilty of wrongdoing"
+        },
+        "sentences": [
+          {
+            "en": "The exonerating evidence helped the man go free.",
+            "role": "basic",
+            "zh": "这份证明无罪的证据帮助那名男子获释。"
+          },
+          {
+            "en": "After years of investigation, the court finally released an exonerating report that cleared her name.",
+            "role": "ext",
+            "zh": "经过多年调查，法院最终发布了一份证明她无罪的报告，洗清了她的名声。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪɡˈzɒnəreɪtɪŋ/",
+      "us": "/ɪɡˈzɑːnəreɪtɪŋ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "exoneration": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "洗清罪名；免责",
+          "en": "An official finding that someone is not guilty or responsible."
+        },
+        "sentences": [
+          {
+            "en": "Her exoneration brought relief to the whole family.",
+            "role": "basic",
+            "zh": "她获证清白，让全家都松了一口气。"
+          },
+          {
+            "en": "The exoneration of wrongly convicted individuals demonstrates why legal systems must allow new evidence to be reviewed.",
+            "role": "ext",
+            "zh": "被错误定罪者获证清白，说明司法体系必须允许重新审查新证据。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪɡˌzɒnəˈreɪʃən/",
+      "us": "/ɪɡˌzɑːnəˈreɪʃən/"
+    },
+    "topic": "society",
+    "level": "C2",
+    "origin": "word-atlas"
+  },
+  "exoplanet": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "系外行星",
+          "en": "a planet that orbits a star outside our solar system"
+        },
+        "sentences": [
+          {
+            "en": "Scientists have found a new exoplanet.",
+            "role": "basic",
+            "zh": "科学家发现了一颗新的系外行星。"
+          },
+          {
+            "en": "This exoplanet is much larger than Earth and may have water in its atmosphere.",
+            "role": "ext",
+            "zh": "这颗系外行星比地球大得多，其大气中可能含有水。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈeksəʊplænɪt/",
+      "us": "/ˈeksoʊplænɪt/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "exoplanets": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "系外行星（太阳系以外的行星）",
+          "en": "planets that orbit stars outside our solar system"
+        },
+        "sentences": [
+          {
+            "en": "Scientists have discovered many exoplanets in recent years.",
+            "role": "basic",
+            "zh": "近年来，科学家发现了许多系外行星。"
+          },
+          {
+            "en": "By studying the light from distant stars, astronomers can detect exoplanets that are too far away to see directly.",
+            "role": "ext",
+            "zh": "通过研究来自遥远恒星的光，天文学家可以探测到那些太远而无法直接看到的系外行星。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈeksəʊplænɪts/",
+      "us": "/ˈeksoʊplænɪts/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "exorbitant": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "过高的，高得离谱的（尤指价格、费用）",
+          "en": "much too high, especially of prices or fees"
+        },
+        "sentences": [
+          {
+            "en": "The hotel charged an exorbitant fee.",
+            "role": "basic",
+            "zh": "这家酒店收取了高得离谱的费用。"
+          },
+          {
+            "en": "Exorbitant rents in major cities can force essential workers to live far from their places of employment.",
+            "role": "ext",
+            "zh": "大城市过高的租金可能迫使关键岗位的劳动者住在远离工作地点的地方。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪɡˈzɔːbɪtənt/",
+      "us": "/ɪɡˈzɔːrbɪtənt/"
+    },
+    "topic": "economy",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "exorbitantly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "过度地，过分地；高得离谱地",
+          "en": "to an excessive or unreasonable degree, especially of a price or cost"
+        },
+        "sentences": [
+          {
+            "en": "The hotel charges exorbitantly for breakfast.",
+            "role": "basic",
+            "zh": "这家酒店早餐收费高得离谱。"
+          },
+          {
+            "en": "Because the city was hosting a major festival, taxi drivers were charging exorbitantly, and many visitors chose to walk instead.",
+            "role": "ext",
+            "zh": "由于这座城市正在举办大型节日活动，出租车司机收费高得离谱，许多游客选择步行。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪɡˈzɔːbɪtəntli/",
+      "us": "/ɪɡˈzɔːrbɪtəntli/"
+    },
+    "topic": "economy",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "exorcise": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "驱（魔）；驱邪；消除（痛苦、恐惧等）",
+          "en": "to drive out an evil spirit from a person or place; to get rid of a painful feeling or memory"
+        },
+        "sentences": [
+          {
+            "en": "The priest tried to exorcise the evil spirit from the old house.",
+            "role": "basic",
+            "zh": "神父试图把恶灵从老房子里驱走。"
+          },
+          {
+            "en": "Writing in a journal helped her exorcise the fear she had carried for years.",
+            "role": "ext",
+            "zh": "写日记帮助她消除了多年来一直背负的恐惧。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈeksɔːsaɪz/",
+      "us": "/ˈeksɔːrsaɪz/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "exorcism": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "驱邪；伏魔；驱邪仪式",
+          "en": "the act or ceremony of driving an evil spirit out of a person or place"
+        },
+        "sentences": [
+          {
+            "en": "The priest performed an exorcism to drive the evil spirit away.",
+            "role": "basic",
+            "zh": "神父举行驱邪仪式，把恶灵赶走。"
+          },
+          {
+            "en": "In the film, the family calls in a specialist to perform an exorcism after strange things begin happening in their house.",
+            "role": "ext",
+            "zh": "在这部电影中，家里开始发生怪事后，这家人请来一位专家举行驱邪仪式。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈeksɔːsɪzəm/",
+      "us": "/ˈeksɔːrsɪzəm/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "exorcisms": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "驱魔仪式（exorcism 的复数形式），驱除邪灵的仪式",
+          "en": "plural of exorcism: religious ceremonies performed to drive evil spirits out of a person or place"
+        },
+        "sentences": [
+          {
+            "en": "The film is about a priest who performs exorcisms.",
+            "role": "basic",
+            "zh": "这部电影讲述了一位施行驱魔仪式的神父。"
+          },
+          {
+            "en": "In some cultures, exorcisms are still carried out when people believe someone is possessed by an evil spirit.",
+            "role": "ext",
+            "zh": "在一些文化中，当人们认为某人被邪灵附身时，仍会举行驱魔仪式。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈeksɔːsɪzəmz/",
+      "us": "/ˈeksɔːrsɪzəmz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "exorcist": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "驱邪师；驱魔人",
+          "en": "a person who performs exorcism to drive evil spirits out of someone or something"
+        },
+        "sentences": [
+          {
+            "en": "The exorcist prayed over the frightened child.",
+            "role": "basic",
+            "zh": "驱魔人为那个受惊的孩子祈祷。"
+          },
+          {
+            "en": "In the film, a skeptical doctor reluctantly asks an experienced exorcist for help.",
+            "role": "ext",
+            "zh": "在这部电影中，一位持怀疑态度的医生不情愿地向一位经验丰富的驱魔人求助。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈeksɔːsɪst/",
+      "us": "/ˈeksɔːrsɪst/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "exorcists": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "驱魔人；驱邪者",
+          "en": "a person who performs exorcism, especially a priest who drives evil spirits out of a person or place"
+        },
+        "sentences": [
+          {
+            "en": "The exorcist prayed over the frightened child.",
+            "role": "basic",
+            "zh": "驱魔人为那个受惊的孩子祈祷。"
+          },
+          {
+            "en": "In the film, an experienced exorcist is called to investigate the strange events in the old house.",
+            "role": "ext",
+            "zh": "在这部电影中，一位经验丰富的驱魔人被请来调查老房子里发生的怪事。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈeksɔːsɪst/",
+      "us": "/ˈeksɔːrsɪst/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "exorcize": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（通过祈祷或宗教仪式）驱（邪），驱除（妖魔）；消除，驱散（痛苦、不愉快的回忆等）",
+          "en": "to drive out an evil spirit from a person or place by prayer or religious ceremony; to get rid of something painful or unpleasant"
+        },
+        "sentences": [
+          {
+            "en": "The priest tried to exorcize the evil spirit from the old house.",
+            "role": "basic",
+            "zh": "神父试图把邪灵从这座老房子里驱除出去。"
+          },
+          {
+            "en": "Writing in her diary helped her exorcize the painful memories of her childhood.",
+            "role": "ext",
+            "zh": "写日记帮助她驱散了童年痛苦的回忆。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈeksɔːsaɪz/",
+      "us": "/ˈeksɔːrsaɪz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "exorcized": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "驱除（邪灵）；给……驱魔；消除（恐惧、烦恼等）",
+          "en": "to drive out an evil spirit from a person or place; to get rid of a bad feeling or memory"
+        },
+        "sentences": [
+          {
+            "en": "The priest exorcized the old house.",
+            "role": "basic",
+            "zh": "神父为那座老房子驱邪。"
+          },
+          {
+            "en": "After the ceremony, she felt as if she had exorcized the fear that had haunted her for years.",
+            "role": "ext",
+            "zh": "仪式结束后，她觉得自己仿佛驱除了困扰多年的恐惧。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈeksɔːsaɪzd/",
+      "us": "/ˈeksɔːrsaɪzd/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "exorcizes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "驱魔；驱邪",
+          "en": "to drive an evil spirit out of a person or place by religious or magical means"
+        },
+        "sentences": [
+          {
+            "en": "The priest exorcizes evil spirits from the old house.",
+            "role": "basic",
+            "zh": "神父从这座老房子里驱除邪灵。"
+          },
+          {
+            "en": "In the film, a young woman exorcizes the spirit that has been haunting her family for years.",
+            "role": "ext",
+            "zh": "在这部电影中，一名年轻女子驱除了困扰她家多年的邪灵。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈeksɔːsaɪz/",
+      "us": "/ˈeksɔːrsaɪz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "exorcizing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "驱除（邪灵）；给……驱魔",
+          "en": "to drive out an evil spirit from a person or place by religious or ritual means"
+        },
+        "sentences": [
+          {
+            "en": "The priest is exorcizing the old house.",
+            "role": "basic",
+            "zh": "神父正在为那座老房子驱邪。"
+          },
+          {
+            "en": "In the film, the villagers believe that exorcizing the spirit will finally bring peace to the family.",
+            "role": "ext",
+            "zh": "在这部电影中，村民们相信驱除邪灵最终会给这个家庭带来安宁。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈeksɔːsaɪzɪŋ/",
+      "us": "/ˈeksɔːrsaɪzɪŋ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "exoskeleton": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "外骨骼（昆虫、甲壳类等动物体外的硬壳）",
+          "en": "the hard outer covering that supports and protects the body of some animals, such as insects and crabs"
+        },
+        "sentences": [
+          {
+            "en": "A crab has a hard exoskeleton.",
+            "role": "basic",
+            "zh": "螃蟹有坚硬的外骨骼。"
+          },
+          {
+            "en": "The insect's exoskeleton protects its soft body from damage.",
+            "role": "ext",
+            "zh": "昆虫的外骨骼保护其柔软的身体免受损伤。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈeksəʊskelɪtən/",
+      "us": "/ˈeksoʊskelɪtən/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "exothermic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "放热的；释放热量的（尤指化学反应）",
+          "en": "releasing heat, especially in a chemical reaction"
+        },
+        "sentences": [
+          {
+            "en": "Burning wood is an exothermic reaction.",
+            "role": "basic",
+            "zh": "燃烧木材是一种放热反应。"
+          },
+          {
+            "en": "Because the reaction is exothermic, the mixture becomes noticeably warmer as it proceeds.",
+            "role": "ext",
+            "zh": "由于该反应是放热的，随着反应进行，混合物会明显变热。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌeksəʊˈθɜːmɪk/",
+      "us": "/ˌeksoʊˈθɜːrmɪk/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "exotic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "异国的；外来的；奇异的",
+          "en": "from a distant country; unusual and interesting because foreign"
+        },
+        "sentences": [
+          {
+            "en": "The shop sells exotic fruit from far countries.",
+            "role": "basic",
+            "zh": "这家商店出售来自遥远国家的异国水果。"
+          },
+          {
+            "en": "Introducing exotic plants into local gardens can threaten native species if their spread is not controlled.",
+            "role": "ext",
+            "zh": "将外来植物引入当地花园后，若不控制其蔓延，可能会威胁本土物种。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪɡˈzɒtɪk/",
+      "us": "/ɪɡˈzɑːtɪk/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "exotica": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指来自外国的）新奇事物，奇异事物",
+          "en": "unusual and exciting things, especially those from foreign countries"
+        },
+        "sentences": [
+          {
+            "en": "The shop sells exotica from many countries.",
+            "role": "basic",
+            "zh": "这家商店出售来自许多国家的新奇物品。"
+          },
+          {
+            "en": "The museum's new exhibition features exotica collected by travelers in the nineteenth century.",
+            "role": "ext",
+            "zh": "博物馆的新展览展出了十九世纪旅行者收集的异国奇珍。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪɡˈzɒtɪkə/",
+      "us": "/ɪɡˈzɑːtɪkə/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "exotically": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "异国风味地；奇异地；珍奇地",
+          "en": "in a way that is unusual, exciting, and from a foreign country"
+        },
+        "sentences": [
+          {
+            "en": "The small restaurant is decorated exotically with bright fabrics and lanterns.",
+            "role": "basic",
+            "zh": "这家小餐馆用鲜艳的布料和灯笼装饰得很有异国风情。"
+          },
+          {
+            "en": "The perfume smells exotically sweet, reminding her of the spice markets she visited abroad.",
+            "role": "ext",
+            "zh": "这款香水闻起来有异国的甜香，让她想起在国外逛过的香料市场。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪɡˈzɒtɪkli/",
+      "us": "/ɪɡˈzɑːtɪkli/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "exoticism": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "异国情调；异国风情",
+          "en": "the quality of being unusual or attractive because it comes from a foreign country or culture"
+        },
+        "sentences": [
+          {
+            "en": "The restaurant is famous for its exoticism.",
+            "role": "basic",
+            "zh": "这家餐厅以异国情调而闻名。"
+          },
+          {
+            "en": "Some critics argue that the film relies too heavily on exoticism instead of showing the culture accurately.",
+            "role": "ext",
+            "zh": "一些评论家认为，这部电影过度依赖异国情调，而没有准确展现当地文化。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪɡˈzɒtɪsɪzəm/",
+      "us": "/ɪɡˈzɑːtɪsɪzəm/"
+    },
+    "topic": "arts",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "fowl": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "家禽；禽类（尤指鸡等）",
+          "en": "a bird, especially a chicken, kept for meat or eggs; also used for wild birds"
+        },
+        "sentences": [
+          {
+            "en": "Farmers raise fowl for fresh eggs.",
+            "role": "basic",
+            "zh": "农民饲养家禽以获取新鲜鸡蛋。"
+          },
+          {
+            "en": "The lake is home to various wild fowl, including ducks and geese.",
+            "role": "ext",
+            "zh": "这个湖是各种野禽的家园，包括鸭子和鹅。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/faʊl/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "fowling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "捕鸟；猎鸟",
+          "en": "the activity or practice of hunting birds"
+        },
+        "sentences": [
+          {
+            "en": "Fowling is not allowed in this park.",
+            "role": "basic",
+            "zh": "这个公园不允许捕鸟。"
+          },
+          {
+            "en": "In the past, fowling provided food for many rural families.",
+            "role": "ext",
+            "zh": "过去，捕鸟为许多农村家庭提供了食物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfaʊlɪŋ/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fowls": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "家禽（尤指鸡）",
+          "en": "domestic birds kept for meat or eggs, especially chickens"
+        },
+        "sentences": [
+          {
+            "en": "The farmer keeps fowls in the yard.",
+            "role": "basic",
+            "zh": "农夫在院子里养家禽。"
+          },
+          {
+            "en": "Many local families raise fowls for eggs and meat, and they sell the surplus at the village market.",
+            "role": "ext",
+            "zh": "当地许多家庭饲养家禽以获取蛋和肉，并把多余的拿到村里集市上出售。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/faʊlz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

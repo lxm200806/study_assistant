@@ -1,0 +1,417 @@
+{
+  "i get when": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "当我……时；每当我……时",
+          "en": "used to introduce the time or situation in which something happens"
+        },
+        "sentences": [
+          {
+            "en": "When I get home, I eat dinner.",
+            "role": "basic",
+            "zh": "我到家时，就吃晚饭。"
+          },
+          {
+            "en": "When I get tired, I usually take a short break.",
+            "role": "ext",
+            "zh": "每当我累了，通常会短暂休息一下。"
+          }
+        ],
+        "pos": "conj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/wen aɪ ɡet/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i go there three times a month.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我一个月去那里三次。",
+          "en": "I go there three times a month."
+        },
+        "sentences": [
+          {
+            "en": "I go there three times a month.",
+            "role": "basic",
+            "zh": "我一个月去那里三次。"
+          },
+          {
+            "en": "I go there three times a month because the library is quiet and close to my home.",
+            "role": "ext",
+            "zh": "我一个月去那里三次，因为那家图书馆很安静，而且离我家很近。"
+          }
+        ],
+        "pos": "sentence"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪ ɡəʊ ðeə θriː taɪmz ə mʌnθ/",
+      "us": "/aɪ ɡoʊ ðer θriː taɪmz ə mʌnθ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i go there twice a week.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我一周去那里两次。",
+          "en": "I go there two times every week."
+        },
+        "sentences": [
+          {
+            "en": "I go there twice a week to buy fresh bread.",
+            "role": "basic",
+            "zh": "我一周去那里两次买新鲜面包。"
+          },
+          {
+            "en": "Since the gym is close to my office, I go there twice a week after work.",
+            "role": "ext",
+            "zh": "因为健身房离我办公室很近，我下班后一周去那里两次。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪ ɡəʊ ðeə twaɪs ə wiːk/",
+      "us": "/aɪ ɡoʊ ðer twaɪs ə wiːk/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i go to bed at nine forty-five at night.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "上床睡觉；去睡觉",
+          "en": "to get into bed in order to sleep"
+        },
+        "sentences": [
+          {
+            "en": "I go to bed at nine forty-five every night.",
+            "role": "basic",
+            "zh": "我每天晚上九点四十五分上床睡觉。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ tə bed/",
+      "us": "/ɡoʊ tə bed/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i go to the park on foot or by underground": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "步行或乘地铁",
+          "en": "walking or by underground train"
+        },
+        "sentences": [
+          {
+            "en": "I go to the park on foot or by underground.",
+            "role": "basic",
+            "zh": "我步行或乘地铁去公园。"
+          },
+          {
+            "en": "Because the bus is often crowded, she prefers to travel to work on foot or by underground.",
+            "role": "ext",
+            "zh": "因为公交车经常很拥挤，她更喜欢步行或乘地铁去上班。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɒn fʊt ɔː baɪ ˈʌndəɡraʊnd/",
+      "us": "/ɑːn fʊt ɔːr baɪ ˈʌndərɡraʊnd/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i got it": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我明白了；我懂了",
+          "en": "used to say that you understand something"
+        },
+        "sentences": [
+          {
+            "en": "I got it, thanks for explaining.",
+            "role": "basic",
+            "zh": "我明白了，谢谢你的解释。"
+          },
+          {
+            "en": "After the teacher repeated the rule, I got it and finished the exercise quickly.",
+            "role": "ext",
+            "zh": "老师把规则又讲了一遍后，我懂了，很快就做完了练习。"
+          }
+        ],
+        "pos": "phr."
+      },
+      {
+        "meaning": {
+          "zh": "我来处理；我搞定了",
+          "en": "used to say that you will deal with something or have already handled it"
+        },
+        "sentences": [
+          {
+            "en": "Don't worry about the bill—I got it.",
+            "role": "basic",
+            "zh": "别担心账单，我来付。"
+          },
+          {
+            "en": "The printer was jammed, but I got it working again before the meeting started.",
+            "role": "ext",
+            "zh": "打印机卡住了，但我在会议开始前把它修好了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪ ɡɒt ɪt/",
+      "us": "/aɪ ɡɑːt ɪt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i got really because": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "变得非常……，因为……",
+          "en": "to become very (adjective) because of a stated reason"
+        },
+        "sentences": [
+          {
+            "en": "I get really happy because my friends are here.",
+            "role": "basic",
+            "zh": "我变得非常开心，因为我的朋友们在这里。"
+          },
+          {
+            "en": "She gets really nervous because she has to speak in front of the whole class.",
+            "role": "ext",
+            "zh": "她变得非常紧张，因为她必须在全班面前发言。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡet ˈrɪəli bɪˈkɒz/",
+      "us": "/ɡet ˈrɪəli bɪˈkɔːz/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i guess": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我想，我认为（表示不太确定或较随意的看法）",
+          "en": "used to say what you think is probably true, in a slightly uncertain or informal way"
+        },
+        "sentences": [
+          {
+            "en": "I guess it's going to rain soon.",
+            "role": "basic",
+            "zh": "我想很快就要下雨了。"
+          },
+          {
+            "en": "I guess we should leave a little earlier if we want to avoid the traffic.",
+            "role": "ext",
+            "zh": "我想如果我们想避开交通拥堵，就应该早点出发。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪ ɡes/"
+    },
+    "topic": "thinking",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ignorance of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对……的无知；不了解……",
+          "en": "lack of knowledge or understanding about something"
+        },
+        "sentences": [
+          {
+            "en": "His ignorance of the rules caused a problem.",
+            "role": "basic",
+            "zh": "他对规则的无知引发了一个问题。"
+          },
+          {
+            "en": "The report criticizes the government's ignorance of the environmental risks.",
+            "role": "ext",
+            "zh": "这份报告批评了政府对环境风险的无知。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɪɡnərəns ɒv/",
+      "us": "/ˈɪɡnərəns əv/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ignore advice": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "忽视建议；不听劝告",
+          "en": "to pay no attention to advice or refuse to follow it"
+        },
+        "sentences": [
+          {
+            "en": "He ignored advice and bought the cheap bike.",
+            "role": "basic",
+            "zh": "他不听劝告，买了那辆便宜的自行车。"
+          },
+          {
+            "en": "If you ignore advice from experienced colleagues, you may repeat the same mistakes.",
+            "role": "ext",
+            "zh": "如果你忽视有经验的同事的建议，你可能会重复同样的错误。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪɡˈnɔː ədˈvaɪs/",
+      "us": "/ɪɡˈnɔːr ədˈvaɪs/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ignore someone's advice": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "忽视（某人的）建议",
+          "en": "to pay no attention to advice given by someone"
+        },
+        "sentences": [
+          {
+            "en": "He ignored his mother's advice and went out in the rain.",
+            "role": "basic",
+            "zh": "他无视母亲的建议，冒雨出去了。"
+          },
+          {
+            "en": "If you ignore someone's advice about saving money, you may regret it later.",
+            "role": "ext",
+            "zh": "如果你忽视别人关于存钱的建议，以后可能会后悔。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪɡˈnɔː ˈsʌmwʌnz ædˈvaɪs/",
+      "us": "/ɪɡˈnɔːr ˈsʌmwʌnz ædˈvaɪs/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ignore your parents": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "忽视父母；不理睬父母",
+          "en": "to pay no attention to your parents or not listen to them"
+        },
+        "sentences": [
+          {
+            "en": "You should not ignore your parents when they are talking to you.",
+            "role": "basic",
+            "zh": "父母和你说话时，你不应该不理他们。"
+          },
+          {
+            "en": "Even when you disagree with them, it is unwise to ignore your parents completely.",
+            "role": "ext",
+            "zh": "即使你不同意他们的看法，完全忽视父母也是不明智的。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪɡˈnɔː jɔː ˈpeərənts/",
+      "us": "/ɪɡˈnɔːr jʊr ˈperənts/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "iguazu falls": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "伊瓜苏瀑布（位于阿根廷与巴西边境的瀑布群）",
+          "en": "a large group of waterfalls on the border between Argentina and Brazil"
+        },
+        "sentences": [
+          {
+            "en": "Iguazu Falls is a famous waterfall in South America.",
+            "role": "basic",
+            "zh": "伊瓜苏瀑布是南美洲著名的瀑布。"
+          },
+          {
+            "en": "Visitors often take a boat trip to see Iguazu Falls up close.",
+            "role": "ext",
+            "zh": "游客常常乘船近距离观赏伊瓜苏瀑布。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɪɡwɑːˈzuː fɔːlz/",
+      "us": "/ˌɪɡwɑːˈzuː fɔlz/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

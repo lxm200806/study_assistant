@@ -1,0 +1,879 @@
+{
+  "eid": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "开斋节；古尔邦节（伊斯兰教节日）",
+          "en": "a Muslim festival, especially Eid al-Fitr or Eid al-Adha"
+        },
+        "sentences": [
+          {
+            "en": "Eid is an important festival for many Muslims.",
+            "role": "basic",
+            "zh": "开斋节对许多穆斯林来说是一个重要的节日。"
+          },
+          {
+            "en": "During Eid, families often gather for a special meal and exchange gifts.",
+            "role": "ext",
+            "zh": "在开斋节期间，家人常常聚在一起吃一顿特别的饭并互赠礼物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/iːd/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "eiderdown": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "羽绒被；鸭绒被",
+          "en": "a soft quilt filled with eiderdown or similar down"
+        },
+        "sentences": [
+          {
+            "en": "The eiderdown on my bed is very warm.",
+            "role": "basic",
+            "zh": "我床上的羽绒被非常暖和。"
+          },
+          {
+            "en": "In winter, she always puts a thick eiderdown over the bed to keep the room cozy.",
+            "role": "ext",
+            "zh": "冬天她总会在床上铺一床厚羽绒被，让房间保持温暖舒适。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈaɪdədaʊn/",
+      "us": "/ˈaɪdərdaʊn/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "eiderdowns": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鸭绒被；羽绒被",
+          "en": "a soft quilt filled with eiderdown or other down"
+        },
+        "sentences": [
+          {
+            "en": "The hotel bed had a warm eiderdown on it.",
+            "role": "basic",
+            "zh": "酒店的床上铺着一床暖和的鸭绒被。"
+          },
+          {
+            "en": "In winter, many families in northern China put thick eiderdowns on their beds to keep warm.",
+            "role": "ext",
+            "zh": "在中国北方，许多家庭冬天会在床上铺厚鸭绒被来保暖。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈaɪdədaʊn/",
+      "us": "/ˈaɪdərdaʊn/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "eifel": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "艾费尔（德国西部山地地区）",
+          "en": "the Eifel, a mountainous region in western Germany"
+        },
+        "sentences": [
+          {
+            "en": "The Eifel is a region in western Germany.",
+            "role": "basic",
+            "zh": "艾费尔是德国西部的一个地区。"
+          },
+          {
+            "en": "Many visitors go to the Eifel to enjoy its forests, lakes, and quiet villages.",
+            "role": "ext",
+            "zh": "许多游客前往艾费尔，欣赏那里的森林、湖泊和宁静的村庄。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈaɪfəl/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "eight": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "八",
+          "en": "the number 8"
+        },
+        "sentences": [
+          {
+            "en": "There are eight students in the classroom.",
+            "role": "basic",
+            "zh": "教室里有八名学生。"
+          },
+          {
+            "en": "The meeting will start at eight o'clock.",
+            "role": "ext",
+            "zh": "会议将在八点开始。"
+          }
+        ],
+        "pos": "num."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/eɪt/"
+    },
+    "topic": "education",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "eighteen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "十八",
+          "en": "the number 18"
+        },
+        "sentences": [
+          {
+            "en": "We baked eighteen muffins for the picnic this morning.",
+            "role": "basic",
+            "zh": "我们今天早上为野餐烤了十八个松饼。"
+          },
+          {
+            "en": "In many countries, citizens gain the right to vote when they reach the age of eighteen.",
+            "role": "ext",
+            "zh": "在许多国家，公民年满十八岁便获得投票权。"
+          }
+        ],
+        "pos": "num."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌeɪˈtiːn/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "eighteens": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "十八岁左右的人；十八岁左右的年龄段",
+          "en": "people around eighteen years old, or the age range around eighteen"
+        },
+        "sentences": [
+          {
+            "en": "The club is popular with eighteens.",
+            "role": "basic",
+            "zh": "这个俱乐部很受十八岁左右的年轻人欢迎。"
+          },
+          {
+            "en": "Many eighteens are preparing for university or their first job.",
+            "role": "ext",
+            "zh": "许多十八岁左右的年轻人正在为上大学或第一份工作做准备。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌeɪˈtiːnz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "eighteenth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "第十八的",
+          "en": "coming after the seventeenth and before the nineteenth"
+        },
+        "sentences": [
+          {
+            "en": "This is her eighteenth birthday.",
+            "role": "basic",
+            "zh": "这是她的十八岁生日。"
+          },
+          {
+            "en": "The eighteenth century saw many important scientific discoveries.",
+            "role": "ext",
+            "zh": "十八世纪见证了许多重要的科学发现。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌeɪˈtiːnθ/"
+    },
+    "topic": "uncategorized",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "eightfold": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "八倍的；八重的",
+          "en": "eight times as much or as many; having eight parts"
+        },
+        "sentences": [
+          {
+            "en": "The new machine is eightfold faster than the old one.",
+            "role": "basic",
+            "zh": "这台新机器比旧机器快八倍。"
+          },
+          {
+            "en": "The company reported an eightfold increase in online sales over the past five years.",
+            "role": "ext",
+            "zh": "该公司报告称，过去五年其线上销售额增长了八倍。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈeɪtfəʊld/",
+      "us": "/ˈeɪtfoʊld/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "eighth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "第八",
+          "en": "coming after the seventh and before the ninth"
+        },
+        "sentences": [
+          {
+            "en": "Our apartment is on the eighth floor of this building.",
+            "role": "basic",
+            "zh": "我们的公寓在这栋楼的八楼。"
+          },
+          {
+            "en": "The survey ranked public transport eighth among the factors influencing where young professionals choose to live.",
+            "role": "ext",
+            "zh": "调查显示，在影响年轻专业人士居住地点选择的因素中，公共交通排在第八位。"
+          }
+        ],
+        "pos": "num."
+      },
+      {
+        "meaning": {
+          "zh": "八分之一",
+          "en": "one of eight equal parts of something"
+        },
+        "sentences": [
+          {
+            "en": "She divided the cake into eighths so everyone could have a piece.",
+            "role": "basic",
+            "zh": "她把蛋糕分成八份，这样每个人都能分到一块。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/eɪtθ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "eighths": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "八分之一（eighth 的复数）",
+          "en": "plural of eighth; one of eight equal parts"
+        },
+        "sentences": [
+          {
+            "en": "The cake was cut into eighths.",
+            "role": "basic",
+            "zh": "蛋糕被切成了八份。"
+          },
+          {
+            "en": "Three eighths of the students chose to walk to school.",
+            "role": "ext",
+            "zh": "八分之三的学生选择步行上学。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/eɪts/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "eighties": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "八十年代（尤指1980年至1989年）",
+          "en": "the years from 1980 to 1989"
+        },
+        "sentences": [
+          {
+            "en": "My parents got married in the eighties.",
+            "role": "basic",
+            "zh": "我父母在八十年代结婚了。"
+          },
+          {
+            "en": "Many of the songs I grew up listening to were recorded in the eighties.",
+            "role": "ext",
+            "zh": "我从小听的许多歌曲都是在八十年代录制的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈeɪtiz/"
+    },
+    "topic": "history",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "eightieth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "第八十；八十分之一",
+          "en": "coming after the seventy-ninth in order; one of eighty equal parts"
+        },
+        "sentences": [
+          {
+            "en": "This is the eightieth page of the book.",
+            "role": "basic",
+            "zh": "这是这本书的第八十页。"
+          },
+          {
+            "en": "The eightieth anniversary of the school was celebrated with a concert.",
+            "role": "ext",
+            "zh": "学校建校八十周年以一场音乐会来庆祝。"
+          }
+        ],
+        "pos": "num."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈeɪtiəθ/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "eights": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "八；八个（eight 的复数形式）",
+          "en": "the plural of eight; groups or sets of eight"
+        },
+        "sentences": [
+          {
+            "en": "The children sat in eights at the long table.",
+            "role": "basic",
+            "zh": "孩子们八人一组坐在长桌旁。"
+          },
+          {
+            "en": "The teacher divided the class into eights for the group activity.",
+            "role": "ext",
+            "zh": "老师把班级分成八人一组进行小组活动。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/eɪts/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "eighty": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "八十",
+          "en": "the number 80"
+        },
+        "sentences": [
+          {
+            "en": "There are eighty students in the hall.",
+            "role": "basic",
+            "zh": "大厅里有八十名学生。"
+          },
+          {
+            "en": "The temperature rose to eighty degrees by noon.",
+            "role": "ext",
+            "zh": "到中午时气温升到了八十度。"
+          }
+        ],
+        "pos": "num."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈeɪti/"
+    },
+    "topic": "education",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "eighty-eight": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "八十八",
+          "en": "the number 88"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather is eighty-eight years old.",
+            "role": "basic",
+            "zh": "我爷爷八十八岁了。"
+          }
+        ],
+        "pos": "num."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌeɪtiˈeɪt/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "eighty-five": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "八十五",
+          "en": "the number 85"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather is eighty-five years old.",
+            "role": "basic",
+            "zh": "我爷爷八十五岁了。"
+          }
+        ],
+        "pos": "num."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌeɪti ˈfaɪv/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "eighty-four": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "八十四",
+          "en": "the number 84"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather is eighty-four years old.",
+            "role": "basic",
+            "zh": "我爷爷八十四岁了。"
+          }
+        ],
+        "pos": "num."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌeɪti ˈfɔː(r)/",
+      "us": "/ˌeɪti ˈfɔːr/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "eighty-nine": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "八十九",
+          "en": "the number 89, one more than eighty-eight and one less than ninety"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather is eighty-nine years old.",
+            "role": "basic",
+            "zh": "我爷爷八十九岁了。"
+          }
+        ],
+        "pos": "num."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌeɪti ˈnaɪn/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "eighty-one": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "八十一",
+          "en": "the number 81"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather is eighty-one years old.",
+            "role": "basic",
+            "zh": "我爷爷八十一岁了。"
+          }
+        ],
+        "pos": "num."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌeɪti ˈwʌn/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "eighty-seven": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "八十七；87",
+          "en": "the number 87"
+        },
+        "sentences": [
+          {
+            "en": "My grandmother is eighty-seven years old.",
+            "role": "basic",
+            "zh": "我奶奶八十七岁了。"
+          }
+        ],
+        "pos": "num."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌeɪti ˈsevən/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "eighty-six": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "八十六",
+          "en": "the number 86"
+        },
+        "sentences": [
+          {
+            "en": "There are eighty-six students in the hall.",
+            "role": "basic",
+            "zh": "大厅里有八十六名学生。"
+          },
+          {
+            "en": "The old bus route was numbered eighty-six.",
+            "role": "ext",
+            "zh": "这条旧公交线路的编号是八十六。"
+          }
+        ],
+        "pos": "num."
+      },
+      {
+        "meaning": {
+          "zh": "（俚）拒绝招待；取消；扔掉",
+          "en": "(informal) to refuse to serve, cancel, or discard"
+        },
+        "sentences": [
+          {
+            "en": "The bar eighty-sixed him for causing trouble.",
+            "role": "basic",
+            "zh": "那家酒吧因他惹事而拒绝招待他。"
+          },
+          {
+            "en": "The manager decided to eighty-six the old menu items.",
+            "role": "ext",
+            "zh": "经理决定取消那些旧菜单项目。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌeɪti ˈsɪks/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "eighty-three": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "八十三",
+          "en": "the number 83"
+        },
+        "sentences": [
+          {
+            "en": "My grandmother is eighty-three years old.",
+            "role": "basic",
+            "zh": "我奶奶八十三岁了。"
+          }
+        ],
+        "pos": "num."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌeɪti ˈθriː/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "eighty-two": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "八十二",
+          "en": "the number 82"
+        },
+        "sentences": [
+          {
+            "en": "There are eighty-two students in the hall.",
+            "role": "basic",
+            "zh": "大厅里有八十二名学生。"
+          }
+        ],
+        "pos": "num."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌeɪti ˈtuː/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "einstein": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "爱因斯坦（著名物理学家）",
+          "en": "Albert Einstein, the famous physicist"
+        },
+        "sentences": [
+          {
+            "en": "Einstein was a famous scientist.",
+            "role": "basic",
+            "zh": "爱因斯坦是一位著名的科学家。"
+          },
+          {
+            "en": "Many students learn about Einstein's ideas in physics class.",
+            "role": "ext",
+            "zh": "许多学生在物理课上学习爱因斯坦的思想。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈaɪnstaɪn/"
+    },
+    "topic": "science",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "eisenhower": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "艾森豪威尔（美国将军、第34任总统）",
+          "en": "Eisenhower, a U.S. general and the 34th president of the United States"
+        },
+        "sentences": [
+          {
+            "en": "Eisenhower was the president of the United States.",
+            "role": "basic",
+            "zh": "艾森豪威尔曾任美国总统。"
+          },
+          {
+            "en": "During World War II, Eisenhower served as Supreme Commander of the Allied Expeditionary Force in Europe.",
+            "role": "ext",
+            "zh": "第二次世界大战期间，艾森豪威尔担任欧洲盟军远征军最高司令。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈaɪzənhaʊə/",
+      "us": "/ˈaɪzənhaʊər/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "eisteddfod": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（威尔士的）诗歌音乐节；诗歌音乐比赛会",
+          "en": "a Welsh festival of poetry, music and other arts, especially one at which competitions are held"
+        },
+        "sentences": [
+          {
+            "en": "My Welsh friend sings at the eisteddfod every summer.",
+            "role": "basic",
+            "zh": "我的威尔士朋友每年夏天都在诗歌音乐节上唱歌。"
+          },
+          {
+            "en": "The annual eisteddfod brings together poets, singers and musicians from all over Wales to compete for prizes.",
+            "role": "ext",
+            "zh": "一年一度的诗歌音乐节汇集了来自威尔士各地的诗人、歌手和音乐家，他们在此角逐奖项。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪˈsteðvɒd/",
+      "us": "/aɪˈsteðvɑːd/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "eisteddfods": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指威尔士的）音乐、诗歌、舞蹈等艺术比赛或节庆",
+          "en": "a Welsh festival or competition in music, poetry, dance, and other arts"
+        },
+        "sentences": [
+          {
+            "en": "Every summer, the town holds an eisteddfod for local singers and poets.",
+            "role": "basic",
+            "zh": "每年夏天，这个小镇都会为当地的歌手和诗人举办一场艺术比赛。"
+          },
+          {
+            "en": "The annual eisteddfod attracts performers from across Wales and gives young musicians a chance to compete on a public stage.",
+            "role": "ext",
+            "zh": "一年一度的艺术节吸引了来自威尔士各地的表演者，也让年轻音乐家有机会在公共舞台上比赛。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈaɪstɪdˌvɒd/",
+      "us": "/ˈaɪstɪdˌvɑːd/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "either": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（两者中）任一的",
+          "en": "one or the other of two things or people"
+        },
+        "sentences": [
+          {
+            "en": "You may choose either apple.",
+            "role": "basic",
+            "zh": "两个苹果你可以任选一个。"
+          },
+          {
+            "en": "Students can choose either vocational training or university education, depending on their interests and career goals.",
+            "role": "ext",
+            "zh": "学生可以根据自己的兴趣和职业目标，选择职业培训或大学教育。"
+          }
+        ],
+        "pos": "det."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈaɪðə/",
+      "us": "/ˈiːðər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  }
+}

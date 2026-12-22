@@ -1,0 +1,62 @@
+{
+  "gcse": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（英国）普通中等教育证书（General Certificate of Secondary Education）",
+          "en": "General Certificate of Secondary Education: a set of exams taken by students in England, Wales and Northern Ireland, usually at about age 16"
+        },
+        "sentences": [
+          {
+            "en": "She is studying for her GCSE exams this year.",
+            "role": "basic",
+            "zh": "她今年正在为普通中等教育证书考试做准备。"
+          },
+          {
+            "en": "Many students take several GCSE subjects before they decide what to study at college.",
+            "role": "ext",
+            "zh": "许多学生在决定大学预科阶段学什么之前，会参加多个普通中等教育证书科目的考试。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdʒiː siː es ˈiː/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "gcses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "普通中等教育证书考试（英国学生在中学阶段参加的一组考试）",
+          "en": "the General Certificate of Secondary Education examinations taken by students in the UK, usually at about age 16"
+        },
+        "sentences": [
+          {
+            "en": "She is studying for her GCSEs this year.",
+            "role": "basic",
+            "zh": "她今年正在准备普通中等教育证书考试。"
+          },
+          {
+            "en": "Many students take GCSEs in several subjects before they leave school.",
+            "role": "ext",
+            "zh": "许多学生在离校前会参加多个科目的普通中等教育证书考试。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdʒiː siː es ˈiːz/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

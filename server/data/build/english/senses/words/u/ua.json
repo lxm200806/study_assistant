@@ -1,0 +1,32 @@
+{
+  "uav": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无人驾驶飞机（Unmanned Aerial Vehicle 的缩写）",
+          "en": "an aircraft that flies without a pilot on board, controlled remotely or by an onboard computer"
+        },
+        "sentences": [
+          {
+            "en": "The farmer used a UAV to check his fields.",
+            "role": "basic",
+            "zh": "这位农民用无人机查看他的田地。"
+          },
+          {
+            "en": "Rescue teams sent a UAV over the flooded area to look for people in danger.",
+            "role": "ext",
+            "zh": "救援队派出一架无人机飞越洪水区域，寻找处于危险中的人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌjuː eɪ ˈviː/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

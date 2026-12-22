@@ -1,0 +1,63 @@
+{
+  "cacao tree": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "可可树",
+          "en": "a tropical tree that produces cacao pods, from which chocolate is made"
+        },
+        "sentences": [
+          {
+            "en": "A cacao tree grows in warm, wet places.",
+            "role": "basic",
+            "zh": "可可树生长在温暖潮湿的地方。"
+          },
+          {
+            "en": "Farmers pick the pods from the cacao tree and dry the beans inside.",
+            "role": "ext",
+            "zh": "农民从可可树上摘下豆荚，并把里面的可可豆晒干。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kəˈkaʊ triː/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cactus plant": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "仙人掌；仙人掌植物",
+          "en": "a plant with thick, fleshy stems and usually spines, adapted to dry conditions"
+        },
+        "sentences": [
+          {
+            "en": "There is a cactus plant on the windowsill.",
+            "role": "basic",
+            "zh": "窗台上有一株仙人掌。"
+          },
+          {
+            "en": "Because it stores water in its thick stems, a cactus plant can survive for weeks without rain.",
+            "role": "ext",
+            "zh": "由于粗厚的茎能储存水分，仙人掌植物可以在数周无雨的情况下存活。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkæktəs plɑːnt/",
+      "us": "/ˈkæktəs plænt/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

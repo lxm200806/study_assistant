@@ -1,0 +1,692 @@
+{
+  "babble": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "咿呀学语；含糊不清地说",
+          "en": "to make continuous sounds that are not clear words, especially a baby; to talk quickly in a way that is hard to understand"
+        },
+        "sentences": [
+          {
+            "en": "The baby began to babble happily.",
+            "role": "basic",
+            "zh": "婴儿开始高兴地咿呀学语。"
+          },
+          {
+            "en": "He babbled an apology, but no one could understand him.",
+            "role": "ext",
+            "zh": "他含糊不清地道歉，但没人能听懂。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbæbl/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "babbled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指因兴奋或紧张而）急促不清地说；唠叨",
+          "en": "to speak quickly and in a way that is hard to understand, especially because of excitement or nervousness"
+        },
+        "sentences": [
+          {
+            "en": "The baby babbled happily in her crib.",
+            "role": "basic",
+            "zh": "婴儿在婴儿床里开心地咿咿呀呀。"
+          },
+          {
+            "en": "Nervous about the interview, he babbled about the weather for several minutes before he could answer her question.",
+            "role": "ext",
+            "zh": "因为对面试感到紧张，他先絮絮叨叨地说了好几分钟天气，才回答她的问题。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbæbld/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "babbles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（babble 的第三人称单数）含糊不清地说；咿呀学语；喋喋不休地说",
+          "en": "third-person singular of babble: to speak in a confused or unclear way; to make baby-like sounds; to talk too much"
+        },
+        "sentences": [
+          {
+            "en": "The baby babbles happily when she sees her mother.",
+            "role": "basic",
+            "zh": "宝宝看到妈妈时开心地咿呀学语。"
+          },
+          {
+            "en": "He babbles on about football for hours, even when nobody is listening.",
+            "role": "ext",
+            "zh": "他能喋喋不休地聊上几个小时的足球，即使没人在听。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbæblz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "babbling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "牙牙学语；喋喋不休；含糊不清的话",
+          "en": "the sound a baby makes before learning to speak; also, talk that is hard to understand or seems meaningless"
+        },
+        "sentences": [
+          {
+            "en": "The baby's babbling made everyone smile.",
+            "role": "basic",
+            "zh": "婴儿牙牙学语的声音让大家都笑了。"
+          },
+          {
+            "en": "His constant babbling during the meeting made it hard for others to focus.",
+            "role": "ext",
+            "zh": "他在会上喋喋不休，让别人很难集中注意力。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbæblɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "babe": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "宝贝儿（对所爱之人的昵称）；宝贝儿（对漂亮年轻女性的称呼，可能具冒犯意味）；婴儿",
+          "en": "a term of endearment for a loved one; a way of addressing an attractive young woman, often offensive; a baby"
+        },
+        "sentences": [
+          {
+            "en": "Good night, babe. I love you.",
+            "role": "basic",
+            "zh": "晚安，宝贝。我爱你。"
+          },
+          {
+            "en": "The nurse gently lifted the sleeping babe from the cradle.",
+            "role": "ext",
+            "zh": "护士轻轻地把熟睡的婴儿从摇篮里抱了起来。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/beɪb/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "babel": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "嘈杂声；混乱的说话声",
+          "en": "a loud, confused mixture of voices or sounds"
+        },
+        "sentences": [
+          {
+            "en": "The classroom was a babel of voices.",
+            "role": "basic",
+            "zh": "教室里一片嘈杂的说话声。"
+          },
+          {
+            "en": "As the guests arrived, the hall turned into a babel of laughter and conversation.",
+            "role": "ext",
+            "zh": "随着客人们陆续到来，大厅里变成了一片笑声和交谈声交织的嘈杂景象。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbeɪbl/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "babes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "宝贝们（babe 的复数；口语中可指婴儿，也可用作亲昵称呼）",
+          "en": "plural of babe; babies, or an affectionate form of address"
+        },
+        "sentences": [
+          {
+            "en": "The two babes are sleeping in the same room.",
+            "role": "basic",
+            "zh": "两个宝宝正在同一个房间里睡觉。"
+          },
+          {
+            "en": "The nurse checked on the babes every hour during the night.",
+            "role": "ext",
+            "zh": "夜里护士每小时都来查看这些宝宝的情况。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/beɪbz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "babies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "婴儿（baby的复数形式）",
+          "en": "plural of baby; very young children"
+        },
+        "sentences": [
+          {
+            "en": "The babies are sleeping in their beds.",
+            "role": "basic",
+            "zh": "婴儿们正在床上睡觉。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbeɪbiz/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "baboon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "狒狒",
+          "en": "a large monkey with a long face and a dog-like snout, found mainly in Africa"
+        },
+        "sentences": [
+          {
+            "en": "The baboon sat on a rock and looked at us.",
+            "role": "basic",
+            "zh": "那只狒狒坐在岩石上看着我们。"
+          },
+          {
+            "en": "In the zoo, a baboon climbed quickly up the fence while visitors watched.",
+            "role": "ext",
+            "zh": "在动物园里，一只狒狒在游客的注视下迅速爬上了围栏。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bəˈbuːn/",
+      "us": "/bæˈbuːn/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "baboons": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "狒狒（复数）",
+          "en": "large monkeys that live in Africa and have long faces and dog-like snouts"
+        },
+        "sentences": [
+          {
+            "en": "Baboons live in groups and are very social animals.",
+            "role": "basic",
+            "zh": "狒狒群居生活，是非常社会化的动物。"
+          },
+          {
+            "en": "In the savanna, baboons often search for food together and warn each other when danger approaches.",
+            "role": "ext",
+            "zh": "在稀树草原上，狒狒常常一起觅食，并在危险靠近时互相警告。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bəˈbuːn/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "babouches": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "巴布奇拖鞋（北非地区常见的尖头无后跟皮拖鞋）",
+          "en": "soft, pointed slippers without heels, traditionally worn in North Africa"
+        },
+        "sentences": [
+          {
+            "en": "He wears brown babouches at home.",
+            "role": "basic",
+            "zh": "他在家里穿棕色的巴布奇拖鞋。"
+          },
+          {
+            "en": "In the old market, craftsmen sell handmade babouches in bright colors.",
+            "role": "ext",
+            "zh": "在老市场里，工匠们出售颜色鲜艳的手工巴布奇拖鞋。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bəˈbuːʃɪz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "babs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "芭布斯（女子名，Babs 的常见拼写）",
+          "en": "a female given name, a short form of Barbara"
+        },
+        "sentences": [
+          {
+            "en": "Babs is my aunt's name.",
+            "role": "basic",
+            "zh": "芭布斯是我姑姑的名字。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bæbz/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "baby": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "宝宝，婴儿",
+          "en": "a very young child"
+        },
+        "sentences": [
+          {
+            "en": "The baby sleeps in the crib.",
+            "role": "basic",
+            "zh": "宝宝睡在婴儿床里。"
+          },
+          {
+            "en": "Affordable childcare helps parents of young babies return to work without placing excessive pressure on family finances.",
+            "role": "ext",
+            "zh": "负担得起的托育服务有助于婴儿的父母重返工作岗位，而不会给家庭财务带来过大压力。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbeɪbi/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "baby-sit": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "临时照看小孩",
+          "en": "To look after children while their parents are away."
+        },
+        "sentences": [
+          {
+            "en": "Could you baby-sit for us on Saturday evening?",
+            "role": "basic",
+            "zh": "你能在周六晚上帮我们照看孩子吗？"
+          },
+          {
+            "en": "Relatives who baby-sit regularly can reduce childcare costs and help parents remain in employment.",
+            "role": "ext",
+            "zh": "经常帮忙照看孩子的亲属可以降低育儿成本，帮助父母继续工作。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbeɪbɪsɪt/",
+      "us": "/ˈbeɪbɪˌsɪt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "word-atlas"
+  },
+  "baby-sitter": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "临时保姆",
+          "en": "Someone who temporarily looks after children while their parents are away"
+        },
+        "sentences": [
+          {
+            "en": "The baby-sitter read our daughter a story before bed.",
+            "role": "basic",
+            "zh": "临时保姆在睡前给我们女儿读了一个故事。"
+          },
+          {
+            "en": "Hiring a reliable baby-sitter can help parents balance occasional evening work with their family responsibilities.",
+            "role": "ext",
+            "zh": "雇用可靠的临时保姆，可以帮助父母兼顾偶尔的晚间工作和家庭责任。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbeɪbisɪtə/",
+      "us": "/ˈbeɪbisɪtər/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "word-atlas"
+  },
+  "babyhood": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "婴儿期；幼年时期",
+          "en": "the period of life when someone is a baby"
+        },
+        "sentences": [
+          {
+            "en": "She spent her babyhood in a small village.",
+            "role": "basic",
+            "zh": "她的婴儿期是在一个小村庄度过的。"
+          },
+          {
+            "en": "Many people have no clear memories of their babyhood, but old photographs can help them imagine what those early years were like.",
+            "role": "ext",
+            "zh": "许多人对自己婴儿期没有清晰的记忆，但老照片能帮助他们想象那些早年的生活是什么样子。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbeɪbihʊd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "babyish": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "幼稚的；孩子气的",
+          "en": "behaving or seeming like a baby; immature"
+        },
+        "sentences": [
+          {
+            "en": "Stop being so babyish and share your toys.",
+            "role": "basic",
+            "zh": "别这么孩子气，把玩具分享出来。"
+          },
+          {
+            "en": "His babyish complaints about the new rules annoyed his colleagues.",
+            "role": "ext",
+            "zh": "他对新规定那些幼稚的抱怨让同事们很烦。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbeɪbiɪʃ/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "babysat": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "照看（孩子）；担任临时保姆（babysit 的过去式和过去分词）",
+          "en": "past tense and past participle of babysit: to take care of a child for a short time"
+        },
+        "sentences": [
+          {
+            "en": "She babysat her little brother last night.",
+            "role": "basic",
+            "zh": "她昨晚照看了她的小弟弟。"
+          },
+          {
+            "en": "My cousin babysat for our neighbors while they went to a wedding.",
+            "role": "ext",
+            "zh": "邻居去参加婚礼时，我表姐替他们照看孩子。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbeɪbiˌsæt/",
+      "us": "/ˈbeɪbisæt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "babysit": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "当保姆；代人照看孩子",
+          "en": "to take care of children while their parents are away"
+        },
+        "sentences": [
+          {
+            "en": "I babysit my little cousin tonight.",
+            "role": "basic",
+            "zh": "今晚我照看我的小表弟。"
+          },
+          {
+            "en": "She often babysits for the neighbors on weekends.",
+            "role": "ext",
+            "zh": "她周末经常帮邻居照看孩子。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbeɪbisɪt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "babysits": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "临时照看（孩子）；当保姆",
+          "en": "to take care of a child temporarily, usually for payment"
+        },
+        "sentences": [
+          {
+            "en": "She babysits her little brother every Friday evening.",
+            "role": "basic",
+            "zh": "她每周五晚上照看她的弟弟。"
+          },
+          {
+            "en": "My neighbor often babysits for us when we have to work late.",
+            "role": "ext",
+            "zh": "我们不得不加班时，邻居经常帮我们照看孩子。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbeɪbisɪt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "babysitter": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "临时保姆；临时照看孩子的人",
+          "en": "A person who looks after children temporarily while the parents are away."
+        },
+        "sentences": [
+          {
+            "en": "The babysitter read a story while the children ate.",
+            "role": "basic",
+            "zh": "孩子们吃东西时，临时保姆给他们读了一个故事。"
+          },
+          {
+            "en": "Finding a reliable babysitter can help parents balance occasional evening commitments with their childcare responsibilities.",
+            "role": "ext",
+            "zh": "找到可靠的临时保姆，可以帮助父母兼顾偶尔的晚间事务和照顾孩子的责任。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbeɪbisɪtə/",
+      "us": "/ˈbeɪbisɪtər/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "babysitters": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "临时保姆（复数形式）",
+          "en": "people, especially young people, who are paid to take care of children for a short time"
+        },
+        "sentences": [
+          {
+            "en": "The babysitters are looking after the children tonight.",
+            "role": "basic",
+            "zh": "这些临时保姆今晚在照看孩子们。"
+          },
+          {
+            "en": "Many parents rely on experienced babysitters when they need to work late.",
+            "role": "ext",
+            "zh": "许多父母需要加班时，会依靠有经验的临时保姆。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbeɪbɪsɪtəz/",
+      "us": "/ˈbeɪbɪsɪtərz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "babysitting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "临时照看孩子（尤指婴儿或幼儿）",
+          "en": "the activity of taking care of a baby or young child, usually for a short time"
+        },
+        "sentences": [
+          {
+            "en": "She does babysitting on Saturday evenings.",
+            "role": "basic",
+            "zh": "她周六晚上做临时照看孩子的工作。"
+          },
+          {
+            "en": "Babysitting for two young children can be tiring, but it is also rewarding.",
+            "role": "ext",
+            "zh": "照看两个年幼的孩子可能会很累，但也很有成就感。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbeɪbisɪtɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "g'day": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你好；嗨（澳大利亚英语中的非正式问候语）",
+          "en": "an informal Australian greeting meaning hello"
+        },
+        "sentences": [
+          {
+            "en": "G'day, how are you?",
+            "role": "basic",
+            "zh": "你好，你怎么样？"
+          },
+          {
+            "en": "When I arrived at the farm, the owner smiled and said, \"G'day!\"",
+            "role": "ext",
+            "zh": "我到农场时，农场主微笑着说了声“你好！”"
+          }
+        ],
+        "pos": "interj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɡəˈdeɪ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "gdn": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "garden的书面缩略（用于地址、房屋广告等）",
+          "en": "written abbreviation for garden, used in addresses and property advertisements"
+        },
+        "sentences": [
+          {
+            "en": "The ad says the flat has a small gdn.",
+            "role": "basic",
+            "zh": "广告上说这套公寓有一个小花园。"
+          },
+          {
+            "en": "Please write your address as 12 Oak Road, gdn flat 2.",
+            "role": "ext",
+            "zh": "请把你的地址写成：橡树路12号，花园公寓2号。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdʒiː diː ˈen/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "gdns": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "花园（gardens 的缩写，常用于地址或地名）",
+          "en": "abbreviation for gardens, often used in addresses or place names"
+        },
+        "sentences": [
+          {
+            "en": "The sign says 'Rose Gdns' at the entrance.",
+            "role": "basic",
+            "zh": "入口处的牌子上写着“Rose Gdns”。"
+          },
+          {
+            "en": "Please send the letter to 12 Park Gdns, London.",
+            "role": "ext",
+            "zh": "请把信寄到伦敦 Park Gdns 12 号。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdʒiː diː en es/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "gdp": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "国内生产总值；“Gross Domestic Product”的缩写",
+          "en": "abbreviation for Gross Domestic Product: the total value of goods and services produced in a country in a particular period"
+        },
+        "sentences": [
+          {
+            "en": "GDP is an important measure of a country's economy.",
+            "role": "basic",
+            "zh": "GDP 是衡量一个国家经济的重要指标。"
+          },
+          {
+            "en": "The government reported that GDP grew by two percent last year, mainly because of higher consumer spending.",
+            "role": "ext",
+            "zh": "政府报告称，去年 GDP 增长了百分之二，主要原因是消费者支出增加。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdʒiː diː ˈpiː/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "gdps": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "国内生产总值（GDP）的复数形式，指多个国家或地区各自在一定时期内生产的所有最终商品和服务的市场价值总和",
+          "en": "the plural of GDP; the total market value of all final goods and services produced in several countries or regions in a given period"
+        },
+        "sentences": [
+          {
+            "en": "The report compares the GDPs of several Asian countries.",
+            "role": "basic",
+            "zh": "这份报告比较了几个亚洲国家的国内生产总值。"
+          },
+          {
+            "en": "Economists noted that the two countries' GDPs grew at different rates despite similar population sizes.",
+            "role": "ext",
+            "zh": "经济学家指出，尽管两国人口规模相近，但它们的国内生产总值增速不同。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdʒiː diː ˈpiːz/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

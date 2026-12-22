@@ -1,0 +1,125 @@
+{
+  "ok, dad": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "好的，爸爸（用于答应父亲）",
+          "en": "used to agree with or answer one's father"
+        },
+        "sentences": [
+          {
+            "en": "OK, Dad, I will do it now.",
+            "role": "basic",
+            "zh": "好的，爸爸，我现在就做。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌəʊˈkeɪ ˈdæd/",
+      "us": "/ˌoʊˈkeɪ ˈdæd/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ok. let's go.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "好的，我们走吧。",
+          "en": "Used to agree and suggest leaving now."
+        },
+        "sentences": [
+          {
+            "en": "OK, let's go.",
+            "role": "basic",
+            "zh": "好的，我们走吧。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌəʊˈkeɪ lets ˈɡəʊ/",
+      "us": "/ˌoʊˈkeɪ lets ˈɡoʊ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "okay k": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "可以的；不错的；没问题的",
+          "en": "acceptable, satisfactory, or fine"
+        },
+        "sentences": [
+          {
+            "en": "Is it okay if I open the window?",
+            "role": "basic",
+            "zh": "我可以打开窗户吗？"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "还可以；不错地",
+          "en": "in an acceptable or satisfactory way"
+        },
+        "sentences": [
+          {
+            "en": "She did okay on the test.",
+            "role": "basic",
+            "zh": "她考试考得还可以。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əʊˈkeɪ/",
+      "us": "/oʊˈkeɪ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "okey doke": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "好的，没问题（口语表达）",
+          "en": "used informally to agree or say that something is fine"
+        },
+        "sentences": [
+          {
+            "en": "Okey doke, I'll see you at six.",
+            "role": "basic",
+            "zh": "好的，六点见。"
+          },
+          {
+            "en": "Okey doke, if that's what you want, we can leave early.",
+            "role": "ext",
+            "zh": "好吧，如果你想要那样，我们可以早点走。"
+          }
+        ],
+        "pos": "interj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈəʊki ˈdəʊk/",
+      "us": "/ˈoʊki ˈdoʊk/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,403 @@
+{
+  "have": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有；拥有；持有",
+          "en": "to own, hold, or possess something"
+        },
+        "sentences": [
+          {
+            "en": "I have a new bike.",
+            "role": "basic",
+            "zh": "我有一辆新自行车。"
+          },
+          {
+            "en": "She has a lot of experience in teaching English.",
+            "role": "ext",
+            "zh": "她在英语教学方面有很多经验。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/hæv/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "have-nots": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "贫困者；无产者；穷人",
+          "en": "people who have very little money or few possessions, especially when contrasted with the rich"
+        },
+        "sentences": [
+          {
+            "en": "The new policy is meant to help the have-nots.",
+            "role": "basic",
+            "zh": "这项新政策旨在帮助穷人。"
+          },
+          {
+            "en": "In many cities, the gap between the haves and the have-nots continues to widen.",
+            "role": "ext",
+            "zh": "在许多城市，富人与穷人之间的差距持续扩大。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhævˌnɒts/",
+      "us": "/ˈhævˌnɑːts/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "haven": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "避难所；安宁之地",
+          "en": "a safe or peaceful place away from danger or trouble"
+        },
+        "sentences": [
+          {
+            "en": "Our little garden is a haven from city noise.",
+            "role": "basic",
+            "zh": "我们的小花园是远离城市喧嚣的一片宁静之地。"
+          },
+          {
+            "en": "Protected wetlands provide a safe haven for wildlife threatened by habitat loss and urban expansion.",
+            "role": "ext",
+            "zh": "受保护的湿地为受到栖息地丧失和城市扩张威胁的野生动物提供了安全庇护所。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈheɪvən/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "word-atlas"
+  },
+  "haven't": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "没有；还没有（have not 的缩写）",
+          "en": "short form of 'have not'"
+        },
+        "sentences": [
+          {
+            "en": "I haven't eaten breakfast yet.",
+            "role": "basic",
+            "zh": "我还没有吃早饭。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæv(ə)nt/",
+      "us": "/ˈhævənt/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "havens": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "避难所；安全的地方；避风港",
+          "en": "a safe place or shelter, especially from danger or bad weather"
+        },
+        "sentences": [
+          {
+            "en": "The small island is a haven for birds.",
+            "role": "basic",
+            "zh": "这个小岛是鸟类的避风港。"
+          },
+          {
+            "en": "After a long day at work, her quiet garden is a peaceful haven.",
+            "role": "ext",
+            "zh": "工作了一整天后，她安静的花园是一个宁静的避风港。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈheɪvən/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "havent": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "尚未；还没有（have not 的缩写，非正式用法）",
+          "en": "short form of 'have not', used especially in informal speech and writing"
+        },
+        "sentences": [
+          {
+            "en": "I haven't finished my homework yet.",
+            "role": "basic",
+            "zh": "我还没有完成作业。"
+          },
+          {
+            "en": "We haven't decided where to go for the holiday, so we're still comparing a few options.",
+            "role": "ext",
+            "zh": "我们还没决定假期去哪里，所以仍在比较几个选择。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhævnt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "haven’t": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "没有（have not 的缩写形式）",
+          "en": "short form of 'have not'"
+        },
+        "sentences": [
+          {
+            "en": "I haven’t eaten breakfast yet.",
+            "role": "basic",
+            "zh": "我还没吃早饭。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhævnt/",
+      "us": "/ˈhævənt/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "haversack": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "帆布背包；行军背包",
+          "en": "a canvas bag carried on the back or over the shoulder, especially by soldiers or hikers"
+        },
+        "sentences": [
+          {
+            "en": "He put some food and water in his haversack.",
+            "role": "basic",
+            "zh": "他把一些食物和水放进了帆布背包里。"
+          },
+          {
+            "en": "The old soldier still kept his worn haversack as a reminder of his years in the army.",
+            "role": "ext",
+            "zh": "那位老兵仍然保留着他那破旧的帆布背包，作为军旅岁月的纪念。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhævəsæk/",
+      "us": "/ˈhævərsæk/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "haversacks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指士兵或徒步者用的）帆布背包",
+          "en": "a canvas bag carried on the back or shoulder, especially by soldiers or hikers"
+        },
+        "sentences": [
+          {
+            "en": "The soldiers carried haversacks on their backs.",
+            "role": "basic",
+            "zh": "士兵们背着帆布背包。"
+          },
+          {
+            "en": "Before the long hike, she packed water and food into her haversack.",
+            "role": "ext",
+            "zh": "长途徒步前，她把水和食物装进了帆布背包。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhævəsæks/",
+      "us": "/ˈhævərˌsæks/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "haves": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "富人；有产者（常与 the 连用，与 the have-nots 相对）",
+          "en": "people who have wealth or material advantages, especially when contrasted with those who do not"
+        },
+        "sentences": [
+          {
+            "en": "The haves often live in safer neighborhoods than the have-nots.",
+            "role": "basic",
+            "zh": "富人通常比穷人住在更安全的社区。"
+          },
+          {
+            "en": "The debate over taxes often focuses on how much the haves should contribute to public services.",
+            "role": "ext",
+            "zh": "关于税收的争论常常集中在富人应为公共服务贡献多少。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "拥有；有（have 的第三人称单数现在时形式）",
+          "en": "third-person singular present form of have; possesses or owns"
+        },
+        "sentences": [
+          {
+            "en": "She haves a new bike.",
+            "role": "basic",
+            "zh": "她有一辆新自行车。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/hævz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "have（the）flu": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "得了流感",
+          "en": "to be infected with influenza; to have the flu"
+        },
+        "sentences": [
+          {
+            "en": "I have the flu, so I am staying home today.",
+            "role": "basic",
+            "zh": "我得了流感，所以今天待在家里。"
+          },
+          {
+            "en": "She had the flu last winter and missed a week of school.",
+            "role": "ext",
+            "zh": "她去年冬天得了流感，缺了一周的课。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/hæv ðə fluː/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "having": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有；拥有（have 的 -ing 形式）",
+          "en": "the -ing form of 'have', meaning to possess or own something"
+        },
+        "sentences": [
+          {
+            "en": "She is having a good time at the party.",
+            "role": "basic",
+            "zh": "她在聚会上玩得很开心。"
+          },
+          {
+            "en": "Having a clear goal can help you stay motivated.",
+            "role": "ext",
+            "zh": "拥有明确的目标能帮助你保持动力。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhævɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g5b-legacy"
+  },
+  "havoc": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大破坏；混乱",
+          "en": "great destruction or disorder"
+        },
+        "sentences": [
+          {
+            "en": "The storm caused havoc in the coastal town.",
+            "role": "basic",
+            "zh": "暴风雨给这个沿海小镇造成了巨大破坏。"
+          },
+          {
+            "en": "The sudden power outage wreaked havoc on the city's transport system.",
+            "role": "ext",
+            "zh": "突然停电严重扰乱了城市的交通系统。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhævək/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  }
+}

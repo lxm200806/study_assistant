@@ -1,0 +1,87 @@
+{
+  "ll": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "字母 L（小写为 l）",
+          "en": "the twelfth letter of the English alphabet, written L or l"
+        },
+        "sentences": [
+          {
+            "en": "The word \"lion\" starts with the letter L.",
+            "role": "basic",
+            "zh": "单词“lion”以字母 L 开头。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/el/"
+    },
+    "topic": "education",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "llama": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "美洲驼；羊驼",
+          "en": "a South American animal with a long neck and soft wool, related to the camel"
+        },
+        "sentences": [
+          {
+            "en": "The llama lives in the mountains of South America.",
+            "role": "basic",
+            "zh": "美洲驼生活在南美洲的山地。"
+          },
+          {
+            "en": "Visitors to the farm can feed the llamas and learn how their wool is used.",
+            "role": "ext",
+            "zh": "到农场的游客可以喂美洲驼，并了解它们的毛是如何被使用的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈlɑːmə/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "llamas": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "美洲驼（复数；一种生活在南美洲的哺乳动物，类似骆驼但体型较小）",
+          "en": "plural of llama: South American animals similar to camels but smaller"
+        },
+        "sentences": [
+          {
+            "en": "The llamas are eating grass in the field.",
+            "role": "basic",
+            "zh": "这些美洲驼正在田野里吃草。"
+          },
+          {
+            "en": "Visitors to the mountain village often take photos of the llamas carrying supplies.",
+            "role": "ext",
+            "zh": "到山村游览的人常常给那些驮着物资的美洲驼拍照。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈlɑːməz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

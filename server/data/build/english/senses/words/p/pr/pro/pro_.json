@@ -1,0 +1,65 @@
+{
+  "pro": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "职业选手；专业人士（尤指职业运动员）",
+          "en": "a person who does a job, especially a sport, as a profession rather than as a hobby"
+        },
+        "sentences": [
+          {
+            "en": "She is a tennis pro.",
+            "role": "basic",
+            "zh": "她是一名网球职业选手。"
+          },
+          {
+            "en": "After years of training, he finally turned pro.",
+            "role": "ext",
+            "zh": "经过多年训练，他终于转为职业选手。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/prəʊ/",
+      "us": "/proʊ/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "pro-": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（构成形容词或名词）表示“支持……的”，“赞成……的”",
+          "en": "used to form adjectives and nouns meaning in favor of or supporting something"
+        },
+        "sentences": [
+          {
+            "en": "The pro-environment group wants cleaner air in the city.",
+            "role": "basic",
+            "zh": "这个支持环保的团体希望城市里的空气更清洁。"
+          },
+          {
+            "en": "During the debate, the pro-reform side argued that the new rules would help small businesses.",
+            "role": "ext",
+            "zh": "在辩论中，支持改革的一方认为新规定会帮助小企业。"
+          }
+        ],
+        "pos": "prefix"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/prəʊ-/",
+      "us": "/proʊ-/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

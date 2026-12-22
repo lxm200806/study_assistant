@@ -1,0 +1,2826 @@
+{
+  "in ... sense": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在……意义上；从……意义上说",
+          "en": "used to say in what way or to what extent something is true"
+        },
+        "sentences": [
+          {
+            "en": "In a sense, he is right.",
+            "role": "basic",
+            "zh": "从某种意义上说，他是对的。"
+          },
+          {
+            "en": "In a broader sense, the project is about building trust, not just technology.",
+            "role": "ext",
+            "zh": "从更广泛的意义上说，这个项目关乎建立信任，而不仅仅是技术。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn sens/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in safety": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "安全地；在安全的状态下",
+          "en": "in a safe condition, without danger or harm"
+        },
+        "sentences": [
+          {
+            "en": "The children crossed the road in safety.",
+            "role": "basic",
+            "zh": "孩子们安全地过了马路。"
+          },
+          {
+            "en": "After the storm, the villagers were finally able to return home in safety.",
+            "role": "ext",
+            "zh": "暴风雨过后，村民们终于能够安全地返回家中。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn ˈseɪfti/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in sb's case": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "就某人的情况而言；在某人这种情况下",
+          "en": "as far as someone is concerned; in someone's particular situation"
+        },
+        "sentences": [
+          {
+            "en": "In my case, the bus is faster than the train.",
+            "role": "basic",
+            "zh": "就我的情况而言，坐公交车比坐火车更快。"
+          },
+          {
+            "en": "In her case, the doctor advised more rest because she had been working too hard.",
+            "role": "ext",
+            "zh": "就她的情况而言，医生建议多休息，因为她一直工作得太辛苦。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn ˈsʌmbədiz keɪs/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in sb's company": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在某人陪伴下；与某人在一起",
+          "en": "together with someone; in someone's presence"
+        },
+        "sentences": [
+          {
+            "en": "I feel safe in my mother's company.",
+            "role": "basic",
+            "zh": "和妈妈在一起时，我感到很安全。"
+          },
+          {
+            "en": "She is much more confident in her best friend's company than in a room full of strangers.",
+            "role": "ext",
+            "zh": "和最好的朋友在一起时，她比在一屋子陌生人面前自信得多。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn ˈsʌmbədiz ˈkʌmpəni/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in sb's opinion": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "依某人看来；在某人看来",
+          "en": "used to introduce someone's view or judgment"
+        },
+        "sentences": [
+          {
+            "en": "In my opinion, this book is very interesting.",
+            "role": "basic",
+            "zh": "在我看来，这本书很有趣。"
+          },
+          {
+            "en": "In the teacher's opinion, the students need more time to practice speaking.",
+            "role": "ext",
+            "zh": "在老师看来，学生们需要更多时间练习口语。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn ˈsʌmbədiz əˈpɪnjən/"
+    },
+    "topic": "thinking",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in sb.'s favour": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对某人有利；有利于某人",
+          "en": "giving someone an advantage or helping someone"
+        },
+        "sentences": [
+          {
+            "en": "The new rule is in our favour.",
+            "role": "basic",
+            "zh": "新规定对我们有利。"
+          },
+          {
+            "en": "The referee's decision was in the home team's favour, which made the visitors very angry.",
+            "role": "ext",
+            "zh": "裁判的判罚有利于主队，这让客队非常生气。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪn ˈsʌmbədiz ˈfeɪvə/",
+      "us": "/ɪn ˈsʌmbədiz ˈfeɪvər/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in sb.'s honour": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "为向某人表示敬意；为纪念某人",
+          "en": "in order to show respect or admiration for someone, or to commemorate someone"
+        },
+        "sentences": [
+          {
+            "en": "They held a party in their teacher's honour.",
+            "role": "basic",
+            "zh": "他们为老师举办了一场聚会，以表示敬意。"
+          },
+          {
+            "en": "The school planted a tree in the old headmaster's honour after he retired.",
+            "role": "ext",
+            "zh": "老校长退休后，学校种了一棵树来纪念他。"
+          }
+        ],
+        "pos": "prep."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪn ˈsʌmbədiz ˈɒnə(r)/",
+      "us": "/ɪn ˈsʌmbədiz ˈɑːnər/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in sb.'s possession": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "归某人所有；由某人持有",
+          "en": "owned by or held by someone"
+        },
+        "sentences": [
+          {
+            "en": "The old watch is in my grandfather's possession.",
+            "role": "basic",
+            "zh": "这块旧手表归我祖父所有。"
+          },
+          {
+            "en": "The police found the stolen painting in the suspect's possession.",
+            "role": "ext",
+            "zh": "警方发现那幅被盗的画在嫌疑人手中。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn ˈsʌmbədiz pəˈzeʃn/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in search of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "寻找；试图寻找或寻求",
+          "en": "trying to find or obtain someone or something"
+        },
+        "sentences": [
+          {
+            "en": "The police are in search of the missing boy.",
+            "role": "basic",
+            "zh": "警方正在寻找那个失踪的男孩。"
+          },
+          {
+            "en": "Many young people move to big cities in search of better job opportunities.",
+            "role": "ext",
+            "zh": "许多年轻人搬到大城市，寻找更好的工作机会。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪn ˈsɜːtʃ əv/",
+      "us": "/ɪn ˈsɜrtʃ əv/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in season": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "当季的；正当时的",
+          "en": "available or suitable at a particular time of year"
+        },
+        "sentences": [
+          {
+            "en": "Strawberries are in season in summer.",
+            "role": "basic",
+            "zh": "草莓在夏天当季。"
+          },
+          {
+            "en": "The restaurant changes its menu to use vegetables that are in season.",
+            "role": "ext",
+            "zh": "这家餐厅会根据当季蔬菜调整菜单。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn ˈsiːz(ə)n/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in second place": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "处于第二名；排名第二",
+          "en": "ranking second in a competition, list, or comparison"
+        },
+        "sentences": [
+          {
+            "en": "Our team is in second place after the first round.",
+            "role": "basic",
+            "zh": "第一轮比赛后，我们队处于第二名。"
+          },
+          {
+            "en": "Although she was in second place for most of the race, she kept pushing and finished strongly.",
+            "role": "ext",
+            "zh": "尽管她在比赛的大部分时间里都处于第二名，但她一直坚持，最终有力地完成了比赛。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn ˈsekənd pleɪs/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in seconds": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在几秒钟内；很快地",
+          "en": "in a very short time; within a few seconds"
+        },
+        "sentences": [
+          {
+            "en": "The computer starts in seconds.",
+            "role": "basic",
+            "zh": "这台电脑几秒钟就能启动。"
+          },
+          {
+            "en": "After the update, the app opened in seconds instead of taking nearly a minute.",
+            "role": "ext",
+            "zh": "更新之后，这个应用几秒钟就打开了，而不是像以前那样要花将近一分钟。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn ˈsekəndz/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in secret": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "偷偷地；秘密地",
+          "en": "without other people knowing; secretly"
+        },
+        "sentences": [
+          {
+            "en": "They met in secret after school.",
+            "role": "basic",
+            "zh": "他们放学后偷偷见面。"
+          },
+          {
+            "en": "The two companies negotiated in secret for months before announcing the deal.",
+            "role": "ext",
+            "zh": "这两家公司在宣布交易前秘密谈判了数月。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn ˈsiːkrət/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in sections": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "分段地；分部分地",
+          "en": "in separate parts or sections"
+        },
+        "sentences": [
+          {
+            "en": "The book is printed in sections.",
+            "role": "basic",
+            "zh": "这本书是分段印刷的。"
+          },
+          {
+            "en": "The report was released in sections over several weeks.",
+            "role": "ext",
+            "zh": "这份报告在几周内分部分发布。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn ˈsekʃənz/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in service": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在使用中；运行中",
+          "en": "being used or operating"
+        },
+        "sentences": [
+          {
+            "en": "The old bus is still in service.",
+            "role": "basic",
+            "zh": "那辆旧公交车仍在使用中。"
+          },
+          {
+            "en": "The new train will be in service next month.",
+            "role": "ext",
+            "zh": "新列车将于下个月投入运行。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪn ˈsɜːvɪs/",
+      "us": "/ɪn ˈsɜːrvɪs/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in session": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在开会；在开庭；正在举行会议",
+          "en": "officially meeting or conducting business, especially of a court, parliament, or other formal body"
+        },
+        "sentences": [
+          {
+            "en": "The court is in session this morning.",
+            "role": "basic",
+            "zh": "法庭今天上午开庭。"
+          },
+          {
+            "en": "Parliament will be in session until late June, so the committee hopes to raise the issue before then.",
+            "role": "ext",
+            "zh": "议会将开会到六月底，因此委员会希望在那之前提出这个问题。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn ˈseʃ(ə)n/"
+    },
+    "topic": "government",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in shape": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "身体状态好；健康",
+          "en": "healthy and physically fit"
+        },
+        "sentences": [
+          {
+            "en": "She exercises every day to stay in shape.",
+            "role": "basic",
+            "zh": "她每天锻炼以保持健康。"
+          },
+          {
+            "en": "After months of training, he is finally in shape for the race.",
+            "role": "ext",
+            "zh": "经过几个月的训练，他终于达到了参加比赛的良好身体状态。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn ʃeɪp/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in shapes of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "呈……的形状；以……的形式",
+          "en": "having the form or appearance of something"
+        },
+        "sentences": [
+          {
+            "en": "The cloud is in the shape of a heart.",
+            "role": "basic",
+            "zh": "那朵云呈心形。"
+          },
+          {
+            "en": "The garden was designed in the shape of a star, attracting many visitors.",
+            "role": "ext",
+            "zh": "这座花园被设计成星形，吸引了许多游客。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn ðə ʃeɪp əv/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in shifts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "轮班地；分班进行",
+          "en": "in groups taking turns, one after another"
+        },
+        "sentences": [
+          {
+            "en": "The workers clean the factory in shifts.",
+            "role": "basic",
+            "zh": "工人们轮班打扫工厂。"
+          },
+          {
+            "en": "During the festival, volunteers worked in shifts to guide visitors and keep the streets safe.",
+            "role": "ext",
+            "zh": "节日期间，志愿者们轮班工作，为游客指路并维护街道安全。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn ʃɪfts/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in shock": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "处于震惊中；处于休克状态",
+          "en": "experiencing great surprise or distress; also in a medical state of shock"
+        },
+        "sentences": [
+          {
+            "en": "She was in shock after hearing the bad news.",
+            "role": "basic",
+            "zh": "听到这个坏消息后，她惊呆了。"
+          },
+          {
+            "en": "The whole village was in shock when the old bridge collapsed overnight.",
+            "role": "ext",
+            "zh": "那座老桥一夜之间坍塌，整个村子都震惊了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪn ʃɒk/",
+      "us": "/ɪn ʃɑːk/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in shock and disbelief": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "震惊和难以置信",
+          "en": "feeling very shocked and unable to believe what has happened"
+        },
+        "sentences": [
+          {
+            "en": "She was in shock and disbelief when she heard the news.",
+            "role": "basic",
+            "zh": "听到这个消息时，她既震惊又难以置信。"
+          },
+          {
+            "en": "The whole town was in shock and disbelief after the factory suddenly closed.",
+            "role": "ext",
+            "zh": "工厂突然关闭后，整个镇子的人都震惊不已，难以置信。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪn ʃɒk ənd ˌdɪsbɪˈliːf/",
+      "us": "/ɪn ʃɑːk ənd ˌdɪsbɪˈliːf/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in short": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "简而言之；总之",
+          "en": "used to introduce a brief summary of what has been said"
+        },
+        "sentences": [
+          {
+            "en": "In short, the plan is too expensive.",
+            "role": "basic",
+            "zh": "简而言之，这个计划太贵了。"
+          },
+          {
+            "en": "The report is long, but in short, it says the project needs more time and money.",
+            "role": "ext",
+            "zh": "这份报告很长，但简而言之，它说这个项目需要更多时间和资金。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪn ʃɔːt/",
+      "us": "/ɪn ʃɔːrt/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in short supply": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "供应不足；短缺",
+          "en": "available in too small an amount to meet demand"
+        },
+        "sentences": [
+          {
+            "en": "Fresh water is in short supply in many dry areas.",
+            "role": "basic",
+            "zh": "在许多干旱地区，淡水供应不足。"
+          },
+          {
+            "en": "During the holiday season, experienced staff are often in short supply, so the store hires temporary workers.",
+            "role": "ext",
+            "zh": "节假日期间，有经验的员工往往供不应求，因此这家商店会雇用临时工。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪn ʃɔːt səˈplaɪ/",
+      "us": "/ɪn ʃɔːrt səˈplaɪ/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in sight": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "看得见的；在视野内的",
+          "en": "able to be seen; within view"
+        },
+        "sentences": [
+          {
+            "en": "The sea is in sight from our window.",
+            "role": "basic",
+            "zh": "从我们的窗户可以看到大海。"
+          },
+          {
+            "en": "After hours of walking, the village finally came in sight.",
+            "role": "ext",
+            "zh": "走了几个小时后，那个村庄终于出现在视野中。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn saɪt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in silence": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "安静地；沉默地",
+          "en": "without speaking or making noise"
+        },
+        "sentences": [
+          {
+            "en": "They ate dinner in silence.",
+            "role": "basic",
+            "zh": "他们安静地吃晚饭。"
+          },
+          {
+            "en": "The students listened to the teacher in silence.",
+            "role": "ext",
+            "zh": "学生们安静地听老师讲课。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn ˈsaɪləns/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in simple terms": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "简单来说；用简单易懂的方式说",
+          "en": "used to explain something in a simple and easy-to-understand way"
+        },
+        "sentences": [
+          {
+            "en": "In simple terms, the machine helps us save time.",
+            "role": "basic",
+            "zh": "简单来说，这台机器帮我们节省时间。"
+          },
+          {
+            "en": "In simple terms, the new policy means that more families will receive financial support.",
+            "role": "ext",
+            "zh": "简单来说，这项新政策意味着更多家庭将获得经济支持。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪn ˈsɪmp(ə)l tɜːmz/",
+      "us": "/ɪn ˈsɪmp(ə)l tɜːrmz/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in situ": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在原地；在原来的位置",
+          "en": "in the original place or position, without being moved"
+        },
+        "sentences": [
+          {
+            "en": "The workers repaired the bridge in situ.",
+            "role": "basic",
+            "zh": "工人们在原地修复了这座桥。"
+          },
+          {
+            "en": "The scientists studied the ancient plants in situ rather than removing them from the site.",
+            "role": "ext",
+            "zh": "科学家们就地研究这些古代植物，而不是把它们从现场移走。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɪn ˈsɪtjuː/",
+      "us": "/ˌɪn ˈsaɪtuː/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in some aspect": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在某个方面；从某个角度来看",
+          "en": "in one particular respect or from one point of view"
+        },
+        "sentences": [
+          {
+            "en": "In some aspect, the new plan is better than the old one.",
+            "role": "basic",
+            "zh": "在某个方面，新计划比旧计划更好。"
+          },
+          {
+            "en": "Although the two cities are very different, they are similar in some aspect of their public transport systems.",
+            "role": "ext",
+            "zh": "尽管这两座城市差别很大，但它们的公共交通系统在某个方面是相似的。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn sʌm ˈæspekt/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in some case": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在某些情况下",
+          "en": "in certain situations; sometimes"
+        },
+        "sentences": [
+          {
+            "en": "In some cases, the bus is late.",
+            "role": "basic",
+            "zh": "在某些情况下，公交车会晚点。"
+          },
+          {
+            "en": "In some cases, students may need extra help with their homework.",
+            "role": "ext",
+            "zh": "在某些情况下，学生做作业时可能需要额外帮助。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn sʌm ˈkeɪsɪz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in some cases": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在某些情况下；有时候",
+          "en": "in certain situations or under certain conditions"
+        },
+        "sentences": [
+          {
+            "en": "In some cases, the bus is late.",
+            "role": "basic",
+            "zh": "在某些情况下，公交车会晚点。"
+          },
+          {
+            "en": "In some cases, patients may need to stay in hospital for a few more days.",
+            "role": "ext",
+            "zh": "在某些情况下，病人可能需要多住院几天。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn sʌm ˈkeɪsɪz/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in some ways": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在某些方面；在某种程度上",
+          "en": "in certain respects; to some extent"
+        },
+        "sentences": [
+          {
+            "en": "In some ways, this city is like my hometown.",
+            "role": "basic",
+            "zh": "在某些方面，这座城市和我的家乡很像。"
+          },
+          {
+            "en": "In some ways, working from home is more convenient, but it can also make it harder to separate work from personal life.",
+            "role": "ext",
+            "zh": "在某些方面，居家办公更方便，但也可能让人更难把工作和个人生活分开。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn sʌm weɪz/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in someone's honour": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "向…表示敬意；为纪念某人",
+          "en": "to show respect for someone or to commemorate someone"
+        },
+        "sentences": [
+          {
+            "en": "They held a party in their teacher's honour.",
+            "role": "basic",
+            "zh": "他们为老师举办了一场聚会，向她表示敬意。"
+          },
+          {
+            "en": "The concert was organized in the late musician's honour, and all the money raised went to a local music school.",
+            "role": "ext",
+            "zh": "这场音乐会是为纪念那位已故音乐家而举办的，筹得的全部款项都捐给了一所当地音乐学校。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪn ˈsʌmwʌnz ˈɒnə(r)/",
+      "us": "/ɪn ˈsʌmwʌnz ˈɑːnər/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in south america": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在南美洲",
+          "en": "located in or happening in South America"
+        },
+        "sentences": [
+          {
+            "en": "There are many rainforests in South America.",
+            "role": "basic",
+            "zh": "南美洲有许多雨林。"
+          },
+          {
+            "en": "Scientists are studying how climate change affects farming in South America.",
+            "role": "ext",
+            "zh": "科学家正在研究气候变化如何影响南美洲的农业。"
+          }
+        ],
+        "pos": "prep. phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn ˌsaʊθ əˈmerɪkə/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in south korea": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在韩国",
+          "en": "in the country of South Korea"
+        },
+        "sentences": [
+          {
+            "en": "My cousin lives in South Korea.",
+            "role": "basic",
+            "zh": "我的表姐住在韩国。"
+          },
+          {
+            "en": "Many tourists visit Seoul when they travel in South Korea.",
+            "role": "ext",
+            "zh": "许多游客在韩国旅行时会去首尔。"
+          }
+        ],
+        "pos": "prep. phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪn ˌsaʊθ kəˈrɪə/",
+      "us": "/ɪn ˌsaʊθ kəˈriə/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in space": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在太空中；在宇宙空间里",
+          "en": "in the area beyond Earth's atmosphere; in outer space"
+        },
+        "sentences": [
+          {
+            "en": "The astronauts are working in space.",
+            "role": "basic",
+            "zh": "宇航员们正在太空中工作。"
+          },
+          {
+            "en": "Scientists are studying how plants grow in space.",
+            "role": "ext",
+            "zh": "科学家们正在研究植物在太空中如何生长。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn speɪs/"
+    },
+    "topic": "science",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in spite of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "尽管；虽然",
+          "en": "despite; without being prevented by"
+        },
+        "sentences": [
+          {
+            "en": "In spite of the rain, we went for a walk.",
+            "role": "basic",
+            "zh": "尽管下雨，我们还是去散步了。"
+          },
+          {
+            "en": "In spite of his lack of experience, he handled the difficult situation calmly and won the team's respect.",
+            "role": "ext",
+            "zh": "尽管缺乏经验，他还是冷静地处理了这个困难的局面，并赢得了团队的尊重。"
+          }
+        ],
+        "pos": "prep. phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn spaɪt əv/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in step": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "步调一致；（引申）协调一致，同步",
+          "en": "moving at the same pace as others; (figurative) acting or progressing in agreement with others"
+        },
+        "sentences": [
+          {
+            "en": "The soldiers walked in step along the road.",
+            "role": "basic",
+            "zh": "士兵们沿着道路步调一致地行进。"
+          },
+          {
+            "en": "To keep the team in step with the new schedule, we need to update everyone on the changes.",
+            "role": "ext",
+            "zh": "为了让团队与新日程保持同步，我们需要向所有人通报这些变化。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn step/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in stitches": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "笑得前仰后合；捧腹大笑",
+          "en": "laughing very hard and unable to stop"
+        },
+        "sentences": [
+          {
+            "en": "Everyone was in stitches after hearing his funny story.",
+            "role": "basic",
+            "zh": "听完他讲的有趣故事，大家都笑得前仰后合。"
+          },
+          {
+            "en": "The comedian's impression of the teacher had the whole audience in stitches.",
+            "role": "ext",
+            "zh": "那位喜剧演员模仿老师的样子，让全场观众捧腹大笑。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn ˈstɪtʃɪz/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in stock": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有库存；有现货",
+          "en": "available to buy or use immediately because it is kept in a shop or warehouse"
+        },
+        "sentences": [
+          {
+            "en": "The blue jacket is in stock.",
+            "role": "basic",
+            "zh": "那件蓝色夹克有现货。"
+          },
+          {
+            "en": "Please check whether the item is in stock before you place your order.",
+            "role": "ext",
+            "zh": "下单前请确认该商品是否有库存。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪn stɒk/",
+      "us": "/ɪn stɑːk/"
+    },
+    "topic": "economy",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in store": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "贮藏着；准备着；即将发生",
+          "en": "kept ready for future use; about to happen"
+        },
+        "sentences": [
+          {
+            "en": "There is a surprise in store for you.",
+            "role": "basic",
+            "zh": "有一个惊喜在等着你。"
+          },
+          {
+            "en": "The shop has more winter coats in store for the coming season.",
+            "role": "ext",
+            "zh": "这家商店为即将到来的季节储备了更多冬季外套。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪn stɔː(r)/",
+      "us": "/ɪn stɔːr/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in store for sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "为某人准备着；某人即将面对",
+          "en": "waiting to happen to someone; what someone will soon experience"
+        },
+        "sentences": [
+          {
+            "en": "Who knows what is in store for us?",
+            "role": "basic",
+            "zh": "谁知道我们将会面对什么呢？"
+          },
+          {
+            "en": "After years of hard work, a bright future is in store for her.",
+            "role": "ext",
+            "zh": "经过多年的努力，一个光明的未来正等着她。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪn stɔː fɔː ˈsʌmbədi/",
+      "us": "/ɪn stɔːr fɔːr ˈsʌmbədi/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in style": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "时髦的；流行的",
+          "en": "fashionable or popular at the present time"
+        },
+        "sentences": [
+          {
+            "en": "Her new dress is in style this summer.",
+            "role": "basic",
+            "zh": "她的新裙子今年夏天很时髦。"
+          },
+          {
+            "en": "Short jackets are in style again, so many young people are buying them.",
+            "role": "ext",
+            "zh": "短夹克又流行起来了，所以很多年轻人都在买。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn staɪl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in such a hurry": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "如此匆忙的；急急忙忙的",
+          "en": "moving or acting very quickly because of a lack of time"
+        },
+        "sentences": [
+          {
+            "en": "She was in such a hurry that she forgot her keys.",
+            "role": "basic",
+            "zh": "她太匆忙了，以至于忘了带钥匙。"
+          },
+          {
+            "en": "He was in such a hurry to catch the train that he left his umbrella on the bus.",
+            "role": "ext",
+            "zh": "他急着赶火车，结果把伞落在了公交车上。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪn sʌtʃ ə ˈhʌri/",
+      "us": "/ɪn sʌtʃ ə ˈhɜːri/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in suits": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "穿着西装（的）",
+          "en": "wearing suits"
+        },
+        "sentences": [
+          {
+            "en": "The two men in suits are waiting outside.",
+            "role": "basic",
+            "zh": "那两个穿西装的男人在外面等着。"
+          },
+          {
+            "en": "At the conference, most of the speakers were in suits, while a few chose more casual clothes.",
+            "role": "ext",
+            "zh": "在会议上，大多数发言者都穿着西装，而少数人选择了更休闲的服装。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn suːts/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in sum": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "总之；总而言之",
+          "en": "used to introduce a summary of what has been said"
+        },
+        "sentences": [
+          {
+            "en": "In sum, the plan is simple and useful.",
+            "role": "basic",
+            "zh": "总之，这个计划简单又实用。"
+          },
+          {
+            "en": "In sum, the report shows that the new policy has helped many families, although some problems remain.",
+            "role": "ext",
+            "zh": "总而言之，这份报告表明新政策帮助了许多家庭，尽管仍存在一些问题。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn sʌm/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in summary": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "总的来说；总之",
+          "en": "used to introduce a brief statement of the main points"
+        },
+        "sentences": [
+          {
+            "en": "In summary, the plan is simple and cheap.",
+            "role": "basic",
+            "zh": "总之，这个计划简单又便宜。"
+          },
+          {
+            "en": "In summary, the report shows that the new system saves time but costs more money.",
+            "role": "ext",
+            "zh": "总的来说，这份报告表明新系统节省时间，但花费更多。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn ˈsʌməri/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in support of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "支持；支援",
+          "en": "showing approval of or giving help to someone or something"
+        },
+        "sentences": [
+          {
+            "en": "Many students came to the meeting in support of the new library.",
+            "role": "basic",
+            "zh": "许多学生来参加会议，支持新图书馆。"
+          },
+          {
+            "en": "The local community organized a fundraising event in support of families affected by the flood.",
+            "role": "ext",
+            "zh": "当地社区组织了一场筹款活动，以支援受洪水影响的家庭。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪn səˈpɔːt əv/",
+      "us": "/ɪn səˈpɔːrt əv/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in surprise": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "惊讶地；吃惊地",
+          "en": "in a state of surprise; with surprise"
+        },
+        "sentences": [
+          {
+            "en": "She looked up in surprise when she heard her name.",
+            "role": "basic",
+            "zh": "听到自己的名字时，她惊讶地抬起头。"
+          },
+          {
+            "en": "He stared at the letter in surprise, unable to believe what he had just read.",
+            "role": "ext",
+            "zh": "他惊讶地盯着那封信，不敢相信自己刚刚读到的内容。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪn səˈpraɪz/",
+      "us": "/ɪn sərˈpraɪz/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in sydney": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在悉尼",
+          "en": "in the city of Sydney"
+        },
+        "sentences": [
+          {
+            "en": "My aunt lives in Sydney.",
+            "role": "basic",
+            "zh": "我姑姑住在悉尼。"
+          }
+        ],
+        "pos": "prep. phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn ˈsɪdni/"
+    },
+    "topic": "travel",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in sympathy with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "同情；赞成，支持",
+          "en": "feeling sympathy for someone, or agreeing with and supporting an idea or action"
+        },
+        "sentences": [
+          {
+            "en": "Many people are in sympathy with the workers.",
+            "role": "basic",
+            "zh": "许多人同情这些工人。"
+          },
+          {
+            "en": "The mayor said he was in sympathy with the residents' concerns about the new road.",
+            "role": "ext",
+            "zh": "市长表示他赞同居民对新道路的担忧。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn ˈsɪmpəθi wɪð/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "insect dog": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "昆虫犬（指以昆虫为食或与昆虫有关的狗，非固定短语）",
+          "en": "a dog that eats insects or is associated with insects; not a standard fixed phrase"
+        },
+        "sentences": [
+          {
+            "en": "The insect dog is eating bugs in the garden.",
+            "role": "basic",
+            "zh": "那只昆虫犬正在花园里吃虫子。"
+          },
+          {
+            "en": "Some people call a dog that hunts insects an insect dog, but the phrase is not common.",
+            "role": "ext",
+            "zh": "有些人把捕食昆虫的狗称为“昆虫犬”，但这个说法并不常见。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɪnsekt dɒɡ/",
+      "us": "/ˈɪnsekt dɔːɡ/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "insect house": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "昆虫屋（供昆虫栖息或观察的小型结构）",
+          "en": "a small structure or shelter designed for insects to live in or be observed"
+        },
+        "sentences": [
+          {
+            "en": "We built an insect house in the garden.",
+            "role": "basic",
+            "zh": "我们在花园里建了一个昆虫屋。"
+          },
+          {
+            "en": "The insect house is made of wood and filled with small holes where bees can nest.",
+            "role": "ext",
+            "zh": "这个昆虫屋由木头制成，里面有许多小孔，蜜蜂可以在那里筑巢。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɪnsekt haʊs/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "insect house zoo": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "昆虫馆（动物园内）",
+          "en": "a building or area in a zoo where insects are kept and displayed"
+        },
+        "sentences": [
+          {
+            "en": "The insect house zoo is near the entrance.",
+            "role": "basic",
+            "zh": "动物园里的昆虫馆在入口附近。"
+          },
+          {
+            "en": "Visitors to the insect house zoo can see butterflies, beetles, and other small creatures up close.",
+            "role": "ext",
+            "zh": "来到动物园昆虫馆的游客可以近距离观察蝴蝶、甲虫和其他小生物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɪnsekt haʊs zuː/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "insect museum": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "昆虫博物馆",
+          "en": "a museum that displays insects and related information"
+        },
+        "sentences": [
+          {
+            "en": "We visited an insect museum on Sunday.",
+            "role": "basic",
+            "zh": "我们星期天参观了一家昆虫博物馆。"
+          },
+          {
+            "en": "The insect museum has a large collection of butterflies and beetles.",
+            "role": "ext",
+            "zh": "这家昆虫博物馆收藏了大量蝴蝶和甲虫。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɪnsekt mjuˈziːəm/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "insect museum of west china": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "中国西部昆虫博物馆",
+          "en": "a museum in western China that displays insect specimens and related exhibits"
+        },
+        "sentences": [
+          {
+            "en": "We visited the Insect Museum of West China on Sunday.",
+            "role": "basic",
+            "zh": "我们星期天参观了中国西部昆虫博物馆。"
+          },
+          {
+            "en": "The Insect Museum of West China has a large collection of butterfly specimens, which attracts many students and researchers.",
+            "role": "ext",
+            "zh": "中国西部昆虫博物馆收藏了大量蝴蝶标本，吸引了许多学生和研究人员。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɪnsekt mjuˈziːəm əv west ˈtʃaɪnə/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "insect repellent": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "驱虫剂",
+          "en": "a substance used to keep insects away"
+        },
+        "sentences": [
+          {
+            "en": "We bought insect repellent for our camping trip.",
+            "role": "basic",
+            "zh": "我们为露营旅行买了驱虫剂。"
+          },
+          {
+            "en": "The insect repellent kept the mosquitoes away during the hike.",
+            "role": "ext",
+            "zh": "徒步时，驱虫剂让蚊子远离了我们。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɪnsekt rɪˈpelənt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inside out": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "里外反；彻底地",
+          "en": "with the inner side turned outward; completely or thoroughly"
+        },
+        "sentences": [
+          {
+            "en": "He put his sweater on inside out.",
+            "role": "basic",
+            "zh": "他把毛衣里外穿反了。"
+          },
+          {
+            "en": "After the long trip, she knew the city inside out.",
+            "role": "ext",
+            "zh": "长途旅行之后，她对这座城市了如指掌。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɪnˈsaɪd aʊt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inside the cage": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在笼子里",
+          "en": "inside a cage"
+        },
+        "sentences": [
+          {
+            "en": "The bird is inside the cage.",
+            "role": "basic",
+            "zh": "那只鸟在笼子里。"
+          },
+          {
+            "en": "The zookeeper checked that the injured animal was safely inside the cage before closing the gate.",
+            "role": "ext",
+            "zh": "动物园管理员在关门前确认受伤的动物安全地待在笼子里。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈsaɪd ðə keɪdʒ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inside the den": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在兽穴（或窝）里面",
+          "en": "inside the den or shelter of an animal"
+        },
+        "sentences": [
+          {
+            "en": "The fox is sleeping inside the den.",
+            "role": "basic",
+            "zh": "狐狸正在窝里睡觉。"
+          },
+          {
+            "en": "The researchers waited quietly outside until the cubs were safely inside the den.",
+            "role": "ext",
+            "zh": "研究人员在外面安静地等待，直到幼崽们安全地回到窝里。"
+          }
+        ],
+        "pos": "prep. phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈsaɪd ðə den/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "insider trading": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "内幕交易",
+          "en": "the illegal practice of trading a company's shares using secret information not available to the public"
+        },
+        "sentences": [
+          {
+            "en": "Insider trading is against the law in many countries.",
+            "role": "basic",
+            "zh": "内幕交易在许多国家是违法的。"
+          },
+          {
+            "en": "The manager was arrested for insider trading after he bought shares using confidential information about the company's upcoming merger.",
+            "role": "ext",
+            "zh": "这名经理利用有关公司即将合并的机密信息购买股票，因内幕交易被捕。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɪnsaɪdə ˌtreɪdɪŋ/",
+      "us": "/ˈɪnsaɪdər ˌtreɪdɪŋ/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "insist on": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "坚持；坚决要求",
+          "en": "to demand something firmly or continue to do something despite opposition"
+        },
+        "sentences": [
+          {
+            "en": "She insists on paying for dinner.",
+            "role": "basic",
+            "zh": "她坚持要付晚餐的钱。"
+          },
+          {
+            "en": "The manager insisted on checking every detail before the report was sent.",
+            "role": "ext",
+            "zh": "经理坚持在报告发出前检查每一个细节。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈsɪst ɒn/",
+      "us": "/ɪnˈsɪst ɑːn/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "insist on sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "坚持要求；坚决主张",
+          "en": "to demand or state something firmly and refuse to change your mind"
+        },
+        "sentences": [
+          {
+            "en": "She insists on paying for dinner.",
+            "role": "basic",
+            "zh": "她坚持要付晚餐的钱。"
+          },
+          {
+            "en": "The manager insisted on checking every detail before the report was sent.",
+            "role": "ext",
+            "zh": "经理坚持在报告发出前检查每一个细节。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈsɪst ɒn ˈsʌmθɪŋ/",
+      "us": "/ɪnˈsɪst ɑːn ˈsʌmθɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "insist that": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "坚持（认为）；坚决要求",
+          "en": "to say firmly that something is true or must be done"
+        },
+        "sentences": [
+          {
+            "en": "She insists that she is right.",
+            "role": "basic",
+            "zh": "她坚持认为自己是对的。"
+          },
+          {
+            "en": "The manager insisted that everyone arrive on time for the meeting.",
+            "role": "ext",
+            "zh": "经理坚决要求每个人准时到会。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈsɪst ðæt/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "insist upon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "坚持；坚决要求",
+          "en": "to demand or maintain something firmly"
+        },
+        "sentences": [
+          {
+            "en": "She insists upon paying for dinner.",
+            "role": "basic",
+            "zh": "她坚持要付晚餐的钱。"
+          },
+          {
+            "en": "The manager insisted upon checking every detail before the report was sent.",
+            "role": "ext",
+            "zh": "经理坚持在报告发出前检查每一个细节。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈsɪst əˈpɒn/",
+      "us": "/ɪnˈsɪst əˈpɑːn/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "insofar as": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在…的范围内；到…的程度；只要",
+          "en": "to the extent that; in the degree that"
+        },
+        "sentences": [
+          {
+            "en": "Insofar as I know, the meeting is still on Friday.",
+            "role": "basic",
+            "zh": "据我所知，会议仍在周五举行。"
+          },
+          {
+            "en": "The plan is acceptable insofar as it does not increase costs.",
+            "role": "ext",
+            "zh": "只要该计划不增加成本，它就是可以接受的。"
+          }
+        ],
+        "pos": "conj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɪnsəʊˈfɑːr əz/",
+      "us": "/ˌɪnsoʊˈfɑːr əz/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inspector fix": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "检查员修理；检查员解决问题（非固定短语，按字面理解）",
+          "en": "an inspector's repair or solution; not a fixed English phrase, understood literally"
+        },
+        "sentences": [
+          {
+            "en": "The inspector fix was simple and quick.",
+            "role": "basic",
+            "zh": "检查员的修理简单又迅速。"
+          },
+          {
+            "en": "After the safety check, the inspector fix involved replacing a loose wire.",
+            "role": "ext",
+            "zh": "安全检查之后，检查员的修理工作包括更换一根松动的电线。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈspektə fɪks/",
+      "us": "/ɪnˈspektər fɪks/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inspire ... to do sth.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "激励……做某事；启发……做某事",
+          "en": "to make someone feel encouraged or motivated to do something"
+        },
+        "sentences": [
+          {
+            "en": "Her story inspired me to study harder.",
+            "role": "basic",
+            "zh": "她的故事激励我更加努力学习。"
+          },
+          {
+            "en": "The teacher's enthusiasm inspired the students to ask more questions in class.",
+            "role": "ext",
+            "zh": "老师的热情激励学生们在课堂上提出更多问题。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈspaɪə ... tə duː ˈsʌmθɪŋ/",
+      "us": "/ɪnˈspaɪr ... tə duː ˈsʌmθɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inspire one's imagination": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "激发某人的想象力",
+          "en": "to make someone's imagination more active or creative"
+        },
+        "sentences": [
+          {
+            "en": "The story inspired the children's imagination.",
+            "role": "basic",
+            "zh": "这个故事激发了孩子们的想象力。"
+          },
+          {
+            "en": "Walking through the old town inspired my imagination and gave me ideas for a painting.",
+            "role": "ext",
+            "zh": "漫步在老城区激发了我的想象力，也给了我绘画的灵感。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈspaɪə wʌnz ɪˌmædʒɪˈneɪʃn/",
+      "us": "/ɪnˈspaɪər wʌnz ɪˌmædʒɪˈneɪʃn/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inspire sb to do sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "激励某人做某事；鼓舞某人做某事",
+          "en": "to make someone feel eager or confident enough to do something"
+        },
+        "sentences": [
+          {
+            "en": "Her teacher inspired her to study science.",
+            "role": "basic",
+            "zh": "她的老师激励她学习科学。"
+          },
+          {
+            "en": "The story of the young athlete inspired many students to keep practicing despite their failures.",
+            "role": "ext",
+            "zh": "这位年轻运动员的故事激励了许多学生，尽管遭遇失败仍坚持练习。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈspaɪə(r) ˈsʌmbədi tuː duː ˈsʌmθɪŋ/",
+      "us": "/ɪnˈspaɪər ˈsʌmbədi tuː duː ˈsʌmθɪŋ/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inspire to do sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "激励……做某事；鼓舞……做某事",
+          "en": "to make someone feel encouraged or motivated to do something"
+        },
+        "sentences": [
+          {
+            "en": "Her story inspired me to do more for my community.",
+            "role": "basic",
+            "zh": "她的故事激励我为社区做更多的事。"
+          },
+          {
+            "en": "The teacher's enthusiasm inspired the students to do their best in the final project.",
+            "role": "ext",
+            "zh": "老师的热情激励学生们在期末项目中全力以赴。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈspaɪə tuː duː ˈsʌmθɪŋ/",
+      "us": "/ɪnˈspaɪr tuː duː ˈsʌmθɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "install a program": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "安装程序",
+          "en": "to put a computer program onto a device so that it can be used"
+        },
+        "sentences": [
+          {
+            "en": "I need to install a program on my new laptop.",
+            "role": "basic",
+            "zh": "我需要在我的新笔记本电脑上安装一个程序。"
+          },
+          {
+            "en": "Before you install a program, check that it comes from a trusted source.",
+            "role": "ext",
+            "zh": "在安装程序之前，请确认它来自可信来源。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈstɔːl ə ˈprəʊɡræm/",
+      "us": "/ɪnˈstɔːl ə ˈproʊɡræm/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "install an app": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "安装应用程序",
+          "en": "to put an app onto a device so that it can be used"
+        },
+        "sentences": [
+          {
+            "en": "I need to install an app on my phone.",
+            "role": "basic",
+            "zh": "我需要在我的手机上安装一个应用程序。"
+          },
+          {
+            "en": "Before you install an app, check that it comes from a trusted source.",
+            "role": "ext",
+            "zh": "在安装应用程序之前，请确认它来自可信来源。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈstɔːl ən æp/",
+      "us": "/ɪnˈstɔːl æn æp/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "install the software": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "安装软件",
+          "en": "to put a piece of software onto a computer so that it can be used"
+        },
+        "sentences": [
+          {
+            "en": "Please install the software before you start the lesson.",
+            "role": "basic",
+            "zh": "请在上课前安装好这个软件。"
+          },
+          {
+            "en": "If you install the software from an unknown website, your computer may be at risk.",
+            "role": "ext",
+            "zh": "如果你从不明网站安装软件，你的电脑可能会有风险。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈstɔːl ðə ˈsɒftweə/",
+      "us": "/ɪnˈstɔːl ðə ˈsɔːftwer/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "installment plan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "分期付款计划；分期付款方式",
+          "en": "a payment arrangement in which a buyer pays for goods in several regular payments over time"
+        },
+        "sentences": [
+          {
+            "en": "We bought the sofa on an installment plan.",
+            "role": "basic",
+            "zh": "我们以分期付款的方式买了这张沙发。"
+          },
+          {
+            "en": "The store offers an installment plan for customers who cannot pay the full price at once.",
+            "role": "ext",
+            "zh": "这家商店为无法一次付清全款的顾客提供分期付款计划。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈstɔːlmənt plæn/",
+      "us": "/ɪnˈstɑːlmənt plæn/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "installment plans": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "分期付款计划",
+          "en": "arrangements in which a purchase is paid for in several regular payments over time"
+        },
+        "sentences": [
+          {
+            "en": "The store offers installment plans for expensive items.",
+            "role": "basic",
+            "zh": "这家商店为贵重商品提供分期付款计划。"
+          },
+          {
+            "en": "Before signing up for installment plans, customers should check the interest rates and total cost.",
+            "role": "ext",
+            "zh": "在签订分期付款计划之前，顾客应该查看利率和总费用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈstɔːlmənt plænz/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "instant camera": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "即影即有相机；拍立得相机",
+          "en": "a camera that produces a finished photograph immediately after the picture is taken"
+        },
+        "sentences": [
+          {
+            "en": "She bought an instant camera for her trip.",
+            "role": "basic",
+            "zh": "她为旅行买了一台即影即有相机。"
+          },
+          {
+            "en": "At the party, guests used an instant camera to take photos and share them right away.",
+            "role": "ext",
+            "zh": "在聚会上，客人们用即影即有相机拍照，并立刻分享照片。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɪnstənt ˈkæmərə/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "instant message": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "即时消息；即时讯息（通过即时通讯发送的电子消息）",
+          "en": "an electronic message sent through an instant messaging service"
+        },
+        "sentences": [
+          {
+            "en": "She sent me an instant message to say she was late.",
+            "role": "basic",
+            "zh": "她给我发了一条即时消息，说她迟到了。"
+          },
+          {
+            "en": "Instead of calling, he sent an instant message asking whether the meeting had been moved.",
+            "role": "ext",
+            "zh": "他没有打电话，而是发了一条即时消息，询问会议是否改期了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɪnstənt ˈmesɪdʒ/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "instant messages": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "即时消息（通过即时通讯软件发送的短消息）",
+          "en": "short messages sent through an instant messaging service"
+        },
+        "sentences": [
+          {
+            "en": "She sends instant messages to her friends every day.",
+            "role": "basic",
+            "zh": "她每天给朋友们发即时消息。"
+          },
+          {
+            "en": "During the meeting, he kept checking instant messages on his phone instead of listening.",
+            "role": "ext",
+            "zh": "开会时，他不停地在手机上查看即时消息，而不是听别人讲话。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɪnstənt ˈmesɪdʒɪz/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "instant messaging": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "即时通信（通过互联网实时发送文字信息的系统，常缩写为 IM）",
+          "en": "a system for sending text messages over the internet in real time, often abbreviated as IM"
+        },
+        "sentences": [
+          {
+            "en": "Instant messaging lets people chat online in real time.",
+            "role": "basic",
+            "zh": "即时通信让人们可以在网上实时聊天。"
+          },
+          {
+            "en": "Many companies use instant messaging for quick internal communication, but employees are advised not to share sensitive information through it.",
+            "role": "ext",
+            "zh": "许多公司使用即时通信进行快速的内部沟通，但建议员工不要通过它分享敏感信息。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɪnstənt ˈmesɪdʒɪŋ/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "instant messenger": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "即时通讯软件；即时通讯工具",
+          "en": "a computer program or app that lets people send and receive messages in real time"
+        },
+        "sentences": [
+          {
+            "en": "My sister uses an instant messenger to talk to her friends.",
+            "role": "basic",
+            "zh": "我姐姐用即时通讯软件和朋友聊天。"
+          },
+          {
+            "en": "Before video calls became common, many teams relied on an instant messenger to share quick updates.",
+            "role": "ext",
+            "zh": "在视频通话普及之前，许多团队依靠即时通讯软件快速分享最新消息。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɪnstənt ˈmesɪndʒə(r)/",
+      "us": "/ˌɪnstənt ˈmesɪndʒər/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "instant noodles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "方便面",
+          "en": "noodles that can be prepared quickly, usually by adding hot water"
+        },
+        "sentences": [
+          {
+            "en": "I often eat instant noodles for lunch.",
+            "role": "basic",
+            "zh": "我午饭经常吃方便面。"
+          },
+          {
+            "en": "Instant noodles are cheap and quick to make, but they are not very healthy.",
+            "role": "ext",
+            "zh": "方便面便宜又方便，但不太健康。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɪnstənt ˈnuːdlz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "instant replay": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（电视画面的）即时重播，慢镜头回放",
+          "en": "a broadcast of a video clip again, often in slow motion, especially to show a sports action clearly"
+        },
+        "sentences": [
+          {
+            "en": "The TV showed an instant replay of the goal.",
+            "role": "basic",
+            "zh": "电视播放了那个进球的即时重播。"
+          },
+          {
+            "en": "After the referee's decision, the stadium screen showed an instant replay from three different angles, and the crowd began to argue about whether the ball had crossed the line.",
+            "role": "ext",
+            "zh": "裁判做出判罚后，体育场大屏幕从三个不同角度播放了即时重播，观众开始争论球是否越过了线。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɪnstənt ˈriːpleɪ/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "instant replays": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "即时回放（体育转播中立即重播的镜头）",
+          "en": "immediate replays of a moment in a sports broadcast"
+        },
+        "sentences": [
+          {
+            "en": "The TV showed instant replays of the goal.",
+            "role": "basic",
+            "zh": "电视播放了那个进球的即时回放。"
+          },
+          {
+            "en": "After the referee's decision, the stadium screen showed several instant replays from different angles.",
+            "role": "ext",
+            "zh": "裁判做出判罚后，体育场大屏幕从不同角度播放了几次即时回放。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɪnstənt ˈriːpleɪz/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "instant shoe service repair shop": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "即时鞋类维修店",
+          "en": "a shop that repairs shoes quickly, often while you wait"
+        },
+        "sentences": [
+          {
+            "en": "There is an instant shoe service repair shop near my home.",
+            "role": "basic",
+            "zh": "我家附近有一家即时鞋类维修店。"
+          },
+          {
+            "en": "The instant shoe service repair shop fixed the broken heel of my boots in ten minutes.",
+            "role": "ext",
+            "zh": "那家即时鞋类维修店十分钟就修好了我靴子坏掉的鞋跟。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɪnstənt ˈʃuː sɜːvɪs rɪˈpeə ʃɒp/",
+      "us": "/ˈɪnstənt ˈʃuː sɜːrvɪs rɪˈper ʃɑːp/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "instead of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "代替；而不是",
+          "en": "in place of; rather than"
+        },
+        "sentences": [
+          {
+            "en": "I will have tea instead of coffee.",
+            "role": "basic",
+            "zh": "我要喝茶而不是咖啡。"
+          },
+          {
+            "en": "Instead of complaining, she decided to take action.",
+            "role": "ext",
+            "zh": "她没有抱怨，而是决定采取行动。"
+          }
+        ],
+        "pos": "prep."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈsted əv/"
+    },
+    "topic": "thinking",
+    "level": "A2",
+    "origin": "book:mse-ket"
+  },
+  "instruction book": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "说明书；使用手册",
+          "en": "a book that explains how to use or operate something"
+        },
+        "sentences": [
+          {
+            "en": "Please read the instruction book before you use the machine.",
+            "role": "basic",
+            "zh": "使用这台机器前，请先阅读说明书。"
+          },
+          {
+            "en": "The instruction book was so unclear that several customers called the company for help.",
+            "role": "ext",
+            "zh": "这本说明书太不清楚了，以至于好几位顾客打电话向公司求助。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈstrʌkʃn bʊk/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "instruction manual": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "操作手册；使用说明书",
+          "en": "a book or booklet that explains how to use or operate something"
+        },
+        "sentences": [
+          {
+            "en": "Please read the instruction manual before you use the machine.",
+            "role": "basic",
+            "zh": "使用这台机器前，请先阅读操作手册。"
+          },
+          {
+            "en": "The instruction manual was so unclear that several customers called the helpline for help.",
+            "role": "ext",
+            "zh": "这本操作手册写得太不清楚，以至于好几位顾客都打服务热线求助。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈstrʌkʃn ˈmænjuəl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "instrument panel": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "仪表板；仪表盘",
+          "en": "a board or panel containing instruments, especially in a vehicle or machine"
+        },
+        "sentences": [
+          {
+            "en": "The instrument panel is in front of the driver.",
+            "role": "basic",
+            "zh": "仪表板在驾驶员前面。"
+          },
+          {
+            "en": "A warning light on the instrument panel came on during the long drive.",
+            "role": "ext",
+            "zh": "长途驾驶时，仪表板上的一盏警示灯亮了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɪnstrəmənt ˈpænəl/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "instrument panels": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "仪表板（复数）",
+          "en": "the panels in a vehicle or machine that hold the instruments and controls"
+        },
+        "sentences": [
+          {
+            "en": "The instrument panels in the old car are easy to read.",
+            "role": "basic",
+            "zh": "这辆旧车的仪表板很容易看清。"
+          },
+          {
+            "en": "Before the flight, the engineer checked the instrument panels for any warning lights.",
+            "role": "ext",
+            "zh": "飞行前，工程师检查了仪表板是否有警示灯亮起。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɪnstrəmənt ˈpænəlz/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "insurance adjuster": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "保险理赔员",
+          "en": "a person who examines insurance claims and decides how much should be paid"
+        },
+        "sentences": [
+          {
+            "en": "The insurance adjuster came to check the damage to our house.",
+            "role": "basic",
+            "zh": "保险理赔员来检查了我们房子的损坏情况。"
+          },
+          {
+            "en": "After the storm, the insurance adjuster carefully reviewed the photos and receipts before approving the claim.",
+            "role": "ext",
+            "zh": "暴风雨过后，保险理赔员仔细查看了照片和收据，然后才批准了理赔申请。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈʃʊərəns ˈædʒʌstə(r)/",
+      "us": "/ɪnˈʃʊrəns ˈædʒʌstər/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "insurance adjusters": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "保险理赔员（复数）",
+          "en": "people whose job is to investigate insurance claims and decide how much should be paid"
+        },
+        "sentences": [
+          {
+            "en": "Insurance adjusters visited the house after the storm.",
+            "role": "basic",
+            "zh": "暴风雨过后，保险理赔员来到了这所房子。"
+          },
+          {
+            "en": "The company sent two insurance adjusters to assess the damage caused by the flood.",
+            "role": "ext",
+            "zh": "公司派了两名保险理赔员去评估洪水造成的损失。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɪnʃʊərəns əˈdʒʌstəz/",
+      "us": "/ˈɪnʃərəns əˈdʒʌstərz/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "insurance policy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "保险单；保单",
+          "en": "a document that states the details of an insurance agreement"
+        },
+        "sentences": [
+          {
+            "en": "Please keep your insurance policy in a safe place.",
+            "role": "basic",
+            "zh": "请把你的保险单放在安全的地方。"
+          },
+          {
+            "en": "Before you travel abroad, check that your insurance policy covers medical costs.",
+            "role": "ext",
+            "zh": "出国旅行前，请确认你的保险单涵盖医疗费用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈʃʊərəns ˈpɒləsi/",
+      "us": "/ɪnˈʃʊrəns ˈpɑːləsi/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "insure f.p.a.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "投保平安险（Free from Particular Average）",
+          "en": "to arrange insurance against the risk of particular average (partial loss of goods)"
+        },
+        "sentences": [
+          {
+            "en": "The company decided to insure f.p.a. for the shipment.",
+            "role": "basic",
+            "zh": "公司决定为这批货物投保平安险。"
+          },
+          {
+            "en": "Before the goods left the port, the exporter insured f.p.a. to cover only total loss.",
+            "role": "ext",
+            "zh": "货物离港前，出口商投保了平安险，仅承保全损。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈʃʊə(r) ˌef piː ˈeɪ/",
+      "us": "/ɪnˈʃʊr ˌef piː ˈeɪ/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

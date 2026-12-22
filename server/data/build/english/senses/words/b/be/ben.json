@@ -1,0 +1,1546 @@
+{
+  "ben": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "本（男子名）",
+          "en": "a male given name"
+        },
+        "sentences": [
+          {
+            "en": "Ben is my new classmate.",
+            "role": "basic",
+            "zh": "本是我的新同学。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ben/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bench": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "长凳",
+          "en": "a long seat made of wood or metal"
+        },
+        "sentences": [
+          {
+            "en": "We sat on the park bench.",
+            "role": "basic",
+            "zh": "我们坐在公园的长凳上。"
+          },
+          {
+            "en": "Installing benches along pedestrian routes can make city centres more accessible to older residents and people with limited mobility.",
+            "role": "ext",
+            "zh": "沿步行路线设置长凳，可以让老年居民和行动不便者更方便地使用市中心空间。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bentʃ/"
+    },
+    "topic": "city",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "benched": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使（运动员）坐替补席；不让上场（bench 的过去式和过去分词）",
+          "en": "past tense and past participle of bench: to remove a player from a game and make them sit on the bench"
+        },
+        "sentences": [
+          {
+            "en": "The coach benched Tom for the second half.",
+            "role": "basic",
+            "zh": "教练在下半场让汤姆坐替补席。"
+          },
+          {
+            "en": "After missing several easy shots, the striker was benched for the rest of the match.",
+            "role": "ext",
+            "zh": "在错失几次轻松射门后，这名前锋在余下的比赛中被按在替补席上。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bentʃt/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "benches": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "长凳（bench 的复数形式）",
+          "en": "the plural form of bench; long seats for two or more people"
+        },
+        "sentences": [
+          {
+            "en": "There are two benches in the park.",
+            "role": "basic",
+            "zh": "公园里有两张长凳。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbentʃɪz/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "benchmark": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "基准，标准（用于比较或衡量）",
+          "en": "a standard or point of reference used for comparison or evaluation"
+        },
+        "sentences": [
+          {
+            "en": "This test is a useful benchmark for schools.",
+            "role": "basic",
+            "zh": "这项测试是衡量学校的有用基准。"
+          },
+          {
+            "en": "The company's new product sets a benchmark for energy efficiency in the industry.",
+            "role": "ext",
+            "zh": "该公司的新产品为行业能效树立了基准。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbentʃmɑ:k/",
+      "us": "/ˈbentʃmɑrk/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "benchmarking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "基准化分析法，标杆分析法（与业内最佳实践或竞争对手比较以提高业绩的方法）",
+          "en": "the practice of comparing a company's processes and performance with those of leading competitors or best practices in order to improve"
+        },
+        "sentences": [
+          {
+            "en": "Benchmarking helps a company see how it compares with others.",
+            "role": "basic",
+            "zh": "标杆分析法能帮助公司了解自己与其他公司的差距。"
+          },
+          {
+            "en": "By benchmarking its customer service against industry leaders, the firm identified several areas for improvement.",
+            "role": "ext",
+            "zh": "通过将客户服务与行业领先者进行标杆对比，该公司发现了几个需要改进的方面。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbentʃmɑːkɪŋ/",
+      "us": "/ˈbentʃmɑːrkɪŋ/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "benchmarks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "基准；标准；基准测试（用于比较或评估性能、质量等的一系列标准或测试）",
+          "en": "standards or tests used to compare or evaluate performance, quality, etc."
+        },
+        "sentences": [
+          {
+            "en": "The company uses these benchmarks to check its progress.",
+            "role": "basic",
+            "zh": "公司用这些基准来检查自己的进展。"
+          },
+          {
+            "en": "Before releasing the new software, the team ran several benchmarks to compare its speed with older versions.",
+            "role": "ext",
+            "zh": "在发布新软件之前，团队运行了几项基准测试，将其速度与旧版本进行比较。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbentʃmɑːks/",
+      "us": "/ˈbentʃmɑːrks/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bend": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使弯曲；弯曲",
+          "en": "to make something curved or to become curved"
+        },
+        "sentences": [
+          {
+            "en": "Bend the wire into a circle.",
+            "role": "basic",
+            "zh": "轻轻弯曲铁丝，做成一个小钩子。"
+          },
+          {
+            "en": "Drivers should reduce their speed before approaching a sharp bend, especially when road conditions are poor.",
+            "role": "ext",
+            "zh": "驾驶员在接近急弯前应减速，尤其是在路况不佳时。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "弯道；弯曲处",
+          "en": "a curve or turn in a road, river, etc."
+        },
+        "sentences": [],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bend/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "bended": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "弯曲的；跪着的（常用于 on bended knee(s) 等固定表达）",
+          "en": "bent; kneeling, especially in the phrase 'on bended knee(s)'"
+        },
+        "sentences": [
+          {
+            "en": "He asked for her forgiveness on bended knee.",
+            "role": "basic",
+            "zh": "他跪着请求她的原谅。"
+          },
+          {
+            "en": "The old man stood with bended back, waiting quietly by the gate.",
+            "role": "ext",
+            "zh": "那位老人弯着背站在门边，静静地等着。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbendɪd/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bender": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "纵酒；酗酒（尤指连续数日的狂饮）",
+          "en": "a period of heavy drinking, especially one lasting several days"
+        },
+        "sentences": [
+          {
+            "en": "He went on a bender after losing his job.",
+            "role": "basic",
+            "zh": "他失业后开始纵酒。"
+          },
+          {
+            "en": "The whole team went on a three-day bender to celebrate their victory, and most of them were too exhausted to work on Monday.",
+            "role": "ext",
+            "zh": "整个团队为了庆祝胜利连续狂饮了三天，周一大多数人都累得无法工作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbendə(r)/",
+      "us": "/ˈbendɚ/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "benders": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "弯曲者；使弯曲的人或物（bender 的复数形式）",
+          "en": "plural of bender: people or things that bend something, or things that are bent"
+        },
+        "sentences": [
+          {
+            "en": "The workers are benders who shape metal pipes.",
+            "role": "basic",
+            "zh": "这些工人是弯曲金属管的人。"
+          },
+          {
+            "en": "Modern machines have replaced many skilled benders in the factory.",
+            "role": "ext",
+            "zh": "现代机器已经取代了工厂里许多熟练的弯管工人。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "狂欢；酗酒作乐（bender 的复数形式，非正式）",
+          "en": "plural of bender: informal periods of heavy drinking or wild partying"
+        },
+        "sentences": [
+          {
+            "en": "He had too many benders last year.",
+            "role": "basic",
+            "zh": "他去年酗酒狂欢太多次了。"
+          },
+          {
+            "en": "After two long benders, he finally decided to get help.",
+            "role": "ext",
+            "zh": "经过两次长时间的酗酒狂欢后，他终于决定寻求帮助。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbendəz/",
+      "us": "/ˈbendərz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bendier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更弯曲的；更易弯曲的",
+          "en": "more bent or more flexible than something else"
+        },
+        "sentences": [
+          {
+            "en": "This wire is bendier than that one.",
+            "role": "basic",
+            "zh": "这根金属丝比那根更容易弯曲。"
+          },
+          {
+            "en": "The new plastic straw is bendier, so it is easier to use for children.",
+            "role": "ext",
+            "zh": "这种新塑料吸管更易弯曲，所以孩子们用起来更方便。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbendiə(r)/",
+      "us": "/ˈbendiər/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bendiest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最易弯曲的；最柔韧的",
+          "en": "most easily bent; most flexible"
+        },
+        "sentences": [
+          {
+            "en": "This is the bendiest straw in the box.",
+            "role": "basic",
+            "zh": "这是盒子里最易弯曲的吸管。"
+          },
+          {
+            "en": "Among all the branches we collected, this one was the bendiest and easiest to weave.",
+            "role": "ext",
+            "zh": "在我们收集的所有树枝中，这一根最柔韧，也最容易编织。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbendiɪst/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bending": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "弯曲（bend 的现在分词）",
+          "en": "the present participle of bend; making something curved or becoming curved"
+        },
+        "sentences": [
+          {
+            "en": "She is bending the wire into a circle.",
+            "role": "basic",
+            "zh": "她正在把铁丝弯成一个圆圈。"
+          },
+          {
+            "en": "The branches were bending under the weight of the snow.",
+            "role": "ext",
+            "zh": "树枝在积雪的重压下弯了下来。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbendɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bends": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拐弯处；弯道（bend 的复数）",
+          "en": "places where a road, path, or river curves; plural of bend"
+        },
+        "sentences": [
+          {
+            "en": "The road has many bends.",
+            "role": "basic",
+            "zh": "这条路有很多弯道。"
+          },
+          {
+            "en": "Drivers should slow down before the sharp bends in the mountain road.",
+            "role": "ext",
+            "zh": "司机在山路的急弯前应该减速。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bendz/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bendy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "易弯曲的；柔韧的",
+          "en": "easy to bend; flexible"
+        },
+        "sentences": [
+          {
+            "en": "This bendy straw is easy to use.",
+            "role": "basic",
+            "zh": "这根可弯曲的吸管很好用。"
+          },
+          {
+            "en": "The bendy branches moved gently in the wind.",
+            "role": "ext",
+            "zh": "柔韧的树枝在风中轻轻摆动。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbendi/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bene-ficiaries": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "受益人（beneficiary 的复数）",
+          "en": "people who receive money or benefits from a will, insurance policy, or other arrangement"
+        },
+        "sentences": [
+          {
+            "en": "The beneficiaries of the will are her two children.",
+            "role": "basic",
+            "zh": "这份遗嘱的受益人是她的两个孩子。"
+          },
+          {
+            "en": "After the charity's new program was announced, local families became the main beneficiaries of the free health checks.",
+            "role": "ext",
+            "zh": "该慈善机构宣布新项目后，当地家庭成为免费健康检查的主要受益者。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌbenɪˈfɪʃəriz/",
+      "us": "/ˌbenɪˈfɪʃieriːz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beneath": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在…下面",
+          "en": "directly under something or someone"
+        },
+        "sentences": [
+          {
+            "en": "The cat slept beneath the table.",
+            "role": "basic",
+            "zh": "猫在桌子下面睡觉。"
+          },
+          {
+            "en": "Beneath the city's busy streets, an extensive railway network allows residents to travel efficiently.",
+            "role": "ext",
+            "zh": "在这座城市繁忙的街道下，庞大的铁路网络让居民能够高效出行。"
+          }
+        ],
+        "pos": "prep."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bɪˈniːθ/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "benedictine": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "本笃会修士；本笃会修女",
+          "en": "a monk or nun of the Benedictine order"
+        },
+        "sentences": [
+          {
+            "en": "The old man is a Benedictine.",
+            "role": "basic",
+            "zh": "那位老人是本笃会修士。"
+          },
+          {
+            "en": "The Benedictine spent many years copying manuscripts in the monastery.",
+            "role": "ext",
+            "zh": "这位本笃会修士在修道院里抄写手稿多年。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌbenɪˈdɪktɪn/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "benedictines": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "本笃会修士（或修女）",
+          "en": "monks or nuns who follow the Rule of St. Benedict"
+        },
+        "sentences": [
+          {
+            "en": "The Benedictines live in a monastery.",
+            "role": "basic",
+            "zh": "本笃会修士住在一座修道院里。"
+          },
+          {
+            "en": "The Benedictines have maintained this library for centuries.",
+            "role": "ext",
+            "zh": "本笃会修士们维护这座图书馆已有数百年。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌbenɪˈdɪktaɪnz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "benediction": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指基督教的）祝福，赐福祈祷",
+          "en": "a prayer asking for God's blessing, especially at the end of a religious service"
+        },
+        "sentences": [
+          {
+            "en": "The priest gave the people a benediction at the end of the service.",
+            "role": "basic",
+            "zh": "礼拜结束时，牧师为人们作了祝福祈祷。"
+          },
+          {
+            "en": "After the long and difficult journey, the travelers knelt in the small chapel to receive a benediction before setting out again.",
+            "role": "ext",
+            "zh": "经过漫长而艰难的旅程后，旅行者们在小教堂里跪下接受祝福，然后再次启程。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌbenɪˈdɪkʃn/",
+      "us": "/ˌbenɪˈdɪkʃən/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "benedictions": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "祝福；祈福（benediction 的复数）",
+          "en": "words or prayers asking for God's blessing; blessings"
+        },
+        "sentences": [
+          {
+            "en": "The priest gave benedictions to the people at the end of the service.",
+            "role": "basic",
+            "zh": "仪式结束时，牧师向人们赐予祝福。"
+          },
+          {
+            "en": "In many cultures, elders offer benedictions to the young before important journeys.",
+            "role": "ext",
+            "zh": "在许多文化中，长辈会在年轻人踏上重要旅程前为他们祈福。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌbenɪˈdɪkʃən/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "benefactor": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "恩人；捐助者",
+          "en": "a person who gives money or help to a person or organization"
+        },
+        "sentences": [
+          {
+            "en": "The school thanked its main benefactor for the new library.",
+            "role": "basic",
+            "zh": "学校感谢其主要捐助者捐建了新图书馆。"
+          },
+          {
+            "en": "After the fire, an anonymous benefactor paid for the family's temporary housing.",
+            "role": "ext",
+            "zh": "火灾之后，一位匿名捐助者支付了这家人临时住房的费用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbenɪfæktə(r)/",
+      "us": "/ˈbenɪfæktər/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "benefactors": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "捐助者；赞助者；恩人",
+          "en": "a person who gives money or help to a person or organization"
+        },
+        "sentences": [
+          {
+            "en": "The school thanked its benefactors for their support.",
+            "role": "basic",
+            "zh": "学校感谢捐助者们的支持。"
+          },
+          {
+            "en": "A generous benefactor donated the land on which the new library was built.",
+            "role": "ext",
+            "zh": "一位慷慨的捐助者捐赠了建造新图书馆所用的土地。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbenɪfæktə(r)/",
+      "us": "/ˈbenɪfæktər/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beneficent": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "行善的；慈善的；乐善好施的",
+          "en": "kind and generous, especially in helping others"
+        },
+        "sentences": [
+          {
+            "en": "The beneficent old man often helps poor families.",
+            "role": "basic",
+            "zh": "这位乐善好施的老人经常帮助贫困家庭。"
+          },
+          {
+            "en": "Her beneficent work in the community has earned her wide respect.",
+            "role": "ext",
+            "zh": "她在社区所做的慈善工作为她赢得了广泛尊重。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bɪˈnefɪsənt/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beneficial": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有益的；有利的",
+          "en": "having a good or useful effect; helpful"
+        },
+        "sentences": [
+          {
+            "en": "Fresh air is beneficial for your health.",
+            "role": "basic",
+            "zh": "新鲜空气有益于健康。"
+          },
+          {
+            "en": "Access to green spaces is particularly beneficial to urban residents who have limited opportunities for outdoor exercise.",
+            "role": "ext",
+            "zh": "对于户外锻炼机会有限的城市居民来说，能够使用绿地尤其有益。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌbenɪˈfɪʃəl/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "beneficiary": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "受益人；（遗产、保险等的）受益方",
+          "en": "a person or organization that receives money or other benefits, especially from a will or insurance policy"
+        },
+        "sentences": [
+          {
+            "en": "She is the beneficiary of the will.",
+            "role": "basic",
+            "zh": "她是这份遗嘱的受益人。"
+          },
+          {
+            "en": "The charity was named as the main beneficiary of the estate.",
+            "role": "ext",
+            "zh": "该慈善机构被指定为这笔遗产的主要受益人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌbenɪˈfɪʃəri/",
+      "us": "/ˌbenɪˈfɪʃieri/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "benefit": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "好处；益处",
+          "en": "a helpful or good effect"
+        },
+        "sentences": [
+          {
+            "en": "One benefit of exercise is that it helps you sleep better.",
+            "role": "basic",
+            "zh": "运动的一个好处是它有助于你睡得更好。"
+          },
+          {
+            "en": "Rural communities can benefit from improved internet access through greater opportunities for education and employment.",
+            "role": "ext",
+            "zh": "更好的互联网接入能增加教育和就业机会，让农村社区受益。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbenɪfɪt/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "benefited": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "受益；得到好处（benefit 的过去式和过去分词）",
+          "en": "past tense and past participle of benefit; gained an advantage or help from something"
+        },
+        "sentences": [
+          {
+            "en": "Many students benefited from the free classes.",
+            "role": "basic",
+            "zh": "许多学生从免费课程中受益。"
+          },
+          {
+            "en": "The small town has benefited greatly from the new railway, which brings more visitors and jobs.",
+            "role": "ext",
+            "zh": "这座小镇从新铁路中获益良多，因为铁路带来了更多游客和工作机会。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbenɪfɪtɪd/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "benefiting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "受益；得到好处（benefit 的现在分词/动名词）",
+          "en": "the -ing form of benefit; receiving help or an advantage from something"
+        },
+        "sentences": [
+          {
+            "en": "Many students are benefiting from the new library.",
+            "role": "basic",
+            "zh": "许多学生正从新图书馆中受益。"
+          },
+          {
+            "en": "Small businesses are benefiting from the lower taxes introduced this year.",
+            "role": "ext",
+            "zh": "小企业正从今年推出的减税政策中受益。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbenɪfɪtɪŋ/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "benefits": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "好处；利益；福利；津贴",
+          "en": "advantages or good effects; money or other help provided by an employer or government"
+        },
+        "sentences": [
+          {
+            "en": "Regular exercise has many health benefits.",
+            "role": "basic",
+            "zh": "经常锻炼对健康有很多好处。"
+          },
+          {
+            "en": "The company offers good benefits, including health insurance and paid leave.",
+            "role": "ext",
+            "zh": "这家公司提供不错的福利，包括医疗保险和带薪休假。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbenɪfɪts/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "benefitted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "受益；得到好处（benefit 的过去式和过去分词）",
+          "en": "past tense and past participle of benefit; gained an advantage or help from something"
+        },
+        "sentences": [
+          {
+            "en": "Many students benefitted from the free online lessons.",
+            "role": "basic",
+            "zh": "许多学生从免费在线课程中受益。"
+          },
+          {
+            "en": "The small town benefitted greatly when the new railway station opened.",
+            "role": "ext",
+            "zh": "新火车站开通后，这座小镇受益匪浅。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbenɪfɪtɪd/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "benefitting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "受益；使受益（benefit 的现在分词/动名词形式）",
+          "en": "the present participle or gerund of benefit; receiving or giving an advantage"
+        },
+        "sentences": [
+          {
+            "en": "Many students are benefitting from the new library.",
+            "role": "basic",
+            "zh": "许多学生正从新图书馆中受益。"
+          },
+          {
+            "en": "The local economy is benefitting from the increase in tourism.",
+            "role": "ext",
+            "zh": "当地经济正因旅游业增长而受益。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbenɪfɪtɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "benelux": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "比荷卢联盟（比利时、荷兰、卢森堡三国经济联盟）",
+          "en": "the economic union of Belgium, the Netherlands, and Luxembourg"
+        },
+        "sentences": [
+          {
+            "en": "Benelux is the name for Belgium, the Netherlands, and Luxembourg together.",
+            "role": "basic",
+            "zh": "Benelux 是比利时、荷兰和卢森堡三国的合称。"
+          },
+          {
+            "en": "The Benelux countries have worked closely together on trade and transport for many years.",
+            "role": "ext",
+            "zh": "比荷卢三国多年来在贸易和运输方面密切合作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbenɪlʌks/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "benevolence": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "仁慈；善意；善良",
+          "en": "the quality of being kind and wishing to help others"
+        },
+        "sentences": [
+          {
+            "en": "Her benevolence made everyone in the village trust her.",
+            "role": "basic",
+            "zh": "她的仁慈让村里的每个人都信任她。"
+          },
+          {
+            "en": "The hospital was built through the benevolence of a local businessman who wanted to help poor families.",
+            "role": "ext",
+            "zh": "这家医院是由一位想帮助贫困家庭的当地商人的善举建成的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bəˈnevələns/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "benevolent": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "仁慈的；乐善好施的",
+          "en": "kind and generous, wanting to help others"
+        },
+        "sentences": [
+          {
+            "en": "A benevolent neighbor brought us food.",
+            "role": "basic",
+            "zh": "一位仁慈的邻居给我们送来了食物。"
+          },
+          {
+            "en": "The benevolent fund provides financial support for employees in need.",
+            "role": "ext",
+            "zh": "这项慈善基金为有需要的员工提供经济支持。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bəˈnevələnt/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "benevolently": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "仁慈地；和善地；好意地",
+          "en": "in a kind and generous way, showing goodwill toward others"
+        },
+        "sentences": [
+          {
+            "en": "The old man smiled benevolently at the children.",
+            "role": "basic",
+            "zh": "那位老人和善地对孩子们微笑。"
+          },
+          {
+            "en": "The teacher looked benevolently on the students' mistakes, knowing they were still learning.",
+            "role": "ext",
+            "zh": "老师宽容地看待学生们的错误，知道他们还在学习。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bəˈnevələntli/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bengali": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "孟加拉的；孟加拉人的；孟加拉语的",
+          "en": "relating to Bengal, its people, or their language"
+        },
+        "sentences": [
+          {
+            "en": "She likes Bengali music.",
+            "role": "basic",
+            "zh": "她喜欢孟加拉音乐。"
+          },
+          {
+            "en": "The restaurant serves traditional Bengali dishes.",
+            "role": "ext",
+            "zh": "这家餐厅供应传统的孟加拉菜肴。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "孟加拉语；孟加拉人",
+          "en": "the language of Bengal, or a person from Bengal"
+        },
+        "sentences": [
+          {
+            "en": "He speaks Bengali at home.",
+            "role": "basic",
+            "zh": "他在家里说孟加拉语。"
+          },
+          {
+            "en": "Many Bengali speakers live in both Bangladesh and India.",
+            "role": "ext",
+            "zh": "许多说孟加拉语的人生活在孟加拉国和印度。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/beŋˈɡɔːli/",
+      "us": "/beŋˈɡɑːli/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bengalis": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "孟加拉人（复数）",
+          "en": "people from Bangladesh or of Bengali origin"
+        },
+        "sentences": [
+          {
+            "en": "Many Bengalis live in Dhaka.",
+            "role": "basic",
+            "zh": "许多孟加拉人住在达卡。"
+          },
+          {
+            "en": "Bengalis celebrate the Bengali New Year with colorful processions and traditional food.",
+            "role": "ext",
+            "zh": "孟加拉人以色彩缤纷的游行和传统食物庆祝孟加拉新年。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/beŋˈɡɑːliz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "benighted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蒙昧的；无知的；不幸的",
+          "en": "lacking knowledge or understanding; also unfortunate or in a bad situation"
+        },
+        "sentences": [
+          {
+            "en": "The benighted village had no school for many years.",
+            "role": "basic",
+            "zh": "这个蒙昧的村庄多年没有学校。"
+          },
+          {
+            "en": "Critics described the policy as a benighted attempt to ignore modern science.",
+            "role": "ext",
+            "zh": "批评者称这项政策是忽视现代科学的蒙昧之举。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bɪˈnaɪtɪd/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "benign": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "良性的（尤指肿瘤）；无害的",
+          "en": "not dangerous or harmful, especially of a tumor"
+        },
+        "sentences": [
+          {
+            "en": "The lump proved to be benign.",
+            "role": "basic",
+            "zh": "那个肿块被证实是良性的。"
+          },
+          {
+            "en": "Doctors reassured her that the tumor was benign and required no further treatment.",
+            "role": "ext",
+            "zh": "医生让她放心，肿瘤是良性的，不需要进一步治疗。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bɪˈnaɪn/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "benignly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "温和地；仁慈地；无恶意地",
+          "en": "in a gentle, kind, or harmless way"
+        },
+        "sentences": [
+          {
+            "en": "She smiled benignly at the child.",
+            "role": "basic",
+            "zh": "她温和地对孩子笑了笑。"
+          },
+          {
+            "en": "The old teacher looked benignly at the nervous students and told them not to worry.",
+            "role": "ext",
+            "zh": "那位老教师温和地看着紧张的学生们，告诉他们不要担心。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bɪˈnaɪnli/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "benison": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "祝福；祝祷",
+          "en": "a blessing or expression of good wishes"
+        },
+        "sentences": [
+          {
+            "en": "The old priest gave the child a benison.",
+            "role": "basic",
+            "zh": "老牧师给了那个孩子一个祝福。"
+          },
+          {
+            "en": "In the final lines of the poem, the speaker asks for a benison on all travelers.",
+            "role": "ext",
+            "zh": "在诗的最后几行，说话者祈求祝福所有旅人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbenɪsən/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bennelong": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "贝尼隆（澳大利亚原住民人物；也用于悉尼地名）",
+          "en": "Bennelong, an Aboriginal Australian figure; also used in place names such as Bennelong Point"
+        },
+        "sentences": [
+          {
+            "en": "Bennelong was an Aboriginal man who lived in the Sydney area.",
+            "role": "basic",
+            "zh": "贝尼隆是一位生活在悉尼地区的澳大利亚原住民男子。"
+          },
+          {
+            "en": "Bennelong Point is the site of the Sydney Opera House.",
+            "role": "ext",
+            "zh": "贝尼隆角是悉尼歌剧院的所在地。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbenɪlɒŋ/",
+      "us": "/ˈbenɪlɔːŋ/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bennet": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "水杨梅属植物（尤指路边青）；本内特（姓氏）",
+          "en": "a plant of the genus Geum, especially the herb bennet; also a surname"
+        },
+        "sentences": [
+          {
+            "en": "The bennet grows in the garden.",
+            "role": "basic",
+            "zh": "这种水杨梅属植物长在花园里。"
+          },
+          {
+            "en": "Herb bennet is a wild plant with small yellow flowers.",
+            "role": "ext",
+            "zh": "路边青是一种开小黄花的野生植物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbenɪt/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "benny": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "本尼（人名或昵称）",
+          "en": "a male given name or nickname, short for Benjamin"
+        },
+        "sentences": [
+          {
+            "en": "Benny is my new classmate.",
+            "role": "basic",
+            "zh": "本尼是我的新同学。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbeni/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bent": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "弯曲的；弯的",
+          "en": "not straight; curved or angled"
+        },
+        "sentences": [
+          {
+            "en": "The metal bar is bent.",
+            "role": "basic",
+            "zh": "这根金属棒弯了。"
+          },
+          {
+            "en": "He straightened the bent wire with pliers.",
+            "role": "ext",
+            "zh": "他用钳子把弯曲的铁丝弄直了。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "爱好；倾向",
+          "en": "a natural talent or interest in something"
+        },
+        "sentences": [
+          {
+            "en": "She has a bent for languages.",
+            "role": "basic",
+            "zh": "她有语言方面的天赋。"
+          },
+          {
+            "en": "His artistic bent led him to study design.",
+            "role": "ext",
+            "zh": "他的艺术天赋促使他学习设计。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bent/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "benz": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "奔驰（汽车品牌）",
+          "en": "Mercedes-Benz, a German car brand"
+        },
+        "sentences": [
+          {
+            "en": "My uncle drives a Benz.",
+            "role": "basic",
+            "zh": "我叔叔开一辆奔驰。"
+          },
+          {
+            "en": "The new Benz model was shown at the car show.",
+            "role": "ext",
+            "zh": "新款奔驰车型在车展上展出。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/benz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "benzene": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "苯（一种有毒、易燃的液态烃，用于化工生产）",
+          "en": "A toxic, flammable liquid hydrocarbon used in chemical manufacturing."
+        },
+        "sentences": [
+          {
+            "en": "The technician tested the water for traces of benzene.",
+            "role": "basic",
+            "zh": "技术人员检测了水中是否有微量苯。"
+          },
+          {
+            "en": "Strict controls on industrial emissions can reduce workers' exposure to benzene and other harmful chemicals.",
+            "role": "ext",
+            "zh": "严格控制工业排放可以减少工人接触苯及其他有害化学物质的机会。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbenziːn/",
+      "us": "/benˈziːn/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "word-atlas"
+  }
+}

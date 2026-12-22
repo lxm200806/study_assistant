@@ -1,0 +1,508 @@
+{
+  "dedicate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "把（时间、精力等）奉献给；致力于",
+          "en": "to give all your time, energy, etc. to a purpose or person"
+        },
+        "sentences": [
+          {
+            "en": "They dedicate their time to helping others.",
+            "role": "basic",
+            "zh": "他们把时间奉献给帮助他人。"
+          },
+          {
+            "en": "She has dedicated her career to improving education in rural areas.",
+            "role": "ext",
+            "zh": "她把自己的职业生涯致力于改善农村地区的教育。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdedɪkeɪt/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "dedicated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "专注的；献身的；专用的",
+          "en": "giving a lot of time and effort to something; designed for a particular purpose"
+        },
+        "sentences": [
+          {
+            "en": "She is a dedicated teacher who cares about every student.",
+            "role": "basic",
+            "zh": "她是一位专注的教师，关心每一位学生。"
+          },
+          {
+            "en": "The hospital has a dedicated team for emergency care.",
+            "role": "ext",
+            "zh": "这家医院有一支专门负责急诊护理的团队。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdedɪkeɪtɪd/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dedication": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "献身；奉献； dedication 也可指题献",
+          "en": "the quality of giving a lot of time and effort to something; also a statement dedicating a book or work"
+        },
+        "sentences": [
+          {
+            "en": "Her dedication to teaching is clear to everyone.",
+            "role": "basic",
+            "zh": "她对教学的奉献精神人人都看得出来。"
+          },
+          {
+            "en": "The success of the project was largely due to the team's dedication and patience.",
+            "role": "ext",
+            "zh": "这个项目的成功很大程度上归功于团队的奉献精神和耐心。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdedɪˈkeɪʃ(ə)n/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dedications": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "题献；献词（dedication 的复数）",
+          "en": "words written at the beginning of a book, piece of music, etc. to show that it is dedicated to someone"
+        },
+        "sentences": [
+          {
+            "en": "The book has short dedications to the author's parents.",
+            "role": "basic",
+            "zh": "这本书有献给作者父母的简短题献。"
+          },
+          {
+            "en": "Several dedications at the front of the novel thank the writer's teachers and friends.",
+            "role": "ext",
+            "zh": "小说前面的几段献词感谢了作者的老师和朋友。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdedɪˈkeɪʃənz/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "deduce": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "推断；推论",
+          "en": "to reach a conclusion by reasoning from known facts or evidence"
+        },
+        "sentences": [
+          {
+            "en": "From the clues, I deduced the truth.",
+            "role": "basic",
+            "zh": "根据这些线索，我推断出了真相。"
+          },
+          {
+            "en": "Scientists deduced that the ancient city had been abandoned after a severe drought.",
+            "role": "ext",
+            "zh": "科学家推断这座古城是在一场严重干旱之后被废弃的。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪˈdjuːs/",
+      "us": "/dɪˈduːs/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "deduced": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "推断出；演绎出",
+          "en": "to reach a conclusion by reasoning from known facts"
+        },
+        "sentences": [
+          {
+            "en": "From the footprints, she deduced that someone had entered the room.",
+            "role": "basic",
+            "zh": "根据脚印，她推断出有人进过这个房间。"
+          },
+          {
+            "en": "The detective deduced the thief's route from the muddy marks on the floor.",
+            "role": "ext",
+            "zh": "侦探根据地板上的泥印推断出了小偷的路线。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪˈdjuːst/",
+      "us": "/dɪˈduːst/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "deduces": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "推断；演绎",
+          "en": "to reach a conclusion by reasoning from known facts"
+        },
+        "sentences": [
+          {
+            "en": "From the footprints, she deduces that someone walked here recently.",
+            "role": "basic",
+            "zh": "从脚印来看，她推断最近有人从这里走过。"
+          },
+          {
+            "en": "The detective deduces the thief's route by comparing the timestamps on the security cameras.",
+            "role": "ext",
+            "zh": "侦探通过比对监控摄像头上的时间戳，推断出小偷的路线。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪˈdjuːs/",
+      "us": "/dɪˈduːs/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "deducing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "推断；演绎",
+          "en": "to reach a conclusion by reasoning from known facts"
+        },
+        "sentences": [
+          {
+            "en": "She is deducing the answer from the clues.",
+            "role": "basic",
+            "zh": "她正在根据线索推断答案。"
+          },
+          {
+            "en": "By comparing the two reports, the researcher was deducing that the error had occurred earlier than expected.",
+            "role": "ext",
+            "zh": "通过比较这两份报告，研究人员推断错误发生的时间比预期更早。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪˈdjuːsɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "deduct": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "扣除，减去",
+          "en": "to take away an amount or part from a total"
+        },
+        "sentences": [
+          {
+            "en": "The shop will deduct ten dollars from the bill.",
+            "role": "basic",
+            "zh": "商店会从账单中扣除十美元。"
+          },
+          {
+            "en": "Tax is deducted automatically from your salary each month.",
+            "role": "ext",
+            "zh": "税款每月会自动从你的工资中扣除。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪˈdʌkt/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "deducted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "扣除；减去（deduct 的过去式和过去分词）",
+          "en": "past tense and past participle of deduct; taken away from an amount"
+        },
+        "sentences": [
+          {
+            "en": "The cost was deducted from my pay.",
+            "role": "basic",
+            "zh": "这笔费用从我的工资中扣除了。"
+          },
+          {
+            "en": "After the tax was deducted, the final amount was lower than we had expected.",
+            "role": "ext",
+            "zh": "扣除税款后，最终金额比我们预期的要低。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪˈdʌktɪd/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "deductible": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "可扣除的；可减去的",
+          "en": "able to be taken away or subtracted, especially from an amount of money"
+        },
+        "sentences": [
+          {
+            "en": "These costs are deductible from your income.",
+            "role": "basic",
+            "zh": "这些费用可以从你的收入中扣除。"
+          },
+          {
+            "en": "Only expenses directly related to your work are deductible for tax purposes.",
+            "role": "ext",
+            "zh": "只有与工作直接相关的费用才可以在税务上扣除。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "免赔额；自付额",
+          "en": "the amount you must pay yourself before an insurance company pays the rest"
+        },
+        "sentences": [
+          {
+            "en": "The insurance has a deductible of 500 dollars.",
+            "role": "basic",
+            "zh": "这份保险的免赔额是500美元。"
+          },
+          {
+            "en": "Choosing a higher deductible can lower your monthly insurance premium.",
+            "role": "ext",
+            "zh": "选择较高的免赔额可以降低你每月的保险费。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪˈdʌktəbl/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "deducting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "扣除；减去；推断",
+          "en": "taking away an amount from a total; inferring something from evidence"
+        },
+        "sentences": [
+          {
+            "en": "The shop is deducting ten dollars from the price.",
+            "role": "basic",
+            "zh": "这家商店正从价格中扣除十美元。"
+          },
+          {
+            "en": "After deducting the costs, the company still made a small profit.",
+            "role": "ext",
+            "zh": "扣除成本后，公司仍然获得了少量利润。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪˈdʌktɪŋ/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "deduction": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "推断；演绎",
+          "en": "A conclusion reached through reasoning, or the reasoning process itself."
+        },
+        "sentences": [
+          {
+            "en": "Her deduction was simple: muddy shoes meant someone had visited.",
+            "role": "basic",
+            "zh": "她的推断很简单：鞋子上有泥，说明有人来过。"
+          },
+          {
+            "en": "The detective's deduction was based on careful observation and logical reasoning.",
+            "role": "ext",
+            "zh": "侦探的推断建立在仔细观察和逻辑推理之上。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪˈdʌkʃən/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "deductions": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "推论；演绎；扣除额；减除额",
+          "en": "conclusions reached by reasoning; amounts taken away from a total"
+        },
+        "sentences": [
+          {
+            "en": "The report lists several deductions from the total cost.",
+            "role": "basic",
+            "zh": "这份报告列出了从总成本中扣除的几项金额。"
+          },
+          {
+            "en": "After reviewing the evidence, the detective made several careful deductions about the suspect's movements.",
+            "role": "ext",
+            "zh": "在审阅证据后，侦探对嫌疑人的行踪作出了几项谨慎的推论。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪˈdʌkʃənz/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "deductive": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "推论的；演绎的",
+          "en": "based on reasoning from general principles to specific conclusions"
+        },
+        "sentences": [
+          {
+            "en": "The teacher explained deductive reasoning with a simple example.",
+            "role": "basic",
+            "zh": "老师用一个简单的例子解释了演绎推理。"
+          },
+          {
+            "en": "In a deductive argument, the conclusion is supposed to follow necessarily from the premises.",
+            "role": "ext",
+            "zh": "在演绎论证中，结论应当必然地从前提中推出。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪˈdʌktɪv/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "deducts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "扣除；减去",
+          "en": "to take an amount away from a total"
+        },
+        "sentences": [
+          {
+            "en": "The shop deducts the discount at the checkout.",
+            "role": "basic",
+            "zh": "商店在结账时扣除折扣。"
+          },
+          {
+            "en": "The company deducts tax from each employee's monthly salary before paying it.",
+            "role": "ext",
+            "zh": "公司在支付月薪前会从每位员工的工资中扣除税款。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪˈdʌkt/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

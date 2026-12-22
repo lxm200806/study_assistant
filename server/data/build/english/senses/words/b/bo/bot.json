@@ -1,0 +1,1448 @@
+{
+  "bot": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指因特网上的）自动程序，机器人程序",
+          "en": "a computer program that performs automated tasks, especially on the internet"
+        },
+        "sentences": [
+          {
+            "en": "This bot can answer simple questions for users.",
+            "role": "basic",
+            "zh": "这个自动程序可以回答用户的简单问题。"
+          },
+          {
+            "en": "The company uses a bot to monitor its website and report errors automatically.",
+            "role": "ext",
+            "zh": "这家公司使用自动程序监控网站并自动报告错误。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bɒt/",
+      "us": "/bɑt/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "botanic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "植物学的；植物的（同 botanical）",
+          "en": "relating to plants or the scientific study of plants; same as botanical"
+        },
+        "sentences": [
+          {
+            "en": "The botanic garden is full of rare plants.",
+            "role": "basic",
+            "zh": "这个植物园里长满了稀有植物。"
+          },
+          {
+            "en": "The university's botanic collection helps students study plant diversity.",
+            "role": "ext",
+            "zh": "这所大学的植物标本收藏有助于学生研究植物多样性。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bəˈtænɪk/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "botanical": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "植物学的；植物的",
+          "en": "relating to plants or the scientific study of plants"
+        },
+        "sentences": [
+          {
+            "en": "It was a botanical example in class.",
+            "role": "basic",
+            "zh": "那是课堂上用到的一个植物学例子。"
+          },
+          {
+            "en": "The botanical garden is home to thousands of rare plant species.",
+            "role": "ext",
+            "zh": "这座植物园是数千种珍稀植物的家园。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bəˈtænɪkəl/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "botanicals": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "植物性原料；植物提取物（botanical 的复数）",
+          "en": "plant-based ingredients or extracts, especially used in cosmetics, food, or drinks"
+        },
+        "sentences": [
+          {
+            "en": "This shampoo contains natural botanicals.",
+            "role": "basic",
+            "zh": "这款洗发水含有天然植物成分。"
+          },
+          {
+            "en": "The company uses botanicals from local farms to make its skincare products.",
+            "role": "ext",
+            "zh": "这家公司使用来自当地农场的植物原料来生产护肤品。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bəˈtænɪklz/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "botanist": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "植物学家",
+          "en": "a scientist who studies plants"
+        },
+        "sentences": [
+          {
+            "en": "The botanist studies plants in the forest.",
+            "role": "basic",
+            "zh": "这位植物学家在森林里研究植物。"
+          },
+          {
+            "en": "After years of fieldwork, the botanist published a detailed guide to the region's wild plants.",
+            "role": "ext",
+            "zh": "经过多年野外考察，这位植物学家出版了一本关于该地区野生植物的详细指南。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒtənɪst/",
+      "us": "/ˈbɑːtənɪst/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "botanists": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "植物学家（botanist 的复数）",
+          "en": "people who study plants scientifically"
+        },
+        "sentences": [
+          {
+            "en": "The botanists are studying the plants in the forest.",
+            "role": "basic",
+            "zh": "这些植物学家正在研究森林里的植物。"
+          },
+          {
+            "en": "Botanists from several countries met to discuss how climate change affects rare plants.",
+            "role": "ext",
+            "zh": "来自几个国家的植物学家会面，讨论气候变化如何影响稀有植物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bəʊˈtænɪsts/",
+      "us": "/boʊˈtænɪsts/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "botany": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "植物学",
+          "en": "the scientific study of plants"
+        },
+        "sentences": [
+          {
+            "en": "She studies botany and draws many plants.",
+            "role": "basic",
+            "zh": "她学习植物学，并画了许多植物。"
+          },
+          {
+            "en": "His interest in botany led him to collect and classify hundreds of wild flowers.",
+            "role": "ext",
+            "zh": "他对植物学的兴趣促使他采集并分类了数百种野花。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒtəni/",
+      "us": "/ˈbɑːtəni/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "botch": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "把…搞砸；笨手笨脚地做",
+          "en": "to do something badly or carelessly"
+        },
+        "sentences": [
+          {
+            "en": "Do not botch the simple repair.",
+            "role": "basic",
+            "zh": "别把这简单的修理搞砸了。"
+          },
+          {
+            "en": "He tried to assemble the shelf himself but botched the job and had to call a handyman.",
+            "role": "ext",
+            "zh": "他试着自己组装架子，结果搞砸了，只好叫来维修工。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bɒtʃ/",
+      "us": "/bɑːtʃ/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "botch-up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "搞砸的事情；拙劣的修补",
+          "en": "a badly done job or a clumsy repair"
+        },
+        "sentences": [
+          {
+            "en": "The repair was a botch-up, and the pipe still leaks.",
+            "role": "basic",
+            "zh": "这次修理搞砸了，管子还在漏水。"
+          },
+          {
+            "en": "After the botch-up at the launch event, the company promised to review its planning process.",
+            "role": "ext",
+            "zh": "发布会搞砸之后，公司承诺要审查其策划流程。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒtʃ ʌp/",
+      "us": "/ˈbɑːtʃ ʌp/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "botch-ups": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "搞砸的事情；拙劣的工作",
+          "en": "things that have been done badly or unsuccessfully"
+        },
+        "sentences": [
+          {
+            "en": "The report was full of botch-ups.",
+            "role": "basic",
+            "zh": "这份报告里有很多搞砸的地方。"
+          },
+          {
+            "en": "After several botch-ups during the repairs, the manager decided to hire a professional.",
+            "role": "ext",
+            "zh": "维修过程中出了几次差错后，经理决定请专业人员来做。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒtʃ ʌps/",
+      "us": "/ˈbɑːtʃ ʌps/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "botched": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "搞糟的，出错的",
+          "en": "done badly or unsuccessfully"
+        },
+        "sentences": [
+          {
+            "en": "The botched repair made the problem worse.",
+            "role": "basic",
+            "zh": "这次搞砸的修理让问题更严重了。"
+          },
+          {
+            "en": "After the botched delivery, the company offered a full refund.",
+            "role": "ext",
+            "zh": "在配送搞砸之后，公司提供了全额退款。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bɒtʃt/",
+      "us": "/bɑːtʃt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "botches": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "瑕疵；痘痕；小脓包（botch 的复数）",
+          "en": "plural of botch: a blemish, scar, or small boil"
+        },
+        "sentences": [
+          {
+            "en": "The doctor said these botches on his skin would heal soon.",
+            "role": "basic",
+            "zh": "医生说，他皮肤上的这些小脓包很快就会愈合。"
+          },
+          {
+            "en": "After the infection cleared, several botches remained on her arm, but they gradually faded.",
+            "role": "ext",
+            "zh": "感染消退后，她手臂上留下了几个痘痕，但它们逐渐淡去了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bɒtʃɪz/",
+      "us": "/bɑːtʃɪz/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "botching": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（非正式）笨拙地做；拙劣地完成",
+          "en": "doing something badly or carelessly, especially because of lack of skill"
+        },
+        "sentences": [
+          {
+            "en": "He is botching the repair job.",
+            "role": "basic",
+            "zh": "他把这项修理工作做得很糟。"
+          },
+          {
+            "en": "By botching the instructions, the team wasted several hours and had to start over.",
+            "role": "ext",
+            "zh": "由于把操作说明弄错了，团队浪费了好几个小时，不得不重新开始。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒtʃɪŋ/",
+      "us": "/ˈbɑːtʃɪŋ/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "both": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "两者都",
+          "en": "the two people or things, not just one"
+        },
+        "sentences": [
+          {
+            "en": "Both cats sleep on the sofa.",
+            "role": "basic",
+            "zh": "两只猫都睡在沙发上。"
+          },
+          {
+            "en": "Both governments and individuals have a responsibility to reduce waste and protect natural resources.",
+            "role": "ext",
+            "zh": "政府和个人都有责任减少浪费并保护自然资源。"
+          }
+        ],
+        "pos": "det."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bəʊθ/",
+      "us": "/boʊθ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "bothand": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "既……又……；两者都",
+          "en": "used to connect two things or qualities, meaning that each of them is included"
+        },
+        "sentences": [
+          {
+            "en": "Both Tom and Anna like music.",
+            "role": "basic",
+            "zh": "汤姆和安娜都喜欢音乐。"
+          },
+          {
+            "en": "The course is both interesting and useful for students who want to improve their English.",
+            "role": "ext",
+            "zh": "这门课程对想提高英语水平的学生来说既有趣又有用。"
+          }
+        ],
+        "pos": "conj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bəʊθ ... ænd .../",
+      "us": "/boʊθ ... ænd .../"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bother": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "打扰",
+          "en": "to annoy or disturb someone"
+        },
+        "sentences": [
+          {
+            "en": "Please do not bother your sister.",
+            "role": "basic",
+            "zh": "请不要打扰你姐姐。"
+          },
+          {
+            "en": "Constant notifications can bother students during lessons and reduce their ability to concentrate on complex tasks.",
+            "role": "ext",
+            "zh": "持续不断的通知会在课堂上干扰学生，降低他们专注于复杂任务的能力。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒðə/",
+      "us": "/ˈbɑːðər/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "bothered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "困扰的；烦恼的",
+          "en": "feeling worried, upset, or annoyed"
+        },
+        "sentences": [
+          {
+            "en": "She looked bothered by the noise.",
+            "role": "basic",
+            "zh": "她看起来被噪音弄得心烦。"
+          },
+          {
+            "en": "He was clearly bothered by the way his colleagues ignored his suggestions.",
+            "role": "ext",
+            "zh": "同事们无视他的建议，这显然让他很烦恼。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "打扰；使（某人）烦恼担忧",
+          "en": "to annoy or worry someone; past tense and past participle of bother"
+        },
+        "sentences": [
+          {
+            "en": "The loud music bothered the neighbors.",
+            "role": "basic",
+            "zh": "大声的音乐打扰了邻居。"
+          },
+          {
+            "en": "It bothered her that no one had told her about the change in the schedule.",
+            "role": "ext",
+            "zh": "没有人告诉她日程有变，这让她很不安。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒðəd/",
+      "us": "/ˈbɑːðərd/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bothering": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "打扰；烦扰；使操心",
+          "en": "annoying or worrying someone, or making the effort to do something"
+        },
+        "sentences": [
+          {
+            "en": "Stop bothering your sister while she is studying.",
+            "role": "basic",
+            "zh": "你姐姐学习的时候别再打扰她了。"
+          },
+          {
+            "en": "He kept bothering me with questions about the schedule, even though I had already explained it twice.",
+            "role": "ext",
+            "zh": "他一直拿日程安排的问题来烦我，尽管我已经解释过两遍了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒðərɪŋ/",
+      "us": "/ˈbɑːðərɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bothers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "打扰；烦扰；操心",
+          "en": "to annoy or disturb someone, or to make someone feel worried"
+        },
+        "sentences": [
+          {
+            "en": "Please don't bother me while I'm reading.",
+            "role": "basic",
+            "zh": "我看书的时候请别打扰我。"
+          },
+          {
+            "en": "It bothers me that he never replies to my messages.",
+            "role": "ext",
+            "zh": "他从不回复我的消息，这让我很烦。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒðə(r)/",
+      "us": "/ˈbɑːðər/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bothersome": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "恼人的；烦人的",
+          "en": "annoying or causing trouble"
+        },
+        "sentences": [
+          {
+            "en": "The bothersome noise kept me awake.",
+            "role": "basic",
+            "zh": "那烦人的噪音让我睡不着。"
+          },
+          {
+            "en": "The bothersome flies around the food made the picnic less enjoyable.",
+            "role": "ext",
+            "zh": "食物周围烦人的苍蝇让这次野餐没那么愉快了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒðəsəm/",
+      "us": "/ˈbɑːðərsəm/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "botox": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "肉毒杆菌毒素（常用于减少皱纹的注射药物）",
+          "en": "a drug made from botulinum toxin, injected to reduce wrinkles"
+        },
+        "sentences": [
+          {
+            "en": "She gets Botox injections to reduce wrinkles.",
+            "role": "basic",
+            "zh": "她注射肉毒杆菌毒素来减少皱纹。"
+          },
+          {
+            "en": "Many clinics now offer Botox treatments, but patients should check that the doctor is qualified.",
+            "role": "ext",
+            "zh": "现在许多诊所提供肉毒杆菌毒素治疗，但患者应确认医生具备资质。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊtɒks/",
+      "us": "/ˈboʊtɑːks/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bots": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "机器人程序（bot 的复数）",
+          "en": "software programs that automatically perform tasks, especially on the internet"
+        },
+        "sentences": [
+          {
+            "en": "Some bots answer questions on websites.",
+            "role": "basic",
+            "zh": "有些机器人程序会在网站上回答问题。"
+          },
+          {
+            "en": "Many online shops use bots to reply to customers quickly, but people still need to check the information.",
+            "role": "ext",
+            "zh": "许多网店使用机器人程序快速回复顾客，但人们仍需核实信息。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bɒts/",
+      "us": "/bɑːts/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bottle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "瓶子",
+          "en": "a container for holding drinks"
+        },
+        "sentences": [
+          {
+            "en": "She drinks water from a bottle.",
+            "role": "basic",
+            "zh": "她用瓶子喝水。"
+          },
+          {
+            "en": "Choosing a reusable bottle instead of disposable plastic containers can help reduce waste in cities.",
+            "role": "ext",
+            "zh": "选择可重复使用的瓶子而非一次性塑料容器，有助于减少城市垃圾。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒtl/",
+      "us": "/ˈbɑːtl/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "bottle-fed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用奶瓶喂养的；人工喂养的",
+          "en": "fed with a bottle instead of breast milk"
+        },
+        "sentences": [
+          {
+            "en": "The baby is bottle-fed.",
+            "role": "basic",
+            "zh": "这个婴儿是用奶瓶喂养的。"
+          },
+          {
+            "en": "Because she had to return to work early, her son was bottle-fed from the age of three months.",
+            "role": "ext",
+            "zh": "由于她很早就得回去上班，她的儿子从三个月大起就用奶瓶喂养。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒtl fed/",
+      "us": "/ˈbɑːtl fed/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bottle-feed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用奶瓶喂（婴儿）",
+          "en": "to feed a baby with milk from a bottle"
+        },
+        "sentences": [
+          {
+            "en": "She bottle-feeds her baby every three hours.",
+            "role": "basic",
+            "zh": "她每三个小时用奶瓶喂一次宝宝。"
+          },
+          {
+            "en": "Some mothers choose to bottle-feed because it makes it easier for other family members to help.",
+            "role": "ext",
+            "zh": "有些母亲选择用奶瓶喂养，因为这样其他家庭成员更容易帮忙。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒtl fiːd/",
+      "us": "/ˈbɑːtl fiːd/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bottle-feeding": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "瓶喂；用奶瓶喂养",
+          "en": "the practice of feeding a baby with a bottle"
+        },
+        "sentences": [
+          {
+            "en": "Bottle-feeding is common for many families.",
+            "role": "basic",
+            "zh": "瓶喂在许多家庭中很常见。"
+          },
+          {
+            "en": "The nurse gave the new parents practical advice on bottle-feeding.",
+            "role": "ext",
+            "zh": "护士给这对新手父母提供了关于瓶喂的实用建议。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒtl ˌfiːdɪŋ/",
+      "us": "/ˈbɑːtl ˌfiːdɪŋ/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bottle-feeds": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用奶瓶喂养（婴儿）",
+          "en": "to feed a baby with milk from a bottle"
+        },
+        "sentences": [
+          {
+            "en": "She bottle-feeds her baby every three hours.",
+            "role": "basic",
+            "zh": "她每三个小时用奶瓶喂一次宝宝。"
+          },
+          {
+            "en": "Because the mother had to return to work early, the family bottle-feeds the baby during the day and breastfeeds at night.",
+            "role": "ext",
+            "zh": "由于母亲不得不提前返岗，这家人白天用奶瓶喂宝宝，晚上则母乳喂养。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒtəl fiːd/",
+      "us": "/ˈbɑːtəl fiːd/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bottle-green": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "深绿色的；墨绿色的",
+          "en": "dark green in colour"
+        },
+        "sentences": [
+          {
+            "en": "She wore a bottle-green coat.",
+            "role": "basic",
+            "zh": "她穿了一件墨绿色的大衣。"
+          },
+          {
+            "en": "The old library had bottle-green walls and tall wooden shelves.",
+            "role": "ext",
+            "zh": "那座旧图书馆有着墨绿色的墙壁和高大的木书架。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌbɒtl ˈɡriːn/",
+      "us": "/ˌbɑːtl ˈɡriːn/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bottle-opener": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "开瓶器",
+          "en": "a tool used for opening bottles, especially beer bottles"
+        },
+        "sentences": [
+          {
+            "en": "Please pass me the bottle-opener.",
+            "role": "basic",
+            "zh": "请把开瓶器递给我。"
+          },
+          {
+            "en": "We couldn't find a bottle-opener, so we asked the waiter for help.",
+            "role": "ext",
+            "zh": "我们找不到开瓶器，所以请服务员帮忙。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒtl ˌəʊpənə(r)/",
+      "us": "/ˈbɑːtl ˌoʊpənər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bottle-openers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "开瓶器（复数）",
+          "en": "tools used for opening bottles, especially bottle caps"
+        },
+        "sentences": [
+          {
+            "en": "We keep two bottle-openers in the kitchen drawer.",
+            "role": "basic",
+            "zh": "我们在厨房抽屉里放了两把开瓶器。"
+          },
+          {
+            "en": "The shop sells bottle-openers made of stainless steel, which are easy to clean and hard to break.",
+            "role": "ext",
+            "zh": "这家店出售不锈钢开瓶器，容易清洗且不易损坏。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒtlˌəʊpənəz/",
+      "us": "/ˈbɑːtlˌoʊpənərz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bottled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "瓶装的",
+          "en": "sold or kept in a bottle"
+        },
+        "sentences": [
+          {
+            "en": "She bought a bottle of bottled water.",
+            "role": "basic",
+            "zh": "她买了一瓶瓶装水。"
+          },
+          {
+            "en": "The café stopped selling bottled drinks to reduce plastic waste.",
+            "role": "ext",
+            "zh": "这家咖啡馆停止销售瓶装饮料，以减少塑料垃圾。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "用瓶装；bottle的过去式和过去分词",
+          "en": "past tense and past participle of bottle; put into bottles"
+        },
+        "sentences": [
+          {
+            "en": "They bottled the juice yesterday.",
+            "role": "basic",
+            "zh": "他们昨天把果汁装瓶了。"
+          },
+          {
+            "en": "The company bottled the fresh milk before sending it to local shops.",
+            "role": "ext",
+            "zh": "这家公司在把新鲜牛奶送往当地商店之前将其装瓶。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒt(ə)ld/",
+      "us": "/ˈbɑːt(ə)ld/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bottleful": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一瓶的量；一瓶的容量",
+          "en": "the amount that a bottle can hold"
+        },
+        "sentences": [
+          {
+            "en": "She drank a bottleful of water after the run.",
+            "role": "basic",
+            "zh": "跑步后她喝了一瓶水。"
+          },
+          {
+            "en": "The recipe calls for a bottleful of milk, so we need to buy more.",
+            "role": "ext",
+            "zh": "这个食谱需要一瓶牛奶，所以我们得再买一些。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒt(ə)lfʊl/",
+      "us": "/ˈbɑːt(ə)lfʊl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bottleneck": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "瓶颈；瓶颈路段；阻碍进展的关键环节",
+          "en": "a narrow part of a road or a point where progress is slowed or blocked"
+        },
+        "sentences": [
+          {
+            "en": "The bridge is a bottleneck during rush hour.",
+            "role": "basic",
+            "zh": "高峰时段这座桥是一个瓶颈路段。"
+          },
+          {
+            "en": "A lack of trained staff has become a bottleneck in the company's growth.",
+            "role": "ext",
+            "zh": "训练有素的员工不足已成为公司发展的瓶颈。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒt(ə)lnek/",
+      "us": "/ˈbɑːt(ə)lnek/"
+    },
+    "topic": "city",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bottlenecks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "瓶颈；阻碍进展或流动的狭窄部分或受限制的环节",
+          "en": "narrow or restricted parts or situations that slow down progress or movement"
+        },
+        "sentences": [
+          {
+            "en": "Traffic bottlenecks make the morning drive slow.",
+            "role": "basic",
+            "zh": "交通瓶颈让早上的车程很慢。"
+          },
+          {
+            "en": "The company is trying to remove bottlenecks in its production process.",
+            "role": "ext",
+            "zh": "公司正试图消除生产流程中的瓶颈。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒtlneks/",
+      "us": "/ˈbɑːtəlneks/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bottler": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "装瓶工人；装瓶公司",
+          "en": "a person or company that puts drinks into bottles"
+        },
+        "sentences": [
+          {
+            "en": "The bottler works in a factory and fills bottles with juice.",
+            "role": "basic",
+            "zh": "这名装瓶工人在工厂里工作，把果汁装进瓶子。"
+          },
+          {
+            "en": "The local bottler supplies bottled water to several supermarkets in the city.",
+            "role": "ext",
+            "zh": "当地这家装瓶公司向城里的几家超市供应瓶装水。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒtlə/",
+      "us": "/ˈbɑːtlər/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bottlers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "装瓶工；装瓶厂",
+          "en": "a person or company that puts drinks into bottles"
+        },
+        "sentences": [
+          {
+            "en": "The bottlers work in a large factory.",
+            "role": "basic",
+            "zh": "装瓶工在一家大工厂里工作。"
+          },
+          {
+            "en": "Local bottlers are trying to reduce plastic waste by using returnable bottles.",
+            "role": "ext",
+            "zh": "当地装瓶厂正尝试通过使用可回收瓶来减少塑料垃圾。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒtlə(r)/",
+      "us": "/ˈbɑːtlər/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bottles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "瓶子（bottle 的复数形式）",
+          "en": "more than one bottle; containers for liquids"
+        },
+        "sentences": [
+          {
+            "en": "There are three bottles on the table.",
+            "role": "basic",
+            "zh": "桌子上有三个瓶子。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒtlz/",
+      "us": "/ˈbɑːtlz/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bottling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "装瓶；瓶装（过程或行业）",
+          "en": "the process or business of putting drinks into bottles"
+        },
+        "sentences": [
+          {
+            "en": "Bottling the juice takes only a few minutes.",
+            "role": "basic",
+            "zh": "把果汁装瓶只需要几分钟。"
+          },
+          {
+            "en": "The company invested in new bottling equipment to meet growing demand.",
+            "role": "ext",
+            "zh": "公司投资了新的装瓶设备以满足不断增长的需求。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒtlɪŋ/",
+      "us": "/ˈbɑːtlɪŋ/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bottom": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "底部；底端",
+          "en": "the lowest part of something"
+        },
+        "sentences": [
+          {
+            "en": "The keys are at the bottom.",
+            "role": "basic",
+            "zh": "钥匙在最底下。"
+          },
+          {
+            "en": "Waste often collects at the bottom of rivers, damaging habitats and threatening aquatic life.",
+            "role": "ext",
+            "zh": "废弃物经常堆积在河底，破坏栖息地并威胁水生生物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒtəm/",
+      "us": "/ˈbɑːtəm/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "bottom-line": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最重要的；最终的（常指财务结果）",
+          "en": "Most important or final, especially relating to financial results."
+        },
+        "sentences": [
+          {
+            "en": "The owner discussed bottom-line results with her accountant.",
+            "role": "basic",
+            "zh": "店主和她的会计讨论了最终盈利情况。"
+          },
+          {
+            "en": "An excessive focus on bottom-line performance may discourage companies from investing in employee development.",
+            "role": "ext",
+            "zh": "过分关注最终盈利表现可能使企业不愿投资于员工发展。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌbɒtəm ˈlaɪn/",
+      "us": "/ˌbɑːtəm ˈlaɪn/"
+    },
+    "topic": "economy",
+    "level": "C1",
+    "origin": "word-atlas"
+  },
+  "bottomed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有底的；底部为……的",
+          "en": "having a bottom of a specified kind"
+        },
+        "sentences": [
+          {
+            "en": "The old wooden box is bottomed with thin metal.",
+            "role": "basic",
+            "zh": "这个旧木箱的底部是薄金属做的。"
+          },
+          {
+            "en": "The shallow boat was bottomed with a layer of rubber to protect it from rocks.",
+            "role": "ext",
+            "zh": "这艘浅底船的底部铺了一层橡胶，以防被岩石损坏。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒtəmd/",
+      "us": "/ˈbɑːtəmd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bottoming": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "到达最低点；触底",
+          "en": "to reach the lowest point before rising or improving"
+        },
+        "sentences": [
+          {
+            "en": "The price is bottoming out.",
+            "role": "basic",
+            "zh": "价格正在触底。"
+          },
+          {
+            "en": "After months of decline, sales seem to be bottoming out.",
+            "role": "ext",
+            "zh": "经过几个月的下滑，销售额似乎正在触底。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "装底；加底",
+          "en": "the act of putting a bottom on something"
+        },
+        "sentences": [
+          {
+            "en": "Bottoming the chair took only a few minutes.",
+            "role": "basic",
+            "zh": "给椅子装底只花了几分钟。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒtəmɪŋ/",
+      "us": "/ˈbɑːtəmɪŋ/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bottomless": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无底的；深不见底的；无穷无尽的",
+          "en": "having no bottom; extremely deep; seemingly endless"
+        },
+        "sentences": [
+          {
+            "en": "The lake looks bottomless in the dark.",
+            "role": "basic",
+            "zh": "那个湖在黑暗中看起来深不见底。"
+          },
+          {
+            "en": "After the long meeting, she felt a bottomless need for coffee.",
+            "role": "ext",
+            "zh": "开完漫长的会议后，她觉得对咖啡的需求无穷无尽。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒtəmləs/",
+      "us": "/ˈbɑːtəmləs/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bottoms": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "裤子（复数）；底部；最下部",
+          "en": "trousers, especially when referring to the lower part of a two-piece outfit; the lowest parts of something"
+        },
+        "sentences": [
+          {
+            "en": "He wore blue bottoms with a white shirt.",
+            "role": "basic",
+            "zh": "他穿了一条蓝色裤子和一件白衬衫。"
+          },
+          {
+            "en": "The bottoms of the bottles were covered with dust.",
+            "role": "ext",
+            "zh": "瓶底布满了灰尘。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒtəmz/",
+      "us": "/ˈbɑːtəmz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "botulism": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "肉毒杆菌中毒（一种严重的食物中毒）",
+          "en": "a serious illness caused by a toxin produced by bacteria in food, especially improperly preserved food"
+        },
+        "sentences": [
+          {
+            "en": "Botulism is a rare but serious illness caused by contaminated food.",
+            "role": "basic",
+            "zh": "肉毒杆菌中毒是一种罕见但严重的疾病，由受污染的食物引起。"
+          },
+          {
+            "en": "Doctors warned that home-canned vegetables must be processed correctly to prevent botulism.",
+            "role": "ext",
+            "zh": "医生警告说，自制罐装蔬菜必须正确处理，以防肉毒杆菌中毒。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒtjulɪzəm/",
+      "us": "/ˈbɑːtʃəlɪzəm/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

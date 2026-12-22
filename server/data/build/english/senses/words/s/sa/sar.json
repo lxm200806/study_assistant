@@ -1,0 +1,862 @@
+{
+  "sara": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "萨拉（女子名）；萨拉族（非洲族群）",
+          "en": "a female given name; also the Sara people of Africa"
+        },
+        "sentences": [
+          {
+            "en": "Sara is my new classmate.",
+            "role": "basic",
+            "zh": "萨拉是我的新同学。"
+          },
+          {
+            "en": "The Sara people live mainly in central Africa.",
+            "role": "ext",
+            "zh": "萨拉族主要生活在中非。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsærə/",
+      "us": "/ˈserə/"
+    },
+    "topic": "society",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sarah": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "萨拉（女子名）",
+          "en": "a female given name"
+        },
+        "sentences": [
+          {
+            "en": "Sarah is my new classmate.",
+            "role": "basic",
+            "zh": "萨拉是我的新同学。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsærə/",
+      "us": "/ˈserə/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sarawak": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "砂拉越（马来西亚的一个州）",
+          "en": "a state of Malaysia on the island of Borneo"
+        },
+        "sentences": [
+          {
+            "en": "Sarawak is a state in Malaysia.",
+            "role": "basic",
+            "zh": "砂拉越是马来西亚的一个州。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/səˈrɑːwæk/",
+      "us": "/səˈrɑːwɑːk/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sarcasm": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "讽刺；挖苦",
+          "en": "the use of remarks that clearly mean the opposite of what they say, often to hurt or criticize someone"
+        },
+        "sentences": [
+          {
+            "en": "His sarcasm hurt her feelings badly.",
+            "role": "basic",
+            "zh": "他的讽刺深深伤害了她的感情。"
+          },
+          {
+            "en": "She didn't appreciate the sarcasm in his voice and decided to end the conversation.",
+            "role": "ext",
+            "zh": "她不欣赏他语气里的讽刺，决定结束谈话。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsɑːkæzəm/",
+      "us": "/ˈsɑːrkæzəm/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "sarcasms": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "讽刺，讥讽，挖苦",
+          "en": "the use of words that mean the opposite of what you really want to say, especially to hurt or criticize someone"
+        },
+        "sentences": [
+          {
+            "en": "His sarcasm made everyone at the table uncomfortable.",
+            "role": "basic",
+            "zh": "他的讽刺让桌上的每个人都感到不舒服。"
+          },
+          {
+            "en": "Although she smiled, the sarcasm in her voice was impossible to miss.",
+            "role": "ext",
+            "zh": "尽管她面带微笑，但她语气中的讽刺意味让人无法忽视。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsɑːkæzəm/",
+      "us": "/ˈsɑːrkæzəm/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sarcastic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "讽刺的；挖苦的",
+          "en": "using words that mean the opposite of what you really think, especially in order to hurt or criticize someone"
+        },
+        "sentences": [
+          {
+            "en": "His sarcastic joke hurt her.",
+            "role": "basic",
+            "zh": "他挖苦人的玩笑伤害了她。"
+          },
+          {
+            "en": "Sarcastic remarks in online discussions can discourage participation and make constructive debate more difficult.",
+            "role": "ext",
+            "zh": "网络讨论中的讥讽言论可能降低参与意愿，使建设性的辩论更难开展。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɑːˈkæstɪk/",
+      "us": "/sɑːrˈkæstɪk/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "sarcastically": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "讽刺地；挖苦地",
+          "en": "in a way that uses sarcasm to mock or criticize someone"
+        },
+        "sentences": [
+          {
+            "en": "He smiled sarcastically and said, \"Great job!\"",
+            "role": "basic",
+            "zh": "他讽刺地笑了笑，说：“干得真棒！”"
+          },
+          {
+            "en": "When I asked if he had read the report, he replied sarcastically that he had memorized every word.",
+            "role": "ext",
+            "zh": "当我问他是否读过报告时，他挖苦地回答说他已经把每个字都背下来了。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɑːˈkæstɪkli/",
+      "us": "/sɑːrˈkæstɪkli/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sarcoma": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "肉瘤（一种恶性肿瘤）",
+          "en": "a malignant tumor that develops in connective tissue such as bone or muscle"
+        },
+        "sentences": [
+          {
+            "en": "The doctor said the tumor was a sarcoma.",
+            "role": "basic",
+            "zh": "医生说这个肿瘤是肉瘤。"
+          },
+          {
+            "en": "Because sarcomas are rare, patients are often referred to a specialist center for treatment.",
+            "role": "ext",
+            "zh": "由于肉瘤很罕见，患者通常会被转诊到专科中心接受治疗。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɑːˈkəʊmə/",
+      "us": "/sɑːrˈkoʊmə/"
+    },
+    "topic": "health",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sarcomas": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "肉瘤（复数）",
+          "en": "plural of sarcoma; malignant tumors that develop in connective or supportive tissues such as bone, muscle, or fat"
+        },
+        "sentences": [
+          {
+            "en": "Sarcomas are rare types of cancer.",
+            "role": "basic",
+            "zh": "肉瘤是一种罕见的癌症。"
+          },
+          {
+            "en": "Doctors use imaging tests and biopsies to diagnose sarcomas and determine the best treatment plan.",
+            "role": "ext",
+            "zh": "医生使用影像检查和活检来诊断肉瘤，并确定最佳治疗方案。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɑːˈkəʊməz/",
+      "us": "/sɑːrˈkoʊməz/"
+    },
+    "topic": "health",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sarcophagi": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "石棺（sarcophagus 的复数）",
+          "en": "plural of sarcophagus: stone coffins, especially decorated ones used in ancient times"
+        },
+        "sentences": [
+          {
+            "en": "The museum displays several ancient sarcophagi.",
+            "role": "basic",
+            "zh": "博物馆展出了几具古代石棺。"
+          },
+          {
+            "en": "Archaeologists discovered the sarcophagi in a tomb that had remained sealed for centuries.",
+            "role": "ext",
+            "zh": "考古学家在一座封存了数个世纪的墓穴中发现了这些石棺。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɑːˈkɒfəɡaɪ/",
+      "us": "/sɑːrˈkɑːfəɡaɪ/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sarcophagus": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（古时带有装饰的大型）石棺",
+          "en": "a large, decorated stone coffin, especially one used in ancient times"
+        },
+        "sentences": [
+          {
+            "en": "The museum displays an ancient stone sarcophagus.",
+            "role": "basic",
+            "zh": "博物馆展出一具古代石棺。"
+          },
+          {
+            "en": "Archaeologists carefully opened the sarcophagus and found several small objects inside.",
+            "role": "ext",
+            "zh": "考古学家小心地打开石棺，在里面发现了几件小物件。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɑːˈkɒfəɡəs/",
+      "us": "/sɑːrˈkɑːfəɡəs/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sarcophaguses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "石棺（sarcophagus 的复数形式，指存放尸体的石制容器）",
+          "en": "plural of sarcophagus: stone containers used to hold dead bodies"
+        },
+        "sentences": [
+          {
+            "en": "The museum displays several ancient sarcophaguses.",
+            "role": "basic",
+            "zh": "博物馆展出了几具古代石棺。"
+          },
+          {
+            "en": "Archaeologists carefully opened the sarcophaguses to study the burial customs of the period.",
+            "role": "ext",
+            "zh": "考古学家小心地打开这些石棺，以研究那个时期的丧葬习俗。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɑːˈkɒfəɡəsɪz/",
+      "us": "/sɑːrˈkɑːfəɡəsɪz/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sardine": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "沙丁鱼",
+          "en": "a small silver sea fish, often sold in tins"
+        },
+        "sentences": [
+          {
+            "en": "A sardine is a small silver fish that is often sold in tins.",
+            "role": "basic",
+            "zh": "沙丁鱼是一种常以罐头形式出售的银色小鱼。"
+          },
+          {
+            "en": "The fishermen brought back a large catch of sardines.",
+            "role": "ext",
+            "zh": "渔民们带回了大量捕获的沙丁鱼。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌsɑːˈdiːn/",
+      "us": "/ˌsɑːrˈdiːn/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "sardines": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "沙丁鱼（复数）",
+          "en": "small fish, often sold in cans, eaten as food"
+        },
+        "sentences": [
+          {
+            "en": "We had sardines on toast for lunch.",
+            "role": "basic",
+            "zh": "我们午餐吃了沙丁鱼配吐司。"
+          },
+          {
+            "en": "The supermarket sells sardines in small tins, which are cheap and easy to store.",
+            "role": "ext",
+            "zh": "这家超市出售小罐装沙丁鱼，价格便宜，也容易储存。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsɑːdiːnz/",
+      "us": "/ˈsɑːrdiːnz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sardonic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "讥讽的，冷嘲的",
+          "en": "showing a cynical or mocking attitude, often in a humorous way"
+        },
+        "sentences": [
+          {
+            "en": "He gave a sardonic smile at the excuse.",
+            "role": "basic",
+            "zh": "他对那个借口报以讥讽的一笑。"
+          },
+          {
+            "en": "Her sardonic comments about the meeting made everyone laugh nervously.",
+            "role": "ext",
+            "zh": "她对这次会议的冷嘲热讽让大家都紧张地笑了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɑːˈdɒnɪk/",
+      "us": "/sɑːrˈdɑːnɪk/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "sardonically": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "讽刺地；嘲笑地",
+          "en": "in a mocking or cynical way"
+        },
+        "sentences": [
+          {
+            "en": "He smiled sardonically and said nothing.",
+            "role": "basic",
+            "zh": "他讽刺地笑了笑，什么也没说。"
+          },
+          {
+            "en": "She sardonically thanked the manager for the extra work.",
+            "role": "ext",
+            "zh": "她讽刺地感谢经理给她增加了额外工作。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɑːˈdɒnɪkli/",
+      "us": "/sɑːrˈdɑːnɪkli/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sarge": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "中士；军士；巡佐（sarge 是 sergeant 的口语称呼）",
+          "en": "informal short form of sergeant, used to address or refer to a sergeant"
+        },
+        "sentences": [
+          {
+            "en": "Sarge, the new soldiers are waiting outside.",
+            "role": "basic",
+            "zh": "中士，新兵们正在外面等着。"
+          },
+          {
+            "en": "The young officer called Sarge over to check the report before the morning briefing.",
+            "role": "ext",
+            "zh": "年轻军官在晨会前把中士叫过来核对报告。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɑːdʒ/",
+      "us": "/sɑːrdʒ/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sari": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "莎丽（印度妇女的传统裹身长服）",
+          "en": "a long piece of cloth worn wrapped around the body by women, especially in India"
+        },
+        "sentences": [
+          {
+            "en": "She wore a red sari to the wedding.",
+            "role": "basic",
+            "zh": "她穿了一件红色莎丽去参加婚礼。"
+          },
+          {
+            "en": "The shop sells saris in many bright colors and patterns.",
+            "role": "ext",
+            "zh": "这家店出售许多颜色鲜艳、图案各异的莎丽。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsɑːri/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sarin": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "沙林（一种毒性极强的神经毒剂，可用作化学武器）",
+          "en": "a highly toxic nerve agent used as a chemical weapon"
+        },
+        "sentences": [
+          {
+            "en": "Sarin is a dangerous chemical.",
+            "role": "basic",
+            "zh": "沙林是一种危险的化学物质。"
+          },
+          {
+            "en": "The report said that sarin had been used in the attack, which led to international condemnation.",
+            "role": "ext",
+            "zh": "报告称袭击中使用了沙林，这引发了国际社会的谴责。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsɑːrɪn/",
+      "us": "/ˈsærɪn/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "saris": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "纱丽（印度妇女的一种传统服装）",
+          "en": "a traditional garment worn by women in India, consisting of a long piece of cloth draped around the body"
+        },
+        "sentences": [
+          {
+            "en": "She wore a bright red sari to the wedding.",
+            "role": "basic",
+            "zh": "她穿了一件鲜红色的纱丽去参加婚礼。"
+          },
+          {
+            "en": "In the shop, several silk saris were displayed in a row, each with a different pattern.",
+            "role": "ext",
+            "zh": "商店里一排陈列着几件丝绸纱丽，每件的图案都不同。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsɑːri/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sarnie": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "三明治；夹心面包片（英式口语）",
+          "en": "a sandwich (informal British English)"
+        },
+        "sentences": [
+          {
+            "en": "I made a cheese sarnie for lunch.",
+            "role": "basic",
+            "zh": "我午饭做了一个奶酪三明治。"
+          },
+          {
+            "en": "He grabbed a quick sarnie from the corner shop before catching the train.",
+            "role": "ext",
+            "zh": "他在赶火车前从街角小店匆匆买了个三明治。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsɑːni/",
+      "us": "/ˈsɑːrni/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sarnies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "三明治（英国英语俚语，sarnie 的复数）",
+          "en": "sandwiches (informal British English; plural of sarnie)"
+        },
+        "sentences": [
+          {
+            "en": "I made some sarnies for lunch.",
+            "role": "basic",
+            "zh": "我做了几个三明治当午饭。"
+          },
+          {
+            "en": "We grabbed a couple of sarnies from the café before catching the train.",
+            "role": "ext",
+            "zh": "赶火车前，我们从咖啡馆买了几个三明治。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsɑːniz/",
+      "us": "/ˈsɑːrniz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sarong": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "莎笼，围裙（尤指东南亚人围在腰间或裹在身上的一块长布）",
+          "en": "a long piece of cloth worn wrapped around the waist or body, especially in Southeast Asia"
+        },
+        "sentences": [
+          {
+            "en": "She wore a bright sarong to the beach.",
+            "role": "basic",
+            "zh": "她穿着一条鲜艳的莎笼去海滩。"
+          },
+          {
+            "en": "In many coastal villages, people still wear a sarong at home because it is cool and comfortable.",
+            "role": "ext",
+            "zh": "在许多沿海村庄，人们在家仍会穿莎笼，因为它凉爽又舒适。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/səˈrɒŋ/",
+      "us": "/səˈrɔŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sarongs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "纱笼（一种围裹式裙子，常见于东南亚等地）",
+          "en": "loose wrap-around skirts worn in Southeast Asia and other regions"
+        },
+        "sentences": [
+          {
+            "en": "The women wore colorful sarongs to the market.",
+            "role": "basic",
+            "zh": "妇女们穿着色彩鲜艳的纱笼去市场。"
+          },
+          {
+            "en": "At the beach festival, visitors were encouraged to wear sarongs over their swimwear.",
+            "role": "ext",
+            "zh": "在海滩节上，游客被鼓励在泳衣外穿上纱笼。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/səˈrɒŋz/",
+      "us": "/səˈrɑːŋz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sars": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "严重急性呼吸综合征（非典型肺炎）",
+          "en": "a serious viral disease that affects breathing; abbreviation for severe acute respiratory syndrome"
+        },
+        "sentences": [
+          {
+            "en": "SARS is a serious disease that affects breathing.",
+            "role": "basic",
+            "zh": "SARS 是一种影响呼吸的严重疾病。"
+          },
+          {
+            "en": "During the SARS outbreak, many hospitals took strict measures to protect their staff.",
+            "role": "ext",
+            "zh": "在 SARS 暴发期间，许多医院采取了严格措施来保护医护人员。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɑːz/",
+      "us": "/sɑːrz/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sarsen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "砂岩漂砾（英格兰南部常见的一种坚硬砂岩巨石）",
+          "en": "a large, hard sandstone boulder found especially in southern England"
+        },
+        "sentences": [
+          {
+            "en": "The sarsen stood alone in the field.",
+            "role": "basic",
+            "zh": "那块砂岩漂砾孤零零地立在田野里。"
+          },
+          {
+            "en": "Many sarsens were used to build the ancient stone circle.",
+            "role": "ext",
+            "zh": "许多砂岩漂砾被用来建造那座古老的石圈。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsɑːsən/",
+      "us": "/ˈsɑːrsən/"
+    },
+    "topic": "history",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sartorial": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "服装的；裁缝的；衣着方面的",
+          "en": "relating to clothes or the way people dress, especially men's clothing"
+        },
+        "sentences": [
+          {
+            "en": "He is known for his sartorial style.",
+            "role": "basic",
+            "zh": "他以衣着风格著称。"
+          },
+          {
+            "en": "The magazine praised the actor's sartorial elegance at the awards ceremony.",
+            "role": "ext",
+            "zh": "这本杂志称赞了这位演员在颁奖典礼上的衣着优雅。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɑːˈtɔːriəl/",
+      "us": "/sɑːrˈtɔːriəl/"
+    },
+    "topic": "daily",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sartorially": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在衣着方面；讲究衣着地",
+          "en": "in terms of clothing or dress; in a way that relates to clothes"
+        },
+        "sentences": [
+          {
+            "en": "He is sartorially careful and always wears a clean shirt.",
+            "role": "basic",
+            "zh": "他在衣着方面很讲究，总是穿干净的衬衫。"
+          },
+          {
+            "en": "Although the office has no dress code, she remains sartorially elegant even on casual Fridays.",
+            "role": "ext",
+            "zh": "尽管办公室没有着装规定，她即使在休闲星期五也依然衣着优雅。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌsɑːtəˈtɔːriəli/",
+      "us": "/ˌsɑːrtəˈtɔːriəli/"
+    },
+    "topic": "daily",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

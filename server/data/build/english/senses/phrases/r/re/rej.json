@@ -1,0 +1,62 @@
+{
+  "reject ... out of hand": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "立即拒绝；不假思索地拒绝",
+          "en": "to reject something immediately and without considering it"
+        },
+        "sentences": [
+          {
+            "en": "The manager rejected my idea out of hand.",
+            "role": "basic",
+            "zh": "经理立即拒绝了我的想法。"
+          },
+          {
+            "en": "She rejected the offer out of hand, saying she needed more time to think.",
+            "role": "ext",
+            "zh": "她立即拒绝了这个提议，说她需要更多时间考虑。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈdʒekt aʊt əv hænd/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rejection risk": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被拒绝的风险",
+          "en": "the risk of being rejected or refused"
+        },
+        "sentences": [
+          {
+            "en": "Every job application carries some rejection risk.",
+            "role": "basic",
+            "zh": "每份求职申请都有一定的被拒绝风险。"
+          },
+          {
+            "en": "Before launching the product, the team assessed the rejection risk among younger customers.",
+            "role": "ext",
+            "zh": "在推出产品之前，团队评估了年轻顾客中的被拒绝风险。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈdʒekʃn rɪsk/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

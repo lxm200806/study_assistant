@@ -1,0 +1,517 @@
+{
+  "sag": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（中间部分）下垂，下弯，下陷；（身体部位）松弛下垂；消衰，委顿",
+          "en": "to sink or bend downward in the middle; to droop or become weak"
+        },
+        "sentences": [
+          {
+            "en": "The old sofa began to sag in the middle.",
+            "role": "basic",
+            "zh": "那张旧沙发中间开始下陷了。"
+          },
+          {
+            "en": "After a long day of work, his shoulders sagged with tiredness.",
+            "role": "ext",
+            "zh": "工作了一整天后，他的肩膀因疲惫而耷拉下来。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sæɡ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "saga": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "长篇传奇故事；家族/历史长篇叙事",
+          "en": "a long story about heroic events or a long account of a family or history"
+        },
+        "sentences": [
+          {
+            "en": "The novel is a saga of family life.",
+            "role": "basic",
+            "zh": "这部小说是一部关于家族生活的长篇故事。"
+          },
+          {
+            "en": "The television series tells the saga of a family over three generations.",
+            "role": "ext",
+            "zh": "这部电视剧讲述了一个家族三代人的长篇故事。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsɑːɡə/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "sagacious": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "聪慧的；精明的；有远见的",
+          "en": "having or showing good judgment and wisdom"
+        },
+        "sentences": [
+          {
+            "en": "The sagacious old teacher gave us useful advice.",
+            "role": "basic",
+            "zh": "那位睿智的老教师给了我们有用的建议。"
+          },
+          {
+            "en": "Her sagacious decision to save money early helped the family through difficult times.",
+            "role": "ext",
+            "zh": "她早年存钱的明智决定帮助全家度过了困难时期。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/səˈɡeɪʃəs/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sagacity": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "聪慧；精明；睿智",
+          "en": "the quality of having good judgment and deep understanding"
+        },
+        "sentences": [
+          {
+            "en": "Her sagacity helped the team avoid a serious mistake.",
+            "role": "basic",
+            "zh": "她的睿智帮助团队避免了一个严重错误。"
+          },
+          {
+            "en": "The old judge was respected for his sagacity in dealing with difficult cases.",
+            "role": "ext",
+            "zh": "这位年长的法官因处理疑难案件时的睿智而受到尊敬。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/səˈɡæsəti/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sagas": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "传奇故事；长篇叙事；冒险故事",
+          "en": "a long story about heroic or adventurous events, often from a particular tradition"
+        },
+        "sentences": [
+          {
+            "en": "The old man told us a saga about a brave sailor.",
+            "role": "basic",
+            "zh": "那位老人给我们讲了一个关于勇敢水手的传奇故事。"
+          },
+          {
+            "en": "Her family saga spans three generations and several countries.",
+            "role": "ext",
+            "zh": "她的家族传奇跨越了三代人，涉及好几个国家。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsɑːɡə/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sage": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "智者；贤人",
+          "en": "a very wise person"
+        },
+        "sentences": [
+          {
+            "en": "The sage gave simple advice.",
+            "role": "basic",
+            "zh": "那位智者给出了简单的建议。"
+          },
+          {
+            "en": "Villagers often sought the old sage for guidance on difficult matters.",
+            "role": "ext",
+            "zh": "村民们常常向那位年长的智者请教棘手的事情。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/seɪdʒ/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "sagebrush": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "山艾（美国西部干旱地区常见的一种灌木）",
+          "en": "a low, aromatic shrub common in dry areas of western North America"
+        },
+        "sentences": [
+          {
+            "en": "Sagebrush grows in dry places in the western United States.",
+            "role": "basic",
+            "zh": "山艾生长在美国西部的干旱地区。"
+          },
+          {
+            "en": "The trail crossed a wide valley covered with sagebrush, where the air smelled fresh and sharp.",
+            "role": "ext",
+            "zh": "小路穿过一片长满山艾的宽阔山谷，空气闻起来清新而浓烈。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseɪdʒbrʌʃ/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sagely": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "明智地；睿智地",
+          "en": "in a wise and sensible way"
+        },
+        "sentences": [
+          {
+            "en": "She sagely decided to wait before making a choice.",
+            "role": "basic",
+            "zh": "她明智地决定先等一等再做选择。"
+          },
+          {
+            "en": "The old farmer sagely advised us to plant the seeds after the last frost.",
+            "role": "ext",
+            "zh": "那位老农睿智地建议我们在最后一次霜冻之后再播种。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseɪdʒli/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sages": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "贤人；智者；哲人",
+          "en": "wise people, especially those respected for their judgment and experience"
+        },
+        "sentences": [
+          {
+            "en": "The old sages gave advice to the king.",
+            "role": "basic",
+            "zh": "那些年长的智者向国王提出建议。"
+          },
+          {
+            "en": "In many cultures, sages are respected for their wisdom and calm judgment.",
+            "role": "ext",
+            "zh": "在许多文化中，智者因其智慧和冷静的判断而受到尊敬。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/seɪdʒ/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sagged": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "下垂；松弛；下陷",
+          "en": "to hang down or sink because of weight or lack of support"
+        },
+        "sentences": [
+          {
+            "en": "The old sofa sagged in the middle.",
+            "role": "basic",
+            "zh": "那张旧沙发中间下陷了。"
+          },
+          {
+            "en": "After the long rain, the tent roof sagged under the weight of the water.",
+            "role": "ext",
+            "zh": "长时间下雨后，帐篷顶被水的重量压得下垂了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sæɡ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "saggier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更松垂的；更下垂的",
+          "en": "more saggy; hanging down more loosely"
+        },
+        "sentences": [
+          {
+            "en": "This old sofa is saggier than the one in my room.",
+            "role": "basic",
+            "zh": "这张旧沙发比我房间里的那张更松垂。"
+          },
+          {
+            "en": "After years of use, the mattress has become saggier in the middle, making it less comfortable to sleep on.",
+            "role": "ext",
+            "zh": "用了多年之后，这张床垫中间变得更松垂，睡起来也没那么舒服了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsæɡiə(r)/",
+      "us": "/ˈsæɡiər/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "saggiest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最明智的，最贤明的（saggy 的最高级；saggy 常指松垮的、下垂的）",
+          "en": "superlative of saggy; most saggy, hanging or drooping loosely"
+        },
+        "sentences": [
+          {
+            "en": "This is the saggiest old sofa in the room.",
+            "role": "basic",
+            "zh": "这是房间里最松垮的旧沙发。"
+          },
+          {
+            "en": "After years of use, the mattress became the saggiest one in the house.",
+            "role": "ext",
+            "zh": "用了多年之后，这张床垫成了家里最松垮的一张。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsæɡiɪst/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sagging": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "松弛下垂的；下陷的",
+          "en": "hanging down or sinking because of weight, age, or lack of support"
+        },
+        "sentences": [
+          {
+            "en": "The old sofa has a sagging seat.",
+            "role": "basic",
+            "zh": "这张旧沙发的坐垫已经下陷了。"
+          },
+          {
+            "en": "After years of neglect, the roof was sagging in several places.",
+            "role": "ext",
+            "zh": "多年疏于维护后，屋顶有几处已经下陷了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsæɡɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "saggy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "下垂的；松垂的；松弛耷拉的",
+          "en": "hanging down loosely, especially because of age, weight, or lack of support"
+        },
+        "sentences": [
+          {
+            "en": "The old sofa has a saggy seat.",
+            "role": "basic",
+            "zh": "这张旧沙发的坐垫塌陷松垂了。"
+          },
+          {
+            "en": "After years of use, the mattress became saggy in the middle and was no longer comfortable to sleep on.",
+            "role": "ext",
+            "zh": "用了多年后，这张床垫中间塌陷松垂，睡起来不再舒服了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsæɡi/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sagittarius": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "人马座，射手座（黄道十二宫之一）；出生在射手座时段（约11月22日至12月21日）的人",
+          "en": "the ninth sign of the zodiac, or a person born under this sign (approximately November 22 to December 21)"
+        },
+        "sentences": [
+          {
+            "en": "My sister is a Sagittarius.",
+            "role": "basic",
+            "zh": "我姐姐是射手座。"
+          },
+          {
+            "en": "People born between November 22 and December 21 are usually called Sagittarius.",
+            "role": "ext",
+            "zh": "出生在11月22日至12月21日之间的人通常被称为射手座。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌsædʒɪˈteəriəs/",
+      "us": "/ˌsædʒɪˈteriəs/"
+    },
+    "topic": "uncategorized",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sago": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "西米；西谷米（由西谷棕榈茎髓制成的白色淀粉颗粒，常用于制作布丁等食品）",
+          "en": "a white starchy substance made from the pith of sago palms, used in puddings and other foods"
+        },
+        "sentences": [
+          {
+            "en": "She added sago to the soup.",
+            "role": "basic",
+            "zh": "她在汤里加了西米。"
+          },
+          {
+            "en": "The dessert is made with sago, coconut milk, and sugar.",
+            "role": "ext",
+            "zh": "这道甜点是用西米、椰奶和糖做成的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈseɪɡəʊ/",
+      "us": "/ˈseɪɡoʊ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sags": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "下垂；下陷；松弛",
+          "en": "to hang down or sink because of weight, age, or lack of support"
+        },
+        "sentences": [
+          {
+            "en": "The old sofa sags in the middle.",
+            "role": "basic",
+            "zh": "这张旧沙发中间下陷了。"
+          },
+          {
+            "en": "After years of use, the mattress sags noticeably on one side.",
+            "role": "ext",
+            "zh": "用了多年之后，这张床垫的一侧明显下陷了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sæɡz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

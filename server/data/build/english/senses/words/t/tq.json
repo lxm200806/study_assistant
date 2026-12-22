@@ -1,0 +1,57 @@
+{
+  "tqc": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "全面质量管理（Total Quality Control 的缩写）",
+          "en": "abbreviation for Total Quality Control: a management approach that aims to improve quality throughout a company"
+        },
+        "sentences": [
+          {
+            "en": "Our factory uses TQC to check product quality.",
+            "role": "basic",
+            "zh": "我们工厂用全面质量管理来检查产品质量。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌtiː kjuː ˈsiː/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tqm": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "全面质量管理（一种强调全员参与、持续改进质量的管理方法）",
+          "en": "Total Quality Management: a management approach that focuses on continuous quality improvement and involves all employees."
+        },
+        "sentences": [
+          {
+            "en": "Our company uses TQM to improve product quality.",
+            "role": "basic",
+            "zh": "我们公司采用全面质量管理来提高产品质量。"
+          },
+          {
+            "en": "By adopting TQM, the factory reduced defects and encouraged every worker to take responsibility for quality.",
+            "role": "ext",
+            "zh": "通过采用全面质量管理，这家工厂减少了缺陷，并鼓励每位员工对质量负责。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌtiː kjuː ˈem/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

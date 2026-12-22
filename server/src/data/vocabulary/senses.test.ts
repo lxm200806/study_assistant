@@ -1,16 +1,17 @@
 import fs from 'fs'
+import os from 'node:os'
 import path from 'path'
 import { describe, expect, it, vi } from 'vitest'
 import {
   asFlatSense,
   clearSensesCache,
-  loadGlobalSenses,
   loadSenseHeads,
-  loadSourceSenses,
   lookupSense,
   normalizePos,
   normalizeSenseEntry,
+  readSourceShardFile,
   saveGlobalSenses,
+  senseCategoryOf,
   senseShardPath,
   sensesDirPath,
   senseWithExamples,
@@ -182,48 +183,49 @@ describe('shard write / cache', () => {
   })
 
   // saveGlobalSenses 写源词典（build 层）；发布包由 cidian:build 从它筛出。
-  it('writes compact JSON and canonicalizes pos into the source lexicon', () => {
-    const shard = senseShardPath('x')
-    const backup = fs.readFileSync(shard, 'utf-8')
+  it('writes readable JSON and canonicalizes pos into the source lexicon', () => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'zhiyu-senses-'))
     try {
       const sense = probeEntry()
       sense.kind = 'word'
-      saveGlobalSenses({ xprobe: sense })
+      saveGlobalSenses({ xprobe: sense }, ['xprobe'], dir)
+      const shard = senseShardPath('x', dir, 'words')
       const raw = fs.readFileSync(shard, 'utf-8')
-      // 紧凑形态：没有 null,2 缩进产生的换行 + 两空格
-      expect(raw).not.toContain('\n  "')
+      // 人工维护源使用 2 空格缩进，不能退化成单行 JSON。
+      expect(raw).toContain('\n  "xprobe": {')
+      expect(raw.split('\n').length).toBeGreaterThan(3)
       const written = JSON.parse(raw)
       expect(written.xprobe.kind).toBeUndefined()
       expect(written.xprobe.meanings[0].pos).toBe('phr.')
-      expect(loadSourceSenses().xprobe.kind).toBe('word')
+      expect(readSourceShardFile(shard).xprobe.kind).toBe('word')
       expect(lookupSense('xprobe')).toBeUndefined()
     } finally {
-      fs.writeFileSync(shard, backup)
+      fs.rmSync(dir, { recursive: true, force: true })
       clearSensesCache()
     }
   })
 
-  it('invalidates the heads cache after the publish pack changes', () => {
+  it('refreshes the heads cache after clearSensesCache', () => {
     clearSensesCache()
     const first = loadSenseHeads(5).map(item => item.word)
-    // 同 limit 第二次命中缓存
-    const cached = loadSenseHeads(5).map(item => item.word)
-    expect(cached).toEqual(first)
+    const spy = vi.spyOn(fs, 'readFileSync')
+    expect(loadSenseHeads(5).map(item => item.word)).toEqual(first)
+    expect(spy).not.toHaveBeenCalled()
+    clearSensesCache()
+    expect(loadSenseHeads(5).map(item => item.word)).toEqual(first)
+    expect(spy).toHaveBeenCalled()
+    spy.mockRestore()
+    clearSensesCache()
+  })
+})
 
-    // 直接改发布包分片（runtime 层）：落盘后 revision 变化必须让缓存失效
-    const shard = path.join(sensesDirPath(), 'x.json')
-    const backup = fs.readFileSync(shard, 'utf-8')
-    const pack = JSON.parse(backup) as Record<string, GlobalSense>
-    expect(loadGlobalSenses().xprobe).toBeUndefined()
-    try {
-      pack.xprobe = probeEntry()
-      fs.writeFileSync(shard, `${JSON.stringify(pack)}\n`)
-      clearSensesCache()
-      expect(loadGlobalSenses().xprobe).toBeDefined()
-      expect(loadSenseHeads(5)).toHaveLength(5)
-    } finally {
-      fs.writeFileSync(shard, backup)
-      clearSensesCache()
-    }
+describe('senseCategoryOf', () => {
+  it('separates letters, phrases, and ordinary words', () => {
+    expect(senseCategoryOf('a')).toBe('letters')
+    expect(senseCategoryOf('Z')).toBe('letters')
+    expect(senseCategoryOf('a lot of')).toBe('phrases')
+    expect(senseCategoryOf('apple')).toBe('words')
+    expect(senseCategoryOf('T-shirt')).toBe('words')
+    expect(senseCategoryOf('.')).toBe('words')
   })
 })

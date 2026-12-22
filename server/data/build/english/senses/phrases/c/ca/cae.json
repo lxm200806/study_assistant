@@ -1,0 +1,64 @@
+{
+  "caesar salad": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "凯撒沙拉（通常由罗马生菜、面包丁、帕玛森奶酪和凯撒酱制成）",
+          "en": "a salad typically made with romaine lettuce, croutons, Parmesan cheese, and Caesar dressing"
+        },
+        "sentences": [
+          {
+            "en": "I ordered a Caesar salad for lunch.",
+            "role": "basic",
+            "zh": "我午餐点了一份凯撒沙拉。"
+          },
+          {
+            "en": "The restaurant's Caesar salad is famous for its homemade dressing and crisp croutons.",
+            "role": "ext",
+            "zh": "这家餐厅的凯撒沙拉以自制酱汁和酥脆面包丁而闻名。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌsiːzə ˈsæləd/",
+      "us": "/ˌsiːzər ˈsæləd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "caesar salads": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "凯撒沙拉（一种以罗马生菜、面包丁、帕玛森奶酪和凯撒酱拌制的沙拉）",
+          "en": "a salad made with romaine lettuce, croutons, Parmesan cheese, and Caesar dressing"
+        },
+        "sentences": [
+          {
+            "en": "I ordered caesar salads for everyone at the table.",
+            "role": "basic",
+            "zh": "我给桌上的每个人都点了凯撒沙拉。"
+          },
+          {
+            "en": "The restaurant's caesar salads are popular because the dressing is made fresh every morning.",
+            "role": "ext",
+            "zh": "这家餐厅的凯撒沙拉很受欢迎，因为沙拉酱每天早上都是现做的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌsiːzə ˈsælədz/",
+      "us": "/ˌsiːzər ˈsælədz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

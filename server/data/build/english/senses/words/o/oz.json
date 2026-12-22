@@ -1,0 +1,96 @@
+{
+  "oz": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "盎司（重量单位，缩写为 oz）",
+          "en": "ounce; a unit of weight, written as oz"
+        },
+        "sentences": [
+          {
+            "en": "This chocolate bar weighs two oz.",
+            "role": "basic",
+            "zh": "这块巧克力重两盎司。"
+          },
+          {
+            "en": "The recipe calls for eight oz of cream cheese, so please check the label before buying.",
+            "role": "ext",
+            "zh": "这个食谱需要八盎司奶油奶酪，所以购买前请查看标签。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɒz/",
+      "us": "/ɑːz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ozone": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "臭氧",
+          "en": "a form of oxygen with a strong smell, especially the layer high in the atmosphere that protects the earth from harmful radiation"
+        },
+        "sentences": [
+          {
+            "en": "Ozone high in the sky protects the earth.",
+            "role": "basic",
+            "zh": "高空中的臭氧保护着地球。"
+          },
+          {
+            "en": "While ozone high in the atmosphere protects life, ground-level ozone can damage human health and crops.",
+            "role": "ext",
+            "zh": "尽管高空中的臭氧能保护生命，近地面的臭氧却会损害人体健康和农作物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈəʊzəʊn/",
+      "us": "/ˈoʊzoʊn/"
+    },
+    "topic": "environment",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "ozone-friendly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对臭氧层无害的；不损害臭氧层的",
+          "en": "not harmful to the ozone layer"
+        },
+        "sentences": [
+          {
+            "en": "This spray is ozone-friendly.",
+            "role": "basic",
+            "zh": "这种喷雾对臭氧层无害。"
+          },
+          {
+            "en": "The company now uses ozone-friendly materials in all its packaging.",
+            "role": "ext",
+            "zh": "这家公司现在所有包装都使用对臭氧层无害的材料。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌəʊzəʊn ˈfrendli/",
+      "us": "/ˌoʊzoʊn ˈfrendli/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

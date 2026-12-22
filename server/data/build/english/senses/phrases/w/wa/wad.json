@@ -1,0 +1,124 @@
+{
+  "wade across the bridge": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蹚水过河",
+          "en": "to walk through water to get to the other side of a river"
+        },
+        "sentences": [
+          {
+            "en": "We had to wade across the river because the bridge was broken.",
+            "role": "basic",
+            "zh": "因为桥坏了，我们不得不蹚水过河。"
+          },
+          {
+            "en": "After the heavy rain, the hikers decided to wade across the shallow river instead of waiting for the water to go down.",
+            "role": "ext",
+            "zh": "大雨过后，徒步者们决定蹚水过这条浅河，而不是等水位下降。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/weɪd əˈkrɒs ðə ˈrɪvə(r)/",
+      "us": "/weɪd əˈkrɔːs ðə ˈrɪvər/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "waded to the shore": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蹚水到了岸上",
+          "en": "walked through water to reach the shore"
+        },
+        "sentences": [
+          {
+            "en": "We waded to the shore after the boat stopped.",
+            "role": "basic",
+            "zh": "船停下后，我们蹚水到了岸上。"
+          },
+          {
+            "en": "Carrying their shoes above the water, the children waded to the shore as the tide went out.",
+            "role": "ext",
+            "zh": "退潮时，孩子们把鞋举在水面上方，蹚水到了岸上。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈweɪdɪd tə ðə ʃɔː/",
+      "us": "/ˈweɪdɪd tə ðə ʃɔːr/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "wading pool": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "儿童戏水池；浅水池",
+          "en": "a shallow pool, especially one for children to play in"
+        },
+        "sentences": [
+          {
+            "en": "The children are playing in the wading pool.",
+            "role": "basic",
+            "zh": "孩子们正在儿童戏水池里玩。"
+          },
+          {
+            "en": "On hot summer days, parents often take their toddlers to the local wading pool to cool off.",
+            "role": "ext",
+            "zh": "炎热的夏天，父母常带幼儿去当地的儿童戏水池消暑。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈweɪdɪŋ puːl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "wading pools": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "涉水池（供儿童玩耍的浅水池）",
+          "en": "shallow pools designed for children to play in"
+        },
+        "sentences": [
+          {
+            "en": "The children are playing in the wading pools.",
+            "role": "basic",
+            "zh": "孩子们正在涉水池里玩耍。"
+          },
+          {
+            "en": "During the summer, the city opens several wading pools in local parks so families can cool off.",
+            "role": "ext",
+            "zh": "夏天，市政府会在当地公园开放几个涉水池，让家庭可以消暑。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈweɪdɪŋ puːlz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

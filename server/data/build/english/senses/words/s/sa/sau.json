@@ -1,0 +1,802 @@
+{
+  "sauce": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "酱汁；调味汁",
+          "en": "a thick liquid served with food, usually to add flavor"
+        },
+        "sentences": [
+          {
+            "en": "Pour tomato sauce on the pasta.",
+            "role": "basic",
+            "zh": "把番茄酱汁浇在意大利面上。"
+          },
+          {
+            "en": "Preparing sauce at home allows families to control the amount of salt and sugar in their meals.",
+            "role": "ext",
+            "zh": "在家制作酱汁，能让家庭控制饭菜中的盐和糖含量。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sɔːs/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "saucepan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "深平底锅（带长柄，用于煮炖食物）",
+          "en": "a deep round cooking pan with a long handle, used for boiling or stewing food"
+        },
+        "sentences": [
+          {
+            "en": "She boiled the eggs in a small saucepan.",
+            "role": "basic",
+            "zh": "她用一个小深平底锅煮鸡蛋。"
+          },
+          {
+            "en": "Melt the butter in a saucepan over low heat, then add the flour and stir until smooth.",
+            "role": "ext",
+            "zh": "用深平底锅小火融化黄油，然后加入面粉搅拌至顺滑。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsɔːspən/",
+      "us": "/ˈsɔːspæn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "book:mse-pet"
+  },
+  "saucepans": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "炖锅，长柄锅（saucepan 的复数形式，用于烹煮液体食物）",
+          "en": "deep cooking pans with long handles, used for cooking liquids or sauces"
+        },
+        "sentences": [
+          {
+            "en": "The saucepans are on the top shelf.",
+            "role": "basic",
+            "zh": "那些炖锅在顶层架子上。"
+          },
+          {
+            "en": "She filled two saucepans with water and put them on the stove to boil.",
+            "role": "ext",
+            "zh": "她往两个炖锅里装满水，然后把它们放到炉子上烧开。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsɔːspənz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "saucer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "茶碟，茶托",
+          "en": "a small plate that holds a cup"
+        },
+        "sentences": [
+          {
+            "en": "Put the cup on the small saucer.",
+            "role": "basic",
+            "zh": "把杯子放在小茶碟上。"
+          },
+          {
+            "en": "Traditional tea sets, including matching cups and saucers, can reflect local craftsmanship and cultural preferences.",
+            "role": "ext",
+            "zh": "传统茶具，包括配套的茶杯和茶碟，可以体现当地的手工艺和文化偏好。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsɔːsə/",
+      "us": "/ˈsɔːsər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "saucers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "茶碟；小浅盘",
+          "en": "a small shallow dish on which a cup is placed"
+        },
+        "sentences": [
+          {
+            "en": "The cup is on the saucer.",
+            "role": "basic",
+            "zh": "杯子在茶碟上。"
+          },
+          {
+            "en": "She put the saucer down carefully beside the teapot.",
+            "role": "ext",
+            "zh": "她小心地把茶碟放在茶壶旁边。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsɔːsə(r)/",
+      "us": "/ˈsɔːsər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sauces": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "酱汁（sauce 的复数形式）",
+          "en": "plural of sauce; thick liquid foods served with other food to add flavor"
+        },
+        "sentences": [
+          {
+            "en": "The restaurant offers several sauces for the chicken.",
+            "role": "basic",
+            "zh": "这家餐厅为鸡肉提供好几种酱汁。"
+          },
+          {
+            "en": "She tasted the two sauces before deciding which one to serve with the fish.",
+            "role": "ext",
+            "zh": "她先尝了两种酱汁，然后决定用哪一种配鱼。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sɔːs/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "saucier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（saucy 的比较级）更调皮的；更无礼的；更俏皮的",
+          "en": "more saucy; more cheeky, disrespectful, or playfully bold"
+        },
+        "sentences": [
+          {
+            "en": "His second joke was even saucier than the first.",
+            "role": "basic",
+            "zh": "他的第二个笑话比第一个还要俏皮。"
+          },
+          {
+            "en": "The comedian's later remarks grew saucier, and some parents in the audience looked uncomfortable.",
+            "role": "ext",
+            "zh": "这位喜剧演员后来的话越来越放肆，观众席上有些家长显得不太自在。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsɔːsiə/",
+      "us": "/ˈsɔːsiər/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sauciest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最无礼的；最调皮的；最俏皮的（saucy 的最高级）",
+          "en": "superlative of saucy: most cheeky, impudent, or playfully bold"
+        },
+        "sentences": [
+          {
+            "en": "That was the sauciest joke he told all night.",
+            "role": "basic",
+            "zh": "那是他整晚讲的最俏皮的笑话。"
+          },
+          {
+            "en": "The sauciest remark in the debate came from a first-year student, who politely challenged the professor's conclusion.",
+            "role": "ext",
+            "zh": "辩论中最俏皮无礼的一句话来自一名大一学生，他礼貌地挑战了教授的结论。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsɔːsiɪst/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "saucy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "开色情玩笑的；带性暗示的；不雅的",
+          "en": "making sexual jokes or comments in a playful but slightly rude way"
+        },
+        "sentences": [
+          {
+            "en": "He made a saucy joke that made everyone laugh.",
+            "role": "basic",
+            "zh": "他讲了一个带点荤味的笑话，把大家都逗笑了。"
+          },
+          {
+            "en": "The comedian's saucy remarks were funny but not suitable for children.",
+            "role": "ext",
+            "zh": "那位喜剧演员的荤段子很好笑，但不适合孩子听。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsɔːsi/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "saudi": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "沙特阿拉伯的；沙特阿拉伯人的",
+          "en": "relating to Saudi Arabia or its people"
+        },
+        "sentences": [
+          {
+            "en": "My friend is a Saudi student.",
+            "role": "basic",
+            "zh": "我的朋友是一名沙特学生。"
+          },
+          {
+            "en": "The Saudi government announced a new plan to support small businesses.",
+            "role": "ext",
+            "zh": "沙特政府宣布了一项支持小企业的新计划。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "沙特阿拉伯人",
+          "en": "a person from Saudi Arabia"
+        },
+        "sentences": [
+          {
+            "en": "He is a Saudi from Riyadh.",
+            "role": "basic",
+            "zh": "他是来自利雅得的沙特阿拉伯人。"
+          },
+          {
+            "en": "Several Saudis attended the international conference in London.",
+            "role": "ext",
+            "zh": "几位沙特阿拉伯人参加了在伦敦举行的国际会议。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsaʊdi/"
+    },
+    "topic": "society",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "saudis": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "沙特人（沙特阿拉伯的国民或居民）",
+          "en": "people from Saudi Arabia; nationals or residents of Saudi Arabia"
+        },
+        "sentences": [
+          {
+            "en": "Many Saudis work in the oil industry.",
+            "role": "basic",
+            "zh": "许多沙特人在石油行业工作。"
+          },
+          {
+            "en": "During the festival, Saudis from different regions gather to celebrate their traditions.",
+            "role": "ext",
+            "zh": "节日期间，来自不同地区的沙特人聚在一起庆祝他们的传统。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsaʊdiz/"
+    },
+    "topic": "society",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sauerkraut": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（酸）泡菜；德国酸菜",
+          "en": "finely cut cabbage that has been fermented in salt, often eaten as a side dish"
+        },
+        "sentences": [
+          {
+            "en": "My grandmother makes sauerkraut every autumn.",
+            "role": "basic",
+            "zh": "我奶奶每年秋天都会做酸菜。"
+          },
+          {
+            "en": "The restaurant serves grilled sausage with sauerkraut and mustard.",
+            "role": "ext",
+            "zh": "这家餐厅供应烤香肠，配酸菜和芥末。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsaʊəkraʊt/",
+      "us": "/ˈsaʊərkraʊt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sauna": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "桑拿浴室；桑拿浴",
+          "en": "a room or building where people sit in hot steam to relax or wash, or the act of using one"
+        },
+        "sentences": [
+          {
+            "en": "We went to the sauna after swimming.",
+            "role": "basic",
+            "zh": "游泳后我们去洗了桑拿。"
+          },
+          {
+            "en": "The hotel has a small sauna that guests can use for free.",
+            "role": "ext",
+            "zh": "这家酒店有一个小桑拿房，客人可以免费使用。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "洗桑拿浴",
+          "en": "to use a sauna"
+        },
+        "sentences": [
+          {
+            "en": "They often sauna on cold winter evenings.",
+            "role": "basic",
+            "zh": "他们常在寒冷的冬夜洗桑拿。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsɔːnə/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "saunas": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "桑拿浴室；桑拿房",
+          "en": "a room or building where people sit in hot steam to relax or wash"
+        },
+        "sentences": [
+          {
+            "en": "The hotel has two saunas near the swimming pool.",
+            "role": "basic",
+            "zh": "这家酒店在游泳池附近有两个桑拿房。"
+          },
+          {
+            "en": "After a long day of hiking, they relaxed in the sauna before dinner.",
+            "role": "ext",
+            "zh": "徒步了一整天后，他们在晚饭前到桑拿房放松了一下。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsɔːnə/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "saunter": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "闲逛；漫步；悠闲地走",
+          "en": "to walk in a slow, relaxed way, often without a clear purpose"
+        },
+        "sentences": [
+          {
+            "en": "We sauntered along the beach after dinner.",
+            "role": "basic",
+            "zh": "晚饭后我们沿着海滩悠闲地散步。"
+          },
+          {
+            "en": "He sauntered into the café as if he had all the time in the world.",
+            "role": "ext",
+            "zh": "他慢悠悠地走进咖啡馆，仿佛有无限的时间。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsɔːntə(r)/",
+      "us": "/ˈsɔːntər/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sauntered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "漫步，悠闲地走",
+          "en": "to walk in a slow, relaxed way"
+        },
+        "sentences": [
+          {
+            "en": "He sauntered down the street after lunch.",
+            "role": "basic",
+            "zh": "午饭后，他沿着街道悠闲地走着。"
+          },
+          {
+            "en": "She sauntered into the café as if she had all the time in the world.",
+            "role": "ext",
+            "zh": "她慢悠悠地走进咖啡馆，仿佛有充足的时间。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsɔːntə(r)/",
+      "us": "/ˈsɔːntər/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sauntering": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "闲逛；漫步；悠闲地走",
+          "en": "walking in a slow, relaxed way without hurrying"
+        },
+        "sentences": [
+          {
+            "en": "She was sauntering along the river after dinner.",
+            "role": "basic",
+            "zh": "晚饭后，她沿着河边悠闲地散步。"
+          },
+          {
+            "en": "Instead of rushing to the station, he spent ten minutes sauntering through the old market, enjoying the quiet morning.",
+            "role": "ext",
+            "zh": "他没有匆忙赶往车站，而是花了十分钟在旧市场里悠闲地逛着，享受安静的早晨。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsɔːntərɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "saunters": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "闲逛；漫步；从容地走",
+          "en": "to walk slowly and in a relaxed way"
+        },
+        "sentences": [
+          {
+            "en": "He saunters along the river every evening.",
+            "role": "basic",
+            "zh": "他每天傍晚都沿着河边悠闲地散步。"
+          },
+          {
+            "en": "After lunch, she saunters through the old town, stopping to look at the shop windows.",
+            "role": "ext",
+            "zh": "午饭后，她悠闲地穿过老城区，不时停下来看看商店橱窗。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsɔːntə(r)/",
+      "us": "/ˈsɔːntər/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sauropod": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蜥脚类恐龙",
+          "en": "a large, long-necked, plant-eating dinosaur"
+        },
+        "sentences": [
+          {
+            "en": "A sauropod had a very long neck and tail.",
+            "role": "basic",
+            "zh": "蜥脚类恐龙有很长的脖子和尾巴。"
+          },
+          {
+            "en": "Scientists believe that this sauropod used its long neck to reach leaves high in the trees.",
+            "role": "ext",
+            "zh": "科学家认为这种蜥脚类恐龙用长脖子够到高处的树叶。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsɔːrəpɒd/",
+      "us": "/ˈsɔːrəpɑːd/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sausage": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "香肠",
+          "en": "a tube-shaped food made of finely chopped meat and spices, often preserved in a thin skin"
+        },
+        "sentences": [
+          {
+            "en": "I eat a sausage with my eggs.",
+            "role": "basic",
+            "zh": "我吃鸡蛋时配了一根香肠。"
+          },
+          {
+            "en": "Consumers are increasingly choosing vegetarian sausages as they seek alternatives to traditional meat products.",
+            "role": "ext",
+            "zh": "随着消费者寻找传统肉制品的替代品，越来越多人开始选择素香肠。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsɒsɪdʒ/",
+      "us": "/ˈsɔːsɪdʒ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "sausages": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "香肠（sausage 的复数）",
+          "en": "plural of sausage; tubes of minced meat in a casing, often cooked and eaten as food"
+        },
+        "sentences": [
+          {
+            "en": "We bought some sausages for dinner.",
+            "role": "basic",
+            "zh": "我们买了一些香肠当晚餐。"
+          },
+          {
+            "en": "The sausages were still sizzling in the pan when she served them with fresh bread.",
+            "role": "ext",
+            "zh": "她把香肠和新鲜面包端上桌时，香肠还在锅里滋滋作响。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsɒsɪdʒɪz/",
+      "us": "/ˈsɔːsɪdʒɪz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sauté": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（用少量油）快速翻炒；嫩煎",
+          "en": "to cook food quickly in a small amount of oil or fat, often while tossing it"
+        },
+        "sentences": [
+          {
+            "en": "Sauté the onions for two minutes.",
+            "role": "basic",
+            "zh": "把洋葱快速翻炒两分钟。"
+          },
+          {
+            "en": "She sautéed the mushrooms in butter until they were golden brown.",
+            "role": "ext",
+            "zh": "她用黄油把蘑菇嫩煎至金黄色。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/səʊˈteɪ/",
+      "us": "/soʊˈteɪ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sautéed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "快炒的；用少量油快速翻炒的",
+          "en": "cooked quickly in a small amount of oil over high heat"
+        },
+        "sentences": [
+          {
+            "en": "We had sautéed vegetables for dinner.",
+            "role": "basic",
+            "zh": "我们晚餐吃了快炒蔬菜。"
+          },
+          {
+            "en": "The chef served the fish with sautéed mushrooms and a light sauce.",
+            "role": "ext",
+            "zh": "厨师端上了配快炒蘑菇和清淡酱汁的鱼。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsəʊteɪd/",
+      "us": "/soʊˈteɪd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sautéing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（烹饪）嫩煎，快炒（sauté 的现在分词）",
+          "en": "the present participle of sauté: cooking food quickly in a little hot fat or oil while tossing it"
+        },
+        "sentences": [
+          {
+            "en": "She is sautéing onions in the pan.",
+            "role": "basic",
+            "zh": "她正在锅里快炒洋葱。"
+          },
+          {
+            "en": "Sautéing the mushrooms over high heat brings out their flavor without making them watery.",
+            "role": "ext",
+            "zh": "用大火嫩煎蘑菇能带出香味，又不会让它们出水。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/səˈteɪɪŋ/",
+      "us": "/soʊˈteɪɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sautés": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（烹饪）快炒，嫩煎",
+          "en": "to cook food quickly in a small amount of fat, often while tossing it"
+        },
+        "sentences": [
+          {
+            "en": "She sautés the mushrooms for five minutes.",
+            "role": "basic",
+            "zh": "她把蘑菇快炒五分钟。"
+          },
+          {
+            "en": "The chef sautés the vegetables over high heat before adding the sauce.",
+            "role": "ext",
+            "zh": "厨师先用大火快炒蔬菜，然后再加入酱汁。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/səʊˈteɪz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -3,15 +3,19 @@ import { splitWordSyllables, syllableColor } from '../utils/syllables'
 
 describe('syllable display helpers', () => {
   it('splits display headwords while keeping original casing', () => {
+    expect(splitWordSyllables('Monday', 'Mon·day')).toEqual(['Mon', 'day'])
+    expect(splitWordSyllables('Happy', 'ha·ppy')).toEqual(['Ha', 'ppy'])
+    expect(splitWordSyllables('China', 'chi·na')).toEqual(['Chi', 'na'])
+    expect(splitWordSyllables('banana', 'ba·na·na')).toEqual(['ba', 'na', 'na'])
+    // 兼容旧的 `-` 分隔数据。
     expect(splitWordSyllables('Monday', 'Mon-day')).toEqual(['Mon', 'day'])
-    expect(splitWordSyllables('Happy', 'ha-ppy')).toEqual(['Ha', 'ppy'])
-    expect(splitWordSyllables('China', 'chi-na')).toEqual(['Chi', 'na'])
     expect(splitWordSyllables('banana', 'ba-na-na')).toEqual(['ba', 'na', 'na'])
   })
 
   it('keeps hyphenated and apostrophized words intact', () => {
-    expect(splitWordSyllables('hard-working', 'hard-work-ing')).toEqual(['hard', '-work', 'ing'])
-    expect(splitWordSyllables("o'clock", "o-'clock")).toEqual(['o', "'clock"])
+    expect(splitWordSyllables('hard-working', 'hard·work·ing')).toEqual(['hard', '-work', 'ing'])
+    expect(splitWordSyllables('T-shirt', 'T·shirt')).toEqual(['T', '-shirt'])
+    expect(splitWordSyllables("o'clock", "o·'clock")).toEqual(['o', "'clock"])
   })
 
   it('falls back to the whole word when syllable counts do not match', () => {

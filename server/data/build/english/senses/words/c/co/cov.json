@@ -1,0 +1,1004 @@
+{
+  "cove": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小海湾",
+          "en": "a small sheltered bay"
+        },
+        "sentences": [
+          {
+            "en": "Boats rest in the quiet cove.",
+            "role": "basic",
+            "zh": "船只停泊在安静的小海湾里。"
+          },
+          {
+            "en": "The hikers followed the coastal path to a hidden cove.",
+            "role": "ext",
+            "zh": "徒步者沿着海岸小径来到一个隐蔽的小海湾。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəʊv/",
+      "us": "/koʊv/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "coven": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "女巫团（通常指十三名女巫组成的团体）",
+          "en": "a group of witches, traditionally thirteen in number"
+        },
+        "sentences": [
+          {
+            "en": "The old story says a coven meets in the forest at night.",
+            "role": "basic",
+            "zh": "这个古老的故事说，一个女巫团夜里在森林里聚会。"
+          },
+          {
+            "en": "In the novel, the young woman discovers that her grandmother belonged to a coven that protected the village.",
+            "role": "ext",
+            "zh": "在这部小说中，这位年轻女子发现她的祖母曾属于一个保护村庄的女巫团。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkʌvn/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "covenant": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "契约；盟约",
+          "en": "a formal and binding agreement, often between groups or in a legal or religious context"
+        },
+        "sentences": [
+          {
+            "en": "They signed a peace covenant.",
+            "role": "basic",
+            "zh": "他们签署了一项和平盟约。"
+          },
+          {
+            "en": "The two nations entered into a covenant to protect the river that runs between them.",
+            "role": "ext",
+            "zh": "两国缔结盟约，以保护流经两国之间的河流。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkʌvənənt/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "covenants": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "公约；契约；合同（covenant 的复数）",
+          "en": "formal agreements or promises, especially ones that are legally binding"
+        },
+        "sentences": [
+          {
+            "en": "The two companies signed several covenants before starting the project.",
+            "role": "basic",
+            "zh": "两家公司在项目开始前签署了几项契约。"
+          },
+          {
+            "en": "The lease contains strict covenants about repairs and noise, so tenants should read it carefully.",
+            "role": "ext",
+            "zh": "这份租约对维修和噪音有严格的约定，因此租户应仔细阅读。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkʌvənənts/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "covens": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "女巫集会（尤指古时的）",
+          "en": "a group of witches, especially in old stories"
+        },
+        "sentences": [
+          {
+            "en": "The story is about a coven of witches.",
+            "role": "basic",
+            "zh": "这个故事讲的是一群女巫。"
+          },
+          {
+            "en": "In the old legend, the villagers feared a coven that met in the forest at night.",
+            "role": "ext",
+            "zh": "在这个古老的传说中，村民们害怕一个夜里在森林中集会的女巫团体。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkʌvən/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "coventry": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "考文垂（英国城市名）",
+          "en": "a city in central England"
+        },
+        "sentences": [
+          {
+            "en": "Coventry is a city in England.",
+            "role": "basic",
+            "zh": "考文垂是英格兰的一座城市。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkʌvəntri/"
+    },
+    "topic": "city",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cover": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "覆盖；盖住",
+          "en": "to put or place something over something else"
+        },
+        "sentences": [
+          {
+            "en": "Please cover the food with a cloth.",
+            "role": "basic",
+            "zh": "请用一块布把食物盖住。"
+          },
+          {
+            "en": "University scholarships should cover living expenses as well as tuition fees for students from low-income families.",
+            "role": "ext",
+            "zh": "大学奖学金应为低收入家庭的学生支付生活费和学费。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkʌvə/",
+      "us": "/ˈkʌvər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "cover-mounted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "随刊附赠的；随封面附装的",
+          "en": "attached to or included with the cover of a magazine or publication"
+        },
+        "sentences": [
+          {
+            "en": "The magazine comes with a cover-mounted free gift.",
+            "role": "basic",
+            "zh": "这本杂志随刊附赠一份免费礼品。"
+          },
+          {
+            "en": "Readers were attracted by the cover-mounted sample, which was attached to the front of the issue.",
+            "role": "ext",
+            "zh": "读者被随刊附赠的样品吸引，它被固定在杂志封面上。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkʌvə ˌmaʊntɪd/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cover-up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "掩盖；掩饰（尤指掩盖错误或罪行）",
+          "en": "an attempt to hide a mistake, crime, or other wrongdoing"
+        },
+        "sentences": [
+          {
+            "en": "The company's cover-up was discovered by a journalist.",
+            "role": "basic",
+            "zh": "这家公司的掩盖行为被一名记者发现了。"
+          },
+          {
+            "en": "Critics accused the government of a cover-up after the report was quietly removed from the website.",
+            "role": "ext",
+            "zh": "报告被悄悄从网站上撤下后，批评者指责政府在掩盖真相。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkʌvər ʌp/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cover-ups": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "掩盖；掩饰；隐瞒（尤指为掩盖错误或罪行而进行的隐瞒行为）",
+          "en": "acts of hiding or concealing something, especially mistakes or crimes"
+        },
+        "sentences": [
+          {
+            "en": "The newspaper reported several cover-ups in the company.",
+            "role": "basic",
+            "zh": "这家报纸报道了公司里的几起掩盖事件。"
+          },
+          {
+            "en": "Critics argued that the government's cover-ups made the public trust the officials even less.",
+            "role": "ext",
+            "zh": "批评者认为，政府的种种掩盖行为让公众更加不信任官员。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkʌvərʌps/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "coverage": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "新闻报道；媒体对某事件的报道",
+          "en": "the reporting of news and events by the media"
+        },
+        "sentences": [
+          {
+            "en": "The election received wide coverage on TV and online.",
+            "role": "basic",
+            "zh": "这次选举在电视和网络上得到了广泛报道。"
+          },
+          {
+            "en": "The scandal dominated media coverage for weeks.",
+            "role": "ext",
+            "zh": "这起丑闻连续数周占据了媒体报道的主要位置。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkʌvərɪdʒ/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "book:cet6"
+  },
+  "covered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有遮盖物的；有顶的",
+          "en": "having a cover or roof; covered"
+        },
+        "sentences": [
+          {
+            "en": "The market is covered, so we can shop even when it rains.",
+            "role": "basic",
+            "zh": "这个市场有顶棚，所以下雨时我们也能购物。"
+          },
+          {
+            "en": "The covered walkway connects the station to the hospital.",
+            "role": "ext",
+            "zh": "这条有顶的通道连接车站和医院。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "覆盖；隐匿",
+          "en": "past tense and past participle of cover; to have put something over or hidden something"
+        },
+        "sentences": [
+          {
+            "en": "Snow covered the whole garden last night.",
+            "role": "basic",
+            "zh": "昨晚大雪覆盖了整个花园。"
+          },
+          {
+            "en": "The report covered the main causes of the accident but not every detail.",
+            "role": "ext",
+            "zh": "这份报告涵盖了事故的主要原因，但没有涉及所有细节。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkʌvəd/",
+      "us": "/ˈkʌvərd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "covering": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "遮盖物；覆盖层",
+          "en": "something that covers or lies over something else"
+        },
+        "sentences": [
+          {
+            "en": "The sofa has a new covering.",
+            "role": "basic",
+            "zh": "沙发上有一个新的罩子。"
+          },
+          {
+            "en": "A thick covering of snow lay on the roof after the storm.",
+            "role": "ext",
+            "zh": "暴风雪过后，屋顶上积了一层厚厚的雪。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "覆盖；隐匿（cover 的现在分词）",
+          "en": "the present participle of cover; covering or hiding something"
+        },
+        "sentences": [
+          {
+            "en": "She is covering the table with a cloth.",
+            "role": "basic",
+            "zh": "她正在用一块布盖住桌子。"
+          },
+          {
+            "en": "He was covering his face with his hands to hide his tears.",
+            "role": "ext",
+            "zh": "他用双手捂住脸，掩饰自己的眼泪。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkʌvərɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "coverings": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "覆盖物；遮盖物（covering 的复数）",
+          "en": "things that cover or protect something"
+        },
+        "sentences": [
+          {
+            "en": "The workers used plastic coverings to protect the furniture.",
+            "role": "basic",
+            "zh": "工人们用塑料遮盖物保护家具。"
+          },
+          {
+            "en": "In cold weather, thick coverings can help keep plants safe from frost.",
+            "role": "ext",
+            "zh": "天气寒冷时，厚实的覆盖物有助于保护植物免受霜冻。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkʌvərɪŋz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "coverlet": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "床罩；床盖",
+          "en": "a decorative cloth cover for a bed, often placed over a bedspread"
+        },
+        "sentences": [
+          {
+            "en": "She put a blue coverlet on the bed.",
+            "role": "basic",
+            "zh": "她在床上铺了一条蓝色的床罩。"
+          },
+          {
+            "en": "The old coverlet was folded neatly at the foot of the bed.",
+            "role": "ext",
+            "zh": "那条旧床罩整齐地叠放在床尾。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkʌvələt/",
+      "us": "/ˈkʌvərlət/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "coverlets": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "床罩；薄被",
+          "en": "a bedspread or light cover for a bed"
+        },
+        "sentences": [
+          {
+            "en": "She put a coverlet on the bed.",
+            "role": "basic",
+            "zh": "她在床上铺了一条床罩。"
+          },
+          {
+            "en": "The old coverlet was folded neatly at the foot of the bed.",
+            "role": "ext",
+            "zh": "那条旧床罩整齐地叠放在床尾。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkʌvələt/",
+      "us": "/ˈkʌvərlət/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "covermount": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "随刊附赠的小礼品",
+          "en": "a small gift attached to the cover of a magazine or similar publication"
+        },
+        "sentences": [
+          {
+            "en": "The magazine comes with a free covermount this month.",
+            "role": "basic",
+            "zh": "这本杂志本月随刊附赠一份免费小礼品。"
+          },
+          {
+            "en": "Readers were attracted by the covermount, which included a sample of the new perfume.",
+            "role": "ext",
+            "zh": "读者被随刊附赠的小礼品吸引，其中包括新款香水的试用装。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkʌvəmaʊnt/",
+      "us": "/ˈkʌvərmaʊnt/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "covermounts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（杂志或书籍封面附赠的）封面赠品",
+          "en": "an item attached to the cover of a magazine or book as a free gift"
+        },
+        "sentences": [
+          {
+            "en": "The magazine comes with free covermounts, such as a small bottle of perfume.",
+            "role": "basic",
+            "zh": "这本杂志附赠免费封面赠品，比如一小瓶香水。"
+          },
+          {
+            "en": "Publishers often use covermounts to attract readers, but some customers complain that the gifts are not worth the higher price.",
+            "role": "ext",
+            "zh": "出版商常用封面赠品吸引读者，但一些顾客抱怨这些赠品不值更高的价格。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkʌvəmaʊnts/",
+      "us": "/ˈkʌvərmaʊnts/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "covers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "遮盖；覆盖；包括",
+          "en": "to put something over something else; to include"
+        },
+        "sentences": [
+          {
+            "en": "Snow covers the road in winter.",
+            "role": "basic",
+            "zh": "冬天雪覆盖着道路。"
+          },
+          {
+            "en": "The new course covers both grammar and writing skills.",
+            "role": "ext",
+            "zh": "这门新课程涵盖语法和写作技能。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "封面；遮盖物",
+          "en": "a cover or covering; the front of a book or magazine"
+        },
+        "sentences": [
+          {
+            "en": "The book covers are bright and colorful.",
+            "role": "basic",
+            "zh": "这些书的封面鲜艳多彩。"
+          },
+          {
+            "en": "The magazine covers on the shelf were torn and old.",
+            "role": "ext",
+            "zh": "架子上的杂志封面又破又旧。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkʌvəz/",
+      "us": "/ˈkʌvərz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "covert": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "隐蔽的；秘密的",
+          "en": "secret or hidden, not openly shown"
+        },
+        "sentences": [
+          {
+            "en": "They held a covert meeting at night.",
+            "role": "basic",
+            "zh": "他们在夜间举行了一次秘密会议。"
+          },
+          {
+            "en": "The agency was accused of conducting covert operations abroad.",
+            "role": "ext",
+            "zh": "该机构被指控在国外进行秘密行动。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkʌvət/",
+      "us": "/ˈkʌvərt/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "covertly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "隐秘地；暗中地；偷偷地",
+          "en": "in a secret or hidden way"
+        },
+        "sentences": [
+          {
+            "en": "She covertly looked at her phone under the desk.",
+            "role": "basic",
+            "zh": "她在课桌下偷偷地看手机。"
+          },
+          {
+            "en": "The company covertly collected users' data without their knowledge.",
+            "role": "ext",
+            "zh": "这家公司在用户不知情的情况下暗中收集了他们的数据。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkʌvətli/",
+      "us": "/ˈkoʊvɜːrtli/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "coverts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "覆羽（鸟类的羽毛）；隐蔽处（covert 的复数）",
+          "en": "small feathers covering the bases of a bird's wings or tail; hidden or sheltered places (plural of covert)"
+        },
+        "sentences": [
+          {
+            "en": "The bird's coverts are brown and white.",
+            "role": "basic",
+            "zh": "这只鸟的覆羽是棕白相间的。"
+          },
+          {
+            "en": "Ornithologists examined the wing coverts to identify the species.",
+            "role": "ext",
+            "zh": "鸟类学家检查了翼覆羽以鉴定物种。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkʌvəts/",
+      "us": "/ˈkʌvərts/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "coves": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小海湾（cove 的复数）",
+          "en": "small sheltered bays or inlets, especially along a coast"
+        },
+        "sentences": [
+          {
+            "en": "The boat stopped near two small coves.",
+            "role": "basic",
+            "zh": "小船停在两个小海湾附近。"
+          },
+          {
+            "en": "We spent the afternoon exploring the quiet coves along the rocky coast.",
+            "role": "ext",
+            "zh": "我们下午沿着岩石海岸探索了那些安静的小海湾。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəʊvz/",
+      "us": "/koʊvz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "covet": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "贪求；觊觎（尤指他人之物）",
+          "en": "to strongly desire something, especially something that belongs to another person"
+        },
+        "sentences": [
+          {
+            "en": "Do not covet your neighbor's house.",
+            "role": "basic",
+            "zh": "不可贪图邻人的房产。"
+          },
+          {
+            "en": "She coveted her colleague's promotion and worked hard to prove herself.",
+            "role": "ext",
+            "zh": "她觊觎同事的晋升机会，并努力工作来证明自己。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkʌvət/",
+      "us": "/ˈkʌvɪt/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "coveted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "渴望得到的；令人垂涎的",
+          "en": "strongly desired by many people"
+        },
+        "sentences": [
+          {
+            "en": "The coveted prize went to the youngest player.",
+            "role": "basic",
+            "zh": "这个令人垂涎的奖项颁给了最年轻的选手。"
+          },
+          {
+            "en": "After years of hard work, she finally won the coveted position at the company.",
+            "role": "ext",
+            "zh": "经过多年的努力，她终于获得了公司里那个令人梦寐以求的职位。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkʌvɪtɪd/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "coveting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "觊觎，垂涎（covet 的现在分词/动名词形式）",
+          "en": "wanting to have something that belongs to someone else, especially wealth, possessions, or status"
+        },
+        "sentences": [
+          {
+            "en": "He kept coveting his neighbor's new car.",
+            "role": "basic",
+            "zh": "他一直觊觎邻居的新车。"
+          },
+          {
+            "en": "Coveting other people's success can stop you from focusing on your own goals.",
+            "role": "ext",
+            "zh": "觊觎别人的成功可能会让你无法专注于自己的目标。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkəʊvɪtɪŋ/",
+      "us": "/ˈkoʊvɪtɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "covetous": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "贪心的；贪婪的；觊觎他人财物的",
+          "en": "having a strong desire to possess something, especially something belonging to someone else"
+        },
+        "sentences": [
+          {
+            "en": "He is a covetous man who always wants more money.",
+            "role": "basic",
+            "zh": "他是个贪心的人，总想要更多的钱。"
+          },
+          {
+            "en": "Her covetous glances at her neighbor's new car made everyone uncomfortable.",
+            "role": "ext",
+            "zh": "她觊觎邻居新车的那种眼神让大家都感到不自在。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkʌvətəs/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "covets": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "渴望得到；觊觎",
+          "en": "to want to have something very much, especially something that belongs to someone else"
+        },
+        "sentences": [
+          {
+            "en": "He covets his neighbor's new car.",
+            "role": "basic",
+            "zh": "他觊觎邻居的新车。"
+          },
+          {
+            "en": "She has worked hard for years, but she still covets the recognition her colleague receives.",
+            "role": "ext",
+            "zh": "她努力工作多年，但仍然渴望得到同事所获得的认可。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkʌvɪt/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "covey": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（松鸡或山鹑等的）一小群，一小窝",
+          "en": "a small group of birds, especially partridges or grouse"
+        },
+        "sentences": [
+          {
+            "en": "A covey of partridges flew over the field.",
+            "role": "basic",
+            "zh": "一小群山鹑飞过了田野。"
+          },
+          {
+            "en": "The farmer stopped to watch a covey of grouse disappear into the tall grass.",
+            "role": "ext",
+            "zh": "农夫停下来，看着一小群松鸡消失在深草丛中。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkʌvi/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "coveys": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指鹧鸪、鹌鹑等鸟类的）一群；一窝",
+          "en": "plural of covey: small groups or flocks of birds, especially partridges or quails"
+        },
+        "sentences": [
+          {
+            "en": "We saw two coveys of quail near the field.",
+            "role": "basic",
+            "zh": "我们在田野附近看到了两群鹌鹑。"
+          },
+          {
+            "en": "As the sun rose, several coveys of partridges moved across the open grassland.",
+            "role": "ext",
+            "zh": "太阳升起时，几群鹧鸪穿过开阔的草地。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkʌviz/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "covid-19": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "2019冠状病毒病；新型冠状病毒感染",
+          "en": "an infectious disease caused by the SARS-CoV-2 virus"
+        },
+        "sentences": [
+          {
+            "en": "COVID-19 is a disease caused by a virus.",
+            "role": "basic",
+            "zh": "COVID-19 是一种由病毒引起的疾病。"
+          },
+          {
+            "en": "During the COVID-19 pandemic, many schools moved their classes online.",
+            "role": "ext",
+            "zh": "在新冠疫情期间，许多学校把课程转移到了线上。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkəʊvɪd naɪnˈtiːn/",
+      "us": "/ˈkoʊvɪd naɪnˈtiːn/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

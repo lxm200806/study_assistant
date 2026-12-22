@@ -1,0 +1,1428 @@
+{
+  "be happy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "感到快乐；感到高兴",
+          "en": "to feel happy or pleased"
+        },
+        "sentences": [
+          {
+            "en": "I am happy to see you.",
+            "role": "basic",
+            "zh": "见到你我很高兴。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ˈhæpi/"
+    },
+    "topic": "emotion",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be happy to do sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乐意做某事；很愿意做某事",
+          "en": "to be willing or glad to do something"
+        },
+        "sentences": [
+          {
+            "en": "I am happy to help you with your homework.",
+            "role": "basic",
+            "zh": "我很乐意帮你做作业。"
+          },
+          {
+            "en": "The manager said she would be happy to answer any questions after the meeting.",
+            "role": "ext",
+            "zh": "经理说她很乐意在会议结束后回答任何问题。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ˈhæpi tuː duː ˈsʌmθɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be happy with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对……感到满意；对……满意",
+          "en": "pleased or satisfied with someone or something"
+        },
+        "sentences": [
+          {
+            "en": "I am happy with my new phone.",
+            "role": "basic",
+            "zh": "我对我的新手机很满意。"
+          },
+          {
+            "en": "Although the hotel was not perfect, most guests were happy with the service.",
+            "role": "ext",
+            "zh": "尽管这家酒店并不完美，但大多数客人对服务还是满意的。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ˈhæpi wɪð/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be happy with sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对某事感到满意；对某事感到高兴",
+          "en": "to be pleased or satisfied with something"
+        },
+        "sentences": [
+          {
+            "en": "I am happy with my new phone.",
+            "role": "basic",
+            "zh": "我对我的新手机很满意。"
+          },
+          {
+            "en": "The manager said she was happy with the team's progress this month.",
+            "role": "ext",
+            "zh": "经理说她对团队这个月的进展很满意。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ˈhæpi wɪð ˈsʌmθɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be hard on": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对……苛刻；对……严厉",
+          "en": "to treat someone too severely or criticize them too much"
+        },
+        "sentences": [
+          {
+            "en": "Don't be hard on yourself; everyone makes mistakes.",
+            "role": "basic",
+            "zh": "别对自己太苛刻，每个人都会犯错。"
+          },
+          {
+            "en": "The coach is hard on the young players because he wants them to improve quickly.",
+            "role": "ext",
+            "zh": "教练对年轻球员很严厉，因为他希望他们尽快进步。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː hɑːd ɒn/",
+      "us": "/biː hɑːrd ɑːn/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be hard on sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对某人过于严厉；苛责某人",
+          "en": "to treat or criticize someone too severely"
+        },
+        "sentences": [
+          {
+            "en": "Don't be hard on him; he's only a child.",
+            "role": "basic",
+            "zh": "别对他太严厉，他只是个孩子。"
+          },
+          {
+            "en": "The coach was hard on the young players after the loss, but he also praised their effort.",
+            "role": "ext",
+            "zh": "输球后教练对年轻球员很严厉，但他也表扬了他们的努力。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː hɑːd ɒn ˈsʌmbədi/",
+      "us": "/biː hɑːrd ɑːn ˈsʌmbədi/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be hard on sb / sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对某人/某事苛刻；对……要求过严",
+          "en": "to treat someone or something too severely or judge them too strictly"
+        },
+        "sentences": [
+          {
+            "en": "Don't be hard on your little brother.",
+            "role": "basic",
+            "zh": "别对你弟弟太苛刻。"
+          },
+          {
+            "en": "The coach is hard on the players because he wants them to improve.",
+            "role": "ext",
+            "zh": "教练对球员要求很严，因为他希望他们进步。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bi ˈhɑːd ɒn ˈsʌmbədi ˈsʌmθɪŋ/",
+      "us": "/bi ˈhɑːrd ɑːn ˈsʌmbədi ˈsʌmθɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be hard on sb. / sth.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对（某人或某事）严厉；苛责；使（某人或某事）承受过多压力",
+          "en": "to treat or criticize someone or something too severely, or to make things too difficult for them"
+        },
+        "sentences": [
+          {
+            "en": "Don't be hard on yourself after a mistake.",
+            "role": "basic",
+            "zh": "犯错后不要对自己太苛刻。"
+          },
+          {
+            "en": "The coach was hard on the young players, but they learned a lot from him.",
+            "role": "ext",
+            "zh": "教练对年轻球员很严厉，但他们从他身上学到了很多。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bi hɑːd ɒn/",
+      "us": "/bi hɑːrd ɑːn/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be harmful to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对……有害；有害于",
+          "en": "to cause damage or have a bad effect on someone or something"
+        },
+        "sentences": [
+          {
+            "en": "Too much sugar can be harmful to your teeth.",
+            "role": "basic",
+            "zh": "吃太多糖可能对牙齿有害。"
+          },
+          {
+            "en": "Long-term exposure to loud noise can be harmful to your hearing.",
+            "role": "ext",
+            "zh": "长期暴露在噪音中可能对听力有害。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈhɑːmf(ə)l tuː/",
+      "us": "/biː ˈhɑːrmf(ə)l tuː/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be harmful to sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对某人有害",
+          "en": "causing harm or damage to someone"
+        },
+        "sentences": [
+          {
+            "en": "Too much sugar can be harmful to children.",
+            "role": "basic",
+            "zh": "吃太多糖可能对儿童有害。"
+          },
+          {
+            "en": "Staying up late every night can be harmful to your health.",
+            "role": "ext",
+            "zh": "每晚熬夜可能对你的健康有害。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈhɑːmf(ə)l tuː ˈsʌmbədi/",
+      "us": "/biː ˈhɑːrmf(ə)l tuː ˈsʌmbədi/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be healthy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "健康；身体健康",
+          "en": "to be in good health"
+        },
+        "sentences": [
+          {
+            "en": "I want to be healthy, so I eat fruit every day.",
+            "role": "basic",
+            "zh": "我想保持健康，所以我每天吃水果。"
+          },
+          {
+            "en": "To be healthy, you should get enough sleep and exercise regularly.",
+            "role": "ext",
+            "zh": "为了保持健康，你应该保证充足睡眠并经常锻炼。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bi ˈhelθi/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be heavy with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "充满……的；有大量……的",
+          "en": "full of or having a large amount of something"
+        },
+        "sentences": [
+          {
+            "en": "The tree is heavy with fruit.",
+            "role": "basic",
+            "zh": "这棵树上结满了果实。"
+          },
+          {
+            "en": "After the long meeting, her voice was heavy with tiredness.",
+            "role": "ext",
+            "zh": "漫长的会议结束后，她的声音里满是疲惫。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ˈhevi wɪð/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be held": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "举行；举办",
+          "en": "to take place or be organized (of an event or meeting)"
+        },
+        "sentences": [
+          {
+            "en": "The meeting will be held in the school hall.",
+            "role": "basic",
+            "zh": "会议将在学校礼堂举行。"
+          },
+          {
+            "en": "The annual conference will be held in Shanghai next month, and more than 500 experts are expected to attend.",
+            "role": "ext",
+            "zh": "年度会议将于下个月在上海举行，预计将有500多名专家参加。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː held/"
+    },
+    "topic": "society",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be held up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被耽搁；延迟",
+          "en": "to be delayed or prevented from happening on time"
+        },
+        "sentences": [
+          {
+            "en": "The train was held up by heavy snow.",
+            "role": "basic",
+            "zh": "火车因大雪被耽搁了。"
+          },
+          {
+            "en": "Our flight was held up for two hours because of bad weather, so we missed the last bus home.",
+            "role": "ext",
+            "zh": "由于天气恶劣，我们的航班被耽搁了两个小时，因此错过了回家的末班车。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː held ʌp/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be helpful for": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对……有帮助",
+          "en": "to be useful or beneficial for someone or something"
+        },
+        "sentences": [
+          {
+            "en": "This book is helpful for beginners.",
+            "role": "basic",
+            "zh": "这本书对初学者有帮助。"
+          },
+          {
+            "en": "Regular exercise can be helpful for reducing stress.",
+            "role": "ext",
+            "zh": "规律锻炼有助于减轻压力。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈhelpfəl fɔː/",
+      "us": "/biː ˈhelpfəl fɔːr/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be helpful to sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对某人有帮助",
+          "en": "to be useful or beneficial to someone"
+        },
+        "sentences": [
+          {
+            "en": "A short break can be helpful to sb who feels tired.",
+            "role": "basic",
+            "zh": "短暂休息对感到疲倦的人可能有帮助。"
+          },
+          {
+            "en": "The teacher's clear feedback was helpful to sb who was struggling with the assignment.",
+            "role": "ext",
+            "zh": "老师清晰的反馈对在作业上遇到困难的人很有帮助。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ˈhelpfl tuː ˈsʌmbədi/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be helpful to sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对…有帮助；有助于…",
+          "en": "to be useful or beneficial to something"
+        },
+        "sentences": [
+          {
+            "en": "Regular exercise can be helpful to your health.",
+            "role": "basic",
+            "zh": "经常锻炼对你的健康有帮助。"
+          },
+          {
+            "en": "A clear plan will be helpful to the whole project.",
+            "role": "ext",
+            "zh": "清晰的计划会对整个项目有帮助。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ˈhelpfl tuː ˈsʌmθɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be here somewhere": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在这里的某个地方",
+          "en": "to be in this place but not in a known exact location"
+        },
+        "sentences": [
+          {
+            "en": "My keys must be here somewhere.",
+            "role": "basic",
+            "zh": "我的钥匙一定在这里的某个地方。"
+          },
+          {
+            "en": "Don't worry—your glasses should be here somewhere, so let's look around carefully.",
+            "role": "ext",
+            "zh": "别担心——你的眼镜应该就在这里的某个地方，我们仔细找找吧。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bi hɪə ˈsʌmweə/",
+      "us": "/bi hɪr ˈsʌmwer/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be highly inflated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（价格等）被大幅抬高；严重虚高",
+          "en": "to be raised to an excessively high level, especially of prices or values"
+        },
+        "sentences": [
+          {
+            "en": "The prices in that shop are highly inflated.",
+            "role": "basic",
+            "zh": "那家店的价格被抬得很高。"
+          },
+          {
+            "en": "During the holiday season, hotel rates in the city center are often highly inflated, so many travelers book their rooms months in advance.",
+            "role": "ext",
+            "zh": "节假日期间，市中心的酒店房价往往严重虚高，因此许多旅客会提前几个月订房。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bi ˈhaɪli ɪnˈfleɪtɪd/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be hit by a car": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被车撞",
+          "en": "to be struck by a car"
+        },
+        "sentences": [
+          {
+            "en": "The old man was hit by a car near the bus stop.",
+            "role": "basic",
+            "zh": "那位老人在公交站附近被车撞了。"
+          },
+          {
+            "en": "After she was hit by a car while crossing the street, she spent two weeks in hospital.",
+            "role": "ext",
+            "zh": "她在过马路时被车撞了，之后在医院住了两周。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː hɪt baɪ ə kɑː(r)/",
+      "us": "/biː hɪt baɪ ə kɑːr/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be home to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "是…的栖息地；是…的所在地",
+          "en": "to be the place where a particular animal, plant, or group lives or is found"
+        },
+        "sentences": [
+          {
+            "en": "This forest is home to many birds.",
+            "role": "basic",
+            "zh": "这片森林是许多鸟类的栖息地。"
+          },
+          {
+            "en": "The island is home to a rare species of turtle that nests only on its quiet beaches.",
+            "role": "ext",
+            "zh": "这座岛是一种稀有海龟的栖息地，这种海龟只在岛上安静的海滩筑巢。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː həʊm tuː/",
+      "us": "/biː hoʊm tuː/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be home to sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "是……的栖息地；是……的家园",
+          "en": "to be the place where a particular person, animal, or group lives or is found"
+        },
+        "sentences": [
+          {
+            "en": "This forest is home to many wild birds.",
+            "role": "basic",
+            "zh": "这片森林是许多野生鸟类的栖息地。"
+          },
+          {
+            "en": "The old town is home to a small community of artists who have lived there for generations.",
+            "role": "ext",
+            "zh": "这座古镇是一个小艺术家群体的家园，他们已在那里生活了好几代。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈhəʊm tə ˈsʌmbədi/",
+      "us": "/bi ˈhoʊm tə ˈsʌmbədi/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be home to sb / sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "是……的栖息地；是……的所在地",
+          "en": "to be the place where a particular group of people, animals, or things live or are found"
+        },
+        "sentences": [
+          {
+            "en": "This forest is home to many birds.",
+            "role": "basic",
+            "zh": "这片森林是许多鸟类的栖息地。"
+          },
+          {
+            "en": "The city is home to a famous museum that attracts visitors from all over the world.",
+            "role": "ext",
+            "zh": "这座城市有一座著名的博物馆，吸引着来自世界各地的游客。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bi ˈhəʊm tuː/",
+      "us": "/bi ˈhoʊm tuː/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be honest with sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对某人诚实；对某人说实话",
+          "en": "to tell someone the truth and not hide your real feelings or opinions"
+        },
+        "sentences": [
+          {
+            "en": "Please be honest with me about what happened.",
+            "role": "basic",
+            "zh": "请如实告诉我发生了什么。"
+          },
+          {
+            "en": "If you want to keep this friendship, you should be honest with her instead of avoiding the problem.",
+            "role": "ext",
+            "zh": "如果你想维持这段友谊，就应该对她坦诚，而不是回避问题。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈɒnɪst wɪð ˈsʌmbədi/",
+      "us": "/biː ˈɑːnɪst wɪð ˈsʌmbədi/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be honored as": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被誉为……；被尊为……",
+          "en": "to be given a title or honor as something; to be regarded as something honorable"
+        },
+        "sentences": [
+          {
+            "en": "He was honored as a hero after the rescue.",
+            "role": "basic",
+            "zh": "救援之后，他被誉为英雄。"
+          },
+          {
+            "en": "The scientist was honored as a pioneer in renewable energy research.",
+            "role": "ext",
+            "zh": "这位科学家被誉为可再生能源研究领域的先驱。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈɒnəd æz/",
+      "us": "/biː ˈɑːnərd æz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be honored for": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "因……而受到表彰；因……而获得荣誉",
+          "en": "to receive praise, respect, or an award because of something"
+        },
+        "sentences": [
+          {
+            "en": "She was honored for her years of service.",
+            "role": "basic",
+            "zh": "她因多年的服务而受到表彰。"
+          },
+          {
+            "en": "The doctor was honored for her work in rural communities, where she had treated thousands of patients.",
+            "role": "ext",
+            "zh": "这位医生因在农村社区的工作而获得荣誉，她曾在那里治疗过数千名病人。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈɒnəd fɔː(r)/",
+      "us": "/biː ˈɑːnərd fɔːr/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be honoured": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "感到荣幸；受到尊敬",
+          "en": "to feel proud and grateful because of something you are given or asked to do; to be respected"
+        },
+        "sentences": [
+          {
+            "en": "I am honoured to meet you.",
+            "role": "basic",
+            "zh": "我很荣幸见到你。"
+          },
+          {
+            "en": "She was honoured with an award for her years of service to the community.",
+            "role": "ext",
+            "zh": "她因多年服务社区而获颁荣誉奖项。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈɒnəd/",
+      "us": "/bi ˈɑːnərd/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be honoured for": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "因某事而获得荣誉；因…受到表彰",
+          "en": "to receive an honour or award because of something"
+        },
+        "sentences": [
+          {
+            "en": "She was honoured for her work in the community.",
+            "role": "basic",
+            "zh": "她因在社区的工作而受到表彰。"
+          },
+          {
+            "en": "The scientist was honoured for her contribution to cancer research.",
+            "role": "ext",
+            "zh": "这位科学家因对癌症研究的贡献而获得荣誉。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈɒnəd fɔː(r)/",
+      "us": "/biː ˈɑːnərd fɔːr/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be honoured for sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "因某事而受到表彰；因某事而获得荣誉",
+          "en": "to receive praise or an award for something"
+        },
+        "sentences": [
+          {
+            "en": "She was honoured for her work in the community.",
+            "role": "basic",
+            "zh": "她因在社区的工作而受到表彰。"
+          },
+          {
+            "en": "The scientist was honoured for her contributions to medical research.",
+            "role": "ext",
+            "zh": "这位科学家因对医学研究的贡献而获得荣誉。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈɒnəd fɔː ˈsʌmθɪŋ/",
+      "us": "/biː ˈɑːnərd fɔːr ˈsʌmθɪŋ/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be honoured to do ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "很荣幸做……；荣幸地做……",
+          "en": "to feel proud and pleased to have the opportunity to do something"
+        },
+        "sentences": [
+          {
+            "en": "I am honoured to meet you.",
+            "role": "basic",
+            "zh": "我很荣幸见到你。"
+          },
+          {
+            "en": "She was honoured to receive the award on behalf of her team.",
+            "role": "ext",
+            "zh": "她代表团队领奖，感到很荣幸。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈɒnəd tuː duː/",
+      "us": "/biː ˈɑːnərd tuː duː/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be honoured to do sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "荣幸做某事；很荣幸做某事",
+          "en": "to feel proud and pleased to have the chance to do something"
+        },
+        "sentences": [
+          {
+            "en": "I am honoured to meet you today.",
+            "role": "basic",
+            "zh": "今天见到您，我很荣幸。"
+          },
+          {
+            "en": "She was honoured to be invited to speak at the ceremony.",
+            "role": "ext",
+            "zh": "她受邀在典礼上发言，感到很荣幸。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈɒnəd tuː duː ˈsʌmθɪŋ/",
+      "us": "/biː ˈɑːnərd tuː duː ˈsʌmθɪŋ/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be hungry for ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "渴望；渴求",
+          "en": "to strongly want or desire something"
+        },
+        "sentences": [
+          {
+            "en": "The children are hungry for knowledge.",
+            "role": "basic",
+            "zh": "孩子们渴望知识。"
+          },
+          {
+            "en": "After months of routine work, she was hungry for a new challenge.",
+            "role": "ext",
+            "zh": "做了几个月常规工作后，她渴望迎接新的挑战。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈhʌŋɡri fɔː(r)/",
+      "us": "/biː ˈhʌŋɡri fɔːr/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "behave badly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "行为不当；表现不好",
+          "en": "to act in an unacceptable or improper way"
+        },
+        "sentences": [
+          {
+            "en": "The children behave badly when they are tired.",
+            "role": "basic",
+            "zh": "孩子们累了的时候会表现不好。"
+          },
+          {
+            "en": "Some students behave badly in class, which makes it hard for others to learn.",
+            "role": "ext",
+            "zh": "有些学生在课堂上行为不当，这让其他人很难学习。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bɪˈheɪv ˈbædli/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "behave like a gentleman": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "表现得像绅士；举止有礼",
+          "en": "to act in a polite and respectful way, like a gentleman"
+        },
+        "sentences": [
+          {
+            "en": "He always behaves like a gentleman when he meets new people.",
+            "role": "basic",
+            "zh": "他见到新朋友时总是表现得像绅士一样。"
+          },
+          {
+            "en": "Even when he was treated unfairly, he continued to behave like a gentleman and refused to argue.",
+            "role": "ext",
+            "zh": "即使受到不公平对待，他仍然表现得像绅士一样，拒绝争吵。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bɪˈheɪv laɪk ə ˈdʒentlmən/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "behave like humans": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "表现得像人类",
+          "en": "to act in a way that is like human behavior"
+        },
+        "sentences": [
+          {
+            "en": "Some robots can behave like humans.",
+            "role": "basic",
+            "zh": "有些机器人能表现得像人类。"
+          },
+          {
+            "en": "In the experiment, the monkeys were trained to behave like humans when they used tools.",
+            "role": "ext",
+            "zh": "在实验中，这些猴子被训练成在使用工具时表现得像人类。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bɪˈheɪv laɪk ˈhjuːmənz/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "behave myself": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "行为规矩；表现得体",
+          "en": "to act in a polite or acceptable way"
+        },
+        "sentences": [
+          {
+            "en": "Please behave yourself at the party.",
+            "role": "basic",
+            "zh": "请在聚会上规矩一点。"
+          },
+          {
+            "en": "If you want to be invited again, you should behave yourself and respect the other guests.",
+            "role": "ext",
+            "zh": "如果你想再次受到邀请，就应该举止得体并尊重其他客人。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bɪˈheɪv maɪˈself/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "behave oneself": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "行为规矩；表现得体",
+          "en": "to act in a polite or proper way"
+        },
+        "sentences": [
+          {
+            "en": "The children were told to behave themselves at the party.",
+            "role": "basic",
+            "zh": "孩子们被告知在聚会上要守规矩。"
+          },
+          {
+            "en": "If you want to be invited again, you'd better behave yourself during the dinner.",
+            "role": "ext",
+            "zh": "如果你想再次受到邀请，最好在晚餐期间表现得体一些。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bɪˈheɪv wʌnˈself/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "behave well": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "表现良好；举止得体",
+          "en": "to act in a polite, proper, or acceptable way"
+        },
+        "sentences": [
+          {
+            "en": "The children behave well at school.",
+            "role": "basic",
+            "zh": "孩子们在学校表现很好。"
+          },
+          {
+            "en": "If you behave well during the trip, you can choose the music in the car.",
+            "role": "ext",
+            "zh": "如果你在旅行中表现良好，就可以在车里选音乐。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bɪˈheɪv wel/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "behave yourself": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "规矩点；行为得体些",
+          "en": "to act in a polite and acceptable way"
+        },
+        "sentences": [
+          {
+            "en": "Behave yourself at the party.",
+            "role": "basic",
+            "zh": "在聚会上规矩点。"
+          },
+          {
+            "en": "The teacher told the boys to behave themselves during the school trip.",
+            "role": "ext",
+            "zh": "老师告诉那些男孩在学校旅行期间要规矩点。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bɪˈheɪv jɔːˈself/",
+      "us": "/bɪˈheɪv jɔːrˈself/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "behind bars": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在监狱服刑；在监狱中",
+          "en": "in prison; serving a prison sentence"
+        },
+        "sentences": [
+          {
+            "en": "The thief spent five years behind bars.",
+            "role": "basic",
+            "zh": "那个小偷在监狱里待了五年。"
+          },
+          {
+            "en": "After the trial, the former manager was put behind bars for fraud.",
+            "role": "ext",
+            "zh": "审判之后，那位前经理因诈骗被关进了监狱。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bɪˈhaɪnd bɑːz/",
+      "us": "/bɪˈhaɪnd bɑːrz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "behind schedule": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "落后于计划；比预定时间晚",
+          "en": "later than planned or expected"
+        },
+        "sentences": [
+          {
+            "en": "The train is behind schedule again.",
+            "role": "basic",
+            "zh": "火车又晚点了。"
+          },
+          {
+            "en": "Because of the heavy rain, the construction project is two weeks behind schedule.",
+            "role": "ext",
+            "zh": "由于大雨，这个建筑项目比计划落后了两周。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bɪˌhaɪnd ˈʃedjuːl/",
+      "us": "/bɪˌhaɪnd ˈskedʒuːl/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "behind the curtain": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在帘子后面；在幕后（比喻不公开地）",
+          "en": "physically behind a curtain, or figuratively in secret or out of public view"
+        },
+        "sentences": [
+          {
+            "en": "The cat is hiding behind the curtain.",
+            "role": "basic",
+            "zh": "那只猫躲在帘子后面。"
+          },
+          {
+            "en": "Much of the work behind the curtain is done by volunteers who never appear on stage.",
+            "role": "ext",
+            "zh": "幕后的许多工作是由从不上台的志愿者完成的。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bɪˈhaɪnd ðə ˈkɜːtn/",
+      "us": "/bɪˈhaɪnd ðə ˈkɜːrtən/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "behind the door": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在门后面",
+          "en": "at the back of or on the other side of a door"
+        },
+        "sentences": [
+          {
+            "en": "The cat is behind the door.",
+            "role": "basic",
+            "zh": "猫在门后面。"
+          }
+        ],
+        "pos": "prep. phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bɪˈhaɪnd ðə dɔː/",
+      "us": "/bɪˈhaɪnd ðə dɔːr/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "behind the scenes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在幕后；秘密地",
+          "en": "in private or secretly, especially while others are not aware of what is happening"
+        },
+        "sentences": [
+          {
+            "en": "The workers stayed behind the scenes during the show.",
+            "role": "basic",
+            "zh": "演出期间，工作人员一直待在幕后。"
+          },
+          {
+            "en": "Much of the planning for the festival happened behind the scenes, long before the public heard about it.",
+            "role": "ext",
+            "zh": "音乐节的许多筹划工作都是在幕后进行的，远在公众得知之前就已完成。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bɪˈhaɪnd ðə ˈsiːnz/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "behind the times": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "落后于时代的；过时的",
+          "en": "old-fashioned and not keeping up with modern ideas or practices"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather's phone is behind the times.",
+            "role": "basic",
+            "zh": "我爷爷的手机已经过时了。"
+          },
+          {
+            "en": "The company's methods are behind the times, so it is losing customers.",
+            "role": "ext",
+            "zh": "这家公司的方法落后于时代，因此正在失去顾客。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bɪˈhaɪnd ðə taɪmz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "behind the wheel": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "驾驶；掌方向盘",
+          "en": "driving a vehicle; in control of a vehicle"
+        },
+        "sentences": [
+          {
+            "en": "My father was behind the wheel when we drove to the beach.",
+            "role": "basic",
+            "zh": "我们开车去海滩时，是我父亲在驾驶。"
+          },
+          {
+            "en": "After a long night shift, she should not be behind the wheel.",
+            "role": "ext",
+            "zh": "上了一整晚夜班后，她不应该开车。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bɪˈhaɪnd ðə wiːl/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "behind time": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "晚点；比预定时间晚",
+          "en": "later than the expected or scheduled time"
+        },
+        "sentences": [
+          {
+            "en": "The train is behind time today.",
+            "role": "basic",
+            "zh": "今天的火车晚点了。"
+          },
+          {
+            "en": "Because of the heavy snow, the delivery arrived behind time, so the shop had to open later than usual.",
+            "role": "ext",
+            "zh": "由于大雪，送货晚点了，所以商店不得不比平时晚开门。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bɪˈhaɪnd taɪm/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

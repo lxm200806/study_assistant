@@ -1,0 +1,156 @@
+{
+  "request sb to do": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "请求某人做某事",
+          "en": "to ask someone formally or politely to do something"
+        },
+        "sentences": [
+          {
+            "en": "The teacher requested us to be quiet in the library.",
+            "role": "basic",
+            "zh": "老师请求我们在图书馆里保持安静。"
+          },
+          {
+            "en": "The manager requested all staff to submit their reports by Friday.",
+            "role": "ext",
+            "zh": "经理要求所有员工在周五前提交报告。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈkwest ˈsʌmbədi tə duː/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "require sb to do": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "要求某人做某事",
+          "en": "to demand or make it necessary for someone to do something"
+        },
+        "sentences": [
+          {
+            "en": "The teacher requires us to hand in our homework on time.",
+            "role": "basic",
+            "zh": "老师要求我们按时交作业。"
+          },
+          {
+            "en": "The new safety rules require all visitors to wear a helmet in the factory.",
+            "role": "ext",
+            "zh": "新的安全规定要求所有访客在工厂内佩戴头盔。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈkwaɪə ˈsʌmbədi tuː duː/",
+      "us": "/rɪˈkwaɪr ˈsʌmbədi tuː duː/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "require to do sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "要求某人做某事",
+          "en": "to demand that someone do something"
+        },
+        "sentences": [
+          {
+            "en": "The teacher requires us to hand in our homework on time.",
+            "role": "basic",
+            "zh": "老师要求我们按时交作业。"
+          },
+          {
+            "en": "The new safety rules require all workers to wear helmets in the factory.",
+            "role": "ext",
+            "zh": "新的安全规定要求所有工人在工厂里戴安全帽。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈkwaɪə(r) ˈsʌmbədi tuː duː ˈsʌmθɪŋ/",
+      "us": "/rɪˈkwaɪər ˈsʌmbədi tuː duː ˈsʌmθɪŋ/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "required course": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "必修课",
+          "en": "a course that students must take in order to complete a program or graduate"
+        },
+        "sentences": [
+          {
+            "en": "English is a required course for all first-year students.",
+            "role": "basic",
+            "zh": "英语是所有一年级学生的必修课。"
+          },
+          {
+            "en": "Because the required course was scheduled at the same time as her part-time job, she had to change her work hours.",
+            "role": "ext",
+            "zh": "由于这门必修课的时间与她的兼职工作冲突，她不得不调整工作时间。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈkwaɪəd kɔːs/",
+      "us": "/rɪˈkwaɪərd kɔːrs/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "required courses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "必修课；必修课程：指在某个学位或证书计划中必须修读的课程",
+          "en": "courses that students must take in order to complete a degree or certificate program"
+        },
+        "sentences": [
+          {
+            "en": "Required courses are classes that every student must take.",
+            "role": "basic",
+            "zh": "必修课是每个学生都必须上的课程。"
+          },
+          {
+            "en": "Before choosing electives, check which required courses you still need to complete for your degree.",
+            "role": "ext",
+            "zh": "在选择选修课之前，先查看你还需要完成哪些必修课才能拿到学位。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈkwaɪəd ˈkɔːsɪz/",
+      "us": "/rɪˈkwaɪərd ˈkɔːrsɪz/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

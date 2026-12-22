@@ -1,0 +1,62 @@
+{
+  "t-junction": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "T形路口；丁字路口",
+          "en": "a road junction where one road ends at a T-shape against another road"
+        },
+        "sentences": [
+          {
+            "en": "Turn left at the t-junction.",
+            "role": "basic",
+            "zh": "在丁字路口向左转。"
+          },
+          {
+            "en": "The accident happened at a busy t-junction near the school.",
+            "role": "ext",
+            "zh": "事故发生在学校附近一个繁忙的丁字路口。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtiː dʒʌŋkʃn/"
+    },
+    "topic": "city",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "t-junctions": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "T型路口（复数）",
+          "en": "road junctions shaped like the letter T, where one road ends at another"
+        },
+        "sentences": [
+          {
+            "en": "There are two T-junctions near my school.",
+            "role": "basic",
+            "zh": "我学校附近有两个T型路口。"
+          },
+          {
+            "en": "Drivers should slow down at T-junctions because they cannot see traffic coming from both sides.",
+            "role": "ext",
+            "zh": "司机在T型路口应减速，因为他们无法看到两侧驶来的车辆。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtiː dʒʌŋkʃən/"
+    },
+    "topic": "city",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

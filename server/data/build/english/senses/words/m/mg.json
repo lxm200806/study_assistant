@@ -1,0 +1,63 @@
+{
+  "mg": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "毫克（质量单位，等于千分之一克）",
+          "en": "milligram; a unit of mass equal to one thousandth of a gram"
+        },
+        "sentences": [
+          {
+            "en": "This tablet contains 500 mg of vitamin C.",
+            "role": "basic",
+            "zh": "这片药含有500毫克维生素C。"
+          },
+          {
+            "en": "The label says each serving has only 5 mg of sodium, so it is suitable for a low-salt diet.",
+            "role": "ext",
+            "zh": "标签上写着每份仅含5毫克钠，因此适合低盐饮食。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌemˈdʒiː/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mgr": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "经理（manager 的缩写，常用于书面或表格中）",
+          "en": "abbreviation for manager, used especially in writing or forms"
+        },
+        "sentences": [
+          {
+            "en": "Please ask the mgr for help.",
+            "role": "basic",
+            "zh": "请找经理帮忙。"
+          },
+          {
+            "en": "The form asks for the name of your mgr, so write it in the first box.",
+            "role": "ext",
+            "zh": "表格要求填写你经理的姓名，所以请写在第一个框里。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmæn.ɪ.dʒər/",
+      "us": "/ˈmæn.ɪ.dʒɚ/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

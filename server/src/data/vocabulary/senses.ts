@@ -92,6 +92,8 @@ const SENSES_SOURCE_DIR = ENGLISH_SENSES_BUILD
 let runtimeCached: Record<string, GlobalSense> | null = null
 /** 维护脚本读取完整源词典时的缓存；与 runtime 发布包严格分离 */
 let sourceCached: Record<string, GlobalSense> | null = null
+/** 源词条当前所在文件；用于增量写与删除词条时定位原文件 */
+let sourcePathByWord: Map<string, string> | null = null
 /** runtime 分片落盘后自增，作为词头缓存键的一部分，使旧结果失效 */
 let sensesRevision = 0
 /** 词头结果缓存：loadSenseHeads 按 revision+limit 命中，避免每次请求重解析分片 */
@@ -112,7 +114,23 @@ export function sensesSourceDirPath(): string {
 export function clearSensesCache() {
   runtimeCached = null
   sourceCached = null
+  sourcePathByWord = null
   headsCache.clear()
+}
+
+export type SenseSourceCategory = 'words' | 'phrases' | 'letters'
+export const SENSE_SOURCE_CATEGORIES = ['words', 'phrases', 'letters'] as const
+export const SENSE_SOURCE_CHUNK_MAX = 500
+const LETTERS_SOURCE_FILE = 'letters.json'
+const SHARD_FILE_RE = /^[a-z_]\.json$/i
+const WINDOWS_RESERVED_NAME_RE = /^(con|prn|aux|nul|com[1-9]|lpt[1-9])$/i
+
+/** 词 → 源词典分类：单字母 / 词组 / 单词（标点等其余单字符归入 words）。 */
+export function senseCategoryOf(word: string): SenseSourceCategory {
+  const value = word.trim().toLowerCase()
+  if (/^[a-z]$/.test(value)) return 'letters'
+  if (/\s/.test(value)) return 'phrases'
+  return 'words'
 }
 
 /** 词 → 分片键：a–z，其它归 _ */
@@ -122,17 +140,82 @@ export function senseShardKey(word: string): string {
   return '_'
 }
 
-export function senseShardPath(shard: string, dir: string = SENSES_SOURCE_DIR): string {
-  return path.join(dir, `${shard}.json`)
+function sourcePrefixLetters(word: string): string {
+  const letters = word
+    .trim()
+    .toLowerCase()
+    .normalize('NFKD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^a-z]/g, '')
+  return letters || '_'
 }
 
-/** 默认列出源词典（build 层）分片；读取运行时发布包时显式传入 sensesDirPath() */
+function sourceFolderKey(word: string): string {
+  const first = word.trim().toLowerCase().charAt(0)
+  return first >= 'a' && first <= 'z' ? first : '_'
+}
+
+function sourceChunkFilePath(
+  category: Exclude<SenseSourceCategory, 'letters'>,
+  folder: string,
+  prefix: string,
+  dir: string
+): string {
+  const leaf = prefix || '_'
+  const safeSegment = (segment: string): string =>
+    WINDOWS_RESERVED_NAME_RE.test(segment) ? `${segment}_` : segment
+  const parts = [dir, category, safeSegment(folder)]
+  const directories: string[] = []
+  for (let length = 1; length < leaf.length; length += 1) {
+    directories.push(leaf.slice(0, length))
+  }
+  if (folder !== '_' && directories[0] === folder) directories.shift()
+  parts.push(...directories.map(safeSegment), `${safeSegment(leaf)}.json`)
+  return path.join(...parts)
+}
+
+export function senseShardPath(
+  prefix: string,
+  dir: string = SENSES_SOURCE_DIR,
+  category: SenseSourceCategory = 'words'
+): string {
+  if (category === 'letters') return path.join(dir, 'letters', LETTERS_SOURCE_FILE)
+  const leaf = prefix.trim().toLowerCase() || '_'
+  const folder = leaf.charAt(0) >= 'a' && leaf.charAt(0) <= 'z' ? leaf.charAt(0) : '_'
+  return sourceChunkFilePath(category, folder, leaf, dir)
+}
+
+function hasCategorizedSource(dir: string): boolean {
+  return SENSE_SOURCE_CATEGORIES.some(category => fs.existsSync(path.join(dir, category)))
+}
+
+function walkJsonFiles(dir: string, out: string[] = []): string[] {
+  if (!fs.existsSync(dir)) return out
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true }).sort((a, b) => a.name.localeCompare(b.name))) {
+    const full = path.join(dir, entry.name)
+    if (entry.isDirectory()) walkJsonFiles(full, out)
+    else if (entry.isFile() && entry.name.endsWith('.json')) out.push(full)
+  }
+  return out
+}
+
+/** 默认列出源词典（build 层）的分类分片；读取运行时发布包时显式传入 sensesDirPath() */
 export function listShardFiles(dir: string = SENSES_SOURCE_DIR): string[] {
   if (!fs.existsSync(dir)) return []
-  return fs
-    .readdirSync(dir)
-    .filter(name => /^[a-z_]\.json$/i.test(name))
-    .map(name => path.join(dir, name))
+  if (!hasCategorizedSource(dir)) {
+    return fs
+      .readdirSync(dir)
+      .filter(name => SHARD_FILE_RE.test(name))
+      .sort()
+      .map(name => path.join(dir, name))
+  }
+  const files: string[] = []
+  for (const category of ['words', 'phrases'] as const) {
+    walkJsonFiles(path.join(dir, category), files)
+  }
+  const lettersFile = path.join(dir, 'letters', LETTERS_SOURCE_FILE)
+  if (fs.existsSync(lettersFile)) files.push(lettersFile)
+  return files
 }
 
 function readShardFile(file: string): Record<string, GlobalSense> {
@@ -154,11 +237,11 @@ export function readSourceShardFile(file: string): Record<string, GlobalSense> {
 }
 
 /**
- * 落盘形态：紧凑 JSON（省 31% 体积）。kind 由拼写现算，pos 归一到规范词性，
- * 都不必逐条重复存盘。人工维护与脚本读写共用同一套形态。
+ * 源词典写缩进 JSON 方便人工维护；运行时发布包写紧凑 JSON 控制体积。
+ * kind 由拼写现算，pos 归一到规范词性，都不逐条重复存盘。
  */
-function writeShardFile(shard: string, entries: Record<string, GlobalSense>, dir: string = SENSES_SOURCE_DIR) {
-  fs.mkdirSync(dir, { recursive: true })
+function writeJsonShard(file: string, entries: Record<string, GlobalSense>, pretty = false) {
+  fs.mkdirSync(path.dirname(file), { recursive: true })
   const sorted: Record<string, GlobalSense> = {}
   for (const key of Object.keys(entries).sort()) {
     const entry = normalizeSenseEntry(entries[key])
@@ -169,10 +252,167 @@ function writeShardFile(shard: string, entries: Record<string, GlobalSense>, dir
     }
     sorted[key] = entry
   }
-  fs.writeFileSync(senseShardPath(shard, dir), `${JSON.stringify(sorted)}\n`)
+  fs.writeFileSync(file, `${JSON.stringify(sorted, null, pretty ? 2 : undefined)}\n`)
 }
 
-/** 把旧 senses.json 拆进 senses/*.json；若目录已有分片则跳过 */
+export interface SourceSensePlan {
+  wordPaths: Map<string, string>
+  files: Map<string, Record<string, GlobalSense>>
+}
+
+/**
+ * 计算源词典的字母前缀分片路径。
+ * 人工查词时按拼写前缀逐层进入；单个前缀超过 500 条才继续增加一层。
+ */
+export function planSourceSenseFiles(
+  map: Record<string, GlobalSense>,
+  dir: string = SENSES_SOURCE_DIR
+): SourceSensePlan {
+  const wordPaths = new Map<string, string>()
+  const files = new Map<string, Record<string, GlobalSense>>()
+  const normalized: Record<string, GlobalSense> = {}
+  for (const [rawKey, value] of Object.entries(map)) {
+    const word = rawKey.trim().toLowerCase()
+    if (word) normalized[word] = value
+  }
+
+  for (const category of ['words', 'phrases'] as const) {
+    const byFolder = new Map<string, string[]>()
+    for (const word of Object.keys(normalized)) {
+      if (senseCategoryOf(word) !== category) continue
+      const folder = sourceFolderKey(word)
+      const list = byFolder.get(folder)
+      if (list) list.push(word)
+      else byFolder.set(folder, [word])
+    }
+
+    const assignLeaf = (folder: string, prefix: string, words: string[]): void => {
+      const file = path.resolve(sourceChunkFilePath(category, folder, prefix, dir))
+      const entries: Record<string, GlobalSense> = {}
+      for (const word of words) {
+        entries[word] = normalized[word]
+        wordPaths.set(word, file)
+      }
+      files.set(file, entries)
+    }
+
+    const split = (folder: string, prefix: string, words: string[]): void => {
+      if (words.length <= SENSE_SOURCE_CHUNK_MAX || prefix.endsWith('_')) {
+        assignLeaf(folder, prefix, words)
+        return
+      }
+      const subgroups = new Map<string, string[]>()
+      for (const word of words) {
+        const next = sourcePrefixLetters(word).charAt(prefix.length) || '_'
+        const key = `${prefix}${next}`
+        const list = subgroups.get(key)
+        if (list) list.push(word)
+        else subgroups.set(key, [word])
+      }
+      for (const [key, list] of [...subgroups.entries()].sort(([a], [b]) => a.localeCompare(b))) {
+        split(folder, key, list)
+      }
+    }
+
+    for (const [folder, words] of [...byFolder.entries()].sort(([a], [b]) => a.localeCompare(b))) {
+      const initial = folder === '_' ? '' : folder
+      if (words.length <= SENSE_SOURCE_CHUNK_MAX) assignLeaf(folder, initial || '_', words)
+      else split(folder, initial, words)
+    }
+  }
+
+  const lettersEntries: Record<string, GlobalSense> = {}
+  for (const word of Object.keys(normalized)) {
+    if (senseCategoryOf(word) === 'letters') lettersEntries[word] = normalized[word]
+  }
+  if (Object.keys(lettersEntries).length) {
+    const file = path.resolve(dir, 'letters', LETTERS_SOURCE_FILE)
+    files.set(file, lettersEntries)
+    for (const word of Object.keys(lettersEntries)) wordPaths.set(word, file)
+  }
+
+  return { wordPaths, files }
+}
+
+function removeEmptyDirs(dir: string, keepRoot = true): void {
+  if (!fs.existsSync(dir)) return
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    if (entry.isDirectory()) removeEmptyDirs(path.join(dir, entry.name), false)
+  }
+  if (!keepRoot && fs.readdirSync(dir).length === 0) fs.rmdirSync(dir)
+}
+
+/** 全量写源词典：words/、phrases/ 按拼写前缀拆分，letters/letters.json 汇总单字母。 */
+function writeSourceSensesFull(map: Record<string, GlobalSense>, dir: string = SENSES_SOURCE_DIR): void {
+  const plan = planSourceSenseFiles(map, dir)
+  const expected = new Set<string>()
+  fs.mkdirSync(dir, { recursive: true })
+  for (const [file, entries] of plan.files) {
+    writeJsonShard(file, entries, true)
+    expected.add(path.resolve(file))
+  }
+
+  for (const category of ['words', 'phrases'] as const) {
+    const categoryDir = path.join(dir, category)
+    for (const file of walkJsonFiles(categoryDir)) {
+      if (!expected.has(path.resolve(file))) fs.rmSync(file, { force: true })
+    }
+    removeEmptyDirs(categoryDir)
+  }
+  const lettersFile = path.resolve(dir, 'letters', LETTERS_SOURCE_FILE)
+  if (!expected.has(lettersFile)) fs.rmSync(lettersFile, { force: true })
+
+  // 旧版扁平分片已迁到分类目录，全量写时顺手清掉。
+  for (const name of fs.readdirSync(dir)) {
+    if (!SHARD_FILE_RE.test(name)) continue
+    fs.rmSync(path.join(dir, name), { force: true })
+  }
+  sourceCached = null
+  sourcePathByWord = new Map(plan.wordPaths)
+}
+
+/** 增量写源词典；普通修改只重写对应前缀文件，分片结构变化时才全量重排。 */
+function writeSourceSensesPartial(
+  map: Record<string, GlobalSense>,
+  changed: Iterable<string>,
+  dir: string = SENSES_SOURCE_DIR
+): void {
+  const plan = planSourceSenseFiles(map, dir)
+  const existingPaths = sourcePathByWord
+  if (existingPaths?.size) {
+    for (const [word, file] of plan.wordPaths) {
+      const previous = existingPaths.get(word)
+      if (previous && path.resolve(previous) !== path.resolve(file)) {
+        writeSourceSensesFull(map, dir)
+        return
+      }
+    }
+  }
+
+  const targets = new Set<string>()
+  for (const raw of changed) {
+    const word = String(raw || '').trim().toLowerCase()
+    if (!word) continue
+    const target = plan.wordPaths.get(word) || existingPaths?.get(word)
+    if (target) targets.add(path.resolve(target))
+  }
+  for (const file of targets) {
+    const entries = plan.files.get(file)
+    if (entries && Object.keys(entries).length) writeJsonShard(file, entries, true)
+    else fs.rmSync(file, { force: true })
+  }
+  if (existingPaths) {
+    for (const word of Object.keys(map)) {
+      const key = word.trim().toLowerCase()
+      const file = plan.wordPaths.get(key)
+      if (file) existingPaths.set(key, file)
+      else existingPaths.delete(key)
+    }
+  }
+  sourceCached = null
+}
+
+/** 把旧 senses.json 拆进分类源分片；若分类目录已有文件则跳过 */
 export function migrateSensesToShards(opts: { force?: boolean } = {}): {
   shards: number
   words: number
@@ -191,21 +431,15 @@ export function migrateSensesToShards(opts: { force?: boolean } = {}): {
     return { shards: 0, words: 0, from: 'empty' }
   }
   const raw = JSON.parse(fs.readFileSync(LEGACY_SENSES_PATH, 'utf-8')) as Record<string, unknown>
-  const buckets: Record<string, Record<string, GlobalSense>> = {}
+  const normalized: Record<string, GlobalSense> = {}
   for (const [key, value] of Object.entries(raw)) {
     const word = key.trim().toLowerCase()
-    if (!word) continue
-    const shard = senseShardKey(word)
-    if (!buckets[shard]) buckets[shard] = {}
-    buckets[shard][word] = normalizeSenseEntry(value)
+    if (word) normalized[word] = normalizeSenseEntry(value)
   }
-  fs.mkdirSync(SENSES_SOURCE_DIR, { recursive: true })
-  for (const [shard, entries] of Object.entries(buckets)) {
-    writeShardFile(shard, entries)
-  }
+  writeSourceSensesFull(normalized)
   clearSensesCache()
   return {
-    shards: Object.keys(buckets).length,
+    shards: listShardFiles().length,
     words: Object.keys(raw).length,
     from: LEGACY_SENSES_PATH
   }
@@ -536,68 +770,28 @@ export function loadSourceSenses(): Record<string, GlobalSense> {
   }
 
   const normalized: Record<string, GlobalSense> = {}
-  for (const file of files) Object.assign(normalized, readShardFile(file))
+  const paths = new Map<string, string>()
+  for (const file of files) {
+    const entries = readShardFile(file)
+    for (const word of Object.keys(entries)) paths.set(word, file)
+    Object.assign(normalized, entries)
+  }
   sourceCached = normalized
+  sourcePathByWord = paths
   return sourceCached
 }
 
-function bucketByShard(map: Record<string, GlobalSense>): Record<string, Record<string, GlobalSense>> {
-  const buckets: Record<string, Record<string, GlobalSense>> = {}
-  for (const [key, value] of Object.entries(map)) {
-    const word = key.trim().toLowerCase()
-    if (!word) continue
-    const shard = senseShardKey(word)
-    if (!buckets[shard]) buckets[shard] = {}
-    buckets[shard][word] = value
-  }
-  return buckets
-}
-
-/**
- * 落盘后同步缓存。只写部分片时（saveGlobalSenses 传了 changedWords），磁盘上
- * 其它分片仍是旧内容；若用整个 map 重建缓存，脚本侧「已改但没写盘」的条目
- * 会被当成已落盘，内存与磁盘就不一致了。因此按落盘过的分片增量合并。
- */
-function refreshSourceCache(map: Record<string, GlobalSense>, writtenShards: ReadonlySet<string>) {
-  const isFullWrite = writtenShards.size === 0
-  // 未先加载源库就做部分写时，不构造不完整的缓存；下次 loadSourceSenses() 重新读盘。
-  if (!isFullWrite && !sourceCached) return
-  const next: Record<string, GlobalSense> = isFullWrite ? {} : { ...sourceCached }
-  if (!isFullWrite) {
-    for (const word of Object.keys(next)) {
-      if (writtenShards.has(senseShardKey(word))) delete next[word]
-    }
-  }
-  for (const [key, value] of Object.entries(map)) {
-    const word = key.trim().toLowerCase()
-    if (!word) continue
-    if (!isFullWrite && !writtenShards.has(senseShardKey(word))) continue
-    const entry = normalizeSenseEntry(value)
-    entry.kind = entryKindOf(word)
-    next[word] = entry
-  }
-  sourceCached = next
-}
-
-/** 整库落盘到字母分片；可选只写部分片（传入片键 a–z/_ 或单词） */
-export function saveGlobalSenses(map: Record<string, GlobalSense>, onlyShardsOrWords?: Iterable<string>) {
-  const buckets = bucketByShard(map)
-  const shardSet = new Set<string>()
+/** 全量或增量落盘到分类源分片；写入后让源缓存失效，下次读取重新汇总分类目录。 */
+export function saveGlobalSenses(
+  map: Record<string, GlobalSense>,
+  onlyShardsOrWords?: Iterable<string>,
+  dir: string = SENSES_SOURCE_DIR
+) {
   if (onlyShardsOrWords) {
-    for (const item of onlyShardsOrWords) {
-      const s = String(item).trim().toLowerCase()
-      if (!s) continue
-      if ((s.length === 1 && s >= 'a' && s <= 'z') || s === '_') shardSet.add(s)
-      else shardSet.add(senseShardKey(s))
-    }
+    writeSourceSensesPartial(map, onlyShardsOrWords, dir)
   } else {
-    for (const shard of Object.keys(buckets)) shardSet.add(shard)
+    writeSourceSensesFull(map, dir)
   }
-  for (const shard of shardSet) {
-    writeShardFile(shard, buckets[shard] || {})
-  }
-  // 传了 onlyShardsOrWords 才算部分写；空集合表示整库重写
-  refreshSourceCache(map, onlyShardsOrWords ? shardSet : new Set<string>())
 }
 
 /** 只重写变更过的字母分片（LLM 校验落盘用） */
@@ -608,7 +802,7 @@ export function saveGlobalSenseShards(map: Record<string, GlobalSense>, changedW
 /** 写入已分桶的 runtime 发布包分片，并让运行时缓存与词头缓存立即失效。 */
 export function saveRuntimeShards(buckets: Record<string, Record<string, GlobalSense>>) {
   for (const [shard, entries] of Object.entries(buckets)) {
-    writeShardFile(shard, entries, SENSES_DIR)
+    writeJsonShard(path.join(SENSES_DIR, `${shard}.json`), entries)
   }
   runtimeCached = null
   sensesRevision += 1

@@ -1,0 +1,666 @@
+{
+  "oi": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "喂；嘿（用于引起注意或表达不满）",
+          "en": "used to get someone's attention or to show annoyance"
+        },
+        "sentences": [
+          {
+            "en": "Oi, look at this!",
+            "role": "basic",
+            "zh": "喂，看这个！"
+          },
+          {
+            "en": "Oi, you can't park there!",
+            "role": "ext",
+            "zh": "喂，你不能把车停在那儿！"
+          }
+        ],
+        "pos": "interj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔɪ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oik": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指社会底层的）蠢货，大老粗，乡巴佬",
+          "en": "an offensive slang term for a rude or uneducated person, especially one from a lower social class"
+        },
+        "sentences": [
+          {
+            "en": "The man called his neighbor an oik.",
+            "role": "basic",
+            "zh": "那个男人把他的邻居叫作大老粗。"
+          },
+          {
+            "en": "She was shocked when the boy called the waiter an oik in front of everyone.",
+            "role": "ext",
+            "zh": "当那个男孩当着所有人的面把服务员叫作乡巴佬时，她感到很震惊。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔɪk/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oiks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（英式英语，贬义）粗鲁无礼、没教养的人（oik 的复数）",
+          "en": "rude, badly behaved people with no manners (plural of oik; British English, offensive)"
+        },
+        "sentences": [
+          {
+            "en": "The old man called the noisy boys oiks.",
+            "role": "basic",
+            "zh": "那位老人把那些吵闹的男孩叫作没教养的粗人。"
+          },
+          {
+            "en": "She complained that a group of oiks had been shouting and littering outside the station.",
+            "role": "ext",
+            "zh": "她抱怨说有一群粗鲁无礼的人在车站外大喊大叫、乱扔垃圾。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔɪks/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oil": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "油；食用油",
+          "en": "a thick liquid from plants or animals used in cooking"
+        },
+        "sentences": [
+          {
+            "en": "Mum cooks eggs with oil.",
+            "role": "basic",
+            "zh": "妈妈用油煎鸡蛋。"
+          },
+          {
+            "en": "Add a little oil to the pan before frying the fish.",
+            "role": "ext",
+            "zh": "煎鱼前在锅里加一点油。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "石油；原油",
+          "en": "a dark liquid found underground, used as fuel and to make many products"
+        },
+        "sentences": [
+          {
+            "en": "The truck carries crude oil from the oil field to the refinery.",
+            "role": "basic",
+            "zh": "卡车把原油从油田运往炼油厂。"
+          },
+          {
+            "en": "Reducing dependence on oil requires sustained investment in renewable energy and more efficient public transport.",
+            "role": "ext",
+            "zh": "减少对石油的依赖，需要持续投资于可再生能源和更高效的公共交通。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔɪl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "oil-fired": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "燃油的；以燃油为燃料的",
+          "en": "using oil as fuel"
+        },
+        "sentences": [
+          {
+            "en": "They live in an oil-fired house.",
+            "role": "basic",
+            "zh": "他们住在一栋用燃油供暖的房子里。"
+          },
+          {
+            "en": "The old oil-fired boiler was replaced with a more efficient system.",
+            "role": "ext",
+            "zh": "那台老旧的燃油锅炉被一套更高效的供暖系统取代了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɔɪl ˈfaɪəd/",
+      "us": "/ˌɔɪl ˈfaɪərd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oilcloth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "油布；漆布（常指防水桌布或覆盖物）",
+          "en": "cloth treated with oil or a similar substance to make it waterproof, often used as a table covering"
+        },
+        "sentences": [
+          {
+            "en": "She wiped the table with a piece of oilcloth.",
+            "role": "basic",
+            "zh": "她用一块油布擦了擦桌子。"
+          },
+          {
+            "en": "The old kitchen table was covered with a bright oilcloth that could be wiped clean after every meal.",
+            "role": "ext",
+            "zh": "那张旧厨房桌上铺着一块鲜亮的油布，每顿饭后都能擦干净。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔɪlklɒθ/",
+      "us": "/ˈɔɪlklɔːθ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oilcloths": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "油布（oilcloth 的复数）",
+          "en": "pieces of cloth treated with oil or a similar coating to make them waterproof"
+        },
+        "sentences": [
+          {
+            "en": "The table is covered with oilcloths.",
+            "role": "basic",
+            "zh": "桌子上铺着油布。"
+          },
+          {
+            "en": "In the old kitchen, the shelves were lined with oilcloths to keep the wood dry.",
+            "role": "ext",
+            "zh": "在老厨房里，架子上铺着油布，以保持木头干燥。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔɪlklɒθs/",
+      "us": "/ˈɔɪlklɔːθs/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oiled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "涂油的；油浸的；上过油的",
+          "en": "covered, treated, or soaked with oil"
+        },
+        "sentences": [
+          {
+            "en": "The oiled pan is ready for cooking.",
+            "role": "basic",
+            "zh": "这个涂了油的平底锅可以开始做饭了。"
+          },
+          {
+            "en": "The mechanic checked the oiled parts before starting the engine.",
+            "role": "ext",
+            "zh": "机械师在启动发动机前检查了上过油的零件。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔɪld/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oilfield": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "油田",
+          "en": "an area where oil is found in the ground and is extracted"
+        },
+        "sentences": [
+          {
+            "en": "The oilfield produces thousands of barrels of oil every day.",
+            "role": "basic",
+            "zh": "这个油田每天生产数千桶石油。"
+          },
+          {
+            "en": "Engineers are developing new technology to extend the life of the aging oilfield.",
+            "role": "ext",
+            "zh": "工程师们正在开发新技术以延长这个老油田的开采寿命。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔɪlfiːld/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "oilfields": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "油田（oilfield 的复数）",
+          "en": "areas of land or sea where oil is found and extracted"
+        },
+        "sentences": [
+          {
+            "en": "The country has many oilfields in the desert.",
+            "role": "basic",
+            "zh": "这个国家在沙漠里有许多油田。"
+          },
+          {
+            "en": "New technology has helped companies find oilfields that were once too difficult to reach.",
+            "role": "ext",
+            "zh": "新技术帮助公司找到了过去难以到达的油田。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔɪlfiːldz/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oilier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更油腻的；含油更多的",
+          "en": "more oily; containing more oil or grease"
+        },
+        "sentences": [
+          {
+            "en": "This pizza is oilier than the one we had yesterday.",
+            "role": "basic",
+            "zh": "这个披萨比我们昨天吃的那个更油腻。"
+          },
+          {
+            "en": "After frying the fish, the pan became even oilier, so I had to wash it twice.",
+            "role": "ext",
+            "zh": "炸完鱼后，锅变得更油了，所以我不得不洗了两遍。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔɪliə(r)/",
+      "us": "/ˈɔɪliər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oiliest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最油腻的；油最多的",
+          "en": "superlative of oily: having the most oil or being the most greasy"
+        },
+        "sentences": [
+          {
+            "en": "This is the oiliest pizza on the menu.",
+            "role": "basic",
+            "zh": "这是菜单上最油腻的披萨。"
+          },
+          {
+            "en": "After frying all afternoon, the pan was the oiliest one in the kitchen.",
+            "role": "ext",
+            "zh": "煎了一下午之后，那口锅成了厨房里最油腻的一口。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔɪliɪst/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oiling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "涂油；上油；给……加油",
+          "en": "the act of putting oil on or into something"
+        },
+        "sentences": [
+          {
+            "en": "Oiling the door hinges will stop the noise.",
+            "role": "basic",
+            "zh": "给门铰链上油可以消除噪音。"
+          },
+          {
+            "en": "Regular oiling of the machine is necessary to keep it running smoothly.",
+            "role": "ext",
+            "zh": "定期给机器上油是保持其平稳运转所必需的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔɪlɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oilman": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "石油商；石油业者；石油工人",
+          "en": "a person who works in or does business in the oil industry"
+        },
+        "sentences": [
+          {
+            "en": "My uncle is an oilman in Texas.",
+            "role": "basic",
+            "zh": "我叔叔是得克萨斯州的一名石油业者。"
+          },
+          {
+            "en": "The oilman spent years working on offshore rigs before starting his own company.",
+            "role": "ext",
+            "zh": "这位石油业者在创办自己的公司之前，曾在海上钻井平台工作多年。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔɪlmæn/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oilmen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "石油工人；石油行业从业者（oilman 的复数）",
+          "en": "people who work in the oil industry, especially oil workers or oil businessmen"
+        },
+        "sentences": [
+          {
+            "en": "The oilmen work long hours at the oil field.",
+            "role": "basic",
+            "zh": "这些石油工人在油田长时间工作。"
+          },
+          {
+            "en": "Many oilmen moved to the coast when new drilling projects began.",
+            "role": "ext",
+            "zh": "新的钻探项目开始后，许多石油行业从业者搬到了沿海地区。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔɪlmən/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oils": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "油类；多种油（oil 的复数）",
+          "en": "different kinds of oil, or oil in general as a plural noun"
+        },
+        "sentences": [
+          {
+            "en": "The shop sells cooking oils and olive oil.",
+            "role": "basic",
+            "zh": "这家店出售食用油和橄榄油。"
+          },
+          {
+            "en": "Essential oils should be kept in dark bottles to protect them from light.",
+            "role": "ext",
+            "zh": "精油应保存在深色瓶中，以免受光照影响。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔɪlz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oilskins": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（一套）油布衣裤；防水油布服",
+          "en": "waterproof clothing made of oiled cloth, worn especially by sailors or fishermen"
+        },
+        "sentences": [
+          {
+            "en": "The fisherman put on his oilskins before going out to sea.",
+            "role": "basic",
+            "zh": "渔夫出海前穿上了他的油布衣裤。"
+          },
+          {
+            "en": "Heavy rain soaked the deck, so the crew quickly pulled on their oilskins and continued working.",
+            "role": "ext",
+            "zh": "大雨淋湿了甲板，船员们赶紧穿上油布衣裤继续干活。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔɪlskɪnz/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oily": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "多油的；油腻的",
+          "en": "containing or covered with a lot of oil; greasy"
+        },
+        "sentences": [
+          {
+            "en": "The pizza is very oily.",
+            "role": "basic",
+            "zh": "这个披萨很油腻。"
+          },
+          {
+            "en": "After eating the oily fried chicken, she wiped her hands with a napkin.",
+            "role": "ext",
+            "zh": "吃完油腻的炸鸡后，她用纸巾擦了擦手。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔɪli/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oink": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "哼哼（模仿猪的叫声）",
+          "en": "used to represent the sound a pig makes"
+        },
+        "sentences": [
+          {
+            "en": "The little pig went \"oink, oink\" in the story.",
+            "role": "basic",
+            "zh": "故事里的小猪“哼哼、哼哼”地叫着。"
+          }
+        ],
+        "pos": "int."
+      },
+      {
+        "meaning": {
+          "zh": "猪叫声；哼哼声",
+          "en": "the sound made by a pig"
+        },
+        "sentences": [
+          {
+            "en": "We heard an oink from the pigsty.",
+            "role": "basic",
+            "zh": "我们听到猪圈里传来一声猪叫。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔɪŋk/"
+    },
+    "topic": "nature",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ointment": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "药膏；油膏",
+          "en": "a thick substance put on the skin to treat pain, itching, or infection"
+        },
+        "sentences": [
+          {
+            "en": "Put some ointment on the cut.",
+            "role": "basic",
+            "zh": "在伤口上涂一些药膏。"
+          },
+          {
+            "en": "The doctor told him to apply the ointment twice a day until the rash disappeared.",
+            "role": "ext",
+            "zh": "医生让他每天涂两次药膏，直到皮疹消失。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔɪntmənt/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ointments": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "软膏，油膏",
+          "en": "a thick substance, usually containing medicine, that is put on the skin"
+        },
+        "sentences": [
+          {
+            "en": "The doctor gave me an ointment for my dry skin.",
+            "role": "basic",
+            "zh": "医生给了我一种治皮肤干燥的软膏。"
+          },
+          {
+            "en": "Apply the ointment gently to the affected area twice a day.",
+            "role": "ext",
+            "zh": "每天两次将软膏轻轻涂在患处。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔɪntmənt/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

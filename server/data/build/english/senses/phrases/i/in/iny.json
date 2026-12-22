@@ -1,0 +1,64 @@
+{
+  "in your dreams": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "做梦去吧；想得美（表示不相信对方的话或认为其愿望不可能实现）",
+          "en": "used to tell someone that what they want or believe is very unlikely to happen"
+        },
+        "sentences": [
+          {
+            "en": "You think you can beat me at chess? In your dreams!",
+            "role": "basic",
+            "zh": "你以为下棋能赢我？做梦去吧！"
+          },
+          {
+            "en": "He said he would lend me his new car for the weekend, but I told him, \"In your dreams!\"",
+            "role": "ext",
+            "zh": "他说周末会把新车借给我，但我告诉他：“想得美！”"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪn jɔː driːmz/",
+      "us": "/ɪn jʊr driːmz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in your spare time": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在你的业余时间",
+          "en": "during the time when you are free and not working or studying"
+        },
+        "sentences": [
+          {
+            "en": "What do you like to do in your spare time?",
+            "role": "basic",
+            "zh": "你在业余时间喜欢做什么？"
+          },
+          {
+            "en": "In your spare time, you could learn a new skill or volunteer in your community.",
+            "role": "ext",
+            "zh": "在业余时间，你可以学习一项新技能，或者在社区做志愿者。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪn jʊər speə(r) taɪm/",
+      "us": "/ɪn jʊr sper taɪm/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

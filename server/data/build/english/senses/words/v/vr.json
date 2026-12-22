@@ -1,0 +1,82 @@
+{
+  "vr": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "虚拟现实；“Virtual Reality”的缩写",
+          "en": "abbreviation for virtual reality"
+        },
+        "sentences": [
+          {
+            "en": "VR lets you see and feel a computer-made world.",
+            "role": "basic",
+            "zh": "VR 让你看到并感受一个由计算机创造的世界。"
+          },
+          {
+            "en": "The museum uses VR to let visitors explore ancient cities as if they were really there.",
+            "role": "ext",
+            "zh": "这家博物馆利用 VR 让参观者仿佛身临其境地探索古城。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌviː ˈɑː/",
+      "us": "/ˌviː ˈɑːr/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vroom": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（汽车发动机的）轰鸣声",
+          "en": "the loud sound of a car engine"
+        },
+        "sentences": [
+          {
+            "en": "The car went vroom and drove away.",
+            "role": "basic",
+            "zh": "汽车轰鸣一声开走了。"
+          },
+          {
+            "en": "We heard a loud vroom as the sports car sped past.",
+            "role": "ext",
+            "zh": "跑车疾驰而过时，我们听到一声响亮的轰鸣。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "发出轰鸣声",
+          "en": "to make the loud sound of an engine"
+        },
+        "sentences": [
+          {
+            "en": "The motorbike vroomed down the street.",
+            "role": "basic",
+            "zh": "摩托车轰鸣着沿街驶去。"
+          },
+          {
+            "en": "The old truck vroomed loudly before it finally started moving.",
+            "role": "ext",
+            "zh": "那辆旧卡车大声轰鸣了一阵，最后才开动起来。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/vruːm/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

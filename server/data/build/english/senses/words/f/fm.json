@@ -1,0 +1,92 @@
+{
+  "fm": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "调频（广播）",
+          "en": "frequency modulation; a system for broadcasting radio signals"
+        },
+        "sentences": [
+          {
+            "en": "This radio has an FM button.",
+            "role": "basic",
+            "zh": "这台收音机有一个调频按钮。"
+          },
+          {
+            "en": "She usually listens to an FM station while driving to work.",
+            "role": "ext",
+            "zh": "她开车上班时通常听调频广播电台。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌef ˈem/"
+    },
+    "topic": "media",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fmcg": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "快速消费品（行业/类别）",
+          "en": "fast-moving consumer goods; everyday products that sell quickly and are bought frequently"
+        },
+        "sentences": [
+          {
+            "en": "FMCG includes things like soap, milk, and snacks.",
+            "role": "basic",
+            "zh": "快速消费品包括肥皂、牛奶和零食等东西。"
+          },
+          {
+            "en": "Many FMCG companies spend a lot on advertising to keep their brands in customers' minds.",
+            "role": "ext",
+            "zh": "许多快速消费品公司在广告上投入大量资金，以让品牌留在顾客心中。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌef em siː ˈdʒiː/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fmcgs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "快速消费品（Fast Moving Consumer Goods 的复数形式）",
+          "en": "fast-moving consumer goods; everyday products that are sold quickly and at relatively low cost"
+        },
+        "sentences": [
+          {
+            "en": "FMCGs include things like soap, shampoo, and snacks.",
+            "role": "basic",
+            "zh": "快速消费品包括肥皂、洗发水和零食等东西。"
+          },
+          {
+            "en": "Supermarkets often place FMCGs near the entrance to encourage shoppers to buy them.",
+            "role": "ext",
+            "zh": "超市常把快速消费品放在入口附近，以鼓励顾客购买。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌef em siː ˈdʒiːz/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

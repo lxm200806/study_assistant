@@ -1,0 +1,545 @@
+{
+  "seine": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "围网；拖网（一种大型渔网）",
+          "en": "a large fishing net that hangs vertically in the water and is drawn together to enclose fish"
+        },
+        "sentences": [
+          {
+            "en": "The fishermen pulled the seine onto the beach.",
+            "role": "basic",
+            "zh": "渔民们把围网拉上了海滩。"
+          },
+          {
+            "en": "At dawn, the crew lowered the seine into the calm water and waited for the fish to gather.",
+            "role": "ext",
+            "zh": "黎明时分，船员们把围网放入平静的水中，等待鱼群聚集。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "用围网捕（鱼）",
+          "en": "to catch fish with a seine"
+        },
+        "sentences": [
+          {
+            "en": "They seine for herring in the bay.",
+            "role": "basic",
+            "zh": "他们在海湾用围网捕鲱鱼。"
+          },
+          {
+            "en": "Local boats still seine along the coast during the summer season.",
+            "role": "ext",
+            "zh": "夏季，当地船只仍沿着海岸用围网捕鱼。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/seɪn/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "seismic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "地震的；地震引起的；巨大的，影响深远的",
+          "en": "relating to earthquakes; extremely large or important in effect"
+        },
+        "sentences": [
+          {
+            "en": "The seismic waves were felt across the city.",
+            "role": "basic",
+            "zh": "整座城市都感受到了地震波。"
+          },
+          {
+            "en": "The new policy caused a seismic shift in how companies report their emissions.",
+            "role": "ext",
+            "zh": "这项新政策使企业报告排放量的方式发生了巨大转变。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsaɪzmɪk/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "seismograph": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "地震仪；测震仪",
+          "en": "an instrument that records the strength and movement of earthquakes"
+        },
+        "sentences": [
+          {
+            "en": "The museum has an old seismograph on display.",
+            "role": "basic",
+            "zh": "博物馆里展出了一台旧地震仪。"
+          },
+          {
+            "en": "Scientists used the seismograph to record the earthquake's movement and compare it with data from nearby stations.",
+            "role": "ext",
+            "zh": "科学家用这台地震仪记录地震活动，并将其与附近监测站的数据进行比较。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsaɪzməɡrɑːf/",
+      "us": "/ˈsaɪzməɡræf/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "seismographs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "地震仪",
+          "en": "an instrument that records the strength and movement of earthquakes"
+        },
+        "sentences": [
+          {
+            "en": "A seismograph records earthquakes.",
+            "role": "basic",
+            "zh": "地震仪记录地震。"
+          },
+          {
+            "en": "Scientists placed seismographs around the volcano to monitor small tremors.",
+            "role": "ext",
+            "zh": "科学家在火山周围放置了地震仪，以监测微小的震动。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsaɪzməɡrɑːf/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "seismological": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "地震学的；与地震学有关的",
+          "en": "relating to seismology, the scientific study of earthquakes"
+        },
+        "sentences": [
+          {
+            "en": "The museum has a seismological exhibit about earthquakes.",
+            "role": "basic",
+            "zh": "这家博物馆有一个关于地震的地震学展览。"
+          },
+          {
+            "en": "Seismological data from the region helped scientists understand the earthquake's cause.",
+            "role": "ext",
+            "zh": "该地区的地震学数据帮助科学家了解了这次地震的成因。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌsaɪzməˈlɒdʒɪkl/",
+      "us": "/ˌsaɪzməˈlɑːdʒɪkl/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "seismologist": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "地震学家",
+          "en": "a scientist who studies earthquakes and the structure of the earth"
+        },
+        "sentences": [
+          {
+            "en": "The seismologist studies earthquakes.",
+            "role": "basic",
+            "zh": "这位地震学家研究地震。"
+          },
+          {
+            "en": "After the earthquake, a team of seismologists analyzed the data to understand the fault.",
+            "role": "ext",
+            "zh": "地震发生后，一组地震学家分析了数据，以了解断层情况。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌsaɪzˈmɒlədʒɪst/",
+      "us": "/ˌsaɪzˈmɑːlədʒɪst/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "seismologists": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "地震学家",
+          "en": "a scientist who studies earthquakes and the structure of the earth"
+        },
+        "sentences": [
+          {
+            "en": "Seismologists study earthquakes.",
+            "role": "basic",
+            "zh": "地震学家研究地震。"
+          },
+          {
+            "en": "After the earthquake, seismologists examined the data to understand how strong it was.",
+            "role": "ext",
+            "zh": "地震发生后，地震学家检查数据以了解地震有多强。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/saɪzˈmɒlədʒɪst/",
+      "us": "/saɪzˈmɑːlədʒɪst/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "seismology": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "地震学",
+          "en": "the scientific study of earthquakes and the movement of the earth's crust"
+        },
+        "sentences": [
+          {
+            "en": "Seismology helps scientists understand earthquakes.",
+            "role": "basic",
+            "zh": "地震学帮助科学家了解地震。"
+          },
+          {
+            "en": "Advances in seismology have improved early warning systems for earthquakes in many regions.",
+            "role": "ext",
+            "zh": "地震学的进步改善了许多地区的地震预警系统。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/saɪzˈmɒlədʒi/",
+      "us": "/saɪzˈmɑlədʒi/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "seismometer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "地震仪；地震检波器",
+          "en": "an instrument that records the strength and movement of earthquakes"
+        },
+        "sentences": [
+          {
+            "en": "The seismometer recorded a small earthquake last night.",
+            "role": "basic",
+            "zh": "地震仪记录到了昨晚的一次小地震。"
+          },
+          {
+            "en": "Scientists placed a seismometer near the volcano to monitor ground movement.",
+            "role": "ext",
+            "zh": "科学家在火山附近放置了一台地震仪，以监测地面运动。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/saɪzˈmɒmɪtə(r)/",
+      "us": "/saɪzˈmɑːmətər/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "seismosaurus": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "地震龙（一种大型蜥脚类恐龙）",
+          "en": "a very large sauropod dinosaur"
+        },
+        "sentences": [
+          {
+            "en": "Seismosaurus was a huge dinosaur.",
+            "role": "basic",
+            "zh": "地震龙是一种巨大的恐龙。"
+          },
+          {
+            "en": "Scientists study Seismosaurus fossils to learn more about giant dinosaurs.",
+            "role": "ext",
+            "zh": "科学家研究地震龙化石，以了解更多关于巨型恐龙的信息。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌsaɪzməʊˈsɔːrəs/",
+      "us": "/ˌsaɪzmoʊˈsɔːrəs/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "seize": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "抓住；夺取",
+          "en": "to take hold of something quickly and firmly, often by force"
+        },
+        "sentences": [
+          {
+            "en": "The officer will seize the stolen bag.",
+            "role": "basic",
+            "zh": "警官将扣押那个被偷的包。"
+          },
+          {
+            "en": "She seized the opportunity to ask a question.",
+            "role": "ext",
+            "zh": "她抓住机会问了一个问题。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/siːz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "seized": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "抓住；夺取（seize 的过去式/过去分词）",
+          "en": "past tense and past participle of seize: to take hold of something suddenly or take control of it by force"
+        },
+        "sentences": [
+          {
+            "en": "The police seized the bag at the airport.",
+            "role": "basic",
+            "zh": "警察在机场没收了那个包。"
+          },
+          {
+            "en": "She seized the chance to study abroad and applied immediately.",
+            "role": "ext",
+            "zh": "她抓住了出国留学的机会，立刻提交了申请。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "（疾病、情绪等）突然发作；侵袭",
+          "en": "to suddenly affect someone strongly, as with pain, fear, or illness"
+        },
+        "sentences": [
+          {
+            "en": "He was seized by a sudden pain in his chest.",
+            "role": "ext",
+            "zh": "他的胸口突然一阵剧痛。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/siːzd/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "seizes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "抓住，握住；抓住（机会等）；没收；征收",
+          "en": "to take hold of something suddenly or firmly; to take advantage of an opportunity; to take something officially, especially by force or law"
+        },
+        "sentences": [
+          {
+            "en": "The police officer seizes the bag from the man.",
+            "role": "basic",
+            "zh": "警察从那个男人手里夺过包。"
+          },
+          {
+            "en": "She seizes every chance to practice speaking English with visitors.",
+            "role": "ext",
+            "zh": "她抓住每一个和来访者练习说英语的机会。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/siːz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "seizing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "抓住；夺取；没收（seize 的现在分词）",
+          "en": "taking hold of something suddenly or by force; the present participle of seize"
+        },
+        "sentences": [
+          {
+            "en": "The police are seizing the illegal goods.",
+            "role": "basic",
+            "zh": "警察正在没收这些非法物品。"
+          },
+          {
+            "en": "By seizing the chance to speak first, she made her position clear before anyone could object.",
+            "role": "ext",
+            "zh": "她抓住先发言的机会，在任何人反对之前表明了自己的立场。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsiːzɪŋ/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "seizure": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发作（疾病的突然发作，如癫痫）",
+          "en": "a sudden attack of an illness, especially epilepsy"
+        },
+        "sentences": [
+          {
+            "en": "The boy had a seizure at school.",
+            "role": "basic",
+            "zh": "那个男孩在学校癫痫发作。"
+          },
+          {
+            "en": "Public health campaigns can teach people how to respond safely when someone experiences a seizure.",
+            "role": "ext",
+            "zh": "公共卫生宣传活动可以教人们如何在他人癫痫发作时安全应对。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "夺取；扣押",
+          "en": "the act of taking something by force or legal authority"
+        },
+        "sentences": [
+          {
+            "en": "The seizure of the ship by the authorities caused a diplomatic dispute.",
+            "role": "basic",
+            "zh": "当局扣押船只引发了一场外交争端。"
+          },
+          {
+            "en": "International law sets strict conditions for the lawful seizure of foreign assets.",
+            "role": "ext",
+            "zh": "国际法对合法扣押外国资产设定了严格条件。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsiːʒə(r)/",
+      "us": "/ˈsiːʒər/"
+    },
+    "topic": "health",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "seizures": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（疾病的）发作；抽搐",
+          "en": "a sudden attack of an illness, especially one involving uncontrolled movements or loss of consciousness"
+        },
+        "sentences": [
+          {
+            "en": "The doctor asked how often the seizures happen.",
+            "role": "basic",
+            "zh": "医生询问这种发作多久发生一次。"
+          },
+          {
+            "en": "Because the seizures had become more frequent, his family took him to the hospital for further tests.",
+            "role": "ext",
+            "zh": "由于发作变得更加频繁，他的家人带他去医院做进一步检查。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsiːʒə/",
+      "us": "/ˈsiːʒər/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

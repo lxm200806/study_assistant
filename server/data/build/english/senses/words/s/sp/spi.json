@@ -1,0 +1,2940 @@
+{
+  "spice": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "香料",
+          "en": "a substance made from a plant, used to give flavor to food"
+        },
+        "sentences": [
+          {
+            "en": "Add some spice to the soup for extra flavor.",
+            "role": "basic",
+            "zh": "往汤里加一些香料以增添风味。"
+          },
+          {
+            "en": "The historical spice trade connected distant societies and encouraged the exchange of agricultural knowledge and cooking techniques.",
+            "role": "ext",
+            "zh": "历史上的香料贸易连接了遥远的社会，并促进了农业知识与烹饪技术的交流。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/spaɪs/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "spiced": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "加香料的；用香料调味的",
+          "en": "flavoured or seasoned with spices"
+        },
+        "sentences": [
+          {
+            "en": "This spiced tea tastes very good.",
+            "role": "basic",
+            "zh": "这杯加香料的茶味道很好。"
+          },
+          {
+            "en": "The restaurant serves spiced chicken with rice and vegetables.",
+            "role": "ext",
+            "zh": "这家餐厅供应配米饭和蔬菜的香料鸡。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/spaɪst/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spices": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "香料（spice 的复数）",
+          "en": "substances made from plants, used to add flavor to food"
+        },
+        "sentences": [
+          {
+            "en": "The soup has many spices in it.",
+            "role": "basic",
+            "zh": "这汤里放了很多香料。"
+          },
+          {
+            "en": "She keeps her spices in small glass jars near the stove.",
+            "role": "ext",
+            "zh": "她把香料放在炉子旁边的小玻璃罐里。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspaɪsɪz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spicier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更辣的；味道更辛辣的",
+          "en": "more spicy; having a stronger hot or pungent taste"
+        },
+        "sentences": [
+          {
+            "en": "This soup is spicier than the one we had yesterday.",
+            "role": "basic",
+            "zh": "这碗汤比我们昨天喝的那碗更辣。"
+          },
+          {
+            "en": "If you add more chili peppers, the sauce will become much spicier.",
+            "role": "ext",
+            "zh": "如果你多加些辣椒，这酱汁会辣得多。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈspaɪsiə(r)/",
+      "us": "/ˈspaɪsiər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spiciest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最辣的",
+          "en": "having the strongest spicy flavor; superlative of spicy"
+        },
+        "sentences": [
+          {
+            "en": "This is the spiciest dish on the menu.",
+            "role": "basic",
+            "zh": "这是菜单上最辣的菜。"
+          },
+          {
+            "en": "Although she loves spicy food, she admitted that the curry was the spiciest she had ever tried.",
+            "role": "ext",
+            "zh": "虽然她喜欢辣的食物，但她承认那道咖喱是她吃过的最辣的。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspaɪsiɪst/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spicing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "给……加香料调味；使更有趣",
+          "en": "adding spices to food to give it flavor; making something more interesting"
+        },
+        "sentences": [
+          {
+            "en": "She is spicing the soup with pepper.",
+            "role": "basic",
+            "zh": "她正在往汤里加胡椒调味。"
+          },
+          {
+            "en": "The chef recommends spicing the sauce lightly so the natural flavor is not lost.",
+            "role": "ext",
+            "zh": "厨师建议给酱汁轻轻调味，以免失去食材本身的味道。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspaɪsɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spicy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "辛辣的；加香料的",
+          "en": "containing spices, often with a strong, hot flavour"
+        },
+        "sentences": [
+          {
+            "en": "The noodles were too spicy, so I ordered rice.",
+            "role": "basic",
+            "zh": "面条太辣了，所以我点了米饭。"
+          },
+          {
+            "en": "Traditional spicy dishes can attract visitors who want to experience the distinctive flavours of a region.",
+            "role": "ext",
+            "zh": "传统的辛辣菜肴能吸引想要体验当地独特风味的游客。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspaɪsi/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "spider": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蜘蛛",
+          "en": "a small animal with eight legs that makes a web"
+        },
+        "sentences": [
+          {
+            "en": "A spider makes a web.",
+            "role": "basic",
+            "zh": "蜘蛛会结网。"
+          },
+          {
+            "en": "Although many people fear spiders, these creatures help control insect populations in gardens and agricultural environments.",
+            "role": "ext",
+            "zh": "虽然许多人害怕蜘蛛，但它们有助于控制花园和农业环境中的昆虫数量。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈspaɪdə/",
+      "us": "/ˈspaɪdər/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "spider-man": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蜘蛛侠（漫威漫画及电影中的超级英雄）",
+          "en": "Spider-Man, a Marvel superhero who has spider-like powers"
+        },
+        "sentences": [
+          {
+            "en": "My little brother loves Spider-Man.",
+            "role": "basic",
+            "zh": "我弟弟很喜欢蜘蛛侠。"
+          },
+          {
+            "en": "In the film, Spider-Man uses his web to save the people on the bridge.",
+            "role": "ext",
+            "zh": "在这部电影中，蜘蛛侠用蛛丝救下了桥上的人们。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈspaɪdə mæn/",
+      "us": "/ˈspaɪdər mæn/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spiderman": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蜘蛛侠（漫威漫画及电影中的超级英雄）",
+          "en": "Spider-Man, a Marvel superhero who has spider-like powers"
+        },
+        "sentences": [
+          {
+            "en": "My little brother loves Spider-Man.",
+            "role": "basic",
+            "zh": "我弟弟很喜欢蜘蛛侠。"
+          },
+          {
+            "en": "In the movie, Spider-Man uses his web to save the city.",
+            "role": "ext",
+            "zh": "在电影里，蜘蛛侠用蛛丝拯救了这座城市。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈspaɪdəmæn/",
+      "us": "/ˈspaɪdərmæn/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spiders": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蜘蛛（spider 的复数形式）",
+          "en": "plural of spider; small eight-legged animals that spin webs"
+        },
+        "sentences": [
+          {
+            "en": "There are many spiders in the garden.",
+            "role": "basic",
+            "zh": "花园里有很多蜘蛛。"
+          },
+          {
+            "en": "Spiders often build webs in corners of old houses to catch insects.",
+            "role": "ext",
+            "zh": "蜘蛛常在老房子的角落里结网捕虫。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈspaɪdəz/",
+      "us": "/ˈspaɪdərz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spidery": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（字迹等）细长潦草的；像蜘蛛网般纤细的",
+          "en": "thin, long, and untidy, like the legs of a spider; used especially of handwriting"
+        },
+        "sentences": [
+          {
+            "en": "His spidery handwriting is hard to read.",
+            "role": "basic",
+            "zh": "他细长潦草的字迹很难辨认。"
+          },
+          {
+            "en": "The old letter was covered in spidery writing that took me an hour to decipher.",
+            "role": "ext",
+            "zh": "那封旧信上满是细长潦草的字迹，我花了一个小时才辨认出来。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspaɪdəri/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spied": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "窥见；侦察到；发现（spy 的过去式和过去分词）",
+          "en": "past tense and past participle of spy; to see or notice someone or something, often secretly"
+        },
+        "sentences": [
+          {
+            "en": "She spied a small bird in the tree.",
+            "role": "basic",
+            "zh": "她在树上发现了一只小鸟。"
+          },
+          {
+            "en": "From the window, he spied a stranger walking slowly toward the gate.",
+            "role": "ext",
+            "zh": "他从窗口看见一个陌生人正慢慢朝大门走来。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/spaɪd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spiel": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "(常指招徕生意的)叫卖词，推销套话",
+          "en": "a fast, often repeated sales talk or speech used to persuade people"
+        },
+        "sentences": [
+          {
+            "en": "The salesman gave us a long spiel about the new phone.",
+            "role": "basic",
+            "zh": "那个推销员向我们长篇大论地介绍这款新手机。"
+          },
+          {
+            "en": "After hearing the same spiel at every booth, I stopped believing the promises.",
+            "role": "ext",
+            "zh": "在每个摊位都听到同样的推销套话后，我不再相信那些承诺了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʃpiːl/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spiels": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "滔滔不绝的推销话；套话",
+          "en": "long, fast, often persuasive talks, especially sales pitches"
+        },
+        "sentences": [
+          {
+            "en": "The salesman gave a long spiel about the new phone.",
+            "role": "basic",
+            "zh": "推销员就这款新手机滔滔不绝地讲了一大套。"
+          },
+          {
+            "en": "After hearing the same spiels at every store, she decided to compare prices online.",
+            "role": "ext",
+            "zh": "在每家店都听到同样的推销套话后，她决定在网上比价。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "滔滔不绝地说；推销",
+          "en": "to speak at length in a fast, persuasive way"
+        },
+        "sentences": [
+          {
+            "en": "He spiels about his products to anyone who listens.",
+            "role": "basic",
+            "zh": "他向任何愿意听的人滔滔不绝地推销自己的产品。"
+          },
+          {
+            "en": "The presenter spiels so quickly that some listeners miss the key details.",
+            "role": "ext",
+            "zh": "演讲者说得太快，一些听众错过了关键细节。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/spiːlz/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "间谍（spy 的复数形式）",
+          "en": "people who secretly collect information about another country or organization"
+        },
+        "sentences": [
+          {
+            "en": "The spies hid the letter in a book.",
+            "role": "basic",
+            "zh": "间谍们把信藏在一本书里。"
+          },
+          {
+            "en": "The government arrested two spies who had been working in the city for years.",
+            "role": "ext",
+            "zh": "政府逮捕了两名在该市活动多年的间谍。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/spaɪz/"
+    },
+    "topic": "society",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spiffing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "极好的；出色的（英式旧式口语）",
+          "en": "excellent; very good (old-fashioned British informal)"
+        },
+        "sentences": [
+          {
+            "en": "We had a spiffing time at the party.",
+            "role": "basic",
+            "zh": "我们在聚会上玩得非常开心。"
+          },
+          {
+            "en": "Although the word sounds rather old-fashioned today, my grandfather still calls a fine summer day spiffing.",
+            "role": "ext",
+            "zh": "尽管这个词如今听起来相当过时，我祖父仍会把一个晴朗的夏日称为“极好的”。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspɪfɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spigot": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "水龙头；旋塞",
+          "en": "a tap or valve used to control the flow of liquid from a pipe or container"
+        },
+        "sentences": [
+          {
+            "en": "Please turn off the spigot after you fill the bucket.",
+            "role": "basic",
+            "zh": "装满水桶后请把水龙头关掉。"
+          },
+          {
+            "en": "The old spigot in the garden had rusted so badly that it leaked whenever the water was turned on.",
+            "role": "ext",
+            "zh": "花园里的旧水龙头锈得很厉害，一开水就漏水。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspɪɡət/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spigots": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "旋塞；水龙头（spigot 的复数）",
+          "en": "small taps or valves used to control the flow of liquid from a pipe or container"
+        },
+        "sentences": [
+          {
+            "en": "The old barrels have wooden spigots for pouring water.",
+            "role": "basic",
+            "zh": "这些旧木桶装有木制水龙头，用来倒水。"
+          },
+          {
+            "en": "Before the festival, workers checked every spigot on the outdoor water tanks to make sure none of the spigots were leaking.",
+            "role": "ext",
+            "zh": "节日前，工作人员检查了户外水箱上的每个水龙头，确保没有水龙头漏水。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspɪɡət/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spike": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "尖钉；尖刺",
+          "en": "a long thin object with a sharp point"
+        },
+        "sentences": [
+          {
+            "en": "A metal spike stuck out of the fence.",
+            "role": "basic",
+            "zh": "一根金属尖钉从栅栏里伸出来。"
+          },
+          {
+            "en": "The climber drove a spike into the rock for safety.",
+            "role": "ext",
+            "zh": "攀登者为安全起见把一根尖钉钉入岩石。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "骤增；激增",
+          "en": "to increase suddenly and sharply"
+        },
+        "sentences": [
+          {
+            "en": "Prices spiked after the announcement.",
+            "role": "basic",
+            "zh": "公告发布后价格骤增。"
+          },
+          {
+            "en": "The company's shares spiked by 20% in one day.",
+            "role": "ext",
+            "zh": "该公司的股价一天内暴涨了20%。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/spaɪk/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "spiked": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "加了烈酒的；带尖刺的；（数量）激增的",
+          "en": "having alcohol added; having spikes; having increased sharply"
+        },
+        "sentences": [
+          {
+            "en": "The drink was spiked with vodka.",
+            "role": "basic",
+            "zh": "这饮料里掺了伏特加。"
+          },
+          {
+            "en": "Sales of electric cars have spiked since the new tax rules were announced.",
+            "role": "ext",
+            "zh": "自新税收规定公布以来，电动汽车的销量激增。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/spaɪkt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spiker": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（排球）主攻手；扣球手",
+          "en": "a volleyball player who attacks by spiking the ball"
+        },
+        "sentences": [
+          {
+            "en": "The spiker jumped high and hit the ball over the net.",
+            "role": "basic",
+            "zh": "扣球手高高跳起，把球击过球网。"
+          },
+          {
+            "en": "Our team's best spiker scored the final point in a tense match.",
+            "role": "ext",
+            "zh": "我们队最好的扣球手在一场紧张的比赛中拿下了最后一分。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈspaɪkə(r)/",
+      "us": "/ˈspaɪkər/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spikes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "尖刺；尖头钉（spike 的复数）",
+          "en": "sharp pointed objects, especially metal points or nails"
+        },
+        "sentences": [
+          {
+            "en": "The fence has sharp spikes on top.",
+            "role": "basic",
+            "zh": "栅栏顶部有尖刺。"
+          },
+          {
+            "en": "The runners wore shoes with spikes for better grip on the track.",
+            "role": "ext",
+            "zh": "跑步运动员穿着带鞋钉的鞋，以便在跑道上获得更好的抓地力。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/spaɪks/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spiking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（spike 的现在分词）急剧上升；猛增；用尖物刺",
+          "en": "the present participle of spike; rising sharply or increasing suddenly; piercing with a sharp point"
+        },
+        "sentences": [
+          {
+            "en": "Prices are spiking because of the bad weather.",
+            "role": "basic",
+            "zh": "由于天气恶劣，价格正在急剧上涨。"
+          },
+          {
+            "en": "The company's sales are spiking after the new product launch.",
+            "role": "ext",
+            "zh": "新产品发布后，该公司的销售额正在猛增。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspaɪkɪŋ/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spiky": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有尖刺的；尖刺状的；（头发）竖起的",
+          "en": "having sharp points or spikes; (of hair) sticking up in points"
+        },
+        "sentences": [
+          {
+            "en": "The cactus has many spiky needles.",
+            "role": "basic",
+            "zh": "这株仙人掌有许多尖刺。"
+          },
+          {
+            "en": "He came to school with spiky hair and a big smile.",
+            "role": "ext",
+            "zh": "他顶着一头竖起的头发，笑容满面地来到学校。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspaɪki/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spill": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "溢出；洒出",
+          "en": "to accidentally pour a liquid out of its container"
+        },
+        "sentences": [
+          {
+            "en": "Do not spill juice on the book.",
+            "role": "basic",
+            "zh": "别把果汁洒在书上。"
+          },
+          {
+            "en": "Oil spills can damage marine ecosystems and threaten the livelihoods of communities that depend on fishing.",
+            "role": "ext",
+            "zh": "石油泄漏会破坏海洋生态系统，并威胁依赖捕鱼的社区的生计。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/spɪl/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "spillage": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "溢出；溢出物",
+          "en": "the act of spilling, or the liquid or substance that has spilled"
+        },
+        "sentences": [
+          {
+            "en": "There was a small spillage of milk on the table.",
+            "role": "basic",
+            "zh": "桌子上洒了一点牛奶。"
+          },
+          {
+            "en": "Workers cleaned up the chemical spillage before it reached the river.",
+            "role": "ext",
+            "zh": "工人们在化学泄漏物流入河流之前将其清理干净。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspɪlɪdʒ/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spillages": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "溢出物；泄漏物（spillage 的复数形式）",
+          "en": "amounts of liquid or other substance that have spilled"
+        },
+        "sentences": [
+          {
+            "en": "The workers cleaned up the spillages on the floor.",
+            "role": "basic",
+            "zh": "工人们清理了地板上的溢出物。"
+          },
+          {
+            "en": "Oil spillages from ships can cause serious damage to the sea and nearby beaches.",
+            "role": "ext",
+            "zh": "船只的石油泄漏会对海洋和附近海滩造成严重破坏。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspɪlɪdʒɪz/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spilled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "溢出；洒出；溅出（spill 的过去式和过去分词）",
+          "en": "past tense and past participle of spill; flowed or fell over the edge of a container"
+        },
+        "sentences": [
+          {
+            "en": "I spilled some milk on the table.",
+            "role": "basic",
+            "zh": "我把一些牛奶洒在桌子上了。"
+          },
+          {
+            "en": "The water spilled over the edge of the glass when she filled it too quickly.",
+            "role": "ext",
+            "zh": "她倒水太快，水从杯子边缘溢了出来。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/spɪld/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spilling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "溢出；洒出；泄露",
+          "en": "flowing or falling out of a container; making something known"
+        },
+        "sentences": [
+          {
+            "en": "Water is spilling from the cup.",
+            "role": "basic",
+            "zh": "水正从杯子里溢出来。"
+          },
+          {
+            "en": "The oil tanker was spilling fuel into the sea, causing serious damage to the coast.",
+            "role": "ext",
+            "zh": "油轮正在向海里泄漏燃油，对海岸造成了严重破坏。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspɪlɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spillover": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "伴随的结果（或影响）；溢出效应",
+          "en": "an unexpected or indirect result or effect that spreads from one situation to another"
+        },
+        "sentences": [
+          {
+            "en": "The new factory brought jobs and other spillover effects to the town.",
+            "role": "basic",
+            "zh": "这家新工厂给小镇带来了就业机会和其他溢出效应。"
+          },
+          {
+            "en": "Economists are studying the spillover from the housing market into consumer spending.",
+            "role": "ext",
+            "zh": "经济学家正在研究房地产市场对消费支出的溢出效应。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈspɪləʊvə(r)/",
+      "us": "/ˈspɪloʊvər/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spillovers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "溢出效应；外溢影响",
+          "en": "indirect effects that spread from one activity, place, or group to others"
+        },
+        "sentences": [
+          {
+            "en": "The new factory brought spillovers to nearby shops.",
+            "role": "basic",
+            "zh": "这家新工厂给附近的商店带来了溢出效应。"
+          },
+          {
+            "en": "Economists study how spillovers from large firms can help or hurt small businesses in the same region.",
+            "role": "ext",
+            "zh": "经济学家研究大企业的溢出效应如何帮助或损害同一地区的小企业。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈspɪləʊvəz/",
+      "us": "/ˈspɪloʊvərz/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spills": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "溢出；洒出（spill 的第三人称单数形式）",
+          "en": "third-person singular of spill: to flow or fall over the edge of a container"
+        },
+        "sentences": [
+          {
+            "en": "Milk spills easily if you are not careful.",
+            "role": "basic",
+            "zh": "如果你不小心，牛奶很容易洒出来。"
+          },
+          {
+            "en": "When the truck turns sharply, water spills from the open tank.",
+            "role": "ext",
+            "zh": "卡车急转弯时，水会从敞开的罐子里溢出来。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/spɪlz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spillways": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "溢洪道；泄洪道（spillway 的复数）",
+          "en": "structures that allow excess water to flow safely away from a dam or reservoir"
+        },
+        "sentences": [
+          {
+            "en": "The dam has several spillways to release extra water.",
+            "role": "basic",
+            "zh": "这座大坝有几条溢洪道来排放多余的水。"
+          },
+          {
+            "en": "Engineers inspected the spillways after heavy rain to make sure they were working properly.",
+            "role": "ext",
+            "zh": "大雨过后，工程师检查了溢洪道，以确保它们正常运作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspɪlweɪz/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spilt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（使）洒出；（使）溢出",
+          "en": "past and past participle of spill; to cause liquid to flow over the edge of a container"
+        },
+        "sentences": [
+          {
+            "en": "She spilt some milk on the table.",
+            "role": "basic",
+            "zh": "她把一些牛奶洒在了桌子上。"
+          },
+          {
+            "en": "He spilt coffee on his shirt while rushing to catch the bus.",
+            "role": "ext",
+            "zh": "他赶公交车时把咖啡洒在了衬衫上。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/spɪlt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spin": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "旋转；快速转动",
+          "en": "to turn around and around quickly"
+        },
+        "sentences": [
+          {
+            "en": "The dancer can spin very fast.",
+            "role": "basic",
+            "zh": "那位舞者能转得很快。"
+          },
+          {
+            "en": "News organisations should examine official claims carefully rather than simply repeat the political spin surrounding them.",
+            "role": "ext",
+            "zh": "新闻机构应仔细审视官方说法，而不是简单重复围绕这些说法的政治性包装。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/spɪn/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "spin-off": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "副产品；衍生品；分拆公司",
+          "en": "a product, company, or program that develops from something larger"
+        },
+        "sentences": [
+          {
+            "en": "The movie is a spin-off of a popular TV show.",
+            "role": "basic",
+            "zh": "这部电影是一部热门电视剧的衍生作品。"
+          },
+          {
+            "en": "The research project produced a useful spin-off: a new way to purify water.",
+            "role": "ext",
+            "zh": "这个研究项目产生了一个有用的副产品：一种净化水的新方法。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈspɪn ɒf/",
+      "us": "/ˈspɪn ɔːf/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spin-offs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "副产品；衍生作品；派生公司",
+          "en": "products, works, or companies that develop from something larger or more important"
+        },
+        "sentences": [
+          {
+            "en": "The film's spin-offs include toys and books.",
+            "role": "basic",
+            "zh": "这部电影的衍生品包括玩具和书籍。"
+          },
+          {
+            "en": "Several successful spin-offs have grown out of the university's research projects.",
+            "role": "ext",
+            "zh": "这所大学的研究项目已经催生了几家成功的衍生公司。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈspɪnˌɒfs/",
+      "us": "/ˈspɪnˌɔːfs/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spinach": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "菠菜",
+          "en": "a dark green leafy vegetable"
+        },
+        "sentences": [
+          {
+            "en": "Spinach is a green leafy vegetable.",
+            "role": "basic",
+            "zh": "菠菜是一种绿色叶菜。"
+          },
+          {
+            "en": "Leafy vegetables such as spinach provide nutrients that support a healthy, balanced diet.",
+            "role": "ext",
+            "zh": "菠菜等绿叶蔬菜提供的营养有助于构建健康、均衡的饮食。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspɪnɪtʃ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "spinal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "脊柱的；脊髓的",
+          "en": "relating to the spine or spinal cord"
+        },
+        "sentences": [
+          {
+            "en": "The doctor checked her spinal health.",
+            "role": "basic",
+            "zh": "医生检查了她的脊柱健康状况。"
+          },
+          {
+            "en": "A spinal injury can seriously affect a person's ability to move.",
+            "role": "ext",
+            "zh": "脊柱损伤会严重影响一个人的活动能力。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspaɪnəl/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spindle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（机器的）轴，心轴；（手纺用的）绕线杆",
+          "en": "a rod or shaft that turns around a central axis, especially in a machine or for spinning thread"
+        },
+        "sentences": [
+          {
+            "en": "The old spinning wheel has a wooden spindle.",
+            "role": "basic",
+            "zh": "那台旧纺车有一根木制绕线杆。"
+          },
+          {
+            "en": "The mechanic checked the spindle for wear before restarting the machine.",
+            "role": "ext",
+            "zh": "机械师在重新启动机器前检查了心轴是否磨损。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspɪndl/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spindles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "纺锤；纺锤形物（spindle 的复数形式）",
+          "en": "plural of spindle: a rod used for spinning thread, or a spindle-shaped object"
+        },
+        "sentences": [
+          {
+            "en": "The old woman kept several wooden spindles in a basket.",
+            "role": "basic",
+            "zh": "那位老妇人把几个木制纺锤放在篮子里。"
+          },
+          {
+            "en": "The staircase railing was decorated with carved spindles.",
+            "role": "ext",
+            "zh": "楼梯扶手装饰着雕刻的纺锤形栏杆柱。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspaɪndlz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spindlier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更细长的；更瘦长的（spindly 的比较级）",
+          "en": "more long and thin, often in a weak or awkward way; comparative of spindly"
+        },
+        "sentences": [
+          {
+            "en": "This plant is spindlier than the one by the window.",
+            "role": "basic",
+            "zh": "这株植物比窗边那株更细长。"
+          },
+          {
+            "en": "As the tree grew older, its branches became spindlier and reached farther across the garden.",
+            "role": "ext",
+            "zh": "随着这棵树变老，它的枝条变得更细长，向花园另一头伸得更远。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈspɪndliə(r)/",
+      "us": "/ˈspɪndliər/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spindliest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最细长的；最瘦长的（spindly 的最高级）",
+          "en": "most long and thin, often in a weak or awkward way"
+        },
+        "sentences": [
+          {
+            "en": "That is the spindliest tree in the garden.",
+            "role": "basic",
+            "zh": "那是花园里最细长的一棵树。"
+          },
+          {
+            "en": "Among all the young plants, the one by the fence looked the spindliest and needed extra support.",
+            "role": "ext",
+            "zh": "在所有幼苗中，靠篱笆的那一棵看起来最瘦长，需要额外支撑。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspɪndliɪst/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spindly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "细长的；纤弱的",
+          "en": "long and thin, often in a weak or awkward way"
+        },
+        "sentences": [
+          {
+            "en": "The young tree has spindly branches.",
+            "role": "basic",
+            "zh": "这棵小树的枝条细长纤弱。"
+          },
+          {
+            "en": "After weeks without enough sunlight, the plants grew spindly and pale.",
+            "role": "ext",
+            "zh": "几周缺乏足够阳光后，这些植物长得细长而苍白。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspɪndli/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spine": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "脊柱",
+          "en": "the row of connected bones down the middle of the back"
+        },
+        "sentences": [
+          {
+            "en": "The spine runs down the middle of the back.",
+            "role": "basic",
+            "zh": "脊柱沿着背部中央向下延伸。"
+          },
+          {
+            "en": "A fall from that height could seriously injure your spine.",
+            "role": "ext",
+            "zh": "从那个高度摔下来可能会严重损伤你的脊柱。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/spaɪn/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "spine-chilling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "令人毛骨悚然的；非常恐怖的",
+          "en": "extremely frightening or scary, often in a way that makes you feel cold with fear"
+        },
+        "sentences": [
+          {
+            "en": "The movie was so spine-chilling that I couldn't sleep that night.",
+            "role": "basic",
+            "zh": "那部电影太令人毛骨悚然了，我那天晚上都睡不着。"
+          },
+          {
+            "en": "As the lights went out, a spine-chilling scream echoed through the empty hallway.",
+            "role": "ext",
+            "zh": "灯熄灭时，一声令人毛骨悚然的尖叫在空荡荡的走廊里回荡。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspaɪn ˌtʃɪlɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spine-tingling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "令人毛骨悚然的；激动人心的；扣人心弦的",
+          "en": "causing a strong feeling of excitement, fear, or suspense"
+        },
+        "sentences": [
+          {
+            "en": "The spine-tingling story kept me awake all night.",
+            "role": "basic",
+            "zh": "这个令人毛骨悚然的故事让我整夜没睡。"
+          },
+          {
+            "en": "The film's spine-tingling final scene left the audience in complete silence.",
+            "role": "ext",
+            "zh": "这部电影扣人心弦的最后一幕让观众陷入一片寂静。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspaɪnˌtɪŋɡlɪŋ/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spineless": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "没有骨气的；懦弱的",
+          "en": "lacking courage or determination; weak-willed"
+        },
+        "sentences": [
+          {
+            "en": "He was too spineless to say no to his boss.",
+            "role": "basic",
+            "zh": "他太懦弱了，不敢对老板说“不”。"
+          },
+          {
+            "en": "Critics called the government spineless for failing to take action against the powerful company.",
+            "role": "ext",
+            "zh": "批评者称政府懦弱无能，因为政府未能对这家有权势的公司采取行动。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspaɪnləs/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spines": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "刺；棘；针状物（spine 的复数）",
+          "en": "sharp, pointed parts on an animal or plant; spine-shaped structures"
+        },
+        "sentences": [
+          {
+            "en": "The cactus has many sharp spines.",
+            "role": "basic",
+            "zh": "这株仙人掌有许多尖刺。"
+          },
+          {
+            "en": "The hedgehog's spines stand up when it feels threatened.",
+            "role": "ext",
+            "zh": "刺猬感到受威胁时，它的刺会竖起来。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/spaɪnz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spinnaker": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（帆船顺风时使用的）球形帆，大三角帆",
+          "en": "a large, light sail used on a sailboat when sailing with the wind"
+        },
+        "sentences": [
+          {
+            "en": "The sailors raised the spinnaker to catch the wind.",
+            "role": "basic",
+            "zh": "水手们升起球形帆来迎风。"
+          },
+          {
+            "en": "With the spinnaker full of wind, the boat moved faster across the bay.",
+            "role": "ext",
+            "zh": "球形帆鼓满了风，船更快地驶过海湾。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈspɪnəkə(r)/",
+      "us": "/ˈspɪnəkɚ/"
+    },
+    "topic": "sport",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spinnakers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大三角帆（spinnaker 的复数）",
+          "en": "large triangular sails used on sailboats, especially when sailing downwind"
+        },
+        "sentences": [
+          {
+            "en": "The sailors raised the spinnakers to catch the wind.",
+            "role": "basic",
+            "zh": "水手们升起大三角帆来迎风。"
+          },
+          {
+            "en": "During the race, the crew carefully adjusted the spinnakers as the wind changed direction.",
+            "role": "ext",
+            "zh": "比赛期间，随着风向改变，船员们小心地调整大三角帆。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈspɪnəkəz/",
+      "us": "/ˈspɪnəkərz/"
+    },
+    "topic": "sport",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spinner": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "纺纱工；纺纱者；投旋转球的板球投手",
+          "en": "a person who spins thread or yarn; in cricket, a bowler who spins the ball"
+        },
+        "sentences": [
+          {
+            "en": "The spinner works in the old mill.",
+            "role": "basic",
+            "zh": "这位纺纱工在旧工厂里工作。"
+          },
+          {
+            "en": "The spinner bowled three wickets in a row, turning the match in his team's favor.",
+            "role": "ext",
+            "zh": "这位旋转球投手连续拿下三个三柱门，使比赛形势转向有利于他的球队。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈspɪnə(r)/",
+      "us": "/ˈspɪnɚ/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spinneret": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蜘蛛或某些昆虫的吐丝器；纺丝器",
+          "en": "the organ in a spider or some insects through which silk is produced"
+        },
+        "sentences": [
+          {
+            "en": "A spider uses its spinneret to make silk.",
+            "role": "basic",
+            "zh": "蜘蛛用吐丝器吐丝。"
+          },
+          {
+            "en": "Scientists examined the spinneret under a microscope to see how the silk was formed.",
+            "role": "ext",
+            "zh": "科学家在显微镜下检查吐丝器，以观察丝是如何形成的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspɪnəret/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spinners": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "旋转器；旋转的人（尤指棒球投手）",
+          "en": "a device or person that spins; especially a baseball pitcher who spins the ball"
+        },
+        "sentences": [
+          {
+            "en": "The toy shop sells colorful spinners for children.",
+            "role": "basic",
+            "zh": "这家玩具店出售给孩子们玩的彩色旋转玩具。"
+          },
+          {
+            "en": "The team's best spinners kept the batters guessing throughout the game.",
+            "role": "ext",
+            "zh": "球队最优秀的投手们整场比赛都让击球手难以捉摸。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈspɪnəz/",
+      "us": "/ˈspɪnərz/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spinney": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小树林；灌木丛",
+          "en": "a small area of trees and bushes"
+        },
+        "sentences": [
+          {
+            "en": "A small spinney stands behind the farmhouse.",
+            "role": "basic",
+            "zh": "农舍后面有一片小树林。"
+          },
+          {
+            "en": "The path winds through a spinney of oak and hazel before reaching the river.",
+            "role": "ext",
+            "zh": "小路穿过一片长着橡树和榛树的小树林，然后通向河边。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspɪni/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spinneys": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小树林；灌木丛（spinney 的复数）",
+          "en": "small woods or thickets; plural of spinney"
+        },
+        "sentences": [
+          {
+            "en": "The path goes through several spinneys.",
+            "role": "basic",
+            "zh": "这条小路穿过几片小树林。"
+          },
+          {
+            "en": "In autumn, the spinneys along the river turn bright red and gold.",
+            "role": "ext",
+            "zh": "秋天，河边的小树林变成鲜艳的红色和金色。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspɪniz/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spinning": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "纺织；纺纱；动感单车运动",
+          "en": "the activity of making thread or yarn; also a form of indoor cycling exercise"
+        },
+        "sentences": [
+          {
+            "en": "Spinning is a popular exercise class at the gym.",
+            "role": "basic",
+            "zh": "动感单车是健身房里很受欢迎的运动课程。"
+          },
+          {
+            "en": "She goes to spinning twice a week to stay fit.",
+            "role": "ext",
+            "zh": "她每周去上两次动感单车课来保持健康。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "纺（纱）；旋转（spin 的现在分词）",
+          "en": "the present participle of spin: making thread or turning around quickly"
+        },
+        "sentences": [
+          {
+            "en": "The old woman is spinning wool into yarn.",
+            "role": "basic",
+            "zh": "那位老妇人正在把羊毛纺成纱线。"
+          },
+          {
+            "en": "The dancer was spinning quickly across the stage.",
+            "role": "ext",
+            "zh": "那位舞者在舞台上快速旋转。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "纺纱的；旋转的",
+          "en": "relating to spinning or turning around"
+        },
+        "sentences": [
+          {
+            "en": "The spinning wheel stood in the corner of the room.",
+            "role": "basic",
+            "zh": "纺车立在房间的角落里。"
+          },
+          {
+            "en": "The spinning top fell over after a few seconds.",
+            "role": "ext",
+            "zh": "陀螺转了几秒钟后倒下了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspɪnɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spins": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使…旋转；转动（spin 的第三人称单数）",
+          "en": "third-person singular present of spin: turns or makes something turn quickly"
+        },
+        "sentences": [
+          {
+            "en": "The top spins very fast on the table.",
+            "role": "basic",
+            "zh": "陀螺在桌子上转得很快。"
+          },
+          {
+            "en": "The washing machine spins the clothes to remove most of the water.",
+            "role": "ext",
+            "zh": "洗衣机把衣服甩干，以去除大部分水分。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/spɪnz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spinster": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "未婚女子（尤指年长女性；常含贬义或过时色彩）",
+          "en": "an unmarried woman, especially an older one; often considered dated or offensive"
+        },
+        "sentences": [
+          {
+            "en": "The old word \"spinster\" is rarely used today.",
+            "role": "basic",
+            "zh": "“spinster”这个旧词如今很少使用。"
+          },
+          {
+            "en": "Calling an unmarried woman a spinster can sound rude, so it is better to avoid the term.",
+            "role": "ext",
+            "zh": "把未婚女性称为 spinster 可能听起来无礼，因此最好避免使用这个词。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈspɪnstə(r)/",
+      "us": "/ˈspɪnstɚ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spinsters": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "未婚女性（复数，常指年长未婚女性；有时含贬义）",
+          "en": "unmarried women, especially older ones; sometimes used in a derogatory way"
+        },
+        "sentences": [
+          {
+            "en": "The novel describes two spinsters who live together in a small town.",
+            "role": "basic",
+            "zh": "这部小说描写了两位一起住在一个小镇上的未婚女性。"
+          },
+          {
+            "en": "In the past, the word 'spinsters' was often used to describe older unmarried women, but today it can sound offensive.",
+            "role": "ext",
+            "zh": "过去，“spinsters”一词常用来指年长的未婚女性，但如今它可能听起来带有冒犯性。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈspɪnstəz/",
+      "us": "/ˈspɪnstərz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spiny": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "多刺的；有刺的；刺状的",
+          "en": "covered with or having many sharp spines; like a spine"
+        },
+        "sentences": [
+          {
+            "en": "The cactus is spiny, so be careful when you touch it.",
+            "role": "basic",
+            "zh": "这株仙人掌多刺，所以触摸时要小心。"
+          },
+          {
+            "en": "The spiny sea urchin uses its sharp spines to protect itself from predators.",
+            "role": "ext",
+            "zh": "多刺的海胆用锋利的刺来保护自己免受捕食者伤害。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspaɪni/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spiral": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "螺旋；螺旋形",
+          "en": "a curve that winds around a center"
+        },
+        "sentences": [
+          {
+            "en": "Smoke rose in a spiral.",
+            "role": "basic",
+            "zh": "烟呈螺旋状升起。"
+          },
+          {
+            "en": "Without adequate housing policies, rental costs may spiral beyond the reach of many low-income families.",
+            "role": "ext",
+            "zh": "如果缺乏适当的住房政策，租金可能急剧上涨，超出许多低收入家庭的承受范围。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspaɪrəl/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "spiraling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "螺旋式上升的；不断加剧的",
+          "en": "moving in a spiral pattern, or increasing rapidly and uncontrollably"
+        },
+        "sentences": [
+          {
+            "en": "The smoke was spiraling up into the sky.",
+            "role": "basic",
+            "zh": "烟雾正盘旋着升向天空。"
+          },
+          {
+            "en": "After the factory closed, the town's unemployment rate began a spiraling increase.",
+            "role": "ext",
+            "zh": "工厂关闭后，该镇的失业率开始不断攀升。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈspaɪərəlɪŋ/",
+      "us": "/ˈspaɪroʊlɪŋ/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spiralled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（spiral 的过去式和过去分词）螺旋式上升（或下降）；急剧增长（或减少）",
+          "en": "past tense and past participle of spiral; moved in a spiral, or increased/decreased rapidly"
+        },
+        "sentences": [
+          {
+            "en": "The plane spiralled down through the clouds.",
+            "role": "basic",
+            "zh": "飞机盘旋着穿过云层下降。"
+          },
+          {
+            "en": "After the bad news, prices spiralled out of control.",
+            "role": "ext",
+            "zh": "坏消息传出后，价格急剧上涨，失去了控制。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "螺旋形的，呈螺旋状的",
+          "en": "having a spiral shape"
+        },
+        "sentences": [
+          {
+            "en": "The shell has a spiralled shape.",
+            "role": "basic",
+            "zh": "这个贝壳呈螺旋形。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspaɪrəld/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spiralling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "螺旋式上升的；急剧上升的",
+          "en": "rising in a spiral or increasing rapidly and continuously"
+        },
+        "sentences": [
+          {
+            "en": "The spiralling smoke rose above the house.",
+            "role": "basic",
+            "zh": "螺旋上升的烟雾升到了房子上方。"
+          },
+          {
+            "en": "The spiralling cost of housing has made it harder for young people to save money.",
+            "role": "ext",
+            "zh": "不断飙升的住房成本使年轻人更难存钱。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈspaɪərəlɪŋ/",
+      "us": "/ˈspaɪrəlɪŋ/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spirals": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "螺旋；螺旋形（spiral 的复数）",
+          "en": "plural of spiral: curved lines or shapes that wind around a central point"
+        },
+        "sentences": [
+          {
+            "en": "The snail's shell has beautiful spirals.",
+            "role": "basic",
+            "zh": "蜗牛的壳上有漂亮的螺旋。"
+          },
+          {
+            "en": "The artist drew spirals on the paper to show the movement of the wind.",
+            "role": "ext",
+            "zh": "画家在纸上画了螺旋来表现风的运动。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspaɪrəlz/"
+    },
+    "topic": "uncategorized",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spire": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "尖塔；锥形塔顶",
+          "en": "a tall, pointed structure on top of a building, especially a church tower"
+        },
+        "sentences": [
+          {
+            "en": "The church has a high spire.",
+            "role": "basic",
+            "zh": "这座教堂有一个高高的尖塔。"
+          },
+          {
+            "en": "From the hill, we could see the spire of the cathedral piercing the sky.",
+            "role": "ext",
+            "zh": "从山上，我们可以看到大教堂的尖塔直插云霄。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈspaɪə/",
+      "us": "/ˈspaɪr/"
+    },
+    "topic": "city",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "spires": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "尖塔（spire 的复数形式）；高耸的塔尖",
+          "en": "tall, pointed tops of towers or churches (plural of spire)"
+        },
+        "sentences": [
+          {
+            "en": "The church has two tall spires.",
+            "role": "basic",
+            "zh": "这座教堂有两座高高的尖塔。"
+          },
+          {
+            "en": "From the hill, we could see the spires of several old churches rising above the rooftops.",
+            "role": "ext",
+            "zh": "从山上，我们可以看到几座古老教堂的尖塔高耸在屋顶之上。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/spaɪəz/",
+      "us": "/spaɪərz/"
+    },
+    "topic": "city",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spirit": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "精神；心灵；情绪；勇气",
+          "en": "the part of a person that includes their mind, feelings, and character; also courage or enthusiasm"
+        },
+        "sentences": [
+          {
+            "en": "The team plays with strong spirit.",
+            "role": "basic",
+            "zh": "这支队伍打比赛时斗志昂扬。"
+          },
+          {
+            "en": "Community projects can strengthen a spirit of cooperation and encourage residents to take pride in their neighbourhoods.",
+            "role": "ext",
+            "zh": "社区项目能够增强合作精神，并鼓励居民为自己的社区感到自豪。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspɪrɪt/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "spirited": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "生气勃勃的；精神饱满的；有活力的",
+          "en": "full of energy, enthusiasm, or determination"
+        },
+        "sentences": [
+          {
+            "en": "The children were spirited and eager to play outside.",
+            "role": "basic",
+            "zh": "孩子们精神饱满，迫不及待地想到外面玩。"
+          },
+          {
+            "en": "Despite the long journey, the team remained spirited and determined to finish the project.",
+            "role": "ext",
+            "zh": "尽管旅途漫长，团队仍然精神饱满，决心完成这个项目。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspɪrɪtɪd/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spiritedly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "生气勃勃地；精神饱满地",
+          "en": "in a lively, energetic, or enthusiastic way"
+        },
+        "sentences": [
+          {
+            "en": "The children sang spiritedly in the school concert.",
+            "role": "basic",
+            "zh": "孩子们在学校音乐会上精神饱满地唱歌。"
+          },
+          {
+            "en": "Despite the cold weather, the volunteers worked spiritedly to clear the road.",
+            "role": "ext",
+            "zh": "尽管天气寒冷，志愿者们仍干劲十足地清理道路。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspɪrɪtɪdli/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spiriting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "偷偷带走；迅速而神秘地转移（spirit 的现在分词/动名词）",
+          "en": "the present participle or gerund of spirit, meaning to carry away secretly or move quickly and mysteriously"
+        },
+        "sentences": [
+          {
+            "en": "The thief was caught spiriting the jewels out of the house.",
+            "role": "basic",
+            "zh": "小偷在偷偷把珠宝带出房子时被抓住了。"
+          },
+          {
+            "en": "By spiriting the documents away before dawn, the clerk prevented them from being destroyed.",
+            "role": "ext",
+            "zh": "那名职员在黎明前把文件偷偷转移走，从而阻止了它们被销毁。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "鼓舞；使振作（spirit 的现在分词/动名词）",
+          "en": "the present participle or gerund of spirit, meaning to encourage or fill with energy"
+        },
+        "sentences": [
+          {
+            "en": "The coach is spiriting the team up before the final match.",
+            "role": "basic",
+            "zh": "教练正在决赛前鼓舞全队士气。"
+          },
+          {
+            "en": "Her lively speech was spiriting the tired volunteers into action again.",
+            "role": "ext",
+            "zh": "她充满活力的讲话再次鼓舞了疲惫的志愿者们行动起来。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspɪrɪtɪŋ/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spiritless": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "没精打采的；垂头丧气的；缺乏生气的",
+          "en": "lacking energy, enthusiasm, or liveliness; depressed or dull"
+        },
+        "sentences": [
+          {
+            "en": "He looked spiritless after the long meeting.",
+            "role": "basic",
+            "zh": "开完漫长的会议后，他看起来没精打采的。"
+          },
+          {
+            "en": "The team gave a spiritless performance and lost the match easily.",
+            "role": "ext",
+            "zh": "球队表现毫无生气，轻易输掉了比赛。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspɪrɪtləs/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spirits": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "情绪；心情",
+          "en": "a person's mood or emotional state"
+        },
+        "sentences": [
+          {
+            "en": "She was in good spirits after the exam.",
+            "role": "basic",
+            "zh": "考试后她心情很好。"
+          },
+          {
+            "en": "His spirits rose when he heard the good news.",
+            "role": "ext",
+            "zh": "听到好消息时，他的情绪高涨起来。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "烈酒；酒精饮料",
+          "en": "strong alcoholic drinks"
+        },
+        "sentences": [
+          {
+            "en": "The shop sells wine and spirits.",
+            "role": "basic",
+            "zh": "这家店出售葡萄酒和烈酒。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspɪrɪts/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spiritual": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "精神的；心灵的",
+          "en": "Connected with inner feelings and meaning rather than material things."
+        },
+        "sentences": [
+          {
+            "en": "Walking quietly in the forest gives me spiritual comfort.",
+            "role": "basic",
+            "zh": "在森林里静静散步能给我心灵上的慰藉。"
+          },
+          {
+            "en": "Public spaces can support spiritual well-being by offering residents peaceful places for reflection and connection with nature.",
+            "role": "ext",
+            "zh": "公共空间可以为居民提供安静思考和亲近自然的场所，从而促进精神健康。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspɪrɪtʃuəl/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "spiritualism": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "招魂论，通灵术（相信死人的灵魂能与活人相沟通）",
+          "en": "the belief that the spirits of the dead can communicate with the living"
+        },
+        "sentences": [
+          {
+            "en": "Spiritualism became popular in the nineteenth century.",
+            "role": "basic",
+            "zh": "通灵术在19世纪流行起来。"
+          },
+          {
+            "en": "Although spiritualism attracted many followers, scientists have found no reliable evidence for communication with the dead.",
+            "role": "ext",
+            "zh": "尽管通灵术吸引了许多追随者，科学家仍未找到与死者沟通的可靠证据。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈspɪrɪtʃuəlɪzəm/",
+      "us": "/ˈspɪrɪtʃuəˌlɪzəm/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spiritualist": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "唯灵论者；通灵论者",
+          "en": "a person who believes in or practices spiritualism, especially communication with the spirits of the dead"
+        },
+        "sentences": [
+          {
+            "en": "My aunt is a spiritualist who believes that the dead can communicate with the living.",
+            "role": "basic",
+            "zh": "我姑姑是一位唯灵论者，她相信死者能与生者交流。"
+          },
+          {
+            "en": "As a committed spiritualist, he attended weekly meetings where members discussed messages from the spirit world.",
+            "role": "ext",
+            "zh": "作为一名虔诚的唯灵论者，他每周都参加聚会，会上成员们讨论来自灵界的讯息。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspɪrɪtʃuəlɪst/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spiritualists": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "唯灵论者；通灵论者（spiritualist 的复数）",
+          "en": "people who believe that the spirits of the dead can communicate with the living"
+        },
+        "sentences": [
+          {
+            "en": "The spiritualists believe that the dead can talk to the living.",
+            "role": "basic",
+            "zh": "这些唯灵论者相信死者能与生者交流。"
+          },
+          {
+            "en": "At the meeting, several spiritualists shared stories about messages they claimed to have received from spirits.",
+            "role": "ext",
+            "zh": "在会上，几位通灵论者分享了他们声称从灵界收到的信息的故事。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspɪrɪtʃuəlɪsts/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spirituality": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "灵性；精神性；精神生活",
+          "en": "the quality of being concerned with the human spirit or soul rather than material things"
+        },
+        "sentences": [
+          {
+            "en": "She finds spirituality in nature.",
+            "role": "basic",
+            "zh": "她在大自然中感受到灵性。"
+          },
+          {
+            "en": "For many people, spirituality is a way to find meaning and peace in daily life.",
+            "role": "ext",
+            "zh": "对许多人来说，灵性是日常生活中寻找意义与平静的一种方式。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌspɪrɪtʃuˈæləti/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spiritually": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在精神上；精神方面地",
+          "en": "in a way that relates to the spirit or inner life"
+        },
+        "sentences": [
+          {
+            "en": "She feels spiritually calm when she walks in the forest.",
+            "role": "basic",
+            "zh": "她在森林里散步时感到内心平静。"
+          },
+          {
+            "en": "Many people turn to meditation to grow spiritually during difficult times.",
+            "role": "ext",
+            "zh": "许多人在困难时期通过冥想获得精神成长。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspɪrɪtʃuəli/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spirituals": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "灵歌（美国黑人宗教歌曲）",
+          "en": "religious songs, especially those created by African Americans"
+        },
+        "sentences": [
+          {
+            "en": "The choir sang old spirituals in church.",
+            "role": "basic",
+            "zh": "唱诗班在教堂里唱了古老的灵歌。"
+          },
+          {
+            "en": "Many spirituals were passed down orally and later became an important part of American music.",
+            "role": "ext",
+            "zh": "许多灵歌通过口耳相传流传下来，后来成为美国音乐的重要组成部分。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspɪrɪtʃuəlz/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spit": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吐出；吐唾沫",
+          "en": "to force liquid or food out of your mouth"
+        },
+        "sentences": [
+          {
+            "en": "Do not spit on the ground.",
+            "role": "basic",
+            "zh": "不要随地吐痰。"
+          },
+          {
+            "en": "Public health campaigns discourage people from spitting in shared spaces because this behaviour can contribute to disease transmission.",
+            "role": "ext",
+            "zh": "公共卫生宣传劝阻人们在公共场所吐痰，因为这种行为可能传播疾病。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/spɪt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "spitball": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（用唾沫弄湿后抛掷的）纸团",
+          "en": "a small ball of paper chewed or moistened with saliva, thrown as a missile"
+        },
+        "sentences": [
+          {
+            "en": "The boy threw a spitball at the blackboard.",
+            "role": "basic",
+            "zh": "那个男孩朝黑板扔了一个湿纸团。"
+          },
+          {
+            "en": "The teacher warned the students not to make spitballs in class.",
+            "role": "ext",
+            "zh": "老师警告学生们不要在课堂上做湿纸团。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "随意提出（想法）；投掷湿纸团",
+          "en": "to suggest ideas casually or tentatively; to throw a spitball"
+        },
+        "sentences": [
+          {
+            "en": "Let's spitball some ideas for the party.",
+            "role": "basic",
+            "zh": "咱们随便想些聚会的点子吧。"
+          },
+          {
+            "en": "During the meeting, the team spent ten minutes spitballing possible solutions before choosing one.",
+            "role": "ext",
+            "zh": "会上，团队花了十分钟随意提出可能的解决方案，然后才选定一个。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspɪtbɔːl/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spite": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "恶意；怨恨",
+          "en": "a mean, unkind feeling toward another person"
+        },
+        "sentences": [
+          {
+            "en": "He said it out of spite, not kindness.",
+            "role": "basic",
+            "zh": "他说这话是出于恶意，而非善意。"
+          },
+          {
+            "en": "In spite of limited funding, the community centre continues to provide valuable support for local families.",
+            "role": "ext",
+            "zh": "尽管资金有限，社区中心仍继续为当地家庭提供宝贵的支持。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/spaɪt/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "spiteful": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "恶意的；怀恨的；故意伤害他人的",
+          "en": "showing a desire to hurt or annoy someone, often because of resentment"
+        },
+        "sentences": [
+          {
+            "en": "He made a spiteful comment about her new haircut.",
+            "role": "basic",
+            "zh": "他对她的新发型说了一句恶意的话。"
+          },
+          {
+            "en": "She was hurt by his spiteful remarks, but she chose not to respond.",
+            "role": "ext",
+            "zh": "她被他那些怀恨的话伤了心，但她选择不作回应。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspaɪtf(ə)l/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spitefully": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "恶意地；怀恨地；故意地",
+          "en": "in a way that shows a desire to hurt or annoy someone"
+        },
+        "sentences": [
+          {
+            "en": "He spoke spitefully to his sister.",
+            "role": "basic",
+            "zh": "他恶意地对姐姐说话。"
+          },
+          {
+            "en": "She spitefully refused to help him after their argument.",
+            "role": "ext",
+            "zh": "争吵之后，她怀恨地拒绝帮助他。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspaɪtfəli/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spits": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吐唾沫；吐出（液体或食物）；喷出",
+          "en": "third-person singular of spit: forces saliva, liquid, or food out of the mouth; sends something out in a spray"
+        },
+        "sentences": [
+          {
+            "en": "The boy spits out the bitter medicine.",
+            "role": "basic",
+            "zh": "那个男孩把苦药吐了出来。"
+          },
+          {
+            "en": "The old pipe spits out a thin cloud of smoke whenever the wind blows.",
+            "role": "ext",
+            "zh": "每当风吹过，那根旧管子就会喷出一缕薄烟。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/spɪts/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spitting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吐痰；吐唾沫；发出噼啪声",
+          "en": "the present participle of spit: forcing saliva out of the mouth, or making a crackling sound"
+        },
+        "sentences": [
+          {
+            "en": "The man was spitting on the street.",
+            "role": "basic",
+            "zh": "那个男人在街上吐痰。"
+          },
+          {
+            "en": "The fire was spitting sparks as we added more wood.",
+            "role": "ext",
+            "zh": "我们添了更多木柴，火噼啪作响，火星四溅。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspɪtɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spittle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "唾液；唾沫",
+          "en": "saliva, especially when it has been spat out"
+        },
+        "sentences": [
+          {
+            "en": "The baby left a little spittle on the pillow.",
+            "role": "basic",
+            "zh": "婴儿在枕头上留下了一点唾沫。"
+          },
+          {
+            "en": "The doctor wiped the spittle from the patient's mouth with a clean cloth.",
+            "role": "ext",
+            "zh": "医生用干净的布擦去了病人嘴边的唾沫。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspɪtl/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spiv": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（无固定职业而）靠诈骗过日子的人；黑市商人",
+          "en": "a person who lives by dishonest dealings, especially a black-market trader"
+        },
+        "sentences": [
+          {
+            "en": "The police caught a spiv selling stolen watches.",
+            "role": "basic",
+            "zh": "警察抓住了一个卖偷来的手表的黑市商人。"
+          },
+          {
+            "en": "During the war, a spiv could make a fortune by trading goods on the black market.",
+            "role": "ext",
+            "zh": "战争期间，黑市商人可以通过在黑市上倒卖货物发大财。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/spɪv/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spivs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "投机倒把者；黑市商人（spiv 的复数）",
+          "en": "people who make money by buying and selling goods illegally or dishonestly, especially on the black market"
+        },
+        "sentences": [
+          {
+            "en": "The police arrested several spivs for selling stolen goods.",
+            "role": "basic",
+            "zh": "警方逮捕了几名出售赃物的黑市商人。"
+          },
+          {
+            "en": "During the war, spivs profited by selling scarce goods at inflated prices.",
+            "role": "ext",
+            "zh": "战争期间，投机倒把者通过高价出售稀缺商品牟利。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/spɪvz/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

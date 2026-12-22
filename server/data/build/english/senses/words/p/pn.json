@@ -1,0 +1,66 @@
+{
+  "pneumatic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "气动的；充气的",
+          "en": "operated by compressed air or filled with air"
+        },
+        "sentences": [
+          {
+            "en": "Workers used a pneumatic drill to break the pavement.",
+            "role": "basic",
+            "zh": "工人用风钻凿开路面。"
+          },
+          {
+            "en": "Pneumatic systems are widely used in manufacturing because compressed air can power tools safely and efficiently.",
+            "role": "ext",
+            "zh": "气动系统广泛用于制造业，因为压缩空气能安全高效地驱动工具。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/njuːˈmætɪk/",
+      "us": "/nuːˈmætɪk/"
+    },
+    "topic": "technology",
+    "level": "C2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "pneumonia": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "肺炎",
+          "en": "a serious illness of the lungs"
+        },
+        "sentences": [
+          {
+            "en": "The old man has pneumonia.",
+            "role": "basic",
+            "zh": "那位老人得了肺炎。"
+          },
+          {
+            "en": "Improved access to vaccination and timely treatment can reduce deaths from pneumonia, particularly among young children.",
+            "role": "ext",
+            "zh": "提高疫苗接种的可及性并提供及时治疗，可以减少肺炎死亡，尤其是幼儿的死亡。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/njuːˈməʊniə/",
+      "us": "/nuːˈmoʊniə/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  }
+}

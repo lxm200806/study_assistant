@@ -1,0 +1,468 @@
+{
+  "how": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "怎么，怎样；如何",
+          "en": "in what way or by what means"
+        },
+        "sentences": [
+          {
+            "en": "How do you spell your name?",
+            "role": "basic",
+            "zh": "你的名字怎么拼写？"
+          },
+          {
+            "en": "She explained how the machine works.",
+            "role": "ext",
+            "zh": "她解释了这台机器是如何运作的。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/haʊ/"
+    },
+    "topic": "uncategorized",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "how's": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（……）怎么样；……好吗（how is 或 how has 的缩略形式）",
+          "en": "short form of 'how is' or 'how has', used to ask about someone or something"
+        },
+        "sentences": [
+          {
+            "en": "How's your mother today?",
+            "role": "basic",
+            "zh": "你妈妈今天怎么样？"
+          }
+        ],
+        "pos": "contraction"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/haʊz/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "how-to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "介绍基础知识的；提供入门知识的",
+          "en": "giving basic practical instructions on how to do something"
+        },
+        "sentences": [
+          {
+            "en": "This how-to book teaches children how to cook simple meals.",
+            "role": "basic",
+            "zh": "这本入门指导书教孩子们如何做简单的饭菜。"
+          },
+          {
+            "en": "The website offers how-to videos for people who want to learn basic photography.",
+            "role": "ext",
+            "zh": "这个网站为想学习基础摄影的人提供入门指导视频。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "入门指南或手册",
+          "en": "a guide or manual that gives basic practical instructions"
+        },
+        "sentences": [
+          {
+            "en": "I bought a how-to for my new camera.",
+            "role": "basic",
+            "zh": "我为新相机买了一本入门指南。"
+          },
+          {
+            "en": "The library has a useful how-to on setting up a home network.",
+            "role": "ext",
+            "zh": "图书馆有一本关于搭建家庭网络的实用入门指南。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌhaʊ ˈtuː/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "howard": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "霍华德（男子名）",
+          "en": "a male given name"
+        },
+        "sentences": [
+          {
+            "en": "Howard is my new neighbor.",
+            "role": "basic",
+            "zh": "霍华德是我的新邻居。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhaʊəd/",
+      "us": "/ˈhaʊərd/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "howdy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你好（非正式招呼用语）",
+          "en": "a casual greeting meaning hello"
+        },
+        "sentences": [
+          {
+            "en": "Howdy, Tom! How are you today?",
+            "role": "basic",
+            "zh": "你好，汤姆！你今天怎么样？"
+          }
+        ],
+        "pos": "interj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhaʊdi/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "however": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "然而；不过",
+          "en": "used to introduce a statement that contrasts with or seems to contradict something that has been said previously"
+        },
+        "sentences": [
+          {
+            "en": "It rains, however we still play.",
+            "role": "basic",
+            "zh": "下雨了，不过我们仍然去玩。"
+          },
+          {
+            "en": "Online courses offer greater flexibility; however, some learners benefit more from direct interaction with teachers.",
+            "role": "ext",
+            "zh": "在线课程更加灵活；不过，有些学习者从与教师的直接互动中获益更多。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/haʊˈevə/",
+      "us": "/haʊˈevər/"
+    },
+    "topic": "uncategorized",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "howitzer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "榴弹炮",
+          "en": "a large gun that fires shells at a high angle over long distances"
+        },
+        "sentences": [
+          {
+            "en": "The soldiers moved the howitzer to a new position.",
+            "role": "basic",
+            "zh": "士兵们把榴弹炮移到了新的位置。"
+          },
+          {
+            "en": "During the exercise, the howitzer fired several shells at targets beyond the hill.",
+            "role": "ext",
+            "zh": "演习期间，榴弹炮向山丘后方的目标发射了数枚炮弹。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhaʊɪtsə(r)/",
+      "us": "/ˈhaʊɪtsɚ/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "howitzers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "榴弹炮（howitzer 的复数）",
+          "en": "large artillery guns that fire shells at a high angle over long distances"
+        },
+        "sentences": [
+          {
+            "en": "The soldiers used howitzers to defend the hill.",
+            "role": "basic",
+            "zh": "士兵们用榴弹炮保卫那座山丘。"
+          },
+          {
+            "en": "During the exercise, the howitzers were moved to a new position before dawn.",
+            "role": "ext",
+            "zh": "演习期间，榴弹炮在黎明前被转移到了新的阵地。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhaʊɪtsə(r)/",
+      "us": "/ˈhaʊɪtsər/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "howl": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（狼、狗等）长声嚎叫；呼啸",
+          "en": "to make a long, loud crying sound, especially of a wolf or dog; to make a loud wailing sound"
+        },
+        "sentences": [
+          {
+            "en": "Wolves howl at night in the forest.",
+            "role": "basic",
+            "zh": "狼在夜晚的森林里嚎叫。"
+          },
+          {
+            "en": "Residents complained that wind howled through poorly insulated windows, making their homes uncomfortable during winter.",
+            "role": "ext",
+            "zh": "居民抱怨寒风从隔热不良的窗户灌入并发出呼啸声，导致冬天家里很不舒适。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/haʊl/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "howled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "嚎叫，嗥叫；呼啸",
+          "en": "to make a long, loud cry, especially like a dog or wolf, or to make a loud sound like the wind"
+        },
+        "sentences": [
+          {
+            "en": "The dog howled at the moon.",
+            "role": "basic",
+            "zh": "那只狗对着月亮嚎叫。"
+          },
+          {
+            "en": "The wind howled through the trees all night, making it hard to sleep.",
+            "role": "ext",
+            "zh": "风整夜在树林间呼啸，让人难以入睡。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/haʊl/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "howler": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "愚蠢的错误；低级错误",
+          "en": "a very obvious and embarrassing mistake"
+        },
+        "sentences": [
+          {
+            "en": "The report had a howler: the date was wrong.",
+            "role": "basic",
+            "zh": "这份报告犯了一个低级错误：日期写错了。"
+          },
+          {
+            "en": "Calling the manager by the wrong name in front of everyone was a real howler.",
+            "role": "ext",
+            "zh": "当着大家的面把经理的名字叫错，真是个愚蠢的错误。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhaʊlə(r)/",
+      "us": "/ˈhaʊlɚ/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "howlers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "愚蠢的错误；明显的错误（howler 的复数）",
+          "en": "very obvious and embarrassing mistakes, especially in speech or writing"
+        },
+        "sentences": [
+          {
+            "en": "The teacher found several howlers in my essay.",
+            "role": "basic",
+            "zh": "老师在我的作文里发现了几处明显的错误。"
+          },
+          {
+            "en": "His report was full of howlers, so the manager asked him to check it again.",
+            "role": "ext",
+            "zh": "他的报告里错误百出，所以经理让他再检查一遍。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "嚎叫的动物（howler 的复数）",
+          "en": "animals that make loud, long cries, especially howler monkeys"
+        },
+        "sentences": [
+          {
+            "en": "The howlers in the trees made a loud noise at night.",
+            "role": "basic",
+            "zh": "树上的嚎猴在夜里发出很大的叫声。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhaʊləz/",
+      "us": "/ˈhaʊlərz/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "howling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "怒号的；呼啸的；极度的",
+          "en": "making a loud, long, sad sound, especially of wind; (informal) very great or extreme"
+        },
+        "sentences": [
+          {
+            "en": "The howling wind kept me awake all night.",
+            "role": "basic",
+            "zh": "呼啸的风让我整夜没睡着。"
+          },
+          {
+            "en": "After the howling storm passed, the whole street was covered in fallen branches.",
+            "role": "ext",
+            "zh": "怒号的风暴过去后，整条街都铺满了掉落的树枝。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "嚎叫声；呼啸声",
+          "en": "a loud, long sound made by a person, animal, or the wind"
+        },
+        "sentences": [
+          {
+            "en": "We heard the howling of wolves in the distance.",
+            "role": "basic",
+            "zh": "我们听到远处狼的嚎叫声。"
+          },
+          {
+            "en": "The howling from the old pipes made the empty house feel even colder.",
+            "role": "ext",
+            "zh": "旧管道发出的呼啸声让空房子显得更加寒冷。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhaʊlɪŋ/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "howls": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（狼、狗等）嗥叫；嚎叫（howl 的第三人称单数）",
+          "en": "third-person singular of howl: (of a wolf, dog, etc.) to make a long, loud cry"
+        },
+        "sentences": [
+          {
+            "en": "The dog howls at night.",
+            "role": "basic",
+            "zh": "那只狗在夜里嚎叫。"
+          },
+          {
+            "en": "When the wind howls through the trees, the old house sounds even colder.",
+            "role": "ext",
+            "zh": "当风穿过树林呼啸时，那座老房子听起来更加寒冷。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/haʊlz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

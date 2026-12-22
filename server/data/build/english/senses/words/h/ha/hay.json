@@ -1,0 +1,179 @@
+{
+  "hay": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "干草",
+          "en": "grass that has been cut and dried and is used as food for animals"
+        },
+        "sentences": [
+          {
+            "en": "Horses eat hay in the winter.",
+            "role": "basic",
+            "zh": "马在冬天吃干草。"
+          },
+          {
+            "en": "The farmer stored the hay in the barn before the rainy season.",
+            "role": "ext",
+            "zh": "农民在雨季到来前把干草储存在谷仓里。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/heɪ/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "hayden": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "海登（人名）",
+          "en": "a given name or surname"
+        },
+        "sentences": [
+          {
+            "en": "Hayden is my new classmate.",
+            "role": "basic",
+            "zh": "海登是我的新同学。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈheɪdən/"
+    },
+    "topic": "uncategorized",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hayes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "海斯（姓氏或男子名）",
+          "en": "Hayes (a surname or male given name)"
+        },
+        "sentences": [
+          {
+            "en": "Mr. Hayes is our new English teacher.",
+            "role": "basic",
+            "zh": "海斯先生是我们的新英语老师。"
+          },
+          {
+            "en": "The letter was addressed to a woman named Hayes, but no first name was given.",
+            "role": "ext",
+            "zh": "这封信是写给一位姓海斯的女士的，但没有写名字。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/heɪz/"
+    },
+    "topic": "uncategorized",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "haystack": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "干草垛；干草堆",
+          "en": "a large pile of dried grass, especially one made in a field"
+        },
+        "sentences": [
+          {
+            "en": "The farmer built a big haystack in the field.",
+            "role": "basic",
+            "zh": "农民在田里堆了一个大干草垛。"
+          },
+          {
+            "en": "After the harvest, the children played hide-and-seek around the haystack.",
+            "role": "ext",
+            "zh": "收割之后，孩子们围着干草垛玩捉迷藏。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈheɪstæk/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "haystacks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "干草堆（haystack 的复数）",
+          "en": "piles of dried grass or hay, especially in a field"
+        },
+        "sentences": [
+          {
+            "en": "The farmer made several haystacks in the field.",
+            "role": "basic",
+            "zh": "农民在田里堆了几个干草堆。"
+          },
+          {
+            "en": "After the harvest, the haystacks stood in rows across the field, waiting to be collected before the rain came.",
+            "role": "ext",
+            "zh": "收割之后，干草堆成排立在田野里，等着在雨来之前被收走。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈheɪstæk/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "haywire": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "失控的；乱套的；出故障的",
+          "en": "out of control or not working properly"
+        },
+        "sentences": [
+          {
+            "en": "The computer went haywire and stopped working.",
+            "role": "basic",
+            "zh": "电脑出了故障，停止工作了。"
+          },
+          {
+            "en": "After the power cut, the factory's machines went haywire and production had to stop.",
+            "role": "ext",
+            "zh": "停电之后，工厂的机器失控了，生产不得不停下来。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈheɪwaɪə(r)/",
+      "us": "/ˈheɪwaɪər/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

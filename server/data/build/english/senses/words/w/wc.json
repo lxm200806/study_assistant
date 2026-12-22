@@ -1,0 +1,62 @@
+{
+  "wc": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "厕所（=water closet；常见于公共场所指示牌）",
+          "en": "a toilet, especially one in a public place; abbreviation for water closet"
+        },
+        "sentences": [
+          {
+            "en": "Excuse me, where is the WC?",
+            "role": "basic",
+            "zh": "打扰一下，厕所在哪里？"
+          },
+          {
+            "en": "The sign on the door says “WC”, so visitors know it is a public toilet.",
+            "role": "ext",
+            "zh": "门上的标牌写着“WC”，这样访客就知道那是公共厕所。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdʌb(ə)ljuː ˈsiː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "wcs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "国际野生生物保护学会（Wildlife Conservation Society 的缩写）",
+          "en": "abbreviation for Wildlife Conservation Society, an organization that works to protect wildlife and wild places"
+        },
+        "sentences": [
+          {
+            "en": "The WCS works to protect wild animals and their habitats.",
+            "role": "basic",
+            "zh": "国际野生生物保护学会致力于保护野生动物及其栖息地。"
+          },
+          {
+            "en": "The WCS has supported conservation projects in many countries, including research on endangered species.",
+            "role": "ext",
+            "zh": "国际野生生物保护学会支持了许多国家的保护项目，包括对濒危物种的研究。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdʌbljuː siː ˈes/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

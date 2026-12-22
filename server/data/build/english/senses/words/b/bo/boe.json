@@ -1,0 +1,64 @@
+{
+  "boer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "布尔人（南非荷兰移民后裔的白人群体）",
+          "en": "a white South African of Dutch descent, especially one of the early settlers"
+        },
+        "sentences": [
+          {
+            "en": "The Boer family lived on a farm in South Africa.",
+            "role": "basic",
+            "zh": "这户布尔人家庭住在南非的一个农场里。"
+          },
+          {
+            "en": "Historians often discuss how Boer settlers shaped rural life in southern Africa.",
+            "role": "ext",
+            "zh": "历史学家经常讨论布尔人定居者如何影响了南部非洲的乡村生活。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbʊə/",
+      "us": "/ˈbʊr/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "布尔人（南非荷兰移民后裔）",
+          "en": "people of Dutch descent in South Africa, especially in the 17th to early 20th centuries"
+        },
+        "sentences": [
+          {
+            "en": "The Boers were Dutch settlers in South Africa.",
+            "role": "basic",
+            "zh": "布尔人是南非的荷兰移民后裔。"
+          },
+          {
+            "en": "The Boers developed their own language and way of life in southern Africa.",
+            "role": "ext",
+            "zh": "布尔人在南部非洲形成了自己的语言和生活方式。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bɔːəz/",
+      "us": "/bɔːrz/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

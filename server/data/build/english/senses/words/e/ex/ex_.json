@@ -1,0 +1,81 @@
+{
+  "ex": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "前夫；前妻；前男友；前女友",
+          "en": "a former husband, wife, boyfriend, or girlfriend"
+        },
+        "sentences": [
+          {
+            "en": "My ex lives in another city now.",
+            "role": "basic",
+            "zh": "我的前任现在住在另一个城市。"
+          },
+          {
+            "en": "She met her ex at a friend's wedding and felt a little awkward.",
+            "role": "ext",
+            "zh": "她在朋友的婚礼上遇到了前任，感到有点尴尬。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/eks/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ex-": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "前…；以前的",
+          "en": "former; previously"
+        },
+        "sentences": [
+          {
+            "en": "My ex-boss called me yesterday.",
+            "role": "basic",
+            "zh": "我的前老板昨天给我打了电话。"
+          },
+          {
+            "en": "The ex-president still gives speeches at international conferences.",
+            "role": "ext",
+            "zh": "这位前总统仍在国际会议上发表演讲。"
+          }
+        ],
+        "pos": "prefix"
+      },
+      {
+        "meaning": {
+          "zh": "向外；出",
+          "en": "out of; away from"
+        },
+        "sentences": [
+          {
+            "en": "The word 'export' begins with ex-.",
+            "role": "basic",
+            "zh": "单词 export 以 ex- 开头。"
+          },
+          {
+            "en": "In 'exhale', the prefix ex- means 'out'.",
+            "role": "ext",
+            "zh": "在 exhale 中，前缀 ex- 表示“向外”。"
+          }
+        ],
+        "pos": "prefix"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/eks/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

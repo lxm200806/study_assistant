@@ -1,0 +1,119 @@
+{
+  "mm": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "毫米（millimetre 的缩写）",
+          "en": "abbreviation for millimetre: a unit of length equal to one thousandth of a metre"
+        },
+        "sentences": [
+          {
+            "en": "The wire is 2 mm thick.",
+            "role": "basic",
+            "zh": "这根电线有2毫米粗。"
+          },
+          {
+            "en": "Please measure the gap to the nearest mm.",
+            "role": "ext",
+            "zh": "请把间隙测量到最接近的毫米。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌemˈem/"
+    },
+    "topic": "science",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "mm(millimetre)": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "毫米（长度单位，等于千分之一米）",
+          "en": "a unit of length equal to one thousandth of a metre"
+        },
+        "sentences": [
+          {
+            "en": "The nail is 20 mm long.",
+            "role": "basic",
+            "zh": "这根钉子长20毫米。"
+          },
+          {
+            "en": "The doctor said the cut was only about 5 mm deep, so it did not need stitches.",
+            "role": "ext",
+            "zh": "医生说伤口只有大约5毫米深，所以不需要缝针。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmɪlɪˌmiːtə/",
+      "us": "/ˈmɪləˌmiːtər/"
+    },
+    "topic": "science",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mmm": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（表示思考、喜欢或犹豫时发出的声音）嗯，唔",
+          "en": "a sound made to show thinking, liking, or hesitation"
+        },
+        "sentences": [
+          {
+            "en": "Mmm, this soup is really good.",
+            "role": "basic",
+            "zh": "嗯，这汤真不错。"
+          }
+        ],
+        "pos": "int."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/m̩/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mmr": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "麻疹、腮腺炎和风疹联合疫苗；麻疹、腮腺炎和风疹（三种疾病）",
+          "en": "a vaccine that protects against measles, mumps, and rubella; also the three diseases themselves"
+        },
+        "sentences": [
+          {
+            "en": "The MMR vaccine is usually given to young children.",
+            "role": "basic",
+            "zh": "MMR 疫苗通常给幼儿接种。"
+          },
+          {
+            "en": "Doctors recommend the MMR vaccine to protect children from measles, mumps, and rubella.",
+            "role": "ext",
+            "zh": "医生建议接种 MMR 疫苗，以保护儿童免受麻疹、腮腺炎和风疹的侵害。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌem em ˈɑːr/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

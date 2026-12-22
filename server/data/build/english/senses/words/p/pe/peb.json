@@ -1,0 +1,93 @@
+{
+  "pebble": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鹅卵石",
+          "en": "a small smooth round stone"
+        },
+        "sentences": [
+          {
+            "en": "She skipped a pebble across the lake.",
+            "role": "basic",
+            "zh": "她让一颗鹅卵石在湖面上打水漂。"
+          },
+          {
+            "en": "Removing pebbles from beaches can disturb coastal habitats and reduce natural protection against erosion.",
+            "role": "ext",
+            "zh": "从海滩上移走鹅卵石可能扰乱沿海栖息地，并削弱抵御侵蚀的天然屏障。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpebl/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "pebbles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鹅卵石；小圆石；小石子",
+          "en": "small, smooth, rounded stones, especially those found on beaches or riverbeds"
+        },
+        "sentences": [
+          {
+            "en": "The children collected pebbles on the beach.",
+            "role": "basic",
+            "zh": "孩子们在海滩上捡小石子。"
+          },
+          {
+            "en": "After the storm, smooth pebbles covered the path along the river.",
+            "role": "ext",
+            "zh": "暴风雨过后，光滑的小圆石铺满了河边的小路。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpeblz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pebbly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "布满鹅卵石的；多卵石的",
+          "en": "covered with or full of small rounded stones"
+        },
+        "sentences": [
+          {
+            "en": "The beach is pebbly, so wear shoes.",
+            "role": "basic",
+            "zh": "这片海滩布满鹅卵石，所以穿上鞋吧。"
+          },
+          {
+            "en": "We walked along the pebbly shore, listening to the waves.",
+            "role": "ext",
+            "zh": "我们沿着布满鹅卵石的海岸散步，听着海浪声。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpebli/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

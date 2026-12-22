@@ -1,0 +1,93 @@
+{
+  "maven": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "专家；内行",
+          "en": "a person with special knowledge or skill in a particular area"
+        },
+        "sentences": [
+          {
+            "en": "She is a maven in the field of computer science.",
+            "role": "basic",
+            "zh": "她是计算机科学领域的专家。"
+          },
+          {
+            "en": "As a marketing maven, he was invited to advise the startup on its launch strategy.",
+            "role": "ext",
+            "zh": "作为一名营销专家，他受邀为这家初创公司提供上市策略建议。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeɪvn/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maverick": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "特立独行的；不随大流的",
+          "en": "independent and unwilling to follow the usual rules or ideas of a group"
+        },
+        "sentences": [
+          {
+            "en": "The maverick scientist rejected old ideas.",
+            "role": "basic",
+            "zh": "这位特立独行的科学家拒绝了旧观念。"
+          },
+          {
+            "en": "Her maverick approach to management initially worried the board but eventually brought real change.",
+            "role": "ext",
+            "zh": "她特立独行的管理方式起初让董事会担忧，但最终带来了真正的改变。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmævərɪk/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "mavericks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "特立独行者；独行侠",
+          "en": "a person who thinks and acts independently, often in an unconventional way"
+        },
+        "sentences": [
+          {
+            "en": "He is a maverick who likes to do things his own way.",
+            "role": "basic",
+            "zh": "他是个特立独行的人，喜欢按自己的方式做事。"
+          },
+          {
+            "en": "The company hired a maverick to challenge its traditional approach to product design.",
+            "role": "ext",
+            "zh": "公司聘用了一位特立独行的人，来挑战其传统的产品设计方式。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmævərɪk/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

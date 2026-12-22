@@ -84,7 +84,7 @@ npm run tts:assets -- --kind words --word apple --force
 npm run tts:assets -- --manifest-only
 ```
 
-- 词表来自完整源词典 `server/data/build/english/senses/*.json`（约 10 万词）；
+- 词表来自完整源词典 `server/data/build/english/senses/{words,phrases,letters}/`（约 10 万词）；
   例句来自每条释义的 `sentences[].en`（去重后约 2.32 万条）。
 - 例句按清洗后的文本（最长 200 字符，与 `/api/tts` 查询上限一致）做 key；
   统一小写 + 折叠空白。应用请求的文本清洗后必须一致才会命中，否则 404（不播放）。

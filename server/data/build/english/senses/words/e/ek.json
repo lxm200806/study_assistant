@@ -1,0 +1,122 @@
+{
+  "eke": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "勉强维持（生计）；节约使用（常与 out 连用）",
+          "en": "to manage to make a living or make something last with difficulty, often used with out"
+        },
+        "sentences": [
+          {
+            "en": "They eke out a living by selling vegetables.",
+            "role": "basic",
+            "zh": "他们靠卖蔬菜勉强维持生计。"
+          },
+          {
+            "en": "With prices rising, many families have to eke out their savings until the end of the month.",
+            "role": "ext",
+            "zh": "随着物价上涨，许多家庭不得不精打细算地使用积蓄，勉强撑到月底。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/iːk/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "eked": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "勉强维持（生活）；使（资源）维持更久（eke 的过去式和过去分词，常用于 eke out）",
+          "en": "past tense and past participle of eke; to make a small supply last longer or to manage with difficulty, especially in eke out"
+        },
+        "sentences": [
+          {
+            "en": "They eked out a living by selling vegetables.",
+            "role": "basic",
+            "zh": "他们靠卖蔬菜勉强维持生计。"
+          },
+          {
+            "en": "With careful planning, the family eked out their savings until the end of the year.",
+            "role": "ext",
+            "zh": "通过精打细算，这家人让积蓄勉强维持到了年底。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/iːkt/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ekes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "勉强维持；勉强凑足（eke 的第三人称单数形式，常用于 eke out）",
+          "en": "third-person singular of eke, especially in 'eke out': to make something last or obtain something with difficulty"
+        },
+        "sentences": [
+          {
+            "en": "She ekes out her small income by selling vegetables.",
+            "role": "basic",
+            "zh": "她靠卖蔬菜勉强维持微薄的收入。"
+          },
+          {
+            "en": "The family ekes out a living from a tiny piece of land, saving every coin for the children's education.",
+            "role": "ext",
+            "zh": "这家人靠一小块地勉强维持生计，把每一分钱都省下来供孩子上学。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/iːks/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "eking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "勉强维持；节省使用（常与 out 连用）",
+          "en": "to manage to make something last or to survive with very little, often in 'eke out'"
+        },
+        "sentences": [
+          {
+            "en": "They were eking out a living by selling vegetables.",
+            "role": "basic",
+            "zh": "他们靠卖蔬菜勉强维持生计。"
+          },
+          {
+            "en": "By eking out their savings, the family managed to pay the rent through the winter.",
+            "role": "ext",
+            "zh": "这家人精打细算地使用积蓄，勉强付清了整个冬天的房租。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈiːkɪŋ/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

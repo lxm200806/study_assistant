@@ -1,0 +1,32 @@
+{
+  "st": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "街道（street 的缩写）；圣（saint 的缩写）",
+          "en": "abbreviation for street or saint"
+        },
+        "sentences": [
+          {
+            "en": "The shop is on Main St.",
+            "role": "basic",
+            "zh": "这家商店在主街上。"
+          },
+          {
+            "en": "St. Mary's Church is near the station.",
+            "role": "ext",
+            "zh": "圣玛丽教堂在车站附近。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/st/"
+    },
+    "topic": "city",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

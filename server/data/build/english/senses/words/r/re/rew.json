@@ -1,0 +1,853 @@
+{
+  "reward": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "奖赏；奖励；回报",
+          "en": "something given in return for good behavior, effort, or achievement"
+        },
+        "sentences": [
+          {
+            "en": "The kind boy gets a small reward.",
+            "role": "basic",
+            "zh": "那个善良的男孩得到了一份小奖励。"
+          },
+          {
+            "en": "Schools should reward consistent effort rather than focus exclusively on students who achieve the highest grades.",
+            "role": "ext",
+            "zh": "学校应奖励持续的努力，而不是只关注成绩最好的学生。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "奖励；奖赏；回报",
+          "en": "to give something to someone for good behavior, effort, or achievement"
+        },
+        "sentences": [
+          {
+            "en": "Teachers often reward students for good behavior.",
+            "role": "basic",
+            "zh": "老师常常因学生表现好而奖励他们。"
+          },
+          {
+            "en": "The company rewards employees who contribute innovative ideas.",
+            "role": "ext",
+            "zh": "公司会奖励提出创新想法的员工。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈwɔːd/",
+      "us": "/rɪˈwɔːrd/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "rewarded": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "奖赏；奖励（reward 的过去式和过去分词）",
+          "en": "gave someone something in return for their effort, good behavior, or help"
+        },
+        "sentences": [
+          {
+            "en": "The teacher rewarded the students for their hard work.",
+            "role": "basic",
+            "zh": "老师因学生们的努力而奖励了他们。"
+          },
+          {
+            "en": "She was rewarded with a bonus after completing the project ahead of schedule.",
+            "role": "ext",
+            "zh": "她提前完成项目后获得了奖金奖励。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈwɔːdɪd/",
+      "us": "/rɪˈwɔːrdɪd/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rewarding": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有意义的；令人满足的",
+          "en": "giving satisfaction or a sense of achievement"
+        },
+        "sentences": [
+          {
+            "en": "Teaching my little cousin to swim was surprisingly rewarding.",
+            "role": "basic",
+            "zh": "教我的小表弟游泳，出乎意料地让我很有成就感。"
+          },
+          {
+            "en": "Volunteering can be a rewarding experience that develops practical skills and strengthens connections within local communities.",
+            "role": "ext",
+            "zh": "志愿服务可以是一段有意义的经历，既能培养实用技能，也能加强当地社区内部的联系。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈwɔːdɪŋ/",
+      "us": "/rɪˈwɔːrdɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "rewards": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "奖励；奖赏；回报",
+          "en": "things given or received in return for effort, good behavior, or service"
+        },
+        "sentences": [
+          {
+            "en": "The school gives rewards to students who work hard.",
+            "role": "basic",
+            "zh": "学校会给努力的学生奖励。"
+          },
+          {
+            "en": "For many volunteers, the rewards of helping others are greater than any payment.",
+            "role": "ext",
+            "zh": "对许多志愿者来说，帮助他人带来的回报比任何报酬都更有价值。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈwɔːdz/",
+      "us": "/rɪˈwɔːrdz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rewind": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "倒回（磁带、录像带等）；重绕",
+          "en": "to make a tape or film go backwards to an earlier point"
+        },
+        "sentences": [
+          {
+            "en": "Please rewind the tape before you return it.",
+            "role": "basic",
+            "zh": "归还磁带前请先把它倒回去。"
+          },
+          {
+            "en": "She rewound the video to watch the goal again.",
+            "role": "ext",
+            "zh": "她把录像倒回去，以便再看一遍那个进球。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈwaɪnd/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "rewinding": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "倒带；把（磁带、录像带等）倒回",
+          "en": "to wind a tape or film back to an earlier point"
+        },
+        "sentences": [
+          {
+            "en": "She is rewinding the tape to listen to the song again.",
+            "role": "basic",
+            "zh": "她正在倒带，想再听一遍那首歌。"
+          },
+          {
+            "en": "After rewinding the old cassette, he realized the recording had been damaged.",
+            "role": "ext",
+            "zh": "把旧磁带倒回去之后，他发现录音已经损坏了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈwaɪndɪŋ/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rewinds": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "倒带；把（磁带、录像带等）倒回",
+          "en": "to wind a tape or film back to an earlier position"
+        },
+        "sentences": [
+          {
+            "en": "She rewinds the tape to listen to the song again.",
+            "role": "basic",
+            "zh": "她把磁带倒回去，再听一遍这首歌。"
+          },
+          {
+            "en": "Before returning the video, he rewinds it so the next viewer can start from the beginning.",
+            "role": "ext",
+            "zh": "归还录像带之前，他把它倒回开头，好让下一位观看者从头开始看。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈwaɪndz/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rewire": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "给…更换电线；给…重新布线",
+          "en": "to replace or install new electrical wires in a building, device, etc."
+        },
+        "sentences": [
+          {
+            "en": "They need to rewire the old house.",
+            "role": "basic",
+            "zh": "他们需要给这栋老房子重新布线。"
+          },
+          {
+            "en": "Before installing the new lighting system, the electrician had to rewire the entire ground floor.",
+            "role": "ext",
+            "zh": "在安装新的照明系统之前，电工必须给整个一楼重新布线。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌriːˈwaɪə(r)/",
+      "us": "/ˌriːˈwaɪər/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rewired": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重新接线的；重新布线的；重新配置的",
+          "en": "having had its wires or connections changed or replaced; reconfigured"
+        },
+        "sentences": [
+          {
+            "en": "The old lamp was rewired so it would work safely.",
+            "role": "basic",
+            "zh": "那盏旧灯重新接了线，这样用起来才安全。"
+          },
+          {
+            "en": "After the storm, the whole building had to be rewired before the tenants could return.",
+            "role": "ext",
+            "zh": "暴风雨过后，整栋楼必须重新布线，住户才能返回。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌriːˈwaɪəd/",
+      "us": "/ˌriːˈwaɪərd/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rewires": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重新接线；重新布线；（引申）重新调整（大脑、习惯、系统等）",
+          "en": "to connect wires again or in a different way; (figurative) to change the way something is organized or functions"
+        },
+        "sentences": [
+          {
+            "en": "The electrician rewires the old house.",
+            "role": "basic",
+            "zh": "电工给这栋老房子重新布线。"
+          },
+          {
+            "en": "Learning a new language can rewire the brain in surprising ways.",
+            "role": "ext",
+            "zh": "学习一门新语言能以令人惊讶的方式重塑大脑。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌriːˈwaɪəz/",
+      "us": "/ˌriːˈwaɪərz/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rewiring": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重新布线；重新接线",
+          "en": "the act of replacing or changing the electrical wires in a building or device"
+        },
+        "sentences": [
+          {
+            "en": "The rewiring of the old house took two weeks.",
+            "role": "basic",
+            "zh": "这栋老房子的重新布线花了两周时间。"
+          },
+          {
+            "en": "Before the rewiring began, the electrician checked every circuit in the building.",
+            "role": "ext",
+            "zh": "在重新布线开始之前，电工检查了楼里的每一个电路。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈwaɪərɪŋ/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reword": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重述；改写；改变…的措辞",
+          "en": "to express something again using different words"
+        },
+        "sentences": [
+          {
+            "en": "Please reword this sentence so it is easier to understand.",
+            "role": "basic",
+            "zh": "请改写这个句子，让它更容易理解。"
+          },
+          {
+            "en": "The editor reworded the opening paragraph to make the article sound more natural.",
+            "role": "ext",
+            "zh": "编辑改写了开头段落，使文章读起来更自然。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌriːˈwɜːd/",
+      "us": "/ˌriːˈwɜːrd/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reworded": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重述；换词表达（reword 的过去式和过去分词）",
+          "en": "expressed again in different words; past tense and past participle of reword"
+        },
+        "sentences": [
+          {
+            "en": "She reworded the question so that everyone could understand it.",
+            "role": "basic",
+            "zh": "她换了一种说法重述这个问题，让每个人都能听懂。"
+          },
+          {
+            "en": "The editor reworded several sentences to make the article clearer and more natural.",
+            "role": "ext",
+            "zh": "编辑重述了几个句子，使文章更清楚、更自然。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌriːˈwɜːdɪd/",
+      "us": "/ˌriːˈwɝːdɪd/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rewording": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "改写；重新措辞",
+          "en": "the act of expressing something again in different words"
+        },
+        "sentences": [
+          {
+            "en": "The rewording of the sentence made it easier to understand.",
+            "role": "basic",
+            "zh": "这句话经过改写后更容易理解了。"
+          },
+          {
+            "en": "After the editor's rewording, the announcement sounded clearer and less formal.",
+            "role": "ext",
+            "zh": "经过编辑重新措辞后，这则公告听起来更清楚，也不那么正式了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌriːˈwɜːdɪŋ/",
+      "us": "/ˌriˈwɝːdɪŋ/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rewords": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "改写；重新措辞",
+          "en": "to express something in different words"
+        },
+        "sentences": [
+          {
+            "en": "She rewords the sentence to make it clearer.",
+            "role": "basic",
+            "zh": "她改写这个句子，使它更清楚。"
+          },
+          {
+            "en": "The editor rewords the opening paragraph so that readers can follow the argument more easily.",
+            "role": "ext",
+            "zh": "编辑改写了开头段落，使读者更容易理解论证。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌriːˈwɜːdz/",
+      "us": "/ˌriːˈwɝːdz/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rework": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重做；修改；改写",
+          "en": "to change or improve something by working on it again"
+        },
+        "sentences": [
+          {
+            "en": "The teacher asked me to rework my essay.",
+            "role": "basic",
+            "zh": "老师让我重写我的文章。"
+          },
+          {
+            "en": "After receiving feedback from the client, the design team had to rework the entire layout to make it more user-friendly.",
+            "role": "ext",
+            "zh": "收到客户的反馈后，设计团队不得不重新修改整个布局，使其更加方便用户使用。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌriːˈwɜːk/",
+      "us": "/ˌriːˈwɜːrk/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reworked": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重新加工的；修订过的；改写过的",
+          "en": "changed, revised, or made again after being worked on before"
+        },
+        "sentences": [
+          {
+            "en": "The old table was reworked into a small bookshelf.",
+            "role": "basic",
+            "zh": "那张旧桌子被重新改造成了一个小书架。"
+          },
+          {
+            "en": "After receiving feedback, the team reworked the proposal to make it clearer and more practical.",
+            "role": "ext",
+            "zh": "收到反馈后，团队修订了提案，使其更清晰、更实用。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌriːˈwɜːkt/",
+      "us": "/ˌriːˈwɜːrkt/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reworking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重新加工；改写；再制作",
+          "en": "the act of changing or improving something by working on it again"
+        },
+        "sentences": [
+          {
+            "en": "The reworking of the old song made it popular again.",
+            "role": "basic",
+            "zh": "这首老歌的重新改编使它再次流行起来。"
+          },
+          {
+            "en": "After receiving feedback from readers, the author began a careful reworking of the final chapter.",
+            "role": "ext",
+            "zh": "收到读者反馈后，作者开始仔细改写最后一章。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌriːˈwɜːkɪŋ/",
+      "us": "/ˌriːˈwɜːrkɪŋ/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reworkings": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "再创作；重新加工；重新编写的作品",
+          "en": "new versions of something that has been changed or rewritten"
+        },
+        "sentences": [
+          {
+            "en": "The book includes several reworkings of old folk songs.",
+            "role": "basic",
+            "zh": "这本书收录了几首老民歌的再创作版本。"
+          },
+          {
+            "en": "Critics praised the director's reworkings of classic plays for making them feel fresh and relevant.",
+            "role": "ext",
+            "zh": "评论家称赞这位导演对经典戏剧的再创作，认为这些作品既新鲜又贴近当下。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈriːwɜːkɪŋz/",
+      "us": "/ˈriːwɜːrkɪŋz/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reworks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重新制作；改写；修改",
+          "en": "to make, write, or change something again in order to improve it"
+        },
+        "sentences": [
+          {
+            "en": "She reworks her essay before handing it in.",
+            "role": "basic",
+            "zh": "她在交作文前把作文重新修改了一遍。"
+          },
+          {
+            "en": "The designer reworks old materials into new products.",
+            "role": "ext",
+            "zh": "这位设计师把旧材料重新加工成新产品。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌriːˈwɜːks/",
+      "us": "/ˌriːˈwɝːks/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rewound": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使倒回；倒带（rewind 的过去式和过去分词）",
+          "en": "past tense and past participle of rewind; wound back"
+        },
+        "sentences": [
+          {
+            "en": "She rewound the tape and listened to the song again.",
+            "role": "basic",
+            "zh": "她把磁带倒回去，又听了一遍那首歌。"
+          },
+          {
+            "en": "After the interview, he rewound the recording to check the exact words she had used.",
+            "role": "ext",
+            "zh": "采访结束后，他把录音倒回去，核对她说过的原话。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈwaʊnd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rewritable": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "可重写的；可擦写的（尤指光盘等存储介质）",
+          "en": "able to be written on again, especially of a storage medium such as a disc"
+        },
+        "sentences": [
+          {
+            "en": "This is a rewritable disc, so you can use it again.",
+            "role": "basic",
+            "zh": "这是一张可重写光盘，所以你可以再次使用它。"
+          },
+          {
+            "en": "Unlike a write-once disc, a rewritable disc lets you erase old files and save new ones.",
+            "role": "ext",
+            "zh": "与一次性写入光盘不同，可重写光盘允许你删除旧文件并保存新文件。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈraɪtəbl/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rewrite": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "改写；重写",
+          "en": "to write something again in a different way, especially to improve it"
+        },
+        "sentences": [
+          {
+            "en": "Please rewrite this sentence in your own words.",
+            "role": "basic",
+            "zh": "请用你自己的话改写这个句子。"
+          },
+          {
+            "en": "The editor asked the author to rewrite the final chapter to make it clearer.",
+            "role": "ext",
+            "zh": "编辑请作者重写最后一章，使其更清楚。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈraɪt/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "rewrites": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重写；改写；再写",
+          "en": "to write something again, often in a different or improved way"
+        },
+        "sentences": [
+          {
+            "en": "She rewrites her notes after every class.",
+            "role": "basic",
+            "zh": "她每节课后都会重写笔记。"
+          },
+          {
+            "en": "The editor rewrites the introduction to make the article clearer for young readers.",
+            "role": "ext",
+            "zh": "编辑改写了引言，使这篇文章对年轻读者来说更清楚。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌriːˈraɪts/",
+      "us": "/ˌriˈraɪts/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rewriting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重写；改写（rewrite 的现在分词/动名词）",
+          "en": "the present participle or gerund of rewrite: writing something again in a different way"
+        },
+        "sentences": [
+          {
+            "en": "She is rewriting her essay.",
+            "role": "basic",
+            "zh": "她正在重写她的文章。"
+          },
+          {
+            "en": "Rewriting the report took longer than expected because the editor wanted a clearer conclusion.",
+            "role": "ext",
+            "zh": "重写这份报告比预期花了更长时间，因为编辑希望结论更清楚。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈraɪtɪŋ/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rewritten": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重写的；改写过的",
+          "en": "written again or changed in wording"
+        },
+        "sentences": [
+          {
+            "en": "The story was rewritten for younger readers.",
+            "role": "basic",
+            "zh": "这个故事为年轻读者改写了。"
+          },
+          {
+            "en": "After receiving detailed feedback, the author submitted a fully rewritten version of the chapter.",
+            "role": "ext",
+            "zh": "收到详细反馈后，作者提交了完全改写过的章节版本。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈrɪtn/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rewrote": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重写（rewrite 的过去式）",
+          "en": "past tense of rewrite; wrote again in a different way"
+        },
+        "sentences": [
+          {
+            "en": "She rewrote the sentence to make it clearer.",
+            "role": "basic",
+            "zh": "她重写了这个句子，使它更清楚。"
+          },
+          {
+            "en": "After receiving feedback from his teacher, he rewrote the introduction and improved the whole essay.",
+            "role": "ext",
+            "zh": "收到老师的反馈后，他重写了引言，并改进了整篇文章。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌriːˈrəʊt/",
+      "us": "/ˌriːˈroʊt/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

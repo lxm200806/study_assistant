@@ -1,0 +1,915 @@
+{
+  "sad": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "难过的，悲伤的",
+          "en": "feeling unhappy or showing unhappiness"
+        },
+        "sentences": [
+          {
+            "en": "He feels sad when it rains.",
+            "role": "basic",
+            "zh": "下雨时他感到难过。"
+          },
+          {
+            "en": "She was sad to leave her friends behind.",
+            "role": "ext",
+            "zh": "离开朋友们让她很难过。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sæd/"
+    },
+    "topic": "emotion",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "sadden": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（使）悲伤；（使）伤心",
+          "en": "to make someone feel sad"
+        },
+        "sentences": [
+          {
+            "en": "The news saddened her.",
+            "role": "basic",
+            "zh": "这个消息让她很伤心。"
+          },
+          {
+            "en": "It saddened me to see the old house torn down.",
+            "role": "ext",
+            "zh": "看到那座老房子被拆掉，我感到很难过。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsædn/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "saddened": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "感到悲伤的；难过的",
+          "en": "feeling sad or unhappy, especially because of something that has happened"
+        },
+        "sentences": [
+          {
+            "en": "She was saddened by the news.",
+            "role": "basic",
+            "zh": "她听到这个消息后感到很难过。"
+          },
+          {
+            "en": "Many residents were saddened to see the old library close after more than fifty years.",
+            "role": "ext",
+            "zh": "看到这座有五十多年历史的旧图书馆关闭，许多居民都感到很难过。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsædnd/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "saddening": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "令人悲伤的，使人难过的",
+          "en": "making someone feel sad"
+        },
+        "sentences": [
+          {
+            "en": "The news was very saddening.",
+            "role": "basic",
+            "zh": "这个消息非常令人难过。"
+          },
+          {
+            "en": "It is saddening to see so many old buildings being torn down.",
+            "role": "ext",
+            "zh": "看到这么多老建筑被拆除，真令人难过。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsædənɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "saddens": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使悲伤；使难过",
+          "en": "to make someone feel sad"
+        },
+        "sentences": [
+          {
+            "en": "The news saddens me.",
+            "role": "basic",
+            "zh": "这个消息让我很难过。"
+          },
+          {
+            "en": "It saddens her to see so many old buildings being torn down.",
+            "role": "ext",
+            "zh": "看到这么多老建筑被拆除，她感到很难过。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsædnz/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sadder": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更悲伤的；更难过的",
+          "en": "more sad; feeling or showing more sadness"
+        },
+        "sentences": [
+          {
+            "en": "She looked sadder than before.",
+            "role": "basic",
+            "zh": "她看起来比以前更悲伤了。"
+          },
+          {
+            "en": "The ending of the film was much sadder than I expected.",
+            "role": "ext",
+            "zh": "这部电影的结局比我预想的悲伤得多。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsædə(r)/",
+      "us": "/ˈsædər/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "saddest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最悲伤的；最令人难过的（sad 的最高级）",
+          "en": "superlative of sad: most sad or most causing sadness"
+        },
+        "sentences": [
+          {
+            "en": "That was the saddest movie I have ever seen.",
+            "role": "basic",
+            "zh": "那是我看过的最悲伤的电影。"
+          },
+          {
+            "en": "For many families, the saddest part of the year is saying goodbye to relatives who live far away.",
+            "role": "ext",
+            "zh": "对许多家庭来说，一年中最令人难过的部分是和住在远方的亲人告别。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsædɪst/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "saddle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "马鞍",
+          "en": "a leather seat for a rider on a horse"
+        },
+        "sentences": [
+          {
+            "en": "He put a saddle on the horse.",
+            "role": "basic",
+            "zh": "他把马鞍放在马背上。"
+          },
+          {
+            "en": "Excessive university fees can saddle graduates with debts that limit their career choices for many years.",
+            "role": "ext",
+            "zh": "过高的大学学费可能让毕业生背负债务，多年来限制他们的职业选择。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsædl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "saddlebag": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鞍囊；马褡裢；(自行车、摩托车车座后的)挂包",
+          "en": "a bag attached to a saddle or to the back of a bicycle or motorcycle seat"
+        },
+        "sentences": [
+          {
+            "en": "He put his water bottle in the saddlebag.",
+            "role": "basic",
+            "zh": "他把水瓶放进了鞍囊里。"
+          },
+          {
+            "en": "Before the long ride, she checked that her saddlebag was securely fastened to the bicycle.",
+            "role": "ext",
+            "zh": "长途骑行前，她检查了自行车座后的挂包是否系牢。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsædlbæɡ/",
+      "us": "/ˈsædlˌbæɡ/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "saddlebags": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "马鞍袋；挂在马鞍两侧的袋子",
+          "en": "bags attached to the sides of a saddle, used for carrying things"
+        },
+        "sentences": [
+          {
+            "en": "The rider put some food in the saddlebags.",
+            "role": "basic",
+            "zh": "骑手把一些食物放进了马鞍袋里。"
+          },
+          {
+            "en": "Before setting off across the desert, they checked that the saddlebags were securely fastened.",
+            "role": "ext",
+            "zh": "在出发穿越沙漠之前，他们检查了马鞍袋是否系牢。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsædlbæɡz/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "saddled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使负重，使承担（重任、债务等）",
+          "en": "to burden someone with a responsibility, debt, or problem"
+        },
+        "sentences": [
+          {
+            "en": "He was saddled with a lot of debt after college.",
+            "role": "basic",
+            "zh": "大学毕业后，他背上了很多债务。"
+          },
+          {
+            "en": "The small team was saddled with the task of fixing the whole system before the deadline.",
+            "role": "ext",
+            "zh": "这个小团队被压上了在截止日期前修复整个系统的重任。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsædld/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "saddler": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鞍匠；马具工；马鞍商",
+          "en": "a person who makes or sells saddles and other horse equipment"
+        },
+        "sentences": [
+          {
+            "en": "The saddler repaired my old saddle.",
+            "role": "basic",
+            "zh": "那位鞍匠修好了我的旧马鞍。"
+          },
+          {
+            "en": "Before the horse show, the saddler checked every strap and buckle carefully.",
+            "role": "ext",
+            "zh": "在赛马会之前，鞍匠仔细检查了每一条皮带和每一个扣环。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsædlə(r)/",
+      "us": "/ˈsædlɚ/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "saddlers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "制鞍工；马具商（saddler 的复数）",
+          "en": "people who make or sell saddles and other horse equipment"
+        },
+        "sentences": [
+          {
+            "en": "The saddlers in this town make strong leather saddles.",
+            "role": "basic",
+            "zh": "这个镇上的制鞍工制作结实的皮马鞍。"
+          },
+          {
+            "en": "Local saddlers have adapted their traditional skills to meet the growing demand for custom-made riding equipment.",
+            "role": "ext",
+            "zh": "当地马具商调整了传统技艺，以满足人们对定制骑乘装备日益增长的需求。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsædləz/",
+      "us": "/ˈsædlərz/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "saddlery": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鞍具；马具；鞍具店",
+          "en": "saddles and other equipment for horses, or a shop that sells them"
+        },
+        "sentences": [
+          {
+            "en": "The saddlery is next to the stable.",
+            "role": "basic",
+            "zh": "那家鞍具店在马厩旁边。"
+          },
+          {
+            "en": "She bought a new saddle at the saddlery before the riding competition.",
+            "role": "ext",
+            "zh": "她在骑马比赛前到鞍具店买了一个新马鞍。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsædləri/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "saddles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "马鞍；鞍座",
+          "en": "a seat, usually made of leather, that is placed on a horse's back for riding"
+        },
+        "sentences": [
+          {
+            "en": "The rider put the saddle on the horse.",
+            "role": "basic",
+            "zh": "骑手把马鞍放在马背上。"
+          },
+          {
+            "en": "After a long ride, she was glad to take the saddle off and let the horse rest.",
+            "role": "ext",
+            "zh": "骑了很久之后，她很高兴能卸下马鞍，让马休息一下。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsædl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "saddling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "给（马）装鞍；使承担（负担）",
+          "en": "to put a saddle on a horse; to make someone responsible for a difficult task or burden"
+        },
+        "sentences": [
+          {
+            "en": "She is saddling the horse before the ride.",
+            "role": "basic",
+            "zh": "她正在骑行前给马装鞍。"
+          },
+          {
+            "en": "By saddling the new manager with every problem, the company made his first month extremely difficult.",
+            "role": "ext",
+            "zh": "公司把所有问题都压在新经理身上，使他第一个月过得极其艰难。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsædlɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "saddo": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "可悲的人；无聊乏味的人（常指社交上不受欢迎的人）",
+          "en": "a person who is considered boring, socially awkward, or pathetic"
+        },
+        "sentences": [
+          {
+            "en": "He called me a saddo just because I stayed home on Friday night.",
+            "role": "basic",
+            "zh": "他仅仅因为我周五晚上待在家里就叫我无聊的人。"
+          },
+          {
+            "en": "Calling someone a saddo says more about the speaker than the person being insulted.",
+            "role": "ext",
+            "zh": "叫别人“可悲的人”更多暴露的是说话者自己，而不是被侮辱的人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsædəʊ/",
+      "us": "/ˈsædoʊ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "saddos": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（非正式，尤用于英国）可悲的人；无趣的人（saddo 的复数）",
+          "en": "people who are considered boring, lonely, or socially awkward (plural of saddo)"
+        },
+        "sentences": [
+          {
+            "en": "The other kids called them saddos, but they didn't care.",
+            "role": "basic",
+            "zh": "其他孩子叫他们“可悲的人”，但他们并不在意。"
+          },
+          {
+            "en": "He dismissed the critics as saddos who had nothing better to do than complain online.",
+            "role": "ext",
+            "zh": "他把那些批评者斥为无所事事、只会在网上抱怨的可悲之人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsædəʊz/",
+      "us": "/ˈsædoʊz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sadhu": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "苦行僧；印度教或耆那教的修行圣人",
+          "en": "a Hindu or Jain holy man who lives a simple, ascetic life"
+        },
+        "sentences": [
+          {
+            "en": "The sadhu wore simple orange clothes.",
+            "role": "basic",
+            "zh": "那位苦行僧穿着朴素的橙色衣服。"
+          },
+          {
+            "en": "Many pilgrims stopped to ask the sadhu for advice on their spiritual journey.",
+            "role": "ext",
+            "zh": "许多朝圣者停下来向那位苦行僧请教修行之路上的建议。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsɑːduː/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sadism": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "施虐癖；施虐欲",
+          "en": "the enjoyment of causing pain or suffering to others"
+        },
+        "sentences": [
+          {
+            "en": "The novel explores the dark theme of sadism.",
+            "role": "basic",
+            "zh": "这部小说探讨了施虐癖这一黑暗主题。"
+          },
+          {
+            "en": "Psychologists distinguish sadism from ordinary aggression because it involves pleasure in another person's suffering.",
+            "role": "ext",
+            "zh": "心理学家将施虐癖与普通攻击行为区分开来，因为它涉及从他人的痛苦中获得快感。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseɪdɪzəm/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sadist": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "施虐狂；以使人痛苦为乐的人",
+          "en": "a person who enjoys causing pain or suffering to others"
+        },
+        "sentences": [
+          {
+            "en": "He is a sadist who enjoys hurting animals.",
+            "role": "basic",
+            "zh": "他是个以伤害动物为乐的施虐狂。"
+          },
+          {
+            "en": "The novel's villain is a sadist who takes pleasure in his victims' fear.",
+            "role": "ext",
+            "zh": "小说中的反派是个施虐狂，以受害者的恐惧为乐。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseɪdɪst/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sadistic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "施虐狂的；虐待狂的；以他人痛苦为乐的",
+          "en": "enjoying or causing pain and suffering for pleasure"
+        },
+        "sentences": [
+          {
+            "en": "The story describes a sadistic man who enjoys hurting animals.",
+            "role": "basic",
+            "zh": "这个故事描述了一个以伤害动物为乐的施虐狂男人。"
+          },
+          {
+            "en": "The prisoners were subjected to sadistic treatment by the guards.",
+            "role": "ext",
+            "zh": "囚犯们遭到了看守的虐待狂式对待。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/səˈdɪstɪk/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sadistically": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "残忍地；虐待狂式地",
+          "en": "in a cruel way that shows pleasure in causing pain or suffering"
+        },
+        "sentences": [
+          {
+            "en": "The man treated the animals sadistically.",
+            "role": "basic",
+            "zh": "那个男人残忍地对待那些动物。"
+          },
+          {
+            "en": "In the novel, the villain sadistically torments his prisoners, making the reader feel uneasy.",
+            "role": "ext",
+            "zh": "小说中，那个反派残忍地折磨囚犯，让读者感到不安。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/səˈdɪstɪkli/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sadists": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "施虐狂者；虐待狂者",
+          "en": "a person who enjoys causing pain or suffering to others"
+        },
+        "sentences": [
+          {
+            "en": "The story is about a group of sadists who hurt animals.",
+            "role": "basic",
+            "zh": "这个故事讲的是一群伤害动物的施虐狂。"
+          },
+          {
+            "en": "Psychologists warn that sadists may seek positions where they can control and harm others.",
+            "role": "ext",
+            "zh": "心理学家警告说，施虐狂可能会谋求能够控制和伤害他人的职位。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseɪdɪst/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sadly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "悲伤地；难过地；遗憾地",
+          "en": "in a sad way; unfortunately"
+        },
+        "sentences": [
+          {
+            "en": "He waved sadly as his best friend's train departed.",
+            "role": "basic",
+            "zh": "最好的朋友乘坐的火车离站时，他难过地挥手告别。"
+          },
+          {
+            "en": "Sadly, many historic buildings have been demolished to make room for roads and commercial developments.",
+            "role": "ext",
+            "zh": "遗憾的是，许多历史建筑已被拆除，为道路和商业开发腾出空间。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsædli/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "word-atlas"
+  },
+  "sadness": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "悲伤；难过",
+          "en": "The feeling of being unhappy, especially after loss or disappointment."
+        },
+        "sentences": [
+          {
+            "en": "She felt deep sadness when her friend moved away.",
+            "role": "basic",
+            "zh": "朋友搬走时，她感到深深的难过。"
+          },
+          {
+            "en": "Regular social contact can help reduce feelings of sadness among older people who live alone.",
+            "role": "ext",
+            "zh": "经常与人交往有助于减轻独居老年人的悲伤情绪。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsædnəs/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "sado-masochism": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "施虐受虐狂；施虐与受虐倾向",
+          "en": "the practice or enjoyment of both giving and receiving pain or humiliation for sexual pleasure"
+        },
+        "sentences": [
+          {
+            "en": "The book discusses sado-masochism in a serious way.",
+            "role": "basic",
+            "zh": "这本书严肃地讨论了施虐受虐倾向。"
+          },
+          {
+            "en": "In psychology, sado-masochism is often studied as a pattern of sexual behavior rather than a simple preference.",
+            "role": "ext",
+            "zh": "在心理学中，施虐受虐倾向通常被作为一种性行为模式来研究，而不是一种简单的偏好。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌseɪdəʊˈmæsəkɪzəm/",
+      "us": "/ˌseɪdoʊˈmæsəkɪzəm/"
+    },
+    "topic": "health",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sado-masochist": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "施虐受虐狂；有施虐受虐倾向的人",
+          "en": "a person who gets sexual pleasure from both giving and receiving pain or humiliation"
+        },
+        "sentences": [
+          {
+            "en": "The novel describes a sado-masochist who hides his desires from everyone.",
+            "role": "basic",
+            "zh": "这部小说描写了一个向所有人隐瞒自己欲望的施虐受虐狂。"
+          },
+          {
+            "en": "In the interview, the psychologist explained that a sado-masochist may seek consensual role-play to explore intense sensations safely.",
+            "role": "ext",
+            "zh": "在采访中，这位心理学家解释说，有施虐受虐倾向的人可能会通过双方同意的角色扮演来安全地探索强烈感受。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌseɪdəʊˈmæsəkɪst/",
+      "us": "/ˌseɪdoʊˈmæsəkɪst/"
+    },
+    "topic": "health",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sado-masochistic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "施虐受虐的；与施虐受虐相关的",
+          "en": "relating to or involving both sadism and masochism"
+        },
+        "sentences": [
+          {
+            "en": "The novel explores sado-masochistic themes.",
+            "role": "basic",
+            "zh": "这部小说探讨了施虐受虐的主题。"
+          },
+          {
+            "en": "Some critics argued that the film's sado-masochistic scenes were unnecessary and disturbing.",
+            "role": "ext",
+            "zh": "一些评论家认为，这部电影中的施虐受虐场景既不必要又令人不安。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌseɪdəʊˌmæsəˈkɪstɪk/",
+      "us": "/ˌseɪdoʊˌmæsəˈkɪstɪk/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sado-masochists": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "施虐受虐狂（复数）",
+          "en": "people who enjoy both giving and receiving pain or humiliation for sexual pleasure"
+        },
+        "sentences": [
+          {
+            "en": "The book describes the lives of several sado-masochists.",
+            "role": "basic",
+            "zh": "这本书描述了几位施虐受虐狂的生活。"
+          },
+          {
+            "en": "In the documentary, sado-masochists talk openly about how they build trust and set boundaries in their relationships.",
+            "role": "ext",
+            "zh": "在这部纪录片中，施虐受虐狂坦率地谈论他们如何在关系中建立信任并设定界限。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌseɪdəʊˈmæzəkɪsts/",
+      "us": "/ˌseɪdoʊˈmæzəkɪsts/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

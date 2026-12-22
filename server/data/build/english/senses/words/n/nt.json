@@ -1,0 +1,51 @@
+{
+  "nth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "第 n 个的；第 n 次的（用于表示序列中不确定或任意的某一项）",
+          "en": "used to refer to an unspecified or arbitrary item in a series, especially the nth item"
+        },
+        "sentences": [
+          {
+            "en": "This is the nth time I have asked you to close the door.",
+            "role": "basic",
+            "zh": "这是我第 n 次让你关门了。"
+          },
+          {
+            "en": "For the nth time, the committee postponed the decision until the next meeting.",
+            "role": "ext",
+            "zh": "委员会又一次把决定推迟到了下次会议。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "到 n 次方；极度地（常用于 to the nth degree）",
+          "en": "to the highest degree; extremely (especially in 'to the nth degree')"
+        },
+        "sentences": [
+          {
+            "en": "She cares about her work to the nth degree.",
+            "role": "basic",
+            "zh": "她对自己的工作极其用心。"
+          },
+          {
+            "en": "The design was polished to the nth degree before it was shown to the client.",
+            "role": "ext",
+            "zh": "这个设计在展示给客户之前被打磨到了极致。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/enθ/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

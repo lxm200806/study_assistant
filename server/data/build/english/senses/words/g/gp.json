@@ -1,0 +1,92 @@
+{
+  "gp": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "全科医生；普通医生（general practitioner 的缩写）",
+          "en": "a doctor who treats general medical problems and is usually the first person patients see"
+        },
+        "sentences": [
+          {
+            "en": "I made an appointment with my GP for a cough.",
+            "role": "basic",
+            "zh": "我因为咳嗽预约了全科医生。"
+          },
+          {
+            "en": "If your symptoms get worse, your GP may refer you to a specialist.",
+            "role": "ext",
+            "zh": "如果症状加重，全科医生可能会把你转诊给专科医生。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdʒiː ˈpiː/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "gps": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "全球定位系统",
+          "en": "Global Positioning System; a system that uses satellites to find the position of something"
+        },
+        "sentences": [
+          {
+            "en": "My phone has GPS, so I can find my way easily.",
+            "role": "basic",
+            "zh": "我的手机有全球定位系统，所以我能轻松找到路。"
+          },
+          {
+            "en": "The delivery driver used GPS to avoid the heavy traffic in the city center.",
+            "role": "ext",
+            "zh": "送货司机使用全球定位系统避开了市中心的拥堵交通。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdʒiː piː ˈes/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "gpss": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "全球定位系统（GPS）的复数形式，指多个 GPS 设备或系统",
+          "en": "plural of GPS; multiple GPS devices or systems"
+        },
+        "sentences": [
+          {
+            "en": "The hikers carried two GPSs in case one failed.",
+            "role": "basic",
+            "zh": "徒步者带了两个 GPS，以防其中一个失灵。"
+          },
+          {
+            "en": "Modern delivery vans often use GPSs to track routes and improve efficiency.",
+            "role": "ext",
+            "zh": "现代送货货车常使用 GPS 来追踪路线并提高效率。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdʒiː piː ˈesɪz/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

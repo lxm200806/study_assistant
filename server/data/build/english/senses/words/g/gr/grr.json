@@ -1,0 +1,87 @@
+{
+  "grrr": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（表示愤怒、威胁或不满的）咕噜声，吼声",
+          "en": "a written representation of a low angry or threatening growl"
+        },
+        "sentences": [
+          {
+            "en": "Grrr! The dog growled at the stranger.",
+            "role": "basic",
+            "zh": "咕噜！那只狗朝陌生人低吼。"
+          },
+          {
+            "en": "She typed “grrr” in the chat to show she was annoyed.",
+            "role": "ext",
+            "zh": "她在聊天中打出“grrr”来表示自己很恼火。"
+          }
+        ],
+        "pos": "interj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɡɜːr/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "grrrrrrrr": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（表示愤怒或不满的）咕噜声",
+          "en": "a written sound expressing anger or annoyance"
+        },
+        "sentences": [
+          {
+            "en": "Grrrrrrrrr! I can't open this jar.",
+            "role": "basic",
+            "zh": "咕噜噜噜噜！我打不开这个罐子。"
+          }
+        ],
+        "pos": "interj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɡrː/"
+    },
+    "topic": "emotion",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "grrrrrrrrr": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（表示愤怒、威胁或不满的）吼声；咕噜声",
+          "en": "a written representation of a growl, used to show anger, threat, or displeasure"
+        },
+        "sentences": [
+          {
+            "en": "Grrr! The dog is angry.",
+            "role": "basic",
+            "zh": "咕噜！那只狗生气了。"
+          },
+          {
+            "en": "He typed “grrr” in the chat to show he was annoyed.",
+            "role": "ext",
+            "zh": "他在聊天中打出“grrr”来表示自己很恼火。"
+          }
+        ],
+        "pos": "interj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɡrɜːr/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

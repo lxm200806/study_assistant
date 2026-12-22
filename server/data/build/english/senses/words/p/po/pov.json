@@ -1,0 +1,65 @@
+{
+  "poverty": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "贫困",
+          "en": "the state of being poor or without money"
+        },
+        "sentences": [
+          {
+            "en": "The family lived in poverty.",
+            "role": "basic",
+            "zh": "这家人生活贫困。"
+          },
+          {
+            "en": "Improving access to education and stable employment can help reduce poverty across both rural and urban communities.",
+            "role": "ext",
+            "zh": "改善教育机会和稳定就业机会，有助于减少城乡社区的贫困。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpɒvəti/",
+      "us": "/ˈpɑːvərti/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "poverty-stricken": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "极为贫穷的；极其贫困的",
+          "en": "extremely poor; suffering from severe poverty"
+        },
+        "sentences": [
+          {
+            "en": "The poverty-stricken family could not afford new shoes for the children.",
+            "role": "basic",
+            "zh": "这个极度贫困的家庭买不起孩子们的新鞋。"
+          },
+          {
+            "en": "Aid workers brought food and medicine to the poverty-stricken villages after the flood.",
+            "role": "ext",
+            "zh": "洪水过后，救援人员把食物和药品送到了那些极度贫困的村庄。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpɒvəti ˌstrɪkən/",
+      "us": "/ˈpɑːvərti ˌstrɪkən/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

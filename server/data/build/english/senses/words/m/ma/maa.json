@@ -1,0 +1,142 @@
+{
+  "maam": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "女士（对女性的尊称，尤指已婚的）",
+          "en": "a polite form of address for a woman, especially one in a position of authority or an older woman"
+        },
+        "sentences": [
+          {
+            "en": "Excuse me, ma'am, is this seat free?",
+            "role": "basic",
+            "zh": "打扰一下，女士，这个座位空着吗？"
+          },
+          {
+            "en": "The clerk smiled and said, \"Good morning, ma'am. How can I help you today?\"",
+            "role": "ext",
+            "zh": "店员微笑着说：“早上好，女士。今天我能为您做些什么？”"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/mɑːm/",
+      "us": "/mæm/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maasai": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "马赛人的；马赛族的",
+          "en": "relating to the Maasai people or their culture"
+        },
+        "sentences": [
+          {
+            "en": "She is wearing a Maasai necklace.",
+            "role": "basic",
+            "zh": "她戴着一条马赛人的项链。"
+          },
+          {
+            "en": "The Maasai way of life has changed in recent years.",
+            "role": "ext",
+            "zh": "近年来，马赛人的生活方式发生了变化。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "马赛人（东非的一个族群）",
+          "en": "a member of a people living mainly in Kenya and Tanzania"
+        },
+        "sentences": [
+          {
+            "en": "A Maasai lives near the village.",
+            "role": "basic",
+            "zh": "一位马赛人住在村子附近。"
+          },
+          {
+            "en": "Many Maasai keep cattle and move with their herds.",
+            "role": "ext",
+            "zh": "许多马赛人养牛，并随牛群迁徙。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/mɑːˈsaɪ/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maastricht": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "马斯特里赫特（荷兰东南部城市）",
+          "en": "a city in the southeastern Netherlands"
+        },
+        "sentences": [
+          {
+            "en": "Maastricht is a city in the Netherlands.",
+            "role": "basic",
+            "zh": "马斯特里赫特是荷兰的一座城市。"
+          },
+          {
+            "en": "Many visitors go to Maastricht to enjoy its historic streets and lively squares.",
+            "role": "ext",
+            "zh": "许多游客前往马斯特里赫特，欣赏其历史悠久的街道和热闹的广场。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmɑːstrɪkt/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ma’am": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "女士（对女性的礼貌称呼，常用于服务场合或正式称呼）",
+          "en": "a polite way of addressing a woman, especially in formal or service situations"
+        },
+        "sentences": [
+          {
+            "en": "Excuse me, ma’am, is this seat free?",
+            "role": "basic",
+            "zh": "打扰一下，女士，这个座位空着吗？"
+          },
+          {
+            "en": "The clerk smiled and said, “Thank you, ma’am, your order will be ready soon.”",
+            "role": "ext",
+            "zh": "店员微笑着说：“谢谢您，女士，您的订单很快就会准备好。”"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/mæm/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

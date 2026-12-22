@@ -1,0 +1,122 @@
+{
+  "unzip": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拉开（拉链）；解压缩（文件）",
+          "en": "to open a zipper; to decompress a computer file"
+        },
+        "sentences": [
+          {
+            "en": "Please unzip your jacket before you come inside.",
+            "role": "basic",
+            "zh": "进来之前请把夹克拉开。"
+          },
+          {
+            "en": "You need to unzip the folder before you can open the documents inside.",
+            "role": "ext",
+            "zh": "你需要先解压这个文件夹，才能打开里面的文档。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌʌnˈzɪp/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "unzipped": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "未压缩的（文件）",
+          "en": "not compressed, especially of a computer file"
+        },
+        "sentences": [
+          {
+            "en": "The unzipped file is much larger than the original.",
+            "role": "basic",
+            "zh": "未压缩的文件比原来的文件大得多。"
+          },
+          {
+            "en": "After you download the archive, save the unzipped folder to your desktop.",
+            "role": "ext",
+            "zh": "下载压缩包后，把解压后的文件夹保存到桌面。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʌnˈzɪpt/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "unzipping": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "解压缩；拉开拉链（unzip 的现在分词）",
+          "en": "the present participle of unzip: opening a zipper or decompressing a file"
+        },
+        "sentences": [
+          {
+            "en": "She is unzipping her jacket because it is warm inside.",
+            "role": "basic",
+            "zh": "她正在拉开夹克，因为里面很暖和。"
+          },
+          {
+            "en": "Before installing the program, check that unzipping the file will not overwrite your existing documents.",
+            "role": "ext",
+            "zh": "安装程序前，请确认解压该文件不会覆盖你现有的文档。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʌnˈzɪpɪŋ/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "unzips": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拉开……的拉链",
+          "en": "to open something by pulling down its zipper"
+        },
+        "sentences": [
+          {
+            "en": "She unzips her jacket because it is warm.",
+            "role": "basic",
+            "zh": "因为很暖和，她拉开了夹克的拉链。"
+          },
+          {
+            "en": "He unzips his backpack to take out his notebook.",
+            "role": "ext",
+            "zh": "他拉开背包的拉链，拿出笔记本。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʌnˈzɪps/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

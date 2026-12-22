@@ -1,0 +1,123 @@
+{
+  "enigma": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "谜一般的人或事物；难以理解的事物",
+          "en": "a person or thing that is mysterious or difficult to understand"
+        },
+        "sentences": [
+          {
+            "en": "His sudden change remains an enigma.",
+            "role": "basic",
+            "zh": "他突然的改变仍然是个谜。"
+          },
+          {
+            "en": "The ancient manuscript is an enigma that scholars have tried to decode for centuries.",
+            "role": "ext",
+            "zh": "这份古代手稿是一个谜，学者们数百年来一直试图解读它。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪˈnɪɡmə/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "enigmas": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "谜；难解之谜；神秘的人或事物",
+          "en": "a person or thing that is mysterious or difficult to understand"
+        },
+        "sentences": [
+          {
+            "en": "The old letter is still an enigma to us.",
+            "role": "basic",
+            "zh": "那封旧信对我们来说仍然是个谜。"
+          },
+          {
+            "en": "Scientists are trying to solve the enigma of how the ancient city was built.",
+            "role": "ext",
+            "zh": "科学家们正试图解开这座古城是如何建造的谜团。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪˈnɪɡmə/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "enigmatic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "神秘的；谜一般的；费解的",
+          "en": "mysterious and difficult to understand"
+        },
+        "sentences": [
+          {
+            "en": "The old man gave an enigmatic smile.",
+            "role": "basic",
+            "zh": "那位老人露出了神秘的微笑。"
+          },
+          {
+            "en": "Her enigmatic reply left everyone wondering what she really meant.",
+            "role": "ext",
+            "zh": "她谜一般的回答让每个人都想知道她真正的意思。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌenɪɡˈmætɪk/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "enigmatically": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "神秘地；谜一般地；令人费解地",
+          "en": "in a mysterious or puzzling way"
+        },
+        "sentences": [
+          {
+            "en": "She smiled enigmatically and said nothing.",
+            "role": "basic",
+            "zh": "她神秘地笑了笑，什么也没说。"
+          },
+          {
+            "en": "The old man answered enigmatically, leaving everyone in the room guessing what he really meant.",
+            "role": "ext",
+            "zh": "老人回答得谜一般，让屋里的每个人都在猜他到底是什么意思。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌenɪɡˈmætɪkli/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

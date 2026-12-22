@@ -1,0 +1,93 @@
+{
+  "cage diving": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "笼式潜水（在防护笼中潜水观察鲨鱼等大型海洋动物）",
+          "en": "the activity of diving in a protective cage to observe large marine animals such as sharks"
+        },
+        "sentences": [
+          {
+            "en": "Cage diving lets people see sharks safely.",
+            "role": "basic",
+            "zh": "笼式潜水让人们可以安全地观看鲨鱼。"
+          },
+          {
+            "en": "Before trying cage diving, visitors must listen carefully to the safety instructions.",
+            "role": "ext",
+            "zh": "尝试笼式潜水之前，游客必须认真听取安全说明。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/keɪdʒ ˈdaɪvɪŋ/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cage fighting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "笼斗；在围笼内进行的格斗比赛",
+          "en": "a combat sport in which fighters compete inside an enclosed cage"
+        },
+        "sentences": [
+          {
+            "en": "Cage fighting is a popular sport in some countries.",
+            "role": "basic",
+            "zh": "笼斗在一些国家是一项受欢迎的运动。"
+          },
+          {
+            "en": "Many people worry that cage fighting is too dangerous for young athletes.",
+            "role": "ext",
+            "zh": "许多人担心笼斗对年轻运动员来说太危险了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/keɪdʒ ˈfaɪtɪŋ/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "caged bird": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "笼中鸟；被关在笼子里的鸟",
+          "en": "a bird kept in a cage"
+        },
+        "sentences": [
+          {
+            "en": "The caged bird sings every morning.",
+            "role": "basic",
+            "zh": "那只笼中鸟每天早上都会唱歌。"
+          },
+          {
+            "en": "The poem uses a caged bird as a symbol of lost freedom.",
+            "role": "ext",
+            "zh": "这首诗用笼中鸟象征失去的自由。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/keɪdʒd bɜːd/",
+      "us": "/keɪdʒd bɜːrd/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,582 @@
+{
+  "tv anchor": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电视新闻主播；电视主持人",
+          "en": "a person who presents the news on television"
+        },
+        "sentences": [
+          {
+            "en": "The TV anchor read the news clearly.",
+            "role": "basic",
+            "zh": "电视新闻主播清楚地播报了新闻。"
+          },
+          {
+            "en": "After ten years as a TV anchor, she moved into documentary production.",
+            "role": "ext",
+            "zh": "做了十年电视新闻主播后，她转行从事纪录片制作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtiːˈviː ˈæŋkə/",
+      "us": "/ˈtiːˈviː ˈæŋkɚ/"
+    },
+    "topic": "media",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tv channel": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电视频道",
+          "en": "a television station or a numbered service on television that broadcasts particular programs"
+        },
+        "sentences": [
+          {
+            "en": "I usually watch the news on this TV channel.",
+            "role": "basic",
+            "zh": "我通常在这个电视频道看新闻。"
+          },
+          {
+            "en": "The match will be shown live on a sports TV channel, so fans can watch it at home.",
+            "role": "ext",
+            "zh": "这场比赛将在一个体育电视频道直播，球迷们可以在家观看。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌtiː ˈviː ˈtʃænl/"
+    },
+    "topic": "media",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tv dinner": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（加热即食的）盒装电视便餐，冷冻快餐",
+          "en": "a frozen prepared meal sold in a box or tray, heated and eaten quickly, often while watching TV"
+        },
+        "sentences": [
+          {
+            "en": "I bought a TV dinner at the supermarket.",
+            "role": "basic",
+            "zh": "我在超市买了一份电视便餐。"
+          },
+          {
+            "en": "After a long day at work, he heated a TV dinner and ate it in front of the television.",
+            "role": "ext",
+            "zh": "工作了一整天后，他加热了一份电视便餐，在电视机前吃了起来。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌtiː ˈviː ˈdɪnə/",
+      "us": "/ˌtiː ˈviː ˈdɪnɚ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tv dinners": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电视晚餐（预先包装、加热即食的冷冻餐）",
+          "en": "pre-packaged frozen meals that are heated and eaten, often while watching TV"
+        },
+        "sentences": [
+          {
+            "en": "We ate TV dinners while watching a movie.",
+            "role": "basic",
+            "zh": "我们一边看电影一边吃电视晚餐。"
+          },
+          {
+            "en": "After a long day at work, he often heats up TV dinners instead of cooking.",
+            "role": "ext",
+            "zh": "工作一整天后，他常常加热电视晚餐，而不是做饭。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌtiː ˈviː ˈdɪnəz/",
+      "us": "/ˌtiː ˈviː ˈdɪnɚz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tv drama": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电视剧",
+          "en": "a drama series shown on television"
+        },
+        "sentences": [
+          {
+            "en": "My mother watches a TV drama every evening.",
+            "role": "basic",
+            "zh": "我妈妈每天晚上都看一部电视剧。"
+          },
+          {
+            "en": "This TV drama has become popular among young viewers because of its realistic story.",
+            "role": "ext",
+            "zh": "这部电视剧因为故事真实而在年轻观众中很受欢迎。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌtiː ˈviː ˈdrɑːmə/"
+    },
+    "topic": "media",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tv guide": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电视节目指南；电视节目表",
+          "en": "a publication or listing that shows what television programs are on and when"
+        },
+        "sentences": [
+          {
+            "en": "I checked the TV guide to see when the film starts.",
+            "role": "basic",
+            "zh": "我查了电视节目指南，看看电影什么时候开始。"
+          },
+          {
+            "en": "The TV guide in Sunday's newspaper includes a special section on sports coverage.",
+            "role": "ext",
+            "zh": "周日报纸上的电视节目指南包含一个关于体育报道的特别栏目。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌtiː ˈviː ɡaɪd/"
+    },
+    "topic": "media",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tv news": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电视新闻",
+          "en": "news reports broadcast on television"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather watches TV news every evening.",
+            "role": "basic",
+            "zh": "我爷爷每天晚上看电视新闻。"
+          },
+          {
+            "en": "The TV news reported that the heavy rain had caused serious traffic problems in the city.",
+            "role": "ext",
+            "zh": "电视新闻报道说，大雨给城市造成了严重的交通问题。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌtiːˈviː njuːz/",
+      "us": "/ˌtiːˈviː nuːz/"
+    },
+    "topic": "media",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tv presenter": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电视主持人；电视节目主持人",
+          "en": "a person who introduces and hosts a television programme"
+        },
+        "sentences": [
+          {
+            "en": "She is a TV presenter.",
+            "role": "basic",
+            "zh": "她是一名电视主持人。"
+          },
+          {
+            "en": "The TV presenter asked the guests several questions about their new film.",
+            "role": "ext",
+            "zh": "电视主持人就他们的新电影向嘉宾提了几个问题。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌtiː ˈviː prɪˈzentə(r)/",
+      "us": "/ˌtiː ˈviː prɪˈzentər/"
+    },
+    "topic": "media",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tv programme": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电视节目",
+          "en": "a programme shown on television"
+        },
+        "sentences": [
+          {
+            "en": "This TV programme is very popular with children.",
+            "role": "basic",
+            "zh": "这个电视节目很受孩子们欢迎。"
+          },
+          {
+            "en": "The documentary is the most interesting TV programme I have watched this year.",
+            "role": "ext",
+            "zh": "这部纪录片是我今年看过的最有趣的电视节目。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌtiː ˈviː ˈprəʊɡræm/",
+      "us": "/ˌtiː ˈviː ˈproʊɡræm/"
+    },
+    "topic": "media",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tv programmes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电视节目",
+          "en": "programmes broadcast on television"
+        },
+        "sentences": [
+          {
+            "en": "I like watching TV programmes about animals.",
+            "role": "basic",
+            "zh": "我喜欢看关于动物的电视节目。"
+          },
+          {
+            "en": "Many TV programmes now offer subtitles, which makes them easier to follow for language learners.",
+            "role": "ext",
+            "zh": "现在许多电视节目都提供字幕，这让语言学习者更容易看懂。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌtiːˈviː ˈprəʊɡræmz/",
+      "us": "/ˌtiːˈvi ˈproʊɡræmz/"
+    },
+    "topic": "media",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tv room": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电视房；看电视的房间",
+          "en": "a room in a house or building used mainly for watching television"
+        },
+        "sentences": [
+          {
+            "en": "We watched a film in the TV room.",
+            "role": "basic",
+            "zh": "我们在电视房看了一部电影。"
+          },
+          {
+            "en": "After dinner, the whole family gathered in the TV room to watch the news.",
+            "role": "ext",
+            "zh": "晚饭后，全家人聚在电视房看新闻。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌtiː ˈviː ruːm/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tv screen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电视屏幕",
+          "en": "the screen of a television on which pictures are shown"
+        },
+        "sentences": [
+          {
+            "en": "The TV screen is very big.",
+            "role": "basic",
+            "zh": "这个电视屏幕很大。"
+          },
+          {
+            "en": "Please clean the TV screen before you watch the film.",
+            "role": "ext",
+            "zh": "看电影前请把电视屏幕擦干净。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌtiː ˈviː skriːn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tv series": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电视连续剧；电视剧集",
+          "en": "a television show made up of a series of episodes"
+        },
+        "sentences": [
+          {
+            "en": "My family watches a TV series together every Sunday.",
+            "role": "basic",
+            "zh": "我们全家每周日一起看一部电视剧。"
+          },
+          {
+            "en": "The new TV series has become so popular that people are already asking about a second season.",
+            "role": "ext",
+            "zh": "这部新电视剧非常受欢迎，人们已经在询问第二季了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌtiː ˈviː ˈsɪəriːz/",
+      "us": "/ˌtiː ˈviː ˈsɪriːz/"
+    },
+    "topic": "media",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tv set": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电视机",
+          "en": "a television set; a device for receiving and showing television programs"
+        },
+        "sentences": [
+          {
+            "en": "There is a TV set in the living room.",
+            "role": "basic",
+            "zh": "客厅里有一台电视机。"
+          },
+          {
+            "en": "The old TV set in the corner still works, but the picture is not very clear.",
+            "role": "ext",
+            "zh": "角落里那台旧电视机还能用，但画面不太清楚。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌtiː ˈviː set/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tv show": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电视节目",
+          "en": "a program broadcast on television"
+        },
+        "sentences": [
+          {
+            "en": "This TV show is very funny.",
+            "role": "basic",
+            "zh": "这个电视节目很有趣。"
+          },
+          {
+            "en": "My family watches a TV show together every Friday evening.",
+            "role": "ext",
+            "zh": "我们全家每周五晚上一起看一个电视节目。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌtiː ˈviː ʃoʊ/"
+    },
+    "topic": "media",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tv special": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电视特辑：为纪念事件、庆祝节日或展示特定主题而制作的一次性电视节目",
+          "en": "a one-off television programme made for a special occasion, holiday, or theme"
+        },
+        "sentences": [
+          {
+            "en": "We watched a TV special about the moon last night.",
+            "role": "basic",
+            "zh": "我们昨晚看了一档关于月球的电视特辑。"
+          },
+          {
+            "en": "The channel will broadcast a TV special to celebrate the festival.",
+            "role": "ext",
+            "zh": "该频道将播出一档电视特辑来庆祝这个节日。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtiː viː ˈspeʃ(ə)l/",
+      "us": "/ˈtiː viː ˈspeʃəl/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tv star": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电视明星；在电视节目中广受欢迎的演员或主持人",
+          "en": "a famous actor or presenter who is well known from television"
+        },
+        "sentences": [
+          {
+            "en": "She became a TV star after her first show.",
+            "role": "basic",
+            "zh": "她在第一个节目之后成了电视明星。"
+          },
+          {
+            "en": "The young TV star was invited to talk about her new series on a popular morning show.",
+            "role": "ext",
+            "zh": "这位年轻的电视明星受邀在一档热门早间节目中谈论她的新剧。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌtiː ˈviː stɑː(r)/",
+      "us": "/ˌtiː ˈviː stɑːr/"
+    },
+    "topic": "media",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tv station": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电视台",
+          "en": "a company or organization that broadcasts television programs"
+        },
+        "sentences": [
+          {
+            "en": "My uncle works at a TV station.",
+            "role": "basic",
+            "zh": "我叔叔在一家电视台工作。"
+          },
+          {
+            "en": "The local TV station reported the storm before it reached the city.",
+            "role": "ext",
+            "zh": "当地电视台在暴风雨抵达城市之前就进行了报道。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌtiː ˈviː ˈsteɪʃn/"
+    },
+    "topic": "media",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tv stations": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电视台（复数）",
+          "en": "television stations; organizations that broadcast television programs"
+        },
+        "sentences": [
+          {
+            "en": "The TV stations in our city show the news every evening.",
+            "role": "basic",
+            "zh": "我们城市的电视台每天晚上播放新闻。"
+          },
+          {
+            "en": "Several local TV stations sent reporters to cover the flood.",
+            "role": "ext",
+            "zh": "几家地方电视台派记者报道了这场洪水。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌtiːˈviː ˈsteɪʃnz/"
+    },
+    "topic": "media",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "beige": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "浅褐色的；米黄色的",
+          "en": "of a pale sandy yellowish-brown color"
+        },
+        "sentences": [
+          {
+            "en": "She wore a beige coat.",
+            "role": "basic",
+            "zh": "她穿了一件米色外套。"
+          },
+          {
+            "en": "The walls were painted a soft beige to make the room feel warmer.",
+            "role": "ext",
+            "zh": "墙壁被刷成柔和的米色，让房间显得更温暖。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "米黄色；米色",
+          "en": "a pale sandy yellowish-brown color"
+        },
+        "sentences": [
+          {
+            "en": "Beige is a popular color for furniture.",
+            "role": "basic",
+            "zh": "米色是家具的常见颜色。"
+          },
+          {
+            "en": "The designer chose beige for the curtains to match the light wooden floor.",
+            "role": "ext",
+            "zh": "设计师为窗帘选择了米色，以搭配浅色木地板。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/beɪʒ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beijing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "北京（中国首都）",
+          "en": "the capital city of China"
+        },
+        "sentences": [
+          {
+            "en": "Beijing is the capital of China.",
+            "role": "basic",
+            "zh": "北京是中国的首都。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/beɪˈdʒɪŋ/"
+    },
+    "topic": "city",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "being": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "生物（尤指人）",
+          "en": "a living creature, especially a person"
+        },
+        "sentences": [
+          {
+            "en": "Every living being in this pond needs clean water.",
+            "role": "basic",
+            "zh": "这个池塘里的每一个生物都需要干净的水。"
+          },
+          {
+            "en": "Respect for every human being should guide the development of public services and social welfare policies.",
+            "role": "ext",
+            "zh": "对每个人的尊重都应成为公共服务和社会福利政策制定的指导原则。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbiːɪŋ/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "beings": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "生物；存在物；人（being 的复数）",
+          "en": "living creatures or people; things that exist"
+        },
+        "sentences": [
+          {
+            "en": "All living beings need water.",
+            "role": "basic",
+            "zh": "所有生物都需要水。"
+          },
+          {
+            "en": "Scientists study how living beings adapt to changes in their environment.",
+            "role": "ext",
+            "zh": "科学家研究生物如何适应环境变化。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbiːɪŋz/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

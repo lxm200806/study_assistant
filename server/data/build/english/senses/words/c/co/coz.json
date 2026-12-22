@@ -1,0 +1,64 @@
+{
+  "cozen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "欺骗，哄骗（某人）",
+          "en": "to deceive or trick someone, especially by flattery or false promises"
+        },
+        "sentences": [
+          {
+            "en": "He tried to cozen the old man out of his savings.",
+            "role": "basic",
+            "zh": "他试图哄骗那位老人交出积蓄。"
+          },
+          {
+            "en": "The smooth-talking salesman cozened several customers into signing contracts they did not fully understand.",
+            "role": "ext",
+            "zh": "那个能说会道的推销员哄骗几位顾客签下了他们并未完全理解的合同。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkʌzən/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cozy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "温暖舒适的",
+          "en": "warm and comfortable"
+        },
+        "sentences": [
+          {
+            "en": "We sat in a cozy room by the fire.",
+            "role": "basic",
+            "zh": "我们坐在炉火旁一间温暖舒适的房间里。"
+          },
+          {
+            "en": "The cafe has a cozy atmosphere that makes you want to stay all afternoon.",
+            "role": "ext",
+            "zh": "这家咖啡馆有一种温馨舒适的氛围，让人想待上一整个下午。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkəʊzi/",
+      "us": "/ˈkoʊzi/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  }
+}

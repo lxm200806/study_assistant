@@ -1,0 +1,466 @@
+{
+  "ditch": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "沟渠；排水沟",
+          "en": "a long, narrow channel cut into the ground, especially at the side of a road or field, used for drainage"
+        },
+        "sentences": [
+          {
+            "en": "Rain water ran into the ditch by the road.",
+            "role": "basic",
+            "zh": "雨水流进了路边的排水沟。"
+          },
+          {
+            "en": "The farmer dug a ditch along the edge of the field to keep the soil from washing away.",
+            "role": "ext",
+            "zh": "农民沿着田地边缘挖了一条沟渠，防止土壤被冲走。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪtʃ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "ditched": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "丢弃；放弃；摆脱",
+          "en": "to get rid of or abandon something"
+        },
+        "sentences": [
+          {
+            "en": "He ditched his old bike and bought a new one.",
+            "role": "basic",
+            "zh": "他丢掉了旧自行车，买了一辆新的。"
+          },
+          {
+            "en": "The team ditched its original plan after the meeting.",
+            "role": "ext",
+            "zh": "会议之后，团队放弃了原来的计划。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪtʃ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ditches": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "沟渠；排水沟（ditch 的复数）",
+          "en": "long narrow channels dug in the ground, especially for drainage (plural of ditch)"
+        },
+        "sentences": [
+          {
+            "en": "The farmer cleaned the ditches along the road.",
+            "role": "basic",
+            "zh": "农民清理了路边的沟渠。"
+          },
+          {
+            "en": "Heavy rain filled the ditches, and the water soon flowed into the nearby river.",
+            "role": "ext",
+            "zh": "大雨灌满了沟渠，水很快流进了附近的河里。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪtʃ/"
+    },
+    "topic": "environment",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ditching": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "抛弃；放弃；（使飞机）紧急降落水面",
+          "en": "abandoning or getting rid of something; making an aircraft land on water in an emergency"
+        },
+        "sentences": [
+          {
+            "en": "He is ditching his old bike and buying a new one.",
+            "role": "basic",
+            "zh": "他打算扔掉旧自行车，买一辆新的。"
+          },
+          {
+            "en": "The pilot was forced to ditch the plane in the sea after the engine failed.",
+            "role": "ext",
+            "zh": "发动机失灵后，飞行员被迫让飞机紧急降落在海面上。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪtʃɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dither": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "犹豫不决；踌躇",
+          "en": "to hesitate or be unable to decide what to do"
+        },
+        "sentences": [
+          {
+            "en": "She dithered for a moment before answering the question.",
+            "role": "basic",
+            "zh": "她犹豫了一会儿才回答问题。"
+          },
+          {
+            "en": "The committee dithered over the budget for weeks and missed the deadline.",
+            "role": "ext",
+            "zh": "委员会在预算问题上犹豫了好几周，结果错过了截止日期。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈdɪðə(r)/",
+      "us": "/ˈdɪðɚ/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dithered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "犹豫不决；踌躇（dither 的过去式和过去分词）",
+          "en": "past tense and past participle of dither: to hesitate or be unable to decide"
+        },
+        "sentences": [
+          {
+            "en": "She dithered for a moment before answering the question.",
+            "role": "basic",
+            "zh": "她犹豫了一会儿才回答问题。"
+          },
+          {
+            "en": "He dithered over which job offer to accept and missed the deadline.",
+            "role": "ext",
+            "zh": "他在该接受哪份工作录用通知上犹豫不决，结果错过了截止日期。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "（图像等）经抖动处理的",
+          "en": "(of an image or display) processed with dithering to reduce color banding"
+        },
+        "sentences": [
+          {
+            "en": "The dithered image looks smoother on the old screen.",
+            "role": "basic",
+            "zh": "这张经过抖动处理的图像在旧屏幕上看起来更平滑。"
+          },
+          {
+            "en": "Designers often use a dithered pattern to make limited colors appear more natural.",
+            "role": "ext",
+            "zh": "设计师常用抖动图案让有限的颜色看起来更自然。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈdɪðəd/",
+      "us": "/ˈdɪðərd/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dithering": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "犹豫不决；踌躇",
+          "en": "the act of hesitating or being unable to decide"
+        },
+        "sentences": [
+          {
+            "en": "His dithering made everyone wait.",
+            "role": "basic",
+            "zh": "他的犹豫不决让大家都等着。"
+          },
+          {
+            "en": "After weeks of dithering, the committee finally approved the plan.",
+            "role": "ext",
+            "zh": "经过数周的犹豫不决，委员会终于批准了该计划。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "抖动处理（图像或音频中用于减少失真）",
+          "en": "a technique used in images or audio to reduce distortion by adding small variations"
+        },
+        "sentences": [
+          {
+            "en": "Dithering can make a low-color image look smoother.",
+            "role": "basic",
+            "zh": "抖动处理可以让低色彩图像看起来更平滑。"
+          },
+          {
+            "en": "The software uses dithering to reduce banding in the gradient.",
+            "role": "ext",
+            "zh": "该软件使用抖动处理来减少渐变中的色带。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪðərɪŋ/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dithers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（非正式）犹豫不决，踌躇",
+          "en": "to hesitate or be unable to decide what to do"
+        },
+        "sentences": [
+          {
+            "en": "She dithers before choosing what to eat.",
+            "role": "basic",
+            "zh": "她在决定吃什么之前总是犹豫不决。"
+          },
+          {
+            "en": "He dithers over every small decision, which makes the team impatient.",
+            "role": "ext",
+            "zh": "他对每个小决定都犹豫不决，这让团队很不耐烦。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈdɪðəz/",
+      "us": "/ˈdɪðərz/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ditties": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小调；短歌",
+          "en": "a short, simple song"
+        },
+        "sentences": [
+          {
+            "en": "The children sang a cheerful ditty on the bus.",
+            "role": "basic",
+            "zh": "孩子们在公交车上唱了一首欢快的小调。"
+          },
+          {
+            "en": "He hummed an old ditty while washing the dishes.",
+            "role": "ext",
+            "zh": "他一边洗碗一边哼着一首老掉牙的小调。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪti/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ditto": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "同上，同前（用于表示与前面所说相同）",
+          "en": "used to say that the same thing applies again; the same as above"
+        },
+        "sentences": [
+          {
+            "en": "I like tea, and my sister likes tea ditto.",
+            "role": "basic",
+            "zh": "我喜欢茶，我妹妹也一样。"
+          },
+          {
+            "en": "The first report was accurate, and the second one was ditto.",
+            "role": "ext",
+            "zh": "第一份报告很准确，第二份也是如此。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈdɪtəʊ/",
+      "us": "/ˈdɪtoʊ/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ditty": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小曲；小调；短诗",
+          "en": "a short, simple song or poem"
+        },
+        "sentences": [
+          {
+            "en": "The children sang a happy ditty on the bus.",
+            "role": "basic",
+            "zh": "孩子们在公交车上唱了一首欢快的小曲。"
+          },
+          {
+            "en": "He hummed a little ditty while washing the dishes.",
+            "role": "ext",
+            "zh": "他洗碗时哼着一首小调。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪti/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ditzier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更轻浮的；更傻气的；更心不在焉的",
+          "en": "more silly, scatterbrained, or lacking in seriousness"
+        },
+        "sentences": [
+          {
+            "en": "She seemed ditzier than usual today.",
+            "role": "basic",
+            "zh": "她今天看起来比平时更心不在焉。"
+          },
+          {
+            "en": "After staying up all night, he became even ditzier and kept forgetting what he was saying.",
+            "role": "ext",
+            "zh": "熬了一整夜后，他变得更迷糊了，老是忘记自己刚才在说什么。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈdɪtsiə/",
+      "us": "/ˈdɪtsiər/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ditziest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最轻浮的；最傻气的；最迷糊的",
+          "en": "most silly, scatterbrained, or foolish (superlative of ditzy)"
+        },
+        "sentences": [
+          {
+            "en": "She is the ditziest girl in our class.",
+            "role": "basic",
+            "zh": "她是我们班最迷糊的女孩。"
+          },
+          {
+            "en": "Of all the characters in the show, the ditziest one is also the funniest.",
+            "role": "ext",
+            "zh": "在这部剧的所有角色中，最傻气的那个也是最搞笑的。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪtsiɪst/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ditzy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "傻乎乎的；心不在焉的；头脑简单的",
+          "en": "silly, forgetful, or not very sensible, often in a harmless way"
+        },
+        "sentences": [
+          {
+            "en": "She is a ditzy girl who often forgets her keys.",
+            "role": "basic",
+            "zh": "她是个傻乎乎的女孩，经常忘带钥匙。"
+          },
+          {
+            "en": "His ditzy behavior at the meeting made everyone smile, but he still got the job done.",
+            "role": "ext",
+            "zh": "他在会上心不在焉的样子让大家都笑了，但他还是把工作完成了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪtsi/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

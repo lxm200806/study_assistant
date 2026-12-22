@@ -1,0 +1,33 @@
+{
+  "a one-stop shop": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一站式服务；一站式商店",
+          "en": "a place or service that provides everything a customer needs in one location"
+        },
+        "sentences": [
+          {
+            "en": "This store is a one-stop shop for school supplies.",
+            "role": "basic",
+            "zh": "这家商店是购买学习用品的一站式商店。"
+          },
+          {
+            "en": "The new website is a one-stop shop for booking flights, hotels, and tours.",
+            "role": "ext",
+            "zh": "这个新网站是预订机票、酒店和旅游行程的一站式平台。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌwʌnˈstɒp ˈʃɒp/",
+      "us": "/ˌwʌnˈstɑːp ˈʃɑːp/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "a zebra": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一只斑马",
+          "en": "one zebra"
+        },
+        "sentences": [
+          {
+            "en": "A zebra is standing near the tree.",
+            "role": "basic",
+            "zh": "一只斑马站在树旁。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈzebrə/",
+      "us": "/ə ˈziːbrə/"
+    },
+    "topic": "nature",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a zebra crossing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "斑马线；人行横道",
+          "en": "a place on a road marked with white stripes where people can cross safely"
+        },
+        "sentences": [
+          {
+            "en": "Look both ways before you use a zebra crossing.",
+            "role": "basic",
+            "zh": "使用斑马线前要先向两边看。"
+          },
+          {
+            "en": "The school asked drivers to slow down near the zebra crossing outside the gate.",
+            "role": "ext",
+            "zh": "学校要求司机在校门外的斑马线附近减速。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈziːbrə ˈkrɒsɪŋ/",
+      "us": "/ə ˈziːbrə ˈkrɔːsɪŋ/"
+    },
+    "topic": "city",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a zip": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拉链",
+          "en": "a fastener with two rows of teeth that are joined or separated by a sliding tab"
+        },
+        "sentences": [
+          {
+            "en": "This jacket has a zip at the front.",
+            "role": "basic",
+            "zh": "这件夹克前面有一条拉链。"
+          },
+          {
+            "en": "The zip on my backpack broke, so I had to carry it carefully.",
+            "role": "ext",
+            "zh": "我背包上的拉链坏了，所以我只好小心地拿着它。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə zɪp/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a zoo": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "动物园",
+          "en": "a place where wild animals are kept for people to see"
+        },
+        "sentences": [
+          {
+            "en": "We went to a zoo on Sunday.",
+            "role": "basic",
+            "zh": "我们星期天去了一家动物园。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə ˈzuː/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

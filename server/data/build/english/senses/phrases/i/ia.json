@@ -1,0 +1,417 @@
+{
+  "i ... at ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我在……（时间或地点）……",
+          "en": "used to say that I do something at a particular time or place"
+        },
+        "sentences": [
+          {
+            "en": "I get up at seven every morning.",
+            "role": "basic",
+            "zh": "我每天早上七点起床。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪ æt/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i agree": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我同意",
+          "en": "used to say that you agree with someone or something"
+        },
+        "sentences": [
+          {
+            "en": "I agree with you.",
+            "role": "basic",
+            "zh": "我同意你的看法。"
+          },
+          {
+            "en": "I agree that the plan needs more time, but we should still start this week.",
+            "role": "ext",
+            "zh": "我同意这个计划需要更多时间，但我们还是应该本周开始。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪ əˈɡriː/"
+    },
+    "topic": "thinking",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i am": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我是；我（用于说明身份、状态或情况）",
+          "en": "the contraction of 'I am', used to state one's identity, state, or situation"
+        },
+        "sentences": [
+          {
+            "en": "I am a student.",
+            "role": "basic",
+            "zh": "我是一名学生。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪ æm/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i am ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我是……（用于自我介绍，后接姓名、身份等）",
+          "en": "used to introduce yourself, followed by your name, identity, etc."
+        },
+        "sentences": [
+          {
+            "en": "I am Li Ming.",
+            "role": "basic",
+            "zh": "我是李明。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪ æm/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i am david": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我是大卫（用于自我介绍）；《我是大卫》（书名）",
+          "en": "a self-introduction meaning 'I am David'; also the title of a novel"
+        },
+        "sentences": [
+          {
+            "en": "Hello, I am David.",
+            "role": "basic",
+            "zh": "你好，我是大卫。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈaɪ æm ˈdeɪvɪd/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i am drawing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我正在画画",
+          "en": "I am drawing (a picture)."
+        },
+        "sentences": [
+          {
+            "en": "I am drawing a cat.",
+            "role": "basic",
+            "zh": "我正在画一只猫。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪ æm ˈdrɔːɪŋ/"
+    },
+    "topic": "arts",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i am eight years old": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我八岁了。",
+          "en": "used to say that the speaker is eight years old"
+        },
+        "sentences": [
+          {
+            "en": "I am eight years old, and I like drawing.",
+            "role": "basic",
+            "zh": "我八岁了，我喜欢画画。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪ æm eɪt jɪəz əʊld/",
+      "us": "/aɪ æm eɪt jɪrz oʊld/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i am fine": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我很好；我没事。",
+          "en": "a polite way of saying that you are well or okay"
+        },
+        "sentences": [
+          {
+            "en": "I am fine, thank you.",
+            "role": "basic",
+            "zh": "我很好，谢谢你。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪ əm faɪn/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i am fine, thank you": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我很好，谢谢你。",
+          "en": "a polite reply saying that you are well and thanking the person who asked"
+        },
+        "sentences": [
+          {
+            "en": "I am fine, thank you. How are you?",
+            "role": "basic",
+            "zh": "我很好，谢谢你。你好吗？"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪ æm faɪn, θæŋk juː/",
+      "us": "/aɪ æm faɪn, θæŋk ju/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i am first": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我是第一；我排第一。",
+          "en": "used to say that the speaker is in first place or is the first to do something"
+        },
+        "sentences": [
+          {
+            "en": "I am first in the race.",
+            "role": "basic",
+            "zh": "我在比赛中是第一名。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪ æm fɜːst/",
+      "us": "/aɪ æm fɜːrst/"
+    },
+    "topic": "sport",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i am in class 2": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我在二班。",
+          "en": "I am in Class 2."
+        },
+        "sentences": [
+          {
+            "en": "I am in Class 2.",
+            "role": "basic",
+            "zh": "我在二班。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪ æm ɪn klɑːs tuː/",
+      "us": "/aɪ æm ɪn klæs tu/"
+    },
+    "topic": "education",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i am number one": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我是第一名；我最棒",
+          "en": "a phrase used to say that you are the best or are in first place"
+        },
+        "sentences": [
+          {
+            "en": "After the race, he shouted, \"I am number one!\"",
+            "role": "basic",
+            "zh": "比赛结束后，他喊道：“我是第一名！”"
+          },
+          {
+            "en": "She worked hard all year and finally told her coach, \"I am number one in my class now.\"",
+            "role": "ext",
+            "zh": "她努力了一整年，最后对教练说：“我现在是班里第一名了。”"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪ æm ˈnʌmbər wʌn/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i am reading a book": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我正在读一本书。",
+          "en": "A sentence saying that the speaker is reading a book now."
+        },
+        "sentences": [
+          {
+            "en": "I am reading a book in my room.",
+            "role": "basic",
+            "zh": "我正在房间里读一本书。"
+          }
+        ],
+        "pos": "sentence"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪ æm ˈriːdɪŋ ə bʊk/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i am seven years old.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我七岁了。",
+          "en": "a sentence used to say that the speaker is seven years old"
+        },
+        "sentences": [
+          {
+            "en": "I am seven years old.",
+            "role": "basic",
+            "zh": "我七岁了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪ æm ˈsevn jɪəz əʊld/",
+      "us": "/aɪ æm ˈsevn jɪrz oʊld/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i am…": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我是……；我（用于自我介绍或说明身份、状态）",
+          "en": "used to introduce oneself or describe one's identity or state"
+        },
+        "sentences": [
+          {
+            "en": "I am Li Ming.",
+            "role": "basic",
+            "zh": "我是李明。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪ æm/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i at": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我在……时（用于表达“我处于某时间/地点/状态时”）",
+          "en": "used to say that I am at a particular time, place, or state"
+        },
+        "sentences": [
+          {
+            "en": "I at home now.",
+            "role": "basic",
+            "zh": "我现在在家。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪ æt/"
+    },
+    "topic": "uncategorized",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

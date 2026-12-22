@@ -1,0 +1,126 @@
+{
+  "st paul's cathedral": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "圣保罗大教堂（位于英国伦敦的著名教堂）",
+          "en": "a famous cathedral in London, England"
+        },
+        "sentences": [
+          {
+            "en": "St Paul's Cathedral is a famous church in London.",
+            "role": "basic",
+            "zh": "圣保罗大教堂是伦敦一座著名的教堂。"
+          },
+          {
+            "en": "Visitors can climb to the top of St Paul's Cathedral for a wide view of London.",
+            "role": "ext",
+            "zh": "游客可以登上圣保罗大教堂的顶部，俯瞰伦敦的广阔景色。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sənt ˌpɔːlz kəˈθiːdrəl/",
+      "us": "/seɪnt ˌpɔːlz kəˈθiːdrəl/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "st petersburg": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "圣彼得堡（俄罗斯城市）",
+          "en": "a major city in Russia, formerly the capital of the Russian Empire"
+        },
+        "sentences": [
+          {
+            "en": "St Petersburg is a beautiful city in Russia.",
+            "role": "basic",
+            "zh": "圣彼得堡是俄罗斯一座美丽的城市。"
+          },
+          {
+            "en": "Many tourists visit St Petersburg in summer to see its famous museums and palaces.",
+            "role": "ext",
+            "zh": "许多游客在夏天前往圣彼得堡，参观那里著名的博物馆和宫殿。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sənt ˈpiːtəzbɜːɡ/",
+      "us": "/seɪnt ˈpiːtərzbɜːrɡ/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "st. paul's cathedral": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "圣保罗大教堂（伦敦著名大教堂）",
+          "en": "a famous cathedral in London"
+        },
+        "sentences": [
+          {
+            "en": "St. Paul's Cathedral is in London.",
+            "role": "basic",
+            "zh": "圣保罗大教堂在伦敦。"
+          },
+          {
+            "en": "Visitors often climb to the top of St. Paul's Cathedral to enjoy the view of the city.",
+            "role": "ext",
+            "zh": "游客常常登上圣保罗大教堂的顶部，欣赏城市景色。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sənt pɔːlz kəˈθiːdrəl/",
+      "us": "/seɪnt pɔːlz kəˈθiːdrəl/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "st. petersburg": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "圣彼得堡（俄罗斯城市）",
+          "en": "a major city in northwestern Russia"
+        },
+        "sentences": [
+          {
+            "en": "St. Petersburg is a large city in Russia.",
+            "role": "basic",
+            "zh": "圣彼得堡是俄罗斯的一座大城市。"
+          },
+          {
+            "en": "Many visitors walk along the canals in St. Petersburg to enjoy its historic buildings.",
+            "role": "ext",
+            "zh": "许多游客沿着圣彼得堡的运河散步，欣赏那里的历史建筑。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/seɪnt ˈpiːtəzbɜːɡ/",
+      "us": "/seɪnt ˈpiːtərzbɜːɡ/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

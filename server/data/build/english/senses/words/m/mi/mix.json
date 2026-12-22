@@ -1,0 +1,371 @@
+{
+  "mix": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "混合；搅拌",
+          "en": "to combine or stir things together so that they are no longer separate"
+        },
+        "sentences": [
+          {
+            "en": "Mix the flour with the eggs.",
+            "role": "basic",
+            "zh": "把面粉和鸡蛋混合在一起。"
+          },
+          {
+            "en": "Successful neighbourhoods often contain a mix of housing types that serve people with different incomes.",
+            "role": "ext",
+            "zh": "成功的社区通常包含多种住房类型，以满足不同收入人群的需求。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "混合物；混合体",
+          "en": "a combination of different things"
+        },
+        "sentences": [
+          {
+            "en": "The cake is a mix of flour, sugar, and butter.",
+            "role": "basic",
+            "zh": "这个蛋糕是面粉、糖和黄油的混合物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/mɪks/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "mix-up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "混乱；差错；误会",
+          "en": "a mistake or confusion, especially one caused by things being mixed up"
+        },
+        "sentences": [
+          {
+            "en": "There was a mix-up with our tickets, so we had to wait.",
+            "role": "basic",
+            "zh": "我们的票出了差错，所以我们不得不等待。"
+          },
+          {
+            "en": "A mix-up in the delivery schedule meant the supplies arrived a day late.",
+            "role": "ext",
+            "zh": "送货安排上的差错导致物资晚到了一天。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmɪks ʌp/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mix-ups": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "混淆；混乱；弄错的情况（mix-up 的复数）",
+          "en": "confusions or mistakes, especially when things or people are wrongly identified or arranged"
+        },
+        "sentences": [
+          {
+            "en": "There were several mix-ups with the names on the list.",
+            "role": "basic",
+            "zh": "名单上的名字出了几处混淆。"
+          },
+          {
+            "en": "The hotel apologized for the mix-ups in our reservations and gave us a free breakfast.",
+            "role": "ext",
+            "zh": "酒店为我们的预订混乱道歉，并给了我们一份免费早餐。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmɪksʌps/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mixed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "混合的；各类的",
+          "en": "containing different types of things or people"
+        },
+        "sentences": [
+          {
+            "en": "I bought a bag of mixed nuts for our picnic.",
+            "role": "basic",
+            "zh": "我买了一袋混合坚果，准备野餐时吃。"
+          },
+          {
+            "en": "The introduction of online lessons received mixed reactions from students, parents, and teachers.",
+            "role": "ext",
+            "zh": "学生、家长和教师对引入网课的反应褒贬不一。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/mɪkst/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "word-atlas"
+  },
+  "mixedbreed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "混种的；杂交品种的",
+          "en": "having parents of different breeds"
+        },
+        "sentences": [
+          {
+            "en": "They adopted a mixed-breed dog from the shelter.",
+            "role": "basic",
+            "zh": "他们从收容所领养了一只混种狗。"
+          },
+          {
+            "en": "Mixed-breed dogs are often healthier than purebreds.",
+            "role": "ext",
+            "zh": "混种狗通常比纯种狗更健康。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "混种动物；杂交品种",
+          "en": "an animal whose parents are of different breeds"
+        },
+        "sentences": [
+          {
+            "en": "Our cat is a mixed breed.",
+            "role": "basic",
+            "zh": "我们的猫是混种猫。"
+          },
+          {
+            "en": "The puppy is a mixed breed, so it is hard to tell how big it will grow.",
+            "role": "ext",
+            "zh": "这只小狗是混种，所以很难判断它会长多大。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌmɪkst ˈbriːd/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mixer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "搅拌器；混合器",
+          "en": "a machine or device used for mixing things together"
+        },
+        "sentences": [
+          {
+            "en": "She used a mixer to blend the ingredients.",
+            "role": "basic",
+            "zh": "她用搅拌器混合原料。"
+          },
+          {
+            "en": "The stand mixer is perfect for making dough.",
+            "role": "ext",
+            "zh": "这台立式搅拌机非常适合做面团。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmɪksə(r)/",
+      "us": "/ˈmɪksər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "book:cet6"
+  },
+  "mixers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "搅拌器（mixer 的复数）；调酒用的混合饮料",
+          "en": "plural of mixer: devices for mixing things, or drinks mixed with another liquid"
+        },
+        "sentences": [
+          {
+            "en": "The kitchen has two electric mixers.",
+            "role": "basic",
+            "zh": "厨房里有两台电动搅拌器。"
+          },
+          {
+            "en": "At the party, the bartender prepared several fruit mixers for the guests.",
+            "role": "ext",
+            "zh": "聚会上，调酒师为客人准备了几种水果混合饮料。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmɪksəz/",
+      "us": "/ˈmɪksərz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mixes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "混合；搅拌（mix 的第三人称单数形式）",
+          "en": "third-person singular of mix: combines or stirs things together"
+        },
+        "sentences": [
+          {
+            "en": "She mixes the eggs and milk in a bowl.",
+            "role": "basic",
+            "zh": "她把鸡蛋和牛奶在碗里混合。"
+          },
+          {
+            "en": "The DJ mixes old songs with modern beats to keep the crowd dancing.",
+            "role": "ext",
+            "zh": "这位 DJ 把老歌和现代节拍混合起来，让观众一直跳舞。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmɪksɪz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mixing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "混合；搅拌；调配",
+          "en": "the act or process of combining different things, or the result of this"
+        },
+        "sentences": [
+          {
+            "en": "The mixing of the paint takes only a few minutes.",
+            "role": "basic",
+            "zh": "调这种颜料只需要几分钟。"
+          },
+          {
+            "en": "Careful mixing of the ingredients is important for a good cake.",
+            "role": "ext",
+            "zh": "仔细搅拌原料对做出好吃的蛋糕很重要。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmɪksɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mixture": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "混合物；混合体",
+          "en": "a combination of different things"
+        },
+        "sentences": [
+          {
+            "en": "The mixture of flour and water rose.",
+            "role": "basic",
+            "zh": "面粉和水的混合物发起来了。"
+          },
+          {
+            "en": "Successful cities offer a mixture of affordable housing, reliable transport, and accessible public spaces.",
+            "role": "ext",
+            "zh": "成功的城市兼具可负担的住房、可靠的交通和方便使用的公共空间。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmɪkstʃə/",
+      "us": "/ˈmɪkstʃər/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "mixtures": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "混合物；混合体",
+          "en": "a combination of different things or substances"
+        },
+        "sentences": [
+          {
+            "en": "The cake is a mixture of flour, sugar, and eggs.",
+            "role": "basic",
+            "zh": "这个蛋糕是面粉、糖和鸡蛋的混合物。"
+          },
+          {
+            "en": "The city is a mixture of old buildings and modern towers.",
+            "role": "ext",
+            "zh": "这座城市是古老建筑和现代高楼的混合体。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmɪkstʃə/",
+      "us": "/ˈmɪkstʃər/"
+    },
+    "topic": "science",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

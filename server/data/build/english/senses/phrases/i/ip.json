@@ -1,0 +1,94 @@
+{
+  "ip address": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "IP 地址；网际协议地址",
+          "en": "a unique number assigned to a device on a computer network so it can be identified and located"
+        },
+        "sentences": [
+          {
+            "en": "Please write down the IP address of your computer.",
+            "role": "basic",
+            "zh": "请写下你电脑的 IP 地址。"
+          },
+          {
+            "en": "If you cannot connect to the office network, check whether your IP address has changed.",
+            "role": "ext",
+            "zh": "如果你无法连接办公室网络，请检查你的 IP 地址是否发生了变化。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌaɪ ˈpiː ədres/",
+      "us": "/ˌaɪ ˈpiː ædres/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ip addresses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "IP地址（互联网协议地址）",
+          "en": "Internet Protocol addresses; numbers assigned to devices on a network"
+        },
+        "sentences": [
+          {
+            "en": "Every computer on the network has its own IP address.",
+            "role": "basic",
+            "zh": "网络上的每台计算机都有自己的IP地址。"
+          },
+          {
+            "en": "The technician checked the router's settings to see which IP addresses were connected.",
+            "role": "ext",
+            "zh": "技术人员检查了路由器的设置，查看哪些IP地址已连接。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌaɪ ˈpiː əˈdresɪz/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ipso facto": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "根据该事实；根据事实本身；由此",
+          "en": "by that very fact; by the fact itself"
+        },
+        "sentences": [
+          {
+            "en": "He is the team captain, and ipso facto the person we should ask.",
+            "role": "basic",
+            "zh": "他是队长，因此我们应当问他。"
+          },
+          {
+            "en": "The contract was signed by the director, who is ipso facto authorized to act for the company.",
+            "role": "ext",
+            "zh": "合同由董事签署，而董事根据事实本身就有权代表公司行事。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɪpsəʊ ˈfæktəʊ/",
+      "us": "/ˌɪpsoʊ ˈfæktoʊ/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

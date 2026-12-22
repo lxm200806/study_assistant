@@ -26,6 +26,9 @@ export const ENGLISH_SENSES_RUNTIME = path.join(ENGLISH_RUNTIME, 'senses')
 /** 英文词书维护源与自动生成的运行时成品 */
 export const ENGLISH_BOOKS_BUILD = path.join(ENGLISH_BUILD, 'books')
 export const ENGLISH_BOOKS_RUNTIME = path.join(ENGLISH_RUNTIME, 'books')
+/** 人工维护的音节拆分 TSV 与自动生成的运行时音节覆盖 */
+export const ENGLISH_SYLLABLES_BUILD = path.join(ENGLISH_BUILD, 'syllables')
+export const ENGLISH_SYLLABLES_RUNTIME = path.join(ENGLISH_RUNTIME, 'syllables')
 
 export const CHINESE_RUNTIME = path.join(RUNTIME_ROOT, 'chinese')
 export const CHINESE_BUILD = path.join(BUILD_ROOT, 'chinese')

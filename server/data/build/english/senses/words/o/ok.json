@@ -1,0 +1,502 @@
+{
+  "o.k": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "好；行；可以",
+          "en": "acceptable or satisfactory"
+        },
+        "sentences": [
+          {
+            "en": "Is it OK if I open the window?",
+            "role": "basic",
+            "zh": "我开窗可以吗？"
+          },
+          {
+            "en": "The doctor said my test results were OK, but I should rest for a few days.",
+            "role": "ext",
+            "zh": "医生说我的检查结果还可以，但我应该休息几天。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "可以；好",
+          "en": "in an acceptable or satisfactory way"
+        },
+        "sentences": [
+          {
+            "en": "Don't worry, everything will be OK.",
+            "role": "basic",
+            "zh": "别担心，一切都会好的。"
+          },
+          {
+            "en": "She explained the plan again, and this time everyone understood it OK.",
+            "role": "ext",
+            "zh": "她又解释了一遍计划，这次大家都听明白了。"
+          }
+        ],
+        "pos": "adv."
+      },
+      {
+        "meaning": {
+          "zh": "同意；认可",
+          "en": "approval or permission"
+        },
+        "sentences": [
+          {
+            "en": "We need your OK before we start.",
+            "role": "basic",
+            "zh": "开始之前我们需要你的同意。"
+          },
+          {
+            "en": "The project cannot go ahead without the manager's OK.",
+            "role": "ext",
+            "zh": "没有经理的批准，这个项目不能继续。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "批准；认可",
+          "en": "to approve or agree to something"
+        },
+        "sentences": [
+          {
+            "en": "My parents OK'd the trip.",
+            "role": "basic",
+            "zh": "我父母批准了这次旅行。"
+          },
+          {
+            "en": "The committee OK'd the new budget after a long discussion.",
+            "role": "ext",
+            "zh": "经过长时间讨论，委员会批准了新预算。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əʊˈkeɪ/",
+      "us": "/oʊˈkeɪ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "o.k.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "好的；可以的；不错的",
+          "en": "all right; satisfactory; acceptable"
+        },
+        "sentences": [
+          {
+            "en": "Is everything OK with you?",
+            "role": "basic",
+            "zh": "你一切都好吗？"
+          },
+          {
+            "en": "The meeting went OK, but we still have a lot to discuss.",
+            "role": "ext",
+            "zh": "会议进行得还可以，但我们还有很多要讨论。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "好；可以；不错",
+          "en": "in a satisfactory or acceptable way"
+        },
+        "sentences": [
+          {
+            "en": "She did OK on the exam.",
+            "role": "basic",
+            "zh": "她考试考得还可以。"
+          }
+        ],
+        "pos": "adv."
+      },
+      {
+        "meaning": {
+          "zh": "同意；认可",
+          "en": "approval or permission"
+        },
+        "sentences": [
+          {
+            "en": "The manager gave his OK to the plan.",
+            "role": "ext",
+            "zh": "经理批准了这个计划。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌəʊˈkeɪ/",
+      "us": "/ˌoʊˈkeɪ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "book:mse-pet"
+  },
+  "ok": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "好；行；可以（表示同意或确认）",
+          "en": "used to express agreement or confirmation"
+        },
+        "sentences": [
+          {
+            "en": "OK, let's start the meeting now.",
+            "role": "basic",
+            "zh": "好，我们现在开始开会吧。"
+          },
+          {
+            "en": "OK, if that's what you really want, I won't stop you.",
+            "role": "ext",
+            "zh": "行吧，如果那真是你想要的，我不会拦你。"
+          }
+        ],
+        "pos": "int."
+      },
+      {
+        "meaning": {
+          "zh": "可以的；没问题的；还不错的",
+          "en": "acceptable, satisfactory, or safe"
+        },
+        "sentences": [
+          {
+            "en": "Is it OK if I open the window?",
+            "role": "basic",
+            "zh": "我开窗可以吗？"
+          },
+          {
+            "en": "The doctor said the test results were OK, but she still wants to see me again next month.",
+            "role": "ext",
+            "zh": "医生说检查结果没问题，但她仍希望我下个月再去复查。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌəʊˈkeɪ/",
+      "us": "/ˌoʊˈkeɪ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "ok.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "好的；可以的；没问题的",
+          "en": "acceptable, satisfactory, or all right"
+        },
+        "sentences": [
+          {
+            "en": "Is this OK for you?",
+            "role": "basic",
+            "zh": "这对你来说可以吗？"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌəʊˈkeɪ/",
+      "us": "/ˌoʊˈkeɪ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "okapi": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "㺢㹢狓（一种非洲森林动物）",
+          "en": "a large African forest animal with a long neck and striped legs, related to the giraffe"
+        },
+        "sentences": [
+          {
+            "en": "The okapi lives in the forests of central Africa.",
+            "role": "basic",
+            "zh": "㺢㹢狓生活在非洲中部的森林里。"
+          },
+          {
+            "en": "Although the okapi looks a little like a zebra because of its striped legs, it is actually a close relative of the giraffe.",
+            "role": "ext",
+            "zh": "尽管㺢㹢狓因为腿上有条纹而看起来有点像斑马，但它实际上是长颈鹿的近亲。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əʊˈkɑːpi/",
+      "us": "/oʊˈkɑːpi/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "okay": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "可以的；不错的；没问题的",
+          "en": "acceptable, satisfactory, or safe"
+        },
+        "sentences": [
+          {
+            "en": "Is it okay if I open the window?",
+            "role": "basic",
+            "zh": "我开窗可以吗？"
+          },
+          {
+            "en": "The doctor said the test results were okay, so there was no need to worry.",
+            "role": "ext",
+            "zh": "医生说检查结果没问题，所以不必担心。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "还好；没问题地",
+          "en": "in an acceptable or satisfactory way"
+        },
+        "sentences": [
+          {
+            "en": "She did okay on the exam, but she hopes to do better next time.",
+            "role": "basic",
+            "zh": "她考试考得还行，但希望下次能考得更好。"
+          }
+        ],
+        "pos": "adv."
+      },
+      {
+        "meaning": {
+          "zh": "好；行；可以（表示同意或确认）",
+          "en": "used to express agreement, approval, or understanding"
+        },
+        "sentences": [
+          {
+            "en": "Okay, let's meet at the library at four.",
+            "role": "basic",
+            "zh": "好，我们四点图书馆见。"
+          }
+        ],
+        "pos": "interj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌəʊˈkeɪ/",
+      "us": "/ˌoʊˈkeɪ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "okayed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "批准；同意（okay 的过去式和过去分词）",
+          "en": "past tense and past participle of okay; approved or agreed to"
+        },
+        "sentences": [
+          {
+            "en": "The teacher okayed my plan.",
+            "role": "basic",
+            "zh": "老师批准了我的计划。"
+          },
+          {
+            "en": "After a short discussion, the manager okayed the new schedule.",
+            "role": "ext",
+            "zh": "经过简短讨论后，经理批准了新的时间表。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈkeɪd/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "okaying": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "okay 的现在分词或动名词，表示正在同意、批准或认可某事",
+          "en": "the present participle or gerund of okay, meaning approving or agreeing to something"
+        },
+        "sentences": [
+          {
+            "en": "She is okaying the plan now.",
+            "role": "basic",
+            "zh": "她现在正在批准这个计划。"
+          },
+          {
+            "en": "By okaying the budget, the manager allowed the team to start the project.",
+            "role": "ext",
+            "zh": "经理批准了预算，从而允许团队启动这个项目。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈəʊkeɪɪŋ/",
+      "us": "/ˈoʊkeɪɪŋ/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "okays": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "同意；批准",
+          "en": "to agree to or approve something"
+        },
+        "sentences": [
+          {
+            "en": "The teacher okays the plan.",
+            "role": "basic",
+            "zh": "老师批准了这个计划。"
+          },
+          {
+            "en": "The manager okays every request before it is sent to the main office.",
+            "role": "ext",
+            "zh": "经理会先批准每一项申请，然后才把它送到总部。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əʊˈkeɪz/",
+      "us": "/oʊˈkeɪz/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "okinawa": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "冲绳（日本县名及岛屿名）",
+          "en": "a prefecture and island group of Japan"
+        },
+        "sentences": [
+          {
+            "en": "Okinawa is a group of islands in Japan.",
+            "role": "basic",
+            "zh": "冲绳是日本的一组岛屿。"
+          },
+          {
+            "en": "Many visitors go to Okinawa to enjoy its beaches and warm weather.",
+            "role": "ext",
+            "zh": "许多游客去冲绳享受海滩和温暖的天气。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɒkɪˈnɑːwə/",
+      "us": "/ˌoʊkiˈnɑːwɑː/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oklahoma": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "俄克拉荷马州（美国州名）",
+          "en": "a state in the south-central United States"
+        },
+        "sentences": [
+          {
+            "en": "Oklahoma is in the south-central United States.",
+            "role": "basic",
+            "zh": "俄克拉荷马州位于美国中南部。"
+          },
+          {
+            "en": "The family moved to Oklahoma when the children were still young.",
+            "role": "ext",
+            "zh": "孩子们还小的时候，这家人搬到了俄克拉荷马州。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌəʊkləˈhəʊmə/",
+      "us": "/ˌoʊkləˈhoʊmə/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "okra": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "秋葵荚，羊角豆荚（一种蔬菜）",
+          "en": "a green vegetable with long, ridged pods, often used in cooking"
+        },
+        "sentences": [
+          {
+            "en": "I bought some fresh okra at the market.",
+            "role": "basic",
+            "zh": "我在市场上买了一些新鲜的秋葵。"
+          },
+          {
+            "en": "The soup tastes better when you add sliced okra near the end of cooking.",
+            "role": "ext",
+            "zh": "在快煮好时加入切片的秋葵，汤的味道会更好。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈəʊkrə/",
+      "us": "/ˈoʊkrə/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

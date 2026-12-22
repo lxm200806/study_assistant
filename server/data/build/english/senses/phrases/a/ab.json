@@ -1,0 +1,5599 @@
+{
+  "a baby elephant": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一头小象；一只幼象",
+          "en": "a very young elephant"
+        },
+        "sentences": [
+          {
+            "en": "A baby elephant is standing next to its mother.",
+            "role": "basic",
+            "zh": "一头小象正站在它妈妈旁边。"
+          },
+          {
+            "en": "The zookeeper said that a baby elephant needs milk and a lot of care.",
+            "role": "ext",
+            "zh": "动物园管理员说，小象需要喝奶，也需要很多照顾。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə ˈbeɪbi ˈelɪfənt/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a baby sister": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一个小妹妹；一个婴儿妹妹",
+          "en": "a very young sister, especially a baby"
+        },
+        "sentences": [
+          {
+            "en": "My aunt has a baby sister.",
+            "role": "basic",
+            "zh": "我阿姨有一个小妹妹。"
+          },
+          {
+            "en": "When I was five, my parents told me I would soon have a baby sister.",
+            "role": "ext",
+            "zh": "我五岁时，父母告诉我很快会有一个小妹妹。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈbeɪbi ˈsɪstə/",
+      "us": "/ə ˈbeɪbi ˈsɪstər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a backache": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "背痛",
+          "en": "pain in the back"
+        },
+        "sentences": [
+          {
+            "en": "I have a backache today.",
+            "role": "basic",
+            "zh": "我今天背痛。"
+          },
+          {
+            "en": "After sitting at the desk for hours, he developed a backache and decided to take a short walk.",
+            "role": "ext",
+            "zh": "在书桌前坐了几个小时后，他背痛起来，于是决定去散会儿步。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbækeɪk/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a backpack": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一只背包",
+          "en": "a bag worn on the back for carrying things"
+        },
+        "sentences": [
+          {
+            "en": "I bought a backpack for school.",
+            "role": "basic",
+            "zh": "我买了一只上学用的背包。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə ˈbækpæk/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bad man": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一个坏人",
+          "en": "a bad or evil man"
+        },
+        "sentences": [
+          {
+            "en": "The story is about a bad man.",
+            "role": "basic",
+            "zh": "这个故事讲的是一个坏人。"
+          },
+          {
+            "en": "In the film, a bad man tries to steal the money, but the police stop him.",
+            "role": "ext",
+            "zh": "在这部电影里，一个坏人试图偷钱，但警察阻止了他。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə bæd mæn/"
+    },
+    "topic": "uncategorized",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bad storm": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一场猛烈的暴风雨",
+          "en": "a severe storm with strong wind and heavy rain"
+        },
+        "sentences": [
+          {
+            "en": "We stayed at home because there was a bad storm.",
+            "role": "basic",
+            "zh": "因为有一场猛烈的暴风雨，我们待在家里。"
+          },
+          {
+            "en": "The fishing boats returned to the harbor before a bad storm hit the coast.",
+            "role": "ext",
+            "zh": "在一场猛烈的暴风雨袭击海岸之前，渔船返回了港口。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bæd stɔːm/",
+      "us": "/ə bæd stɔːrm/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a badge of honor": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "值得自豪的事；荣誉的象征",
+          "en": "something that makes someone proud or is seen as a sign of honor"
+        },
+        "sentences": [
+          {
+            "en": "Winning the school prize was a badge of honor for her.",
+            "role": "basic",
+            "zh": "获得学校奖项对她来说是一件值得自豪的事。"
+          },
+          {
+            "en": "For many workers, a scar from hard labor is a badge of honor rather than something to hide.",
+            "role": "ext",
+            "zh": "对许多劳动者来说，辛苦劳动留下的伤疤是荣誉的象征，而不是需要遮掩的东西。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈbædʒ əv ˈɒnə(r)/",
+      "us": "/ə ˈbædʒ əv ˈɑːnər/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a badminton racket": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "羽毛球拍",
+          "en": "a racket used for playing badminton"
+        },
+        "sentences": [
+          {
+            "en": "I need a badminton racket for my PE class.",
+            "role": "basic",
+            "zh": "我体育课需要一把羽毛球拍。"
+          },
+          {
+            "en": "She bought a badminton racket at the sports shop before the match.",
+            "role": "ext",
+            "zh": "比赛前她在体育用品店买了一把羽毛球拍。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbædmɪntən ˈrækɪt/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bag": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一个包；一个袋子",
+          "en": "one bag"
+        },
+        "sentences": [
+          {
+            "en": "She is carrying a bag.",
+            "role": "basic",
+            "zh": "她正拿着一个包。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə bæɡ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bag of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一袋……；一包……",
+          "en": "a container or amount of something sold or kept in a bag"
+        },
+        "sentences": [
+          {
+            "en": "She bought a bag of apples at the market.",
+            "role": "basic",
+            "zh": "她在市场上买了一袋苹果。"
+          },
+          {
+            "en": "He carried a bag of rice home from the shop.",
+            "role": "ext",
+            "zh": "他从商店扛了一袋米回家。"
+          }
+        ],
+        "pos": "phr."
+      },
+      {
+        "meaning": {
+          "zh": "（习语）毫无能力或活力的人",
+          "en": "(idiomatic) a person who lacks ability or energy, especially in performing, arguing, or fighting"
+        },
+        "sentences": [
+          {
+            "en": "He is a bag of nerves before every exam.",
+            "role": "basic",
+            "zh": "他每次考试前都紧张得不行。"
+          },
+          {
+            "en": "After the long flight, I felt like a bag of bones.",
+            "role": "ext",
+            "zh": "长途飞行后，我觉得自己瘦得只剩一把骨头了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈbæɡ ɒv/",
+      "us": "/ə ˈbæɡ əv/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bag of flour": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一袋面粉",
+          "en": "a bag containing flour"
+        },
+        "sentences": [
+          {
+            "en": "We need a bag of flour to make the cake.",
+            "role": "basic",
+            "zh": "我们需要一袋面粉来做蛋糕。"
+          },
+          {
+            "en": "She bought a bag of flour at the supermarket and carried it home.",
+            "role": "ext",
+            "zh": "她在超市买了一袋面粉，然后把它带回了家。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bæɡ əv ˈflaʊə(r)/",
+      "us": "/ə bæɡ əv ˈflaʊər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bag of rice": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一袋米",
+          "en": "a bag containing rice"
+        },
+        "sentences": [
+          {
+            "en": "We bought a bag of rice at the supermarket.",
+            "role": "basic",
+            "zh": "我们在超市买了一袋米。"
+          },
+          {
+            "en": "After the storm, volunteers handed out a bag of rice to each family in the village.",
+            "role": "ext",
+            "zh": "暴风雨过后，志愿者给村里的每户人家发了一袋米。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə bæɡ əv raɪs/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a baker": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "面包师傅；面包师",
+          "en": "a person who bakes bread and other baked goods, especially as a job"
+        },
+        "sentences": [
+          {
+            "en": "A baker makes bread every morning.",
+            "role": "basic",
+            "zh": "面包师傅每天早上做面包。"
+          },
+          {
+            "en": "The small shop on the corner is run by a baker who learned the trade from his father.",
+            "role": "ext",
+            "zh": "街角那家小店由一位面包师傅经营，他的手艺是跟父亲学的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈbeɪkə/",
+      "us": "/ə ˈbeɪkɚ/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bakery": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一家面包店",
+          "en": "a shop that sells bread and cakes"
+        },
+        "sentences": [
+          {
+            "en": "There is a bakery near my home.",
+            "role": "basic",
+            "zh": "我家附近有一家面包店。"
+          },
+          {
+            "en": "We stopped at a bakery on our way to school and bought some fresh bread.",
+            "role": "ext",
+            "zh": "我们在去学校的路上在一家面包店停下，买了一些新鲜面包。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə ˈbeɪkəri/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a balanced diet": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "均衡饮食；一份均衡的饮食：指包含多种营养物质、搭配合理的饮食",
+          "en": "a diet that includes a variety of foods in the right amounts to keep you healthy"
+        },
+        "sentences": [
+          {
+            "en": "A balanced diet helps you stay healthy.",
+            "role": "basic",
+            "zh": "均衡饮食有助于你保持健康。"
+          },
+          {
+            "en": "Doctors often advise people to eat a balanced diet with plenty of vegetables and fruit.",
+            "role": "ext",
+            "zh": "医生常建议人们均衡饮食，多吃蔬菜和水果。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə ˈbælənst ˈdaɪət/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a ball": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一个球",
+          "en": "one ball"
+        },
+        "sentences": [
+          {
+            "en": "The boy is holding a ball.",
+            "role": "basic",
+            "zh": "那个男孩拿着一个球。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bɔːl/",
+      "us": "/ə bɔl/"
+    },
+    "topic": "sport",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a ball of string": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一团绳子",
+          "en": "a ball-shaped amount of string wound together"
+        },
+        "sentences": [
+          {
+            "en": "Grandma keeps a ball of string in her sewing box.",
+            "role": "basic",
+            "zh": "奶奶把一团绳子放在她的针线盒里。"
+          },
+          {
+            "en": "He used a ball of string to tie the old newspapers together before taking them out.",
+            "role": "ext",
+            "zh": "他把旧报纸用一团绳子捆好，然后才拿出去。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bɔːl əv strɪŋ/",
+      "us": "/ə bɔl əv strɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a ballpark estimate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大致的估计；粗略的估算",
+          "en": "a rough or approximate estimate, not an exact figure"
+        },
+        "sentences": [
+          {
+            "en": "Can you give me a ballpark estimate of the cost?",
+            "role": "basic",
+            "zh": "你能给我一个大致的费用估计吗？"
+          },
+          {
+            "en": "Before we start the project, the manager asked for a ballpark estimate of how long it would take.",
+            "role": "ext",
+            "zh": "在项目开始前，经理要求大致估算一下需要多长时间。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈbɔːlpɑːk ˈestəmət/",
+      "us": "/ə ˈbɔːlpɑːrk ˈestəmɪt/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a banana": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一根香蕉",
+          "en": "one banana"
+        },
+        "sentences": [
+          {
+            "en": "She is eating a banana.",
+            "role": "basic",
+            "zh": "她正在吃一根香蕉。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bəˈnɑːnə/",
+      "us": "/ə bəˈnænə/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a band of pipers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一支风笛手乐队",
+          "en": "a group of bagpipe players who perform together"
+        },
+        "sentences": [
+          {
+            "en": "A band of pipers played at the festival.",
+            "role": "basic",
+            "zh": "一支风笛手乐队在节日上演奏。"
+          },
+          {
+            "en": "As the parade moved through the old town, a band of pipers led the crowd with a lively tune.",
+            "role": "ext",
+            "zh": "游行队伍穿过老城时，一支风笛手乐队奏着欢快的曲调走在人群前面。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bænd əv ˈpaɪpəz/",
+      "us": "/ə bænd əv ˈpaɪpərz/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bandage": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "绷带",
+          "en": "a strip of cloth or other material used to cover and protect a wound"
+        },
+        "sentences": [
+          {
+            "en": "The nurse put a bandage on my knee.",
+            "role": "basic",
+            "zh": "护士在我的膝盖上缠了绷带。"
+          },
+          {
+            "en": "He wrapped a bandage around his ankle after he twisted it during the game.",
+            "role": "ext",
+            "zh": "他在比赛中扭伤脚踝后，用绷带把它包扎了起来。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə ˈbændɪdʒ/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bank": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一家银行",
+          "en": "a financial institution where people can keep money, borrow money, or exchange currency"
+        },
+        "sentences": [
+          {
+            "en": "There is a bank near my home.",
+            "role": "basic",
+            "zh": "我家附近有一家银行。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə bæŋk/"
+    },
+    "topic": "economy",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bank teller": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "银行柜员",
+          "en": "a person who works at a bank counter and helps customers with transactions"
+        },
+        "sentences": [
+          {
+            "en": "A bank teller helped me open a new account.",
+            "role": "basic",
+            "zh": "一位银行柜员帮我开了一个新账户。"
+          },
+          {
+            "en": "When the system went down, a bank teller explained the delay to the customers waiting in line.",
+            "role": "ext",
+            "zh": "系统故障时，一位银行柜员向排队等候的顾客解释了延误原因。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bæŋk ˈtelə/",
+      "us": "/ə bæŋk ˈtelər/"
+    },
+    "topic": "economy",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bar of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一块，一条（用于巧克力、肥皂等条状物）",
+          "en": "a piece of something that is long and rectangular, such as chocolate or soap"
+        },
+        "sentences": [
+          {
+            "en": "She bought a bar of chocolate at the shop.",
+            "role": "basic",
+            "zh": "她在商店买了一块巧克力。"
+          },
+          {
+            "en": "He took a bar of soap from the bathroom shelf and washed his hands.",
+            "role": "ext",
+            "zh": "他从浴室架子上拿了一块肥皂洗手。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈbɑːr əv/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bar of chocolate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一块巧克力",
+          "en": "a rectangular piece of chocolate, usually sold as a single unit"
+        },
+        "sentences": [
+          {
+            "en": "She bought a bar of chocolate at the shop.",
+            "role": "basic",
+            "zh": "她在商店买了一块巧克力。"
+          },
+          {
+            "en": "After hiking for hours, they shared a bar of chocolate to get some energy.",
+            "role": "ext",
+            "zh": "徒步几个小时后，他们分吃了一块巧克力来补充能量。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bɑːr əv ˈtʃɒklət/",
+      "us": "/ə bɑːr əv ˈtʃɔːklət/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bar of soap": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一块肥皂",
+          "en": "a solid piece of soap"
+        },
+        "sentences": [
+          {
+            "en": "Please buy a bar of soap at the shop.",
+            "role": "basic",
+            "zh": "请在商店买一块肥皂。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bɑːr əv səʊp/",
+      "us": "/ə bɑːr əv soʊp/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a barbecue": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "烧烤；烧烤聚会",
+          "en": "a meal or social event where food is cooked outdoors over a fire or grill"
+        },
+        "sentences": [
+          {
+            "en": "We had a barbecue in the garden yesterday.",
+            "role": "basic",
+            "zh": "我们昨天在花园里办了一场烧烤。"
+          },
+          {
+            "en": "Since the weather was perfect, they decided to hold a barbecue by the lake for their friends.",
+            "role": "ext",
+            "zh": "因为天气很好，他们决定在湖边为朋友们举办一场烧烤聚会。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈbɑːbɪkjuː/",
+      "us": "/ə ˈbɑːrbɪkjuː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a barbecue site": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "烧烤场所；烧烤点",
+          "en": "a place where people can have a barbecue"
+        },
+        "sentences": [
+          {
+            "en": "We found a barbecue site near the lake.",
+            "role": "basic",
+            "zh": "我们在湖边找到了一个烧烤场所。"
+          },
+          {
+            "en": "The park has a barbecue site with tables and bins, so visitors can cook outdoors without leaving a mess.",
+            "role": "ext",
+            "zh": "这个公园有一个带桌子和垃圾桶的烧烤场所，游客可以在户外烹饪而不会留下垃圾。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈbɑːbɪkjuː saɪt/",
+      "us": "/ə ˈbɑːrbɪkjuː saɪt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a barren field": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "贫瘠的田地；荒芜的田地",
+          "en": "a field that is infertile and cannot produce good crops"
+        },
+        "sentences": [
+          {
+            "en": "The farmer looked at a barren field and felt sad.",
+            "role": "basic",
+            "zh": "农夫看着一块贫瘠的田地，感到很伤心。"
+          },
+          {
+            "en": "After years of drought, the village was left with a barren field where wheat once grew.",
+            "role": "ext",
+            "zh": "经过多年干旱，村里只剩下一块曾经种过小麦的贫瘠田地。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə ˈbærən fiːld/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a barrier to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对……的障碍；阻碍……的因素",
+          "en": "something that prevents or makes it difficult to do something"
+        },
+        "sentences": [
+          {
+            "en": "Language can be a barrier to communication.",
+            "role": "basic",
+            "zh": "语言可能成为沟通的障碍。"
+          },
+          {
+            "en": "High tuition fees are a major barrier to higher education for many students.",
+            "role": "ext",
+            "zh": "高昂的学费是许多学生接受高等教育的主要障碍。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈbæriə tuː/",
+      "us": "/ə ˈbæriər tuː/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a baseball": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一只棒球",
+          "en": "one baseball (the ball used in the game of baseball)"
+        },
+        "sentences": [
+          {
+            "en": "He found a baseball under the bench.",
+            "role": "basic",
+            "zh": "他在长椅下面发现了一只棒球。"
+          },
+          {
+            "en": "The coach asked the children to pass a baseball around the circle.",
+            "role": "ext",
+            "zh": "教练让孩子们围成一圈传递一只棒球。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə ˈbeɪsbɔːl/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a baseball cap": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "棒球帽",
+          "en": "a soft cap with a curved brim, worn for sports or as casual clothing"
+        },
+        "sentences": [
+          {
+            "en": "He is wearing a baseball cap.",
+            "role": "basic",
+            "zh": "他戴着一顶棒球帽。"
+          },
+          {
+            "en": "She bought a baseball cap at the stadium shop to keep the sun out of her eyes.",
+            "role": "ext",
+            "zh": "她在体育场商店买了一顶棒球帽，用来遮挡阳光。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbeɪsbɔːl kæp/",
+      "us": "/ˈbeɪsbɔl kæp/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a basin": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "盆；水盆",
+          "en": "a round, open container used for holding water or washing"
+        },
+        "sentences": [
+          {
+            "en": "There is a basin on the table.",
+            "role": "basic",
+            "zh": "桌子上有一个盆。"
+          },
+          {
+            "en": "She filled a basin with warm water and washed her face.",
+            "role": "ext",
+            "zh": "她往盆里倒满温水，洗了洗脸。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbeɪsn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a basket": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一篮子（东西）",
+          "en": "one basket of something"
+        },
+        "sentences": [
+          {
+            "en": "She is carrying a basket of apples.",
+            "role": "basic",
+            "zh": "她正提着一篮子苹果。"
+          },
+          {
+            "en": "The farmer brought a basket of fresh vegetables to the market early in the morning.",
+            "role": "ext",
+            "zh": "农民一大早就带了一篮子新鲜蔬菜去市场。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈbɑːskɪt/",
+      "us": "/ə ˈbæskɪt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a basket of ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一篮……；一篮子……",
+          "en": "a container full of something, or an amount that fills a basket"
+        },
+        "sentences": [
+          {
+            "en": "She bought a basket of apples at the market.",
+            "role": "basic",
+            "zh": "她在市场上买了一篮苹果。"
+          },
+          {
+            "en": "The farmer carried a basket of fresh vegetables to the village shop.",
+            "role": "ext",
+            "zh": "农夫提着一篮新鲜蔬菜去村里的商店。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈbɑːskɪt əv/",
+      "us": "/ə ˈbæskɪt əv/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a basketball court": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "篮球场",
+          "en": "a marked area or court used for playing basketball"
+        },
+        "sentences": [
+          {
+            "en": "There is a basketball court near my school.",
+            "role": "basic",
+            "zh": "我学校附近有一个篮球场。"
+          },
+          {
+            "en": "The city plans to build a basketball court in the park so that local teenagers have a safe place to play after school.",
+            "role": "ext",
+            "zh": "市政府计划在公园里建一个篮球场，让当地青少年放学后有一个安全的打球场所。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈbɑːskɪtbɔːl kɔːt/",
+      "us": "/ə ˈbæskɪtbɔːl kɔːrt/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bat": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一只蝙蝠",
+          "en": "a small flying animal that is active at night"
+        },
+        "sentences": [
+          {
+            "en": "A bat flew out of the cave.",
+            "role": "basic",
+            "zh": "一只蝙蝠从洞穴里飞了出来。"
+          },
+          {
+            "en": "We saw a bat hanging upside down from a tree branch at dusk.",
+            "role": "ext",
+            "zh": "黄昏时，我们看到一只蝙蝠倒挂在树枝上。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "一根球棒",
+          "en": "a wooden or metal stick used for hitting a ball in games such as baseball"
+        },
+        "sentences": [
+          {
+            "en": "He bought a bat for the baseball game.",
+            "role": "basic",
+            "zh": "他为棒球比赛买了一根球棒。"
+          },
+          {
+            "en": "The player swung a bat and hit the ball over the fence.",
+            "role": "ext",
+            "zh": "那名球员挥动球棒，把球击过了围栏。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə bæt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a batch of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一批；一组",
+          "en": "a group of things or people that are dealt with together"
+        },
+        "sentences": [
+          {
+            "en": "She bought a batch of fresh apples at the market.",
+            "role": "basic",
+            "zh": "她在市场上买了一批新鲜苹果。"
+          },
+          {
+            "en": "The factory will send a batch of new phones to stores next week.",
+            "role": "ext",
+            "zh": "这家工厂下周将向商店发送一批新手机。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bætʃ ɒv/",
+      "us": "/ə bætʃ ʌv/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bathtub": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "浴缸",
+          "en": "a large container for holding water in which a person can wash their whole body"
+        },
+        "sentences": [
+          {
+            "en": "The bathtub is full of warm water.",
+            "role": "basic",
+            "zh": "浴缸里装满了温水。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɑːθtʌb/",
+      "us": "/ˈbæθtʌb/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bay": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一个海湾",
+          "en": "a bay; an area of water partly surrounded by land"
+        },
+        "sentences": [
+          {
+            "en": "We saw a bay from the top of the hill.",
+            "role": "basic",
+            "zh": "我们从山顶看到了一个海湾。"
+          },
+          {
+            "en": "The small boat stayed in a bay until the storm passed.",
+            "role": "ext",
+            "zh": "小船停在一个海湾里，直到暴风雨过去。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə beɪ/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a beach holiday": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "海滩假日；海滩度假",
+          "en": "a holiday spent at or near a beach"
+        },
+        "sentences": [
+          {
+            "en": "We are planning a beach holiday for next summer.",
+            "role": "basic",
+            "zh": "我们正在计划明年夏天去海滩度假。"
+          },
+          {
+            "en": "After months of hard work, she booked a beach holiday to relax and enjoy the sea.",
+            "role": "ext",
+            "zh": "辛苦工作几个月后，她预订了一次海滩度假，去放松并享受大海。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə biːtʃ ˈhɒlədeɪ/",
+      "us": "/ə biːtʃ ˈhɑːlədeɪ/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a beak": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鸟嘴；喙",
+          "en": "the hard, pointed part of a bird's mouth"
+        },
+        "sentences": [
+          {
+            "en": "The bird has a long beak.",
+            "role": "basic",
+            "zh": "这只鸟有一张长嘴。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biːk/"
+    },
+    "topic": "nature",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bear": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一只熊",
+          "en": "one bear"
+        },
+        "sentences": [
+          {
+            "en": "We saw a bear in the forest.",
+            "role": "basic",
+            "zh": "我们在森林里看到了一只熊。"
+          },
+          {
+            "en": "A bear was walking slowly along the riverbank when the hikers passed by.",
+            "role": "ext",
+            "zh": "徒步者经过时，一只熊正沿着河岸慢慢走着。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə beə/",
+      "us": "/ə ber/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a beard": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "胡须；络腮胡",
+          "en": "the hair that grows on a man's chin and cheeks"
+        },
+        "sentences": [
+          {
+            "en": "My father has a beard.",
+            "role": "basic",
+            "zh": "我父亲留着胡须。"
+          },
+          {
+            "en": "He grew a beard during the winter and decided to keep it.",
+            "role": "ext",
+            "zh": "他冬天留起了胡须，后来决定一直留着。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bɪəd/",
+      "us": "/bɪrd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一张床；床",
+          "en": "a piece of furniture for sleeping on"
+        },
+        "sentences": [
+          {
+            "en": "There is a bed in my room.",
+            "role": "basic",
+            "zh": "我的房间里有一张床。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə bed/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bee": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一只蜜蜂",
+          "en": "one bee"
+        },
+        "sentences": [
+          {
+            "en": "A bee is on the flower.",
+            "role": "basic",
+            "zh": "一只蜜蜂在花上。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə biː/"
+    },
+    "topic": "nature",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a belt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一条腰带；皮带",
+          "en": "a strip of leather or other material worn around the waist"
+        },
+        "sentences": [
+          {
+            "en": "He is wearing a belt.",
+            "role": "basic",
+            "zh": "他系着一条腰带。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə belt/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bench": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "长椅；长凳",
+          "en": "a long seat for two or more people, usually made of wood or metal"
+        },
+        "sentences": [
+          {
+            "en": "There is a bench under the tree.",
+            "role": "basic",
+            "zh": "树下有一张长椅。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bentʃ/"
+    },
+    "topic": "city",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bicycle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一辆自行车",
+          "en": "one bicycle"
+        },
+        "sentences": [
+          {
+            "en": "I want to buy a bicycle for my son.",
+            "role": "basic",
+            "zh": "我想给我儿子买一辆自行车。"
+          },
+          {
+            "en": "Riding a bicycle to work every day is a simple way to stay healthy and save money.",
+            "role": "ext",
+            "zh": "每天骑自行车上班是一种既保持健康又省钱的简单方式。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə ˈbaɪsɪkl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a big bone": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一根大骨头",
+          "en": "a large bone"
+        },
+        "sentences": [
+          {
+            "en": "The dog is carrying a big bone.",
+            "role": "basic",
+            "zh": "那只狗叼着一根大骨头。"
+          },
+          {
+            "en": "After dinner, the children gave the dog a big bone to keep it busy.",
+            "role": "ext",
+            "zh": "晚饭后，孩子们给了狗一根大骨头，让它有事可做。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bɪɡ bəʊn/",
+      "us": "/ə bɪɡ boʊn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a big box": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一个大箱子",
+          "en": "a large box"
+        },
+        "sentences": [
+          {
+            "en": "There is a big box in the room.",
+            "role": "basic",
+            "zh": "房间里有一个大箱子。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bɪɡ bɒks/",
+      "us": "/ə bɪɡ bɑːks/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a big bunch of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一大束；一大堆；许多",
+          "en": "a large number or amount of something, especially flowers or things gathered together"
+        },
+        "sentences": [
+          {
+            "en": "She bought a big bunch of flowers for her mother.",
+            "role": "basic",
+            "zh": "她给妈妈买了一大束花。"
+          },
+          {
+            "en": "There is a big bunch of keys on the table, so please check which one is yours.",
+            "role": "ext",
+            "zh": "桌上有一大串钥匙，请看看哪一把是你的。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə bɪɡ bʌntʃ əv/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a big deal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大事；重要的事；重要人物",
+          "en": "something very important or significant; also an important person"
+        },
+        "sentences": [
+          {
+            "en": "Don't worry, it's not a big deal.",
+            "role": "basic",
+            "zh": "别担心，这不是什么大事。"
+          },
+          {
+            "en": "For many families, buying a first home is a big deal.",
+            "role": "ext",
+            "zh": "对许多家庭来说，买第一套房子是件大事。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə bɪɡ diːl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a big dog": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一只大狗",
+          "en": "a large dog"
+        },
+        "sentences": [
+          {
+            "en": "A big dog is sleeping by the door.",
+            "role": "basic",
+            "zh": "一只大狗正睡在门边。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bɪɡ dɒɡ/",
+      "us": "/ə bɪɡ dɔɡ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a big egg": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一只大蛋",
+          "en": "a large egg"
+        },
+        "sentences": [
+          {
+            "en": "The hen laid a big egg this morning.",
+            "role": "basic",
+            "zh": "这只母鸡今天早上下了一只大蛋。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə bɪɡ eɡ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a big family meal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一顿丰盛的家庭餐",
+          "en": "a large meal shared by family members"
+        },
+        "sentences": [
+          {
+            "en": "We have a big family meal every Sunday.",
+            "role": "basic",
+            "zh": "我们每个星期天都吃一顿丰盛的家庭餐。"
+          },
+          {
+            "en": "After the wedding, everyone gathered at Grandma's house for a big family meal.",
+            "role": "ext",
+            "zh": "婚礼结束后，大家聚在奶奶家吃了一顿丰盛的家庭餐。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə bɪɡ ˈfæməli miːl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a big hole": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一个大洞",
+          "en": "a large hole"
+        },
+        "sentences": [
+          {
+            "en": "There is a big hole in the road.",
+            "role": "basic",
+            "zh": "路上有一个大洞。"
+          },
+          {
+            "en": "The workers dug a big hole in the garden to plant the tree.",
+            "role": "ext",
+            "zh": "工人们在花园里挖了一个大洞来种树。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bɪɡ həʊl/",
+      "us": "/ə bɪɡ hoʊl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a big hole opened up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "裂开了一个大洞；出现了一个大洞",
+          "en": "a large hole appeared or opened, often suddenly"
+        },
+        "sentences": [
+          {
+            "en": "After the heavy rain, a big hole opened up in the road.",
+            "role": "basic",
+            "zh": "大雨过后，路上裂开了一个大洞。"
+          },
+          {
+            "en": "When the old tree fell, a big hole opened up in the ground beside the path.",
+            "role": "ext",
+            "zh": "那棵老树倒下时，小路旁的地面上出现了一个大洞。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bɪɡ həʊl ˈəʊpənd ʌp/",
+      "us": "/ə bɪɡ hoʊl ˈoʊpənd ʌp/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a big hotel": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一家大酒店",
+          "en": "a large hotel"
+        },
+        "sentences": [
+          {
+            "en": "They stayed in a big hotel near the station.",
+            "role": "basic",
+            "zh": "他们住在车站附近的一家大酒店里。"
+          },
+          {
+            "en": "The conference was held in a big hotel with a large meeting hall.",
+            "role": "ext",
+            "zh": "会议在一家设有大型会议厅的大酒店举行。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bɪɡ həʊˈtel/",
+      "us": "/ə bɪɡ hoʊˈtel/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a big job": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一项艰巨的任务",
+          "en": "a difficult or demanding task"
+        },
+        "sentences": [
+          {
+            "en": "Moving to a new house is a big job.",
+            "role": "basic",
+            "zh": "搬到新房子是一项艰巨的任务。"
+          },
+          {
+            "en": "Organizing the whole school festival was a big job, but the students worked together and finished on time.",
+            "role": "ext",
+            "zh": "组织整个学校节庆活动是一项艰巨的任务，但学生们齐心协力，按时完成了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bɪɡ dʒɒb/",
+      "us": "/ə bɪɡ dʒɑːb/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a big name": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大名鼎鼎的人物；知名人士",
+          "en": "a famous or important person"
+        },
+        "sentences": [
+          {
+            "en": "She is a big name in the music world.",
+            "role": "basic",
+            "zh": "她是音乐界的大人物。"
+          },
+          {
+            "en": "The conference invited a big name from the technology industry to give the opening speech.",
+            "role": "ext",
+            "zh": "会议邀请了一位科技行业的知名人士致开幕词。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə bɪɡ neɪm/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a big nugget of gold": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一大块天然金块",
+          "en": "a large lump of natural gold"
+        },
+        "sentences": [
+          {
+            "en": "The miner found a big nugget of gold in the river.",
+            "role": "basic",
+            "zh": "矿工在河里发现了一大块天然金块。"
+          },
+          {
+            "en": "A big nugget of gold was put on display at the museum, attracting visitors from all over the country.",
+            "role": "ext",
+            "zh": "一大块天然金块在博物馆展出，吸引了来自全国各地的游客。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bɪɡ ˈnʌɡɪt əv ɡəʊld/",
+      "us": "/ə bɪɡ ˈnʌɡɪt əv ɡoʊld/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a big panda": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一只大熊猫",
+          "en": "a large black-and-white bear from China"
+        },
+        "sentences": [
+          {
+            "en": "A big panda is eating bamboo.",
+            "role": "basic",
+            "zh": "一只大熊猫正在吃竹子。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə ˈbɪɡ ˈpændə/"
+    },
+    "topic": "nature",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a big party": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一个热闹的聚会",
+          "en": "a large, lively party"
+        },
+        "sentences": [
+          {
+            "en": "We are going to have a big party on Saturday.",
+            "role": "basic",
+            "zh": "我们星期六要办一个热闹的聚会。"
+          },
+          {
+            "en": "After the final exam, the students organized a big party to celebrate the end of the term.",
+            "role": "ext",
+            "zh": "期末考试结束后，学生们组织了一个热闹的聚会来庆祝学期结束。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bɪɡ ˈpɑːti/",
+      "us": "/ə bɪɡ ˈpɑrti/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a big playground": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一个大操场",
+          "en": "a large playground"
+        },
+        "sentences": [
+          {
+            "en": "Our school has a big playground.",
+            "role": "basic",
+            "zh": "我们学校有一个大操场。"
+          },
+          {
+            "en": "The children were excited to see a big playground behind the new library.",
+            "role": "ext",
+            "zh": "孩子们看到新图书馆后面有一个大操场，都很兴奋。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə bɪɡ ˈpleɪɡraʊnd/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a big success": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一次巨大的成功",
+          "en": "something that is very successful"
+        },
+        "sentences": [
+          {
+            "en": "The school concert was a big success.",
+            "role": "basic",
+            "zh": "学校的音乐会非常成功。"
+          },
+          {
+            "en": "Despite the bad weather, the charity run turned out to be a big success and raised more money than expected.",
+            "role": "ext",
+            "zh": "尽管天气不好，这场慈善跑仍然大获成功，筹到的钱比预期还多。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə bɪɡ səkˈses/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a big tiger": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一只大老虎",
+          "en": "a large tiger"
+        },
+        "sentences": [
+          {
+            "en": "A big tiger is sleeping under the tree.",
+            "role": "basic",
+            "zh": "一只大老虎正在树下睡觉。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈbɪɡ ˈtaɪɡə(r)/",
+      "us": "/ə ˈbɪɡ ˈtaɪɡər/"
+    },
+    "topic": "nature",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bird": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一只鸟",
+          "en": "one bird"
+        },
+        "sentences": [
+          {
+            "en": "A bird is singing in the tree.",
+            "role": "basic",
+            "zh": "一只鸟正在树上唱歌。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bɜːd/",
+      "us": "/ə bɜrd/"
+    },
+    "topic": "nature",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bird's eye view": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鸟瞰；从高处俯瞰的全景",
+          "en": "a view of something from a high position, giving a general picture of it"
+        },
+        "sentences": [
+          {
+            "en": "From the top of the hill, we had a bird's eye view of the town.",
+            "role": "basic",
+            "zh": "从山顶上，我们鸟瞰了整个小镇。"
+          },
+          {
+            "en": "The report gives readers a bird's eye view of the company's financial situation.",
+            "role": "ext",
+            "zh": "这份报告让读者对公司的财务状况有一个总体了解。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bɜːdz aɪ vjuː/",
+      "us": "/ə bɜːrdz aɪ vjuː/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bird's eye view of sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鸟瞰；俯视；概览",
+          "en": "a view from high above, or a general overview of something"
+        },
+        "sentences": [
+          {
+            "en": "From the top of the hill, we had a bird's eye view of the town.",
+            "role": "basic",
+            "zh": "从山顶上，我们鸟瞰了整个小镇。"
+          },
+          {
+            "en": "The report gives readers a bird's eye view of the company's recent progress.",
+            "role": "ext",
+            "zh": "这份报告让读者对该公司近期的进展有一个概览。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˌbɜːdz aɪ ˈvjuː əv ˈsʌmθɪŋ/",
+      "us": "/ə ˌbɜːrdz aɪ ˈvjuː əv ˈsʌmθɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a birthday card for you": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "给你的一张生日贺卡",
+          "en": "a birthday card intended for you"
+        },
+        "sentences": [
+          {
+            "en": "Here is a birthday card for you.",
+            "role": "basic",
+            "zh": "这是给你的一张生日贺卡。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈbɜːθdeɪ kɑːd fɔː juː/",
+      "us": "/ə ˈbɜːrθdeɪ kɑːrd fɔːr juː/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bit": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "稍微；有点儿",
+          "en": "slightly; to a small degree"
+        },
+        "sentences": [
+          {
+            "en": "I'm a bit tired today.",
+            "role": "basic",
+            "zh": "我今天有点儿累。"
+          },
+          {
+            "en": "The soup is a bit too salty for my taste.",
+            "role": "ext",
+            "zh": "这汤对我来说有点儿太咸了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə bɪt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bit deaf": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有点聋的；听力不太好",
+          "en": "slightly deaf; having somewhat poor hearing"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather is a bit deaf, so we speak loudly to him.",
+            "role": "basic",
+            "zh": "我爷爷有点聋，所以我们跟他说话声音很大。"
+          },
+          {
+            "en": "Because she is a bit deaf, she often turns up the volume when watching TV.",
+            "role": "ext",
+            "zh": "因为她听力不太好，看电视时经常把音量调大。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə bɪt def/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bit of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一点；少量",
+          "en": "a small amount of something"
+        },
+        "sentences": [
+          {
+            "en": "I need a bit of water.",
+            "role": "basic",
+            "zh": "我需要一点水。"
+          },
+          {
+            "en": "She added a bit of salt to the soup before serving it.",
+            "role": "ext",
+            "zh": "上汤前，她往汤里加了一点盐。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə bɪt əv/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bit of everything": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "什么都有一点；各种东西都有一点",
+          "en": "a small amount of many different things"
+        },
+        "sentences": [
+          {
+            "en": "The shop sells a bit of everything.",
+            "role": "basic",
+            "zh": "这家店什么都卖一点。"
+          },
+          {
+            "en": "The buffet offers a bit of everything, so everyone can find something they like.",
+            "role": "ext",
+            "zh": "自助餐什么都有一些，所以每个人都能找到自己喜欢的东西。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə bɪt əv ˈevrɪθɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bit of mess": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有点乱；有些凌乱",
+          "en": "a slightly messy or untidy situation or state"
+        },
+        "sentences": [
+          {
+            "en": "My desk is a bit of mess after I finish my homework.",
+            "role": "basic",
+            "zh": "我做完作业后，书桌有点乱。"
+          },
+          {
+            "en": "The kitchen was a bit of mess after we cooked dinner, so we cleaned it together.",
+            "role": "ext",
+            "zh": "我们做完晚饭后厨房有点乱，所以一起收拾了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə bɪt əv mes/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bit slow": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有点慢；稍慢",
+          "en": "slightly slow; a little slow"
+        },
+        "sentences": [
+          {
+            "en": "The bus is a bit slow today.",
+            "role": "basic",
+            "zh": "今天的公交车有点慢。"
+          },
+          {
+            "en": "The old computer is a bit slow when I open several programs at once.",
+            "role": "ext",
+            "zh": "这台旧电脑同时打开几个程序时有点慢。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə bɪt sloʊ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bite of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一口；一点点",
+          "en": "a small amount of food taken into the mouth at one time; a small amount"
+        },
+        "sentences": [
+          {
+            "en": "She took a bite of the apple.",
+            "role": "basic",
+            "zh": "她咬了一口苹果。"
+          },
+          {
+            "en": "After a long morning, he was so hungry that he ate a bite of bread before the meeting.",
+            "role": "ext",
+            "zh": "忙了一上午后，他饿得在开会前吃了一小口面包。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə baɪt ɒv/",
+      "us": "/ə baɪt əv/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bite of china": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《舌尖上的中国》：一部介绍中国饮食文化的纪录片",
+          "en": "A Bite of China: a documentary series about Chinese food culture"
+        },
+        "sentences": [
+          {
+            "en": "My mother watched A Bite of China last night.",
+            "role": "basic",
+            "zh": "我妈妈昨晚看了《舌尖上的中国》。"
+          },
+          {
+            "en": "After watching A Bite of China, many viewers wanted to try the local dishes shown in the series.",
+            "role": "ext",
+            "zh": "看完《舌尖上的中国》后，许多观众都想尝尝片中展示的地方菜。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/eɪ baɪt əv ˈtʃaɪnə/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a black sheep": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "害群之马；给家庭或群体带来羞耻的人",
+          "en": "a person who is considered different from and often disapproved of by the other members of a family or group"
+        },
+        "sentences": [
+          {
+            "en": "Tom is a black sheep in his family.",
+            "role": "basic",
+            "zh": "汤姆是他家里的害群之马。"
+          },
+          {
+            "en": "Although he was once seen as a black sheep, he later proved that he could be responsible.",
+            "role": "ext",
+            "zh": "尽管他曾被视为害群之马，但后来证明他也能有责任心。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə blæk ʃiːp/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a blackboard": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "黑板",
+          "en": "a dark board used for writing or drawing with chalk, especially in a classroom"
+        },
+        "sentences": [
+          {
+            "en": "The teacher wrote the new words on the blackboard.",
+            "role": "basic",
+            "zh": "老师在黑板上写下了新单词。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈblækbɔːd/",
+      "us": "/ˈblækbɔːrd/"
+    },
+    "topic": "education",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a blanket": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一条毯子；毯子",
+          "en": "a thick, soft piece of cloth used for keeping warm"
+        },
+        "sentences": [
+          {
+            "en": "She put a blanket over the baby.",
+            "role": "basic",
+            "zh": "她给婴儿盖上了一条毯子。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə ˈblæŋkɪt/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a blender": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "搅拌机；果汁机",
+          "en": "a machine used for mixing or crushing food and drinks"
+        },
+        "sentences": [
+          {
+            "en": "We need a blender to make fruit juice.",
+            "role": "basic",
+            "zh": "我们需要一台搅拌机来做果汁。"
+          },
+          {
+            "en": "She bought a blender so she could make smoothies at home.",
+            "role": "ext",
+            "zh": "她买了一台搅拌机，这样就能在家做冰沙了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈblendə(r)/",
+      "us": "/ə ˈblendər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a block of flats with several storeys": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一幢有几层楼的公寓楼",
+          "en": "a multi-storey apartment building"
+        },
+        "sentences": [
+          {
+            "en": "They live in a block of flats with several storeys near the station.",
+            "role": "basic",
+            "zh": "他们住在车站附近一幢有几层楼的公寓楼里。"
+          },
+          {
+            "en": "The council approved plans to replace the old houses with a block of flats with several storeys.",
+            "role": "ext",
+            "zh": "市议会批准了用一幢有几层楼的公寓楼取代旧房屋的计划。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə blɒk əv flæts wɪð ˈsevrəl ˈstɔːrɪs/",
+      "us": "/ə blɑːk əv flæts wɪð ˈsevrəl ˈstɔːriz/"
+    },
+    "topic": "city",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a blouse": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一件女式衬衫",
+          "en": "a woman's shirt"
+        },
+        "sentences": [
+          {
+            "en": "She bought a blouse for work.",
+            "role": "basic",
+            "zh": "她买了一件上班穿的女式衬衫。"
+          },
+          {
+            "en": "The white blouse matches her blue skirt perfectly.",
+            "role": "ext",
+            "zh": "那件白色女式衬衫和她的蓝裙子很搭。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə blaʊz/",
+      "us": "/ə blaʊs/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a blueberry": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一颗蓝莓",
+          "en": "one blueberry"
+        },
+        "sentences": [
+          {
+            "en": "She put a blueberry in her mouth.",
+            "role": "basic",
+            "zh": "她把一颗蓝莓放进嘴里。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈbluːbəri/",
+      "us": "/ə ˈbluːberi/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a board": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一块板；一块木板",
+          "en": "a flat piece of wood or other hard material"
+        },
+        "sentences": [
+          {
+            "en": "He put a board on the table.",
+            "role": "basic",
+            "zh": "他把一块板放在桌子上。"
+          },
+          {
+            "en": "The workers used a board to cover the hole in the floor.",
+            "role": "ext",
+            "zh": "工人们用一块板盖住了地板上的洞。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bɔːd/",
+      "us": "/ə bɔːrd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a board game": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "棋盘游戏",
+          "en": "a game played on a board, often with pieces or cards"
+        },
+        "sentences": [
+          {
+            "en": "We played a board game after dinner.",
+            "role": "basic",
+            "zh": "晚饭后我们玩了一个棋盘游戏。"
+          },
+          {
+            "en": "A board game can be a fun way to spend time with friends on a rainy afternoon.",
+            "role": "ext",
+            "zh": "在下雨的下午，棋盘游戏可以成为与朋友共度时光的有趣方式。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bɔːd ɡeɪm/",
+      "us": "/ə bɔːrd ɡeɪm/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a boat": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一条小船；一艘船",
+          "en": "a small vessel used for traveling on water"
+        },
+        "sentences": [
+          {
+            "en": "We saw a boat on the lake.",
+            "role": "basic",
+            "zh": "我们在湖上看到一条小船。"
+          },
+          {
+            "en": "The family rented a boat to explore the river.",
+            "role": "ext",
+            "zh": "这家人租了一条船去探索这条河。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bəʊt/",
+      "us": "/ə boʊt/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a body of water": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一片水域",
+          "en": "an area of water such as a lake, river, or sea"
+        },
+        "sentences": [
+          {
+            "en": "There is a body of water behind the school.",
+            "role": "basic",
+            "zh": "学校后面有一片水域。"
+          },
+          {
+            "en": "The map shows a large body of water to the north of the city.",
+            "role": "ext",
+            "zh": "地图显示城市北面有一大片水域。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈbɒdi əv ˈwɔːtə(r)/",
+      "us": "/ə ˈbɑːdi əv ˈwɔːtər/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a book": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一本书",
+          "en": "one book"
+        },
+        "sentences": [
+          {
+            "en": "I bought a book yesterday.",
+            "role": "basic",
+            "zh": "我昨天买了一本书。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə bʊk/"
+    },
+    "topic": "education",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a book shop": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "书店",
+          "en": "a shop that sells books"
+        },
+        "sentences": [
+          {
+            "en": "There is a book shop near my school.",
+            "role": "basic",
+            "zh": "我学校附近有一家书店。"
+          },
+          {
+            "en": "She spent the whole afternoon in a book shop looking for a present for her father.",
+            "role": "ext",
+            "zh": "她整个下午都待在一家书店里，为父亲挑选礼物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈbʊk ʃɒp/",
+      "us": "/ə ˈbʊk ʃɑːp/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bookshelf": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "书架",
+          "en": "a piece of furniture with shelves for holding books"
+        },
+        "sentences": [
+          {
+            "en": "There is a bookshelf in my room.",
+            "role": "basic",
+            "zh": "我的房间里有一个书架。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbʊkʃelf/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bottle of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一瓶（用于表示瓶装液体的数量）",
+          "en": "a quantity of liquid contained in one bottle"
+        },
+        "sentences": [
+          {
+            "en": "She bought a bottle of water at the station.",
+            "role": "basic",
+            "zh": "她在车站买了一瓶水。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈbɒtl ɒv/",
+      "us": "/ə ˈbɑːtl ʌv/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bottle of ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一瓶……",
+          "en": "a container filled with a particular liquid or substance"
+        },
+        "sentences": [
+          {
+            "en": "She bought a bottle of water at the station.",
+            "role": "basic",
+            "zh": "她在车站买了一瓶水。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈbɒt(ə)l əv/",
+      "us": "/ə ˈbɑːt(ə)l əv/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bottle of cola": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一瓶可乐",
+          "en": "one bottle of cola"
+        },
+        "sentences": [
+          {
+            "en": "I bought a bottle of cola at the shop.",
+            "role": "basic",
+            "zh": "我在商店买了一瓶可乐。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈbɒtl əv ˈkəʊlə/",
+      "us": "/ə ˈbɑːtl əv ˈkoʊlə/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bottle of juice": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一瓶果汁",
+          "en": "a bottle containing juice"
+        },
+        "sentences": [
+          {
+            "en": "She bought a bottle of juice at the shop.",
+            "role": "basic",
+            "zh": "她在商店买了一瓶果汁。"
+          },
+          {
+            "en": "After the long run, he drank a bottle of juice to cool down.",
+            "role": "ext",
+            "zh": "长跑之后，他喝了一瓶果汁来降温。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈbɒtəl əv dʒuːs/",
+      "us": "/ə ˈbɑːtəl əv dʒuːs/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bottle of ketchup": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一瓶番茄酱",
+          "en": "one bottle of ketchup"
+        },
+        "sentences": [
+          {
+            "en": "We need a bottle of ketchup for the fries.",
+            "role": "basic",
+            "zh": "我们吃薯条需要一瓶番茄酱。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈbɒt(ə)l əv ˈketʃəp/",
+      "us": "/ə ˈbɑːt(ə)l əv ˈketʃəp/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bottle of lemonade": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一瓶柠檬汽水",
+          "en": "a bottle containing lemonade"
+        },
+        "sentences": [
+          {
+            "en": "She bought a bottle of lemonade at the shop.",
+            "role": "basic",
+            "zh": "她在商店买了一瓶柠檬汽水。"
+          },
+          {
+            "en": "After the long walk, we shared a bottle of lemonade in the shade.",
+            "role": "ext",
+            "zh": "走了很长一段路后，我们在阴凉处分享了一瓶柠檬汽水。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈbɒtl əv ˌleməˈneɪd/",
+      "us": "/ə ˈbɑːtl əv ˌleməˈneɪd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bottle of perfume": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一瓶香水",
+          "en": "a bottle containing perfume"
+        },
+        "sentences": [
+          {
+            "en": "She bought a bottle of perfume for her mother.",
+            "role": "basic",
+            "zh": "她给妈妈买了一瓶香水。"
+          },
+          {
+            "en": "A bottle of perfume was wrapped in tissue paper and placed in the gift box.",
+            "role": "ext",
+            "zh": "一瓶香水用薄纸包好，放进了礼盒里。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈbɒtl əv ˈpɜːfjuːm/",
+      "us": "/ə ˈbɑːtl əv pərˈfjuːm/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bottle of water": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一瓶水",
+          "en": "a bottle containing water"
+        },
+        "sentences": [
+          {
+            "en": "Can I have a bottle of water, please?",
+            "role": "basic",
+            "zh": "请给我一瓶水，好吗？"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈbɒt(ə)l əv ˈwɔːtə(r)/",
+      "us": "/ə ˈbɑːt(ə)l əv ˈwɔːtər/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a boutique": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "精品店",
+          "en": "a small shop that sells fashionable or expensive clothes and other goods"
+        },
+        "sentences": [
+          {
+            "en": "She bought a scarf at a boutique near the station.",
+            "role": "basic",
+            "zh": "她在车站附近的一家精品店买了一条围巾。"
+          },
+          {
+            "en": "The street is known for a boutique that sells handmade jewelry and local designer clothes.",
+            "role": "ext",
+            "zh": "这条街因一家出售手工珠宝和本地设计师服装的精品店而闻名。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə buːˈtiːk/",
+      "us": "/ə buˈtik/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bow tie": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蝴蝶结领带",
+          "en": "a necktie tied in the shape of a bow"
+        },
+        "sentences": [
+          {
+            "en": "He wore a bow tie to the party.",
+            "role": "basic",
+            "zh": "他戴着蝴蝶结领带去参加聚会。"
+          },
+          {
+            "en": "For the formal dinner, she chose a dark suit and a red bow tie.",
+            "role": "ext",
+            "zh": "为了参加正式晚宴，她选了一套深色西装和一条红色蝴蝶结领带。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌbəʊ ˈtaɪ/",
+      "us": "/ˌboʊ ˈtaɪ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bowl": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一个碗",
+          "en": "one bowl"
+        },
+        "sentences": [
+          {
+            "en": "There is a bowl on the table.",
+            "role": "basic",
+            "zh": "桌子上有一个碗。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bəʊl/",
+      "us": "/ə boʊl/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bowl of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一碗……",
+          "en": "the amount of food or liquid that fills a bowl"
+        },
+        "sentences": [
+          {
+            "en": "I ate a bowl of rice for lunch.",
+            "role": "basic",
+            "zh": "我午饭吃了一碗米饭。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bəʊl əv/",
+      "us": "/ə boʊl əv/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bowl of cereal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一碗麦片",
+          "en": "a bowl filled with cereal, usually eaten for breakfast"
+        },
+        "sentences": [
+          {
+            "en": "I have a bowl of cereal for breakfast every morning.",
+            "role": "basic",
+            "zh": "我每天早上吃一碗麦片当早餐。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bəʊl əv ˈsɪəriəl/",
+      "us": "/ə boʊl əv ˈsɪriəl/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bowl of corn": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一碗玉米",
+          "en": "a bowl filled with corn"
+        },
+        "sentences": [
+          {
+            "en": "She ate a bowl of corn for breakfast.",
+            "role": "basic",
+            "zh": "她早餐吃了一碗玉米。"
+          },
+          {
+            "en": "After the long walk, he warmed up with a bowl of corn soup.",
+            "role": "ext",
+            "zh": "走了很长一段路后，他喝了一碗玉米汤暖身。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bəʊl əv kɔːn/",
+      "us": "/ə boʊl əv kɔːrn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bowl of noodles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一碗面条",
+          "en": "a bowl containing noodles, usually served as a meal"
+        },
+        "sentences": [
+          {
+            "en": "I ordered a bowl of noodles for lunch.",
+            "role": "basic",
+            "zh": "我午饭点了一碗面条。"
+          },
+          {
+            "en": "After walking in the cold rain, she warmed herself up with a bowl of noodles at a small shop near the station.",
+            "role": "ext",
+            "zh": "在冷雨中走了一阵后，她在车站附近的小店里吃了一碗面条暖暖身子。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bəʊl əv ˈnuːd(ə)lz/",
+      "us": "/ə boʊl əv ˈnuːdəlz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bowl of porridge": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一碗粥",
+          "en": "a bowl filled with porridge"
+        },
+        "sentences": [
+          {
+            "en": "I had a bowl of porridge for breakfast.",
+            "role": "basic",
+            "zh": "我早餐吃了一碗粥。"
+          },
+          {
+            "en": "On cold mornings, a bowl of porridge is a warm and comforting start to the day.",
+            "role": "ext",
+            "zh": "在寒冷的早晨，一碗粥是一天温暖而舒适的开始。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bəʊl əv ˈpɒrɪdʒ/",
+      "us": "/ə boʊl əv ˈpɔːrɪdʒ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bowl of rice": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一碗米饭",
+          "en": "a bowl filled with rice"
+        },
+        "sentences": [
+          {
+            "en": "I ate a bowl of rice for lunch.",
+            "role": "basic",
+            "zh": "我午饭吃了一碗米饭。"
+          },
+          {
+            "en": "After the long walk, he ordered a bowl of rice and some vegetables.",
+            "role": "ext",
+            "zh": "走了很长一段路后，他点了一碗米饭和一些蔬菜。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈbəʊl əv raɪs/",
+      "us": "/ə ˈboʊl əv raɪs/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bowl of salad": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一碗沙拉",
+          "en": "a bowl containing salad"
+        },
+        "sentences": [
+          {
+            "en": "I had a bowl of salad for lunch.",
+            "role": "basic",
+            "zh": "我午餐吃了一碗沙拉。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bəʊl əv ˈsæləd/",
+      "us": "/ə boʊl əv ˈsæləd/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bowl of soup": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一碗汤",
+          "en": "a bowl containing soup"
+        },
+        "sentences": [
+          {
+            "en": "She had a bowl of soup for lunch.",
+            "role": "basic",
+            "zh": "她午饭喝了一碗汤。"
+          },
+          {
+            "en": "After walking in the cold rain, he warmed up with a bowl of soup at the small café.",
+            "role": "ext",
+            "zh": "在冷雨中走了一段路后，他在那家小咖啡馆喝了一碗汤暖身子。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bəʊl əv suːp/",
+      "us": "/ə boʊl əv suːp/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bowl of water": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一碗水",
+          "en": "a bowl containing water"
+        },
+        "sentences": [
+          {
+            "en": "The cat is drinking from a bowl of water.",
+            "role": "basic",
+            "zh": "那只猫正在喝一碗水。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bəʊl əv ˈwɔːtə(r)/",
+      "us": "/ə boʊl əv ˈwɔːtər/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a box": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一个盒子；一盒",
+          "en": "one box; a container or a box of something"
+        },
+        "sentences": [
+          {
+            "en": "There is a box on the table.",
+            "role": "basic",
+            "zh": "桌子上有一个盒子。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈbɒks/",
+      "us": "/ə ˈbɑːks/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a box of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一盒；一箱",
+          "en": "a container filled with a particular quantity of something"
+        },
+        "sentences": [
+          {
+            "en": "She bought a box of chocolates for her friend.",
+            "role": "basic",
+            "zh": "她给朋友买了一盒巧克力。"
+          },
+          {
+            "en": "He carried a box of books up the stairs.",
+            "role": "ext",
+            "zh": "他搬着一箱书上楼。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bɒkss əv/",
+      "us": "/ə bɑːks ʌv/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g4b-2026"
+  },
+  "a box of candies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一盒糖果",
+          "en": "a box containing candies"
+        },
+        "sentences": [
+          {
+            "en": "She bought a box of candies for her little brother.",
+            "role": "basic",
+            "zh": "她给弟弟买了一盒糖果。"
+          },
+          {
+            "en": "He gave his grandmother a box of candies when he visited her during the holiday.",
+            "role": "ext",
+            "zh": "假期去看望奶奶时，他给她带了一盒糖果。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈbɒks əv ˈkændiz/",
+      "us": "/ə ˈbɑːks əv ˈkændiz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a box of cereal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一盒麦片",
+          "en": "a box containing cereal"
+        },
+        "sentences": [
+          {
+            "en": "I bought a box of cereal at the supermarket.",
+            "role": "basic",
+            "zh": "我在超市买了一盒麦片。"
+          },
+          {
+            "en": "She opened a box of cereal and poured some into a bowl for breakfast.",
+            "role": "ext",
+            "zh": "她打开一盒麦片，倒了一些到碗里当早餐。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bɒks əv ˈsɪəriəl/",
+      "us": "/ə bɑːks əv ˈsɪriəl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a box of chicken wings": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一盒鸡翅",
+          "en": "a box containing chicken wings"
+        },
+        "sentences": [
+          {
+            "en": "We ordered a box of chicken wings for dinner.",
+            "role": "basic",
+            "zh": "我们晚餐点了一盒鸡翅。"
+          },
+          {
+            "en": "The restaurant gave us a box of chicken wings with two dipping sauces.",
+            "role": "ext",
+            "zh": "餐厅给了我们一盒鸡翅，还配了两种蘸酱。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bɒks əv ˈtʃɪkɪn wɪŋz/",
+      "us": "/ə bɑːks əv ˈtʃɪkən wɪŋz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a box of crayons": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一盒蜡笔",
+          "en": "a box containing crayons"
+        },
+        "sentences": [
+          {
+            "en": "She bought a box of crayons for her little brother.",
+            "role": "basic",
+            "zh": "她给弟弟买了一盒蜡笔。"
+          },
+          {
+            "en": "The teacher handed each group a box of crayons before the art lesson began.",
+            "role": "ext",
+            "zh": "美术课开始前，老师给每个小组发了一盒蜡笔。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bɒks əv ˈkreɪənz/",
+      "us": "/ə bɑːks əv ˈkreɪənz/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a box of eggs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一盒鸡蛋",
+          "en": "a box containing eggs"
+        },
+        "sentences": [
+          {
+            "en": "I bought a box of eggs at the supermarket.",
+            "role": "basic",
+            "zh": "我在超市买了一盒鸡蛋。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bɒks əv eɡz/",
+      "us": "/ə bɑːks əv eɡz/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a box of sweets": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一盒糖果",
+          "en": "a box containing sweets"
+        },
+        "sentences": [
+          {
+            "en": "She bought a box of sweets for her grandmother.",
+            "role": "basic",
+            "zh": "她给奶奶买了一盒糖果。"
+          },
+          {
+            "en": "He brought a box of sweets to the office to celebrate his promotion.",
+            "role": "ext",
+            "zh": "他带了一盒糖果到办公室庆祝自己升职。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bɒks əv swiːts/",
+      "us": "/ə bɑːks əv swiːts/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a box office hit": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "票房大卖的作品（尤指电影）",
+          "en": "a film or other work that is very successful at the box office"
+        },
+        "sentences": [
+          {
+            "en": "The new cartoon is a box office hit.",
+            "role": "basic",
+            "zh": "这部新动画片是一部票房大卖的作品。"
+          },
+          {
+            "en": "After weeks of promotion, the low-budget drama became an unexpected box office hit.",
+            "role": "ext",
+            "zh": "经过数周宣传，这部低成本剧情片出人意料地成为票房大卖的作品。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bɒks ˈɒfɪs hɪt/",
+      "us": "/ə bɑks ˈɔfɪs hɪt/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bracelet": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "手镯；手链",
+          "en": "a piece of jewelry worn around the wrist"
+        },
+        "sentences": [
+          {
+            "en": "She is wearing a silver bracelet.",
+            "role": "basic",
+            "zh": "她戴着一只银手镯。"
+          },
+          {
+            "en": "He bought a bracelet for his mother as a birthday gift.",
+            "role": "ext",
+            "zh": "他给妈妈买了一条手链作为生日礼物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbreɪslət/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bridge": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一座桥；桥",
+          "en": "a structure built over a river, road, etc. so that people or vehicles can cross it"
+        },
+        "sentences": [
+          {
+            "en": "There is a bridge over the river.",
+            "role": "basic",
+            "zh": "河上有一座桥。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə brɪdʒ/"
+    },
+    "topic": "city",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bridge over the stream": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "横跨小溪的桥",
+          "en": "a bridge that crosses over a stream"
+        },
+        "sentences": [
+          {
+            "en": "There is a bridge over the stream near our house.",
+            "role": "basic",
+            "zh": "我们家附近的小溪上有一座桥。"
+          },
+          {
+            "en": "After the heavy rain, the old bridge over the stream was too dangerous to cross.",
+            "role": "ext",
+            "zh": "大雨过后，横跨小溪的那座旧桥太危险，无法通行。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə brɪdʒ ˈəʊvə ðə striːm/",
+      "us": "/ə brɪdʒ ˈoʊvɚ ðə striːm/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a brief history of time": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《时间简史》（史蒂芬·霍金所著科普图书）",
+          "en": "the title of Stephen Hawking's popular science book about the universe and time"
+        },
+        "sentences": [
+          {
+            "en": "My brother is reading A Brief History of Time.",
+            "role": "basic",
+            "zh": "我哥哥正在读《时间简史》。"
+          },
+          {
+            "en": "A Brief History of Time made complex ideas about the universe easier for general readers to understand.",
+            "role": "ext",
+            "zh": "《时间简史》让普通读者更容易理解关于宇宙的复杂概念。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə ˌbriːf ˈhɪstəri əv ˈtaɪm/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bright future": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "光明的前途；美好的未来",
+          "en": "a promising and successful future"
+        },
+        "sentences": [
+          {
+            "en": "She works hard because she wants a bright future.",
+            "role": "basic",
+            "zh": "她努力工作，因为她想要一个光明的未来。"
+          },
+          {
+            "en": "With good education and steady effort, these young people can look forward to a bright future.",
+            "role": "ext",
+            "zh": "凭借良好的教育和持续的努力，这些年轻人可以期待一个光明的未来。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə braɪt ˈfjuːtʃər/"
+    },
+    "topic": "thinking",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bright light": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一道亮光；明亮的光",
+          "en": "a strong, clear light"
+        },
+        "sentences": [
+          {
+            "en": "A bright light came from the window.",
+            "role": "basic",
+            "zh": "一道亮光从窗户照进来。"
+          },
+          {
+            "en": "In the dark room, a bright light suddenly appeared and made everyone look up.",
+            "role": "ext",
+            "zh": "在黑暗的房间里，一道亮光突然出现，让大家都抬起了头。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə braɪt laɪt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a brilliant day out": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一次非常愉快的外出",
+          "en": "a very enjoyable day spent away from home"
+        },
+        "sentences": [
+          {
+            "en": "We had a brilliant day out at the zoo.",
+            "role": "basic",
+            "zh": "我们在动物园度过了非常愉快的一天。"
+          },
+          {
+            "en": "The whole family agreed that the trip to the seaside was a brilliant day out.",
+            "role": "ext",
+            "zh": "全家人都认为这次海边之行是一次非常愉快的外出。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə ˈbrɪljənt deɪ aʊt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a brilliant hobby": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一项极好的爱好",
+          "en": "a very good or enjoyable hobby"
+        },
+        "sentences": [
+          {
+            "en": "Photography is a brilliant hobby for me.",
+            "role": "basic",
+            "zh": "摄影对我来说是一项极好的爱好。"
+          },
+          {
+            "en": "Gardening became a brilliant hobby for her after she moved to the countryside.",
+            "role": "ext",
+            "zh": "搬到乡下后，园艺成了她的一项极好的爱好。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈbrɪljənt ˈhɒbi/",
+      "us": "/ə ˈbrɪljənt ˈhɑːbi/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a british singer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一位英国歌手",
+          "en": "a singer who is British"
+        },
+        "sentences": [
+          {
+            "en": "She is a British singer.",
+            "role": "basic",
+            "zh": "她是一位英国歌手。"
+          },
+          {
+            "en": "A British singer performed at the concert last night.",
+            "role": "ext",
+            "zh": "昨晚一位英国歌手在音乐会上演出。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈbrɪtɪʃ ˈsɪŋə/",
+      "us": "/ə ˈbrɪtɪʃ ˈsɪŋər/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a broken arm": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "手臂骨折",
+          "en": "an arm that has a broken bone"
+        },
+        "sentences": [
+          {
+            "en": "He has a broken arm and cannot write.",
+            "role": "basic",
+            "zh": "他手臂骨折了，不能写字。"
+          },
+          {
+            "en": "After falling off his bike, Tom went to the hospital with a broken arm.",
+            "role": "ext",
+            "zh": "汤姆从自行车上摔下来后，手臂骨折，去了医院。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈbrəʊkən ɑːm/",
+      "us": "/ə ˈbroʊkən ɑːrm/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a broken arrow": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一支断了的箭",
+          "en": "an arrow that is broken"
+        },
+        "sentences": [
+          {
+            "en": "The boy found a broken arrow on the ground.",
+            "role": "basic",
+            "zh": "男孩在地上发现了一支断了的箭。"
+          },
+          {
+            "en": "In the museum, a broken arrow from an old battle is displayed beside the soldiers' helmets.",
+            "role": "ext",
+            "zh": "博物馆里，一支来自古代战役的断箭陈列在士兵头盔旁边。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈbrəʊkən ˈærəʊ/",
+      "us": "/ə ˈbroʊkən ˈæroʊ/"
+    },
+    "topic": "history",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a broken bottle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一个破瓶子；一个打碎的瓶子",
+          "en": "a bottle that has been broken"
+        },
+        "sentences": [
+          {
+            "en": "There is a broken bottle on the floor.",
+            "role": "basic",
+            "zh": "地板上有一个破瓶子。"
+          },
+          {
+            "en": "The cleaner carefully picked up a broken bottle and put it in the bin.",
+            "role": "ext",
+            "zh": "清洁工小心地捡起一个破瓶子，把它放进了垃圾桶。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈbrəʊkən ˈbɒtl/",
+      "us": "/ə ˈbroʊkən ˈbɑːtl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a broken vase": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一个破了的花瓶",
+          "en": "a vase that is broken"
+        },
+        "sentences": [
+          {
+            "en": "There is a broken vase on the table.",
+            "role": "basic",
+            "zh": "桌子上有一个破了的花瓶。"
+          },
+          {
+            "en": "She carefully swept up the pieces of a broken vase before anyone stepped on them.",
+            "role": "ext",
+            "zh": "她小心地把破花瓶的碎片扫起来，以免有人踩到。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈbrəʊkən veɪs/",
+      "us": "/ə ˈbroʊkən veɪs/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a brown beard": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "棕色的胡子",
+          "en": "a beard that is brown in color"
+        },
+        "sentences": [
+          {
+            "en": "The man has a brown beard.",
+            "role": "basic",
+            "zh": "那个男人留着棕色的胡子。"
+          },
+          {
+            "en": "In the old photograph, my grandfather has a brown beard and a warm smile.",
+            "role": "ext",
+            "zh": "在那张老照片里，我祖父留着棕色的胡子，笑容温暖。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə braʊn bɪəd/",
+      "us": "/ə braʊn bɪrd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a brown paper bag": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一个牛皮纸袋",
+          "en": "a bag made of brown paper"
+        },
+        "sentences": [
+          {
+            "en": "She put the apples in a brown paper bag.",
+            "role": "basic",
+            "zh": "她把苹果放进一个牛皮纸袋里。"
+          },
+          {
+            "en": "The shop assistant handed me a brown paper bag for the bread.",
+            "role": "ext",
+            "zh": "店员递给我一个牛皮纸袋装面包。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə braʊn ˈpeɪpə bæɡ/",
+      "us": "/ə braʊn ˈpeɪpər bæɡ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a brown patch": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一处棕色斑块",
+          "en": "a small area that is brown in color"
+        },
+        "sentences": [
+          {
+            "en": "There is a brown patch on the wall.",
+            "role": "basic",
+            "zh": "墙上有一处棕色斑块。"
+          },
+          {
+            "en": "After the rain, a brown patch appeared in the middle of the lawn.",
+            "role": "ext",
+            "zh": "雨后，草坪中间出现了一处棕色斑块。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə braʊn pætʃ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a brush": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一把刷子",
+          "en": "one brush, used for cleaning, painting, or brushing hair"
+        },
+        "sentences": [
+          {
+            "en": "I need a brush to clean my shoes.",
+            "role": "basic",
+            "zh": "我需要一把刷子来刷鞋。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə brʌʃ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bubble tea shop": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "奶茶店",
+          "en": "a shop that sells bubble tea"
+        },
+        "sentences": [
+          {
+            "en": "There is a bubble tea shop near my school.",
+            "role": "basic",
+            "zh": "我学校附近有一家奶茶店。"
+          },
+          {
+            "en": "We stopped at a bubble tea shop after the movie and ordered two large drinks.",
+            "role": "ext",
+            "zh": "看完电影后，我们在一家奶茶店停下来，点了两杯大杯饮料。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈbʌbl tiː ʃɒp/",
+      "us": "/ə ˈbʌbl ti ʃɑp/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bucket": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一个水桶；一桶（的量）",
+          "en": "a container with a handle used for carrying liquids or other things; also the amount it holds"
+        },
+        "sentences": [
+          {
+            "en": "Please bring a bucket to the garden.",
+            "role": "basic",
+            "zh": "请带一个水桶到花园来。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə ˈbʌkɪt/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bumpy ride": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "颠簸的行程；比喻困难重重的过程",
+          "en": "a rough journey; also a difficult or uncertain period or process"
+        },
+        "sentences": [
+          {
+            "en": "The bus trip to the village was a bumpy ride.",
+            "role": "basic",
+            "zh": "去那个村子的巴士之旅一路颠簸。"
+          },
+          {
+            "en": "The company's first year was a bumpy ride, but it survived.",
+            "role": "ext",
+            "zh": "公司第一年历经波折，但最终挺了过来。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə ˈbʌmpi raɪd/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bun": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一个圆面包；一个发髻",
+          "en": "a small round bread roll, or hair gathered into a round shape at the back of the head"
+        },
+        "sentences": [
+          {
+            "en": "She bought a bun for breakfast.",
+            "role": "basic",
+            "zh": "她买了一个圆面包当早餐。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə bʌn/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bunch": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一串；一束；一群",
+          "en": "a group of similar things or people together"
+        },
+        "sentences": [
+          {
+            "en": "She bought a bunch of bananas at the market.",
+            "role": "basic",
+            "zh": "她在市场上买了一串香蕉。"
+          },
+          {
+            "en": "A bunch of students gathered outside the library to discuss the project.",
+            "role": "ext",
+            "zh": "一群学生聚集在图书馆外讨论这个项目。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə bʌntʃ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bunch of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一束；一串；一群；许多",
+          "en": "a group of things or people together; also used to mean a lot of something"
+        },
+        "sentences": [
+          {
+            "en": "She bought a bunch of bananas at the market.",
+            "role": "basic",
+            "zh": "她在市场上买了一串香蕉。"
+          },
+          {
+            "en": "A bunch of students were waiting outside the classroom for the teacher.",
+            "role": "ext",
+            "zh": "一群学生正在教室外等老师。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə bʌntʃ əv/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bunch of bananas": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一串香蕉",
+          "en": "a group of bananas growing or joined together"
+        },
+        "sentences": [
+          {
+            "en": "I bought a bunch of bananas at the market.",
+            "role": "basic",
+            "zh": "我在市场上买了一串香蕉。"
+          },
+          {
+            "en": "She put a bunch of bananas in the fruit bowl so the children could help themselves.",
+            "role": "ext",
+            "zh": "她把一串香蕉放进水果碗里，好让孩子们自己拿。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bʌntʃ əv bəˈnɑːnəz/",
+      "us": "/ə bʌntʃ əv bəˈnænəz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bunch of grapes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一串葡萄",
+          "en": "a group of grapes growing or held together on one stem"
+        },
+        "sentences": [
+          {
+            "en": "She bought a bunch of grapes at the market.",
+            "role": "basic",
+            "zh": "她在市场上买了一串葡萄。"
+          },
+          {
+            "en": "We shared a bunch of grapes while sitting in the park after lunch.",
+            "role": "ext",
+            "zh": "午饭后，我们坐在公园里分享了一串葡萄。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə bʌntʃ əv ɡreɪps/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a burglar": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "入室窃贼；夜盗",
+          "en": "a person who breaks into a building to steal things"
+        },
+        "sentences": [
+          {
+            "en": "A burglar broke into our house last night.",
+            "role": "basic",
+            "zh": "昨晚有个窃贼闯进了我们家。"
+          },
+          {
+            "en": "The police caught the burglar before he could escape with the stolen jewelry.",
+            "role": "ext",
+            "zh": "警方在窃贼带着偷来的珠宝逃跑之前抓住了他。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɜːɡlə(r)/",
+      "us": "/ˈbɜːrɡlər/"
+    },
+    "topic": "society",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a burglary": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "入室盗窃（案）",
+          "en": "the crime of entering a building illegally to steal things"
+        },
+        "sentences": [
+          {
+            "en": "The police are investigating a burglary at the local shop.",
+            "role": "basic",
+            "zh": "警方正在调查当地商店发生的一起入室盗窃案。"
+          },
+          {
+            "en": "After a burglary at their apartment, the family decided to install a better security system.",
+            "role": "ext",
+            "zh": "他们的公寓遭入室盗窃后，这家人决定安装更好的安保系统。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈbɜːɡləri/",
+      "us": "/ə ˈbɜːrɡləri/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bus": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一辆公交车",
+          "en": "one bus"
+        },
+        "sentences": [
+          {
+            "en": "There is a bus outside the school.",
+            "role": "basic",
+            "zh": "学校外面有一辆公交车。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə bʌs/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bus driver": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一位公交车司机",
+          "en": "a person whose job is to drive a bus"
+        },
+        "sentences": [
+          {
+            "en": "A bus driver stopped the bus at the station.",
+            "role": "basic",
+            "zh": "一位公交车司机把公交车停在了车站。"
+          },
+          {
+            "en": "The bus driver waited patiently while an elderly passenger got on.",
+            "role": "ext",
+            "zh": "一位老年乘客上车时，公交车司机耐心地等着。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə bʌs ˈdraɪvə/",
+      "us": "/ə bʌs ˈdraɪvər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a bus stop": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "公交车站",
+          "en": "a place where buses stop to let passengers get on or off"
+        },
+        "sentences": [
+          {
+            "en": "The bus stop is near my school.",
+            "role": "basic",
+            "zh": "公交车站在我学校附近。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbʌs stɒp/",
+      "us": "/ˈbʌs stɑːp/"
+    },
+    "topic": "city",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a businessman": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "商人；生意人",
+          "en": "a man who works in business, especially one who owns or runs a company"
+        },
+        "sentences": [
+          {
+            "en": "Her father is a businessman.",
+            "role": "basic",
+            "zh": "她的父亲是一名商人。"
+          },
+          {
+            "en": "The businessman met his clients at the airport before flying to Shanghai.",
+            "role": "ext",
+            "zh": "这位商人在飞往上海之前到机场见了客户。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbɪznɪsmən/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a businesswoman": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "女商人；女企业家",
+          "en": "a woman who works in business, especially one who owns or manages a company"
+        },
+        "sentences": [
+          {
+            "en": "My aunt is a businesswoman.",
+            "role": "basic",
+            "zh": "我姑姑是一位女商人。"
+          },
+          {
+            "en": "She became a successful businesswoman after running a small shop for years.",
+            "role": "ext",
+            "zh": "她经营一家小店多年后，成为了一名成功的女商人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbɪznɪsˌwʊmən/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a busy street": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "繁忙的街道",
+          "en": "a street with a lot of traffic or people"
+        },
+        "sentences": [
+          {
+            "en": "She lives on a busy street.",
+            "role": "basic",
+            "zh": "她住在一条繁忙的街道上。"
+          },
+          {
+            "en": "The café on a busy street is always full at lunchtime.",
+            "role": "ext",
+            "zh": "那条繁忙街道上的咖啡馆在午餐时间总是坐满了人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɪzi striːt/",
+      "us": "/ˈbɪzi strit/"
+    },
+    "topic": "city",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a busy town": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "繁忙的城镇",
+          "en": "a town with a lot of activity and people"
+        },
+        "sentences": [
+          {
+            "en": "My aunt lives in a busy town near the sea.",
+            "role": "basic",
+            "zh": "我姑姑住在一个靠近海边的繁忙城镇。"
+          },
+          {
+            "en": "Although it is a busy town during the day, the streets become very quiet after dark.",
+            "role": "ext",
+            "zh": "虽然这座城镇白天很繁忙，但天黑后街道会变得非常安静。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə ˈbɪzi taʊn/"
+    },
+    "topic": "city",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a butterfly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一只蝴蝶",
+          "en": "one butterfly"
+        },
+        "sentences": [
+          {
+            "en": "A butterfly is on the flower.",
+            "role": "basic",
+            "zh": "一只蝴蝶在花上。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə ˈbʌtərflaɪ/"
+    },
+    "topic": "nature",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a button": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一颗纽扣；一个按钮",
+          "en": "one button, especially a small round object used to fasten clothes or a part pressed to operate a device"
+        },
+        "sentences": [
+          {
+            "en": "There is a button on my shirt.",
+            "role": "basic",
+            "zh": "我的衬衫上有一颗纽扣。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə ˈbʌtn/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "abandon oneself to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "沉溺于；纵情于；陷入（某种情绪或状态）",
+          "en": "to give oneself up completely to a feeling, activity, or state"
+        },
+        "sentences": [
+          {
+            "en": "She abandoned herself to grief after the loss.",
+            "role": "basic",
+            "zh": "失去亲人后，她陷入了悲痛之中。"
+          },
+          {
+            "en": "On holiday, he abandoned himself to the simple pleasures of reading and walking by the sea.",
+            "role": "ext",
+            "zh": "假期里，他尽情享受读书和海边散步的简单乐趣。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈbændən wʌnˈself tuː/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "abandon oneself to doing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "沉溺于；专心致志于（做某事）",
+          "en": "to give oneself up completely to an activity or feeling"
+        },
+        "sentences": [
+          {
+            "en": "She abandoned herself to reading and forgot the time.",
+            "role": "basic",
+            "zh": "她专心致志地读书，忘了时间。"
+          },
+          {
+            "en": "After the long trip, he abandoned himself to sleep for twelve hours.",
+            "role": "ext",
+            "zh": "长途旅行之后，他沉沉睡去，一连睡了十二个小时。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈbændən wʌnˈself tə ˈduːɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "abide by": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "遵守；信守",
+          "en": "to obey or follow a rule, law, or agreement"
+        },
+        "sentences": [
+          {
+            "en": "All students must abide by the school rules.",
+            "role": "basic",
+            "zh": "所有学生都必须遵守校规。"
+          },
+          {
+            "en": "The company promised to abide by the terms of the contract.",
+            "role": "ext",
+            "zh": "公司承诺遵守合同条款。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈbaɪd baɪ/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "able to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "能够；有能力",
+          "en": "having the ability or opportunity to do something"
+        },
+        "sentences": [
+          {
+            "en": "She is able to swim.",
+            "role": "basic",
+            "zh": "她会游泳。"
+          },
+          {
+            "en": "After months of practice, he was finally able to play the song without making any mistakes.",
+            "role": "ext",
+            "zh": "经过几个月的练习，他终于能毫无错误地演奏那首曲子了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈeɪb(ə)l tuː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "about 8 hours": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大约八小时",
+          "en": "approximately eight hours"
+        },
+        "sentences": [
+          {
+            "en": "The trip takes about 8 hours by train.",
+            "role": "basic",
+            "zh": "坐火车这趟行程大约需要八小时。"
+          },
+          {
+            "en": "After working for about 8 hours without a break, she finally sat down to rest.",
+            "role": "ext",
+            "zh": "连续工作了大约八小时没有休息后，她终于坐下来歇了歇。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˈbaʊt eɪt ˈaʊəz/",
+      "us": "/əˈbaʊt eɪt ˈaʊərz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "about half an hour": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大约半小时",
+          "en": "approximately thirty minutes"
+        },
+        "sentences": [
+          {
+            "en": "The bus ride takes about half an hour.",
+            "role": "basic",
+            "zh": "坐公交车大约需要半小时。"
+          },
+          {
+            "en": "After waiting about half an hour in the rain, we finally got a taxi.",
+            "role": "ext",
+            "zh": "在雨中等了大约半小时后，我们终于打到了出租车。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˈbaʊt hɑːf ən ˈaʊə/",
+      "us": "/əˈbaʊt hæf ən ˈaʊər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "about one's age": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "与某人年龄相仿；差不多年纪",
+          "en": "of roughly the same age as someone"
+        },
+        "sentences": [
+          {
+            "en": "She is about my age.",
+            "role": "basic",
+            "zh": "她和我差不多年纪。"
+          },
+          {
+            "en": "The new teacher is about my age, so we became friends quickly.",
+            "role": "ext",
+            "zh": "新来的老师和我年龄相仿，所以我们很快就成了朋友。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈbaʊt wʌnz eɪdʒ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "about to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "即将；正要",
+          "en": "going to do something very soon"
+        },
+        "sentences": [
+          {
+            "en": "The bus is about to leave.",
+            "role": "basic",
+            "zh": "公共汽车马上就要开了。"
+          },
+          {
+            "en": "She was about to call you when her phone rang.",
+            "role": "ext",
+            "zh": "她正要给你打电话，这时她的手机响了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈbaʊt tuː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "above all": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最重要的是；首先",
+          "en": "most importantly; more than anything else"
+        },
+        "sentences": [
+          {
+            "en": "Above all, be careful when you cross the road.",
+            "role": "basic",
+            "zh": "最重要的是，过马路时要小心。"
+          },
+          {
+            "en": "She is kind, patient, and above all honest.",
+            "role": "ext",
+            "zh": "她善良、有耐心，最重要的是诚实。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈbʌv ɔːl/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "above all else": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最重要的是；首要的是",
+          "en": "more than anything else; most importantly"
+        },
+        "sentences": [
+          {
+            "en": "Above all else, she wants her family to be safe.",
+            "role": "basic",
+            "zh": "最重要的是，她希望家人平安。"
+          },
+          {
+            "en": "Above all else, the new policy must protect people's privacy.",
+            "role": "ext",
+            "zh": "最重要的是，新政策必须保护人们的隐私。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˌbʌv ɔːl ˈels/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "above glazed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "釉上彩的；釉上装饰的（陶瓷装饰工艺）",
+          "en": "decorated with colors applied over a fired glaze"
+        },
+        "sentences": [
+          {
+            "en": "This bowl is above glazed, so the colors sit on top of the shiny surface.",
+            "role": "basic",
+            "zh": "这个碗采用釉上彩工艺，所以颜色位于光亮釉面的表层。"
+          },
+          {
+            "en": "The museum's above glazed porcelain pieces are displayed in a separate case because the painted decoration is delicate.",
+            "role": "ext",
+            "zh": "博物馆的釉上彩瓷器被单独陈列在展柜中，因为其彩绘装饰较为脆弱。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈbʌv ɡleɪzd/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "above one's head": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "超出某人的理解能力；对某人来说太难懂",
+          "en": "too difficult for someone to understand"
+        },
+        "sentences": [
+          {
+            "en": "The math problem is above my head.",
+            "role": "basic",
+            "zh": "这道数学题太难了，我理解不了。"
+          },
+          {
+            "en": "The professor's explanation of quantum physics was completely above my head.",
+            "role": "ext",
+            "zh": "教授对量子物理的解释完全超出了我的理解能力。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈbʌv wʌnz hed/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "above sea level": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "海拔：以平均海平面为基准测量的高度",
+          "en": "the height of a place measured from the average level of the sea"
+        },
+        "sentences": [
+          {
+            "en": "The city is 1,000 meters above sea level.",
+            "role": "basic",
+            "zh": "这座城市海拔1000米。"
+          },
+          {
+            "en": "At 3,000 meters above sea level, the air is thin and it is hard to breathe.",
+            "role": "ext",
+            "zh": "在海拔3000米的地方，空气稀薄，呼吸困难。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈbʌv siː levəl/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "above-the-line promotion": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "线上推广；线上促销（指通过电视、广播、报刊等大众媒体投放广告的营销方式）",
+          "en": "marketing through mass media such as television, radio, and newspapers, as opposed to direct or targeted promotion"
+        },
+        "sentences": [
+          {
+            "en": "The company spent most of its budget on above-the-line promotion.",
+            "role": "basic",
+            "zh": "这家公司把大部分预算花在了线上推广上。"
+          },
+          {
+            "en": "While above-the-line promotion builds brand awareness, it is often more expensive than direct marketing.",
+            "role": "ext",
+            "zh": "线上推广虽然能提升品牌知名度，但往往比直接营销更昂贵。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˈbʌv ðə laɪn prəˈməʊʃn/",
+      "us": "/əˈbʌv ðə laɪn prəˈmoʊʃn/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "above-the-line promotions": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "线上促销活动（指通过大众媒体进行的广告促销，如电视、广播、报纸等）",
+          "en": "promotional activities carried out through mass media such as television, radio, and newspapers"
+        },
+        "sentences": [
+          {
+            "en": "The company spent a lot of money on above-the-line promotions.",
+            "role": "basic",
+            "zh": "这家公司在线上促销活动上花了很多钱。"
+          },
+          {
+            "en": "While above-the-line promotions can reach a wide audience, they are often expensive and hard to measure.",
+            "role": "ext",
+            "zh": "虽然线上促销活动能覆盖广泛的受众，但往往成本高昂且难以衡量效果。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˈbʌv ðə laɪn prəˈməʊʃənz/",
+      "us": "/əˈbʌv ðə laɪn prəˈmoʊʃənz/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "abraham lincoln": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "亚伯拉罕·林肯（美国第十六任总统）",
+          "en": "Abraham Lincoln, the 16th president of the United States"
+        },
+        "sentences": [
+          {
+            "en": "Abraham Lincoln was the 16th president of the United States.",
+            "role": "basic",
+            "zh": "亚伯拉罕·林肯是美国第十六任总统。"
+          },
+          {
+            "en": "Abraham Lincoln is remembered for leading the country during the Civil War and for his efforts to end slavery.",
+            "role": "ext",
+            "zh": "亚伯拉罕·林肯因在内战期间领导国家以及为废除奴隶制所做的努力而被人们铭记。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈeɪbrəhæm ˈlɪŋkən/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "abseil down": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "沿绳索下降；绕绳下降",
+          "en": "to descend a cliff or wall by sliding down a rope"
+        },
+        "sentences": [
+          {
+            "en": "The climber abseiled down the rock face.",
+            "role": "basic",
+            "zh": "攀登者沿绳索从岩壁下降。"
+          },
+          {
+            "en": "After reaching the top, they abseiled down the cliff one by one.",
+            "role": "ext",
+            "zh": "到达顶部后，他们一个接一个地沿绳索从悬崖下降。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈæbseɪl daʊn/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "absent from": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "缺席的；不在场的",
+          "en": "not present at a place or event"
+        },
+        "sentences": [
+          {
+            "en": "Tom is absent from school today.",
+            "role": "basic",
+            "zh": "汤姆今天没来上学。"
+          },
+          {
+            "en": "She was absent from the meeting because she was ill.",
+            "role": "ext",
+            "zh": "她因为生病没有参加会议。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈæbsənt frɒm/",
+      "us": "/ˈæbsənt frəm/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "absent minded": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "心不在焉的；健忘的",
+          "en": "often forgetting things or not paying attention because you are thinking about something else"
+        },
+        "sentences": [
+          {
+            "en": "My absent-minded uncle often forgets where he puts his keys.",
+            "role": "basic",
+            "zh": "我那位心不在焉的叔叔经常忘记把钥匙放在哪里。"
+          },
+          {
+            "en": "Because she was absent-minded during the meeting, she missed an important detail in the report.",
+            "role": "ext",
+            "zh": "由于开会时心不在焉，她漏掉了报告中的一个重要细节。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌæbsəntˈmaɪndɪd/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "absolute location": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "绝对位置（用经纬度等固定坐标表示的位置）",
+          "en": "a position stated using fixed coordinates, such as latitude and longitude"
+        },
+        "sentences": [
+          {
+            "en": "The map shows the absolute location of the school.",
+            "role": "basic",
+            "zh": "这张地图显示了学校的绝对位置。"
+          },
+          {
+            "en": "Geographers use latitude and longitude to describe a place's absolute location.",
+            "role": "ext",
+            "zh": "地理学家用纬度和经度来描述一个地方的绝对位置。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈæbsəluːt ləʊˈkeɪʃn/",
+      "us": "/ˈæbsəluːt loʊˈkeɪʃn/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "absolute majorities": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "绝对多数（指超过半数、通常远高于简单多数的票数或席位）",
+          "en": "a majority that is much larger than a simple majority, especially more than half of all votes or seats"
+        },
+        "sentences": [
+          {
+            "en": "The party won absolute majorities in both houses of parliament.",
+            "role": "basic",
+            "zh": "该党在议会两院都赢得了绝对多数席位。"
+          },
+          {
+            "en": "Although the reform passed, it fell short of the absolute majorities needed to amend the constitution.",
+            "role": "ext",
+            "zh": "尽管改革方案获得通过，但仍未达到修改宪法所需的绝对多数票。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈæbsəluːt məˈdʒɒrətiz/",
+      "us": "/ˈæbsəluːt məˈdʒɔːrətiz/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "absolute majority": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "绝对多数（指超过半数或超过其他选项总和的多数）",
+          "en": "a majority that is greater than half of all votes or seats, or greater than all other choices combined"
+        },
+        "sentences": [
+          {
+            "en": "The party won an absolute majority in the election.",
+            "role": "basic",
+            "zh": "该党在选举中赢得了绝对多数。"
+          },
+          {
+            "en": "Without an absolute majority, the new government will need support from smaller parties to pass its laws.",
+            "role": "ext",
+            "zh": "由于没有获得绝对多数，新政府需要通过小党派的支持来通过法律。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌæbsəluːt məˈdʒɒrəti/",
+      "us": "/ˌæbsəluːt məˈdʒɔːrəti/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "absolute zero": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "绝对零度（约等于 -273.15°C，理论上最低的温度）",
+          "en": "the lowest possible temperature, about -273.15°C, at which particles have minimum thermal motion"
+        },
+        "sentences": [
+          {
+            "en": "Absolute zero is about -273.15 degrees Celsius.",
+            "role": "basic",
+            "zh": "绝对零度约为零下273.15摄氏度。"
+          },
+          {
+            "en": "Scientists cannot actually reach absolute zero, but they can get extremely close to it in laboratories.",
+            "role": "ext",
+            "zh": "科学家实际上无法达到绝对零度，但可以在实验室里非常接近它。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌæbsəluːt ˈzɪərəʊ/",
+      "us": "/ˌæbsəluːt ˈzɪroʊ/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "absorbed in sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被某人完全吸引；全神贯注于某人",
+          "en": "so interested in someone that you give them all your attention"
+        },
+        "sentences": [
+          {
+            "en": "The little boy was absorbed in his mother and did not notice the others.",
+            "role": "basic",
+            "zh": "那个小男孩全神贯注地看着妈妈，没有注意到其他人。"
+          },
+          {
+            "en": "During the lecture, she seemed completely absorbed in the speaker and took no notes at all.",
+            "role": "ext",
+            "zh": "讲座期间，她似乎完全被演讲者吸引住了，一点笔记也没记。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əbˈzɔːbd ɪn ˈsʌmbədi/",
+      "us": "/əbˈzɔːrbd ɪn ˈsʌmbədi/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "absorbed in sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "专心于…；全神贯注于…",
+          "en": "giving all your attention to something"
+        },
+        "sentences": [
+          {
+            "en": "She was absorbed in her book and did not hear me.",
+            "role": "basic",
+            "zh": "她专心看书，没有听见我说话。"
+          },
+          {
+            "en": "During the long train journey, he became so absorbed in solving the puzzle that he almost missed his stop.",
+            "role": "ext",
+            "zh": "在漫长的火车旅途中，他全神贯注地解谜，差点坐过了站。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əbˈzɔːbd ɪn ˈsʌmθɪŋ/",
+      "us": "/əbˈzɔːrbd ɪn ˈsʌmθɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "absorbed in sth / sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "全神贯注于……；被……吸引住",
+          "en": "giving all your attention to something or someone"
+        },
+        "sentences": [
+          {
+            "en": "She is absorbed in her book.",
+            "role": "basic",
+            "zh": "她正全神贯注地看书。"
+          },
+          {
+            "en": "He was so absorbed in the game that he didn't hear the phone ring.",
+            "role": "ext",
+            "zh": "他太专注于比赛了，以至于没听到电话响。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əbˈzɔːbd ɪn/",
+      "us": "/əbˈzɔːrbd ɪn/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "abstract expressionism": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "抽象表现主义",
+          "en": "a mid-20th-century art movement that emphasized spontaneous, expressive brushwork and large-scale abstract painting"
+        },
+        "sentences": [
+          {
+            "en": "Abstract expressionism became famous in New York after World War II.",
+            "role": "basic",
+            "zh": "抽象表现主义在二战后于纽约变得著名。"
+          },
+          {
+            "en": "The museum's new exhibition traces how abstract expressionism challenged traditional ideas about painting.",
+            "role": "ext",
+            "zh": "博物馆的新展览追溯了抽象表现主义如何挑战传统的绘画观念。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌæbstrækt ɪkˈspreʃənɪzəm/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "abstract noun": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "抽象名词（表示概念、性质或状态而非具体事物的名词）",
+          "en": "a noun that refers to a concept, quality, or state rather than a physical thing"
+        },
+        "sentences": [
+          {
+            "en": "“Happiness” is an abstract noun.",
+            "role": "basic",
+            "zh": "“Happiness”是一个抽象名词。"
+          },
+          {
+            "en": "In this essay, the writer uses abstract nouns such as “freedom” and “justice” to discuss social values.",
+            "role": "ext",
+            "zh": "在这篇文章中，作者使用“freedom”和“justice”等抽象名词来讨论社会价值。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈæbstrækt naʊn/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "abstract painting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "抽象画；抽象绘画",
+          "en": "a painting that uses shapes, colors, and lines rather than realistic images"
+        },
+        "sentences": [
+          {
+            "en": "This abstract painting has bright red and blue shapes.",
+            "role": "basic",
+            "zh": "这幅抽象画有鲜红色和蓝色的形状。"
+          },
+          {
+            "en": "The gallery is showing a collection of abstract paintings by young artists.",
+            "role": "ext",
+            "zh": "这家画廊正在展出年轻艺术家的抽象画作品集。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈæbstrækt ˈpeɪntɪŋ/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "abu simbel": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阿布辛贝（埃及地名，以古埃及神庙遗址闻名）",
+          "en": "Abu Simbel, a place in southern Egypt famous for its ancient temples"
+        },
+        "sentences": [
+          {
+            "en": "Abu Simbel is in southern Egypt.",
+            "role": "basic",
+            "zh": "阿布辛贝位于埃及南部。"
+          },
+          {
+            "en": "Many tourists visit Abu Simbel to see the ancient temples carved into the rock.",
+            "role": "ext",
+            "zh": "许多游客前往阿布辛贝，参观雕刻在岩石中的古老神庙。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɑːbuː ˈsɪmbəl/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "abyssal zone": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "深海区（海洋深处约4000米以下的区域）",
+          "en": "the deep part of the ocean, usually below about 4,000 metres"
+        },
+        "sentences": [
+          {
+            "en": "Few animals can live in the abyssal zone.",
+            "role": "basic",
+            "zh": "很少有动物能在深海区生存。"
+          },
+          {
+            "en": "Scientists used a special submarine to study the abyssal zone, where sunlight never reaches.",
+            "role": "ext",
+            "zh": "科学家使用一艘特殊潜艇研究深海区，那里阳光永远无法到达。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˈbɪsəl zəʊn/",
+      "us": "/əˈbɪsəl zoʊn/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

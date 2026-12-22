@@ -1,0 +1,87 @@
+{
+  "mika": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "米卡（人名）",
+          "en": "a given name, often a female name"
+        },
+        "sentences": [
+          {
+            "en": "Mika is my new classmate.",
+            "role": "basic",
+            "zh": "米卡是我的新同学。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmiːkə/"
+    },
+    "topic": "uncategorized",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mike": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "麦克风；话筒（口语）",
+          "en": "a microphone, especially in informal speech"
+        },
+        "sentences": [
+          {
+            "en": "Please speak into the mike.",
+            "role": "basic",
+            "zh": "请对着麦克风说话。"
+          },
+          {
+            "en": "The singer held the mike close to her mouth and began to sing.",
+            "role": "ext",
+            "zh": "歌手把话筒凑近嘴边，开始唱歌。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/maɪk/"
+    },
+    "topic": "media",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mikes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "麦克风（mike 的复数）",
+          "en": "microphones; plural of mike"
+        },
+        "sentences": [
+          {
+            "en": "The band brought two mikes for the singer.",
+            "role": "basic",
+            "zh": "乐队为歌手带来了两个麦克风。"
+          },
+          {
+            "en": "Before the interview, the technician checked all the mikes to make sure they were working properly.",
+            "role": "ext",
+            "zh": "采访开始前，技术人员检查了所有麦克风，以确保它们正常工作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/maɪks/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

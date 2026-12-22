@@ -1,0 +1,3340 @@
+{
+  "ban": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "禁止",
+          "en": "to not allow something or someone"
+        },
+        "sentences": [
+          {
+            "en": "Schools ban phones in class.",
+            "role": "basic",
+            "zh": "学校禁止在课堂上使用手机。"
+          },
+          {
+            "en": "Governments should ban misleading advertisements that encourage consumers to purchase products with unproven health benefits.",
+            "role": "ext",
+            "zh": "政府应禁止诱导消费者购买健康功效未经证实的产品的误导性广告。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bæn/"
+    },
+    "topic": "government",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "banal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "平庸的；平淡无奇的；缺乏新意的",
+          "en": "ordinary and boring because it lacks originality or interest"
+        },
+        "sentences": [
+          {
+            "en": "The movie was banal and easy to forget.",
+            "role": "basic",
+            "zh": "这部电影平淡无奇，很容易被遗忘。"
+          },
+          {
+            "en": "His speech was full of banal remarks that added nothing to the discussion.",
+            "role": "ext",
+            "zh": "他的演讲满是陈词滥调，对讨论毫无助益。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bəˈnɑːl/",
+      "us": "/bəˈnæl/"
+    },
+    "topic": "arts",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "banalities": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "陈词滥调；平淡无奇的话",
+          "en": "ordinary, boring statements or ideas that are not original"
+        },
+        "sentences": [
+          {
+            "en": "His speech was full of banalities.",
+            "role": "basic",
+            "zh": "他的演讲充满了陈词滥调。"
+          },
+          {
+            "en": "The article avoids the banalities of most self-help books and offers practical advice.",
+            "role": "ext",
+            "zh": "这篇文章避免了大多数自助类书籍的陈词滥调，提供了实用建议。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bəˈnælətiz/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "banality": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "平庸；陈腐；陈词滥调",
+          "en": "the quality of being ordinary and boring, or a remark or idea that is dull and unoriginal"
+        },
+        "sentences": [
+          {
+            "en": "The speech was full of banality and said nothing new.",
+            "role": "basic",
+            "zh": "这篇演讲充满陈词滥调，没有说出任何新东西。"
+          },
+          {
+            "en": "Critics complained that the film's dialogue was weighed down by banality, despite its impressive visuals.",
+            "role": "ext",
+            "zh": "评论家抱怨说，尽管这部电影视觉效果出色，但台词却因陈腐平庸而显得沉重。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bəˈnæləti/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "banana": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "香蕉",
+          "en": "a long curved fruit with a yellow skin and soft sweet flesh"
+        },
+        "sentences": [
+          {
+            "en": "A monkey likes a banana.",
+            "role": "basic",
+            "zh": "猴子喜欢香蕉。"
+          },
+          {
+            "en": "Banana farming provides an important source of income for many families in tropical regions.",
+            "role": "ext",
+            "zh": "香蕉种植为热带地区的许多家庭提供了重要收入来源。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bəˈnɑːnə/",
+      "us": "/bəˈnænə/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "bananas": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "疯狂的；发疯的（非正式）",
+          "en": "crazy or extremely silly (informal)"
+        },
+        "sentences": [
+          {
+            "en": "He went bananas when he saw the mess in the kitchen.",
+            "role": "basic",
+            "zh": "他看到厨房里一片狼藉时气疯了。"
+          },
+          {
+            "en": "The fans went bananas when the band appeared on stage.",
+            "role": "ext",
+            "zh": "乐队登台时，粉丝们疯狂了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bəˈnɑːnəz/",
+      "us": "/bəˈnænəz/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "book:mse-pet"
+  },
+  "band": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乐队",
+          "en": "a group of musicians who play music together"
+        },
+        "sentences": [
+          {
+            "en": "The band plays music in the hall.",
+            "role": "basic",
+            "zh": "这支乐队在大厅里演奏音乐。"
+          },
+          {
+            "en": "Live bands at community festivals can attract visitors and create opportunities for local businesses.",
+            "role": "ext",
+            "zh": "社区节庆中的现场乐队演出能吸引游客，并为当地商家创造机会。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bænd/"
+    },
+    "topic": "arts",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "band-aid": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "创可贴；<商标>邦迪牌创可贴",
+          "en": "a small adhesive strip used to cover a minor cut or wound; (trademark) Band-Aid"
+        },
+        "sentences": [
+          {
+            "en": "I put a band-aid on my finger.",
+            "role": "basic",
+            "zh": "我在手指上贴了一个创可贴。"
+          },
+          {
+            "en": "The nurse cleaned the cut and covered it with a band-aid.",
+            "role": "ext",
+            "zh": "护士清洗了伤口，并用创可贴把它盖住。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "权宜的；补缀的",
+          "en": "temporary and not addressing the real problem; makeshift"
+        },
+        "sentences": [
+          {
+            "en": "The government offered a band-aid solution to the housing problem.",
+            "role": "ext",
+            "zh": "政府为住房问题提供了一个权宜之计。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbænd eɪd/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "band-aids": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "创可贴（band-aid 的复数形式）",
+          "en": "adhesive bandages used to cover small cuts or wounds"
+        },
+        "sentences": [
+          {
+            "en": "I put two band-aids on my finger.",
+            "role": "basic",
+            "zh": "我在手指上贴了两张创可贴。"
+          },
+          {
+            "en": "The nurse gave the child some band-aids after he scraped his knee.",
+            "role": "ext",
+            "zh": "孩子擦伤膝盖后，护士给了他一些创可贴。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbænd eɪdz/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bandage": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "绷带",
+          "en": "a strip of cloth used to cover or protect a wound or injured part of the body"
+        },
+        "sentences": [
+          {
+            "en": "The nurse put a bandage on me.",
+            "role": "basic",
+            "zh": "护士给我缠上了绷带。"
+          },
+          {
+            "en": "Basic first aid courses teach people how to apply a bandage safely before professional help arrives.",
+            "role": "ext",
+            "zh": "基础急救课程教人们如何在专业救援到来前安全地使用绷带。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbændɪdʒ/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "bandaged": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用绷带包扎的",
+          "en": "covered or wrapped with a bandage"
+        },
+        "sentences": [
+          {
+            "en": "His arm was bandaged after the accident.",
+            "role": "basic",
+            "zh": "事故后他的手臂被包扎了起来。"
+          },
+          {
+            "en": "The nurse checked the bandaged knee to make sure the wound was healing properly.",
+            "role": "ext",
+            "zh": "护士检查了包扎过的膝盖，以确保伤口正在正常愈合。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbændɪdʒd/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bandages": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "绷带（bandage 的复数）",
+          "en": "strips of cloth used to wrap and protect a wound"
+        },
+        "sentences": [
+          {
+            "en": "The nurse put clean bandages on his arm.",
+            "role": "basic",
+            "zh": "护士在他的手臂上包了干净的绷带。"
+          },
+          {
+            "en": "After the accident, the doctor changed the bandages every day to keep the wound clean.",
+            "role": "ext",
+            "zh": "事故发生后，医生每天更换绷带以保持伤口清洁。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbændɪdʒ/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bandaging": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用绷带包扎；给……缠绷带",
+          "en": "to wrap a wound or injured part with a bandage"
+        },
+        "sentences": [
+          {
+            "en": "The nurse is bandaging the boy's knee.",
+            "role": "basic",
+            "zh": "护士正在给男孩的膝盖缠绷带。"
+          },
+          {
+            "en": "After cleaning the cut, she kept bandaging it carefully until the bleeding stopped.",
+            "role": "ext",
+            "zh": "清洗伤口后，她一直小心地给它缠绷带，直到血止住。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbændɪdʒɪŋ/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bandanna": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "印花头巾；印花手帕",
+          "en": "a large square piece of cloth with a printed pattern, worn around the head or neck"
+        },
+        "sentences": [
+          {
+            "en": "She tied a red bandanna around her head.",
+            "role": "basic",
+            "zh": "她把一条红色印花头巾系在头上。"
+          },
+          {
+            "en": "The hikers wore bandannas to keep the dust out of their faces on the windy trail.",
+            "role": "ext",
+            "zh": "徒步者在多风的路上戴着印花头巾，以免灰尘吹到脸上。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bænˈdænə/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bandannas": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "头巾（通常指色彩鲜艳、印花或图案的布制头巾，常用于户外活动时包裹头部或颈部）",
+          "en": "colorful patterned cloth headscarves, often worn around the head or neck"
+        },
+        "sentences": [
+          {
+            "en": "The hikers wore bandannas to keep the sun off their necks.",
+            "role": "basic",
+            "zh": "徒步旅行者戴着头巾，以免脖子被太阳晒到。"
+          },
+          {
+            "en": "At the festival, vendors sold bright bandannas printed with flowers and stars.",
+            "role": "ext",
+            "zh": "节日上，摊贩们出售印有花朵和星星的鲜艳头巾。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bænˈdænəz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "banded": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有条纹的；有带状花纹的",
+          "en": "having bands or stripes of a different color"
+        },
+        "sentences": [
+          {
+            "en": "The bird has a banded tail.",
+            "role": "basic",
+            "zh": "这只鸟的尾巴有条纹。"
+          },
+          {
+            "en": "The banded pattern on the snake helps it hide among the leaves.",
+            "role": "ext",
+            "zh": "蛇身上的带状花纹帮助它藏在树叶间。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbændɪd/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bandied": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "来回传递（尤指思想或观点）；反复提及",
+          "en": "to pass or mention (ideas, words, etc.) repeatedly from one person to another"
+        },
+        "sentences": [
+          {
+            "en": "The word \"bandied\" is the past form of \"bandy\".",
+            "role": "basic",
+            "zh": "“bandied”是“bandy”的过去式。"
+          },
+          {
+            "en": "Rumors were bandied about at the office before anyone knew the facts.",
+            "role": "ext",
+            "zh": "在任何人了解事实之前，办公室里就到处传着谣言。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbændi/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bandies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "来回传递；交换（话语、打击等）",
+          "en": "to pass or exchange (words, blows, etc.) back and forth"
+        },
+        "sentences": [
+          {
+            "en": "The two friends bandies jokes whenever they meet.",
+            "role": "basic",
+            "zh": "这两个朋友每次见面都会互相开玩笑。"
+          },
+          {
+            "en": "During the debate, the candidates bandies sharp criticisms back and forth.",
+            "role": "ext",
+            "zh": "辩论中，候选人们你来我往地互相尖锐批评。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbændiz/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "banding": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（用带子）捆扎；形成条带或条纹",
+          "en": "the act of tying things with bands, or the forming of bands or stripes"
+        },
+        "sentences": [
+          {
+            "en": "The banding of the boxes took only a few minutes.",
+            "role": "basic",
+            "zh": "把这些箱子捆扎起来只花了几分钟。"
+          },
+          {
+            "en": "The bird's banding helps researchers track its movements over long distances.",
+            "role": "ext",
+            "zh": "给这只鸟佩戴环志有助于研究人员追踪它的长途迁徙。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbændɪŋ/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bandit": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "土匪；强盗",
+          "en": "a member of an armed group that robs travelers or attacks remote places"
+        },
+        "sentences": [
+          {
+            "en": "A bandit stopped the coach.",
+            "role": "basic",
+            "zh": "一个土匪拦住了马车。"
+          },
+          {
+            "en": "The travelers were warned that bandits often attacked caravans in the mountains.",
+            "role": "ext",
+            "zh": "旅行者被告知，土匪经常在山中袭击商队。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbændɪt/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "banditry": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "强盗行为；匪盗行径",
+          "en": "the activity of robbers or bandits, especially robbery and violence by armed groups"
+        },
+        "sentences": [
+          {
+            "en": "Banditry was common in the mountains long ago.",
+            "role": "basic",
+            "zh": "很久以前，山区的匪盗活动很常见。"
+          },
+          {
+            "en": "The government sent soldiers to the border region to stop banditry and protect local traders.",
+            "role": "ext",
+            "zh": "政府派兵前往边境地区制止匪盗活动，保护当地商人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbændɪtri/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bandits": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "匪徒；强盗（bandit 的复数）",
+          "en": "robbers who attack travelers or steal from people, especially in groups"
+        },
+        "sentences": [
+          {
+            "en": "The bandits took the travelers' money and ran away.",
+            "role": "basic",
+            "zh": "匪徒抢走了旅客的钱后逃跑了。"
+          },
+          {
+            "en": "Local police warned villagers that a group of bandits had been seen near the mountain road.",
+            "role": "ext",
+            "zh": "当地警方警告村民，有人在山路附近看到了一伙匪徒。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbændɪt/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bandleader": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指爵士乐或舞曲乐队的）乐队领队，乐队指挥",
+          "en": "the leader of a band, especially a jazz or dance band"
+        },
+        "sentences": [
+          {
+            "en": "The bandleader raised his hand, and the music stopped.",
+            "role": "basic",
+            "zh": "乐队领队举起手，音乐便停了下来。"
+          },
+          {
+            "en": "As the bandleader, she chose the songs and decided how the group would play them.",
+            "role": "ext",
+            "zh": "作为乐队领队，她负责选曲，并决定乐队如何演奏这些曲子。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbændˌliːdə(r)/",
+      "us": "/ˈbændˌliːdər/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bandleaders": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乐队领队（复数）",
+          "en": "the leaders or conductors of bands, especially jazz or dance bands"
+        },
+        "sentences": [
+          {
+            "en": "The bandleaders met after the concert to talk about their next show.",
+            "role": "basic",
+            "zh": "演出结束后，乐队领队们聚在一起讨论下一场演出。"
+          },
+          {
+            "en": "Several famous bandleaders were invited to the festival to share their experience with young musicians.",
+            "role": "ext",
+            "zh": "几位著名的乐队领队受邀参加音乐节，与年轻音乐人分享经验。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbændˌliːdərz/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bandoneon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "班多钮手风琴（一种常用于探戈音乐的手风琴）",
+          "en": "a type of accordion with buttons, often used in tango music"
+        },
+        "sentences": [
+          {
+            "en": "The musician played a bandoneon at the concert.",
+            "role": "basic",
+            "zh": "这位音乐家在音乐会上演奏了班多钮手风琴。"
+          },
+          {
+            "en": "In Buenos Aires, the sound of the bandoneon is closely associated with traditional tango.",
+            "role": "ext",
+            "zh": "在布宜诺斯艾利斯，班多钮手风琴的声音与传统探戈音乐紧密相连。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bænˈdəʊniən/",
+      "us": "/bænˈdoʊniən/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bands": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乐队；带子；波段；箍；群，组（band 的复数）",
+          "en": "plural of band: groups of musicians; strips of material; ranges of radio frequencies; rings; groups of people or things"
+        },
+        "sentences": [
+          {
+            "en": "Two bands played at the school party.",
+            "role": "basic",
+            "zh": "两支乐队在学校派对上演奏了。"
+          },
+          {
+            "en": "The festival featured several local bands and attracted a large crowd.",
+            "role": "ext",
+            "zh": "这个音乐节邀请了几支本地乐队，吸引了大批观众。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bændz/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bandsaw": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "带锯；带锯机",
+          "en": "a power saw with a continuous toothed blade running around two wheels, used for cutting wood or metal"
+        },
+        "sentences": [
+          {
+            "en": "The worker used a bandsaw to cut the wood.",
+            "role": "basic",
+            "zh": "工人用带锯切割木头。"
+          },
+          {
+            "en": "Before using the bandsaw, make sure the blade is properly tensioned and the guard is in place.",
+            "role": "ext",
+            "zh": "使用带锯前，要确保锯条张力合适且防护罩已就位。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbændsɔː/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bandsaws": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "带锯；带锯机",
+          "en": "a power saw with a continuous toothed blade that runs around two wheels"
+        },
+        "sentences": [
+          {
+            "en": "The worker used a bandsaw to cut the wood.",
+            "role": "basic",
+            "zh": "工人用带锯切割木头。"
+          },
+          {
+            "en": "Before operating the bandsaw, make sure the blade guard is in place and the material is firmly supported.",
+            "role": "ext",
+            "zh": "操作带锯前，请确保锯片护罩已就位，并且材料被牢固支撑。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbændsɔː/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bandsman": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指军乐队或铜管乐队的）乐队成员",
+          "en": "a member of a band, especially a military or brass band"
+        },
+        "sentences": [
+          {
+            "en": "The bandsman played the trumpet in the parade.",
+            "role": "basic",
+            "zh": "这名乐队成员在游行中吹小号。"
+          },
+          {
+            "en": "After years of practice, the young bandsman became one of the most reliable players in the military band.",
+            "role": "ext",
+            "zh": "经过多年练习，这位年轻的乐队成员成了军乐队中最可靠的演奏者之一。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbændzmən/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bandsmen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乐队成员（复数）",
+          "en": "members of a band, especially a marching or brass band"
+        },
+        "sentences": [
+          {
+            "en": "The bandsmen played music in the park.",
+            "role": "basic",
+            "zh": "乐队成员在公园里演奏音乐。"
+          },
+          {
+            "en": "After the parade, the bandsmen packed up their instruments and left.",
+            "role": "ext",
+            "zh": "游行结束后，乐队成员收拾好乐器离开了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbændzmən/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bandstand": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "室外演奏台；露天音乐台",
+          "en": "a raised outdoor platform where a band plays music"
+        },
+        "sentences": [
+          {
+            "en": "The band played on the bandstand in the park.",
+            "role": "basic",
+            "zh": "乐队在公园的露天音乐台上演奏。"
+          },
+          {
+            "en": "Every Sunday afternoon, families gather around the old bandstand to listen to the town band.",
+            "role": "ext",
+            "zh": "每个星期天下午，各家各户都会聚集在旧露天音乐台周围，听镇上的乐队演奏。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbændstænd/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bandstands": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（公园等处的）乐队演奏台，音乐台",
+          "en": "a raised outdoor platform, often with a roof, where a band plays music"
+        },
+        "sentences": [
+          {
+            "en": "The band played music on the bandstand in the park.",
+            "role": "basic",
+            "zh": "乐队在公园的音乐台上演奏音乐。"
+          },
+          {
+            "en": "Many old bandstands in city parks have been restored and are now used for summer concerts.",
+            "role": "ext",
+            "zh": "城市公园里的许多旧音乐台已经修复，现在用于举办夏季音乐会。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbændstænd/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bandwagon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "潮流；风潮（常指许多人跟风参与的活动或主张）",
+          "en": "a popular activity or idea that many people join or support because others are doing so"
+        },
+        "sentences": [
+          {
+            "en": "Do not jump on every bandwagon.",
+            "role": "basic",
+            "zh": "不要盲目跟风每一个潮流。"
+          },
+          {
+            "en": "Many companies jumped on the bandwagon and started offering AI-powered products.",
+            "role": "ext",
+            "zh": "许多公司纷纷跟风，开始推出人工智能产品。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbændwægən/",
+      "us": "/ˈbændˌwæɡən/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "bandwagons": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指政治或时尚的）潮流，时尚；风潮",
+          "en": "a popular trend or movement that many people join, especially in politics or fashion"
+        },
+        "sentences": [
+          {
+            "en": "Many young people jumped on the bandwagon and bought the new phone.",
+            "role": "basic",
+            "zh": "许多年轻人跟风买了这款新手机。"
+          },
+          {
+            "en": "Once the idea became popular, several companies climbed on the bandwagon and started offering similar services.",
+            "role": "ext",
+            "zh": "这个想法流行起来后，几家公司纷纷跟风，开始提供类似服务。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbændˌwæɡən/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bandwidth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "带宽；可用容量",
+          "en": "the amount of data that can be sent through a network connection in a given time; also the capacity to handle work or information"
+        },
+        "sentences": [
+          {
+            "en": "The video stopped because the internet bandwidth was too low.",
+            "role": "basic",
+            "zh": "视频停了，因为网络带宽太低。"
+          },
+          {
+            "en": "During the online exam, the school increased its bandwidth so that thousands of students could connect at the same time.",
+            "role": "ext",
+            "zh": "在线考试期间，学校增加了带宽，以便数千名学生能够同时连接。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbændwɪdθ/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bandwidths": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "带宽；频带宽度",
+          "en": "the amount of data that can be sent through a connection at one time, or the range of frequencies a signal uses"
+        },
+        "sentences": [
+          {
+            "en": "This video needs more bandwidth to play smoothly.",
+            "role": "basic",
+            "zh": "这个视频需要更多带宽才能流畅播放。"
+          },
+          {
+            "en": "During the online exam, the school increased its bandwidth so that thousands of students could connect at the same time.",
+            "role": "ext",
+            "zh": "在线考试期间，学校增加了带宽，以便数千名学生能够同时连接。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbændwɪdθ/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bandy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（与…）争吵，争论；散布，传播（消息、谣言等）",
+          "en": "to argue with someone in a noisy or angry way; to spread news, rumors, etc. widely"
+        },
+        "sentences": [
+          {
+            "en": "The two brothers often bandy words over small things.",
+            "role": "basic",
+            "zh": "这两兄弟常为小事争吵。"
+          },
+          {
+            "en": "Rumors about the company's future were bandied about by worried employees.",
+            "role": "ext",
+            "zh": "忧心忡忡的员工们到处散布关于公司未来的谣言。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbændi/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bandying": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（bandy 的现在分词）来回传递；随意谈论；交换（话语等）",
+          "en": "the present participle of bandy: to pass or exchange (words, ideas, etc.) back and forth casually"
+        },
+        "sentences": [
+          {
+            "en": "They were bandying ideas about how to fix the bike.",
+            "role": "basic",
+            "zh": "他们在来回讨论怎么修这辆自行车。"
+          },
+          {
+            "en": "The two politicians kept bandying accusations back and forth during the debate.",
+            "role": "ext",
+            "zh": "两位政客在辩论中不断互相抛出指责。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbændiɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bane": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "祸根；祸害；致命伤",
+          "en": "a cause of great trouble or harm; something that ruins or destroys"
+        },
+        "sentences": [
+          {
+            "en": "Lack of sleep is the bane of many students' lives.",
+            "role": "basic",
+            "zh": "睡眠不足是许多学生生活中的祸根。"
+          },
+          {
+            "en": "For the small shop owner, rising rent has become the bane of his business.",
+            "role": "ext",
+            "zh": "对这位小店主来说，不断上涨的租金已成为他生意的祸害。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/beɪn/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bang": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "砰的一声；巨响",
+          "en": "a sudden loud noise"
+        },
+        "sentences": [
+          {
+            "en": "We heard a bang in the kitchen.",
+            "role": "basic",
+            "zh": "我们听到厨房里砰的一声。"
+          },
+          {
+            "en": "The door closed with a loud bang, making everyone jump.",
+            "role": "ext",
+            "zh": "门砰的一声关上了，把大家都吓了一跳。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bæŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "bang-on": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（观点、行动）完全正确的，一点不错的",
+          "en": "exactly right or completely correct"
+        },
+        "sentences": [
+          {
+            "en": "Your answer is bang-on.",
+            "role": "basic",
+            "zh": "你的答案完全正确。"
+          },
+          {
+            "en": "Her analysis of the problem was bang-on, so everyone agreed with her.",
+            "role": "ext",
+            "zh": "她对问题的分析完全正确，所以大家都同意她的看法。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌbæŋ ˈɒn/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "banged": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "猛击；猛撞；砰地关上",
+          "en": "hit or shut something with a loud noise"
+        },
+        "sentences": [
+          {
+            "en": "She banged the door when she left.",
+            "role": "basic",
+            "zh": "她离开时砰地关上了门。"
+          },
+          {
+            "en": "He banged his knee against the table while rushing to answer the phone.",
+            "role": "ext",
+            "zh": "他赶着去接电话时，膝盖猛地撞到了桌子上。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bæŋd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "banger": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "香肠；爆竹；非常棒的事物（尤指歌曲）",
+          "en": "a sausage; a firecracker; something very good, especially a song"
+        },
+        "sentences": [
+          {
+            "en": "We had bangers and mash for dinner.",
+            "role": "basic",
+            "zh": "我们晚餐吃了香肠和土豆泥。"
+          },
+          {
+            "en": "That new song is a real banger—everyone is playing it.",
+            "role": "ext",
+            "zh": "那首新歌真是太棒了——大家都在播放它。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbæŋə(r)/",
+      "us": "/ˈbæŋɚ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bangers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "香肠（尤指英国式早餐香肠）",
+          "en": "sausages, especially British breakfast sausages"
+        },
+        "sentences": [
+          {
+            "en": "We had bangers and eggs for breakfast.",
+            "role": "basic",
+            "zh": "我们早餐吃了香肠和鸡蛋。"
+          },
+          {
+            "en": "The café serves bangers with mashed potatoes and onion gravy.",
+            "role": "ext",
+            "zh": "这家咖啡馆供应香肠配土豆泥和洋葱肉汁。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbæŋəz/",
+      "us": "/ˈbæŋərz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "banging": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（非正式）非常棒的；喧闹的；猛烈的",
+          "en": "informal: very good or exciting; also loud and energetic"
+        },
+        "sentences": [
+          {
+            "en": "The party was banging, and everyone was dancing.",
+            "role": "basic",
+            "zh": "派对非常热闹，大家都在跳舞。"
+          },
+          {
+            "en": "The band played a banging set that kept the crowd on their feet all night.",
+            "role": "ext",
+            "zh": "乐队演奏了一组非常带劲的曲目，让观众整晚都站着欢呼。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "敲击；猛击（bang 的现在分词）",
+          "en": "the present participle of bang: hitting something hard and noisily"
+        },
+        "sentences": [
+          {
+            "en": "Someone is banging on the door.",
+            "role": "basic",
+            "zh": "有人在使劲敲门。"
+          },
+          {
+            "en": "He kept banging the table with his fist to make his point.",
+            "role": "ext",
+            "zh": "他不停地用拳头猛敲桌子来强调自己的观点。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbæŋɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bangkok": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "曼谷（泰国首都）",
+          "en": "the capital city of Thailand"
+        },
+        "sentences": [
+          {
+            "en": "Bangkok is the capital of Thailand.",
+            "role": "basic",
+            "zh": "曼谷是泰国的首都。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbæŋkɒk/",
+      "us": "/ˈbæŋkɑːk/"
+    },
+    "topic": "travel",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bangladesh": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "孟加拉国（亚洲国家）",
+          "en": "a country in South Asia"
+        },
+        "sentences": [
+          {
+            "en": "Bangladesh is a country in South Asia.",
+            "role": "basic",
+            "zh": "孟加拉国是南亚的一个国家。"
+          },
+          {
+            "en": "Bangladesh has made progress in reducing poverty and improving access to education.",
+            "role": "ext",
+            "zh": "孟加拉国在减少贫困和改善教育机会方面取得了进展。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌbæŋɡləˈdeʃ/",
+      "us": "/ˌbɑːŋɡləˈdeʃ/"
+    },
+    "topic": "society",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bangladeshi": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "孟加拉国的；孟加拉人的",
+          "en": "relating to Bangladesh or its people"
+        },
+        "sentences": [
+          {
+            "en": "She is a Bangladeshi student.",
+            "role": "basic",
+            "zh": "她是一名孟加拉国学生。"
+          },
+          {
+            "en": "The Bangladeshi team arrived in the city for the international competition.",
+            "role": "ext",
+            "zh": "孟加拉国队抵达该市参加国际比赛。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "孟加拉国人",
+          "en": "a person from Bangladesh"
+        },
+        "sentences": [
+          {
+            "en": "My neighbor is Bangladeshi.",
+            "role": "basic",
+            "zh": "我的邻居是孟加拉国人。"
+          },
+          {
+            "en": "Many Bangladeshis live and work in different countries around the world.",
+            "role": "ext",
+            "zh": "许多孟加拉国人在世界各地生活和 work。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌbæŋɡləˈdeʃi/",
+      "us": "/ˌbɑːŋɡləˈdeʃi/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bangladeshis": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "孟加拉国人",
+          "en": "a person from Bangladesh"
+        },
+        "sentences": [
+          {
+            "en": "My neighbor is a Bangladeshi.",
+            "role": "basic",
+            "zh": "我的邻居是孟加拉国人。"
+          },
+          {
+            "en": "Many Bangladeshis live and work in cities around the world.",
+            "role": "ext",
+            "zh": "许多孟加拉国人在世界各地的城市生活和工作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌbæŋɡləˈdeʃi/",
+      "us": "/ˌbɑːŋɡləˈdeʃi/"
+    },
+    "topic": "society",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bangle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "手镯；脚镯",
+          "en": "a ring-shaped piece of jewelry worn around the wrist or ankle"
+        },
+        "sentences": [
+          {
+            "en": "She wore a silver bangle on her wrist.",
+            "role": "basic",
+            "zh": "她手腕上戴着一只银手镯。"
+          },
+          {
+            "en": "The bangle was too small, so she asked the shop to make it larger.",
+            "role": "ext",
+            "zh": "那只手镯太小了，所以她请商店把它改大一些。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbæŋɡl/",
+      "us": "/ˈbæŋɡəl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bangles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "手镯（尤指细金属制成的一串，常作为装饰品佩戴在手腕上）",
+          "en": "thin metal or plastic rings worn around the wrist as jewellery"
+        },
+        "sentences": [
+          {
+            "en": "She wore several silver bangles on her right wrist.",
+            "role": "basic",
+            "zh": "她右手腕上戴着几个银手镯。"
+          },
+          {
+            "en": "The dancer's bangles jingled softly as she raised her arms.",
+            "role": "ext",
+            "zh": "舞者抬起手臂时，她的手镯轻轻叮当作响。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbæŋɡlz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bangs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "刘海（复数形式，指额前的头发）",
+          "en": "hair cut straight across the forehead"
+        },
+        "sentences": [
+          {
+            "en": "She has bangs and long hair.",
+            "role": "basic",
+            "zh": "她留着刘海和长发。"
+          },
+          {
+            "en": "The hairdresser trimmed her bangs so they wouldn't cover her eyes.",
+            "role": "ext",
+            "zh": "理发师修剪了她的刘海，以免遮住眼睛。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bæŋz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "banish": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "放逐，驱逐",
+          "en": "to send someone away from a country or place as a punishment"
+        },
+        "sentences": [
+          {
+            "en": "The king will banish the cruel prince.",
+            "role": "basic",
+            "zh": "国王将放逐那个残忍的王子。"
+          },
+          {
+            "en": "The dictator banished all journalists who criticized him.",
+            "role": "ext",
+            "zh": "那个独裁者驱逐了所有批评他的记者。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbænɪʃ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "banished": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "放逐；驱逐；使离开",
+          "en": "to force someone to leave a place or country, often as a punishment"
+        },
+        "sentences": [
+          {
+            "en": "The king banished the man from the country.",
+            "role": "basic",
+            "zh": "国王把那个人驱逐出了这个国家。"
+          },
+          {
+            "en": "After the scandal, the company banished him from the board.",
+            "role": "ext",
+            "zh": "丑闻发生后，公司将他逐出了董事会。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbænɪʃ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "banishes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "驱逐；放逐；使消失",
+          "en": "to force someone to leave a place or country, or to make something disappear"
+        },
+        "sentences": [
+          {
+            "en": "The king banishes anyone who breaks the law.",
+            "role": "basic",
+            "zh": "国王会驱逐任何违法的人。"
+          },
+          {
+            "en": "The new policy banishes the fear of losing jobs among young workers.",
+            "role": "ext",
+            "zh": "新政策消除了年轻工人对失业的恐惧。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbænɪʃɪz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "banishing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "驱逐，赶走；使消失",
+          "en": "forcing someone or something to leave, or making something disappear"
+        },
+        "sentences": [
+          {
+            "en": "The king is banishing the thief from the city.",
+            "role": "basic",
+            "zh": "国王正在把那个小偷驱逐出城。"
+          },
+          {
+            "en": "By banishing negative thoughts, she felt calmer and more confident.",
+            "role": "ext",
+            "zh": "通过驱散消极想法，她感到更平静、更自信了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbænɪʃɪŋ/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "banishment": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "放逐；驱逐；流放",
+          "en": "the act of forcing someone to leave a place or country as a punishment"
+        },
+        "sentences": [
+          {
+            "en": "The king ordered the banishment of the thief.",
+            "role": "basic",
+            "zh": "国王下令放逐那个小偷。"
+          },
+          {
+            "en": "After years of banishment, the writer returned to his homeland and published a new novel.",
+            "role": "ext",
+            "zh": "流放多年后，这位作家回到祖国并出版了一部新小说。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbænɪʃmənt/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "banister": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（楼梯的）栏杆，扶手",
+          "en": "the handrail and its supporting posts along the side of a staircase"
+        },
+        "sentences": [
+          {
+            "en": "She held the banister as she walked down the stairs.",
+            "role": "basic",
+            "zh": "她下楼时扶着楼梯扶手。"
+          },
+          {
+            "en": "The old wooden banister creaked whenever the children ran up to their bedrooms.",
+            "role": "ext",
+            "zh": "孩子们跑上楼回卧室时，那根旧木扶手总会吱吱作响。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbænɪstə(r)/",
+      "us": "/ˈbænɪstɚ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "banisters": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "楼梯扶手；楼梯栏杆",
+          "en": "the handrail and supporting posts along the side of a staircase"
+        },
+        "sentences": [
+          {
+            "en": "She held the banisters as she walked down the stairs.",
+            "role": "basic",
+            "zh": "她下楼时扶着楼梯扶手。"
+          },
+          {
+            "en": "The old wooden banisters creaked whenever someone hurried up to the second floor.",
+            "role": "ext",
+            "zh": "每当有人匆匆上二楼时，那些旧木楼梯扶手就会吱吱作响。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbænɪstəz/",
+      "us": "/ˈbænɪstərz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "banjo": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "班卓琴；五弦琴",
+          "en": "A stringed musical instrument with a round body and a long neck, often used in folk and country music."
+        },
+        "sentences": [
+          {
+            "en": "He plays the banjo in a folk band.",
+            "role": "basic",
+            "zh": "他在一个民谣乐队里弹班卓琴。"
+          },
+          {
+            "en": "The old man sat on the porch, strumming his banjo while the children danced.",
+            "role": "ext",
+            "zh": "老人坐在门廊上弹着班卓琴，孩子们在一旁跳舞。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbændʒəʊ/",
+      "us": "/ˈbændʒoʊ/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "banjos": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "班卓琴（一种类似吉他的弦乐器）",
+          "en": "a stringed musical instrument with a round body and a long neck, similar to a guitar"
+        },
+        "sentences": [
+          {
+            "en": "The band has two banjos.",
+            "role": "basic",
+            "zh": "这个乐队有两把班卓琴。"
+          },
+          {
+            "en": "In the old folk song, the banjos play a lively rhythm that makes everyone want to dance.",
+            "role": "ext",
+            "zh": "在这首古老的民歌中，班卓琴奏出欢快的节奏，让每个人都想跳舞。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbændʒəʊ/",
+      "us": "/ˈbændʒoʊ/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bank": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "银行",
+          "en": "an institution that keeps, lends, and manages money"
+        },
+        "sentences": [
+          {
+            "en": "Mum puts money in the bank.",
+            "role": "basic",
+            "zh": "妈妈把钱存进银行。"
+          },
+          {
+            "en": "Banks can support local economic development by offering affordable loans to small businesses and new entrepreneurs.",
+            "role": "ext",
+            "zh": "银行可以向小企业和初创创业者提供低成本贷款，以支持当地经济发展。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bæŋk/"
+    },
+    "topic": "economy",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "bankable": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（娱乐行业的人或事物）有票房号召力的，能吸金的；可获利的",
+          "en": "likely to attract audiences or make money, especially in entertainment"
+        },
+        "sentences": [
+          {
+            "en": "The young actor is very bankable right now.",
+            "role": "basic",
+            "zh": "这位年轻演员目前很有票房号召力。"
+          },
+          {
+            "en": "Studios often prefer bankable stars because they reduce the risk of a costly film failing at the box office.",
+            "role": "ext",
+            "zh": "电影公司往往更青睐有票房号召力的明星，因为这能降低高成本影片票房失败的风险。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbæŋkəbl/",
+      "us": "/ˈbæŋkəbəl/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "banked": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "倾斜的；有堤岸的",
+          "en": "sloping or having a bank or raised edge"
+        },
+        "sentences": [
+          {
+            "en": "The road is banked sharply at the corner.",
+            "role": "basic",
+            "zh": "这条路在拐角处明显倾斜。"
+          },
+          {
+            "en": "The river has high banked sides that help prevent flooding.",
+            "role": "ext",
+            "zh": "这条河有高高的堤岸，有助于防止洪水。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bæŋkt/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "banker": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "银行家；银行高级职员",
+          "en": "a person who owns a bank or has a senior position in a bank"
+        },
+        "sentences": [
+          {
+            "en": "The banker explained the loan plan to us over coffee.",
+            "role": "basic",
+            "zh": "那位银行家边喝咖啡边向我们解释贷款方案。"
+          },
+          {
+            "en": "Bankers play an important role in assessing financial risks before approving loans to small businesses.",
+            "role": "ext",
+            "zh": "银行家在批准小企业贷款前评估财务风险，发挥着重要作用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbæŋkə/",
+      "us": "/ˈbæŋkər/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "bankers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "银行家；银行从业人员（banker 的复数）",
+          "en": "people who work in banking, especially senior or influential bankers"
+        },
+        "sentences": [
+          {
+            "en": "The bankers met the company manager this morning.",
+            "role": "basic",
+            "zh": "银行家们今天上午会见了公司经理。"
+          },
+          {
+            "en": "Several bankers attended the conference to discuss new rules for lending.",
+            "role": "ext",
+            "zh": "几位银行家参加了会议，讨论新的贷款规则。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbæŋkə(r)/",
+      "us": "/ˈbæŋkər/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "banking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "银行业；银行服务",
+          "en": "the business of operating a bank or providing financial services"
+        },
+        "sentences": [
+          {
+            "en": "She works in banking and deals with loans every day.",
+            "role": "basic",
+            "zh": "她在银行业工作，每天处理贷款。"
+          },
+          {
+            "en": "Online banking has made it easier to manage money from home.",
+            "role": "ext",
+            "zh": "网上银行使在家理财变得更加容易。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbæŋkɪŋ/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "book:mse-pet"
+  },
+  "banknote": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "钞票；纸币",
+          "en": "a piece of paper money issued by a bank or government"
+        },
+        "sentences": [
+          {
+            "en": "He paid for the book with a banknote.",
+            "role": "basic",
+            "zh": "他用一张纸币买了这本书。"
+          },
+          {
+            "en": "The cashier checked the banknote carefully before giving him the change.",
+            "role": "ext",
+            "zh": "收银员在找零前仔细检查了那张纸币。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbæŋknəʊt/",
+      "us": "/ˈbæŋknoʊt/"
+    },
+    "topic": "economy",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "banknotes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "钞票（复数）",
+          "en": "paper money issued by a bank"
+        },
+        "sentences": [
+          {
+            "en": "She keeps some banknotes in her wallet.",
+            "role": "basic",
+            "zh": "她在钱包里放了一些钞票。"
+          },
+          {
+            "en": "The shopkeeper counted the banknotes carefully before giving me my change.",
+            "role": "ext",
+            "zh": "店主在找零前仔细地数了数钞票。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbæŋknəʊts/",
+      "us": "/ˈbæŋknoʊts/"
+    },
+    "topic": "economy",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bankroll": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "为…提供资金；资助",
+          "en": "to provide the money needed to pay for something"
+        },
+        "sentences": [
+          {
+            "en": "His uncle bankrolled the new restaurant.",
+            "role": "basic",
+            "zh": "他的叔叔为这家新餐厅提供了资金。"
+          },
+          {
+            "en": "The film was bankrolled by a group of local investors.",
+            "role": "ext",
+            "zh": "这部电影由一群当地投资者出资拍摄。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "资金；本钱",
+          "en": "the money available to pay for something or to start a business"
+        },
+        "sentences": [
+          {
+            "en": "He used his savings as the bankroll for his small business.",
+            "role": "basic",
+            "zh": "他用积蓄作为自己小生意的本钱。"
+          },
+          {
+            "en": "Without a steady bankroll, the team could not afford to travel to away games.",
+            "role": "ext",
+            "zh": "没有稳定的资金，这支球队就负担不起客场比赛的差旅费。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbæŋkrəʊl/",
+      "us": "/ˈbæŋkroʊl/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bankrolled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "资助；为……提供资金（尤指政治活动、电影等）",
+          "en": "to provide the money for a project, organization, or activity, especially a political campaign or film"
+        },
+        "sentences": [
+          {
+            "en": "A local businessman bankrolled the new film.",
+            "role": "basic",
+            "zh": "一位当地商人资助了这部新电影。"
+          },
+          {
+            "en": "The campaign was bankrolled by several wealthy donors who wanted to influence the election.",
+            "role": "ext",
+            "zh": "这场竞选活动由几位希望影响选举的富有捐赠者资助。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbæŋkrəʊld/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bankrolling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "资助；为……提供资金（尤指财政上）",
+          "en": "providing the money needed to pay for something, especially a project or organization"
+        },
+        "sentences": [
+          {
+            "en": "A local company is bankrolling the new sports center.",
+            "role": "basic",
+            "zh": "一家当地公司正在资助这个新的体育中心。"
+          },
+          {
+            "en": "The film was bankrolling several small theaters, which helped them survive the difficult year.",
+            "role": "ext",
+            "zh": "这部电影正在资助几家小影院，帮助它们度过了艰难的一年。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbæŋkˌrəʊlɪŋ/",
+      "us": "/ˈbæŋkˌroʊlɪŋ/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bankrolls": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "为…提供资金；资助",
+          "en": "to provide the money needed to pay for or support something"
+        },
+        "sentences": [
+          {
+            "en": "Her father bankrolls her small business.",
+            "role": "basic",
+            "zh": "她父亲为她的这个小生意提供资金。"
+          },
+          {
+            "en": "The wealthy investor bankrolls the team's new stadium project.",
+            "role": "ext",
+            "zh": "这位富有的投资者为球队的新体育场项目提供资金。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbæŋkrəʊlz/",
+      "us": "/ˈbæŋkroʊlz/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bankrupt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "破产的",
+          "en": "legally unable to pay the debts you owe"
+        },
+        "sentences": [
+          {
+            "en": "The little furniture shop went bankrupt last winter.",
+            "role": "basic",
+            "zh": "那家小家具店去年冬天破产了。"
+          },
+          {
+            "en": "Small businesses may go bankrupt if rising energy costs are combined with a prolonged decline in consumer demand.",
+            "role": "ext",
+            "zh": "如果能源成本上涨又遇上消费需求长期下降，小企业可能会破产。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbæŋkrʌpt/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "bankruptcies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "破产（案件）；破产事件（bankruptcy 的复数）",
+          "en": "cases or instances of being bankrupt; plural of bankruptcy"
+        },
+        "sentences": [
+          {
+            "en": "The number of bankruptcies rose last year.",
+            "role": "basic",
+            "zh": "去年破产案件的数量上升了。"
+          },
+          {
+            "en": "Small businesses often face bankruptcies when demand falls sharply.",
+            "role": "ext",
+            "zh": "当需求急剧下降时，小企业常常面临破产。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbæŋkrʌptsiz/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bankruptcy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "破产",
+          "en": "The legal state of being unable to pay your debts"
+        },
+        "sentences": [
+          {
+            "en": "The small bakery faced bankruptcy after months of losses.",
+            "role": "basic",
+            "zh": "这家小面包店连续亏损数月后面临破产。"
+          },
+          {
+            "en": "Access to affordable loans may help small businesses avoid bankruptcy during periods of economic uncertainty.",
+            "role": "ext",
+            "zh": "在经济不确定时期，获得低成本贷款可能帮助小企业避免破产。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbæŋkrʌptsi/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "word-atlas"
+  },
+  "bankrupted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "破产的；已破产的",
+          "en": "having been made bankrupt; unable to pay debts"
+        },
+        "sentences": [
+          {
+            "en": "The company was bankrupted after the factory closed.",
+            "role": "basic",
+            "zh": "工厂关闭后，这家公司破产了。"
+          },
+          {
+            "en": "Many small businesses were bankrupted by the sudden rise in costs.",
+            "role": "ext",
+            "zh": "许多小企业因成本突然上涨而破产。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbæŋkrʌptɪd/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bankrupting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使破产；使倒闭",
+          "en": "causing someone or something to become bankrupt"
+        },
+        "sentences": [
+          {
+            "en": "The bad investment is bankrupting the small company.",
+            "role": "basic",
+            "zh": "这项糟糕的投资正在使这家小公司破产。"
+          },
+          {
+            "en": "Rising costs and falling sales are bankrupting many local businesses.",
+            "role": "ext",
+            "zh": "成本上升和销售下降正在使许多本地企业破产。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbæŋkrʌptɪŋ/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bankrupts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "破产者；破产的人",
+          "en": "a person who has been legally declared unable to pay their debts"
+        },
+        "sentences": [
+          {
+            "en": "The bankrupt could not pay his debts.",
+            "role": "basic",
+            "zh": "这个破产者无法偿还债务。"
+          },
+          {
+            "en": "After the company collapsed, its owner was declared a bankrupt and lost most of his property.",
+            "role": "ext",
+            "zh": "公司倒闭后，老板被宣布破产，失去了大部分财产。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbæŋkrʌpt/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "banks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "银行（复数）",
+          "en": "more than one bank; financial institutions"
+        },
+        "sentences": [
+          {
+            "en": "There are two banks on this street.",
+            "role": "basic",
+            "zh": "这条街上有两家银行。"
+          },
+          {
+            "en": "Many banks now offer online services to their customers.",
+            "role": "ext",
+            "zh": "许多银行现在为客户提供在线服务。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "堤岸；河岸（复数）",
+          "en": "the raised sides of a river or canal"
+        },
+        "sentences": [
+          {
+            "en": "We walked along the river banks.",
+            "role": "basic",
+            "zh": "我们沿着河岸散步。"
+          },
+          {
+            "en": "Heavy rain caused the river banks to collapse in several places.",
+            "role": "ext",
+            "zh": "大雨导致河岸多处坍塌。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bæŋks/"
+    },
+    "topic": "economy",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "banned": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被禁止的；禁止的",
+          "en": "officially not allowed"
+        },
+        "sentences": [
+          {
+            "en": "Smoking is banned in this restaurant.",
+            "role": "basic",
+            "zh": "这家餐厅禁止吸烟。"
+          },
+          {
+            "en": "The book was banned from school libraries because of its violent content.",
+            "role": "ext",
+            "zh": "这本书因含有暴力内容而被禁止进入学校图书馆。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bænd/"
+    },
+    "topic": "society",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "banner": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "横幅；标语布",
+          "en": "a long piece of cloth or paper with a design or statement on it"
+        },
+        "sentences": [
+          {
+            "en": "A welcome banner hung over the school gate.",
+            "role": "basic",
+            "zh": "学校大门上方挂着一条欢迎横幅。"
+          },
+          {
+            "en": "Many news websites rely on banner advertising to provide free access to their articles.",
+            "role": "ext",
+            "zh": "许多新闻网站依靠横幅广告收入向读者免费提供文章。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbænə/",
+      "us": "/ˈbænər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "banners": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "横幅，标语（banner 的复数）",
+          "en": "long pieces of cloth or paper with words or pictures, often hung up in public"
+        },
+        "sentences": [
+          {
+            "en": "The students made colorful banners for the school sports day.",
+            "role": "basic",
+            "zh": "学生们为学校运动会制作了彩色横幅。"
+          },
+          {
+            "en": "Protesters carried banners with clear messages through the city center.",
+            "role": "ext",
+            "zh": "抗议者举着写有明确诉求的横幅穿过市中心。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbænəz/",
+      "us": "/ˈbænərz/"
+    },
+    "topic": "society",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "banning": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "禁止；禁令",
+          "en": "the act of officially forbidding something"
+        },
+        "sentences": [
+          {
+            "en": "The banning of plastic bags started last year.",
+            "role": "basic",
+            "zh": "塑料袋禁令去年开始实施。"
+          },
+          {
+            "en": "Many parents support the banning of junk food advertisements aimed at children.",
+            "role": "ext",
+            "zh": "许多家长支持禁止针对儿童的垃圾食品广告。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbænɪŋ/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bannings": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "禁令（ban 的复数形式）；禁止行为",
+          "en": "the plural of ban; acts of officially forbidding something"
+        },
+        "sentences": [
+          {
+            "en": "The city announced several bannings on smoking in public places.",
+            "role": "basic",
+            "zh": "该市宣布了多项在公共场所吸烟的禁令。"
+          },
+          {
+            "en": "Critics argued that the new bannings on plastic bags would hurt small businesses.",
+            "role": "ext",
+            "zh": "批评者认为，针对塑料袋的新禁令会损害小企业的利益。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbænɪŋz/"
+    },
+    "topic": "government",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bannister": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "楼梯扶手；栏杆",
+          "en": "the handrail at the side of a staircase"
+        },
+        "sentences": [
+          {
+            "en": "She held the bannister as she walked down the stairs.",
+            "role": "basic",
+            "zh": "她下楼时扶着楼梯扶手。"
+          },
+          {
+            "en": "The old wooden bannister creaked whenever the children ran up to their bedrooms.",
+            "role": "ext",
+            "zh": "孩子们跑上楼回卧室时，那根旧木扶手总会吱吱作响。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbænɪstə/",
+      "us": "/ˈbænɪstɚ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "banns": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（在教堂发布的）结婚公告",
+          "en": "public announcements read in church before a marriage, giving notice of an intended wedding"
+        },
+        "sentences": [
+          {
+            "en": "The banns were read in church on Sunday.",
+            "role": "basic",
+            "zh": "结婚公告星期日在教堂宣读了。"
+          },
+          {
+            "en": "Before the wedding, the couple had their banns read in the local church.",
+            "role": "ext",
+            "zh": "婚礼前，这对情侣在当地教堂宣读了结婚公告。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bænz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "banquet": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "宴会；盛宴",
+          "en": "a large formal meal for many people, often held to celebrate a special event"
+        },
+        "sentences": [
+          {
+            "en": "The hotel held a banquet for the wedding guests.",
+            "role": "basic",
+            "zh": "酒店为婚礼宾客举办了一场宴会。"
+          },
+          {
+            "en": "After the award ceremony, the guests attended a grand banquet in the main hall.",
+            "role": "ext",
+            "zh": "颁奖典礼结束后，宾客们在大厅参加了一场盛大的宴会。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbæŋkwɪt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "book:cet6"
+  },
+  "banqueting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "宴会；宴请",
+          "en": "the activity of holding or attending formal meals for many guests"
+        },
+        "sentences": [
+          {
+            "en": "The hotel has a large room for banqueting.",
+            "role": "basic",
+            "zh": "这家酒店有一个用于宴会的大厅。"
+          },
+          {
+            "en": "Banqueting is an important part of the company's annual conference.",
+            "role": "ext",
+            "zh": "宴请是公司年度会议的重要组成部分。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbæŋkwɪtɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "banquets": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "宴会；宴席（banquet 的复数）",
+          "en": "formal meals for many guests, often for a special occasion"
+        },
+        "sentences": [
+          {
+            "en": "The hotel often hosts banquets for large groups.",
+            "role": "basic",
+            "zh": "这家酒店经常为大型团体举办宴会。"
+          },
+          {
+            "en": "After the awards ceremony, the guests attended banquets held in several halls.",
+            "role": "ext",
+            "zh": "颁奖典礼结束后，宾客们参加了在几个大厅举行的宴会。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbæŋkwɪt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "banquette": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（通常可供多人同时就座的）长条形软座",
+          "en": "a long upholstered bench, often built into a wall or booth, for several people to sit on"
+        },
+        "sentences": [
+          {
+            "en": "We sat on a red banquette in the café.",
+            "role": "basic",
+            "zh": "我们坐在咖啡馆里一张红色的长条软座上。"
+          },
+          {
+            "en": "The restaurant’s banquette runs along the entire back wall, so large groups can sit together comfortably.",
+            "role": "ext",
+            "zh": "这家餐厅的长条软座沿着整面后墙延伸，因此大团体可以舒适地坐在一起。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bæŋˈket/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "banquettes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（餐馆、剧院等处的）长条软座，长椅",
+          "en": "a long upholstered bench, especially one in a restaurant or theater"
+        },
+        "sentences": [
+          {
+            "en": "We sat on a banquette by the window.",
+            "role": "basic",
+            "zh": "我们坐在窗边的长条软座上。"
+          },
+          {
+            "en": "The restaurant's banquettes were crowded with customers waiting for their food.",
+            "role": "ext",
+            "zh": "餐馆的长条软座上坐满了等餐的顾客。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bæŋˈket/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bans": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "禁令；禁止（ban 的复数）",
+          "en": "official rules that forbid something; plural of ban"
+        },
+        "sentences": [
+          {
+            "en": "The city has bans on smoking in public places.",
+            "role": "basic",
+            "zh": "这座城市禁止在公共场所吸烟。"
+          },
+          {
+            "en": "Several countries have introduced bans on single-use plastics to reduce pollution.",
+            "role": "ext",
+            "zh": "一些国家已经出台一次性塑料禁令，以减少污染。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bænz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "banshee": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（爱尔兰民间传说中通过哀嚎警告家中将有人死亡的）报丧女妖",
+          "en": "a female spirit in Irish folklore whose wailing is said to warn that someone in a family will die"
+        },
+        "sentences": [
+          {
+            "en": "In Irish stories, a banshee is a spirit whose cry warns of a death.",
+            "role": "basic",
+            "zh": "在爱尔兰故事中，报丧女妖是一种精灵，她的哭声预示着有人将死去。"
+          },
+          {
+            "en": "The old woman told the children that the banshee's wail was heard the night before their grandfather died.",
+            "role": "ext",
+            "zh": "那位老妇人告诉孩子们，他们祖父去世的前一晚有人听到了报丧女妖的哀嚎。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bænˈʃiː/",
+      "us": "/ˈbænʃiː/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "banshees": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "女妖（爱尔兰民间传说中预示死亡的幽灵）",
+          "en": "a female spirit in Irish folklore whose wailing is said to foretell a death"
+        },
+        "sentences": [
+          {
+            "en": "In Irish stories, a banshee cries when someone is going to die.",
+            "role": "basic",
+            "zh": "在爱尔兰故事中，有人即将去世时，女妖会哭泣。"
+          },
+          {
+            "en": "The old villagers still believe that the sound of banshees can be heard before a death in the family.",
+            "role": "ext",
+            "zh": "村里的老人仍然相信，家里有人去世前能听到女妖的哭声。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbænʃiː/",
+      "us": "/ˈbænʃi/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bantam": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "矮脚鸡；小型鸡",
+          "en": "a small breed of chicken"
+        },
+        "sentences": [
+          {
+            "en": "The farmer keeps a bantam in the yard.",
+            "role": "basic",
+            "zh": "农夫在院子里养了一只矮脚鸡。"
+          },
+          {
+            "en": "Although bantams are much smaller than ordinary chickens, they are often lively and easy to keep in a small garden.",
+            "role": "ext",
+            "zh": "尽管矮脚鸡比普通鸡小得多，但它们通常活泼好动，容易在小花园里饲养。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbæntəm/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bantam-weights": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最轻量级拳击手；最轻量级（体重级别）",
+          "en": "a boxer in the bantamweight class, or the bantamweight weight class itself"
+        },
+        "sentences": [
+          {
+            "en": "The bantamweight won his first professional fight.",
+            "role": "basic",
+            "zh": "这位最轻量级拳击手赢得了他的第一场职业比赛。"
+          },
+          {
+            "en": "Before the match, the bantamweight had to weigh in and confirm he was within the limit.",
+            "role": "ext",
+            "zh": "比赛前，这位最轻量级拳击手必须称重并确认自己未超过体重限制。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbæntəmweɪt/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bantams": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "矮脚鸡（bantam 的复数）；小型鸡",
+          "en": "small chickens of a breed with short legs, often kept for showing or as pets"
+        },
+        "sentences": [
+          {
+            "en": "The farmer keeps several bantams in the yard.",
+            "role": "basic",
+            "zh": "这位农民在院子里养了几只矮脚鸡。"
+          },
+          {
+            "en": "Bantams are popular at local poultry shows because of their small size and lively nature.",
+            "role": "ext",
+            "zh": "矮脚鸡因体型小巧、性情活泼而在当地家禽展览上很受欢迎。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbæntəmz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bantamweight": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最轻量级（拳击体重级别，约51至53.5公斤）；该级别的拳击运动员",
+          "en": "a boxing weight class for competitors weighing about 51–53.5 kg, or a boxer in this class"
+        },
+        "sentences": [
+          {
+            "en": "He is a bantamweight boxer.",
+            "role": "basic",
+            "zh": "他是一名最轻量级拳击手。"
+          },
+          {
+            "en": "The bantamweight champion defended his title in a close fight.",
+            "role": "ext",
+            "zh": "这位最轻量级冠军在一场势均力敌的比赛中成功卫冕。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbæntəmweɪt/",
+      "us": "/ˈbæntəmˌweɪt/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "banter": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "轻松说笑；无恶意的玩笑",
+          "en": "lighthearted, friendly joking or teasing"
+        },
+        "sentences": [
+          {
+            "en": "Their friendly banter made the meeting more relaxed.",
+            "role": "basic",
+            "zh": "他们友好的说笑让会议气氛更轻松。"
+          },
+          {
+            "en": "The two old friends exchanged playful banter throughout dinner, never letting the teasing turn serious.",
+            "role": "ext",
+            "zh": "两位老朋友在晚餐期间一直互相打趣，玩笑从未变得严肃。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "轻松说笑；打趣",
+          "en": "to joke or tease someone in a friendly way"
+        },
+        "sentences": [
+          {
+            "en": "The teammates often banter with each other after practice.",
+            "role": "basic",
+            "zh": "队友们训练后经常互相打趣。"
+          },
+          {
+            "en": "Although they banter constantly at work, they remain respectful and never cross the line.",
+            "role": "ext",
+            "zh": "尽管他们在工作中经常说笑，但始终彼此尊重，从不越界。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbæntə(r)/",
+      "us": "/ˈbæntər/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bantered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "开玩笑地打趣；轻松地调侃",
+          "en": "to tease or joke with someone in a friendly, playful way"
+        },
+        "sentences": [
+          {
+            "en": "The two friends bantered happily during lunch.",
+            "role": "basic",
+            "zh": "两个朋友吃午饭时开心地互相打趣。"
+          },
+          {
+            "en": "Although the meeting was serious, they bantered briefly before it began.",
+            "role": "ext",
+            "zh": "尽管会议很严肃，他们在开始前还是轻松地调侃了几句。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbæntə(r)/",
+      "us": "/ˈbæntər/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bantering": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "戏谑的；开玩笑的",
+          "en": "characterized by playful, teasing talk or joking"
+        },
+        "sentences": [
+          {
+            "en": "They had a bantering conversation at lunch.",
+            "role": "basic",
+            "zh": "他们吃午饭时进行了一场戏谑的交谈。"
+          },
+          {
+            "en": "His bantering tone made it clear that he was not serious.",
+            "role": "ext",
+            "zh": "他开玩笑的语气表明他并不是认真的。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbæntərɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "banters": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "戏谑的话；打趣；玩笑",
+          "en": "playful, friendly teasing or joking talk"
+        },
+        "sentences": [
+          {
+            "en": "Their friendly banter made everyone laugh.",
+            "role": "basic",
+            "zh": "他们友好的打趣让大家都笑了。"
+          },
+          {
+            "en": "The two colleagues exchanged light banter while waiting for the meeting to begin.",
+            "role": "ext",
+            "zh": "两位同事在等待会议开始时轻松地互相打趣。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "打趣；开玩笑地说",
+          "en": "to tease someone in a playful and friendly way"
+        },
+        "sentences": [
+          {
+            "en": "The friends banter with each other all the time.",
+            "role": "basic",
+            "zh": "这些朋友总是互相打趣。"
+          },
+          {
+            "en": "He likes to banter with his teammates after a long day of training.",
+            "role": "ext",
+            "zh": "经过一整天的训练后，他喜欢和队友们开玩笑。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbæntə(r)/",
+      "us": "/ˈbæntər/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bantu": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "班图人（非洲中部和南部的一个族群）；班图语系",
+          "en": "a member of a group of peoples in central and southern Africa; the Bantu language family"
+        },
+        "sentences": [
+          {
+            "en": "The Bantu are a large group of peoples in Africa.",
+            "role": "basic",
+            "zh": "班图人是非洲的一个庞大族群。"
+          },
+          {
+            "en": "Many Bantu languages share similar grammatical features.",
+            "role": "ext",
+            "zh": "许多班图语言具有相似的语法特征。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "班图人的；班图语系的",
+          "en": "relating to the Bantu peoples or the Bantu language family"
+        },
+        "sentences": [
+          {
+            "en": "Swahili is a Bantu language.",
+            "role": "basic",
+            "zh": "斯瓦希里语是一种班图语言。"
+          },
+          {
+            "en": "The museum displays Bantu art and tools from southern Africa.",
+            "role": "ext",
+            "zh": "这家博物馆展出来自南部非洲的班图艺术品和工具。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbæntuː/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "banyan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "榕树（尤指孟加拉榕）",
+          "en": "a large tropical tree with hanging roots that grow down from its branches"
+        },
+        "sentences": [
+          {
+            "en": "A huge banyan tree stands in the middle of the village.",
+            "role": "basic",
+            "zh": "村子中央矗立着一棵巨大的榕树。"
+          },
+          {
+            "en": "The banyan's long aerial roots hang down and often take root in the soil, forming new trunks.",
+            "role": "ext",
+            "zh": "榕树长长的气生根垂下来，常常扎进土里，形成新的树干。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbænjən/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

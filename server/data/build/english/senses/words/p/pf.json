@@ -1,0 +1,63 @@
+{
+  "pfennig": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "芬尼（德国旧辅币，1马克等于100芬尼）",
+          "en": "a former German coin worth one hundredth of a mark"
+        },
+        "sentences": [
+          {
+            "en": "He found an old pfennig in the drawer.",
+            "role": "basic",
+            "zh": "他在抽屉里发现了一枚旧芬尼。"
+          },
+          {
+            "en": "Before the euro was introduced, shoppers in Germany often paid in pfennigs.",
+            "role": "ext",
+            "zh": "在欧元引入之前，德国的购物者常用芬尼付款。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpfenɪɡ/",
+      "us": "/ˈfenɪɡ/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pfennigs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "芬尼（旧时德国、奥地利等国货币单位，pfennig 的复数）",
+          "en": "pfennigs: plural of pfennig, an old German monetary unit"
+        },
+        "sentences": [
+          {
+            "en": "The old coin was worth fifty pfennigs.",
+            "role": "basic",
+            "zh": "这枚旧硬币值五十芬尼。"
+          },
+          {
+            "en": "In the museum, visitors can see a few pfennigs from the 1920s.",
+            "role": "ext",
+            "zh": "在博物馆里，参观者可以看到几枚20世纪20年代的芬尼。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpfɛnɪɡz/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

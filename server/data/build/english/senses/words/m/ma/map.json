@@ -1,0 +1,185 @@
+{
+  "map": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "地图",
+          "en": "a drawing or diagram that shows the features of an area, such as streets, cities, or countries"
+        },
+        "sentences": [
+          {
+            "en": "We find our street on the map.",
+            "role": "basic",
+            "zh": "我们在地图上找到了我们所在的街道。"
+          },
+          {
+            "en": "The hikers checked the map carefully before choosing a route through the mountains.",
+            "role": "ext",
+            "zh": "徒步者在选择穿越山区的路线前仔细查看了地图。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/mæp/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "maple": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "枫树；槭树",
+          "en": "a tree with five-pointed leaves that turn red or yellow in autumn"
+        },
+        "sentences": [
+          {
+            "en": "Red leaves fell from the maple in autumn.",
+            "role": "basic",
+            "zh": "秋天，红叶从枫树上飘落。"
+          },
+          {
+            "en": "The maple syrup is made from the sap of maple trees.",
+            "role": "ext",
+            "zh": "枫糖浆是由枫树的树液制成的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmeɪp(ə)l/",
+      "us": "/ˈmeɪpl/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "maples": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "枫树（maple 的复数形式）",
+          "en": "plural of maple; trees of the genus Acer, often grown for their autumn leaves or for syrup"
+        },
+        "sentences": [
+          {
+            "en": "The maples in the park turn red in autumn.",
+            "role": "basic",
+            "zh": "公园里的枫树在秋天变红。"
+          },
+          {
+            "en": "Several maples along the street provide shade in summer and bright color in fall.",
+            "role": "ext",
+            "zh": "街道旁的几棵枫树夏天提供阴凉，秋天则呈现鲜艳的色彩。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeɪplz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mapped": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "绘制地图的；标出位置的",
+          "en": "shown or recorded on a map; having its position marked"
+        },
+        "sentences": [
+          {
+            "en": "The mapped area is in the north of the city.",
+            "role": "basic",
+            "zh": "已绘制地图的区域位于城市北部。"
+          },
+          {
+            "en": "The newly mapped coastline helps scientists study changes in sea level.",
+            "role": "ext",
+            "zh": "新绘制出的海岸线有助于科学家研究海平面变化。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/mæpt/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mapping": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "映射；对应关系；测绘；制图",
+          "en": "the act or process of making a map, or a correspondence between two sets of things"
+        },
+        "sentences": [
+          {
+            "en": "The mapping of the island took several months.",
+            "role": "basic",
+            "zh": "绘制这座岛屿的地图花了好几个月。"
+          },
+          {
+            "en": "The software creates a mapping between customer names and their account numbers.",
+            "role": "ext",
+            "zh": "该软件在客户姓名和账号之间建立对应关系。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmæpɪŋ/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maps": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "地图（map 的复数）",
+          "en": "plural of map; drawings that show the shape and features of an area"
+        },
+        "sentences": [
+          {
+            "en": "We looked at maps before our trip.",
+            "role": "basic",
+            "zh": "旅行前我们看了地图。"
+          },
+          {
+            "en": "The museum displays old maps of the city.",
+            "role": "ext",
+            "zh": "博物馆展出了这座城市的旧地图。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/mæps/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

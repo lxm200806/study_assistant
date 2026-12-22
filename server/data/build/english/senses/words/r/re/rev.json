@@ -1,0 +1,4509 @@
+{
+  "rev": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（使发动机）加快转速；加速",
+          "en": "to increase the speed of an engine or vehicle"
+        },
+        "sentences": [
+          {
+            "en": "He revved the engine before driving off.",
+            "role": "basic",
+            "zh": "他开车前先踩油门提高了发动机转速。"
+          },
+          {
+            "en": "The driver revved the engine loudly to show off.",
+            "role": "ext",
+            "zh": "司机大声轰油门来炫耀。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "（发动机的）转速",
+          "en": "the speed at which an engine is running"
+        },
+        "sentences": [
+          {
+            "en": "The engine was running at high revs.",
+            "role": "basic",
+            "zh": "发动机正以高转速运转。"
+          },
+          {
+            "en": "He kept the revs low to save fuel on the long drive.",
+            "role": "ext",
+            "zh": "长途驾驶时他保持低转速以节省燃油。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rev/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rev.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "牧师（Reverend 的缩写，用于姓名前作尊称）",
+          "en": "abbreviation for Reverend, used before a minister's name as a title"
+        },
+        "sentences": [
+          {
+            "en": "Rev. Brown will speak at the meeting.",
+            "role": "basic",
+            "zh": "布朗牧师将在会上发言。"
+          },
+          {
+            "en": "The letter was signed by Rev. James Lee, who has served the church for twenty years.",
+            "role": "ext",
+            "zh": "这封信由詹姆斯·李牧师签署，他已在教会服务二十年。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈrevərənd/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revaluation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重估；重新评价",
+          "en": "the act of estimating or judging something again, especially its value"
+        },
+        "sentences": [
+          {
+            "en": "The company carried out a revaluation of its old buildings.",
+            "role": "basic",
+            "zh": "公司对其旧建筑进行了重新估值。"
+          },
+          {
+            "en": "After the crisis, the government ordered a revaluation of the country's currency.",
+            "role": "ext",
+            "zh": "危机过后，政府下令对该国货币进行重新估值。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːvæljuˈeɪʃn/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revaluations": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重新评价；重新评估（revaluation 的复数）",
+          "en": "plural of revaluation: new assessments or revised estimates of value, worth, or importance"
+        },
+        "sentences": [
+          {
+            "en": "The company made several revaluations of its old buildings.",
+            "role": "basic",
+            "zh": "公司对其旧建筑进行了几次重新评估。"
+          },
+          {
+            "en": "After the crisis, the bank carried out regular revaluations of its assets to reflect changing market conditions.",
+            "role": "ext",
+            "zh": "危机之后，银行定期对其资产进行重新评估，以反映不断变化的市场状况。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːvæljuˈeɪʃnz/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revalue": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重新评估；重新估价；提高（货币）的币值",
+          "en": "to assess the value of something again; to increase the value of a currency"
+        },
+        "sentences": [
+          {
+            "en": "The company decided to revalue its old buildings.",
+            "role": "basic",
+            "zh": "公司决定重新评估它的旧楼。"
+          },
+          {
+            "en": "After the audit, the bank had to revalue its assets to reflect current market conditions.",
+            "role": "ext",
+            "zh": "审计之后，银行不得不重新评估其资产，以反映当前的市场状况。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈvæljuː/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revalued": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重新估价；重新评价",
+          "en": "to estimate the value of something again, or to judge it again"
+        },
+        "sentences": [
+          {
+            "en": "The old house was revalued last year.",
+            "role": "basic",
+            "zh": "这栋老房子去年被重新估价了。"
+          },
+          {
+            "en": "After the new evidence appeared, the committee revalued the project's risks.",
+            "role": "ext",
+            "zh": "新证据出现后，委员会重新评估了该项目的风险。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈvæljuːd/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revalues": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重新估价；重新评价",
+          "en": "to assess the value or worth of something again"
+        },
+        "sentences": [
+          {
+            "en": "The company revalues its old machines every year.",
+            "role": "basic",
+            "zh": "这家公司每年都重新估价它的旧机器。"
+          },
+          {
+            "en": "After the scandal, the public revalues the politician's achievements more critically.",
+            "role": "ext",
+            "zh": "丑闻之后，公众更批判性地重新评价这位政治家的成就。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈvæljuːz/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revaluing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重新估价；重新评估",
+          "en": "to assess the value of something again"
+        },
+        "sentences": [
+          {
+            "en": "The company is revaluing its old equipment.",
+            "role": "basic",
+            "zh": "这家公司正在重新估价它的旧设备。"
+          },
+          {
+            "en": "After the market changed, the bank began revaluing its assets to reflect their current worth.",
+            "role": "ext",
+            "zh": "市场变化后，银行开始重新评估其资产，以反映它们当前的价值。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈvæljuːɪŋ/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revamp": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "改造；翻新；改进",
+          "en": "to change or improve the appearance or form of something"
+        },
+        "sentences": [
+          {
+            "en": "They plan to revamp the old library.",
+            "role": "basic",
+            "zh": "他们计划翻新那座旧图书馆。"
+          },
+          {
+            "en": "The company decided to revamp its website to make it easier for customers to use.",
+            "role": "ext",
+            "zh": "公司决定改版网站，让顾客使用起来更方便。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈvæmp/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revamped": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "翻新过的；改造过的；更新过的",
+          "en": "having been improved or given a new appearance or form"
+        },
+        "sentences": [
+          {
+            "en": "The revamped library is brighter and more comfortable.",
+            "role": "basic",
+            "zh": "翻新后的图书馆更明亮、更舒适。"
+          },
+          {
+            "en": "After the revamped website launched, visitors found it much easier to navigate.",
+            "role": "ext",
+            "zh": "改版后的网站上线后，访客发现浏览起来容易多了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈvæmpt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revamping": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "翻新；彻底改造；重新装修",
+          "en": "to give something a new and improved appearance or form"
+        },
+        "sentences": [
+          {
+            "en": "They are revamping the old library this summer.",
+            "role": "basic",
+            "zh": "他们今年夏天正在翻新那座旧图书馆。"
+          },
+          {
+            "en": "The company is revamping its website to make it easier for customers to use.",
+            "role": "ext",
+            "zh": "这家公司正在彻底改造其网站，以便顾客使用起来更方便。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈvæmpɪŋ/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revamps": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "改造；翻新；重新设计",
+          "en": "to change or improve the appearance or design of something"
+        },
+        "sentences": [
+          {
+            "en": "The company revamps its website every year.",
+            "role": "basic",
+            "zh": "这家公司每年都会重新设计它的网站。"
+          },
+          {
+            "en": "After the renovation, the old library was revamped into a modern study space for students.",
+            "role": "ext",
+            "zh": "翻修之后，这座旧图书馆被改造成了一个供学生使用的现代化学习空间。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈvæmps/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revd": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "牧师（Reverend 的缩写，用于神职人员的尊称）",
+          "en": "abbreviation for Reverend, used as a title before the name of a member of the clergy"
+        },
+        "sentences": [
+          {
+            "en": "The Revd John Smith will lead the service on Sunday.",
+            "role": "basic",
+            "zh": "约翰·史密斯牧师将主持周日的礼拜。"
+          },
+          {
+            "en": "The letter was signed by the Revd Mary Brown, who has served the local church for many years.",
+            "role": "ext",
+            "zh": "这封信由玛丽·布朗牧师署名，她已在本地的教堂服务多年。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈrev.ər.ənd/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reveal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "揭示；透露；显示",
+          "en": "to make known or show something that was hidden or not known"
+        },
+        "sentences": [
+          {
+            "en": "The ending will reveal the secret.",
+            "role": "basic",
+            "zh": "结局将揭示这个秘密。"
+          },
+          {
+            "en": "The report revealed serious weaknesses in the system.",
+            "role": "ext",
+            "zh": "这份报告揭示了该系统的严重缺陷。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈviːl/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "revealed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "揭示，揭露，显示（reveal 的过去式和过去分词）",
+          "en": "past tense and past participle of reveal; made known or showed something previously hidden"
+        },
+        "sentences": [
+          {
+            "en": "The test revealed a small problem.",
+            "role": "basic",
+            "zh": "这项测试显示出了一个小问题。"
+          },
+          {
+            "en": "The investigation revealed that the company had hidden important information from the public.",
+            "role": "ext",
+            "zh": "调查揭露了该公司曾向公众隐瞒重要信息。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈviːld/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revealer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "揭示者；揭露者；探测器",
+          "en": "a person or thing that reveals or makes something known"
+        },
+        "sentences": [
+          {
+            "en": "The old diary was a revealer of family secrets.",
+            "role": "basic",
+            "zh": "那本旧日记揭示了家族秘密。"
+          },
+          {
+            "en": "As a revealer of hidden problems, the new test helped engineers find faults early.",
+            "role": "ext",
+            "zh": "作为一种揭示隐藏问题的工具，这项新测试帮助工程师及早发现故障。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈviːlə(r)/",
+      "us": "/rɪˈviːlər/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revealing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "揭露真相的；透露内情的；暴露的",
+          "en": "showing or making known something that was hidden or secret"
+        },
+        "sentences": [
+          {
+            "en": "Her revealing dress attracted a lot of attention.",
+            "role": "basic",
+            "zh": "她那条暴露的裙子吸引了很多注意。"
+          },
+          {
+            "en": "The journalist's revealing interview exposed serious problems in the company.",
+            "role": "ext",
+            "zh": "这位记者的揭露性采访暴露了公司里的严重问题。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈviːlɪŋ/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revealingly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有启示性地；透露内情地",
+          "en": "in a way that reveals or makes something known"
+        },
+        "sentences": [
+          {
+            "en": "She smiled revealingly when I asked about the surprise.",
+            "role": "basic",
+            "zh": "我问起那个惊喜时，她意味深长地笑了笑。"
+          },
+          {
+            "en": "He paused revealingly before answering, making everyone suspect that he knew more than he said.",
+            "role": "ext",
+            "zh": "他回答前意味深长地停顿了一下，让大家都怀疑他知道的比说出来的多。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈviːlɪŋli/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reveals": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "揭示；显示；表明",
+          "en": "to make something known or show something that was hidden"
+        },
+        "sentences": [
+          {
+            "en": "The test reveals a small problem.",
+            "role": "basic",
+            "zh": "这项测试显示了一个小问题。"
+          },
+          {
+            "en": "The report reveals that the company spent too much money last year.",
+            "role": "ext",
+            "zh": "这份报告表明，这家公司去年花了太多钱。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈviːlz/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reveille": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（军队的）起床号；起床时间",
+          "en": "a signal, usually a bugle call or drumbeat, that wakes soldiers in the morning"
+        },
+        "sentences": [
+          {
+            "en": "The soldiers got up when they heard the reveille.",
+            "role": "basic",
+            "zh": "士兵们听到起床号后起了床。"
+          },
+          {
+            "en": "At dawn, the reveille echoed across the camp and woke everyone.",
+            "role": "ext",
+            "zh": "黎明时分，起床号在营地上空回荡，唤醒了所有人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvæli/",
+      "us": "/ˈrevəli/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revel": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "狂欢作乐；陶醉于",
+          "en": "to enjoy oneself in a lively and noisy way; to take great pleasure in something"
+        },
+        "sentences": [
+          {
+            "en": "The children reveled in the snow.",
+            "role": "basic",
+            "zh": "孩子们在雪地里尽情玩耍。"
+          },
+          {
+            "en": "After the exam, the students reveled in their freedom for a whole week.",
+            "role": "ext",
+            "zh": "考试结束后，学生们整整一周都在尽情享受自由。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "狂欢；作乐",
+          "en": "lively and noisy enjoyment, often involving drinking and dancing"
+        },
+        "sentences": [
+          {
+            "en": "The festival was a night of revel and music.",
+            "role": "basic",
+            "zh": "这个节日是一个充满狂欢和音乐的夜晚。"
+          },
+          {
+            "en": "The revel continued until the early hours of the morning.",
+            "role": "ext",
+            "zh": "狂欢一直持续到凌晨。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈrevəl/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revelation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "惊人的发现；被揭露的事",
+          "en": "A surprising fact that becomes known."
+        },
+        "sentences": [
+          {
+            "en": "His revelation about the hidden garden surprised us all.",
+            "role": "basic",
+            "zh": "他透露的那个隐秘花园让我们都很惊讶。"
+          },
+          {
+            "en": "Recent revelations about industrial pollution have increased public pressure for stricter environmental regulations and greater corporate transparency.",
+            "role": "ext",
+            "zh": "近期披露的工业污染问题加大了公众压力，要求加强环境监管并提高企业透明度。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌrevəˈleɪʃn/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "revelations": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "启示；揭露；被揭露的惊人事实（revelation 的复数形式）",
+          "en": "surprising facts that are made known, or acts of revealing something previously secret"
+        },
+        "sentences": [
+          {
+            "en": "The book contains several shocking revelations about the company.",
+            "role": "basic",
+            "zh": "这本书包含了几则关于该公司的惊人内幕。"
+          },
+          {
+            "en": "The journalist's revelations about the secret meetings forced the minister to resign.",
+            "role": "ext",
+            "zh": "记者对秘密会议的揭露迫使那位部长辞职。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌrevəˈleɪʃn/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revelatory": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "启示性的；揭露性的；发人深省的",
+          "en": "revealing something important or surprising; making you understand something in a new way"
+        },
+        "sentences": [
+          {
+            "en": "The book was revelatory for many young readers.",
+            "role": "basic",
+            "zh": "这本书对许多年轻读者来说很有启发性。"
+          },
+          {
+            "en": "Her documentary offers a revelatory look at how the city's water system really works.",
+            "role": "ext",
+            "zh": "她的纪录片让人对这座城市供水系统的真实运作方式有了发人深省的认识。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌrevəˈleɪtəri/",
+      "us": "/ˈrevələtɔːri/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revelled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "狂欢；尽情享受（revel 的过去式和过去分词形式）",
+          "en": "past tense and past participle of revel: to enjoy oneself in a lively and noisy way"
+        },
+        "sentences": [
+          {
+            "en": "The children revelled in the snow.",
+            "role": "basic",
+            "zh": "孩子们在雪地里尽情玩耍。"
+          },
+          {
+            "en": "After the exams, the students revelled in their freedom for a whole week.",
+            "role": "ext",
+            "zh": "考试结束后，学生们整整一周都在尽情享受自由。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈrevəld/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reveller": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "狂欢者；尽情欢乐的人",
+          "en": "a person who is enjoying themselves in a lively, noisy way at a party or celebration"
+        },
+        "sentences": [
+          {
+            "en": "The revellers danced in the street until midnight.",
+            "role": "basic",
+            "zh": "狂欢者们一直在街上跳舞到午夜。"
+          },
+          {
+            "en": "After the concert, thousands of revellers filled the square, singing and cheering.",
+            "role": "ext",
+            "zh": "音乐会结束后，成千上万的狂欢者挤满广场，唱歌欢呼。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvelə(r)/",
+      "us": "/rɪˈvelər/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revellers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "狂欢者；寻欢作乐的人",
+          "en": "people who are enjoying themselves noisily at a party or celebration"
+        },
+        "sentences": [
+          {
+            "en": "The revellers danced in the street until midnight.",
+            "role": "basic",
+            "zh": "狂欢者在街上跳舞直到午夜。"
+          },
+          {
+            "en": "After the concert, hundreds of revellers filled the square, singing and laughing together.",
+            "role": "ext",
+            "zh": "音乐会结束后，数百名狂欢者挤满广场，一起唱歌欢笑。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈrevələz/",
+      "us": "/ˈrevələrz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revelling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "尽情享受；狂欢作乐",
+          "en": "enjoying oneself in a lively and noisy way"
+        },
+        "sentences": [
+          {
+            "en": "The children were revelling in the snow.",
+            "role": "basic",
+            "zh": "孩子们在雪地里尽情玩耍。"
+          },
+          {
+            "en": "After months of hard work, the team spent the weekend revelling in their success.",
+            "role": "ext",
+            "zh": "经过数月的辛勤工作，团队整个周末都在尽情庆祝他们的成功。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈrevəlɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revelries": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "狂欢活动；喧闹的庆祝活动（revelry 的复数）",
+          "en": "lively and noisy celebrations or parties, often involving drinking and wild behavior"
+        },
+        "sentences": [
+          {
+            "en": "The revelries lasted until midnight.",
+            "role": "basic",
+            "zh": "狂欢活动一直持续到午夜。"
+          },
+          {
+            "en": "After the wedding, the revelries continued in the town square, with music and dancing filling the night.",
+            "role": "ext",
+            "zh": "婚礼结束后，狂欢活动在城镇广场继续进行，音乐和舞蹈充满了整个夜晚。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈrevəlriz/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revelry": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "狂欢，欢闹，作乐",
+          "en": "lively and noisy celebration, often involving drinking and dancing"
+        },
+        "sentences": [
+          {
+            "en": "The festival ended with a night of revelry.",
+            "role": "basic",
+            "zh": "节日以一夜狂欢结束。"
+          },
+          {
+            "en": "After the wedding, the guests continued their revelry in the square until midnight.",
+            "role": "ext",
+            "zh": "婚礼结束后，宾客们在广场上继续狂欢到午夜。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈrevəlri/"
+    },
+    "topic": "daily",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revels": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "狂欢；纵情欢乐（revel 的复数）",
+          "en": "lively and noisy celebrations or enjoyment"
+        },
+        "sentences": [
+          {
+            "en": "The revels lasted all night.",
+            "role": "basic",
+            "zh": "狂欢持续了一整夜。"
+          },
+          {
+            "en": "After the exam, the students' revels filled the dormitory with laughter.",
+            "role": "ext",
+            "zh": "考试结束后，学生们的狂欢让宿舍里充满了笑声。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈrevlz/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revenge": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "报复；复仇",
+          "en": "harm done to someone in return for harm they have done to you"
+        },
+        "sentences": [
+          {
+            "en": "He did not want revenge.",
+            "role": "basic",
+            "zh": "他不想报复。"
+          },
+          {
+            "en": "She swore to take revenge on the people who had ruined her career.",
+            "role": "ext",
+            "zh": "她发誓要报复那些毁了她事业的人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈvendʒ/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "revenged": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "报复；为……报仇（revenge 的过去式和过去分词）",
+          "en": "past tense and past participle of revenge; to punish someone in return for a wrong done to you"
+        },
+        "sentences": [
+          {
+            "en": "He revenged his brother's death.",
+            "role": "basic",
+            "zh": "他为兄弟的死报了仇。"
+          },
+          {
+            "en": "She felt she had finally revenged herself on the people who had treated her unfairly.",
+            "role": "ext",
+            "zh": "她觉得自己终于向那些不公平对待她的人报了仇。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈvendʒd/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revenges": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "复仇；报仇",
+          "en": "the act of punishing someone for a wrong they have done to you"
+        },
+        "sentences": [
+          {
+            "en": "He wanted revenge for the unfair treatment.",
+            "role": "basic",
+            "zh": "他想为受到的不公平对待报仇。"
+          },
+          {
+            "en": "She spent years planning her revenge, but in the end she chose to forgive him.",
+            "role": "ext",
+            "zh": "她花了好几年谋划复仇，但最终选择了原谅他。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈvendʒ/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revenging": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "进行报复的；复仇的",
+          "en": "seeking or intending revenge"
+        },
+        "sentences": [
+          {
+            "en": "The revenging man wanted to hurt his enemy.",
+            "role": "basic",
+            "zh": "那个想报复的人想伤害他的敌人。"
+          },
+          {
+            "en": "After the betrayal, he spent years in a revenging mood, unable to move on.",
+            "role": "ext",
+            "zh": "遭到背叛后，他多年都怀着报复的心态，无法继续前行。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈvendʒɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revenue": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（公司、组织的）收入，收益；税收",
+          "en": "money that a business or organization receives from its activities, or money collected by the government as tax"
+        },
+        "sentences": [
+          {
+            "en": "The shop's revenue rose during the holiday.",
+            "role": "basic",
+            "zh": "这家商店的营业收入在假期期间上升了。"
+          },
+          {
+            "en": "The government expects tax revenue to increase next year.",
+            "role": "ext",
+            "zh": "政府预计明年的税收收入将会增加。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈrevənjuː/",
+      "us": "/ˈrevənuː/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "revenues": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "收入；收益（revenue 的复数）",
+          "en": "money received by a business or government, especially from sales or taxes"
+        },
+        "sentences": [
+          {
+            "en": "The company's revenues increased last year.",
+            "role": "basic",
+            "zh": "这家公司去年的收入增加了。"
+          },
+          {
+            "en": "The government expects tax revenues to rise as more people find jobs.",
+            "role": "ext",
+            "zh": "随着更多人找到工作，政府预计税收收入将会上升。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈrevənjuːz/",
+      "us": "/ˈrevənuːz/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reverb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（电子）混响，回响",
+          "en": "an electronic effect that makes a sound seem to continue or echo in a space"
+        },
+        "sentences": [
+          {
+            "en": "The singer added reverb to her voice.",
+            "role": "basic",
+            "zh": "歌手给她的声音加了混响。"
+          },
+          {
+            "en": "Too much reverb can make a recording sound unclear.",
+            "role": "ext",
+            "zh": "混响过多会让录音听起来不清楚。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈriːvɜːb/",
+      "us": "/ˈriːvɜːrb/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reverbera-tions": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "回响，余音；反响",
+          "en": "repeated echoes or continuing effects of a sound or event"
+        },
+        "sentences": [
+          {
+            "en": "The reverberations of the bell filled the hall.",
+            "role": "basic",
+            "zh": "钟声的回响充满了大厅。"
+          },
+          {
+            "en": "The decision had reverberations throughout the whole community.",
+            "role": "ext",
+            "zh": "这一决定在整个社区引起了反响。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˌvɜːbəˈreɪʃənz/",
+      "us": "/rɪˌvɝːbəˈreɪʃənz/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reverberate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "回响；回荡；产生反响",
+          "en": "to echo repeatedly, or to have a strong and lasting effect"
+        },
+        "sentences": [
+          {
+            "en": "The music reverberated through the hall.",
+            "role": "basic",
+            "zh": "音乐在大厅里回荡。"
+          },
+          {
+            "en": "The news of the factory closure reverberated throughout the small town for months.",
+            "role": "ext",
+            "zh": "工厂关闭的消息在小镇上引起了持续数月的反响。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvɜːbəreɪt/",
+      "us": "/rɪˈvɜːrbəreɪt/"
+    },
+    "topic": "uncategorized",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reverberated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "回响；回荡；（声音）在空间中反复反射",
+          "en": "to be repeated many times as a sound echoes through a space"
+        },
+        "sentences": [
+          {
+            "en": "The thunder reverberated across the valley.",
+            "role": "basic",
+            "zh": "雷声在山谷中回荡。"
+          },
+          {
+            "en": "Her voice reverberated through the empty hall, making the silence feel even deeper.",
+            "role": "ext",
+            "zh": "她的声音在空荡荡的大厅里回荡，让寂静显得更加深沉。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvɜːbəreɪtɪd/",
+      "us": "/rɪˈvɜːrbəreɪtɪd/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reverberates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "回响；回荡；引起反响",
+          "en": "to echo repeatedly; to have a continuing effect or cause a strong reaction"
+        },
+        "sentences": [
+          {
+            "en": "The sound of the bell reverberates through the quiet street.",
+            "role": "basic",
+            "zh": "钟声在安静的街道上回荡。"
+          },
+          {
+            "en": "The news of the factory closure reverberates throughout the small town, affecting not only the workers but also local shops and schools.",
+            "role": "ext",
+            "zh": "工厂关闭的消息在整个小镇引起持续反响，不仅影响工人，也影响当地商店和学校。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvɜːbəreɪts/",
+      "us": "/rɪˈvɜːrbəreɪts/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reverberating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "回荡的；回响的；引起反响的",
+          "en": "continuing to echo or have a strong effect"
+        },
+        "sentences": [
+          {
+            "en": "The reverberating sound of the bell filled the hall.",
+            "role": "basic",
+            "zh": "钟声回荡，充满了大厅。"
+          },
+          {
+            "en": "The reverberating applause after her speech showed how deeply her words had moved the audience.",
+            "role": "ext",
+            "zh": "她演讲后经久不息的掌声表明，她的话深深打动了听众。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvɜːbəreɪtɪŋ/",
+      "us": "/rɪˈvɜːrbəreɪtɪŋ/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reverberation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "回响；回声",
+          "en": "a sound that is repeated many times as it echoes"
+        },
+        "sentences": [
+          {
+            "en": "The reverberation of the bell filled the hall.",
+            "role": "basic",
+            "zh": "钟声的回响充满了大厅。"
+          },
+          {
+            "en": "We could hear the reverberation of thunder in the distance long after the storm had passed.",
+            "role": "ext",
+            "zh": "暴风雨过去很久之后，我们仍能听到远处雷声的回响。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "巨大反响；重大影响",
+          "en": "a strong and lasting effect or influence caused by an event"
+        },
+        "sentences": [
+          {
+            "en": "The news caused a great reverberation across the country.",
+            "role": "basic",
+            "zh": "这条新闻在全国引起了巨大反响。"
+          },
+          {
+            "en": "The reverberation of the policy change was felt in schools and hospitals for years.",
+            "role": "ext",
+            "zh": "这项政策变化的重大影响多年来在学校和医院都能感受到。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˌvɜːbəˈreɪʃn/",
+      "us": "/rɪˌvɜːrbəˈreɪʃn/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reverberations": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "回响；反响（reverberation 的复数）",
+          "en": "repeated echoes of a sound; also, the indirect effects or consequences of an event"
+        },
+        "sentences": [
+          {
+            "en": "The reverberations of the bell could be heard across the valley.",
+            "role": "basic",
+            "zh": "钟声的回响在山谷中都能听到。"
+          },
+          {
+            "en": "The policy change sent reverberations through the local economy, affecting small businesses for months.",
+            "role": "ext",
+            "zh": "这项政策变化在当地经济中引发连锁反响，影响了小企业数月之久。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˌvɜːbəˈreɪʃənz/",
+      "us": "/rɪˌvɜːrbəˈreɪʃənz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revere": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "尊敬；敬畏",
+          "en": "to respect and admire someone or something very much"
+        },
+        "sentences": [
+          {
+            "en": "Many people revere their grandparents.",
+            "role": "basic",
+            "zh": "许多人尊敬他们的祖父母。"
+          },
+          {
+            "en": "The villagers still revere the old doctor for his kindness and skill.",
+            "role": "ext",
+            "zh": "村民们仍然因那位老医生的善良和医术而敬重他。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvɪə(r)/",
+      "us": "/rɪˈvɪr/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "受敬重的，备受尊崇的",
+          "en": "highly respected and admired"
+        },
+        "sentences": [
+          {
+            "en": "The revered teacher taught here for years.",
+            "role": "basic",
+            "zh": "这位备受敬重的老师在这里教了很多年书。"
+          },
+          {
+            "en": "He is revered as a pioneer in the field of medicine.",
+            "role": "ext",
+            "zh": "他被尊崇为医学领域的先驱。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvɪəd/",
+      "us": "/rɪˈvɪrd/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "reverence": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "崇敬；敬畏",
+          "en": "Deep respect and admiration for someone or something."
+        },
+        "sentences": [
+          {
+            "en": "She handled her grandmother's old violin with quiet reverence.",
+            "role": "basic",
+            "zh": "她怀着默默的敬意，轻轻拿起祖母的旧小提琴。"
+          },
+          {
+            "en": "Reverence for traditional craftsmanship can encourage communities to preserve skills that might otherwise disappear.",
+            "role": "ext",
+            "zh": "对传统工艺的崇敬能促使社区保留那些可能失传的技艺。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈrevərəns/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "word-atlas"
+  },
+  "reverend": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "牧师（对基督教神职人员的尊称）",
+          "en": "a title used before the name of a Christian minister"
+        },
+        "sentences": [
+          {
+            "en": "The Reverend led the Sunday service.",
+            "role": "basic",
+            "zh": "这位牧师主持了周日礼拜。"
+          },
+          {
+            "en": "The Reverend Dr. Smith will speak at the community meeting.",
+            "role": "ext",
+            "zh": "史密斯牧师博士将在社区会议上发言。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/'revərənd/",
+      "us": "/ˈrevərənd/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "reverent": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "恭敬的；虔敬的",
+          "en": "showing deep respect or awe"
+        },
+        "sentences": [
+          {
+            "en": "The students were reverent during the ceremony.",
+            "role": "basic",
+            "zh": "学生们在仪式上很恭敬。"
+          },
+          {
+            "en": "She spoke in a reverent tone as she described her grandmother's old letters.",
+            "role": "ext",
+            "zh": "她描述祖母的旧信时，语气十分虔敬。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈrevərənt/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reverential": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "满怀敬意的；恭敬的；虔诚的",
+          "en": "showing deep respect or reverence"
+        },
+        "sentences": [
+          {
+            "en": "The students spoke in a reverential tone about their teacher.",
+            "role": "basic",
+            "zh": "学生们用恭敬的语气谈论他们的老师。"
+          },
+          {
+            "en": "Visitors entered the old temple in reverential silence, as if afraid to disturb the past.",
+            "role": "ext",
+            "zh": "参观者怀着敬畏的沉默走进古庙，仿佛生怕惊扰了过去。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌrevəˈrenʃl/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reverentially": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "恭敬地，虔诚地",
+          "en": "in a way that shows deep respect or reverence"
+        },
+        "sentences": [
+          {
+            "en": "The visitors spoke reverentially about the old temple.",
+            "role": "basic",
+            "zh": "参观者恭敬地谈论着那座古庙。"
+          },
+          {
+            "en": "She held the ancient manuscript reverentially, as if it might crumble at her touch.",
+            "role": "ext",
+            "zh": "她虔诚地捧着那份古老的手稿，仿佛它一碰就会碎掉。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌrevəˈrenʃəli/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reverently": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "恭敬地；虔诚地",
+          "en": "in a way that shows deep respect or reverence"
+        },
+        "sentences": [
+          {
+            "en": "The students stood reverently when the old teacher entered the room.",
+            "role": "basic",
+            "zh": "老教师走进房间时，学生们恭敬地站了起来。"
+          },
+          {
+            "en": "Visitors walked reverently through the quiet hall, speaking only in whispers.",
+            "role": "ext",
+            "zh": "参观者恭敬地走过安静的大厅，只低声交谈。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈrevərəntli/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reveres": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "尊敬；崇敬",
+          "en": "to respect and admire someone or something deeply"
+        },
+        "sentences": [
+          {
+            "en": "She reveres her grandmother for her kindness.",
+            "role": "basic",
+            "zh": "她因祖母的善良而尊敬她。"
+          },
+          {
+            "en": "Many young scientists revere the professor for his groundbreaking research.",
+            "role": "ext",
+            "zh": "许多年轻科学家因这位教授的开创性研究而崇敬他。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvɪəz/",
+      "us": "/rɪˈvɪrz/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reverie": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "遐想；白日梦",
+          "en": "a state of pleasant dreamy thought"
+        },
+        "sentences": [
+          {
+            "en": "She sat in a quiet reverie.",
+            "role": "basic",
+            "zh": "她坐在那里静静地遐想。"
+          },
+          {
+            "en": "The music drew him into a reverie about his childhood.",
+            "role": "ext",
+            "zh": "那音乐使他陷入对童年的遐想。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈrevəri/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "reveries": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "沉思；幻想；白日梦（reverie 的复数）",
+          "en": "plural of reverie: pleasant thoughts or daydreams, especially when one is absorbed in them"
+        },
+        "sentences": [
+          {
+            "en": "She often loses herself in reveries about distant places.",
+            "role": "basic",
+            "zh": "她常常沉浸在关于远方地方的幻想中。"
+          },
+          {
+            "en": "During the long train journey, his reveries drifted from childhood memories to plans for the future.",
+            "role": "ext",
+            "zh": "在漫长的火车旅途中，他的遐想从童年记忆飘向对未来的计划。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈrevəriz/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revering": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "崇敬；尊敬（revere 的现在分词/动名词）",
+          "en": "showing deep respect or admiration for someone or something"
+        },
+        "sentences": [
+          {
+            "en": "She is revering her grandmother for her kindness.",
+            "role": "basic",
+            "zh": "她因祖母的善良而深深敬重她。"
+          },
+          {
+            "en": "The villagers have long been revering the old tree as a symbol of protection.",
+            "role": "ext",
+            "zh": "村民们长期以来一直把这棵老树尊为庇护的象征。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvɪərɪŋ/",
+      "us": "/rɪˈvɪrɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reversal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（过程、政策或趋势的）反转，逆转；（角色的）互换；（通常涉及金钱损失的）失败，挫折",
+          "en": "a change to the opposite direction, trend, or policy; a swap of roles; a defeat or setback, often involving financial loss"
+        },
+        "sentences": [
+          {
+            "en": "The reversal of the decision surprised everyone.",
+            "role": "basic",
+            "zh": "这个决定的反转让所有人都感到意外。"
+          },
+          {
+            "en": "The company's sudden reversal of policy led to a sharp drop in investor confidence.",
+            "role": "ext",
+            "zh": "公司政策的突然逆转导致投资者信心急剧下降。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvɜːsl/",
+      "us": "/rɪˈvɜːrsl/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reversals": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "逆转；反转；挫折（reversal 的复数）",
+          "en": "changes to the opposite direction or situation; setbacks"
+        },
+        "sentences": [
+          {
+            "en": "The team suffered several reversals this season.",
+            "role": "basic",
+            "zh": "这支球队本赛季遭遇了几次挫折。"
+          },
+          {
+            "en": "Despite early reversals, the company eventually recovered and expanded into new markets.",
+            "role": "ext",
+            "zh": "尽管早期遭遇挫折，这家公司最终恢复过来并拓展到了新市场。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvɜːslz/",
+      "us": "/rɪˈvɜːrslz/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reverse": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使反转；颠倒；倒（车）",
+          "en": "to change to the opposite direction, order, or position; to drive a vehicle backwards"
+        },
+        "sentences": [
+          {
+            "en": "Please reverse the car into the parking space.",
+            "role": "basic",
+            "zh": "请把车倒进停车位。"
+          },
+          {
+            "en": "Investment in renewable energy could help reverse the recent rise in emissions from electricity generation.",
+            "role": "ext",
+            "zh": "对可再生能源的投资可能有助于扭转近期发电排放量上升的趋势。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvɜːs/",
+      "us": "/rɪˈvɜːrs/"
+    },
+    "topic": "travel",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "reversed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "颠倒的；相反的",
+          "en": "turned the opposite way; opposite in order or direction"
+        },
+        "sentences": [
+          {
+            "en": "The numbers are in reversed order.",
+            "role": "basic",
+            "zh": "这些数字的顺序是颠倒的。"
+          },
+          {
+            "en": "After the update, the image appeared reversed, so we had to flip it back.",
+            "role": "ext",
+            "zh": "更新之后，图像显示成了反向的，所以我们不得不把它翻转回来。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "颠倒；翻转（reverse 的过去式和过去分词）",
+          "en": "past tense and past participle of reverse; turned the opposite way"
+        },
+        "sentences": [
+          {
+            "en": "He reversed the car into the parking space.",
+            "role": "basic",
+            "zh": "他把车倒进了停车位。"
+          },
+          {
+            "en": "The company reversed its decision after receiving many complaints.",
+            "role": "ext",
+            "zh": "收到许多投诉后，公司撤销了决定。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvɜːst/",
+      "us": "/rɪˈvɜːrst/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reverses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "颠倒；使反向；翻转；彻底改变",
+          "en": "to change something to the opposite direction, order, or state"
+        },
+        "sentences": [
+          {
+            "en": "He reversed the car into the parking space.",
+            "role": "basic",
+            "zh": "他把车倒进了停车位。"
+          },
+          {
+            "en": "The new policy reversed the trend of rising costs.",
+            "role": "ext",
+            "zh": "新政策扭转了成本上升的趋势。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvɜːs/",
+      "us": "/rɪˈvɜːrs/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reversible": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "可逆的；可两面穿的",
+          "en": "able to be reversed or used with either side facing out"
+        },
+        "sentences": [
+          {
+            "en": "This jacket is reversible, so you can wear it on either side.",
+            "role": "basic",
+            "zh": "这件夹克可以两面穿，所以你可以穿任意一面。"
+          },
+          {
+            "en": "The new treatment is reversible, which means patients can stop it if side effects appear.",
+            "role": "ext",
+            "zh": "这种新疗法是可逆的，这意味着如果出现副作用，患者可以停止治疗。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvɜːsəb(ə)l/",
+      "us": "/rɪˈvɜːrsəb(ə)l/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reversing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "颠倒；反转；倒转",
+          "en": "changing something to the opposite direction, order, or position"
+        },
+        "sentences": [
+          {
+            "en": "He is reversing the car into the parking space.",
+            "role": "basic",
+            "zh": "他正在把车倒进停车位。"
+          },
+          {
+            "en": "The company is reversing its earlier decision after receiving strong criticism.",
+            "role": "ext",
+            "zh": "在受到强烈批评后，公司正在推翻先前的决定。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvɜːsɪŋ/",
+      "us": "/rɪˈvɜːrsɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reversion": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（以前的状态、制度或行为的）恢复，回复；（土地或财产的）归还",
+          "en": "the act of returning to a previous state, system, or behavior; the return of land or property to its owner"
+        },
+        "sentences": [
+          {
+            "en": "The new law led to a reversion to old farming methods.",
+            "role": "basic",
+            "zh": "新法律导致人们恢复使用旧的耕作方法。"
+          },
+          {
+            "en": "Critics fear a reversion to the restrictive policies of the past.",
+            "role": "ext",
+            "zh": "批评者担心会回到过去的限制性政策。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvɜːʃn/",
+      "us": "/rɪˈvɜːrʒn/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reversions": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "回复原状；逆转；撤销",
+          "en": "the act of returning to a previous state, or a change back to an earlier condition or decision"
+        },
+        "sentences": [
+          {
+            "en": "The report describes several reversions to older farming methods.",
+            "role": "basic",
+            "zh": "这份报告描述了向旧耕作方式的几次回归。"
+          },
+          {
+            "en": "After the court ruling, the company faced reversions of several earlier policy changes.",
+            "role": "ext",
+            "zh": "法院裁决后，该公司不得不撤销此前做出的几项政策调整。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvɜːʒənz/",
+      "us": "/rɪˈvɜːrʒənz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revert": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "恢复（到原来的状态或做法）；重新回到",
+          "en": "to return to a previous state, condition, or way of doing something"
+        },
+        "sentences": [
+          {
+            "en": "After the update, the app reverted to its old settings.",
+            "role": "basic",
+            "zh": "更新之后，这个应用恢复到了原来的设置。"
+          },
+          {
+            "en": "When the discussion became too heated, the manager reverted to a more neutral tone.",
+            "role": "ext",
+            "zh": "当讨论变得过于激烈时，经理又回到了更中立的语气。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvɜːt/",
+      "us": "/rɪˈvɜːrt/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reverted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "恢复原状；回到（先前状态）",
+          "en": "returned to a previous state or condition"
+        },
+        "sentences": [
+          {
+            "en": "After the update, the settings reverted to their old values.",
+            "role": "basic",
+            "zh": "更新之后，设置恢复成了原来的值。"
+          },
+          {
+            "en": "When the experiment failed, the team reverted to their original plan.",
+            "role": "ext",
+            "zh": "实验失败后，团队又回到了原来的计划。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvɜːtɪd/",
+      "us": "/rɪˈvɜːrtɪd/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reverting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "恢复（原状）；回到（先前状态）；逆转",
+          "en": "returning to a previous state, condition, or way of doing something"
+        },
+        "sentences": [
+          {
+            "en": "The system is reverting to its old settings.",
+            "role": "basic",
+            "zh": "系统正在恢复到原来的设置。"
+          },
+          {
+            "en": "After the update failed, the company ended up reverting to the previous version of the software.",
+            "role": "ext",
+            "zh": "更新失败后，公司最终恢复到了软件的上一版本。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvɜːtɪŋ/",
+      "us": "/rɪˈvɜːrtɪŋ/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reverts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "恢复（到原来的状态）；回到；重提",
+          "en": "to return to a previous state, condition, or subject"
+        },
+        "sentences": [
+          {
+            "en": "The computer reverts to its old settings after a restart.",
+            "role": "basic",
+            "zh": "电脑重启后会恢复到原来的设置。"
+          },
+          {
+            "en": "If the discussion gets too heated, the chair reverts to the main topic.",
+            "role": "ext",
+            "zh": "如果讨论变得过于激烈，主席就会把话题拉回主要议题。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvɜːts/",
+      "us": "/rɪˈvɜːrts/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "review": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "复习；温习",
+          "en": "to study your lessons or notes again in order to prepare for an exam"
+        },
+        "sentences": [
+          {
+            "en": "Review your notes before the quiz.",
+            "role": "basic",
+            "zh": "她的书评让我决定读完整部小说。"
+          },
+          {
+            "en": "Governments should regularly review housing policies to ensure that affordable accommodation remains available to low-income families.",
+            "role": "ext",
+            "zh": "政府应定期审查住房政策，确保低收入家庭仍能获得负担得起的住所。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "评论；书评；影评",
+          "en": "an article or report that gives an opinion about a book, film, etc."
+        },
+        "sentences": [],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "审查；评估",
+          "en": "to examine or assess something carefully"
+        },
+        "sentences": [],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈvjuː/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "reviewed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "审阅；复查；回顾",
+          "en": "to examine, check, or look back over something again"
+        },
+        "sentences": [
+          {
+            "en": "She reviewed her notes before the test.",
+            "role": "basic",
+            "zh": "考试前她复习了笔记。"
+          },
+          {
+            "en": "The manager reviewed the report carefully and asked for two changes.",
+            "role": "ext",
+            "zh": "经理仔细审阅了报告，并要求做两处修改。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈvjuːd/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reviewer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "评论者；审查者；评审人",
+          "en": "a person who writes reviews or examines something officially"
+        },
+        "sentences": [
+          {
+            "en": "The reviewer gave the book a positive review.",
+            "role": "basic",
+            "zh": "评论者给了这本书正面的评价。"
+          },
+          {
+            "en": "Each paper is sent to an anonymous reviewer before publication.",
+            "role": "ext",
+            "zh": "每篇论文在发表前都会送给一位匿名评审人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvjuːə(r)/",
+      "us": "/rɪˈvjuːər/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "reviewers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "评审员；评论者（reviewer 的复数）",
+          "en": "people who examine and give opinions on books, films, papers, etc."
+        },
+        "sentences": [
+          {
+            "en": "The reviewers liked the new film.",
+            "role": "basic",
+            "zh": "评审员们喜欢这部新电影。"
+          },
+          {
+            "en": "Several reviewers pointed out that the report lacked clear evidence.",
+            "role": "ext",
+            "zh": "几位评审员指出，这份报告缺乏明确的证据。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvjuːəz/",
+      "us": "/rɪˈvjuːərz/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reviewing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "复习；回顾；评价",
+          "en": "studying something again, looking back at something, or giving an opinion on it"
+        },
+        "sentences": [
+          {
+            "en": "She is reviewing her notes before the test.",
+            "role": "basic",
+            "zh": "她正在考试前复习笔记。"
+          },
+          {
+            "en": "The committee is reviewing the proposal carefully before making a decision.",
+            "role": "ext",
+            "zh": "委员会正在仔细审查这项提案，然后再作决定。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈvjuːɪŋ/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reviews": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "评论；评价；复查；回顾",
+          "en": "opinions or assessments of something; examinations or retrospectives"
+        },
+        "sentences": [
+          {
+            "en": "The website has many reviews of this restaurant.",
+            "role": "basic",
+            "zh": "这个网站有很多关于这家餐厅的评论。"
+          },
+          {
+            "en": "Before the meeting, the manager asked for a review of last month's sales figures.",
+            "role": "ext",
+            "zh": "会议前，经理要求对上个月的销售数据做一次复查。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "评论；复查；回顾",
+          "en": "to give an opinion on something; to examine or look back at something again"
+        },
+        "sentences": [
+          {
+            "en": "She reviews books for a local newspaper.",
+            "role": "basic",
+            "zh": "她为当地一家报纸写书评。"
+          },
+          {
+            "en": "The committee reviews the safety rules every year to make sure they are still effective.",
+            "role": "ext",
+            "zh": "委员会每年都会复查安全规定，以确保它们仍然有效。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈvjuːz/"
+    },
+    "topic": "media",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revile": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "辱骂；痛斥",
+          "en": "to criticize someone or something in a very angry and insulting way"
+        },
+        "sentences": [
+          {
+            "en": "The angry crowd began to revile the speaker.",
+            "role": "basic",
+            "zh": "愤怒的人群开始辱骂那位演讲者。"
+          },
+          {
+            "en": "Critics reviled the new policy as unfair and harmful to ordinary families.",
+            "role": "ext",
+            "zh": "批评者痛斥这项新政策不公平，并且损害普通家庭。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈvaɪl/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reviled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被辱骂的；遭憎恶的",
+          "en": "strongly criticized or hated by many people"
+        },
+        "sentences": [
+          {
+            "en": "The reviled leader was forced to leave the country.",
+            "role": "basic",
+            "zh": "这位遭人憎恶的领导人被迫离开了这个国家。"
+          },
+          {
+            "en": "Once reviled as a failure, the scientist is now respected for her groundbreaking research.",
+            "role": "ext",
+            "zh": "这位科学家曾因失败而遭人辱骂，如今却因其开创性研究而受到尊敬。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈvaɪld/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reviles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "辱骂；恶言中伤",
+          "en": "to criticize someone or something in a very angry and insulting way"
+        },
+        "sentences": [
+          {
+            "en": "He reviles his opponents in public.",
+            "role": "basic",
+            "zh": "他在公开场合辱骂对手。"
+          },
+          {
+            "en": "The article reviles the company for ignoring safety warnings, but it offers no evidence.",
+            "role": "ext",
+            "zh": "这篇文章痛骂该公司无视安全警告，却没有提供任何证据。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈvaɪl/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reviling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "辱骂；诽谤",
+          "en": "the act of insulting or speaking very badly about someone or something"
+        },
+        "sentences": [
+          {
+            "en": "The reviling of the new policy was loud and angry.",
+            "role": "basic",
+            "zh": "对新政策的辱骂声又大又愤怒。"
+          },
+          {
+            "en": "Despite the constant reviling from critics, the scientist continued her research.",
+            "role": "ext",
+            "zh": "尽管批评者不断辱骂，这位科学家仍继续她的研究。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈvaɪlɪŋ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revise": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "修改；修订",
+          "en": "to correct, improve, or update something"
+        },
+        "sentences": [
+          {
+            "en": "Please revise your essay before Friday.",
+            "role": "basic",
+            "zh": "请在周五前修改你的文章。"
+          },
+          {
+            "en": "Governments should revise outdated housing policies to ensure that affordable homes remain accessible to young families.",
+            "role": "ext",
+            "zh": "政府应修订过时的住房政策，确保年轻家庭仍能获得负担得起的住房。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈvaɪz/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "revised": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "修订的；修改过的",
+          "en": "changed or improved after being examined and corrected"
+        },
+        "sentences": [
+          {
+            "en": "This is the revised plan.",
+            "role": "basic",
+            "zh": "这是修订后的计划。"
+          },
+          {
+            "en": "The revised schedule gives students more time to prepare for the exam.",
+            "role": "ext",
+            "zh": "修订后的时间表让学生有更多时间准备考试。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈvaɪzd/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revises": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "修订；修改；复习",
+          "en": "to change or correct something in order to improve it; to study again for an exam"
+        },
+        "sentences": [
+          {
+            "en": "She revises her notes before the test.",
+            "role": "basic",
+            "zh": "她在考试前复习笔记。"
+          },
+          {
+            "en": "The editor revises the article carefully before it is published.",
+            "role": "ext",
+            "zh": "编辑在文章发表前仔细修改它。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈvaɪz/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revising": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "修订；修改；复习",
+          "en": "changing or improving something after checking it; studying again for an exam"
+        },
+        "sentences": [
+          {
+            "en": "She is revising her notes before the test.",
+            "role": "basic",
+            "zh": "她正在考试前复习笔记。"
+          },
+          {
+            "en": "The editor spent the afternoon revising the article to make it clearer.",
+            "role": "ext",
+            "zh": "编辑花了一下午修改这篇文章，使它更清楚。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈvaɪzɪŋ/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revision": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "复习，温习",
+          "en": "the act of studying something again, especially before an exam"
+        },
+        "sentences": [
+          {
+            "en": "I did some revision for the test at the kitchen table.",
+            "role": "basic",
+            "zh": "我在厨房的餐桌旁为考试复习了一会儿。"
+          },
+          {
+            "en": "Regular revision helps students retain knowledge more effectively than studying intensively just before an examination.",
+            "role": "ext",
+            "zh": "定期复习比考前突击学习更能帮助学生牢固掌握知识。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈvɪʒ.ən/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "revisionism": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "修正主义；对既有理论、历史或政治立场的修正倾向",
+          "en": "the practice of changing or challenging established political, historical, or theoretical ideas"
+        },
+        "sentences": [
+          {
+            "en": "The professor discussed revisionism in modern history.",
+            "role": "basic",
+            "zh": "教授讨论了现代历史中的修正主义。"
+          },
+          {
+            "en": "Critics accused the new textbook of revisionism because it presented a very different account of the war.",
+            "role": "ext",
+            "zh": "批评者指责这本新教材带有修正主义倾向，因为它对那场战争作出了截然不同的叙述。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvɪʒənɪzəm/",
+      "us": "/rɪˈvɪʒəˌnɪzəm/"
+    },
+    "topic": "history",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revisionist": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "修正主义者；修正论者",
+          "en": "a person who supports revisionism, especially in history or politics"
+        },
+        "sentences": [
+          {
+            "en": "The historian was called a revisionist because he questioned the official story.",
+            "role": "basic",
+            "zh": "这位历史学家因为质疑官方说法而被称为修正论者。"
+          },
+          {
+            "en": "Some critics dismissed the book as the work of a revisionist, but others praised its careful use of evidence.",
+            "role": "ext",
+            "zh": "一些批评者认为这本书是修正论者之作而不屑一顾，但另一些人则称赞它对证据的谨慎运用。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "修正主义的；修正论的",
+          "en": "relating to or supporting revisionism"
+        },
+        "sentences": [
+          {
+            "en": "The article takes a revisionist view of the war.",
+            "role": "basic",
+            "zh": "这篇文章对那场战争持修正论观点。"
+          },
+          {
+            "en": "Her revisionist interpretation of the treaty challenged the standard account taught in most textbooks.",
+            "role": "ext",
+            "zh": "她对这项条约的修正论解读挑战了大多数教科书所教授的标准叙述。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈvɪʒənɪst/"
+    },
+    "topic": "history",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revisionists": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "修正主义者；主张修改历史或理论的人",
+          "en": "people who support revising established historical accounts or theories"
+        },
+        "sentences": [
+          {
+            "en": "The revisionists want to change the history book.",
+            "role": "basic",
+            "zh": "这些修正主义者想修改历史书。"
+          },
+          {
+            "en": "Some revisionists argue that the official account of the event is incomplete.",
+            "role": "ext",
+            "zh": "一些修正主义者认为，关于这一事件的官方说法并不完整。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈvɪʒənɪsts/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revisions": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "修订；修正；修改（revision 的复数）",
+          "en": "changes made to improve or correct something, especially a text, plan, or law"
+        },
+        "sentences": [
+          {
+            "en": "The teacher asked us to make a few revisions to our essays.",
+            "role": "basic",
+            "zh": "老师让我们对作文做几处修改。"
+          },
+          {
+            "en": "After several revisions, the proposal was finally accepted by the committee.",
+            "role": "ext",
+            "zh": "经过几次修订，这项提案最终被委员会接受了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvɪʒnz/",
+      "us": "/rɪˈvɪʒənz/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revisit": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "再访；重游；重新讨论",
+          "en": "to visit a place again, or to return to a subject for further discussion"
+        },
+        "sentences": [
+          {
+            "en": "We plan to revisit the museum next summer.",
+            "role": "basic",
+            "zh": "我们计划明年夏天再去参观那家博物馆。"
+          },
+          {
+            "en": "The committee will revisit the proposal after reviewing the new evidence.",
+            "role": "ext",
+            "zh": "委员会将在审阅新证据后重新讨论这项提案。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈvɪzɪt/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revisited": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重访；重新考察；重新审视",
+          "en": "to visit or examine something again"
+        },
+        "sentences": [
+          {
+            "en": "We revisited the old park last summer.",
+            "role": "basic",
+            "zh": "去年夏天我们重游了那个旧公园。"
+          },
+          {
+            "en": "The committee revisited the proposal after receiving new evidence.",
+            "role": "ext",
+            "zh": "收到新证据后，委员会重新审议了这项提案。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈvɪzɪt/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revisiting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重访；再访；重新审查；重新考虑",
+          "en": "to visit or examine again; to return to a place, subject, or idea"
+        },
+        "sentences": [
+          {
+            "en": "We are revisiting the old town this summer.",
+            "role": "basic",
+            "zh": "今年夏天我们要重访那座老城。"
+          },
+          {
+            "en": "The committee is revisiting the proposal after receiving new evidence.",
+            "role": "ext",
+            "zh": "收到新证据后，委员会正在重新审议这项提案。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈvɪzɪtɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revisits": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重访；再次访问；重新审视",
+          "en": "to visit or examine again"
+        },
+        "sentences": [
+          {
+            "en": "She revisits her hometown every summer.",
+            "role": "basic",
+            "zh": "她每年夏天都会重访家乡。"
+          },
+          {
+            "en": "The committee revisits the proposal after receiving new evidence.",
+            "role": "ext",
+            "zh": "委员会在收到新证据后重新审视了这项提案。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈvɪzɪt/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revitalise": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使复兴；使恢复活力",
+          "en": "to make something active, healthy, or successful again"
+        },
+        "sentences": [
+          {
+            "en": "The city plans to revitalise its old market.",
+            "role": "basic",
+            "zh": "这座城市计划让旧市场重新焕发活力。"
+          },
+          {
+            "en": "New investment helped revitalise the town centre after years of decline.",
+            "role": "ext",
+            "zh": "新的投资帮助这个在多年衰落后的小镇中心重新焕发生机。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈvaɪtəlaɪz/"
+    },
+    "topic": "city",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revitalize": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使恢复活力；使复兴",
+          "en": "to give new life, energy, or strength to something"
+        },
+        "sentences": [
+          {
+            "en": "New shops revitalize the street.",
+            "role": "basic",
+            "zh": "新商店使这条街恢复了活力。"
+          },
+          {
+            "en": "The government launched a plan to revitalize the local economy.",
+            "role": "ext",
+            "zh": "政府启动了一项计划来复兴当地经济。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈvaɪtəlaɪz/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "revitalized": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "恢复生机的；复兴的",
+          "en": "having been given new life, energy, or strength"
+        },
+        "sentences": [
+          {
+            "en": "The old park was revitalized last year.",
+            "role": "basic",
+            "zh": "这个旧公园去年恢复了生机。"
+          },
+          {
+            "en": "After the new library opened, the whole neighborhood felt revitalized and more lively.",
+            "role": "ext",
+            "zh": "新图书馆开放后，整个社区都显得更有活力、更热闹了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈvaɪtəlaɪzd/"
+    },
+    "topic": "city",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revitalizes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使恢复活力；使复兴",
+          "en": "to give new life, energy, or strength to something"
+        },
+        "sentences": [
+          {
+            "en": "A short walk revitalizes me after lunch.",
+            "role": "basic",
+            "zh": "午饭后散一会儿步让我恢复精神。"
+          },
+          {
+            "en": "The city plans to revitalize the old market by adding shops, cafes, and green spaces.",
+            "role": "ext",
+            "zh": "该市计划通过增设商店、咖啡馆和绿地来复兴这个老市场。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈvaɪtəlaɪz/"
+    },
+    "topic": "city",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revitalizing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使恢复活力的；使复兴的",
+          "en": "giving new energy or life to something"
+        },
+        "sentences": [
+          {
+            "en": "The city is planning a revitalizing project for the old park.",
+            "role": "basic",
+            "zh": "这座城市正计划为旧公园开展一个使其恢复活力的项目。"
+          },
+          {
+            "en": "A short walk in the fresh air can have a revitalizing effect after a long day at work.",
+            "role": "ext",
+            "zh": "工作一整天后，在新鲜空气中短暂散步能起到恢复活力的作用。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈvaɪtəlaɪzɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revival": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "复苏；重新流行",
+          "en": "a return to activity, strength, or popularity"
+        },
+        "sentences": [
+          {
+            "en": "Our local market is enjoying a revival this spring.",
+            "role": "basic",
+            "zh": "今年春天，我们当地的市场又热闹起来了。"
+          },
+          {
+            "en": "A revival of traditional crafts can create employment while preserving skills that might otherwise disappear.",
+            "role": "ext",
+            "zh": "传统手工艺的复兴既能创造就业，也能保留原本可能失传的技艺。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈvaɪvəl/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "word-atlas"
+  },
+  "revivalism": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "宗教复兴运动；复兴主义",
+          "en": "a movement that seeks to revive religious faith and enthusiasm"
+        },
+        "sentences": [
+          {
+            "en": "Revivalism spread quickly through the small town.",
+            "role": "basic",
+            "zh": "复兴主义很快在这个小镇传播开来。"
+          },
+          {
+            "en": "Historians argue that revivalism shaped the region's religious culture in the nineteenth century.",
+            "role": "ext",
+            "zh": "历史学家认为，复兴主义塑造了该地区十九世纪的宗教文化。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvaɪvəlɪzəm/",
+      "us": "/rɪˈvaɪvəˌlɪzəm/"
+    },
+    "topic": "history",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revivalist": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "宗教复兴主义者；复兴运动支持者",
+          "en": "a person who supports or promotes a religious revival"
+        },
+        "sentences": [
+          {
+            "en": "The revivalist spoke to a large crowd in the town square.",
+            "role": "basic",
+            "zh": "这位宗教复兴主义者在小镇广场上向一大群人讲话。"
+          },
+          {
+            "en": "As a committed revivalist, she traveled from village to village to encourage renewed religious enthusiasm.",
+            "role": "ext",
+            "zh": "作为一名坚定的宗教复兴主义者，她从一个村庄走到另一个村庄，鼓励人们重新燃起宗教热情。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "宗教复兴运动的；复兴主义的",
+          "en": "relating to or supporting a religious revival"
+        },
+        "sentences": [
+          {
+            "en": "The revivalist movement attracted many young followers.",
+            "role": "basic",
+            "zh": "这场宗教复兴运动吸引了许多年轻追随者。"
+          },
+          {
+            "en": "His revivalist sermons emphasized personal repentance and a return to traditional values.",
+            "role": "ext",
+            "zh": "他的复兴主义布道强调个人悔改和回归传统价值观。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈvaɪvəlɪst/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revivalists": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "复兴运动支持者；复兴主义者",
+          "en": "people who support or promote a revival, especially a religious or cultural one"
+        },
+        "sentences": [
+          {
+            "en": "The revivalists held a meeting in the town hall.",
+            "role": "basic",
+            "zh": "复兴运动支持者在市政厅举行了一次集会。"
+          },
+          {
+            "en": "Although the revivalists disagreed with many local traditions, they attracted a small but loyal following.",
+            "role": "ext",
+            "zh": "尽管复兴主义者与许多当地传统意见相左，他们仍吸引了一批人数不多但忠实的追随者。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈvaɪvəlɪsts/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revivals": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "复兴；复活；复苏（revival 的复数）",
+          "en": "plural of revival: instances of becoming active, popular, or successful again"
+        },
+        "sentences": [
+          {
+            "en": "The town has seen several revivals of its old music festival.",
+            "role": "basic",
+            "zh": "这个小镇的老音乐节已经复兴过好几次。"
+          },
+          {
+            "en": "Recent revivals of traditional crafts have attracted younger buyers.",
+            "role": "ext",
+            "zh": "传统手工艺近来的复兴吸引了更年轻的买家。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvaɪvəlz/",
+      "us": "/rɪˈvaɪvlz/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revive": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使复兴；重新流行",
+          "en": "to become active or popular again, or make something so"
+        },
+        "sentences": [
+          {
+            "en": "Our neighbours hope to revive the annual street party.",
+            "role": "basic",
+            "zh": "我们的邻居希望恢复一年一度的街头聚会。"
+          },
+          {
+            "en": "Investment in public transport could revive declining town centres by making local businesses more accessible.",
+            "role": "ext",
+            "zh": "投资公共交通可以让人们更方便地光顾当地商家，从而振兴衰落的城镇中心。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈvaɪv/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "revived": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "复兴的；恢复活力的；重新流行的",
+          "en": "having been brought back to life, activity, or popularity"
+        },
+        "sentences": [
+          {
+            "en": "The old town has a revived market.",
+            "role": "basic",
+            "zh": "这座老城有一个重新兴旺起来的市场。"
+          },
+          {
+            "en": "After the festival, the revived interest in local crafts brought new visitors to the village.",
+            "role": "ext",
+            "zh": "节日过后，人们对当地手工艺重新燃起的兴趣为这个村庄带来了新的游客。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈvaɪvd/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revives": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（使）苏醒；（使）复兴；恢复（生命或活力）；重新唤起",
+          "en": "to bring or come back to life, consciousness, strength, or activity; to make something active or popular again"
+        },
+        "sentences": [
+          {
+            "en": "A cool drink revives me after a long walk.",
+            "role": "basic",
+            "zh": "走了很长的路后，一杯冷饮让我恢复了精神。"
+          },
+          {
+            "en": "The old town revives every summer when tourists return.",
+            "role": "ext",
+            "zh": "每年夏天游客回来时，这座老城就重新焕发生机。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈvaɪvz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revivified": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使复苏；使恢复活力；使复兴",
+          "en": "to make someone or something feel or become lively, active, or strong again"
+        },
+        "sentences": [
+          {
+            "en": "The fresh air revivified the tired hikers.",
+            "role": "basic",
+            "zh": "新鲜空气让疲惫的徒步者恢复了活力。"
+          },
+          {
+            "en": "After years of decline, the old town was revivified by a new arts festival and a wave of small businesses.",
+            "role": "ext",
+            "zh": "在多年衰落后，这座老城因新的艺术节和一批小企业而重新焕发生机。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/riːˈvɪvɪfaɪd/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revivifies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使复活；使恢复活力",
+          "en": "to bring back to life, strength, or activity"
+        },
+        "sentences": [
+          {
+            "en": "A short rest revivifies the tired workers.",
+            "role": "basic",
+            "zh": "短暂休息使疲惫的工人们恢复了活力。"
+          },
+          {
+            "en": "The new manager's fresh ideas revivifies the struggling team.",
+            "role": "ext",
+            "zh": "新经理的新想法让这个陷入困境的团队重新焕发了活力。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈvaɪfaɪz/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revivify": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使恢复活力；使重新活跃；使复苏",
+          "en": "to give new life, energy, or strength to something"
+        },
+        "sentences": [
+          {
+            "en": "The fresh air helped revivify the tired hikers.",
+            "role": "basic",
+            "zh": "新鲜空气帮助疲惫的徒步者恢复了活力。"
+          },
+          {
+            "en": "The new manager's ideas revivified the struggling team and gave everyone a clearer sense of purpose.",
+            "role": "ext",
+            "zh": "新经理的想法让这个陷入困境的团队重新焕发活力，也让每个人更清楚自己的目标。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/riːˈvɪvɪfaɪ/",
+      "us": "/riˈvɪvəˌfaɪ/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revivifying": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "恢复生机的，使复苏的，使再生的",
+          "en": "making someone or something feel lively, healthy, or active again"
+        },
+        "sentences": [
+          {
+            "en": "The cool morning air was revivifying after a long night.",
+            "role": "basic",
+            "zh": "经过漫长的一夜，清晨凉爽的空气让人精神一振。"
+          },
+          {
+            "en": "The revivifying effect of the short holiday helped her return to work with fresh energy.",
+            "role": "ext",
+            "zh": "短暂假期带来的复苏效果帮助她以充沛的精力重返工作。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈvɪvɪfaɪɪŋ/"
+    },
+    "topic": "health",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reviving": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "复苏的；复兴的；使恢复活力的",
+          "en": "bringing something back to life, activity, or strength; making something active or successful again"
+        },
+        "sentences": [
+          {
+            "en": "The reviving rain helped the dry plants grow again.",
+            "role": "basic",
+            "zh": "这场让万物复苏的雨帮助干枯的植物重新生长。"
+          },
+          {
+            "en": "The town is enjoying a reviving economy after years of decline.",
+            "role": "ext",
+            "zh": "经过多年衰退后，这座小镇的经济正在复苏。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈvaɪvɪŋ/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revocation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "撤销，废除（尤指正式取消许可、决定或权利）",
+          "en": "the act of officially cancelling a permission, decision, or right"
+        },
+        "sentences": [
+          {
+            "en": "The revocation of his license surprised everyone.",
+            "role": "basic",
+            "zh": "他的执照被撤销让所有人都很惊讶。"
+          },
+          {
+            "en": "The company appealed the revocation of its operating permit, arguing that the decision had been based on incomplete evidence.",
+            "role": "ext",
+            "zh": "该公司对经营许可证被撤销一事提出上诉，辩称这一决定是基于不完整的证据作出的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌrevəˈkeɪʃn/",
+      "us": "/ˌrevəˈkeɪʃən/"
+    },
+    "topic": "government",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revoke": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "撤销，废除（官方决定、权利、许可等）",
+          "en": "to officially cancel a decision, right, permission, etc."
+        },
+        "sentences": [
+          {
+            "en": "The court may revoke his driving licence.",
+            "role": "basic",
+            "zh": "法院可能会吊销他的驾驶执照。"
+          },
+          {
+            "en": "The government revoked the company's operating licence after repeated safety violations.",
+            "role": "ext",
+            "zh": "在多次违反安全规定后，政府撤销了该公司的经营许可证。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvəʊk/",
+      "us": "/rɪˈvoʊk/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "revoked": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "撤销，废除（法律、权利、许可等）",
+          "en": "to officially cancel or withdraw a law, right, permission, etc."
+        },
+        "sentences": [
+          {
+            "en": "The company revoked his access card after he left.",
+            "role": "basic",
+            "zh": "他离职后，公司撤销了他的门禁卡。"
+          },
+          {
+            "en": "The government revoked the license after repeated safety violations.",
+            "role": "ext",
+            "zh": "在多次违反安全规定后，政府吊销了该许可证。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvəʊkt/",
+      "us": "/rɪˈvoʊkt/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revokes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "撤销，废除（命令、决定、许可等）",
+          "en": "to officially cancel a decision, order, permission, etc."
+        },
+        "sentences": [
+          {
+            "en": "The manager revokes the old rule today.",
+            "role": "basic",
+            "zh": "经理今天撤销了旧规定。"
+          },
+          {
+            "en": "If the company revokes your access card, you will need to apply for a new one.",
+            "role": "ext",
+            "zh": "如果公司撤销你的门禁卡，你就需要申请一张新的。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvəʊk/",
+      "us": "/rɪˈvoʊk/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revoking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "撤销；废除；取消",
+          "en": "to officially cancel or withdraw something such as a law, permission, or decision"
+        },
+        "sentences": [
+          {
+            "en": "The company revoked his access to the system.",
+            "role": "basic",
+            "zh": "公司取消了他访问该系统的权限。"
+          },
+          {
+            "en": "The government decided to revoke the license after repeated safety violations.",
+            "role": "ext",
+            "zh": "在多次违反安全规定后，政府决定吊销该许可证。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvəʊk/",
+      "us": "/rɪˈvoʊk/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revolt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "反抗；起义；反叛",
+          "en": "to refuse to obey and fight back against authority"
+        },
+        "sentences": [
+          {
+            "en": "The workers began to revolt.",
+            "role": "basic",
+            "zh": "工人们开始反抗。"
+          },
+          {
+            "en": "Many citizens revolted against the new tax policy.",
+            "role": "ext",
+            "zh": "许多市民反抗新的税收政策。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvəʊlt/",
+      "us": "/rɪˈvoʊlt/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "revolted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "感到厌恶的；反感的",
+          "en": "feeling disgust or strong disapproval"
+        },
+        "sentences": [
+          {
+            "en": "She was revolted by the smell in the kitchen.",
+            "role": "basic",
+            "zh": "厨房里的气味让她感到恶心。"
+          },
+          {
+            "en": "Many viewers were revolted by the way the company treated its workers.",
+            "role": "ext",
+            "zh": "许多观众对这家公司对待员工的方式感到愤慨。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvəʊltɪd/",
+      "us": "/rɪˈvoʊltɪd/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revolting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "令人厌恶的",
+          "en": "extremely unpleasant or disgusting"
+        },
+        "sentences": [
+          {
+            "en": "The smell in the kitchen was revolting.",
+            "role": "basic",
+            "zh": "厨房里的气味令人作呕。"
+          },
+          {
+            "en": "After the long journey, he found the hotel bathroom absolutely revolting.",
+            "role": "ext",
+            "zh": "长途旅行之后，他觉得旅馆的浴室简直令人恶心。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvəʊltɪŋ/",
+      "us": "/rɪˈvoʊltɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revolts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "反叛；起义",
+          "en": "an act of rising up against authority or a government"
+        },
+        "sentences": [
+          {
+            "en": "The revolt was quickly stopped by the army.",
+            "role": "basic",
+            "zh": "这场起义很快被军队镇压了。"
+          },
+          {
+            "en": "The peasants' revolt began after the new tax was announced.",
+            "role": "ext",
+            "zh": "新税公布后，农民起义爆发了。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "反抗；起义；使反感",
+          "en": "to rise up against authority; to make someone feel disgust"
+        },
+        "sentences": [
+          {
+            "en": "The people revolted against the cruel ruler.",
+            "role": "basic",
+            "zh": "人民反抗残暴的统治者。"
+          },
+          {
+            "en": "Many workers revolted when their pay was cut without warning.",
+            "role": "ext",
+            "zh": "许多工人在工资被无故削减后奋起反抗。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvəʊlt/",
+      "us": "/rɪˈvoʊlt/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revolution": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "革命",
+          "en": "an attempt by many people to end the rule of a government"
+        },
+        "sentences": [
+          {
+            "en": "The revolution changed the country.",
+            "role": "basic",
+            "zh": "这场革命改变了这个国家。"
+          },
+          {
+            "en": "The digital revolution has transformed education by allowing students to access learning materials from almost anywhere.",
+            "role": "ext",
+            "zh": "数字革命让学生几乎随时随地都能获取学习资料，从而改变了教育。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌrevəˈluːʃn/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "revolution-izes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使发生革命性变化；彻底改变",
+          "en": "to change something completely and fundamentally"
+        },
+        "sentences": [
+          {
+            "en": "The new machine revolutionizes the way we work.",
+            "role": "basic",
+            "zh": "这台新机器彻底改变了我们的工作方式。"
+          },
+          {
+            "en": "Online shopping has revolutionized the retail industry, forcing traditional stores to adapt quickly.",
+            "role": "ext",
+            "zh": "网上购物彻底改变了零售业，迫使传统商店迅速适应。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌrevəˈluːʃənaɪzɪz/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revolutionaries": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "革命者（revolutionary 的复数）",
+          "en": "people who support or take part in a revolution"
+        },
+        "sentences": [
+          {
+            "en": "The revolutionaries wanted to change the government.",
+            "role": "basic",
+            "zh": "这些革命者想要改变政府。"
+          },
+          {
+            "en": "Many revolutionaries were arrested after the uprising failed.",
+            "role": "ext",
+            "zh": "起义失败后，许多革命者被逮捕了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌrevəˈluːʃənəriz/",
+      "us": "/ˌrevəˈluːʃəneriz/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revolutionary": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "革命的；革命性的；突破性的",
+          "en": "relating to a revolution, or completely new and having a great effect"
+        },
+        "sentences": [
+          {
+            "en": "The country went through a revolutionary period in the 19th century.",
+            "role": "basic",
+            "zh": "这个国家在19世纪经历了一段革命时期。"
+          },
+          {
+            "en": "The smartphone was a revolutionary invention that changed how people communicate.",
+            "role": "ext",
+            "zh": "智能手机是一项革命性的发明，改变了人们的沟通方式。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "革命者；革命家",
+          "en": "a person who supports or takes part in a revolution"
+        },
+        "sentences": [
+          {
+            "en": "He was a revolutionary who fought for independence.",
+            "role": "basic",
+            "zh": "他是一位为独立而战的革命者。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌrevəˈluːʃənəri/",
+      "us": "/ˌrevəˈluːʃəneri/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "book:cet4"
+  },
+  "revolutionise": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "彻底改变；使发生革命性变革",
+          "en": "to change something completely and fundamentally, especially by introducing new methods or ideas"
+        },
+        "sentences": [
+          {
+            "en": "The internet has revolutionised the way we shop.",
+            "role": "basic",
+            "zh": "互联网彻底改变了我们的购物方式。"
+          },
+          {
+            "en": "New medical technology is revolutionising how doctors diagnose diseases.",
+            "role": "ext",
+            "zh": "新的医疗技术正在彻底改变医生诊断疾病的方式。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌrevəˈluːʃənaɪz/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revolutionize": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "彻底改变；使发生革命性变化",
+          "en": "to completely change something, especially in a way that improves it"
+        },
+        "sentences": [
+          {
+            "en": "The Internet has revolutionized the way we communicate.",
+            "role": "basic",
+            "zh": "互联网彻底改变了我们的沟通方式。"
+          },
+          {
+            "en": "New technology is revolutionizing the healthcare industry.",
+            "role": "ext",
+            "zh": "新技术正在使医疗行业发生革命性变化。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌrevəˈluːʃənaɪz/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "book:cet6"
+  },
+  "revolutionized": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "革新，彻底改变",
+          "en": "to change something completely and fundamentally, especially by introducing new methods or ideas"
+        },
+        "sentences": [
+          {
+            "en": "The internet has revolutionized the way people communicate.",
+            "role": "basic",
+            "zh": "互联网彻底改变了人们交流的方式。"
+          },
+          {
+            "en": "New farming techniques revolutionized food production in the region, making it possible to feed a much larger population.",
+            "role": "ext",
+            "zh": "新的农业技术彻底改变了该地区的粮食生产，使养活更多人口成为可能。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌrevəˈluːʃənaɪzd/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revolutionizing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "彻底改变；使发生革命性变化",
+          "en": "to change something completely and fundamentally"
+        },
+        "sentences": [
+          {
+            "en": "The new app is revolutionizing the way people shop.",
+            "role": "basic",
+            "zh": "这款新应用正在彻底改变人们的购物方式。"
+          },
+          {
+            "en": "Advances in battery technology are revolutionizing electric vehicles and making them more practical for everyday use.",
+            "role": "ext",
+            "zh": "电池技术的进步正在彻底改变电动汽车，使其更适合日常使用。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌrevəˈluːʃənaɪz/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revolutions": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "革命；变革；旋转",
+          "en": "a major change in society or a system; also a complete turn around a center"
+        },
+        "sentences": [
+          {
+            "en": "The industrial revolution changed the way people worked.",
+            "role": "basic",
+            "zh": "工业革命改变了人们的工作方式。"
+          },
+          {
+            "en": "The invention of the internet led to revolutions in communication and business.",
+            "role": "ext",
+            "zh": "互联网的发明带来了通信和商业领域的变革。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌrevəˈluːʃn/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revolve": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "绕转；旋转",
+          "en": "to move in a circle around a central point"
+        },
+        "sentences": [
+          {
+            "en": "The Earth and planets revolve around the sun.",
+            "role": "basic",
+            "zh": "地球和行星围绕太阳旋转。"
+          },
+          {
+            "en": "The discussion revolved around how to reduce pollution in the city.",
+            "role": "ext",
+            "zh": "讨论围绕如何减少城市污染展开。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvɒlv/",
+      "us": "/rɪˈvɑːlv/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "revolved": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "旋转；围绕……转动；反复考虑（revolve 的过去式和过去分词）",
+          "en": "past tense and past participle of revolve: moved in a circle around a center; thought about something repeatedly"
+        },
+        "sentences": [
+          {
+            "en": "The Earth revolved around the Sun.",
+            "role": "basic",
+            "zh": "地球围绕太阳旋转。"
+          },
+          {
+            "en": "She revolved the problem in her mind for days before making a decision.",
+            "role": "ext",
+            "zh": "她把这个难题在脑子里反复考虑了好几天才做决定。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvəʊld/",
+      "us": "/rɪˈvoʊld/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revolver": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "左轮手枪",
+          "en": "a small gun with a revolving cylinder that holds several bullets"
+        },
+        "sentences": [
+          {
+            "en": "The police officer carried a revolver.",
+            "role": "basic",
+            "zh": "那名警察带着一把左轮手枪。"
+          },
+          {
+            "en": "In the old film, the cowboy quickly drew his revolver and fired into the air.",
+            "role": "ext",
+            "zh": "在那部老电影里，牛仔迅速拔出左轮手枪，朝空中开了一枪。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvɒlvə(r)/",
+      "us": "/rɪˈvɑːlvər/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revolvers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "左轮手枪（revolver 的复数形式）",
+          "en": "a small gun with a revolving cylinder that holds several bullets"
+        },
+        "sentences": [
+          {
+            "en": "The police officer carried a revolver.",
+            "role": "basic",
+            "zh": "那名警察带着一把左轮手枪。"
+          },
+          {
+            "en": "In the old film, the cowboy quickly drew his revolver and fired into the air.",
+            "role": "ext",
+            "zh": "在那部老电影里，牛仔迅速拔出左轮手枪，朝空中开了一枪。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvɒlvə(r)/",
+      "us": "/rɪˈvɑːlvər/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revolves": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "旋转；围绕……转；以……为中心",
+          "en": "to move in a circle around a center; to be centered on something"
+        },
+        "sentences": [
+          {
+            "en": "The earth revolves around the sun.",
+            "role": "basic",
+            "zh": "地球围绕太阳旋转。"
+          },
+          {
+            "en": "Our whole discussion revolved around how to reduce costs without losing quality.",
+            "role": "ext",
+            "zh": "我们的整个讨论都围绕着如何在不降低质量的情况下削减成本展开。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvɒlv/",
+      "us": "/rɪˈvɑːlv/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revolving": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "旋转的；可循环使用的",
+          "en": "turning around a central point; able to be used repeatedly by being renewed or replaced"
+        },
+        "sentences": [
+          {
+            "en": "The revolving door is easy to push.",
+            "role": "basic",
+            "zh": "这扇旋转门很容易推开。"
+          },
+          {
+            "en": "The hotel installed a revolving door to keep the lobby warm in winter.",
+            "role": "ext",
+            "zh": "酒店安装了一扇旋转门，以便在冬天保持大堂温暖。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvɒlvɪŋ/",
+      "us": "/rɪˈvɑːlvɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（发动机的）转速；转数（rev 的复数）",
+          "en": "the number of revolutions per minute of an engine; plural of rev"
+        },
+        "sentences": [
+          {
+            "en": "The car's engine revs rose as he pressed the accelerator.",
+            "role": "basic",
+            "zh": "他踩下油门时，汽车发动机的转速升高了。"
+          },
+          {
+            "en": "The mechanic listened to the engine revs to check for any unusual noise.",
+            "role": "ext",
+            "zh": "机械师听着发动机的转速声，检查是否有异常噪音。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "（使发动机）加速运转；轰油门（rev 的第三人称单数）",
+          "en": "to increase the speed of an engine; third-person singular of rev"
+        },
+        "sentences": [
+          {
+            "en": "He revs the engine before driving off.",
+            "role": "basic",
+            "zh": "他开车前先轰了一下油门。"
+          },
+          {
+            "en": "The driver revs the engine loudly while waiting at the traffic lights.",
+            "role": "ext",
+            "zh": "司机在等红绿灯时大声轰着油门。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/revz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revue": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（穿插歌舞的）时事讽刺剧",
+          "en": "a theatrical show consisting of short songs, dances, and sketches, often satirizing current events"
+        },
+        "sentences": [
+          {
+            "en": "We watched a revue at the small theater last night.",
+            "role": "basic",
+            "zh": "我们昨晚在那家小剧院看了一场时事讽刺剧。"
+          },
+          {
+            "en": "The new revue uses songs and sketches to make fun of politicians and social media.",
+            "role": "ext",
+            "zh": "这部新时事讽刺剧用歌曲和小品来讽刺政客和社交媒体。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈvjuː/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revues": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "时事讽刺歌舞剧；综艺剧（revue 的复数）",
+          "en": "plural of revue: theatrical shows consisting of sketches, songs, and dances, often satirizing current events"
+        },
+        "sentences": [
+          {
+            "en": "The theater is showing two revues this summer.",
+            "role": "basic",
+            "zh": "这家剧院今年夏天上演两部时事讽刺歌舞剧。"
+          },
+          {
+            "en": "The city's annual festival features revues that poke fun at local politics.",
+            "role": "ext",
+            "zh": "该市一年一度的艺术节上演讽刺当地政治的时事歌舞剧。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈvjuːz/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revulsion": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "强烈的厌恶；反感",
+          "en": "a very strong feeling of disgust or dislike"
+        },
+        "sentences": [
+          {
+            "en": "She felt revulsion at the sight of the dirty food.",
+            "role": "basic",
+            "zh": "看到那些脏食物，她感到一阵强烈的厌恶。"
+          },
+          {
+            "en": "The news of the cruel treatment caused widespread revulsion among the public.",
+            "role": "ext",
+            "zh": "有关这种残忍对待的消息在公众中引起了广泛的强烈反感。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈvʌlʃ(ə)n/",
+      "us": "/rɪˈvʌlʃən/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revved": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（使发动机）加速运转，轰鸣；revved 是 rev 的过去式和过去分词",
+          "en": "to increase the speed of an engine, often making it roar; revved is the past tense and past participle of rev"
+        },
+        "sentences": [
+          {
+            "en": "He revved the engine before driving away.",
+            "role": "basic",
+            "zh": "他开车离开前踩油门让发动机轰鸣起来。"
+          },
+          {
+            "en": "The motorcycle revved loudly as the rider waited at the traffic lights.",
+            "role": "ext",
+            "zh": "骑手在红绿灯前等待时，摩托车发动机大声轰鸣。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/revd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "revving": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（使发动机）高速运转；轰鸣",
+          "en": "the present participle of rev: making an engine run at high speed, often by pressing the accelerator"
+        },
+        "sentences": [
+          {
+            "en": "The driver kept revving the engine at the traffic light.",
+            "role": "basic",
+            "zh": "司机在红绿灯前不停地轰油门。"
+          },
+          {
+            "en": "You could hear the motorcycle revving outside the garage.",
+            "role": "ext",
+            "zh": "你能听到摩托车在车库外轰鸣。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈrevɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "rv": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "房车；休闲车（recreational vehicle 的缩写）",
+          "en": "a vehicle equipped for living in, used for travel or camping"
+        },
+        "sentences": [
+          {
+            "en": "They rented an RV for their summer trip.",
+            "role": "basic",
+            "zh": "他们租了一辆房车去暑期旅行。"
+          },
+          {
+            "en": "The family parked their RV near the lake and stayed there for a week.",
+            "role": "ext",
+            "zh": "这家人把房车停在湖边，在那里住了一周。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɑː ˈviː/",
+      "us": "/ˌɑːr ˈviː/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rvs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "休闲车（Recreational Vehicles 的缩写，指房车、露营车等）",
+          "en": "recreational vehicles, such as motorhomes and camper vans"
+        },
+        "sentences": [
+          {
+            "en": "Many families rent RVs for summer holidays.",
+            "role": "basic",
+            "zh": "许多家庭在暑假租用休闲车。"
+          },
+          {
+            "en": "The campsite has special parking areas for RVs and provides water and electricity hookups.",
+            "role": "ext",
+            "zh": "这个露营地设有休闲车专用停车区，并提供水电接口。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɑː viːz/",
+      "us": "/ˌɑːr viːz/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

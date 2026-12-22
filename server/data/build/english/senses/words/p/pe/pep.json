@@ -1,0 +1,561 @@
+{
+  "pep": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "活力；精力",
+          "en": "energy and enthusiasm"
+        },
+        "sentences": [
+          {
+            "en": "The music gave the party some pep.",
+            "role": "basic",
+            "zh": "音乐给聚会增添了一些活力。"
+          },
+          {
+            "en": "After a short break, the team returned with renewed pep.",
+            "role": "ext",
+            "zh": "短暂休息后，团队重新振作，恢复了活力。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "激励；使充满活力",
+          "en": "to make someone feel more energetic or enthusiastic"
+        },
+        "sentences": [
+          {
+            "en": "The coach tried to pep the players up.",
+            "role": "basic",
+            "zh": "教练试图让队员们振作起来。"
+          },
+          {
+            "en": "A few encouraging words can pep up a tired student before an exam.",
+            "role": "ext",
+            "zh": "几句鼓励的话就能让疲惫的学生在考试前振作起来。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pep/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pepped": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使振作；使充满活力（pep 的过去式和过去分词）",
+          "en": "past tense and past participle of pep: made someone feel more energetic or lively"
+        },
+        "sentences": [
+          {
+            "en": "The good news pepped her up.",
+            "role": "basic",
+            "zh": "这个好消息让她振作起来。"
+          },
+          {
+            "en": "A short walk and a cup of coffee pepped him up before the afternoon meeting.",
+            "role": "ext",
+            "zh": "下午开会前，短暂散步和一杯咖啡让他精神一振。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pept/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pepper": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "胡椒粉",
+          "en": "a powder made from dried peppercorns, added to food to give it a hot taste"
+        },
+        "sentences": [
+          {
+            "en": "Add pepper to the hot soup.",
+            "role": "basic",
+            "zh": "往热汤里加些胡椒粉。"
+          },
+          {
+            "en": "She seasoned the steak with salt and freshly ground black pepper.",
+            "role": "ext",
+            "zh": "她用盐和现磨黑胡椒粉给牛排调味。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpepə/",
+      "us": "/ˈpepər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "peppercorn": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "胡椒粒；胡椒籽",
+          "en": "a small dried berry used whole or ground as a spice"
+        },
+        "sentences": [
+          {
+            "en": "She put a few peppercorns in the soup.",
+            "role": "basic",
+            "zh": "她在汤里放了几粒胡椒。"
+          },
+          {
+            "en": "The recipe calls for freshly ground peppercorns, not ready-made pepper.",
+            "role": "ext",
+            "zh": "这个食谱要求用现磨的胡椒粒，而不是现成的胡椒粉。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpepəkɔːn/",
+      "us": "/ˈpepərkɔːrn/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "peppercorns": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "胡椒粒",
+          "en": "dried berries of the pepper plant, used whole or ground as a spice"
+        },
+        "sentences": [
+          {
+            "en": "She put a few peppercorns in the soup.",
+            "role": "basic",
+            "zh": "她在汤里放了几粒胡椒。"
+          },
+          {
+            "en": "The recipe calls for freshly ground peppercorns, so the cook grinds them just before serving.",
+            "role": "ext",
+            "zh": "这道菜谱要求使用现磨胡椒粒，所以厨师在上菜前才把它们磨碎。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpepəkɔːnz/",
+      "us": "/ˈpepɚkɔːrnz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "peppered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "撒有胡椒粉的；布满…的；点缀着…的",
+          "en": "covered or filled with small amounts of something, especially pepper or many small things"
+        },
+        "sentences": [
+          {
+            "en": "The soup is peppered with black pepper.",
+            "role": "basic",
+            "zh": "这汤里撒了黑胡椒。"
+          },
+          {
+            "en": "Her speech was peppered with jokes that made the audience laugh.",
+            "role": "ext",
+            "zh": "她的演讲中穿插了许多让观众发笑的笑话。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpepəd/",
+      "us": "/ˈpepərd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "peppering": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在……上撒胡椒粉；使布满；点缀",
+          "en": "to sprinkle pepper on something; to cover or scatter something with many small things"
+        },
+        "sentences": [
+          {
+            "en": "She is peppering the soup with black pepper.",
+            "role": "basic",
+            "zh": "她正在往汤里撒黑胡椒。"
+          },
+          {
+            "en": "The reporter kept peppering the mayor with questions about the new policy.",
+            "role": "ext",
+            "zh": "记者不断就新政策向市长连珠炮式地提问。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpepərɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "peppermint": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "胡椒薄荷；薄荷油；薄荷糖",
+          "en": "a plant with a strong fresh smell, or the oil/flavour from it; also a sweet flavoured with it"
+        },
+        "sentences": [
+          {
+            "en": "This candy tastes like peppermint.",
+            "role": "basic",
+            "zh": "这颗糖尝起来像薄荷味。"
+          },
+          {
+            "en": "She added a few drops of peppermint oil to the water to make it smell fresh.",
+            "role": "ext",
+            "zh": "她在水里加了几滴薄荷油，让它闻起来清新。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpepəmɪnt/",
+      "us": "/ˈpepərmɪnt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "peppermints": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "薄荷糖（peppermint 的复数）",
+          "en": "small sweets flavoured with peppermint"
+        },
+        "sentences": [
+          {
+            "en": "She keeps peppermints in her bag.",
+            "role": "basic",
+            "zh": "她的包里放着薄荷糖。"
+          },
+          {
+            "en": "After dinner, the waiter brought us a small dish of peppermints.",
+            "role": "ext",
+            "zh": "晚饭后，服务员给我们端来一小碟薄荷糖。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpepəmɪnts/",
+      "us": "/ˈpepɚmɪnts/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pepperoni": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "意大利辣香肠",
+          "en": "a type of spicy sausage, often sliced and used as a pizza topping"
+        },
+        "sentences": [
+          {
+            "en": "I would like a pizza with pepperoni.",
+            "role": "basic",
+            "zh": "我想要一个加意大利辣香肠的披萨。"
+          },
+          {
+            "en": "The restaurant offers several pizzas, but the one with pepperoni and extra cheese is the most popular.",
+            "role": "ext",
+            "zh": "这家餐厅提供好几种披萨，但加意大利辣香肠和额外奶酪的那款最受欢迎。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌpepəˈrəʊni/",
+      "us": "/ˌpepəˈroʊni/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pepperpot": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "胡椒瓶；胡椒罐",
+          "en": "a small container with holes in the top, used for shaking pepper onto food"
+        },
+        "sentences": [
+          {
+            "en": "Please pass me the pepperpot.",
+            "role": "basic",
+            "zh": "请把胡椒瓶递给我。"
+          },
+          {
+            "en": "The waiter refilled the pepperpot before the dinner service began.",
+            "role": "ext",
+            "zh": "晚餐服务开始前，服务员把胡椒瓶重新装满了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpepəpɒt/",
+      "us": "/ˈpepərpɑːt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pepperpots": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "胡椒罐（复数）",
+          "en": "small containers with holes in the top, used for shaking pepper onto food"
+        },
+        "sentences": [
+          {
+            "en": "The pepperpots are on the table next to the salt.",
+            "role": "basic",
+            "zh": "胡椒罐在桌子上，紧挨着盐。"
+          },
+          {
+            "en": "She bought two matching pepperpots to replace the old ones in her kitchen.",
+            "role": "ext",
+            "zh": "她买了两个配套的胡椒罐，用来替换厨房里的旧罐子。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpepəpɒts/",
+      "us": "/ˈpepərpɑːts/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "peppers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "辣椒（pepper 的复数）",
+          "en": "the plural of pepper; peppers are vegetables, often red, green, or yellow, with a mild or hot taste"
+        },
+        "sentences": [
+          {
+            "en": "I bought some red peppers at the market.",
+            "role": "basic",
+            "zh": "我在市场上买了一些红辣椒。"
+          },
+          {
+            "en": "She roasted the peppers until their skins were slightly blackened, then peeled them for the salad.",
+            "role": "ext",
+            "zh": "她把辣椒烤到表皮微微发黑，然后剥皮用来做沙拉。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpepəz/",
+      "us": "/ˈpepərz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "peppery": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "胡椒味的；辛辣的",
+          "en": "having a strong taste of pepper; spicy"
+        },
+        "sentences": [
+          {
+            "en": "This soup is a little peppery.",
+            "role": "basic",
+            "zh": "这汤有点胡椒味。"
+          },
+          {
+            "en": "The chef added peppery spices to the sauce, giving it a warm, sharp flavor.",
+            "role": "ext",
+            "zh": "厨师在酱汁里加了辛辣的香料，使它带有温热而刺激的味道。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpepəri/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pepping": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使精力充沛；使活跃起来（pep up 的现在分词/动名词形式）",
+          "en": "the present participle or gerund of 'pep up', meaning to make someone or something more energetic or lively"
+        },
+        "sentences": [
+          {
+            "en": "The music is pepping up the party.",
+            "role": "basic",
+            "zh": "音乐正在让聚会活跃起来。"
+          },
+          {
+            "en": "A short walk before work is a simple way of pepping yourself up in the morning.",
+            "role": "ext",
+            "zh": "上班前散个短步是早晨让自己振作起来的一种简单方法。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpepɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "peppy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "充满活力的；生机勃勃的；劲头十足的",
+          "en": "full of energy and enthusiasm; lively"
+        },
+        "sentences": [
+          {
+            "en": "The peppy puppy ran around the yard.",
+            "role": "basic",
+            "zh": "那只活泼的小狗在院子里跑来跑去。"
+          },
+          {
+            "en": "Her peppy attitude helped the team stay motivated during the long project.",
+            "role": "ext",
+            "zh": "她充满活力的态度帮助团队在漫长的项目中保持干劲。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpepi/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "peps": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "活力；精力；元气",
+          "en": "energy and enthusiasm; liveliness"
+        },
+        "sentences": [
+          {
+            "en": "The young players brought real peps to the team.",
+            "role": "basic",
+            "zh": "年轻球员给球队带来了真正的活力。"
+          },
+          {
+            "en": "A short walk in the morning peps me up for the rest of the day.",
+            "role": "ext",
+            "zh": "早晨短暂散步能让我一整天都精神饱满。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "使充满活力；使振作",
+          "en": "to make someone feel more energetic or lively"
+        },
+        "sentences": [
+          {
+            "en": "Good music peps everyone up.",
+            "role": "basic",
+            "zh": "好音乐能让每个人都振作起来。"
+          },
+          {
+            "en": "The coach's speech peps the tired players up before the final match.",
+            "role": "ext",
+            "zh": "教练的讲话在决赛前让疲惫的球员们重新振作起来。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/peps/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

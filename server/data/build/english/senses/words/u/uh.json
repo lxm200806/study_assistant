@@ -1,0 +1,137 @@
+{
+  "uh": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "呃（表示犹豫或思考）",
+          "en": "used to express hesitation or thinking"
+        },
+        "sentences": [
+          {
+            "en": "Uh, I think the book is on the table.",
+            "role": "basic",
+            "zh": "呃，我想那本书在桌子上。"
+          }
+        ],
+        "pos": "int."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʌ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "uh-huh": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "嗯（表示同意或正在听）",
+          "en": "used to show agreement or that you are listening"
+        },
+        "sentences": [
+          {
+            "en": "“Are you coming?” “Uh-huh.”",
+            "role": "basic",
+            "zh": "“你来吗？”“嗯。”"
+          }
+        ],
+        "pos": "int."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʌˈhʌ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "uh-uh": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不；不行（表示否定）",
+          "en": "used to say no or to disagree"
+        },
+        "sentences": [
+          {
+            "en": "Uh-uh, I don't want to go.",
+            "role": "basic",
+            "zh": "不，我不想去。"
+          }
+        ],
+        "pos": "int."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʌʔʌ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "uhf": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "超高频（ultra-high frequency 的缩写）",
+          "en": "ultra-high frequency; a range of radio frequencies used for television and other communications"
+        },
+        "sentences": [
+          {
+            "en": "This radio uses UHF, so it can reach farther.",
+            "role": "basic",
+            "zh": "这台收音机使用超高频，所以能传得更远。"
+          },
+          {
+            "en": "Many wireless microphones operate on UHF frequencies because the signal is usually clearer in crowded places.",
+            "role": "ext",
+            "zh": "许多无线麦克风使用超高频，因为在拥挤场所信号通常更清晰。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌjuː eɪtʃ ˈef/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "uht": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "超高温处理的（Ultra High Temperature）",
+          "en": "treated at ultra-high temperature, especially to preserve milk"
+        },
+        "sentences": [
+          {
+            "en": "This UHT milk can stay fresh for months.",
+            "role": "basic",
+            "zh": "这种超高温灭菌奶可以保鲜好几个月。"
+          },
+          {
+            "en": "Because UHT milk is heated to a very high temperature, it can be stored without refrigeration before opening.",
+            "role": "ext",
+            "zh": "由于超高温灭菌奶经过极高温处理，开封前可以无需冷藏保存。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌjuː eɪtʃ ˈtiː/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

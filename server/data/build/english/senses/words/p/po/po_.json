@@ -1,0 +1,33 @@
+{
+  "po": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "邮局（post office 的缩写，英式英语中常见）",
+          "en": "a post office (abbreviation of post office, common in British English)"
+        },
+        "sentences": [
+          {
+            "en": "I need to go to the PO to send this letter.",
+            "role": "basic",
+            "zh": "我需要去邮局寄这封信。"
+          },
+          {
+            "en": "The PO on the corner closes at five, so we should go now.",
+            "role": "ext",
+            "zh": "街角的邮局五点关门，所以我们现在就该去。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌpiː ˈəʊ/",
+      "us": "/ˌpiː ˈoʊ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

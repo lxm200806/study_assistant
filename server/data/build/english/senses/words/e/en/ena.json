@@ -1,0 +1,573 @@
+{
+  "enable": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使能够；使成为可能",
+          "en": "to make someone able to do something, or to make something possible"
+        },
+        "sentences": [
+          {
+            "en": "This app enables students to learn English anywhere.",
+            "role": "basic",
+            "zh": "这个应用程序使学生能够在任何地方学习英语。"
+          },
+          {
+            "en": "The new policy enables small businesses to get easier access to loans.",
+            "role": "ext",
+            "zh": "新政策使小企业更容易获得贷款。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪˈneɪbl/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "book:cet4"
+  },
+  "enabled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "已启用的；已激活的",
+          "en": "made active or available, especially by a setting or feature"
+        },
+        "sentences": [
+          {
+            "en": "The new feature is enabled by default.",
+            "role": "basic",
+            "zh": "这项新功能默认是启用的。"
+          },
+          {
+            "en": "Once the accessibility option is enabled, the app reads the text aloud.",
+            "role": "ext",
+            "zh": "一旦启用无障碍选项，这款应用就会朗读文本。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "使能够；使成为可能（enable 的过去式和过去分词）",
+          "en": "made someone or something able to do something; past tense and past participle of enable"
+        },
+        "sentences": [
+          {
+            "en": "The scholarship enabled her to study abroad.",
+            "role": "basic",
+            "zh": "这笔奖学金使她能够出国留学。"
+          },
+          {
+            "en": "Better public transport has enabled more people to live outside the city center.",
+            "role": "ext",
+            "zh": "更好的公共交通使更多人能够住在市中心以外。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪˈneɪbld/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "enables": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使能够；使成为可能",
+          "en": "to make someone able to do something, or to make something possible"
+        },
+        "sentences": [
+          {
+            "en": "This app enables users to pay online.",
+            "role": "basic",
+            "zh": "这个应用使用户能够在线支付。"
+          },
+          {
+            "en": "The new bridge enables people in the village to reach the hospital more quickly.",
+            "role": "ext",
+            "zh": "这座新桥使村里的人能够更快到达医院。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪˈneɪblz/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "enabling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使能够的；使成为可能的；赋能的",
+          "en": "making something possible or giving someone the ability to do something"
+        },
+        "sentences": [
+          {
+            "en": "This new app is an enabling tool for students.",
+            "role": "basic",
+            "zh": "这个新应用是帮助学生学习的赋能工具。"
+          },
+          {
+            "en": "The company introduced enabling policies that allow employees to work from home more flexibly.",
+            "role": "ext",
+            "zh": "公司推出了赋能政策，让员工能够更灵活地居家办公。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪˈneɪblɪŋ/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "enact": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "颁布（法律）；制定（法律）",
+          "en": "to make a bill into law"
+        },
+        "sentences": [
+          {
+            "en": "Parliament will enact the new law.",
+            "role": "basic",
+            "zh": "议会将颁布这项新法律。"
+          },
+          {
+            "en": "Governments should enact legislation that protects vulnerable workers without placing excessive financial burdens on small businesses.",
+            "role": "ext",
+            "zh": "政府应制定保护弱势劳动者的法律，同时避免给小企业带来过重的经济负担。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪˈnækt/"
+    },
+    "topic": "government",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "enacted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "颁布；制定（法律）",
+          "en": "to officially make a law or rule"
+        },
+        "sentences": [
+          {
+            "en": "The government enacted a new law last year.",
+            "role": "basic",
+            "zh": "政府去年颁布了一项新法律。"
+          },
+          {
+            "en": "The city enacted stricter rules to reduce air pollution.",
+            "role": "ext",
+            "zh": "该市颁布了更严格的规定以减少空气污染。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪˈnæktɪd/"
+    },
+    "topic": "government",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "enacting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "制定（法律）；颁布（法令）",
+          "en": "to make a law or official rule"
+        },
+        "sentences": [
+          {
+            "en": "The government is enacting a new law to protect children online.",
+            "role": "basic",
+            "zh": "政府正在制定一项新法律来保护儿童上网安全。"
+          },
+          {
+            "en": "By enacting stricter safety rules, the city hopes to reduce traffic accidents.",
+            "role": "ext",
+            "zh": "通过颁布更严格的安全规定，该市希望减少交通事故。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "扮演；实施；使发生",
+          "en": "to perform a role or put something into effect"
+        },
+        "sentences": [
+          {
+            "en": "She is enacting the role of a brave doctor in the school play.",
+            "role": "basic",
+            "zh": "她在学校戏剧中扮演一位勇敢的医生。"
+          },
+          {
+            "en": "The team is enacting the plan step by step to improve customer service.",
+            "role": "ext",
+            "zh": "团队正在逐步实施该计划以改善客户服务。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪˈnæktɪŋ/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "enactment": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（法律的）制定，通过；表演，演出",
+          "en": "the process of making a law official; a performance of a play or scene"
+        },
+        "sentences": [
+          {
+            "en": "The enactment of the new law took place last year.",
+            "role": "basic",
+            "zh": "这项新法律的通过发生在去年。"
+          },
+          {
+            "en": "The school's enactment of the famous play was praised by the audience.",
+            "role": "ext",
+            "zh": "学校对这部著名戏剧的演出受到了观众的称赞。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪˈnæktmənt/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "enactments": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（法律的）制定，通过；法规（enactment 的复数）",
+          "en": "the process of making a law, or a law that is made (plural of enactment)"
+        },
+        "sentences": [
+          {
+            "en": "The enactments of new laws take time.",
+            "role": "basic",
+            "zh": "新法律的制定需要时间。"
+          },
+          {
+            "en": "Several recent enactments have changed how local governments manage public housing.",
+            "role": "ext",
+            "zh": "最近通过的几项法规改变了地方政府管理公共住房的方式。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪˈnæktmənts/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "enacts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指法律或规定的）实施，颁布；扮演（enact 的第三人称单数形式）",
+          "en": "to make a law or rule officially; to perform a role or scene (third-person singular of enact)"
+        },
+        "sentences": [
+          {
+            "en": "The government enacts new rules every year.",
+            "role": "basic",
+            "zh": "政府每年都会颁布新规定。"
+          },
+          {
+            "en": "When a city enacts a strict recycling law, residents often need time to adjust to the new requirements.",
+            "role": "ext",
+            "zh": "当一座城市颁布严格的回收法规时，居民往往需要时间来适应这些新要求。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪˈnækts/"
+    },
+    "topic": "government",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "enamel": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "搪瓷；珐琅",
+          "en": "a hard, glossy coating made by melting glass onto metal or pottery"
+        },
+        "sentences": [
+          {
+            "en": "The old cup has a blue enamel coating.",
+            "role": "basic",
+            "zh": "这个旧杯子有一层蓝色搪瓷。"
+          },
+          {
+            "en": "The enamel on the pot began to crack after years of use.",
+            "role": "ext",
+            "zh": "这口锅用了多年后，搪瓷开始开裂。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "给……涂搪瓷；给……上珐琅",
+          "en": "to cover a surface with enamel"
+        },
+        "sentences": [
+          {
+            "en": "They enamel the metal before baking it.",
+            "role": "basic",
+            "zh": "他们在烘烤前给金属涂上搪瓷。"
+          },
+          {
+            "en": "The craftsman enameled the small box by hand.",
+            "role": "ext",
+            "zh": "工匠手工给这个小盒子上了珐琅。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪˈnæməl/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "enamelled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "上珐琅的；涂瓷釉的",
+          "en": "covered or decorated with enamel"
+        },
+        "sentences": [
+          {
+            "en": "She bought an enamelled mug at the market.",
+            "role": "basic",
+            "zh": "她在市场上买了一个搪瓷杯。"
+          },
+          {
+            "en": "The old enamelled sign on the wall has faded after years of rain and sun.",
+            "role": "ext",
+            "zh": "墙上那块旧搪瓷招牌经过多年日晒雨淋已经褪色了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪˈnæmld/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "enamelling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "上珐琅；珐琅工艺",
+          "en": "the process or craft of covering a surface with enamel"
+        },
+        "sentences": [
+          {
+            "en": "Enamelling is a traditional craft.",
+            "role": "basic",
+            "zh": "上珐琅是一门传统工艺。"
+          },
+          {
+            "en": "She learned enamelling so that she could decorate metal jewellery with bright colours.",
+            "role": "ext",
+            "zh": "她学习珐琅工艺，以便用鲜艳的颜色装饰金属首饰。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪˈnæməlɪŋ/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "enamels": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "搪瓷；珐琅；搪瓷制品（enamel 的复数）",
+          "en": "plural of enamel: a hard, glossy coating or the objects made with it"
+        },
+        "sentences": [
+          {
+            "en": "The museum displays many colorful enamels.",
+            "role": "basic",
+            "zh": "博物馆展出了许多色彩鲜艳的搪瓷器。"
+          },
+          {
+            "en": "Artists often use enamels to create bright, durable surfaces on metal.",
+            "role": "ext",
+            "zh": "艺术家常用珐琅在金属表面制作明亮而耐用的涂层。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪˈnæməlz/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "enamor": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使迷恋；使倾心",
+          "en": "to make someone feel strong love or admiration"
+        },
+        "sentences": [
+          {
+            "en": "The beautiful music enamored the young audience.",
+            "role": "basic",
+            "zh": "美妙的音乐使年轻观众为之倾心。"
+          },
+          {
+            "en": "She was so enamored with the old city that she decided to stay for another week.",
+            "role": "ext",
+            "zh": "她如此迷恋这座古城，以至于决定再待一周。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪˈnæmə(r)/",
+      "us": "/ɪˈnæmər/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "enamored": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "倾心的；被迷住的",
+          "en": "filled with love or strong admiration for someone or something"
+        },
+        "sentences": [
+          {
+            "en": "She is enamored of the new teacher.",
+            "role": "basic",
+            "zh": "她很喜欢这位新老师。"
+          },
+          {
+            "en": "After visiting the old town, he became completely enamored with its quiet streets and historic buildings.",
+            "role": "ext",
+            "zh": "游览过这座古镇后，他完全迷上了那里安静的街道和历史建筑。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪˈnæməd/",
+      "us": "/ɪˈnæmərd/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "enamoured": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（对某物）喜爱的，迷恋的；（对某人）倾心的",
+          "en": "liking or loving someone or something very much"
+        },
+        "sentences": [
+          {
+            "en": "She is enamoured of the old city.",
+            "role": "basic",
+            "zh": "她很喜欢这座老城。"
+          },
+          {
+            "en": "After visiting the workshop, he became enamoured of traditional woodworking.",
+            "role": "ext",
+            "zh": "参观工坊后，他迷上了传统木工。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪˈnæməd/",
+      "us": "/ɪnˈæmɚd/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

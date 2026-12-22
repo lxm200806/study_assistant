@@ -1,0 +1,114 @@
+{
+  "coquette": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "卖弄风情的女人；调情者",
+          "en": "a woman who flirts or tries to attract romantic attention"
+        },
+        "sentences": [
+          {
+            "en": "She was known as a coquette who enjoyed teasing her admirers.",
+            "role": "basic",
+            "zh": "她以爱卖弄风情、喜欢逗弄追求者而闻名。"
+          },
+          {
+            "en": "In the novel, the coquette uses charm and ambiguity to keep several suitors interested.",
+            "role": "ext",
+            "zh": "在这部小说中，那个卖弄风情的女人用魅力和暧昧让几位追求者始终对她感兴趣。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "卖弄风情；调情",
+          "en": "to flirt or behave in a teasingly romantic way"
+        },
+        "sentences": [
+          {
+            "en": "He accused her of coquetting with him just to get his attention.",
+            "role": "basic",
+            "zh": "他指责她和他调情只是为了引起他的注意。"
+          },
+          {
+            "en": "She coquetted with the idea of accepting his invitation but never gave a clear answer.",
+            "role": "ext",
+            "zh": "她半推半就地考虑接受他的邀请，却始终没有给出明确答复。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kɒˈket/",
+      "us": "/koʊˈket/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "coquettes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "卖弄风情的女人；轻浮的女子",
+          "en": "a woman who tries to attract men's attention in a playful or flirtatious way"
+        },
+        "sentences": [
+          {
+            "en": "The young coquette smiled at every man in the room.",
+            "role": "basic",
+            "zh": "那个年轻的风情女子对房间里的每个男人都微笑。"
+          },
+          {
+            "en": "In the novel, the coquette uses charm and clever remarks to keep her admirers guessing.",
+            "role": "ext",
+            "zh": "在这部小说中，那个卖弄风情的女人用魅力和机智的话语让追求者们捉摸不透。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəʊˈket/",
+      "us": "/koʊˈket/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "coquettish": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "卖弄风情的；娇媚的",
+          "en": "behaving in a playful or flirtatious way to attract attention"
+        },
+        "sentences": [
+          {
+            "en": "She gave him a coquettish smile.",
+            "role": "basic",
+            "zh": "她朝他露出一个卖弄风情的微笑。"
+          },
+          {
+            "en": "The actress played the coquettish young woman with a mixture of charm and mischief.",
+            "role": "ext",
+            "zh": "这位女演员把那个卖弄风情的年轻女子演绎得既迷人又带着几分调皮。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəʊˈketɪʃ/",
+      "us": "/koʊˈketɪʃ/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

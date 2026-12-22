@@ -1,0 +1,33 @@
+{
+  "uzbekistan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乌兹别克斯坦",
+          "en": "a country in Central Asia"
+        },
+        "sentences": [
+          {
+            "en": "Uzbekistan is a country in Central Asia.",
+            "role": "basic",
+            "zh": "乌兹别克斯坦是中亚的一个国家。"
+          },
+          {
+            "en": "Uzbekistan has a rich history and many historic cities.",
+            "role": "ext",
+            "zh": "乌兹别克斯坦有着丰富的历史和许多历史名城。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ʊzˌbekɪˈstɑːn/",
+      "us": "/ʊzˈbekɪstæn/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

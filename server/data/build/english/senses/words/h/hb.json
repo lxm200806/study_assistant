@@ -1,0 +1,94 @@
+{
+  "h-bomb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "氢弹",
+          "en": "a nuclear weapon that uses hydrogen fusion to produce a very powerful explosion"
+        },
+        "sentences": [
+          {
+            "en": "The h-bomb is a very powerful nuclear weapon.",
+            "role": "basic",
+            "zh": "氢弹是一种威力极大的核武器。"
+          },
+          {
+            "en": "Scientists debated the long-term dangers of testing the h-bomb in the atmosphere.",
+            "role": "ext",
+            "zh": "科学家们讨论了在大气层中试验氢弹的长期危害。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈeɪtʃ bɒm/",
+      "us": "/ˈeɪtʃ bɑːm/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "h-bombs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "氢弹（h-bomb 的复数）",
+          "en": "hydrogen bombs; nuclear weapons that use fusion"
+        },
+        "sentences": [
+          {
+            "en": "The museum has a display about h-bombs and their history.",
+            "role": "basic",
+            "zh": "博物馆有一个关于氢弹及其历史的展览。"
+          },
+          {
+            "en": "Scientists and politicians have long debated how to control h-bombs and prevent their spread.",
+            "role": "ext",
+            "zh": "科学家和政治家长期以来一直在讨论如何控制氢弹并防止其扩散。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈeɪtʃ bɒmz/",
+      "us": "/ˈeɪtʃ bɑːmz/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "硬黑（铅笔硬度等级，Hard Black 的缩写）",
+          "en": "abbreviation for Hard Black, a pencil hardness grade"
+        },
+        "sentences": [
+          {
+            "en": "This pencil is marked HB.",
+            "role": "basic",
+            "zh": "这支铅笔标有 HB。"
+          },
+          {
+            "en": "For everyday writing, an HB pencil is usually a good choice.",
+            "role": "ext",
+            "zh": "日常书写时，HB 铅笔通常是个不错的选择。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌeɪtʃ ˈbiː/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

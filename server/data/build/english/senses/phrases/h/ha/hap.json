@@ -1,0 +1,942 @@
+{
+  "happen (to)": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发生",
+          "en": "to take place or occur"
+        },
+        "sentences": [
+          {
+            "en": "What happened to your bike?",
+            "role": "basic",
+            "zh": "你的自行车怎么了？"
+          },
+          {
+            "en": "Nobody knows what will happen to the old factory next year.",
+            "role": "ext",
+            "zh": "没人知道明年那座旧工厂会怎样。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "碰巧，恰好",
+          "en": "to do or be something by chance"
+        },
+        "sentences": [
+          {
+            "en": "I happened to see her at the station.",
+            "role": "basic",
+            "zh": "我碰巧在车站看见了她。"
+          },
+          {
+            "en": "If you happen to pass the shop, could you buy some milk?",
+            "role": "ext",
+            "zh": "如果你碰巧路过那家店，能买些牛奶吗？"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæpən/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "happen all over the world": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发生在世界各地",
+          "en": "to take place in many different parts of the world"
+        },
+        "sentences": [
+          {
+            "en": "Earthquakes happen all over the world.",
+            "role": "basic",
+            "zh": "地震在世界各地发生。"
+          },
+          {
+            "en": "Similar festivals happen all over the world, but each one has its own local traditions.",
+            "role": "ext",
+            "zh": "类似的节日在世界各地都有，但每个节日都有自己的地方传统。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæpən ɔːl ˈəʊvər ðə wɜːld/",
+      "us": "/ˈhæpən ɔːl ˈoʊvər ðə wɜːrld/"
+    },
+    "topic": "uncategorized",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "happen on": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "碰巧发现；偶然遇到",
+          "en": "to find or meet someone or something by chance"
+        },
+        "sentences": [
+          {
+            "en": "I happened on an old photo in the drawer.",
+            "role": "basic",
+            "zh": "我在抽屉里偶然发现了一张旧照片。"
+          },
+          {
+            "en": "While walking through the market, she happened on a small shop selling handmade bags.",
+            "role": "ext",
+            "zh": "她穿过市场时，偶然发现了一家卖手工包的小店。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæpən ɒn/",
+      "us": "/ˈhæpən ɑːn/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "happen to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发生在……身上",
+          "en": "to take place to or affect someone"
+        },
+        "sentences": [
+          {
+            "en": "What happened to your bike?",
+            "role": "basic",
+            "zh": "你的自行车怎么了？"
+          },
+          {
+            "en": "If anything happens to the package, please call me right away.",
+            "role": "ext",
+            "zh": "如果包裹出了任何问题，请马上给我打电话。"
+          }
+        ],
+        "pos": "phr."
+      },
+      {
+        "meaning": {
+          "zh": "碰巧；恰好",
+          "en": "to do something by chance"
+        },
+        "sentences": [
+          {
+            "en": "I happened to see her at the station.",
+            "role": "basic",
+            "zh": "我碰巧在车站看见了她。"
+          },
+          {
+            "en": "We happened to be in the same restaurant, so we had lunch together.",
+            "role": "ext",
+            "zh": "我们碰巧在同一家餐厅，于是一起吃了午饭。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæpən tuː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "happen to do": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "碰巧做某事；恰好做某事",
+          "en": "to do something by chance or without planning"
+        },
+        "sentences": [
+          {
+            "en": "I happened to see your brother at the station.",
+            "role": "basic",
+            "zh": "我碰巧在车站看到了你哥哥。"
+          },
+          {
+            "en": "If you happen to pass the bakery, could you pick up some bread for me?",
+            "role": "ext",
+            "zh": "如果你碰巧路过那家面包店，能帮我买点面包吗？"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæpən tuː duː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "happen to do sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "碰巧做某事；恰好做某事",
+          "en": "to do something by chance or without planning"
+        },
+        "sentences": [
+          {
+            "en": "I happened to see your brother at the station.",
+            "role": "basic",
+            "zh": "我碰巧在车站看到了你哥哥。"
+          },
+          {
+            "en": "She happened to be sitting next to the manager on the train, so they talked about the project.",
+            "role": "ext",
+            "zh": "她碰巧在火车上坐在经理旁边，于是他们谈起了那个项目。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæpən tuː duː ˈsʌmθɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "happen to sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（某事）发生在某人身上",
+          "en": "to take place to someone, especially unexpectedly"
+        },
+        "sentences": [
+          {
+            "en": "What happened to your bike?",
+            "role": "basic",
+            "zh": "你的自行车怎么了？"
+          },
+          {
+            "en": "If anything happens to the children, call me immediately.",
+            "role": "ext",
+            "zh": "如果孩子们出了什么事，马上给我打电话。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæpən tə ˈsʌmbədi/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "happen to sb.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（某事）发生在某人身上",
+          "en": "to take place to someone, often unexpectedly"
+        },
+        "sentences": [
+          {
+            "en": "What happened to you yesterday?",
+            "role": "basic",
+            "zh": "你昨天怎么了？"
+          },
+          {
+            "en": "If anything happens to the package, please call me right away.",
+            "role": "ext",
+            "zh": "如果包裹出了什么事，请马上给我打电话。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæpən tə ˈsʌmbədi/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "happiness edem": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "幸福指数",
+          "en": "a measure or ranking of how happy people are, often used in reports or surveys"
+        },
+        "sentences": [
+          {
+            "en": "The happiness index shows that people in this city are quite happy.",
+            "role": "basic",
+            "zh": "幸福指数显示这座城市的人相当幸福。"
+          },
+          {
+            "en": "According to the latest happiness index, access to green space and good public services can strongly affect residents' well-being.",
+            "role": "ext",
+            "zh": "根据最新的幸福指数，能否接触绿地和获得良好的公共服务会显著影响居民的幸福感。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæpinəs ˈɪndeks/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "happy about": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对……感到高兴；对……满意",
+          "en": "feeling pleased or satisfied with something"
+        },
+        "sentences": [
+          {
+            "en": "She is happy about her new job.",
+            "role": "basic",
+            "zh": "她对自己的新工作感到高兴。"
+          },
+          {
+            "en": "Although the trip was short, everyone was happy about the chance to see the old town.",
+            "role": "ext",
+            "zh": "尽管这次旅行很短，但大家都很高兴有机会看看这座老城。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæpi əˈbaʊt/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "happy birthday": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "生日快乐！",
+          "en": "a greeting used to wish someone a happy birthday"
+        },
+        "sentences": [
+          {
+            "en": "Happy birthday, Lily!",
+            "role": "basic",
+            "zh": "莉莉，生日快乐！"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæpi ˈbɜːθdeɪ/",
+      "us": "/ˈhæpi ˈbɜːrθdeɪ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "seed:jt-g3a-2024"
+  },
+  "happy birthday to you": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "祝你生日快乐！",
+          "en": "a greeting used to wish someone a happy birthday"
+        },
+        "sentences": [
+          {
+            "en": "Happy birthday to you, Lily!",
+            "role": "basic",
+            "zh": "莉莉，祝你生日快乐！"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæpi ˈbɜːθdeɪ tuː juː/",
+      "us": "/ˈhæpi ˈbɜːrθdeɪ tuː juː/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "happy birthday to you!": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "祝你生日快乐！",
+          "en": "a greeting used to wish someone a happy birthday"
+        },
+        "sentences": [
+          {
+            "en": "Happy birthday to you! Here is a small gift.",
+            "role": "basic",
+            "zh": "祝你生日快乐！这是一份小礼物。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæpi ˈbɜːθdeɪ tuː juː/",
+      "us": "/ˈhæpi ˈbɜːrθdeɪ tu juː/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "happy birthday!": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "生日快乐！",
+          "en": "a greeting used to wish someone a happy birthday"
+        },
+        "sentences": [
+          {
+            "en": "Happy birthday, Lily!",
+            "role": "basic",
+            "zh": "莉莉，生日快乐！"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæpi ˈbɜːθdeɪ/",
+      "us": "/ˈhæpi ˈbɜːrθdeɪ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "happy birthday, kitty": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "生日快乐",
+          "en": "a greeting said to someone on their birthday"
+        },
+        "sentences": [
+          {
+            "en": "Happy birthday, Kitty!",
+            "role": "basic",
+            "zh": "基蒂，生日快乐！"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌhæpi ˈbɜːθdeɪ/",
+      "us": "/ˌhæpi ˈbɜːrθdeɪ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "happy birthday, shiyao and shiyue": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "生日快乐，诗瑶和诗玥！",
+          "en": "A birthday greeting addressed to Shiyao and Shiyue."
+        },
+        "sentences": [
+          {
+            "en": "Happy birthday, Shiyao and Shiyue!",
+            "role": "basic",
+            "zh": "生日快乐，诗瑶和诗玥！"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæpi ˈbɜːθdeɪ, ˈʃiːjaʊ ænd ˈʃiːjuːeɪ/",
+      "us": "/ˈhæpi ˈbɜːrθdeɪ, ˈʃiːjaʊ ænd ˈʃiːjuːeɪ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "happy birthday,mum": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "生日快乐，妈妈！",
+          "en": "a birthday greeting addressed to one's mother"
+        },
+        "sentences": [
+          {
+            "en": "Happy birthday, mum! Here is a card for you.",
+            "role": "basic",
+            "zh": "生日快乐，妈妈！这是给你的卡片。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌhæpi ˈbɜːθdeɪ mʌm/",
+      "us": "/ˌhæpi ˈbɜːrθdeɪ mʌm/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "happy birthday！": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "生日快乐！",
+          "en": "a greeting used to wish someone a happy birthday"
+        },
+        "sentences": [
+          {
+            "en": "Happy birthday, Lily!",
+            "role": "basic",
+            "zh": "莉莉，生日快乐！"
+          }
+        ],
+        "pos": "interj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæpi ˈbɜːθdeɪ/",
+      "us": "/ˈhæpi ˈbɜːrθdeɪ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "happy book day": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "读书日快乐",
+          "en": "a greeting wishing someone a happy Book Day"
+        },
+        "sentences": [
+          {
+            "en": "Happy Book Day! Here is a new book for you.",
+            "role": "basic",
+            "zh": "读书日快乐！这是送给你的新书。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæpi bʊk deɪ/"
+    },
+    "topic": "education",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "happy children's day": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "儿童节快乐！",
+          "en": "a greeting used to wish someone a happy Children's Day"
+        },
+        "sentences": [
+          {
+            "en": "Happy Children's Day to all the kids!",
+            "role": "basic",
+            "zh": "祝所有小朋友儿童节快乐！"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌhæpi ˈtʃɪldrənz deɪ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "happy chinese new year": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "春节快乐；新年快乐（春节祝福语）",
+          "en": "a greeting used to wish someone a happy Chinese New Year"
+        },
+        "sentences": [
+          {
+            "en": "Happy Chinese New Year! I hope you have a great time with your family.",
+            "role": "basic",
+            "zh": "春节快乐！希望你与家人度过美好时光。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌhæpi ˌtʃaɪˈniːz ˌnjuː ˈjɪə/",
+      "us": "/ˌhæpi ˌtʃaɪˈniz ˌnu ˈjɪr/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "happy christmas": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "圣诞快乐",
+          "en": "a greeting used to wish someone a happy Christmas"
+        },
+        "sentences": [
+          {
+            "en": "Happy Christmas, Grandma!",
+            "role": "basic",
+            "zh": "奶奶，圣诞快乐！"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæpi ˈkrɪsməs/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "happy doing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乐意做某事；做某事很开心",
+          "en": "willing or glad to do something"
+        },
+        "sentences": [
+          {
+            "en": "She is happy doing her homework.",
+            "role": "basic",
+            "zh": "她做作业很开心。"
+          },
+          {
+            "en": "Many older people are happy doing volunteer work in their free time.",
+            "role": "ext",
+            "zh": "许多老年人在空闲时间乐意做志愿工作。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæpi ˈduːɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "happy hour": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "欢乐时光（酒吧等场所的优惠时段）",
+          "en": "a period of time, especially in a bar, when drinks are sold at reduced prices"
+        },
+        "sentences": [
+          {
+            "en": "The bar has a happy hour from five to seven.",
+            "role": "basic",
+            "zh": "这家酒吧从五点到七点有欢乐时光优惠。"
+          },
+          {
+            "en": "We arrived just in time for happy hour and got two drinks for the price of one.",
+            "role": "ext",
+            "zh": "我们正好赶上欢乐时光，买一杯送一杯。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæpi ˈaʊə/",
+      "us": "/ˈhæpi aʊr/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "happy hours": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "欢乐时光（酒吧等在特定时段提供优惠饮品）",
+          "en": "a period, especially in a bar, when drinks are sold at reduced prices"
+        },
+        "sentences": [
+          {
+            "en": "The bar has happy hours from five to seven every evening.",
+            "role": "basic",
+            "zh": "这家酒吧每天晚上五点到七点有欢乐时光优惠。"
+          },
+          {
+            "en": "We arrived early to take advantage of the hotel's happy hours before dinner.",
+            "role": "ext",
+            "zh": "我们提前到达，以便在晚餐前享受酒店的欢乐时光优惠。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæpi ˈaʊəz/",
+      "us": "/ˈhæpi ˈaʊrz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "happy new year": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "新年快乐！",
+          "en": "a greeting used to wish someone a happy New Year"
+        },
+        "sentences": [
+          {
+            "en": "Happy New Year to you and your family!",
+            "role": "basic",
+            "zh": "祝你和你的家人新年快乐！"
+          }
+        ],
+        "pos": "interj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæpi njuː jɪə(r)/",
+      "us": "/ˈhæpi nuː jɪr/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "happy new year ！": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "新年快乐！",
+          "en": "a greeting used to wish someone a happy New Year"
+        },
+        "sentences": [
+          {
+            "en": "Happy New Year! I hope you have a great year.",
+            "role": "basic",
+            "zh": "新年快乐！希望你这一年过得很好。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌhæpi njuː ˈjɪə(r)/",
+      "us": "/ˌhæpi nuː ˈjɪr/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "happy new year!": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "新年快乐！",
+          "en": "a greeting used to wish someone a happy New Year"
+        },
+        "sentences": [
+          {
+            "en": "Happy New Year! I hope you have a great year.",
+            "role": "basic",
+            "zh": "新年快乐！希望你这一年过得很好。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌhæpi njuː ˈjɪə/",
+      "us": "/ˌhæpi nuː ˈjɪr/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "happy to do": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乐于做某事；愿意做某事",
+          "en": "willing and pleased to do something"
+        },
+        "sentences": [
+          {
+            "en": "I am happy to help you with your homework.",
+            "role": "basic",
+            "zh": "我很乐意帮你做作业。"
+          },
+          {
+            "en": "The hotel staff were happy to change our room when we explained the problem.",
+            "role": "ext",
+            "zh": "我们说明问题后，酒店工作人员很乐意给我们换了房间。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæpi tə duː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "happy to share things": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乐于分享东西",
+          "en": "willing and glad to share things with others"
+        },
+        "sentences": [
+          {
+            "en": "My little sister is happy to share things with her friends.",
+            "role": "basic",
+            "zh": "我妹妹乐于和朋友们分享东西。"
+          },
+          {
+            "en": "In our class, students who are happy to share things often make friends more easily.",
+            "role": "ext",
+            "zh": "在我们班，乐于分享东西的学生往往更容易交到朋友。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæpi tu ʃeə(r) θɪŋz/",
+      "us": "/ˈhæpi tu ʃer θɪŋz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "happy with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（对某人或事物）满意的，感到满意的",
+          "en": "pleased or satisfied with someone or something"
+        },
+        "sentences": [
+          {
+            "en": "I am happy with my new phone.",
+            "role": "basic",
+            "zh": "我对我的新手机很满意。"
+          },
+          {
+            "en": "The manager said she was happy with the team's progress, though she asked for a few changes.",
+            "role": "ext",
+            "zh": "经理说她对该团队的进展感到满意，不过她要求做几处修改。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæpi wɪð/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "happy with sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对……满意；对……感到满意",
+          "en": "pleased or satisfied with something"
+        },
+        "sentences": [
+          {
+            "en": "I am happy with my new phone.",
+            "role": "basic",
+            "zh": "我对我的新手机很满意。"
+          },
+          {
+            "en": "The manager said she was happy with the team's progress this month.",
+            "role": "ext",
+            "zh": "经理说她对团队这个月的进展很满意。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæpi wɪð ˈsʌmθɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "nco": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "士官；军士（non-commissioned officer 的缩写）",
+          "en": "a non-commissioned officer; a military officer below the rank of commissioned officer"
+        },
+        "sentences": [
+          {
+            "en": "The NCO told the new soldiers to stand in line.",
+            "role": "basic",
+            "zh": "那名士官让新兵们站成一排。"
+          },
+          {
+            "en": "After ten years of service, he became a senior NCO responsible for training younger soldiers.",
+            "role": "ext",
+            "zh": "服役十年后，他成为一名资深士官，负责训练年轻士兵。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌen siː ˈəʊ/",
+      "us": "/ˌen siː ˈoʊ/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ncos": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "士官（non-commissioned officer 的复数缩写）",
+          "en": "plural abbreviation for non-commissioned officers"
+        },
+        "sentences": [
+          {
+            "en": "The NCOs help train the new soldiers.",
+            "role": "basic",
+            "zh": "士官们帮助训练新兵。"
+          },
+          {
+            "en": "Experienced NCOs often serve as a bridge between officers and enlisted soldiers.",
+            "role": "ext",
+            "zh": "经验丰富的士官常常在军官和士兵之间起到桥梁作用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌen siː ˈəʊz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

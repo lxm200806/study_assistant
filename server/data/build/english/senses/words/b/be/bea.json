@@ -1,0 +1,3098 @@
+{
+  "beach": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "海滩；沙滩",
+          "en": "an area of sand or small stones beside the sea or a lake"
+        },
+        "sentences": [
+          {
+            "en": "We play with sand on the beach.",
+            "role": "basic",
+            "zh": "我们在海滩上玩沙子。"
+          },
+          {
+            "en": "Local authorities should protect beaches from plastic waste while ensuring that tourism benefits nearby communities.",
+            "role": "ext",
+            "zh": "地方政府应保护海滩免受塑料垃圾污染，同时确保旅游业惠及附近社区。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biːtʃ/"
+    },
+    "topic": "nature",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "beach-combers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "海滩拾荒者；在海滩上捡拾漂流物或废弃物的人",
+          "en": "people who search beaches for useful or valuable items, such as driftwood or debris"
+        },
+        "sentences": [
+          {
+            "en": "The beach-combers walked along the shore looking for shells.",
+            "role": "basic",
+            "zh": "海滩拾荒者沿着海岸走，寻找贝壳。"
+          },
+          {
+            "en": "After the storm, beach-combers searched the sand for driftwood and other useful things.",
+            "role": "ext",
+            "zh": "暴风雨过后，海滩拾荒者在沙滩上寻找浮木和其他有用的东西。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbiːtʃ ˌkəʊməz/",
+      "us": "/ˈbiːtʃ ˌkoʊmərz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beachcomber": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "海滩拾荒者；在海滩上捡拾漂流物的人",
+          "en": "a person who searches beaches for useful or valuable items, such as driftwood or shells"
+        },
+        "sentences": [
+          {
+            "en": "The beachcomber found a glass bottle on the sand.",
+            "role": "basic",
+            "zh": "那位海滩拾荒者在沙滩上发现了一个玻璃瓶。"
+          },
+          {
+            "en": "Every morning, the beachcomber walks along the shore looking for driftwood and shells.",
+            "role": "ext",
+            "zh": "每天早晨，那位海滩拾荒者都会沿着海岸散步，寻找浮木和贝壳。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbiːtʃkəʊmə(r)/",
+      "us": "/ˈbiːtʃkoʊmər/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beached": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "搁浅的；被冲上岸的",
+          "en": "left on the shore by the sea or tide"
+        },
+        "sentences": [
+          {
+            "en": "A beached whale was found on the beach.",
+            "role": "basic",
+            "zh": "一头搁浅的鲸鱼在海滩上被发现。"
+          },
+          {
+            "en": "The beached boat lay on the sand for several days before the tide came back.",
+            "role": "ext",
+            "zh": "那艘搁浅的船在沙滩上躺了好几天，直到潮水再次涨起。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biːtʃt/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beaches": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "海滩（复数）",
+          "en": "the plural of beach; areas of sand or pebbles beside the sea or a lake"
+        },
+        "sentences": [
+          {
+            "en": "The beaches here are clean and quiet.",
+            "role": "basic",
+            "zh": "这里的海滩干净又安静。"
+          },
+          {
+            "en": "During the summer holidays, the beaches along the coast are often crowded with tourists.",
+            "role": "ext",
+            "zh": "暑假期间，沿海的海滩常常挤满了游客。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbiːtʃɪz/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beachfront": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "海滨的；临海的",
+          "en": "located directly on or facing a beach"
+        },
+        "sentences": [
+          {
+            "en": "They stayed at a beachfront hotel.",
+            "role": "basic",
+            "zh": "他们住在一家海滨酒店。"
+          },
+          {
+            "en": "The beachfront restaurant offers a clear view of the sea.",
+            "role": "ext",
+            "zh": "这家海滨餐厅可以清楚地看到大海。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "海滨地带；临海区域",
+          "en": "the land or area directly beside a beach"
+        },
+        "sentences": [
+          {
+            "en": "The beachfront is crowded in summer.",
+            "role": "basic",
+            "zh": "夏天海滨地带很拥挤。"
+          },
+          {
+            "en": "New shops and cafes have opened along the beachfront.",
+            "role": "ext",
+            "zh": "海滨地带新开了许多商店和咖啡馆。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbiːtʃfrʌnt/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beachhead": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "滩头阵地；登陆场；滩头堡",
+          "en": "an area on an enemy shore that an attacking force has captured and uses as a base"
+        },
+        "sentences": [
+          {
+            "en": "The soldiers landed and quickly set up a beachhead.",
+            "role": "basic",
+            "zh": "士兵们登陆后迅速建立了滩头阵地。"
+          },
+          {
+            "en": "The company used the small market as a beachhead for its expansion into Asia.",
+            "role": "ext",
+            "zh": "这家公司把这个小市场作为进军亚洲的滩头阵地。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbiːtʃhed/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beachheads": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "滩头阵地；登陆据点",
+          "en": "an area on a beach captured by an attacking force as a base for further advance"
+        },
+        "sentences": [
+          {
+            "en": "The soldiers landed and set up a beachhead on the shore.",
+            "role": "basic",
+            "zh": "士兵们登陆后在海滩上建立了滩头阵地。"
+          },
+          {
+            "en": "The first beachheads were secured before dawn, allowing more troops and supplies to come ashore.",
+            "role": "ext",
+            "zh": "黎明前首批滩头阵地已被控制，使更多部队和补给得以登陆。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbiːtʃhed/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beaching": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（船只或海洋动物）搁浅；被冲上海滩",
+          "en": "the act or state of a boat or sea animal being stranded on a beach"
+        },
+        "sentences": [
+          {
+            "en": "The beaching of the small boat happened during the storm.",
+            "role": "basic",
+            "zh": "那艘小船在暴风雨中搁浅了。"
+          },
+          {
+            "en": "Scientists are studying the beaching of whales along the coast.",
+            "role": "ext",
+            "zh": "科学家正在研究鲸鱼沿海岸搁浅的现象。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbiːtʃɪŋ/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beachside": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "海滨的；靠海滩的",
+          "en": "situated beside or near a beach"
+        },
+        "sentences": [
+          {
+            "en": "We stayed at a small beachside hotel.",
+            "role": "basic",
+            "zh": "我们住在一家海滨小旅馆。"
+          },
+          {
+            "en": "The beachside café was crowded with tourists enjoying the sunset.",
+            "role": "ext",
+            "zh": "那家海滨咖啡馆里挤满了欣赏日落的游客。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "海滨地带（较少用）",
+          "en": "the area beside a beach (less common)"
+        },
+        "sentences": [
+          {
+            "en": "They walked along the beachside looking for shells.",
+            "role": "basic",
+            "zh": "他们沿着海滨地带散步，寻找贝壳。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbiːtʃsaɪd/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beacon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "灯塔；信标；指路明灯",
+          "en": "a light or signal that guides or warns people, especially at sea or in the air"
+        },
+        "sentences": [
+          {
+            "en": "The beacon shone across the sea.",
+            "role": "basic",
+            "zh": "灯塔的光照过海面。"
+          },
+          {
+            "en": "In the fog, the lighthouse beacon was the only sign of safety.",
+            "role": "ext",
+            "zh": "在雾中，灯塔的信标是唯一的安全标志。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbi:kən/",
+      "us": "/ˈbikən/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "beacons": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "灯塔；信号标；指路明灯",
+          "en": "a light or signal used to guide ships or aircraft; a person or thing that guides or inspires"
+        },
+        "sentences": [
+          {
+            "en": "The beacons on the coast help ships find their way at night.",
+            "role": "basic",
+            "zh": "海岸上的灯塔帮助船只在夜间找到航向。"
+          },
+          {
+            "en": "In times of crisis, trusted leaders can serve as beacons of hope for their communities.",
+            "role": "ext",
+            "zh": "在危机时刻，值得信赖的领导者可以成为社区的希望灯塔。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbiːkənz/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bead": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "珠子",
+          "en": "a small piece of glass, wood, etc. with a hole through it"
+        },
+        "sentences": [
+          {
+            "en": "She put a blue bead on the string.",
+            "role": "basic",
+            "zh": "她把一颗蓝色珠子穿到细绳上。"
+          },
+          {
+            "en": "Traditional bead jewellery can provide income for local craftspeople while preserving skills passed down through generations.",
+            "role": "ext",
+            "zh": "传统珠饰既能为当地手艺人带来收入，也能保留代代相传的技艺。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biːd/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "beaded": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "饰有小珠的；带珠子的；布满液滴的",
+          "en": "decorated with beads; covered with small drops of liquid"
+        },
+        "sentences": [
+          {
+            "en": "She wore a beaded necklace to the party.",
+            "role": "basic",
+            "zh": "她戴着一条串珠项链去参加聚会。"
+          },
+          {
+            "en": "After the cold night, the leaves were beaded with dew.",
+            "role": "ext",
+            "zh": "寒冷的夜晚过后，叶子上布满了露珠。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbiːdɪd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beading": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（家具或门上的）装饰木条；（衣服上的）串珠饰物",
+          "en": "a decorative strip of wood or molding on furniture or doors; a string of beads used as decoration on clothing"
+        },
+        "sentences": [
+          {
+            "en": "The old door has beading around its panels.",
+            "role": "basic",
+            "zh": "这扇旧门的门板周围有装饰木条。"
+          },
+          {
+            "en": "The dressmaker added delicate beading along the neckline to give the gown a more elegant look.",
+            "role": "ext",
+            "zh": "裁缝沿着领口加上了精致的串珠饰物，使这件礼服看起来更优雅。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbiːdɪŋ/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beads": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "珠子（bead 的复数）",
+          "en": "small, usually round pieces of glass, wood, etc., often used to make jewelry"
+        },
+        "sentences": [
+          {
+            "en": "She wore a necklace made of small beads.",
+            "role": "basic",
+            "zh": "她戴了一条由小珠子串成的项链。"
+          },
+          {
+            "en": "The children threaded colorful beads onto a string to make bracelets.",
+            "role": "ext",
+            "zh": "孩子们把彩色珠子穿在绳子上做手链。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biːdz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beady": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（眼睛）珠子般的，圆而亮的；（目光）仔细而怀疑的",
+          "en": "(of eyes) small, round, and bright; (of a look) sharp and suspicious"
+        },
+        "sentences": [
+          {
+            "en": "The little bird has beady black eyes.",
+            "role": "basic",
+            "zh": "这只小鸟有一双珠子般圆亮的黑眼睛。"
+          },
+          {
+            "en": "The shopkeeper gave me a beady look when I asked for a discount.",
+            "role": "ext",
+            "zh": "当我要求打折时，店主用怀疑的目光仔细打量了我一番。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbiːdi/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beagle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "比格犬（短腿、短毛、长耳的猎兔犬）",
+          "en": "a small dog with short legs, short hair, and long ears, originally bred for hunting rabbits"
+        },
+        "sentences": [
+          {
+            "en": "My neighbor has a friendly beagle.",
+            "role": "basic",
+            "zh": "我的邻居有一只友好的比格犬。"
+          },
+          {
+            "en": "The beagle followed the scent through the park and stopped by the old oak tree.",
+            "role": "ext",
+            "zh": "那只比格犬循着气味穿过公园，在古老的橡树旁停了下来。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbiːɡl/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beagles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "比格犬（一种短毛猎犬）",
+          "en": "beagles: plural of beagle, a small short-haired dog used for hunting"
+        },
+        "sentences": [
+          {
+            "en": "The two beagles are sleeping in the garden.",
+            "role": "basic",
+            "zh": "那两只比格犬正在花园里睡觉。"
+          },
+          {
+            "en": "Beagles are popular family pets because they are friendly and energetic.",
+            "role": "ext",
+            "zh": "比格犬友好又活泼，因此是很受欢迎的家庭宠物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbiːɡlz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beak": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "喙；鸟嘴",
+          "en": "the hard pointed part of a bird's mouth"
+        },
+        "sentences": [
+          {
+            "en": "The bird has a sharp beak.",
+            "role": "basic",
+            "zh": "这只鸟有一个尖尖的喙。"
+          },
+          {
+            "en": "The shape of a bird's beak reflects its diet and adaptation to particular environmental conditions.",
+            "role": "ext",
+            "zh": "鸟喙的形状反映了鸟的食性及其对特定环境条件的适应。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biːk/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "beaker": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "烧杯；大口杯",
+          "en": "a glass container with a wide mouth, used in laboratories or for drinking"
+        },
+        "sentences": [
+          {
+            "en": "The teacher put some water in a beaker.",
+            "role": "basic",
+            "zh": "老师往烧杯里倒了一些水。"
+          },
+          {
+            "en": "Before heating the liquid, make sure the beaker is clean and dry.",
+            "role": "ext",
+            "zh": "加热液体之前，请确保烧杯干净且干燥。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbiːkə(r)/",
+      "us": "/ˈbiːkər/"
+    },
+    "topic": "science",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beakers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "烧杯（beaker 的复数形式），实验室中常用的玻璃容器",
+          "en": "plural of beaker: glass containers commonly used in laboratories"
+        },
+        "sentences": [
+          {
+            "en": "The teacher put three beakers on the table.",
+            "role": "basic",
+            "zh": "老师把三个烧杯放在桌子上。"
+          },
+          {
+            "en": "Before the experiment, the students carefully labeled the beakers with different solutions.",
+            "role": "ext",
+            "zh": "实验开始前，学生们仔细地给装有不同溶液的烧杯贴上标签。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbiːkəz/",
+      "us": "/ˈbiːkərz/"
+    },
+    "topic": "science",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beaks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鸟嘴，喙（beak 的复数）",
+          "en": "the hard, pointed parts of birds' mouths; plural of beak"
+        },
+        "sentences": [
+          {
+            "en": "The birds have long, sharp beaks.",
+            "role": "basic",
+            "zh": "这些鸟有又长又尖的喙。"
+          },
+          {
+            "en": "Different kinds of birds have beaks shaped for different foods.",
+            "role": "ext",
+            "zh": "不同种类的鸟有着适合不同食物的喙。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biːks/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beam": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "光束",
+          "en": "a line of light that shines from a bright object"
+        },
+        "sentences": [
+          {
+            "en": "A beam of light came through the window.",
+            "role": "basic",
+            "zh": "一束光从窗户照进来。"
+          },
+          {
+            "en": "The lighthouse sent a powerful beam across the dark sea.",
+            "role": "ext",
+            "zh": "灯塔向黑暗的海面射出一道强光。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "梁；横梁",
+          "en": "a long heavy piece of wood or metal used to support a building or bridge"
+        },
+        "sentences": [
+          {
+            "en": "The workers put a steel beam across the ceiling.",
+            "role": "basic",
+            "zh": "工人们在天花板上架了一根钢梁。"
+          },
+          {
+            "en": "Engineers used steel beams to strengthen the old bridge and improve safety for local residents.",
+            "role": "ext",
+            "zh": "工程师用钢梁加固旧桥，提高当地居民的通行安全。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biːm/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "beamed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "开怀大笑；眉开眼笑（beam 的过去式和过去分词）",
+          "en": "smiled broadly and happily; past tense and past participle of beam"
+        },
+        "sentences": [
+          {
+            "en": "She beamed when she saw her old friend.",
+            "role": "basic",
+            "zh": "她看到老朋友时眉开眼笑。"
+          },
+          {
+            "en": "The teacher beamed with pride as her students received their awards.",
+            "role": "ext",
+            "zh": "学生们领奖时，老师自豪地笑容满面。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biːmd/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beaming": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "喜气洋洋的，满面笑容的",
+          "en": "smiling widely and looking very happy"
+        },
+        "sentences": [
+          {
+            "en": "She came in with a beaming smile.",
+            "role": "basic",
+            "zh": "她满面笑容地走了进来。"
+          },
+          {
+            "en": "The teacher looked beaming as she handed back the test papers.",
+            "role": "ext",
+            "zh": "老师发回试卷时，脸上洋溢着喜悦的笑容。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbiːmɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beams": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "光束；横梁（beam 的复数）",
+          "en": "plural of beam: rays of light or long supporting pieces of wood or metal"
+        },
+        "sentences": [
+          {
+            "en": "The sun's beams came through the window.",
+            "role": "basic",
+            "zh": "阳光透过窗户照了进来。"
+          },
+          {
+            "en": "Steel beams support the roof of the new station.",
+            "role": "ext",
+            "zh": "钢梁支撑着新车站的屋顶。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biːmz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bean": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "豆；豆类",
+          "en": "A seed or pod of various plants, used as food."
+        },
+        "sentences": [
+          {
+            "en": "I added some beans to the vegetable soup.",
+            "role": "basic",
+            "zh": "我在蔬菜汤里加了些豆子。"
+          },
+          {
+            "en": "Beans provide an affordable source of protein and can support a balanced plant-based diet.",
+            "role": "ext",
+            "zh": "豆类是价格实惠的蛋白质来源，有助于形成均衡的植物性饮食。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biːn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "beanbag": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "豆袋坐垫；豆子袋",
+          "en": "a soft seat filled with small beads or beans"
+        },
+        "sentences": [
+          {
+            "en": "The cat is sleeping on the beanbag.",
+            "role": "basic",
+            "zh": "猫正睡在豆袋坐垫上。"
+          },
+          {
+            "en": "After the long trip, he sank into the beanbag and fell asleep.",
+            "role": "ext",
+            "zh": "长途旅行后，他陷进豆袋坐垫里睡着了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbiːnbæɡ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beanbags": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "豆袋椅；懒人沙发（beanbag 的复数）",
+          "en": "a soft chair filled with small beads or beans, often used for relaxing"
+        },
+        "sentences": [
+          {
+            "en": "The children sat on beanbags to watch the film.",
+            "role": "basic",
+            "zh": "孩子们坐在豆袋椅上看电影。"
+          },
+          {
+            "en": "After the long trip, she sank into a beanbag and fell asleep almost immediately.",
+            "role": "ext",
+            "zh": "长途旅行后，她陷进懒人沙发里，几乎立刻就睡着了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbiːnbæɡ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beancurd": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "豆腐",
+          "en": "a soft white food made from soybeans, also called tofu"
+        },
+        "sentences": [
+          {
+            "en": "I like to eat beancurd with vegetables.",
+            "role": "basic",
+            "zh": "我喜欢吃豆腐配蔬菜。"
+          },
+          {
+            "en": "Beancurd is a common ingredient in many Asian dishes.",
+            "role": "ext",
+            "zh": "豆腐是许多亚洲菜肴中的常见食材。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbiːnkɜːd/",
+      "us": "/ˈbiːnkɜːrd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "beanfeast": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指雇主为雇员举办的）年度聚餐；盛宴",
+          "en": "an annual party or dinner, especially one given by an employer for employees"
+        },
+        "sentences": [
+          {
+            "en": "The company held a beanfeast for all its workers.",
+            "role": "basic",
+            "zh": "公司为全体员工举办了一场年度聚餐。"
+          },
+          {
+            "en": "After the factory closed for the summer, the manager organized a beanfeast to thank the staff for their hard work.",
+            "role": "ext",
+            "zh": "工厂夏季停工后，经理组织了一场年度聚餐，以感谢员工们的辛勤工作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbiːnfiːst/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beanfeasts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（公司或团体举办的）年度聚餐，野餐会",
+          "en": "an annual outing or party with a meal, especially one organized by a company or group"
+        },
+        "sentences": [
+          {
+            "en": "The workers are looking forward to the beanfeasts this summer.",
+            "role": "basic",
+            "zh": "工人们正期待着今年夏天的年度聚餐。"
+          },
+          {
+            "en": "In the past, many factories held beanfeasts to thank their employees for a year of hard work.",
+            "role": "ext",
+            "zh": "过去，许多工厂会举办年度聚餐，感谢员工一年的辛勤工作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbiːnfiːsts/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beanie": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无檐小便帽；针织帽",
+          "en": "a close-fitting knitted cap without a brim, often worn in cold weather"
+        },
+        "sentences": [
+          {
+            "en": "He wears a blue beanie in winter.",
+            "role": "basic",
+            "zh": "他冬天戴一顶蓝色针织帽。"
+          },
+          {
+            "en": "She pulled her beanie down over her ears as the wind grew stronger.",
+            "role": "ext",
+            "zh": "风越来越大，她把针织帽往下拉，盖住了耳朵。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbiːni/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beanpole": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "豆架；支竿",
+          "en": "a tall pole used to support bean plants"
+        },
+        "sentences": [
+          {
+            "en": "The farmer tied the bean plants to a beanpole.",
+            "role": "basic",
+            "zh": "农民把豆苗绑在豆架上。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "瘦高的人",
+          "en": "a very tall, thin person"
+        },
+        "sentences": [
+          {
+            "en": "My cousin is a beanpole, so he always has trouble finding clothes that fit.",
+            "role": "basic",
+            "zh": "我表哥是个瘦高个儿，所以他总是很难买到合身的衣服。"
+          },
+          {
+            "en": "The new player is such a beanpole that he can reach the basket without jumping.",
+            "role": "ext",
+            "zh": "新来的球员个子太高太瘦了，不用跳就能碰到篮筐。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbiːnpəʊl/",
+      "us": "/ˈbiːnpoʊl/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beanpoles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "细高个子，瘦高的人（beanpole 的复数）",
+          "en": "very tall, thin people (plural of beanpole)"
+        },
+        "sentences": [
+          {
+            "en": "The two beanpoles on the basketball team are easy to spot.",
+            "role": "basic",
+            "zh": "篮球队里那两个瘦高个儿很容易认出来。"
+          },
+          {
+            "en": "At the family reunion, my cousins teased me and my brother, calling us the beanpoles of the group.",
+            "role": "ext",
+            "zh": "家庭聚会上，表亲们拿我和哥哥开玩笑，说我们是这群人里的瘦高个儿。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbiːnpəʊlz/",
+      "us": "/ˈbiːnpoʊlz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beans": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "豆子；豆类（常指可食用的豆粒或豆荚）",
+          "en": "the seeds or pods of a bean plant, eaten as food"
+        },
+        "sentences": [
+          {
+            "en": "Mum cooks beans with rice.",
+            "role": "basic",
+            "zh": "妈妈用豆子煮米饭。"
+          },
+          {
+            "en": "Soak the beans overnight before cooking them.",
+            "role": "ext",
+            "zh": "烹饪前先把豆子浸泡一夜。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biːnz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "beanstalk": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "豆茎；豆科植物的茎",
+          "en": "the stem of a bean plant"
+        },
+        "sentences": [
+          {
+            "en": "The beanstalk grew very tall in the garden.",
+            "role": "basic",
+            "zh": "花园里的豆茎长得很高。"
+          },
+          {
+            "en": "In the story, Jack climbed a giant beanstalk to reach the castle in the clouds.",
+            "role": "ext",
+            "zh": "故事里，杰克爬上一根巨大的豆茎，到达云中的城堡。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbiːnstɔːk/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bear": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "熊；大熊",
+          "en": "a large wild animal with thick fur"
+        },
+        "sentences": [
+          {
+            "en": "The bear eats honey in the story.",
+            "role": "basic",
+            "zh": "故事里那只熊吃蜂蜜。"
+          },
+          {
+            "en": "Low-income households often bear the greatest burden when the cost of essential goods rises.",
+            "role": "ext",
+            "zh": "生活必需品价格上涨时，低收入家庭往往承受最沉重的负担。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "承受；承担；忍受",
+          "en": "to accept, endure, or carry a difficult thing"
+        },
+        "sentences": [
+          {
+            "en": "Low-income households often bear the greatest burden when the cost of essential goods rises.",
+            "role": "ext",
+            "zh": "生活必需品价格上涨时，低收入家庭往往承受最沉重的负担。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/beə/",
+      "us": "/ber/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "bearable": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "可以忍受的；可以承受的",
+          "en": "able to be tolerated or endured"
+        },
+        "sentences": [
+          {
+            "en": "The pain was bearable after I took the medicine.",
+            "role": "basic",
+            "zh": "吃了药以后，疼痛变得可以忍受了。"
+          },
+          {
+            "en": "Although the summer heat was intense, the cool evening breeze made it bearable.",
+            "role": "ext",
+            "zh": "虽然夏天很热，但傍晚凉爽的微风让天气变得可以忍受。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbeərəb(ə)l/",
+      "us": "/ˈberəb(ə)l/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beard": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "胡须，络腮胡",
+          "en": "hair that grows on a man's chin and cheeks"
+        },
+        "sentences": [
+          {
+            "en": "Santa has a long white beard.",
+            "role": "basic",
+            "zh": "圣诞老人留着长长的白胡须。"
+          },
+          {
+            "en": "In some workplaces, employees with beards must use special coverings to maintain food hygiene standards.",
+            "role": "ext",
+            "zh": "在一些工作场所，蓄胡须的员工必须佩戴专用罩具，以符合食品卫生标准。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bɪəd/",
+      "us": "/bɪrd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "bearded": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有胡须的；有芒的",
+          "en": "having a beard; having long bristles or awns"
+        },
+        "sentences": [
+          {
+            "en": "The bearded man smiled at the children.",
+            "role": "basic",
+            "zh": "那个留胡子的男人对孩子们微笑。"
+          },
+          {
+            "en": "A bearded farmer stood by the gate, watching the wheat sway in the wind.",
+            "role": "ext",
+            "zh": "一位留着胡子的农民站在门边，看着麦子在风中摇曳。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɪədɪd/",
+      "us": "/ˈbɪrdɪd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beards": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "胡须，络腮胡",
+          "en": "the hair that grows on a man's chin and cheeks"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather has a long white beard.",
+            "role": "basic",
+            "zh": "我爷爷留着长长的白胡子。"
+          },
+          {
+            "en": "He stroked his beard while thinking about the question.",
+            "role": "ext",
+            "zh": "他一边思考这个问题，一边捋着胡子。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bɪəd/",
+      "us": "/bɪrd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bearer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "持有人；持票人",
+          "en": "a person who holds or carries something, especially a document, ticket, or title"
+        },
+        "sentences": [
+          {
+            "en": "The bearer of this ticket may enter the hall.",
+            "role": "basic",
+            "zh": "这张票的持有人可以进入大厅。"
+          },
+          {
+            "en": "As the bearer of the official letter, she was asked to deliver it directly to the manager.",
+            "role": "ext",
+            "zh": "作为这封公函的持有人，她被要求把信直接交给经理。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbeərə(r)/",
+      "us": "/ˈberər/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bearers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "承担者；搬运者；持有者；支座",
+          "en": "a person or thing that carries, holds, or supports something"
+        },
+        "sentences": [
+          {
+            "en": "The bearers carried the heavy boxes into the room.",
+            "role": "basic",
+            "zh": "搬运工把沉重的箱子搬进了房间。"
+          },
+          {
+            "en": "In many cultures, the bearers of tradition are expected to pass old stories on to the next generation.",
+            "role": "ext",
+            "zh": "在许多文化中，传统的承载者被期望把古老的故事传给下一代。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbeərə(r)/",
+      "us": "/ˈberər/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bearing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "举止；风度",
+          "en": "the way someone stands, moves, or behaves"
+        },
+        "sentences": [
+          {
+            "en": "Her calm bearing made everyone feel safe.",
+            "role": "basic",
+            "zh": "她沉着的举止让每个人都感到安心。"
+          },
+          {
+            "en": "He has the bearing of a soldier, even in ordinary clothes.",
+            "role": "ext",
+            "zh": "即使穿着普通衣服，他也有军人的风度。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbeərɪŋ/",
+      "us": "/ˈberɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "book:cet4"
+  },
+  "bearings": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "轴承；方位；举止；关系；影响",
+          "en": "small metal balls or rollers that support a moving part; direction or position; way of standing or behaving; relevance or influence"
+        },
+        "sentences": [
+          {
+            "en": "The wheels need new bearings.",
+            "role": "basic",
+            "zh": "这些轮子需要换新轴承。"
+          },
+          {
+            "en": "After checking the map, she lost her bearings in the old town.",
+            "role": "ext",
+            "zh": "看完地图后，她在老城区里迷失了方向。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbeərɪŋz/",
+      "us": "/ˈberɪŋz/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bearish": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "熊市的；（行情）看跌的",
+          "en": "describing a market or outlook in which prices are expected to fall"
+        },
+        "sentences": [
+          {
+            "en": "The stock market was bearish last month.",
+            "role": "basic",
+            "zh": "上个月股市行情看跌。"
+          },
+          {
+            "en": "Investors became bearish after the company reported lower profits.",
+            "role": "ext",
+            "zh": "公司公布利润下降后，投资者开始看跌。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbeərɪʃ/",
+      "us": "/ˈberɪʃ/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bears": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "熊（bear 的复数形式）",
+          "en": "the plural of bear; large wild animals with thick fur and strong bodies"
+        },
+        "sentences": [
+          {
+            "en": "Two brown bears are sleeping near the river.",
+            "role": "basic",
+            "zh": "两只棕熊正在河边睡觉。"
+          },
+          {
+            "en": "Visitors to the national park are warned to keep their distance from bears, especially when cubs are nearby.",
+            "role": "ext",
+            "zh": "国家公园提醒游客与熊保持距离，尤其是在附近有幼熊的时候。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/beəz/",
+      "us": "/berz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bearskin": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "熊皮；（英国某些士兵在仪式上戴的）熊皮高帽",
+          "en": "the skin and fur of a bear; a tall fur hat made from bearskin worn by some British soldiers on ceremonial occasions"
+        },
+        "sentences": [
+          {
+            "en": "The guard wore a tall bearskin hat.",
+            "role": "basic",
+            "zh": "卫兵戴着一顶高高的熊皮帽。"
+          },
+          {
+            "en": "Tourists gathered outside the palace to photograph the soldiers in their bearskin hats.",
+            "role": "ext",
+            "zh": "游客们聚集在宫殿外，拍摄戴着熊皮帽的士兵。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbeəskɪn/",
+      "us": "/ˈberskɪn/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bearskins": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "熊皮；熊皮帽（英国卫兵等戴的高筒毛帽）",
+          "en": "the skin or fur of a bear; a tall fur hat worn by some soldiers, especially British guards"
+        },
+        "sentences": [
+          {
+            "en": "The guards wore tall bearskins.",
+            "role": "basic",
+            "zh": "卫兵们戴着高高的熊皮帽。"
+          },
+          {
+            "en": "Tourists often stop to photograph the soldiers in their bearskins outside the palace.",
+            "role": "ext",
+            "zh": "游客们常常停下来拍摄宫殿外戴着熊皮帽的士兵。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbeəskɪnz/",
+      "us": "/ˈberskɪnz/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beast": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "野兽；（尤指）危险的大动物",
+          "en": "a wild animal, especially a large or dangerous one"
+        },
+        "sentences": [
+          {
+            "en": "The beast ran through the dark forest.",
+            "role": "basic",
+            "zh": "那只野兽跑过黑暗的森林。"
+          },
+          {
+            "en": "Villagers warned travelers that a dangerous beast lived near the river.",
+            "role": "ext",
+            "zh": "村民们警告旅行者，河边住着一只危险的野兽。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biːst/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "beastly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（事物）令人不快的，令人厌恶的；（人）刻薄的，恶毒的",
+          "en": "very unpleasant or annoying; (of a person) cruel or nasty"
+        },
+        "sentences": [
+          {
+            "en": "The weather was beastly all weekend.",
+            "role": "basic",
+            "zh": "整个周末天气都糟透了。"
+          },
+          {
+            "en": "He was beastly to his younger brother and made him cry.",
+            "role": "ext",
+            "zh": "他对弟弟很刻薄，把他弄哭了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbiːstli/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beasts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "野兽（beast 的复数）",
+          "en": "wild animals, especially large or dangerous ones; plural of beast"
+        },
+        "sentences": [
+          {
+            "en": "The beasts live in the forest.",
+            "role": "basic",
+            "zh": "这些野兽生活在森林里。"
+          },
+          {
+            "en": "At night, the villagers could hear the beasts moving through the trees.",
+            "role": "ext",
+            "zh": "夜里，村民们能听到野兽在树林中穿行。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biːsts/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beat": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "打败；战胜",
+          "en": "to defeat someone in a game, competition, or fight"
+        },
+        "sentences": [
+          {
+            "en": "Our team can beat the other team.",
+            "role": "basic",
+            "zh": "我姐姐昨天又下棋赢了我。"
+          },
+          {
+            "en": "Athletes need consistent training and psychological support to beat their strongest competitors in international events.",
+            "role": "ext",
+            "zh": "运动员需要持续训练和心理支持，才能在国际赛事中击败最强劲的对手。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biːt/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "beat-up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（汽车等）破旧的，破烂的",
+          "en": "old and in poor condition, especially of a vehicle"
+        },
+        "sentences": [
+          {
+            "en": "He drives a beat-up old car.",
+            "role": "basic",
+            "zh": "他开着一辆破旧的旧车。"
+          },
+          {
+            "en": "After years of use, the beat-up truck was barely safe to drive.",
+            "role": "ext",
+            "zh": "用了多年之后，那辆破旧的卡车几乎不安全了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌbiːt ˈʌp/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beatable": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "可以战胜的；能被打败的",
+          "en": "able to be defeated or beaten"
+        },
+        "sentences": [
+          {
+            "en": "The other team is beatable.",
+            "role": "basic",
+            "zh": "另一支队伍是可以战胜的。"
+          },
+          {
+            "en": "Although the champion looked strong, his opponent believed he was beatable.",
+            "role": "ext",
+            "zh": "尽管冠军看起来很强，他的对手仍相信他是可以被击败的。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbiːtəbl/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beatbox": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "节奏口技；用嘴模仿鼓点的表演",
+          "en": "the art or performance of making drum-like sounds with the mouth"
+        },
+        "sentences": [
+          {
+            "en": "He showed us a short beatbox at the party.",
+            "role": "basic",
+            "zh": "他在聚会上给我们表演了一小段节奏口技。"
+          },
+          {
+            "en": "Her beatbox impressed everyone because she could imitate both drums and bass with her mouth.",
+            "role": "ext",
+            "zh": "她的节奏口技让所有人印象深刻，因为她能用嘴模仿鼓和贝斯的声音。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "表演节奏口技",
+          "en": "to make drum-like sounds with the mouth as a performance"
+        },
+        "sentences": [
+          {
+            "en": "My brother likes to beatbox when he is bored.",
+            "role": "basic",
+            "zh": "我弟弟无聊时喜欢表演节奏口技。"
+          },
+          {
+            "en": "The students began to beatbox together, turning the classroom into a small stage.",
+            "role": "ext",
+            "zh": "学生们开始一起表演节奏口技，把教室变成了一个小舞台。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbiːtbɒks/",
+      "us": "/ˈbiːtbɑːks/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beaten": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被打败的；被击败的",
+          "en": "defeated in a fight, game, or competition"
+        },
+        "sentences": [
+          {
+            "en": "The beaten team walked slowly off the field.",
+            "role": "basic",
+            "zh": "被打败的球队慢慢地走下了球场。"
+          },
+          {
+            "en": "After three hours of debate, the beaten candidate admitted that he had lost the election.",
+            "role": "ext",
+            "zh": "经过三个小时的辩论，落败的候选人承认自己在选举中失败了。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "锤薄的；锻打的",
+          "en": "shaped or made thin by hammering"
+        },
+        "sentences": [
+          {
+            "en": "The beaten metal was shaped into a bowl.",
+            "role": "basic",
+            "zh": "锤打过的金属被做成了一个碗。"
+          },
+          {
+            "en": "The craftsman used beaten copper to make a decorative plate for the exhibition.",
+            "role": "ext",
+            "zh": "工匠用锻打过的铜制作了一个装饰盘，用于展览。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "打；敲打（beat 的过去分词）",
+          "en": "past participle of beat; hit repeatedly"
+        },
+        "sentences": [
+          {
+            "en": "The drum was beaten loudly during the parade.",
+            "role": "basic",
+            "zh": "游行期间，鼓被敲得很响。"
+          },
+          {
+            "en": "The old carpet was beaten to remove the dust before it was put back in the room.",
+            "role": "ext",
+            "zh": "旧地毯被拍打以去除灰尘，然后才被放回房间。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbiːtn/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beaten-up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（汽车等）破旧的，磨损严重的",
+          "en": "old and in poor condition because of heavy use"
+        },
+        "sentences": [
+          {
+            "en": "He drives a beaten-up old car.",
+            "role": "basic",
+            "zh": "他开着一辆破旧的旧车。"
+          },
+          {
+            "en": "After years of daily use, the beaten-up van was finally replaced.",
+            "role": "ext",
+            "zh": "经过多年日常使用，那辆破旧的面包车终于被换掉了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌbiːtn ˈʌp/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beater": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拍打器；搅拌器",
+          "en": "a tool or device used for beating, mixing, or stirring"
+        },
+        "sentences": [
+          {
+            "en": "Use a beater to mix the eggs.",
+            "role": "basic",
+            "zh": "用搅拌器把鸡蛋搅匀。"
+          },
+          {
+            "en": "The baker used an electric beater to make the cake batter smooth.",
+            "role": "ext",
+            "zh": "面包师用电动搅拌器把蛋糕面糊搅得细腻顺滑。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbiːtə(r)/",
+      "us": "/ˈbiːtər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beaters": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "打蛋器；搅拌器；拍子手（beat 的复数）",
+          "en": "plural of beater: a tool for beating or mixing, or a person who beats something"
+        },
+        "sentences": [
+          {
+            "en": "She used two beaters to mix the eggs.",
+            "role": "basic",
+            "zh": "她用两个打蛋器搅拌鸡蛋。"
+          },
+          {
+            "en": "The kitchen has a set of electric beaters for baking cakes.",
+            "role": "ext",
+            "zh": "厨房里有一套电动打蛋器，用来烤蛋糕。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbiːtəz/",
+      "us": "/ˈbiːtərz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beatific": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（表情）幸福的，快乐安详的",
+          "en": "showing or expressing great happiness and calm joy"
+        },
+        "sentences": [
+          {
+            "en": "She gave a beatific smile when she saw her old friend.",
+            "role": "basic",
+            "zh": "她看到老朋友时露出了幸福安详的微笑。"
+          },
+          {
+            "en": "The old man sat by the window with a beatific expression, as if he were listening to a favorite song.",
+            "role": "ext",
+            "zh": "老人坐在窗边，脸上带着幸福安详的神情，仿佛正在听一首最喜欢的歌。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌbiːəˈtɪfɪk/",
+      "us": "/ˌbiəˈtɪfɪk/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beatification": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（天主教）宣福；宣福礼",
+          "en": "the act or ceremony of declaring a dead person blessed in the Roman Catholic Church"
+        },
+        "sentences": [
+          {
+            "en": "The beatification of the priest took place in a small church.",
+            "role": "basic",
+            "zh": "这位神父的宣福礼在一座小教堂举行。"
+          },
+          {
+            "en": "After years of investigation, the Vatican approved the beatification, which many local Catholics had long hoped for.",
+            "role": "ext",
+            "zh": "经过多年调查，梵蒂冈批准了宣福，这是许多当地天主教徒长久以来所期盼的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biˌætɪfɪˈkeɪʃn/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beatified": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "宣福的；列入真福品的",
+          "en": "declared blessed by the Catholic Church; formally beatified"
+        },
+        "sentences": [
+          {
+            "en": "The beatified woman is remembered for her kindness.",
+            "role": "basic",
+            "zh": "这位被宣福的女性因其善良而被人们铭记。"
+          },
+          {
+            "en": "After a long investigation, the church declared the priest beatified.",
+            "role": "ext",
+            "zh": "经过长期调查，教会宣布这位神父被列入真福品。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "使宣福；宣布……为真福",
+          "en": "to declare (someone) blessed in the Catholic Church"
+        },
+        "sentences": [
+          {
+            "en": "The Pope beatified the nun in a special ceremony.",
+            "role": "basic",
+            "zh": "教皇在一场特别仪式上宣布这位修女为真福。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biˈætɪfaɪd/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beatifies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "宣布…为真福；使…神圣化",
+          "en": "to declare (a dead person) officially blessed in the Roman Catholic Church"
+        },
+        "sentences": [
+          {
+            "en": "The church beatifies a person after a long process.",
+            "role": "basic",
+            "zh": "教会在经过漫长程序后宣布某人为真福。"
+          },
+          {
+            "en": "The Pope beatifies candidates only after the Vatican has verified reports of miracles.",
+            "role": "ext",
+            "zh": "只有在梵蒂冈核实奇迹报告后，教皇才会宣布候选人为真福。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biːˈtɪfaɪz/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beatify": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（天主教会）为（死者）行宣福礼",
+          "en": "to declare a dead person blessed in the Roman Catholic Church, as a step toward sainthood"
+        },
+        "sentences": [
+          {
+            "en": "The church plans to beatify the priest next year.",
+            "role": "basic",
+            "zh": "教会计划明年为这位神父行宣福礼。"
+          },
+          {
+            "en": "After years of investigation, the Vatican decided to beatify the nun, recognizing her lifelong service to the poor.",
+            "role": "ext",
+            "zh": "经过多年调查，梵蒂冈决定为这位修女行宣福礼，以表彰她毕生为穷人服务。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biˈætɪfaɪ/",
+      "us": "/biˈætəˌfaɪ/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beatifying": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "美化；颂扬；使显得更美好",
+          "en": "to make someone or something seem more beautiful or better than they really are; to praise highly"
+        },
+        "sentences": [
+          {
+            "en": "The film is beatifying the old town.",
+            "role": "basic",
+            "zh": "这部电影正在美化那座老城。"
+          },
+          {
+            "en": "By beatifying every detail of the past, the writer makes the story less believable.",
+            "role": "ext",
+            "zh": "作者把过去的每个细节都加以美化，反而让故事显得不那么可信。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biˈætɪfaɪɪŋ/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "击败；跳动；敲打；打鼓",
+          "en": "the act of defeating someone; a regular pulsation; a series of hits; the act of playing a drum"
+        },
+        "sentences": [
+          {
+            "en": "Our team gave the other side a beating.",
+            "role": "basic",
+            "zh": "我们队把对方打得惨败。"
+          },
+          {
+            "en": "The doctor listened to the beating of his heart.",
+            "role": "ext",
+            "zh": "医生听了听他的心跳。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbiːtɪŋ/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beating-up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "殴打；狠揍",
+          "en": "the act of hitting and injuring someone repeatedly"
+        },
+        "sentences": [
+          {
+            "en": "The beating-up of the old man shocked the whole neighborhood.",
+            "role": "basic",
+            "zh": "那位老人遭到殴打，震惊了整个街区。"
+          },
+          {
+            "en": "The police are investigating the beating-up of a student outside the school gate.",
+            "role": "ext",
+            "zh": "警方正在调查一名学生在校门外遭到殴打的事件。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌbiːtɪŋ ˈʌp/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beatings": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "殴打；毒打（beatings 为 beating 的复数）",
+          "en": "repeated acts of hitting someone hard, especially as punishment or abuse"
+        },
+        "sentences": [
+          {
+            "en": "The prisoner suffered beatings in jail.",
+            "role": "basic",
+            "zh": "那名囚犯在监狱里遭受了毒打。"
+          },
+          {
+            "en": "The report described how the workers were subjected to beatings and threats.",
+            "role": "ext",
+            "zh": "这份报告描述了工人们如何遭受毒打和威胁。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbiːtɪŋz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beatings-up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "殴打；痛打（常指多次或反复的暴力殴打）",
+          "en": "acts of violently hitting and kicking someone, especially repeatedly"
+        },
+        "sentences": [
+          {
+            "en": "The police are investigating several beatings-up in the area.",
+            "role": "basic",
+            "zh": "警方正在调查该地区的几起殴打事件。"
+          },
+          {
+            "en": "Witnesses described the beatings-up as unprovoked and extremely violent.",
+            "role": "ext",
+            "zh": "目击者称这些殴打行为是无端且极其暴力的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌbiːtɪŋz ˈʌp/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beatnik": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "垮掉派成员（20世纪50年代美国一群反传统、追求自由生活方式的年轻人）；反传统的人",
+          "en": "a young person in the 1950s who rejected conventional society and lived an unconventional lifestyle"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather was a beatnik who loved jazz and poetry.",
+            "role": "basic",
+            "zh": "我祖父曾是个垮掉派成员，热爱爵士乐和诗歌。"
+          },
+          {
+            "en": "In the 1950s, many beatniks gathered in coffeehouses to discuss art and politics.",
+            "role": "ext",
+            "zh": "20世纪50年代，许多垮掉派成员聚集在咖啡馆里讨论艺术和政治。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbiːtnɪk/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beatniks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "垮掉派成员（20世纪50年代美国“垮掉的一代”中的年轻人）",
+          "en": "members of the Beat Generation, a group of young American writers and artists in the 1950s who rejected conventional society"
+        },
+        "sentences": [
+          {
+            "en": "The beatniks were young writers and artists in the 1950s.",
+            "role": "basic",
+            "zh": "垮掉派成员是20世纪50年代的年轻作家和艺术家。"
+          },
+          {
+            "en": "Many beatniks gathered in coffee houses to discuss poetry and reject the values of mainstream society.",
+            "role": "ext",
+            "zh": "许多垮掉派成员聚集在咖啡馆里讨论诗歌，并排斥主流社会的价值观。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbiːtnɪks/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beats": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "节拍；节奏；心跳声",
+          "en": "regular pulses or rhythm, especially in music or a heartbeat"
+        },
+        "sentences": [
+          {
+            "en": "The song has a strong beat.",
+            "role": "basic",
+            "zh": "这首歌有很强的节拍。"
+          },
+          {
+            "en": "The drummer kept the beats steady throughout the performance.",
+            "role": "ext",
+            "zh": "鼓手在整场演出中保持着稳定的节拍。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "击败；敲打",
+          "en": "defeats someone; hits repeatedly"
+        },
+        "sentences": [
+          {
+            "en": "Our team beats theirs every year.",
+            "role": "basic",
+            "zh": "我们队每年都击败他们队。"
+          },
+          {
+            "en": "He beats the drum loudly to get everyone's attention.",
+            "role": "ext",
+            "zh": "他大声敲鼓以引起大家的注意。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biːts/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beau": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "情郎；男友",
+          "en": "a boyfriend or male admirer, especially in an old-fashioned or literary context"
+        },
+        "sentences": [
+          {
+            "en": "She went to the dance with her beau.",
+            "role": "basic",
+            "zh": "她和她的男友一起去参加舞会。"
+          },
+          {
+            "en": "In the old novel, the young woman waited eagerly for her beau to return from the city.",
+            "role": "ext",
+            "zh": "在那部旧小说里，年轻女子热切地等待她的情郎从城里回来。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bəʊ/",
+      "us": "/boʊ/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beaus": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（beaus 为 beau 的复数）英俊男子；男友；追求者",
+          "en": "plural of beau: handsome men, boyfriends, or male admirers"
+        },
+        "sentences": [
+          {
+            "en": "The two beaus waited outside the dance hall.",
+            "role": "basic",
+            "zh": "两位英俊的男士在舞厅外等候。"
+          },
+          {
+            "en": "In the old novel, several beaus competed for the young woman's attention.",
+            "role": "ext",
+            "zh": "在那部旧小说里，几位追求者争相吸引那位年轻女子的注意。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bəʊz/",
+      "us": "/boʊz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beaut": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "极好的人（或物）",
+          "en": "a very good or attractive person or thing"
+        },
+        "sentences": [
+          {
+            "en": "That new bike is a real beaut.",
+            "role": "basic",
+            "zh": "那辆新自行车真是件好东西。"
+          },
+          {
+            "en": "Everyone at the party agreed that the old car was a beaut.",
+            "role": "ext",
+            "zh": "聚会上的每个人都认为那辆旧车很棒。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bjuːt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beauteous": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "美丽的；优美的（文学用语）",
+          "en": "beautiful; lovely (literary)"
+        },
+        "sentences": [
+          {
+            "en": "The garden looked beauteous in the morning light.",
+            "role": "basic",
+            "zh": "花园在晨光中显得十分美丽。"
+          },
+          {
+            "en": "The poet described the beauteous landscape in vivid detail, capturing the quiet beauty of the valley at sunset.",
+            "role": "ext",
+            "zh": "诗人细致生动地描绘了那片优美的景色，捕捉到山谷在日落时分的静谧之美。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbjuːtiəs/"
+    },
+    "topic": "nature",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beautician": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "美容师",
+          "en": "a person whose job is to give beauty treatments to clients"
+        },
+        "sentences": [
+          {
+            "en": "My aunt is a beautician.",
+            "role": "basic",
+            "zh": "我姑姑是一名美容师。"
+          },
+          {
+            "en": "After training for two years, she became a qualified beautician and opened her own small salon.",
+            "role": "ext",
+            "zh": "经过两年培训，她成为一名合格的美容师，并开了自己的小美容院。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bjuːˈtɪʃn/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beauticians": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "美容师（beautician 的复数）",
+          "en": "people whose job is to give beauty treatments and care for clients' skin, hair, or nails"
+        },
+        "sentences": [
+          {
+            "en": "The beauticians at this salon are very friendly.",
+            "role": "basic",
+            "zh": "这家美容院的美容师非常友好。"
+          },
+          {
+            "en": "Before the wedding, she visited several beauticians to prepare her skin and nails.",
+            "role": "ext",
+            "zh": "婚礼前，她找了几位美容师护理皮肤和指甲。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bjuːˈtɪʃənz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beauties": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "美丽的事物；美女（beauty 的复数）",
+          "en": "plural of beauty: beautiful people or things"
+        },
+        "sentences": [
+          {
+            "en": "The garden is full of beauties in spring.",
+            "role": "basic",
+            "zh": "春天，花园里满是美丽的事物。"
+          },
+          {
+            "en": "Visitors stopped to admire the natural beauties of the valley.",
+            "role": "ext",
+            "zh": "游客们停下来欣赏山谷的自然美景。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbjuːtiz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beautified": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "美化；使更美（beautify 的过去式和过去分词）",
+          "en": "past tense and past participle of beautify: made more beautiful"
+        },
+        "sentences": [
+          {
+            "en": "They beautified the garden with flowers.",
+            "role": "basic",
+            "zh": "他们用鲜花美化了花园。"
+          },
+          {
+            "en": "The old street was beautified with new lights and trees, attracting more visitors.",
+            "role": "ext",
+            "zh": "这条老街通过新路灯和树木得到了美化，吸引了更多游客。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbjuːtɪfaɪd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beautifies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "美化；使更美（beautifies 是 beautify 的第三人称单数形式）",
+          "en": "to make something more beautiful or attractive"
+        },
+        "sentences": [
+          {
+            "en": "She beautifies her room with fresh flowers.",
+            "role": "basic",
+            "zh": "她用鲜花美化自己的房间。"
+          },
+          {
+            "en": "The city beautifies old streets by planting trees and adding lights.",
+            "role": "ext",
+            "zh": "这座城市通过种树和增设灯光来美化老街。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbjuːtɪfaɪz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beautiful": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "美丽的；漂亮的",
+          "en": "very pleasant to look at"
+        },
+        "sentences": [
+          {
+            "en": "The garden looks beautiful in spring.",
+            "role": "basic",
+            "zh": "春天花园看起来很美。"
+          },
+          {
+            "en": "Protecting beautiful natural landscapes can attract visitors while preserving valuable habitats for future generations.",
+            "role": "ext",
+            "zh": "保护美丽的自然景观既能吸引游客，又能为后代保留宝贵的栖息地。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbjuːtɪfl/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "beautifully": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "优美地；动听地；漂亮地",
+          "en": "in a beautiful or attractive way"
+        },
+        "sentences": [
+          {
+            "en": "She sang beautifully at the school concert.",
+            "role": "basic",
+            "zh": "她在学校音乐会上唱得很动听。"
+          },
+          {
+            "en": "The garden was beautifully designed, with flowers blooming along every path.",
+            "role": "ext",
+            "zh": "这座花园设计得很漂亮，每条小路旁都盛开着鲜花。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbjuːtɪfli/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beautifuly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "美好地；漂亮地；优美地",
+          "en": "in a beautiful way; very well or attractively"
+        },
+        "sentences": [
+          {
+            "en": "She sang beautifully at the party.",
+            "role": "basic",
+            "zh": "她在聚会上唱得很优美。"
+          },
+          {
+            "en": "The garden was beautifully decorated for the wedding.",
+            "role": "ext",
+            "zh": "花园为婚礼布置得非常漂亮。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbjuːtɪfəli/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beautify": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "美化；使变美",
+          "en": "to make something more beautiful or attractive"
+        },
+        "sentences": [
+          {
+            "en": "They planted flowers to beautify the school garden.",
+            "role": "basic",
+            "zh": "他们种花来美化学校的花园。"
+          },
+          {
+            "en": "The city plans to beautify the old streets by adding trees and lights.",
+            "role": "ext",
+            "zh": "这座城市计划通过增加树木和灯光来美化老街。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbjuːtɪfaɪ/"
+    },
+    "topic": "city",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beautifying": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "美化；装饰",
+          "en": "making something more beautiful, especially by adding decoration or improvements"
+        },
+        "sentences": [
+          {
+            "en": "They are beautifying the school garden with flowers.",
+            "role": "basic",
+            "zh": "他们正在用鲜花美化学校的花园。"
+          },
+          {
+            "en": "Beautifying the old town has attracted more visitors and made the streets more pleasant to walk through.",
+            "role": "ext",
+            "zh": "美化老城区吸引了更多游客，也让街道更适合步行。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbjuːtɪfaɪɪŋ/"
+    },
+    "topic": "city",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beauts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "美人；漂亮的人或物（beaut 的复数，非正式口语）",
+          "en": "plural of beaut: attractive people or things (informal)"
+        },
+        "sentences": [
+          {
+            "en": "Look at those beauts in the shop window!",
+            "role": "basic",
+            "zh": "看橱窗里那些漂亮的东西！"
+          },
+          {
+            "en": "The old car show was full of real beauts that collectors had restored.",
+            "role": "ext",
+            "zh": "老爷车展上满是收藏家修复的漂亮车。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bjuːts/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beauty": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "美；美丽",
+          "en": "the quality of being pleasing to look at; attractiveness"
+        },
+        "sentences": [
+          {
+            "en": "The garden is full of beauty.",
+            "role": "basic",
+            "zh": "花园里充满了美。"
+          },
+          {
+            "en": "Protecting the natural beauty of coastal areas can support tourism while preserving valuable habitats for wildlife.",
+            "role": "ext",
+            "zh": "保护沿海地区的自然美景既能促进旅游业，也能保全珍贵的野生动物栖息地。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbjuːti/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "beaux": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "美男子（beau 的复数）",
+          "en": "plural of beau: handsome or stylish men; also, men who escort women socially"
+        },
+        "sentences": [
+          {
+            "en": "The two beaux wore matching suits to the party.",
+            "role": "basic",
+            "zh": "那两位美男子穿着相配的西装去参加聚会。"
+          },
+          {
+            "en": "In the old novel, several beaux competed for the young woman's attention.",
+            "role": "ext",
+            "zh": "在那部旧小说里，几位追求者争相吸引那位年轻女子的注意。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bəʊz/",
+      "us": "/boʊz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beaver": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "海狸；河狸",
+          "en": "a large semiaquatic rodent with a broad flat tail, known for building dams"
+        },
+        "sentences": [
+          {
+            "en": "A beaver was swimming in the river.",
+            "role": "basic",
+            "zh": "一只河狸正在河里游泳。"
+          },
+          {
+            "en": "The beavers built a dam across the stream, creating a small pond that attracted many birds.",
+            "role": "ext",
+            "zh": "河狸们在小溪上筑起水坝，形成一个小池塘，吸引了许多鸟类。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbiːvə(r)/",
+      "us": "/ˈbiːvər/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beavered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "勤劳的，努力工作的",
+          "en": "working hard and diligently"
+        },
+        "sentences": [
+          {
+            "en": "She is a beavered student who always finishes her homework on time.",
+            "role": "basic",
+            "zh": "她是个勤奋的学生，总是按时完成作业。"
+          },
+          {
+            "en": "The beavered volunteers worked through the night to prepare the community hall for the festival.",
+            "role": "ext",
+            "zh": "勤劳的志愿者们通宵工作，为节日布置社区礼堂。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbiːvəd/",
+      "us": "/ˈbivɚd/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beavering": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "辛勤工作；埋头苦干",
+          "en": "working hard and continuously on a task"
+        },
+        "sentences": [
+          {
+            "en": "She has been beavering away at her homework all evening.",
+            "role": "basic",
+            "zh": "她整个晚上都在埋头做作业。"
+          },
+          {
+            "en": "The team spent the whole weekend beavering away in the lab to finish the experiment on time.",
+            "role": "ext",
+            "zh": "整个周末，团队都在实验室里埋头苦干，以便按时完成实验。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbiːvərɪŋ/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beavers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "海狸（beaver 的复数）",
+          "en": "plural of beaver: large semiaquatic rodents with a broad flat tail"
+        },
+        "sentences": [
+          {
+            "en": "Beavers build dams in rivers.",
+            "role": "basic",
+            "zh": "海狸在河里筑坝。"
+          },
+          {
+            "en": "By building dams, beavers create wetlands that support many other animals.",
+            "role": "ext",
+            "zh": "海狸通过筑坝形成湿地，为许多其他动物提供栖息地。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbiːvəz/",
+      "us": "/ˈbiːvərz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "enmesh": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使陷入；使卷入（常指困境或复杂局面）",
+          "en": "to involve someone or something deeply in a difficult or complicated situation"
+        },
+        "sentences": [
+          {
+            "en": "The small company was enmeshed in debt.",
+            "role": "basic",
+            "zh": "这家小公司陷入了债务。"
+          },
+          {
+            "en": "He became enmeshed in a legal dispute that lasted for years.",
+            "role": "ext",
+            "zh": "他卷入了一场持续多年的法律纠纷。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈmeʃ/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "enmeshed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被缠住的；陷入…之中的；不得脱身的",
+          "en": "deeply involved in a situation or relationship and unable to escape easily"
+        },
+        "sentences": [
+          {
+            "en": "The small town is enmeshed in a serious financial problem.",
+            "role": "basic",
+            "zh": "这个小镇陷入了严重的财务问题。"
+          },
+          {
+            "en": "After years of working together, she felt enmeshed in a complicated web of office politics.",
+            "role": "ext",
+            "zh": "共事多年后，她觉得自己陷入了复杂的办公室政治之中。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈmeʃt/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "enmities": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "仇恨；敌意；不和（enmity 的复数）",
+          "en": "feelings of deep hostility or hatred; hostile relations (plural of enmity)"
+        },
+        "sentences": [
+          {
+            "en": "The two families have had enmities for many years.",
+            "role": "basic",
+            "zh": "这两个家族多年来一直不和。"
+          },
+          {
+            "en": "Despite their long-standing enmities, the two leaders agreed to meet and discuss peace.",
+            "role": "ext",
+            "zh": "尽管双方积怨已久，两位领导人还是同意会面商讨和平。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈenmətiz/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "enmity": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "敌意；憎恨；敌对",
+          "en": "a feeling of strong dislike or hostility toward someone"
+        },
+        "sentences": [
+          {
+            "en": "There is no enmity between the two families.",
+            "role": "basic",
+            "zh": "这两家人之间没有敌意。"
+          },
+          {
+            "en": "Years of enmity between the two villages finally gave way to cooperation.",
+            "role": "ext",
+            "zh": "两个村庄多年的敌对最终让位于合作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈenməti/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

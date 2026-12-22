@@ -1,0 +1,87 @@
+{
+  "p.e": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "体育（课）",
+          "en": "physical education: a school subject about exercise and sports"
+        },
+        "sentences": [
+          {
+            "en": "We have P.E. on Tuesday afternoon.",
+            "role": "basic",
+            "zh": "我们星期二下午有体育课。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌpiː ˈiː/"
+    },
+    "topic": "education",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "p.e.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "体育（课）；体育教育（Physical Education 的缩写）",
+          "en": "physical education; a school subject about exercise and sports"
+        },
+        "sentences": [
+          {
+            "en": "We have P.E. on Monday and Thursday.",
+            "role": "basic",
+            "zh": "我们周一和周四有体育课。"
+          },
+          {
+            "en": "Because it was raining, our P.E. teacher moved the class into the gym.",
+            "role": "ext",
+            "zh": "因为下雨，体育老师把课改到了体育馆里。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌpiː ˈiː/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pe": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "体育（课）",
+          "en": "physical education; a school subject about sports and exercise"
+        },
+        "sentences": [
+          {
+            "en": "We have PE on Monday and Thursday.",
+            "role": "basic",
+            "zh": "我们周一和周四有体育课。"
+          },
+          {
+            "en": "The school encourages students to take part in PE activities to stay healthy.",
+            "role": "ext",
+            "zh": "学校鼓励学生参加体育活动以保持健康。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌpiː ˈiː/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "seed:pep-g4a-2025"
+  }
+}

@@ -1,0 +1,4337 @@
+{
+  "price": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "价格；价钱",
+          "en": "the amount of money that you have to pay for something"
+        },
+        "sentences": [
+          {
+            "en": "The price of the book is low.",
+            "role": "basic",
+            "zh": "这本书的价格很低。"
+          },
+          {
+            "en": "Rising food prices place considerable pressure on families with limited incomes, particularly in urban areas.",
+            "role": "ext",
+            "zh": "食品价格上涨给低收入家庭带来很大压力，在城市地区尤其如此。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/praɪs/"
+    },
+    "topic": "economy",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "priced": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有定价的；标价的",
+          "en": "having a price set or marked"
+        },
+        "sentences": [
+          {
+            "en": "The books are clearly priced.",
+            "role": "basic",
+            "zh": "这些书都清楚地标了价。"
+          },
+          {
+            "en": "The hotel is reasonably priced for a city centre.",
+            "role": "ext",
+            "zh": "作为市中心酒店，这家酒店的价格还算合理。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/praɪst/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "priceless": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无价的；极珍贵的",
+          "en": "extremely valuable or important"
+        },
+        "sentences": [
+          {
+            "en": "This old photograph is priceless to our family.",
+            "role": "basic",
+            "zh": "这张老照片对我们家来说是无价的。"
+          },
+          {
+            "en": "The museum houses a priceless collection of ancient manuscripts.",
+            "role": "ext",
+            "zh": "这家博物馆收藏着一批无价的古代手稿。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpraɪsləs/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "book:cet6"
+  },
+  "prices": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "价格（price 的复数形式）",
+          "en": "the plural of price; the amounts of money that things cost"
+        },
+        "sentences": [
+          {
+            "en": "The prices in this shop are very low.",
+            "role": "basic",
+            "zh": "这家店的价格很低。"
+          },
+          {
+            "en": "Food prices have risen sharply this year, so many families are spending more on groceries.",
+            "role": "ext",
+            "zh": "今年食品价格大幅上涨，因此许多家庭在杂货上的开销增加了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpraɪsɪz/"
+    },
+    "topic": "economy",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pricey": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "价格高的；昂贵的",
+          "en": "expensive; costing a lot of money"
+        },
+        "sentences": [
+          {
+            "en": "This restaurant is too pricey for me.",
+            "role": "basic",
+            "zh": "这家餐厅对我来说太贵了。"
+          },
+          {
+            "en": "The hotel was pricey, but its location made it worth the cost.",
+            "role": "ext",
+            "zh": "这家酒店价格不菲，但位置很好，所以物有所值。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpraɪsi/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pricier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更昂贵的；价格更高的",
+          "en": "more expensive than something else"
+        },
+        "sentences": [
+          {
+            "en": "This restaurant is pricier than the one near my home.",
+            "role": "basic",
+            "zh": "这家餐厅比我家附近那家更贵。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpraɪsiə(r)/",
+      "us": "/ˈpraɪsiər/"
+    },
+    "topic": "economy",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "priciest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最昂贵的；价格最高的",
+          "en": "most expensive; having the highest price"
+        },
+        "sentences": [
+          {
+            "en": "This is the priciest bag in the shop.",
+            "role": "basic",
+            "zh": "这是店里最贵的包。"
+          },
+          {
+            "en": "The priciest hotel in the city was fully booked during the holiday.",
+            "role": "ext",
+            "zh": "假期期间，这座城市最贵的酒店已经订满了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpraɪsiɪst/"
+    },
+    "topic": "economy",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pricing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "定价；价格制定",
+          "en": "the act or process of setting prices for goods or services"
+        },
+        "sentences": [
+          {
+            "en": "The pricing of the new phone is too high for many students.",
+            "role": "basic",
+            "zh": "这款新手机的价格对许多学生来说太高了。"
+          },
+          {
+            "en": "The company changed its pricing after customers complained that the products were too expensive.",
+            "role": "ext",
+            "zh": "顾客抱怨产品太贵后，公司调整了定价。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpraɪsɪŋ/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prick": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "刺；扎",
+          "en": "to make a small hole in something with a sharp point"
+        },
+        "sentences": [
+          {
+            "en": "A thorn can prick your finger.",
+            "role": "basic",
+            "zh": "刺可以扎到你的手指。"
+          },
+          {
+            "en": "She pricked the balloon with a pin and it burst.",
+            "role": "ext",
+            "zh": "她用别针扎破了气球，气球爆了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/prɪk/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "pricked": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被刺的；被扎的",
+          "en": "having been pierced or stung by something sharp"
+        },
+        "sentences": [
+          {
+            "en": "My finger was pricked by a rose thorn.",
+            "role": "basic",
+            "zh": "我的手指被玫瑰刺扎了一下。"
+          },
+          {
+            "en": "She pricked her finger on the needle while sewing the button back on.",
+            "role": "ext",
+            "zh": "她缝回纽扣时被针扎到了手指。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/prɪkt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pricking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "刺，扎；刺痛感",
+          "en": "the act of making a small hole or the feeling of a sharp sting"
+        },
+        "sentences": [
+          {
+            "en": "The pricking of the needle made her jump.",
+            "role": "basic",
+            "zh": "针扎了一下，让她吓了一跳。"
+          },
+          {
+            "en": "He felt a sharp pricking in his fingers after touching the cactus.",
+            "role": "ext",
+            "zh": "碰过仙人掌后，他感到手指一阵刺痛。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪkɪŋ/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prickle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "刺痛；刺痒感",
+          "en": "a small sharp feeling on the skin, like a sting"
+        },
+        "sentences": [
+          {
+            "en": "I felt a prickle on my arm.",
+            "role": "basic",
+            "zh": "我感到手臂上一阵刺痛。"
+          },
+          {
+            "en": "The rough wool sweater gave me a prickle all over my back.",
+            "role": "ext",
+            "zh": "粗糙的羊毛衫让我整个背部都感到刺痒。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈprɪkl/",
+      "us": "/ˈprɪkəl/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "prickled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "感到刺痛；使刺痛（prick 的过去式和过去分词）",
+          "en": "past tense and past participle of prick: felt or caused a sharp, stinging sensation"
+        },
+        "sentences": [
+          {
+            "en": "My eyes prickled when I cut the onions.",
+            "role": "basic",
+            "zh": "我切洋葱时眼睛感到刺痛。"
+          },
+          {
+            "en": "The cold wind prickled her cheeks as she walked home.",
+            "role": "ext",
+            "zh": "她走回家时，冷风刺得她脸颊发痛。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪkld/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prickles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "刺，棘；小刺；刺痛感",
+          "en": "small sharp points on a plant or animal; a tingling or stinging feeling"
+        },
+        "sentences": [
+          {
+            "en": "The cactus has many sharp prickles.",
+            "role": "basic",
+            "zh": "这株仙人掌有许多尖刺。"
+          },
+          {
+            "en": "After walking through the bushes, she felt prickles on her arms.",
+            "role": "ext",
+            "zh": "穿过灌木丛后，她感到手臂上有刺痛感。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪklz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prickling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "针刺般的；刺痛的",
+          "en": "causing a sharp, stinging feeling on the skin"
+        },
+        "sentences": [
+          {
+            "en": "I felt a prickling sensation on my arm.",
+            "role": "basic",
+            "zh": "我感到手臂上有一种针刺般的感觉。"
+          },
+          {
+            "en": "After standing in the cold for an hour, she had a prickling feeling in her fingers.",
+            "role": "ext",
+            "zh": "在寒冷中站了一个小时后，她的手指有一种刺痛感。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪklɪŋ/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prickly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "扎人的；有刺的",
+          "en": "covered with sharp points that can prick you"
+        },
+        "sentences": [
+          {
+            "en": "The cactus has prickly skin, so be careful when you touch it.",
+            "role": "basic",
+            "zh": "仙人掌表面有刺，摸它时要小心。"
+          },
+          {
+            "en": "We walked through a prickly bush and had to pull the thorns out of our socks.",
+            "role": "ext",
+            "zh": "我们穿过一片带刺的灌木丛，不得不把袜子上的刺拔出来。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "易发怒的；容易生气的",
+          "en": "easily annoyed or angry"
+        },
+        "sentences": [
+          {
+            "en": "He gets prickly when people ask about his private life.",
+            "role": "basic",
+            "zh": "别人问起他的私生活时，他就会变得容易发火。"
+          },
+          {
+            "en": "The manager was in a prickly mood all morning, so everyone avoided bringing up the delay.",
+            "role": "ext",
+            "zh": "经理整个上午都心情烦躁，所以大家都避免提起延误的事。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "棘手的；麻烦的；难处理的",
+          "en": "difficult and needing careful handling"
+        },
+        "sentences": [
+          {
+            "en": "It is a prickly problem, and we need more time to solve it.",
+            "role": "basic",
+            "zh": "这是个棘手的问题，我们需要更多时间来解决。"
+          },
+          {
+            "en": "The committee faced a prickly question about how to divide the limited funds fairly.",
+            "role": "ext",
+            "zh": "委员会面临一个棘手的问题：如何公平地分配有限的资金。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪkli/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pricks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "刺，扎；刺痛",
+          "en": "to make a small hole in something with a sharp point; to cause a sharp pain"
+        },
+        "sentences": [
+          {
+            "en": "The needle pricks her finger.",
+            "role": "basic",
+            "zh": "针扎到了她的手指。"
+          },
+          {
+            "en": "The cold wind pricked my face as I walked home.",
+            "role": "ext",
+            "zh": "我走回家时，冷风刺痛了我的脸。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "刺，扎；刺痛",
+          "en": "a small hole or sharp pain made by a pointed object"
+        },
+        "sentences": [
+          {
+            "en": "I felt a prick on my arm.",
+            "role": "basic",
+            "zh": "我感到手臂上被扎了一下。"
+          },
+          {
+            "en": "The doctor gave me a quick prick with a needle.",
+            "role": "ext",
+            "zh": "医生用针很快地扎了我一下。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/prɪk/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pricy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "昂贵的；价钱高的",
+          "en": "expensive; costing a lot of money"
+        },
+        "sentences": [
+          {
+            "en": "This restaurant is a bit pricy for lunch.",
+            "role": "basic",
+            "zh": "这家餐厅吃午饭有点贵。"
+          },
+          {
+            "en": "The hotel was convenient but pricy, so we stayed only one night.",
+            "role": "ext",
+            "zh": "那家酒店很方便，但价格偏高，所以我们只住了一晚。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpraɪsi/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pride": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自豪；骄傲",
+          "en": "a feeling of satisfaction because of something you have done or because of someone you are connected with"
+        },
+        "sentences": [
+          {
+            "en": "She felt pride after the race.",
+            "role": "basic",
+            "zh": "比赛结束后，她感到自豪。"
+          },
+          {
+            "en": "Schools can foster community pride by encouraging students to participate in projects that improve their local environment.",
+            "role": "ext",
+            "zh": "学校可以鼓励学生参与改善当地环境的项目，从而培养社区自豪感。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/praɪd/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "prided": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "为……感到自豪（pride 的过去式和过去分词，常与 oneself on 连用）",
+          "en": "past tense and past participle of pride; to feel proud of something, often in the phrase pride oneself on"
+        },
+        "sentences": [
+          {
+            "en": "She prided herself on her cooking.",
+            "role": "basic",
+            "zh": "她为自己的厨艺感到自豪。"
+          },
+          {
+            "en": "The small town prided itself on its friendly atmosphere and clean streets.",
+            "role": "ext",
+            "zh": "这个小镇以友好的氛围和干净的街道而自豪。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpraɪdɪd/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prides": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自豪；骄傲；自尊心；引以自豪的人（或事物）",
+          "en": "a feeling of satisfaction and self-respect; something or someone that makes you feel proud"
+        },
+        "sentences": [
+          {
+            "en": "She felt great pride when she finished the race.",
+            "role": "basic",
+            "zh": "她跑完比赛时感到非常自豪。"
+          },
+          {
+            "en": "His pride in his work made him check every detail carefully.",
+            "role": "ext",
+            "zh": "他对工作的自豪感使他仔细检查每一个细节。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "为……感到自豪（常与 oneself 连用）",
+          "en": "to feel proud of someone or something, especially yourself"
+        },
+        "sentences": [
+          {
+            "en": "She prides herself on her cooking.",
+            "role": "basic",
+            "zh": "她为自己的厨艺感到自豪。"
+          },
+          {
+            "en": "The team prides itself on helping new members settle in quickly.",
+            "role": "ext",
+            "zh": "这个团队以帮助新成员迅速适应而自豪。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/praɪd/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "priding": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "以……自豪；为……感到骄傲（pride 的现在分词，常用于 priding oneself on sth）",
+          "en": "feeling proud of something, especially in the pattern 'priding oneself on something'"
+        },
+        "sentences": [
+          {
+            "en": "She is priding herself on her new job.",
+            "role": "basic",
+            "zh": "她正为自己的新工作感到自豪。"
+          },
+          {
+            "en": "The team is priding itself on finishing the project ahead of schedule.",
+            "role": "ext",
+            "zh": "这个团队正为提前完成项目而感到自豪。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpraɪdɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pried": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "撬开；探究，窥探",
+          "en": "to force something open with a tool; to inquire too closely into something private"
+        },
+        "sentences": [
+          {
+            "en": "He pried the lid off the box with a knife.",
+            "role": "basic",
+            "zh": "他用刀把盒盖撬开了。"
+          },
+          {
+            "en": "The reporter pried into the company's private records.",
+            "role": "ext",
+            "zh": "那名记者窥探了公司的私人记录。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/praɪ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pries": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "撬开；窥探，打听（ pry 的第三人称单数）",
+          "en": "third-person singular of pry: to force something open, or to try to find out private information"
+        },
+        "sentences": [
+          {
+            "en": "He pries the lid off the box with a knife.",
+            "role": "basic",
+            "zh": "他用刀把盒盖撬开。"
+          },
+          {
+            "en": "The reporter pries into the private lives of famous people.",
+            "role": "ext",
+            "zh": "这名记者爱打听名人的私生活。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/praɪz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "priest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "神父；牧师",
+          "en": "a person who is qualified to perform religious duties"
+        },
+        "sentences": [
+          {
+            "en": "The priest spoke to the family.",
+            "role": "basic",
+            "zh": "神父与这家人交谈。"
+          },
+          {
+            "en": "In many communities, a priest provides emotional support and helps organise assistance for families in need.",
+            "role": "ext",
+            "zh": "在许多社区，神父提供情感支持，并帮助为困难家庭组织援助。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/priːst/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "priestess": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（基督教会以外其他宗教的）女祭司，女神职人员",
+          "en": "a female priest in a religion other than Christianity"
+        },
+        "sentences": [
+          {
+            "en": "The priestess led the ceremony at the temple.",
+            "role": "basic",
+            "zh": "女祭司在神庙主持了仪式。"
+          },
+          {
+            "en": "According to the ancient story, the priestess guarded the sacred fire and advised the king.",
+            "role": "ext",
+            "zh": "根据古老的故事，女祭司守护圣火并向国王进言。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpriːstes/",
+      "us": "/ˈpriːstəs/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "priestesses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "女祭司（priestess 的复数）",
+          "en": "women who perform religious duties as priests"
+        },
+        "sentences": [
+          {
+            "en": "The priestesses sang in the temple.",
+            "role": "basic",
+            "zh": "女祭司们在神庙里唱歌。"
+          },
+          {
+            "en": "In ancient times, priestesses were often responsible for leading important ceremonies and preserving sacred traditions.",
+            "role": "ext",
+            "zh": "在古代，女祭司常常负责主持重要仪式并保存神圣传统。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpriːstəsɪz/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "priesthood": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "神职；教士（或神父、牧师）的职位；全体神职人员",
+          "en": "the position or state of being a priest; priests as a group"
+        },
+        "sentences": [
+          {
+            "en": "He entered the priesthood after college.",
+            "role": "basic",
+            "zh": "大学毕业后，他进入了神职界。"
+          },
+          {
+            "en": "The local priesthood gathered to discuss the needs of the community.",
+            "role": "ext",
+            "zh": "当地的神职人员聚集在一起，讨论社区的需求。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpriːsthʊd/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "priestly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "祭司的；神职人员的；僧侣的",
+          "en": "relating to a priest or priests"
+        },
+        "sentences": [
+          {
+            "en": "He wore priestly clothes.",
+            "role": "basic",
+            "zh": "他穿着神职人员的衣服。"
+          },
+          {
+            "en": "The priestly duties included visiting the sick and leading prayers.",
+            "role": "ext",
+            "zh": "神职职责包括探访病人和带领祈祷。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpriːstli/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "priests": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "神父；牧师（priest 的复数）",
+          "en": "plural of priest: religious leaders who perform sacred duties in a church"
+        },
+        "sentences": [
+          {
+            "en": "The priests lead the service every Sunday.",
+            "role": "basic",
+            "zh": "神父们每个星期天主持礼拜。"
+          },
+          {
+            "en": "Several priests gathered at the church to discuss how to help families in need.",
+            "role": "ext",
+            "zh": "几位神父聚集在教堂，讨论如何帮助有需要的家庭。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/priːst/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prig": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "道学先生；一本正经的人",
+          "en": "a person who is annoyingly self-righteous or overly concerned with correct behavior"
+        },
+        "sentences": [
+          {
+            "en": "He is such a prig that he never laughs at jokes.",
+            "role": "basic",
+            "zh": "他真是个一本正经的人，从不对笑话发笑。"
+          },
+          {
+            "en": "Nobody wanted to invite the prig to the party because he kept criticizing everyone's manners.",
+            "role": "ext",
+            "zh": "没人想邀请那个道学先生参加聚会，因为他总是指责每个人的举止。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/prɪɡ/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "priggish": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自命清高的；拘泥于规矩的",
+          "en": "behaving in a way that shows you think you are morally better or more correct than other people"
+        },
+        "sentences": [
+          {
+            "en": "He is priggish and always tells others what to do.",
+            "role": "basic",
+            "zh": "他自命清高，总是对别人指手画脚。"
+          },
+          {
+            "en": "Her priggish attitude made it hard for her to make friends at work.",
+            "role": "ext",
+            "zh": "她那种自命清高的态度使她在工作中很难交到朋友。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪɡɪʃ/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prigs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自命不凡、爱说教的人（prig 的复数）",
+          "en": "people who are annoyingly self-righteous or moralistic (plural of prig)"
+        },
+        "sentences": [
+          {
+            "en": "Those two prigs always tell everyone how to behave.",
+            "role": "basic",
+            "zh": "那两个自命不凡的人总是告诉每个人该怎么做。"
+          },
+          {
+            "en": "At the meeting, a few prigs lectured the rest of us about our supposed bad habits.",
+            "role": "ext",
+            "zh": "会上，几个爱说教的人就我们所谓的坏习惯对我们大讲特讲。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/prɪɡz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prim": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一本正经的；拘谨的；整洁端正的",
+          "en": "very formal and correct in behavior, often in a way that seems stiff or old-fashioned"
+        },
+        "sentences": [
+          {
+            "en": "She gave a prim smile and said nothing.",
+            "role": "basic",
+            "zh": "她拘谨地笑了笑，什么也没说。"
+          },
+          {
+            "en": "His prim manner made the younger students feel nervous.",
+            "role": "ext",
+            "zh": "他一本正经的举止让年轻学生感到紧张。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/prɪm/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "primacy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "首要；首位；优先地位",
+          "en": "the state or position of being most important or first in rank"
+        },
+        "sentences": [
+          {
+            "en": "Safety has primacy in this company.",
+            "role": "basic",
+            "zh": "在这家公司，安全处于首要地位。"
+          },
+          {
+            "en": "The debate raised questions about the primacy of economic growth over environmental protection.",
+            "role": "ext",
+            "zh": "这场辩论引发了关于经济增长是否应优先于环境保护的疑问。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpraɪməsi/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "primaeval": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "太古的；原始的；远古的；（感觉、情感）本能的，原始的，天性的",
+          "en": "belonging to the earliest ages of the world; very ancient or primitive; (of feelings) instinctive and basic"
+        },
+        "sentences": [
+          {
+            "en": "The museum shows tools from primaeval times.",
+            "role": "basic",
+            "zh": "博物馆展出了远古时代的工具。"
+          },
+          {
+            "en": "Walking through the primaeval forest, she felt a deep sense of awe at the ancient trees.",
+            "role": "ext",
+            "zh": "穿过那片原始森林时，她对古老的树木感到一种深深的敬畏。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/praɪˈmiːvəl/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "primal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最初的；原始的；根本的",
+          "en": "relating to the earliest or most basic stage of something; fundamental"
+        },
+        "sentences": [
+          {
+            "en": "The primal fear of fire is common in many animals.",
+            "role": "basic",
+            "zh": "对火的原始恐惧在许多动物中都很常见。"
+          },
+          {
+            "en": "The documentary explores the primal instincts that drive human behavior.",
+            "role": "ext",
+            "zh": "这部纪录片探讨了驱动人类行为的原始本能。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpraɪml/",
+      "us": "/ˈpraɪməl/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "primaries": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "初选（primary 的复数）",
+          "en": "elections in which voters choose a party's candidate for a later general election"
+        },
+        "sentences": [
+          {
+            "en": "The primaries will be held next month.",
+            "role": "basic",
+            "zh": "初选将于下个月举行。"
+          },
+          {
+            "en": "She won three primaries before securing her party's nomination.",
+            "role": "ext",
+            "zh": "她在获得本党提名之前赢下了三场初选。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpraɪməriz/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "primarily": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "主要地；首要地",
+          "en": "Mainly, or more than anything else"
+        },
+        "sentences": [
+          {
+            "en": "I use my tablet primarily for reading books.",
+            "role": "basic",
+            "zh": "我的平板电脑主要用来看书。"
+          },
+          {
+            "en": "Public transport policies should focus primarily on improving reliability rather than simply reducing ticket prices.",
+            "role": "ext",
+            "zh": "公共交通政策应主要着眼于提高可靠性，而非仅仅降低票价。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpraɪmərəli/",
+      "us": "/praɪˈmerəli/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "primary": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "首要的；最重要的",
+          "en": "first or most important"
+        },
+        "sentences": [
+          {
+            "en": "Safety is our primary concern.",
+            "role": "basic",
+            "zh": "安全是我们最关心的问题。"
+          },
+          {
+            "en": "Investment in primary education can reduce inequality by giving children a stronger foundation for future learning.",
+            "role": "ext",
+            "zh": "投资初等教育可以为儿童今后的学习打下更牢固的基础，从而减少不平等。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpraɪməri/",
+      "us": "/ˈpraɪmeri/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "primate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "灵长类动物",
+          "en": "a mammal of the group that includes humans, monkeys, and apes"
+        },
+        "sentences": [
+          {
+            "en": "A monkey is a primate, like humans are.",
+            "role": "basic",
+            "zh": "猴子是灵长类动物，人类也是。"
+          },
+          {
+            "en": "Protecting tropical forests is essential for the survival of many primate species threatened by habitat loss.",
+            "role": "ext",
+            "zh": "保护热带森林对许多因栖息地丧失而受到威胁的灵长类物种的生存至关重要。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpraɪmeɪt/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "primates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "灵长类动物（复数）",
+          "en": "the plural of primate; animals such as monkeys, apes, and humans"
+        },
+        "sentences": [
+          {
+            "en": "Monkeys and apes are primates.",
+            "role": "basic",
+            "zh": "猴子和猿是灵长类动物。"
+          },
+          {
+            "en": "Scientists study primates to learn more about human behavior.",
+            "role": "ext",
+            "zh": "科学家研究灵长类动物，以更多地了解人类行为。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpraɪmeɪts/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prime": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "首要的；最重要的",
+          "en": "most important; main"
+        },
+        "sentences": [
+          {
+            "en": "Safety is our prime concern today.",
+            "role": "basic",
+            "zh": "安全是我们今天最关心的问题。"
+          },
+          {
+            "en": "Reliable public transport is a prime requirement for cities seeking to reduce dependence on private cars.",
+            "role": "ext",
+            "zh": "对于希望减少私家车依赖的城市而言，可靠的公共交通是一项首要需求。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/praɪm/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "primed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "准备好的；已涂底漆的；已装好引信的",
+          "en": "ready or prepared for something; coated with primer; fitted with a detonator"
+        },
+        "sentences": [
+          {
+            "en": "The team is primed and ready to start the game.",
+            "role": "basic",
+            "zh": "球队已经准备就绪，可以开始比赛了。"
+          },
+          {
+            "en": "After weeks of training, the new staff were primed to handle difficult customers.",
+            "role": "ext",
+            "zh": "经过数周培训，新员工已经准备好应对难缠的顾客。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/praɪmd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "primer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "底漆；初级读本",
+          "en": "a substance painted on a surface before the main paint; an introductory book that teaches the basics of a subject"
+        },
+        "sentences": [
+          {
+            "en": "This primer is for children who are learning to read.",
+            "role": "basic",
+            "zh": "这本初级读本是给正在学习阅读的孩子们用的。"
+          },
+          {
+            "en": "Before painting the wall, apply a coat of primer so the paint will stick better.",
+            "role": "ext",
+            "zh": "刷墙之前先涂一层底漆，这样油漆会附着得更好。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpraɪmə(r)/",
+      "us": "/ˈpraɪmər/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "primers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "引物（primer 的复数）；入门书（primer 的复数）",
+          "en": "plural of primer: short pieces of DNA or RNA used to start DNA synthesis; also introductory books"
+        },
+        "sentences": [
+          {
+            "en": "The lab ordered new primers for the experiment.",
+            "role": "basic",
+            "zh": "实验室为这项实验订购了新的引物。"
+          },
+          {
+            "en": "Scientists design primers so that they bind to specific DNA sequences.",
+            "role": "ext",
+            "zh": "科学家设计引物，使其与特定的DNA序列结合。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpraɪməz/",
+      "us": "/ˈpraɪmərz/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "primes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "素数，质数（prime 的复数）",
+          "en": "numbers greater than 1 that can only be divided exactly by 1 and themselves"
+        },
+        "sentences": [
+          {
+            "en": "The numbers 2, 3, 5, and 7 are primes.",
+            "role": "basic",
+            "zh": "数字2、3、5和7都是素数。"
+          },
+          {
+            "en": "Students often use a sieve to find all the primes below one hundred.",
+            "role": "ext",
+            "zh": "学生们常用筛法找出100以内的所有素数。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/praɪmz/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "primeval": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "远古的；原始的",
+          "en": "belonging to the earliest ages of the world; extremely ancient and primitive"
+        },
+        "sentences": [
+          {
+            "en": "The cave contains primeval paintings made by early humans.",
+            "role": "basic",
+            "zh": "这个洞穴里有早期人类绘制的远古壁画。"
+          },
+          {
+            "en": "Walking through the primeval forest, the scientists felt as if they had traveled back millions of years.",
+            "role": "ext",
+            "zh": "穿过那片原始森林时，科学家们感觉自己仿佛回到了数百万年前。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/praɪˈmiːvl/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "priming": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "启动；预热；事先影响；打底",
+          "en": "the act of preparing or starting something, especially by giving a first stimulus or treatment"
+        },
+        "sentences": [
+          {
+            "en": "The priming of the pump takes a few minutes.",
+            "role": "basic",
+            "zh": "给水泵启动注水需要几分钟。"
+          },
+          {
+            "en": "In psychology, priming shows how an earlier stimulus can influence a later response.",
+            "role": "ext",
+            "zh": "在心理学中，启动效应表明先前的刺激可以影响之后的反应。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpraɪmɪŋ/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "primitive": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "原始的；简陋的",
+          "en": "at a very simple stage of development, before modern technology"
+        },
+        "sentences": [
+          {
+            "en": "They used primitive tools made of stone.",
+            "role": "basic",
+            "zh": "他们使用石头制成的原始工具。"
+          },
+          {
+            "en": "Although these tools appear primitive, they reveal considerable skill in selecting and shaping locally available materials.",
+            "role": "ext",
+            "zh": "尽管这些工具看起来粗糙，却体现了选择和加工当地材料的高超技艺。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪmətɪv/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "primly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "端庄地；拘谨地；一本正经地",
+          "en": "in a formal, proper, and slightly stiff way"
+        },
+        "sentences": [
+          {
+            "en": "She sat primly with her hands folded in her lap.",
+            "role": "basic",
+            "zh": "她端庄地坐着，双手交叠放在腿上。"
+          },
+          {
+            "en": "The clerk answered primly that such requests were not permitted.",
+            "role": "ext",
+            "zh": "那名职员一本正经地回答说，这类请求是不被允许的。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪmli/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "primordial": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "原始的；远古的；最初的",
+          "en": "existing from the very beginning; ancient and original"
+        },
+        "sentences": [
+          {
+            "en": "The primordial forest was full of ancient trees.",
+            "role": "basic",
+            "zh": "那片原始森林里长满了古树。"
+          },
+          {
+            "en": "Scientists study primordial rocks to learn about the early Earth.",
+            "role": "ext",
+            "zh": "科学家研究原始岩石，以了解早期地球的情况。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/praɪˈmɔːdiəl/",
+      "us": "/praɪˈmɔːrdiəl/"
+    },
+    "topic": "science",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "primp": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "精心打扮（自己）；整理仪容",
+          "en": "to spend time making yourself look neat and attractive"
+        },
+        "sentences": [
+          {
+            "en": "She primps in front of the mirror before going out.",
+            "role": "basic",
+            "zh": "她出门前在镜子前精心打扮。"
+          },
+          {
+            "en": "He spent ten minutes primping his hair before the interview.",
+            "role": "ext",
+            "zh": "面试前，他花了十分钟整理头发。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/prɪmp/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "primrose": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "报春花；樱草",
+          "en": "a small wild plant with pale yellow flowers that blooms in spring"
+        },
+        "sentences": [
+          {
+            "en": "A primrose grew beside the path.",
+            "role": "basic",
+            "zh": "小路旁长着一株报春花。"
+          },
+          {
+            "en": "In early spring, the primroses along the riverbank were the first flowers we noticed.",
+            "role": "ext",
+            "zh": "早春时节，河岸边的报春花是我们最先注意到的花。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈprɪmrəʊz/",
+      "us": "/ˈprɪmroʊz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "primroses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "樱草花（primrose 的复数）",
+          "en": "plural of primrose: small spring flowers, usually pale yellow"
+        },
+        "sentences": [
+          {
+            "en": "The primroses are yellow.",
+            "role": "basic",
+            "zh": "这些樱草花是黄色的。"
+          },
+          {
+            "en": "In early spring, primroses often bloom along the edges of woodland paths.",
+            "role": "ext",
+            "zh": "早春时节，樱草花常常开在林间小路的两旁。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈprɪmrəʊzɪz/",
+      "us": "/ˈprɪmroʊzɪz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "primula": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "报春花属植物；报春花",
+          "en": "a plant of the genus Primula, especially a primrose"
+        },
+        "sentences": [
+          {
+            "en": "A primula grows beside the garden path.",
+            "role": "basic",
+            "zh": "一株报春花长在花园小路旁。"
+          },
+          {
+            "en": "The primula flowers early in spring, adding bright color to the shaded border.",
+            "role": "ext",
+            "zh": "报春花在早春开花，为背阴的花坛增添了鲜艳的色彩。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪmjələ/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "primulas": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "报春花（报春花属植物）",
+          "en": "primulas; plants of the genus Primula, especially primroses"
+        },
+        "sentences": [
+          {
+            "en": "The primulas are blooming in the garden.",
+            "role": "basic",
+            "zh": "花园里的报春花正在盛开。"
+          },
+          {
+            "en": "In early spring, primulas add bright color to the shaded border.",
+            "role": "ext",
+            "zh": "早春时节，报春花为阴凉的边界花坛增添了鲜艳的色彩。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪmjʊləz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "primus": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "普赖默斯煤油炉（一种便携式煤油炉）",
+          "en": "a portable stove that burns paraffin (kerosene), especially one of the Primus brand"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather still keeps an old primus in the shed.",
+            "role": "basic",
+            "zh": "我祖父还在棚子里留着一台旧煤油炉。"
+          },
+          {
+            "en": "Before gas stoves became common, a primus was essential for cooking during camping trips.",
+            "role": "ext",
+            "zh": "在燃气灶普及之前，露营做饭时煤油炉是必不可少的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpraɪməs/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prince": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "王子",
+          "en": "the son of a king or queen"
+        },
+        "sentences": [
+          {
+            "en": "The prince helps the lost child.",
+            "role": "basic",
+            "zh": "王子帮助了那个迷路的孩子。"
+          },
+          {
+            "en": "In some constitutional monarchies, a prince may support charitable organisations without holding any direct political power.",
+            "role": "ext",
+            "zh": "在一些君主立宪制国家，王子可能支持慈善组织，但不掌握任何直接的政治权力。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/prɪns/"
+    },
+    "topic": "society",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "princely": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "王侯的；王子的；像王侯般豪华的",
+          "en": "relating to a prince or princes; suitable for or like a prince, especially very generous or luxurious"
+        },
+        "sentences": [
+          {
+            "en": "The prince lived in a princely palace.",
+            "role": "basic",
+            "zh": "王子住在一座王宫般的宫殿里。"
+          },
+          {
+            "en": "The old hotel offered princely rooms at surprisingly low prices.",
+            "role": "ext",
+            "zh": "这家老酒店以出人意料的价格提供豪华如王侯般的客房。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪnsli/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "princes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "王子们；亲王们（prince 的复数）",
+          "en": "plural of prince; sons of a king or queen, or male rulers of a principality"
+        },
+        "sentences": [
+          {
+            "en": "The two princes played in the garden.",
+            "role": "basic",
+            "zh": "两位王子在花园里玩耍。"
+          },
+          {
+            "en": "In the story, the princes traveled across the kingdom to find the missing crown.",
+            "role": "ext",
+            "zh": "故事中，王子们走遍王国寻找丢失的王冠。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪnsɪz/"
+    },
+    "topic": "history",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "princess": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "公主",
+          "en": "the daughter of a king or queen"
+        },
+        "sentences": [
+          {
+            "en": "The princess sings in the garden.",
+            "role": "basic",
+            "zh": "公主在花园里唱歌。"
+          },
+          {
+            "en": "Traditional stories often portray a princess as dependent, whereas modern adaptations increasingly emphasise her independence and leadership.",
+            "role": "ext",
+            "zh": "传统故事常将公主塑造成依赖他人的形象，而现代改编作品越来越强调她的独立性和领导力。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌprɪnˈses/",
+      "us": "/ˈprɪnses/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "princesses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "公主们（princess 的复数形式）",
+          "en": "plural of princess; female members of a royal family, or women given this title"
+        },
+        "sentences": [
+          {
+            "en": "The two princesses live in a big castle.",
+            "role": "basic",
+            "zh": "这两位公主住在一座大城堡里。"
+          },
+          {
+            "en": "In the story, the princesses help the villagers solve their problems.",
+            "role": "ext",
+            "zh": "故事中，公主们帮助村民们解决问题。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈprɪnsɪsɪz/",
+      "us": "/ˈprɪnsesɪz/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "princeton": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "普林斯顿（美国新泽西州城市名，亦为普林斯顿大学所在地）",
+          "en": "Princeton, a town in New Jersey, USA, also the home of Princeton University"
+        },
+        "sentences": [
+          {
+            "en": "Princeton is a town in New Jersey.",
+            "role": "basic",
+            "zh": "普林斯顿是新泽西州的一个城镇。"
+          },
+          {
+            "en": "Many visitors go to Princeton to see the famous university and its historic buildings.",
+            "role": "ext",
+            "zh": "许多游客前往普林斯顿参观这所著名大学及其历史建筑。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪnstən/"
+    },
+    "topic": "city",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "principal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "主要的；最重要的",
+          "en": "main or most important"
+        },
+        "sentences": [
+          {
+            "en": "The principal reason is safety.",
+            "role": "basic",
+            "zh": "主要原因是安全。"
+          },
+          {
+            "en": "The principal challenge facing urban planners is providing affordable housing without reducing access to green spaces.",
+            "role": "ext",
+            "zh": "城市规划者面临的主要挑战是提供经济适用的住房，同时不减少居民享用绿地的机会。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪnsəpl/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "principalities": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "公国（复数）",
+          "en": "plural of principality: small territories or states ruled by a prince or princess"
+        },
+        "sentences": [
+          {
+            "en": "The map shows several principalities in the region.",
+            "role": "basic",
+            "zh": "这张地图显示了该地区的几个公国。"
+          },
+          {
+            "en": "In the past, these principalities often fought over borders and trade routes.",
+            "role": "ext",
+            "zh": "过去，这些公国经常为边界和贸易路线而争斗。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/prɪnˈsɪpælɪtiz/",
+      "us": "/prɪnˈsɪpælətiz/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "principality": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "公国；侯国",
+          "en": "a country or territory ruled by a prince or princess"
+        },
+        "sentences": [
+          {
+            "en": "Monaco is a small principality on the coast.",
+            "role": "basic",
+            "zh": "摩纳哥是一个沿海的小公国。"
+          },
+          {
+            "en": "The principality has its own government and laws, although it is closely linked to a larger neighboring state.",
+            "role": "ext",
+            "zh": "这个公国拥有自己的政府和法律，尽管它与一个更大的邻国关系密切。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌprɪnsɪˈpæləti/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "principally": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "主要地；首要地",
+          "en": "mainly; chiefly"
+        },
+        "sentences": [
+          {
+            "en": "The company is principally engaged in software development.",
+            "role": "basic",
+            "zh": "这家公司主要从事软件开发。"
+          },
+          {
+            "en": "Her success is principally due to hard work and determination.",
+            "role": "ext",
+            "zh": "她的成功主要归因于努力和决心。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪnsəpli/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "book:cet6"
+  },
+  "principals": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "校长（复数）；负责人（复数）；本金（复数）；主角（复数）",
+          "en": "plural of principal: heads of schools; people in charge; sums of money lent or invested; main characters"
+        },
+        "sentences": [
+          {
+            "en": "The principals of the two schools met to discuss the exchange program.",
+            "role": "basic",
+            "zh": "两所学校的校长会面讨论交流项目。"
+          },
+          {
+            "en": "The bank agreed to reduce the interest on the principals of the loans.",
+            "role": "ext",
+            "zh": "银行同意降低这些贷款本金的利息。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪnsəplz/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "principle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "原则；原理",
+          "en": "a basic idea or rule that explains or controls how something happens or works"
+        },
+        "sentences": [
+          {
+            "en": "Honesty is an important principle.",
+            "role": "basic",
+            "zh": "诚实是一项重要的原则。"
+          },
+          {
+            "en": "The principle of equal opportunity should guide policies designed to improve access to higher education.",
+            "role": "ext",
+            "zh": "旨在改善高等教育入学机会的政策应以机会平等原则为指导。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪnsəpl/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "principled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有原则的；坚持操守的",
+          "en": "having or showing strong moral principles"
+        },
+        "sentences": [
+          {
+            "en": "She is a principled teacher who treats every student fairly.",
+            "role": "basic",
+            "zh": "她是一位有原则的老师，公平对待每一个学生。"
+          },
+          {
+            "en": "Although the decision was unpopular, he remained principled and refused to compromise his values.",
+            "role": "ext",
+            "zh": "尽管这个决定不受欢迎，他仍然坚持原则，拒绝妥协自己的价值观。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪnsəpld/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "principles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "原则；准则（principle 的复数）",
+          "en": "basic rules or beliefs that guide behavior or decisions"
+        },
+        "sentences": [
+          {
+            "en": "Honesty is one of his principles.",
+            "role": "basic",
+            "zh": "诚实是他的原则之一。"
+          },
+          {
+            "en": "The company says it will not change its principles just to make more money.",
+            "role": "ext",
+            "zh": "该公司表示不会仅仅为了赚更多钱而改变自己的原则。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪnsəplz/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "print": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "打印；印刷",
+          "en": "to put words or pictures onto paper, especially using a machine"
+        },
+        "sentences": [
+          {
+            "en": "Please print your name here.",
+            "role": "basic",
+            "zh": "请在这里打印你的名字。"
+          },
+          {
+            "en": "Schools can reduce paper waste by encouraging students to print assignments only when physical copies are necessary.",
+            "role": "ext",
+            "zh": "学校可以鼓励学生仅在需要纸质版时打印作业，以减少纸张浪费。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "印刷字体；印出的文字",
+          "en": "printed letters or text"
+        },
+        "sentences": [
+          {
+            "en": "The print is too small to read.",
+            "role": "basic",
+            "zh": "印刷字体太小，看不清。"
+          },
+          {
+            "en": "The contract was written in small print, so few people noticed the extra charges.",
+            "role": "ext",
+            "zh": "合同是用小号字体印的，所以很少有人注意到额外收费。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/prɪnt/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "printable": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "可印刷的；适合印刷的；可打印的",
+          "en": "able or suitable to be printed"
+        },
+        "sentences": [
+          {
+            "en": "This worksheet is printable.",
+            "role": "basic",
+            "zh": "这张练习纸可以打印。"
+          },
+          {
+            "en": "The teacher shared a printable version of the reading list online.",
+            "role": "ext",
+            "zh": "老师在网上分享了一份可打印的阅读书单。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪntəbl/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "printed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "打印的；印刷的",
+          "en": "produced by printing, especially on paper"
+        },
+        "sentences": [
+          {
+            "en": "She gave me a printed copy of the report.",
+            "role": "basic",
+            "zh": "她给了我一份报告的打印件。"
+          },
+          {
+            "en": "The printed instructions were easy to follow, so we assembled the shelf without any trouble.",
+            "role": "ext",
+            "zh": "打印出来的说明很容易照着做，所以我们毫不费力地组装好了架子。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪntɪd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "printer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "打印机",
+          "en": "A machine that prints text or images on paper."
+        },
+        "sentences": [
+          {
+            "en": "The printer ran out of paper halfway through my homework.",
+            "role": "basic",
+            "zh": "我的作业打印到一半时，打印机没纸了。"
+          },
+          {
+            "en": "Schools can reduce paper waste by setting every printer to print on both sides automatically.",
+            "role": "ext",
+            "zh": "学校可以将所有打印机设为自动双面打印，从而减少纸张浪费。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈprɪntə(r)/",
+      "us": "/ˈprɪntər/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "printers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "打印机（复数）",
+          "en": "machines that produce printed copies of documents or images"
+        },
+        "sentences": [
+          {
+            "en": "The office has two printers.",
+            "role": "basic",
+            "zh": "办公室有两台打印机。"
+          },
+          {
+            "en": "Before the meeting, we checked that both printers had enough paper and ink.",
+            "role": "ext",
+            "zh": "会议开始前，我们检查了两台打印机是否都有足够的纸和墨水。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈprɪntəz/",
+      "us": "/ˈprɪntərz/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "printing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "印刷；印刷术",
+          "en": "the process or activity of producing text and pictures on paper or other materials using ink and a machine"
+        },
+        "sentences": [
+          {
+            "en": "The invention of printing changed the way people shared knowledge.",
+            "role": "basic",
+            "zh": "印刷术的发明改变了人们分享知识的方式。"
+          },
+          {
+            "en": "Modern printing techniques allow books to be produced quickly and cheaply.",
+            "role": "ext",
+            "zh": "现代印刷技术使书籍能够快速且廉价地生产。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪntɪŋ/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "printings": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "印刷；印次（printing 的复数）",
+          "en": "the act or process of printing; printed copies or editions"
+        },
+        "sentences": [
+          {
+            "en": "The book has had several printings.",
+            "role": "basic",
+            "zh": "这本书已经印了好几次。"
+          },
+          {
+            "en": "Early printings of the dictionary are now hard to find.",
+            "role": "ext",
+            "zh": "这本词典的早期印次现在很难找到。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪntɪŋz/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "printmaking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "版画制作（术）",
+          "en": "the art or process of making prints, especially from a carved or etched surface"
+        },
+        "sentences": [
+          {
+            "en": "She is learning printmaking at art school.",
+            "role": "basic",
+            "zh": "她正在艺术学校学习版画制作。"
+          },
+          {
+            "en": "The exhibition shows how printmaking has developed from traditional woodcuts to modern digital techniques.",
+            "role": "ext",
+            "zh": "这个展览展示了版画制作如何从传统木刻发展到现代数字技术。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪntˌmeɪkɪŋ/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "printout": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "打印输出；打印件",
+          "en": "a sheet or set of sheets of paper produced by a printer"
+        },
+        "sentences": [
+          {
+            "en": "Please bring a printout of your report to the meeting.",
+            "role": "basic",
+            "zh": "请带一份你报告的打印件来开会。"
+          },
+          {
+            "en": "The technician checked the printout to see whether the machine had recorded the error correctly.",
+            "role": "ext",
+            "zh": "技术员检查了打印输出，以确认机器是否正确记录了错误。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪntaʊt/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "printouts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "打印件；打印输出（的文档或资料）",
+          "en": "printed copies of documents or data"
+        },
+        "sentences": [
+          {
+            "en": "Please put the printouts on my desk.",
+            "role": "basic",
+            "zh": "请把打印件放在我的桌子上。"
+          },
+          {
+            "en": "The teacher handed out printouts of the reading passage before the discussion.",
+            "role": "ext",
+            "zh": "老师在讨论前分发了阅读文章的打印件。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪntaʊt/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prints": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "指纹；印痕（print 的复数）",
+          "en": "marks made by pressing something, especially fingerprints"
+        },
+        "sentences": [
+          {
+            "en": "The police found prints on the glass.",
+            "role": "basic",
+            "zh": "警察在玻璃上发现了指纹。"
+          },
+          {
+            "en": "The detective compared the prints with those in the database.",
+            "role": "ext",
+            "zh": "侦探将这些指纹与数据库中的指纹进行了比对。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/prɪnts/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prior": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "先前的；事先的",
+          "en": "earlier; previous"
+        },
+        "sentences": [
+          {
+            "en": "She had no prior experience in this job.",
+            "role": "basic",
+            "zh": "她之前没有从事这项工作的经验。"
+          },
+          {
+            "en": "Applicants with prior experience in community work may adapt more quickly to roles in public services.",
+            "role": "ext",
+            "zh": "有社区工作经验的申请者可能更快适应公共服务岗位。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpraɪə(r)/",
+      "us": "/ˈpraɪər/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "prioress": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "女修道院院长",
+          "en": "a woman who is the head of a convent or nunnery"
+        },
+        "sentences": [
+          {
+            "en": "The prioress greeted the visitors at the gate.",
+            "role": "basic",
+            "zh": "女修道院院长在门口迎接来访者。"
+          },
+          {
+            "en": "After the evening prayer, the prioress spoke quietly with the younger sisters about their daily duties.",
+            "role": "ext",
+            "zh": "晚祷之后，女修道院院长轻声与年轻的修女们谈论她们的日常职责。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpraɪərəs/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prioresses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "女修道院院长（prioress 的复数）",
+          "en": "the female heads of priories or convents; plural of prioress"
+        },
+        "sentences": [
+          {
+            "en": "The two prioresses met at the church to discuss the convent's needs.",
+            "role": "basic",
+            "zh": "两位女修道院院长在教堂见面，讨论修道院的需求。"
+          },
+          {
+            "en": "In the medieval records, several prioresses were noted for managing the abbey's lands and finances.",
+            "role": "ext",
+            "zh": "在中世纪的记录中，有几位女修道院院长因管理修道院的土地和财务而受到记载。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpraɪərəs/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "priories": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小修道院（priory 的复数）",
+          "en": "plural of priory: small monasteries, especially ones led by a prior or prioress"
+        },
+        "sentences": [
+          {
+            "en": "The old priories in the valley are now open to visitors.",
+            "role": "basic",
+            "zh": "山谷里的古老小修道院现在对游客开放。"
+          },
+          {
+            "en": "Several medieval priories were built along the river, and some of their stone walls still stand today.",
+            "role": "ext",
+            "zh": "几座中世纪小修道院曾沿河而建，其中一些石墙至今仍然矗立。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpraɪəriz/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "priorities": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "优先事项；优先权",
+          "en": "things that are more important than others and need attention first"
+        },
+        "sentences": [
+          {
+            "en": "My priorities are family and health.",
+            "role": "basic",
+            "zh": "我的优先事项是家庭和健康。"
+          },
+          {
+            "en": "Before the meeting, she listed her priorities so she could focus on the most urgent tasks.",
+            "role": "ext",
+            "zh": "开会前，她列出了自己的优先事项，以便专注于最紧急的任务。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/praɪˈɒrətiz/",
+      "us": "/praɪˈɔːrətiz/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prioritise": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "优先处理；把……列为优先事项",
+          "en": "to decide that something is more important than other things and deal with it first"
+        },
+        "sentences": [
+          {
+            "en": "You should prioritise your homework before playing games.",
+            "role": "basic",
+            "zh": "你应该先优先完成作业，再去玩游戏。"
+          },
+          {
+            "en": "When the project fell behind schedule, the manager decided to prioritise the most urgent tasks and delay the rest.",
+            "role": "ext",
+            "zh": "当项目进度落后时，经理决定优先处理最紧急的任务，其余任务则推迟。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/praɪˈɒrətaɪz/",
+      "us": "/praɪˈɔːrətaɪz/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prioritize": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "优先处理；按重要性排列",
+          "en": "to put things in order of importance and deal with the most important first"
+        },
+        "sentences": [
+          {
+            "en": "You should prioritize your tasks so that the most important work gets done first.",
+            "role": "basic",
+            "zh": "你应该按重要性安排任务，这样最重要的工作就能先完成。"
+          },
+          {
+            "en": "The company decided to prioritize customer safety over short-term profits.",
+            "role": "ext",
+            "zh": "公司决定把客户安全置于短期利润之上。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/praɪˈɒrətaɪz/",
+      "us": "/praɪˈɔːrətaɪz/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "book:cet6"
+  },
+  "prioritized": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "优先处理；按优先顺序排列（prioritize 的过去式和过去分词）",
+          "en": "past tense and past participle of prioritize; treated as more important or arranged in order of priority"
+        },
+        "sentences": [
+          {
+            "en": "She prioritized her homework before watching TV.",
+            "role": "basic",
+            "zh": "她先做作业，然后才看电视。"
+          },
+          {
+            "en": "The manager prioritized customer safety over short-term profits.",
+            "role": "ext",
+            "zh": "经理把客户安全放在短期利润之上。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpraɪərɪtaɪzd/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prioritizes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "优先处理；按重要性排列",
+          "en": "to decide which things are most important and deal with them first"
+        },
+        "sentences": [
+          {
+            "en": "She prioritizes her health over work.",
+            "role": "basic",
+            "zh": "她把健康看得比工作更重要。"
+          },
+          {
+            "en": "A good manager prioritizes tasks that affect customers most directly.",
+            "role": "ext",
+            "zh": "优秀的管理者会优先处理对客户影响最直接的任务。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/praɪˈɒrətaɪz/",
+      "us": "/praɪˈɔːrətaɪz/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prioritizing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "确定优先次序；优先处理",
+          "en": "deciding which tasks or needs are most important and dealing with them first"
+        },
+        "sentences": [
+          {
+            "en": "She is prioritizing her homework tonight.",
+            "role": "basic",
+            "zh": "她今晚正在优先处理作业。"
+          },
+          {
+            "en": "Prioritizing urgent tasks helps the team meet its deadlines without working late.",
+            "role": "ext",
+            "zh": "优先处理紧急任务有助于团队按时完成工作，而不必加班。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/praɪˈɒrətaɪzɪŋ/",
+      "us": "/praɪˈɔːrətaɪzɪŋ/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "priority": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "优先事项；优先权",
+          "en": "something that is more important than other things and should be dealt with first"
+        },
+        "sentences": [
+          {
+            "en": "Safety is our first priority at school.",
+            "role": "basic",
+            "zh": "在学校里，安全是我们的首要事项。"
+          },
+          {
+            "en": "Governments should give priority to preventive healthcare rather than focus exclusively on treating existing illnesses.",
+            "role": "ext",
+            "zh": "政府应优先重视预防性医疗，而不是只关注治疗已有疾病。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/praɪˈɒrəti/",
+      "us": "/praɪˈɔːrəti/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "priors": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "先验概率；先验（复数）",
+          "en": "prior probabilities or beliefs used as a starting point in reasoning or statistics"
+        },
+        "sentences": [
+          {
+            "en": "The model uses priors to make its first guess.",
+            "role": "basic",
+            "zh": "这个模型使用先验概率来做出最初的猜测。"
+          },
+          {
+            "en": "In Bayesian statistics, choosing reasonable priors can strongly affect the final result.",
+            "role": "ext",
+            "zh": "在贝叶斯统计中，选择合理的先验概率会显著影响最终结果。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpraɪəz/",
+      "us": "/ˈpraɪərz/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "priory": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小修道院；修道院分院",
+          "en": "a small monastery or convent, or a religious house that is a branch of a larger abbey"
+        },
+        "sentences": [
+          {
+            "en": "The old priory stands near the river.",
+            "role": "basic",
+            "zh": "那座古老的小修道院坐落在河边。"
+          },
+          {
+            "en": "Visitors can still see the stone walls of the priory, which was founded in the twelfth century.",
+            "role": "ext",
+            "zh": "游客仍能看到这座建于12世纪的小修道院的石墙。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpraɪəri/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prise": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "撬开；撬动",
+          "en": "to force something open or apart with a tool"
+        },
+        "sentences": [
+          {
+            "en": "He used a knife to prise the lid open.",
+            "role": "basic",
+            "zh": "他用刀把盖子撬开了。"
+          },
+          {
+            "en": "The workers had to prise the heavy door apart with a metal bar.",
+            "role": "ext",
+            "zh": "工人们不得不用金属棒把那扇沉重的门撬开。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "撬杠（罕用）",
+          "en": "a lever used for prising something open (rare)"
+        },
+        "sentences": [
+          {
+            "en": "A prise is a tool used for opening things.",
+            "role": "basic",
+            "zh": "撬杠是一种用来撬开东西的工具。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/praɪz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prism": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "棱镜",
+          "en": "a transparent object, usually with three sides, that separates white light into different colors"
+        },
+        "sentences": [
+          {
+            "en": "A prism can break sunlight into a rainbow of colors.",
+            "role": "basic",
+            "zh": "棱镜可以把阳光分解成彩虹般的各种颜色。"
+          },
+          {
+            "en": "The scientist used a glass prism to demonstrate how white light is made up of different wavelengths.",
+            "role": "ext",
+            "zh": "科学家用玻璃棱镜演示白光如何由不同波长组成。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪzəm/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "book:cet6"
+  },
+  "prismatic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "棱柱的；由棱镜形成的；五光十色的",
+          "en": "relating to a prism; formed by or like a prism; showing many bright colors"
+        },
+        "sentences": [
+          {
+            "en": "The prismatic glass made the sunlight look colorful.",
+            "role": "basic",
+            "zh": "棱镜玻璃让阳光看起来五颜六色。"
+          },
+          {
+            "en": "Through the prismatic lens, the ordinary street scene broke into bands of red, blue, and green.",
+            "role": "ext",
+            "zh": "透过棱镜镜片，普通的街景分解成红、蓝、绿等色带。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/prɪzˈmætɪk/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prisms": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "棱镜；棱柱体；棱柱形物体（prism 的复数）",
+          "en": "plural of prism: a transparent object that separates light into different colors, or a solid shape with flat sides"
+        },
+        "sentences": [
+          {
+            "en": "The teacher showed us two glass prisms in class.",
+            "role": "basic",
+            "zh": "老师在课堂上给我们看了两个玻璃棱镜。"
+          },
+          {
+            "en": "Sunlight passing through the prisms formed a small rainbow on the wall.",
+            "role": "ext",
+            "zh": "阳光穿过棱镜，在墙上形成了一道小彩虹。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪzəmz/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prison": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "监狱，牢狱",
+          "en": "a building where people are kept as punishment for crimes"
+        },
+        "sentences": [
+          {
+            "en": "The man was sent to prison for theft.",
+            "role": "basic",
+            "zh": "那名男子因盗窃被送进监狱。"
+          },
+          {
+            "en": "Education programmes in prison can help individuals develop skills that support their successful return to society.",
+            "role": "ext",
+            "zh": "监狱内的教育项目能帮助服刑人员培养技能，支持他们顺利回归社会。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪzn/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "prisoner": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "囚犯，犯人",
+          "en": "a person kept in prison"
+        },
+        "sentences": [
+          {
+            "en": "The prisoner borrowed a novel from the prison library.",
+            "role": "basic",
+            "zh": "那名囚犯从监狱图书馆借了一本小说。"
+          },
+          {
+            "en": "Providing prisoners with education and vocational training may improve their chances of finding employment after release.",
+            "role": "ext",
+            "zh": "为囚犯提供教育和职业培训，可能提高他们获释后找到工作的机会。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈprɪzənə/",
+      "us": "/ˈprɪzənər/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "prisoners": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "囚犯；犯人（prisoner 的复数）",
+          "en": "people who are kept in prison as punishment for crimes"
+        },
+        "sentences": [
+          {
+            "en": "The prisoners are allowed to see their families once a month.",
+            "role": "basic",
+            "zh": "囚犯每月可以见家人一次。"
+          },
+          {
+            "en": "After the new law was passed, many prisoners were released early.",
+            "role": "ext",
+            "zh": "新法律通过后，许多囚犯被提前释放。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈprɪzənəz/",
+      "us": "/ˈprɪzənərz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prisons": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "监狱（prison 的复数）",
+          "en": "places where people are kept as punishment for crimes"
+        },
+        "sentences": [
+          {
+            "en": "The city has two old prisons.",
+            "role": "basic",
+            "zh": "这座城市有两座旧监狱。"
+          },
+          {
+            "en": "Many people believe that prisons should focus more on education and rehabilitation.",
+            "role": "ext",
+            "zh": "许多人认为监狱应更加注重教育和改造。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪzənz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prissier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更拘谨的；更过分讲究的；更矫揉造作的（prissy 的比较级）",
+          "en": "more prissy; more fussy, prim, or overly proper"
+        },
+        "sentences": [
+          {
+            "en": "Her new dress is prissier than the one she wore last week.",
+            "role": "basic",
+            "zh": "她的新裙子比上周穿的那条更拘谨、更讲究。"
+          },
+          {
+            "en": "He became even prissier after joining the club, complaining about every small mistake.",
+            "role": "ext",
+            "zh": "加入俱乐部后他变得更过分讲究，对每个小错误都要抱怨。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪsiər/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prissiest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最拘谨的；最过分讲究的；最矫揉造作的",
+          "en": "most prim, fussy, or easily shocked; superlative of prissy"
+        },
+        "sentences": [
+          {
+            "en": "She is the prissiest girl in our class.",
+            "role": "basic",
+            "zh": "她是我们班最拘谨、最爱挑剔的女孩。"
+          },
+          {
+            "en": "Of all the guests, he was the prissiest about the food, complaining that the sauce was too spicy and the plates were not clean enough.",
+            "role": "ext",
+            "zh": "在所有客人中，他对食物最为挑剔，抱怨酱汁太辣、盘子不够干净。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪsiɪst/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prissy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "过分拘谨的；挑剔的；娇气的",
+          "en": "too careful, fussy, or easily upset about small things"
+        },
+        "sentences": [
+          {
+            "en": "He is too prissy to eat with his hands.",
+            "role": "basic",
+            "zh": "他太讲究了，不肯用手吃东西。"
+          },
+          {
+            "en": "Her prissy attitude made the camping trip less fun for everyone.",
+            "role": "ext",
+            "zh": "她过分挑剔的态度让这次露营对大家来说都没那么有趣了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪsi/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pristine": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "原始的；未受破坏的；纯洁的",
+          "en": "in its original condition; not damaged or changed by people; clean and pure"
+        },
+        "sentences": [
+          {
+            "en": "The island has a pristine beach with clear water.",
+            "role": "basic",
+            "zh": "这座岛有一片原始海滩，海水清澈。"
+          },
+          {
+            "en": "Scientists are studying the pristine forest to understand how it has remained untouched for centuries.",
+            "role": "ext",
+            "zh": "科学家正在研究这片原始森林，以了解它为何数百年来一直未受人类影响。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪstiːn/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "privacy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "隐私；私密",
+          "en": "the state of being free from public attention, or the right to keep personal information secret"
+        },
+        "sentences": [
+          {
+            "en": "Everyone needs a little privacy.",
+            "role": "basic",
+            "zh": "每个人都需要一点私人空间。"
+          },
+          {
+            "en": "Governments should protect individual privacy while allowing researchers to use anonymous data for public health studies.",
+            "role": "ext",
+            "zh": "政府应保护个人隐私，同时允许研究人员使用匿名数据开展公共卫生研究。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈprɪvəsi/",
+      "us": "/ˈpraɪvəsi/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "privat": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "私人的；私有的；不公开的",
+          "en": "belonging to or for one person or group, not public"
+        },
+        "sentences": [
+          {
+            "en": "This is my private room.",
+            "role": "basic",
+            "zh": "这是我的私人房间。"
+          },
+          {
+            "en": "She keeps her private life away from social media.",
+            "role": "ext",
+            "zh": "她不让自己的私生活出现在社交媒体上。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpraɪvət/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "private": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "私人的；私有的；非公开的",
+          "en": "belonging to or for one person or group, not public"
+        },
+        "sentences": [
+          {
+            "en": "This is a private letter for Mum.",
+            "role": "basic",
+            "zh": "这是一封给妈妈的私人信件。"
+          },
+          {
+            "en": "Private companies can improve public transport, but governments must ensure that fares remain affordable.",
+            "role": "ext",
+            "zh": "私营公司可以改善公共交通，但政府必须确保票价仍在民众承受范围内。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpraɪvət/"
+    },
+    "topic": "society",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "privateer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "私掠船；私掠船员",
+          "en": "a privately owned armed ship or its crew authorized by a government to attack enemy vessels"
+        },
+        "sentences": [
+          {
+            "en": "The privateer sailed into the harbor with a captured ship.",
+            "role": "basic",
+            "zh": "那艘私掠船带着一艘俘获的船驶入港口。"
+          },
+          {
+            "en": "During the war, the government issued letters of marque to privateers, allowing them to seize enemy merchant ships.",
+            "role": "ext",
+            "zh": "战争期间，政府向私掠船颁发私掠许可证，允许它们扣押敌方商船。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "从事私掠活动；以私掠船巡航",
+          "en": "to sail as a privateer or engage in privateering"
+        },
+        "sentences": [
+          {
+            "en": "The captain decided to privateer along the coast.",
+            "role": "basic",
+            "zh": "船长决定沿海岸从事私掠活动。"
+          },
+          {
+            "en": "Many sailors chose to privateer rather than serve in the regular navy, hoping for a share of the captured cargo.",
+            "role": "ext",
+            "zh": "许多水手选择从事私掠活动而不是在正规海军服役，希望分得俘获货物的一部分。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌpraɪvəˈtɪə(r)/",
+      "us": "/ˌpraɪvəˈtɪr/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "privately": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "私下地；秘密地",
+          "en": "in a private way, not publicly or openly"
+        },
+        "sentences": [
+          {
+            "en": "She spoke to me privately after the meeting.",
+            "role": "basic",
+            "zh": "会后她私下和我谈了谈。"
+          },
+          {
+            "en": "The company privately admitted that the delay was caused by poor planning.",
+            "role": "ext",
+            "zh": "公司私下承认，延误是由规划不善造成的。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpraɪvətli/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "privates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "私处（尤指外生殖器）",
+          "en": "a person's external genitals; used especially in the plural"
+        },
+        "sentences": [
+          {
+            "en": "The doctor asked him to cover his privates with a towel.",
+            "role": "basic",
+            "zh": "医生让他用毛巾遮住私处。"
+          },
+          {
+            "en": "In the health class, the teacher explained that it is important to keep your privates clean.",
+            "role": "ext",
+            "zh": "在健康课上，老师解释说保持私处清洁很重要。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpraɪvəts/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "privati-zations": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "私有化（复数形式）",
+          "en": "the process of transferring state-owned businesses or services to private ownership, in plural form"
+        },
+        "sentences": [
+          {
+            "en": "The government announced several privatizations last year.",
+            "role": "basic",
+            "zh": "政府去年宣布了几项私有化。"
+          },
+          {
+            "en": "Critics argue that rapid privatizations can reduce public control over essential services.",
+            "role": "ext",
+            "zh": "批评者认为，快速的私有化可能会削弱公众对基本服务的控制。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌpraɪvətaɪˈzeɪʃənz/",
+      "us": "/ˌpraɪvətəˈzeɪʃənz/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "privation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "贫困；匮乏；生活必需品的缺乏",
+          "en": "the state of lacking basic necessities or comforts"
+        },
+        "sentences": [
+          {
+            "en": "Many families suffered great privation during the war.",
+            "role": "basic",
+            "zh": "战争期间，许多家庭遭受了严重的匮乏。"
+          },
+          {
+            "en": "The report describes the privation faced by workers who lost their jobs and had no savings.",
+            "role": "ext",
+            "zh": "这份报告描述了那些失业且没有积蓄的工人所面临的贫困。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/praɪˈveɪʃn/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "privations": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "匮乏；困苦；缺乏基本生活条件",
+          "en": "the state of lacking basic necessities or comforts, often causing hardship"
+        },
+        "sentences": [
+          {
+            "en": "The family suffered many privations during the war.",
+            "role": "basic",
+            "zh": "这家人战争期间遭受了许多困苦。"
+          },
+          {
+            "en": "After years of privations, the villagers finally had clean water and enough food.",
+            "role": "ext",
+            "zh": "经过多年的匮乏，村民们终于有了干净的水和足够的食物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/praɪˈveɪʃnz/",
+      "us": "/praɪˈveɪʃənz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "privatization": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "私有化；将国有企业转为私有",
+          "en": "the process of transferring a state-owned business or service to private ownership"
+        },
+        "sentences": [
+          {
+            "en": "The privatization of the railway was a big change for the country.",
+            "role": "basic",
+            "zh": "铁路私有化对这个国家来说是一个重大变化。"
+          },
+          {
+            "en": "Critics argue that privatization can raise prices for ordinary families while benefiting private investors.",
+            "role": "ext",
+            "zh": "批评者认为，私有化可能会提高普通家庭的费用，同时使私人投资者受益。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌpraɪvətaɪˈzeɪʃn/",
+      "us": "/ˌpraɪvətəˈzeɪʃn/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "privatize": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使私有化；将（公有企业或服务）转为私营",
+          "en": "to transfer a public service or industry from government ownership to private ownership"
+        },
+        "sentences": [
+          {
+            "en": "They plan to privatize the railway.",
+            "role": "basic",
+            "zh": "他们计划将铁路私有化。"
+          },
+          {
+            "en": "The government was criticized for trying to privatize essential public services.",
+            "role": "ext",
+            "zh": "政府因试图将基本公共服务私有化而受到批评。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/'praɪvətaɪz/",
+      "us": "/ˈpraɪvəˌtaɪz/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "privatized": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "私有化的；转为私营的",
+          "en": "having been transferred from public or government ownership to private ownership"
+        },
+        "sentences": [
+          {
+            "en": "The privatized bus company now runs more routes.",
+            "role": "basic",
+            "zh": "这家私有化的公交公司现在运营更多线路。"
+          },
+          {
+            "en": "Critics argue that the privatized water service has become less accountable to local residents.",
+            "role": "ext",
+            "zh": "批评者认为，私有化后的供水服务对当地居民的责任感降低了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpraɪvɪtaɪzd/",
+      "us": "/ˈpraɪvətaɪzd/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "privatizes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使私有化；使私营化",
+          "en": "to transfer ownership or control of a business or service from the government to private individuals or companies"
+        },
+        "sentences": [
+          {
+            "en": "The government plans to privatize the national railway.",
+            "role": "basic",
+            "zh": "政府计划将国家铁路私有化。"
+          },
+          {
+            "en": "Critics argue that privatizing public hospitals could make healthcare less affordable for low-income families.",
+            "role": "ext",
+            "zh": "批评者认为，将公立医院私有化可能会让低收入家庭更难负担医疗费用。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpraɪvɪtaɪz/",
+      "us": "/ˈpraɪvətaɪz/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "privatizing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使私有化；将（公有企业等）转为私营",
+          "en": "to transfer a public company or service to private ownership"
+        },
+        "sentences": [
+          {
+            "en": "The city is privatizing its bus service.",
+            "role": "basic",
+            "zh": "该市正在将公交服务私有化。"
+          },
+          {
+            "en": "Critics argue that privatizing public hospitals may reduce access for low-income families.",
+            "role": "ext",
+            "zh": "批评者认为，将公立医院私有化可能会减少低收入家庭获得医疗服务的机会。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpraɪvətaɪzɪŋ/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "privet": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "女贞（一种常绿灌木，常作绿篱）",
+          "en": "an evergreen shrub often used for hedges"
+        },
+        "sentences": [
+          {
+            "en": "A privet hedge grows along the garden wall.",
+            "role": "basic",
+            "zh": "花园墙边长着一排女贞绿篱。"
+          },
+          {
+            "en": "The gardener trimmed the privet every spring to keep the hedge neat.",
+            "role": "ext",
+            "zh": "园丁每年春天修剪女贞，以保持绿篱整齐。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪvɪt/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "privies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "便所，厕所（尤指旧时简陋的厕所）",
+          "en": "old-fashioned outdoor toilets, especially simple ones"
+        },
+        "sentences": [
+          {
+            "en": "The old farm had two privies behind the barn.",
+            "role": "basic",
+            "zh": "那座旧农场在谷仓后面有两个简陋的厕所。"
+          },
+          {
+            "en": "Before modern plumbing, many villages relied on privies built at the edge of the yard.",
+            "role": "ext",
+            "zh": "在现代管道设施出现之前，许多村庄依靠建在院子边缘的简陋厕所。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪviz/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "privilege": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "特权；特殊待遇",
+          "en": "a special right or advantage that only a particular person or group has"
+        },
+        "sentences": [
+          {
+            "en": "Free travel is a privilege of that job.",
+            "role": "basic",
+            "zh": "免费旅行是那份工作的一项特殊待遇。"
+          },
+          {
+            "en": "Access to quality education should be a universal right rather than a privilege reserved for wealthy families.",
+            "role": "ext",
+            "zh": "获得优质教育应是人人享有的权利，而不是富裕家庭独享的特权。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪvəlɪdʒ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "privileged": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "享有特权的；荣幸的",
+          "en": "having special rights or advantages; also feeling honored"
+        },
+        "sentences": [
+          {
+            "en": "She comes from a privileged family.",
+            "role": "basic",
+            "zh": "她出身于一个特权家庭。"
+          },
+          {
+            "en": "I feel privileged to work with such talented people.",
+            "role": "ext",
+            "zh": "能与如此有才华的人共事，我感到很荣幸。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪvəlɪdʒd/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "book:cet6"
+  },
+  "privileges": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "特权；优惠待遇",
+          "en": "special rights or advantages that only some people or groups have"
+        },
+        "sentences": [
+          {
+            "en": "Members of the club enjoy special privileges.",
+            "role": "basic",
+            "zh": "俱乐部会员享有特殊优惠。"
+          },
+          {
+            "en": "Some people believe that wealthy students receive unfair privileges in the education system.",
+            "role": "ext",
+            "zh": "有些人认为富裕学生在教育体系中获得了不公平的特权。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪvəlɪdʒɪz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "privileging": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "优待；给予特权；优先考虑",
+          "en": "giving special advantages or priority to someone or something"
+        },
+        "sentences": [
+          {
+            "en": "The school is privileging students who live nearby.",
+            "role": "basic",
+            "zh": "这所学校正在优待住在附近的学生。"
+          },
+          {
+            "en": "Critics say the policy is privileging large companies over small businesses.",
+            "role": "ext",
+            "zh": "批评者说，这项政策在偏袒大公司而忽视小企业。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈprɪvɪlɪdʒɪŋ/",
+      "us": "/ˈprɪvəlɪdʒɪŋ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "privy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "知情的；获准私下知悉的",
+          "en": "allowed to know about something secret"
+        },
+        "sentences": [
+          {
+            "en": "Only she was privy to the plan.",
+            "role": "basic",
+            "zh": "只有她获准知道这个计划。"
+          },
+          {
+            "en": "Few employees were privy to the details of the merger.",
+            "role": "ext",
+            "zh": "很少有员工获准了解这次合并的细节。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɪvi/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "prize": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "奖品；奖赏",
+          "en": "a gift given to someone who wins a race, contest, etc."
+        },
+        "sentences": [
+          {
+            "en": "She wins a prize for drawing.",
+            "role": "basic",
+            "zh": "她因绘画而获奖。"
+          },
+          {
+            "en": "Offering a prize for innovative designs can encourage students to develop practical solutions to environmental problems.",
+            "role": "ext",
+            "zh": "为创新设计设奖，可以鼓励学生提出解决环境问题的实用方案。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/praɪz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "prize-giving": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "颁奖典礼；颁奖仪式",
+          "en": "a ceremony at which prizes are given to people"
+        },
+        "sentences": [
+          {
+            "en": "The prize-giving is at three o'clock.",
+            "role": "basic",
+            "zh": "颁奖典礼在三点钟举行。"
+          },
+          {
+            "en": "Parents were invited to the school prize-giving to watch their children receive awards.",
+            "role": "ext",
+            "zh": "家长们受邀参加学校的颁奖典礼，观看孩子们领奖。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpraɪzˌɡɪvɪŋ/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prize-givings": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "颁奖仪式（prize-giving 的复数）",
+          "en": "ceremonies at which prizes are given to people"
+        },
+        "sentences": [
+          {
+            "en": "The school holds prize-givings every year.",
+            "role": "basic",
+            "zh": "学校每年举行颁奖仪式。"
+          },
+          {
+            "en": "Several prize-givings were held across the city to honor outstanding students and teachers.",
+            "role": "ext",
+            "zh": "全市举行了多场颁奖仪式，以表彰优秀学生和教师。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpraɪzˌɡɪvɪŋz/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prized": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "珍视的；珍贵的",
+          "en": "considered very valuable or important"
+        },
+        "sentences": [
+          {
+            "en": "This old watch is a prized possession of my grandfather.",
+            "role": "basic",
+            "zh": "这块旧手表是我祖父珍视的财物。"
+          },
+          {
+            "en": "The museum displays several prized paintings from the eighteenth century.",
+            "role": "ext",
+            "zh": "博物馆展出了几幅十八世纪的珍贵画作。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "珍视；珍藏（prize 的过去式和过去分词）",
+          "en": "past tense and past participle of prize; valued highly"
+        },
+        "sentences": [
+          {
+            "en": "She prized her grandmother's letters above all her other belongings.",
+            "role": "basic",
+            "zh": "她把祖母的信看得比其他所有财物都珍贵。"
+          },
+          {
+            "en": "The company has long prized loyalty among its employees.",
+            "role": "ext",
+            "zh": "这家公司长期以来一直珍视员工的忠诚。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/praɪzd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prizefighter": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "职业拳击手",
+          "en": "a professional boxer who fights for money"
+        },
+        "sentences": [
+          {
+            "en": "The prizefighter trains hard every day.",
+            "role": "basic",
+            "zh": "这位职业拳击手每天刻苦训练。"
+          },
+          {
+            "en": "Before becoming a prizefighter, he worked in a small factory to support his family.",
+            "role": "ext",
+            "zh": "在成为职业拳击手之前，他在一家小工厂工作以养家糊口。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpraɪzfaɪtə(r)/",
+      "us": "/ˈpraɪzfaɪtər/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prizes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "奖品；奖赏；奖金（prize 的复数）",
+          "en": "things given as rewards for winning or doing well; rewards or awards (plural of prize)"
+        },
+        "sentences": [
+          {
+            "en": "The school gives prizes to the best students.",
+            "role": "basic",
+            "zh": "学校给最优秀的学生颁发奖品。"
+          },
+          {
+            "en": "She has won several prizes for her science projects.",
+            "role": "ext",
+            "zh": "她因科学项目获得过几个奖项。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "珍视；重视（prize 的第三人称单数）",
+          "en": "values or treasures something highly (third-person singular of prize)"
+        },
+        "sentences": [
+          {
+            "en": "He prizes his family above everything else.",
+            "role": "basic",
+            "zh": "他把家庭看得比一切都重要。"
+          },
+          {
+            "en": "The company prizes creativity and teamwork.",
+            "role": "ext",
+            "zh": "这家公司重视创造力和团队合作。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/praɪzɪz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "book:mse-pet"
+  },
+  "prizewinner": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "获奖者；获奖人",
+          "en": "a person who has won a prize"
+        },
+        "sentences": [
+          {
+            "en": "She is a prizewinner in the writing contest.",
+            "role": "basic",
+            "zh": "她是这次写作比赛的获奖者。"
+          },
+          {
+            "en": "The young prizewinner thanked her teachers and parents for their support.",
+            "role": "ext",
+            "zh": "这位年轻的获奖者感谢老师和父母的支持。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpraɪzwɪnə/",
+      "us": "/ˈpraɪzwɪnər/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prizing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "珍视；高度重视（prize 的现在分词/动名词）",
+          "en": "present participle of prize: valuing or regarding something as very important"
+        },
+        "sentences": [
+          {
+            "en": "She is prizing her family time more than ever.",
+            "role": "basic",
+            "zh": "她现在比以往任何时候都更珍视与家人相处的时间。"
+          },
+          {
+            "en": "The company is prizing employee feedback as a key part of its development strategy.",
+            "role": "ext",
+            "zh": "这家公司正把员工反馈视为其发展战略的重要组成部分而高度重视。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpraɪzɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "st.louis": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "圣路易斯（美国密苏里州东部城市）",
+          "en": "a city in eastern Missouri, in the United States"
+        },
+        "sentences": [
+          {
+            "en": "St. Louis is a city in Missouri.",
+            "role": "basic",
+            "zh": "圣路易斯是密苏里州的一座城市。"
+          },
+          {
+            "en": "The Gateway Arch is one of the best-known landmarks in St. Louis.",
+            "role": "ext",
+            "zh": "大拱门是圣路易斯最著名的地标之一。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌseɪnt ˈluːɪs/"
+    },
+    "topic": "city",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

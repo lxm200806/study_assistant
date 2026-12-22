@@ -1,0 +1,64 @@
+{
+  "oscar wilde": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "奥斯卡·王尔德（19世纪爱尔兰作家、剧作家）",
+          "en": "Oscar Wilde, a 19th-century Irish writer and playwright"
+        },
+        "sentences": [
+          {
+            "en": "Oscar Wilde wrote many famous plays.",
+            "role": "basic",
+            "zh": "奥斯卡·王尔德写了许多著名的戏剧。"
+          },
+          {
+            "en": "Oscar Wilde is remembered for his clever and humorous writing.",
+            "role": "ext",
+            "zh": "奥斯卡·王尔德因其机智幽默的作品而被人铭记。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɒskə ˈwaɪld/",
+      "us": "/ˈɑːskər ˈwaɪld/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ostrich babysitter": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鸵鸟保姆（指在危险或困难面前只顾自己、不顾孩子的照看者）",
+          "en": "a caregiver who ignores danger or problems and looks after only themselves, not the children"
+        },
+        "sentences": [
+          {
+            "en": "The newspaper called the careless caregiver an ostrich babysitter.",
+            "role": "basic",
+            "zh": "报纸把那个粗心的照看者称为“鸵鸟保姆”。"
+          },
+          {
+            "en": "When the fire alarm rang, the ostrich babysitter ran outside alone and left the children behind.",
+            "role": "ext",
+            "zh": "火警响起时，那个“鸵鸟保姆”独自跑到外面，把孩子们留在了后面。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɒstrɪtʃ ˈbeɪbisɪtə/",
+      "us": "/ˈɑːstrɪtʃ ˈbeɪbisɪtər/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

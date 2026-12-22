@@ -1,0 +1,126 @@
+{
+  "moggies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "猫（尤指普通家猫，常含亲昵意味）",
+          "en": "cats, especially ordinary domestic cats, often used affectionately"
+        },
+        "sentences": [
+          {
+            "en": "My neighbour has two friendly moggies.",
+            "role": "basic",
+            "zh": "我的邻居有两只友好的猫。"
+          },
+          {
+            "en": "The old moggies in our street love sleeping in the sun.",
+            "role": "ext",
+            "zh": "我们街上的那些老猫喜欢在阳光下睡觉。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmɒɡiːz/",
+      "us": "/ˈmɑːɡiːz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "moggy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "猫（尤指家猫，英式英语非正式用语）",
+          "en": "a cat, especially a pet cat (informal, British English)"
+        },
+        "sentences": [
+          {
+            "en": "Our moggy likes to sleep on the sofa.",
+            "role": "basic",
+            "zh": "我们家的猫喜欢睡在沙发上。"
+          },
+          {
+            "en": "The old moggy wandered into the garden and curled up in the sun.",
+            "role": "ext",
+            "zh": "那只老猫溜进花园，蜷在阳光下打盹。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmɒɡi/",
+      "us": "/ˈmɑːɡi/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mogul": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大亨，巨头（尤指传媒、影视等行业的权势人物）；莫卧儿人（16至18世纪印度的穆斯林统治者）",
+          "en": "a very powerful and rich person, especially in the media or film industry; also a member of the Muslim dynasty that ruled India from the 16th to the 18th century"
+        },
+        "sentences": [
+          {
+            "en": "He became a media mogul after building a successful television network.",
+            "role": "basic",
+            "zh": "他建立了一个成功的电视网络后，成为了一名传媒大亨。"
+          },
+          {
+            "en": "The film mogul was known for taking risks on young directors and unconventional stories.",
+            "role": "ext",
+            "zh": "这位电影大亨以敢于在年轻导演和非传统故事上冒险而闻名。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈməʊgl/",
+      "us": "/ˈmoʊgl/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "moguls": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "雪上技巧项目；雪包（滑雪道上的隆起雪堆）",
+          "en": "bumps of snow on a ski slope, or the freestyle skiing event held on such a slope"
+        },
+        "sentences": [
+          {
+            "en": "The skier practiced on the moguls all morning.",
+            "role": "basic",
+            "zh": "这名滑雪者整个上午都在雪包上练习。"
+          },
+          {
+            "en": "In the moguls event, skiers must handle the bumps while performing jumps.",
+            "role": "ext",
+            "zh": "在雪上技巧项目中，滑雪者必须在做跳跃动作的同时应对雪包。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈməʊɡlz/",
+      "us": "/ˈmoʊɡlz/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "kg": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "千克；公斤",
+          "en": "abbreviation for kilogram or kilograms"
+        },
+        "sentences": [
+          {
+            "en": "This bag weighs two kg.",
+            "role": "basic",
+            "zh": "这个包重两千克。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌkeɪ ˈdʒiː/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "kg(=kilogram;kilogramme)": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "千克；公斤（kilogram 的缩写）",
+          "en": "abbreviation for kilogram, a unit of mass equal to 1,000 grams"
+        },
+        "sentences": [
+          {
+            "en": "This bag of rice weighs 5 kg.",
+            "role": "basic",
+            "zh": "这袋大米重5公斤。"
+          },
+          {
+            "en": "The airline allows passengers to carry up to 23 kg of luggage.",
+            "role": "ext",
+            "zh": "这家航空公司允许乘客携带最多23公斤的行李。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkɪləɡræm/",
+      "us": "/ˈkɪləˌɡræm/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

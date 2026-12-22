@@ -1,0 +1,126 @@
+{
+  "hoe": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "锄头（用于松土、除草的长柄农具）",
+          "en": "a long-handled garden tool with a flat blade, used for breaking up soil and removing weeds"
+        },
+        "sentences": [
+          {
+            "en": "She uses a hoe in the garden.",
+            "role": "basic",
+            "zh": "她在菜园里用锄头。"
+          },
+          {
+            "en": "Farmers who hoe between crop rows can control weeds while reducing their dependence on chemical herbicides.",
+            "role": "ext",
+            "zh": "在作物行间锄地的农民可以控制杂草，同时减少对化学除草剂的依赖。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/həʊ/",
+      "us": "/hoʊ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "hoed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用锄头挖；锄地（hoe 的过去式和过去分词）",
+          "en": "past tense and past participle of hoe; dug or worked with a hoe"
+        },
+        "sentences": [
+          {
+            "en": "He hoed the garden before planting the seeds.",
+            "role": "basic",
+            "zh": "他在播种前锄了花园的地。"
+          },
+          {
+            "en": "After the rain, the farmers hoed the wet soil to prepare it for the next crop.",
+            "role": "ext",
+            "zh": "雨后，农民们锄松湿润的土壤，为下一季作物做准备。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/həʊd/",
+      "us": "/hoʊd/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hoeing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "锄地；用锄头除草",
+          "en": "the act of using a hoe to remove weeds or loosen soil"
+        },
+        "sentences": [
+          {
+            "en": "Hoeing is hard work in the hot sun.",
+            "role": "basic",
+            "zh": "在烈日下锄地是件辛苦的活。"
+          },
+          {
+            "en": "After a morning of hoeing, the farmer stopped to rest under a tree.",
+            "role": "ext",
+            "zh": "锄了一上午地后，农夫停下来在树下休息。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhəʊɪŋ/",
+      "us": "/ˈhoʊɪŋ/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hoes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "锄头（hoe 的复数形式）",
+          "en": "plural of hoe; tools with a long handle and a flat blade, used for digging or loosening soil"
+        },
+        "sentences": [
+          {
+            "en": "The farmer keeps his hoes in the shed.",
+            "role": "basic",
+            "zh": "这位农民把锄头放在棚子里。"
+          },
+          {
+            "en": "After the rain, the workers used hoes to loosen the soil around the young plants.",
+            "role": "ext",
+            "zh": "雨后，工人们用锄头松了松幼苗周围的土。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/hoʊz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

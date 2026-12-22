@@ -1,0 +1,3112 @@
+{
+  "i make a snowman in winter.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "堆雪人",
+          "en": "to build a snowman out of snow"
+        },
+        "sentences": [
+          {
+            "en": "The children make a snowman in the park.",
+            "role": "basic",
+            "zh": "孩子们在公园里堆雪人。"
+          },
+          {
+            "en": "After the heavy snow, we decided to make a snowman in the garden.",
+            "role": "ext",
+            "zh": "大雪过后，我们决定在花园里堆雪人。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/meɪk ə ˈsnəʊmæn/",
+      "us": "/meɪk ə ˈsnoʊmæn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i mean": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我的意思是；我是说（用于解释或修正刚才的话）",
+          "en": "used to explain or correct what you have just said"
+        },
+        "sentences": [
+          {
+            "en": "I mean, this bag is too heavy for me.",
+            "role": "basic",
+            "zh": "我的意思是，这个包对我来说太重了。"
+          },
+          {
+            "en": "I mean, we don't have to finish it today, but it would be better if we did.",
+            "role": "ext",
+            "zh": "我是说，我们今天不一定非得完成它，但完成了会更好。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪ miːn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i miss you": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我想念你",
+          "en": "used to tell someone that you feel sad because they are not with you"
+        },
+        "sentences": [
+          {
+            "en": "I miss you, Mom.",
+            "role": "basic",
+            "zh": "妈妈，我想你。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪ mɪs juː/",
+      "us": "/aɪ mɪs ju/"
+    },
+    "topic": "emotion",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我是……；我（正在）……（I am 的缩略形式，后接身份、状态或动作）",
+          "en": "short form of 'I am', used before a name, identity, state, or -ing verb"
+        },
+        "sentences": [
+          {
+            "en": "I'm Li Ming, and I'm a student.",
+            "role": "basic",
+            "zh": "我是李明，我是一名学生。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪm/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm ... (years old).": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我……岁了。",
+          "en": "used to say how old you are"
+        },
+        "sentences": [
+          {
+            "en": "I'm ten years old.",
+            "role": "basic",
+            "zh": "我十岁了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪm ... (jɪəz əʊld)/",
+      "us": "/aɪm ... (jɪrz oʊld)/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm ... metres tall.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我……米高",
+          "en": "used to say how tall someone is, with a number of metres in the blank"
+        },
+        "sentences": [
+          {
+            "en": "I'm 1.65 metres tall.",
+            "role": "basic",
+            "zh": "我身高1.65米。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪm ˈmiːtəz tɔːl/",
+      "us": "/aɪm ˈmiːtərz tɔːl/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm ... years old.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我……岁；我……岁了",
+          "en": "used to say how old someone is"
+        },
+        "sentences": [
+          {
+            "en": "I'm ten years old.",
+            "role": "basic",
+            "zh": "我十岁了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪm jɜːz əʊld/",
+      "us": "/aɪm jɜːrz oʊld/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm afraid": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "恐怕；很遗憾（用于礼貌地说坏消息或不同意）",
+          "en": "used to politely say something unpleasant, disagree, or apologize"
+        },
+        "sentences": [
+          {
+            "en": "I'm afraid I can't come to your party.",
+            "role": "basic",
+            "zh": "恐怕我不能来参加你的聚会了。"
+          },
+          {
+            "en": "I'm afraid the train has already left, so we'll have to wait for the next one.",
+            "role": "ext",
+            "zh": "恐怕火车已经开走了，所以我们得等下一班。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪm əˈfreɪd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm afraid ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "恐怕……；很遗憾……（用于礼貌地说坏消息或表示不同意）",
+          "en": "used to politely say something unpleasant, disappointing, or to disagree"
+        },
+        "sentences": [
+          {
+            "en": "I'm afraid the shop is closed today.",
+            "role": "basic",
+            "zh": "恐怕这家商店今天关门了。"
+          },
+          {
+            "en": "I'm afraid I can't come to the meeting tomorrow because I have to take my mother to the hospital.",
+            "role": "ext",
+            "zh": "恐怕我明天不能来开会了，因为我得带我母亲去医院。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪm əˈfreɪd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm afraid i can't afford it": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我恐怕负担不起；恐怕我买不起",
+          "en": "a polite way of saying that you do not have enough money to pay for something"
+        },
+        "sentences": [
+          {
+            "en": "I'm afraid I can't afford it, so I'll buy a cheaper one.",
+            "role": "basic",
+            "zh": "我恐怕负担不起，所以我会买一个便宜点的。"
+          },
+          {
+            "en": "That laptop looks great, but I'm afraid I can't afford it on my current salary.",
+            "role": "ext",
+            "zh": "那台笔记本电脑看起来很棒，但以我现在的工资，我恐怕负担不起。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪm əˈfreɪd aɪ kɑːnt əˈfɔːd ɪt/",
+      "us": "/aɪm əˈfreɪd aɪ kænt əˈfɔːrd ɪt/"
+    },
+    "topic": "economy",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm afraid i'm approaching my limit": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "恐怕我快到极限了",
+          "en": "used to politely say that you are reaching the limit of what you can do or tolerate"
+        },
+        "sentences": [
+          {
+            "en": "I'm afraid I'm approaching my limit, so I need to stop and rest.",
+            "role": "basic",
+            "zh": "恐怕我快到极限了，所以我得停下来休息一下。"
+          },
+          {
+            "en": "After three hours of nonstop meetings, I'm afraid I'm approaching my limit and won't be able to focus on anything else today.",
+            "role": "ext",
+            "zh": "连续开了三个小时的会之后，恐怕我快到极限了，今天没法再集中精力做别的事了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪm əˈfreɪd aɪm əˈprəʊtʃɪŋ ˈmaɪ ˈlɪmɪt/",
+      "us": "/aɪm əˈfreɪd aɪm əˈproʊtʃɪŋ ˈmaɪ ˈlɪmɪt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm afraid that": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "恐怕……；很遗憾……（用于礼貌地表达坏消息或不同意见）",
+          "en": "used to politely say something unpleasant or to disagree"
+        },
+        "sentences": [
+          {
+            "en": "I'm afraid that I can't come to your party.",
+            "role": "basic",
+            "zh": "恐怕我不能来参加你的聚会了。"
+          },
+          {
+            "en": "I'm afraid that we won't be able to finish the project on time because of the bad weather.",
+            "role": "ext",
+            "zh": "由于天气不好，恐怕我们无法按时完成这个项目。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪm əˈfreɪd ðæt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm afraid that's where we have to differ": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "恐怕我们在这点上意见不同",
+          "en": "a polite way of saying that you disagree with someone on a particular point"
+        },
+        "sentences": [
+          {
+            "en": "I'm afraid that's where we have to differ.",
+            "role": "basic",
+            "zh": "恐怕我们在这点上意见不同。"
+          },
+          {
+            "en": "You think the plan will save money, but I'm afraid that's where we have to differ; I believe it will cost more in the long run.",
+            "role": "ext",
+            "zh": "你认为这个计划能省钱，但恐怕我们在这点上意见不同；我认为从长远来看它会更费钱。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪm əˈfreɪd ðæts weə(r) wiː hæv tə ˈdɪfə(r)/",
+      "us": "/aɪm əˈfreɪd ðæts wer wiː hæv tə ˈdɪfər/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm afraid you can't": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "恐怕你不能。",
+          "en": "a polite way of saying that someone is not allowed to do something"
+        },
+        "sentences": [
+          {
+            "en": "I'm afraid you can't take photos in this room.",
+            "role": "basic",
+            "zh": "恐怕你不能在这个房间里拍照。"
+          },
+          {
+            "en": "I'm afraid you can't park here after six o'clock, so you'll need to find another place.",
+            "role": "ext",
+            "zh": "恐怕六点以后你不能在这里停车，所以你得另找地方。"
+          }
+        ],
+        "pos": "sentence"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪm əˈfreɪd juː kɑːnt/",
+      "us": "/aɪm əˈfreɪd juː kænt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm an england team's fan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我是英格兰队的球迷。",
+          "en": "I support the England team; I am a fan of the England team."
+        },
+        "sentences": [
+          {
+            "en": "I'm a fan of the England team, so I watch their matches.",
+            "role": "basic",
+            "zh": "我是英格兰队的球迷，所以我会看他们的比赛。"
+          },
+          {
+            "en": "Whenever the England team plays, I'm a fan of the England team cheering from the stands.",
+            "role": "ext",
+            "zh": "每当英格兰队比赛时，我都会作为英格兰队的球迷在看台上加油。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪm ə fæn əv ði ˈɪŋɡlənd tiːm/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm an england team's fan.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "英格兰队的球迷",
+          "en": "a person who supports the England team"
+        },
+        "sentences": [
+          {
+            "en": "My brother is a fan of the England team.",
+            "role": "basic",
+            "zh": "我哥哥是英格兰队的球迷。"
+          },
+          {
+            "en": "She has been a fan of the England team since she watched her first match at school.",
+            "role": "ext",
+            "zh": "自从在学校看了第一场比赛后，她就一直是英格兰队的球迷。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə fæn əv ði ˈɪŋɡlənd tiːm/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm bored.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我觉得无聊。",
+          "en": "used to say that you feel bored or have nothing interesting to do"
+        },
+        "sentences": [
+          {
+            "en": "I'm bored, so let's play a game.",
+            "role": "basic",
+            "zh": "我觉得无聊，所以我们玩个游戏吧。"
+          },
+          {
+            "en": "I'm bored with waiting for the bus, so I'll walk home instead.",
+            "role": "ext",
+            "zh": "等公交车等得我都烦了，所以我还是走回家吧。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈaɪm ˈbɔːd/",
+      "us": "/ˈaɪm ˈbɔːrd/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm calling to ask": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我打电话来是想问……",
+          "en": "used to say that you are calling in order to ask a question"
+        },
+        "sentences": [
+          {
+            "en": "I'm calling to ask about the price of the tickets.",
+            "role": "basic",
+            "zh": "我打电话来是想问一下票价。"
+          },
+          {
+            "en": "I'm calling to ask whether the meeting has been moved to Friday afternoon.",
+            "role": "ext",
+            "zh": "我打电话来是想问一下会议是否改到了周五下午。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪm ˈkɔːlɪŋ tuː ɑːsk/",
+      "us": "/aɪm ˈkɔːlɪŋ tuː æsk/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm coming": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我来了；我马上到",
+          "en": "used to say that you are on your way or about to arrive"
+        },
+        "sentences": [
+          {
+            "en": "I'm coming! Wait for me.",
+            "role": "basic",
+            "zh": "我来了！等等我。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪm ˈkʌmɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm doing well": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我很好；我过得不错（用于回答近况询问，表示身体或生活状况良好）",
+          "en": "used to say that you are well or that your life is going well"
+        },
+        "sentences": [
+          {
+            "en": "Thanks for asking — I'm doing well.",
+            "role": "basic",
+            "zh": "谢谢你的关心——我很好。"
+          },
+          {
+            "en": "My parents often worry about me, but I'm doing well at university and enjoying my courses.",
+            "role": "ext",
+            "zh": "父母常常担心我，但我在大学里过得不错，也很喜欢我的课程。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪm ˈduːɪŋ wel/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm fine": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我很好；我没事",
+          "en": "used to say that you are well or okay"
+        },
+        "sentences": [
+          {
+            "en": "I'm fine, thank you.",
+            "role": "basic",
+            "zh": "我很好，谢谢你。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪm faɪn/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm fine too": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我也很好",
+          "en": "used to say that you are also fine, especially in reply to someone who says they are fine"
+        },
+        "sentences": [
+          {
+            "en": "I'm fine too, thank you.",
+            "role": "basic",
+            "zh": "我也很好，谢谢你。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪm faɪn tuː/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm fine too.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我也很好。",
+          "en": "used to say that you are also fine, especially in reply to someone who says they are fine"
+        },
+        "sentences": [
+          {
+            "en": "I'm fine too, thank you.",
+            "role": "basic",
+            "zh": "我也很好，谢谢你。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪm faɪn tuː/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm fine, thank you": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我很好，谢谢。",
+          "en": "a polite reply saying that you are well and thanking the person who asked"
+        },
+        "sentences": [
+          {
+            "en": "I'm fine, thank you. How are you?",
+            "role": "basic",
+            "zh": "我很好，谢谢。你好吗？"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪm faɪn θæŋk juː/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm fine, thanks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我很好，谢谢。",
+          "en": "a polite reply saying that you are well, followed by thanks"
+        },
+        "sentences": [
+          {
+            "en": "“How are you?” “I'm fine, thanks.”",
+            "role": "basic",
+            "zh": "“你好吗？”“我很好，谢谢。”"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪm faɪn, θæŋks/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm fine.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我很好。",
+          "en": "a common reply meaning that you are well or okay"
+        },
+        "sentences": [
+          {
+            "en": "I'm fine, thank you.",
+            "role": "basic",
+            "zh": "我很好，谢谢你。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪm faɪn/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm fine. and you": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我很好，你呢？",
+          "en": "a polite reply saying that you are well, followed by asking about the other person"
+        },
+        "sentences": [
+          {
+            "en": "I'm fine. And you?",
+            "role": "basic",
+            "zh": "我很好。你呢？"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪm faɪn ænd juː/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm finished": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我做完了；我完成了",
+          "en": "used to say that you have finished doing something"
+        },
+        "sentences": [
+          {
+            "en": "I'm finished with my homework.",
+            "role": "basic",
+            "zh": "我的作业做完了。"
+          },
+          {
+            "en": "Don't worry, I'm finished with the report, so we can leave now.",
+            "role": "ext",
+            "zh": "别担心，报告我已经做完了，所以我们现在可以走了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪm ˈfɪnɪʃt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm from": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我来自……；我是……人",
+          "en": "used to say where you come from or where you were born"
+        },
+        "sentences": [
+          {
+            "en": "I'm from China.",
+            "role": "basic",
+            "zh": "我来自中国。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪm frəm/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm from ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我来自……；我是……人",
+          "en": "used to say where you come from or where you were born or grew up"
+        },
+        "sentences": [
+          {
+            "en": "I'm from China.",
+            "role": "basic",
+            "zh": "我来自中国。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪm frəm/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm from sydney.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我来自悉尼。",
+          "en": "I come from Sydney."
+        },
+        "sentences": [
+          {
+            "en": "Hi, I'm from Sydney.",
+            "role": "basic",
+            "zh": "你好，我来自悉尼。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪm frəm ˈsɪdni/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm full": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我吃饱了",
+          "en": "used to say that you have eaten enough and do not want more food"
+        },
+        "sentences": [
+          {
+            "en": "No more rice for me, thanks. I'm full.",
+            "role": "basic",
+            "zh": "我不要米饭了，谢谢。我吃饱了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪm fʊl/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm glad you like it": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "很高兴你喜欢它",
+          "en": "used to say that you are pleased that someone likes something"
+        },
+        "sentences": [
+          {
+            "en": "I'm glad you like it. It's a gift for you.",
+            "role": "basic",
+            "zh": "很高兴你喜欢它。这是给你的礼物。"
+          },
+          {
+            "en": "I'm glad you like it, because I spent a long time choosing it for your birthday.",
+            "role": "ext",
+            "zh": "很高兴你喜欢它，因为我花了很长时间为你的生日挑选它。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪm ɡlæd juː laɪk ɪt/",
+      "us": "/aɪm ɡlæd ju laɪk ɪt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm glad you like it.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "很高兴你喜欢它。",
+          "en": "used to say that you are pleased that someone likes something"
+        },
+        "sentences": [
+          {
+            "en": "I'm glad you like it. It's a gift for you.",
+            "role": "basic",
+            "zh": "很高兴你喜欢它。这是给你的礼物。"
+          },
+          {
+            "en": "I'm glad you like it—I wasn't sure whether the color would suit your room.",
+            "role": "ext",
+            "zh": "很高兴你喜欢它——我之前不确定这个颜色是否适合你的房间。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪm ɡlæd jə laɪk ɪt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm going to join": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我要加入……；我打算参加……",
+          "en": "used to say that you intend to become a member of or take part in something"
+        },
+        "sentences": [
+          {
+            "en": "I'm going to join the school music club this term.",
+            "role": "basic",
+            "zh": "这学期我要加入学校的音乐社团。"
+          },
+          {
+            "en": "I'm going to join my colleagues for the team-building activity after work.",
+            "role": "ext",
+            "zh": "下班后我打算和同事们一起参加团建活动。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪm ˈɡəʊɪŋ tu dʒɔɪn/",
+      "us": "/aɪm ˈɡoʊɪŋ tu dʒɔɪn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm going to play football.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我要去踢足球。",
+          "en": "I am going to play football."
+        },
+        "sentences": [
+          {
+            "en": "I'm going to play football after school.",
+            "role": "basic",
+            "zh": "放学后我要去踢足球。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪm ˈɡəʊɪŋ tə pleɪ ˈfʊtbɔːl/",
+      "us": "/aɪm ˈɡoʊɪŋ tə pleɪ ˈfʊtbɔːl/"
+    },
+    "topic": "sport",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm good": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我很好；不用了（用于婉拒）",
+          "en": "used to say that you are fine, or to politely refuse an offer"
+        },
+        "sentences": [
+          {
+            "en": "I'm good, thanks. I don't need any more coffee.",
+            "role": "basic",
+            "zh": "我很好，谢谢。我不需要更多咖啡了。"
+          },
+          {
+            "en": "When the waiter asked if I wanted dessert, I smiled and said, \"I'm good, thanks.\"",
+            "role": "ext",
+            "zh": "服务员问我要不要甜点时，我笑着说：“不用了，谢谢。”"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪm ɡʊd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm good.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我很好；不用了，谢谢（用于婉拒）",
+          "en": "I am fine; no, thank you (used to decline an offer)"
+        },
+        "sentences": [
+          {
+            "en": "I'm good, thanks. I don't need anything else.",
+            "role": "basic",
+            "zh": "我很好，谢谢。我不需要别的了。"
+          },
+          {
+            "en": "When the waiter asked if I wanted dessert, I smiled and said, \"I'm good, thanks.\"",
+            "role": "ext",
+            "zh": "服务员问我要不要甜点时，我笑着说：“不用了，谢谢。”"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪm ɡʊd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm good.oh, for that": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我很好；不用了（口语，表示自己没问题或婉拒）",
+          "en": "used to say that you are fine or do not need anything"
+        },
+        "sentences": [
+          {
+            "en": "I'm good, thanks. I don't need any more coffee.",
+            "role": "basic",
+            "zh": "我很好，谢谢。我不需要再喝咖啡了。"
+          },
+          {
+            "en": "When the waiter asked if I wanted dessert, I smiled and said, \"I'm good, thanks.\"",
+            "role": "ext",
+            "zh": "服务员问我要不要甜点时，我笑着说：“不用了，谢谢。”"
+          }
+        ],
+        "pos": "phr."
+      },
+      {
+        "meaning": {
+          "zh": "哦，至于那件事……（口语，用于引出对某事的看法）",
+          "en": "used in speech to introduce a comment about that matter"
+        },
+        "sentences": [
+          {
+            "en": "Oh, for that, you should ask the teacher.",
+            "role": "basic",
+            "zh": "哦，至于那件事，你应该问老师。"
+          },
+          {
+            "en": "Oh, for that problem, I think we need a completely different plan.",
+            "role": "ext",
+            "zh": "哦，至于那个问题，我觉得我们需要一个完全不同的计划。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪm ɡʊd/; /əʊ fɔː ðæt/",
+      "us": "/aɪm ɡʊd/; /oʊ fɔːr ðæt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm great, thanks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我很好，谢谢",
+          "en": "a polite reply saying that you are fine, followed by thanks"
+        },
+        "sentences": [
+          {
+            "en": "I'm great, thanks. How are you?",
+            "role": "basic",
+            "zh": "我很好，谢谢。你好吗？"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪm ɡreɪt, θæŋks/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm great,thanks.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我很好，谢谢。",
+          "en": "a polite reply saying that you are fine, followed by thanks"
+        },
+        "sentences": [
+          {
+            "en": "I'm great, thanks. How are you?",
+            "role": "basic",
+            "zh": "我很好，谢谢。你好吗？"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪm ɡreɪt θæŋks/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm here if you want to talk": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你想聊的话，我就在这里（表示愿意倾听和陪伴）",
+          "en": "used to tell someone you are available to listen if they want to talk"
+        },
+        "sentences": [
+          {
+            "en": "I'm here if you want to talk.",
+            "role": "basic",
+            "zh": "你想聊的话，我就在这里。"
+          },
+          {
+            "en": "You don't have to explain everything right now—I'm here if you want to talk.",
+            "role": "ext",
+            "zh": "你现在不必解释所有事情——如果你想聊，我就在这里。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪm hɪə(r) ɪf juː wɒnt tə tɔːk/",
+      "us": "/aɪm hɪr ɪf ju wɑːnt tə tɔːk/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm home": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我回来了；我到家了",
+          "en": "used to say that you have arrived home"
+        },
+        "sentences": [
+          {
+            "en": "I'm home! Where is everyone?",
+            "role": "basic",
+            "zh": "我回来了！大家都在哪儿？"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪm həʊm/",
+      "us": "/aɪm hoʊm/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm home.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我回来了。",
+          "en": "a greeting said when you arrive home"
+        },
+        "sentences": [
+          {
+            "en": "I'm home!",
+            "role": "basic",
+            "zh": "我回来了！"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪm həʊm/",
+      "us": "/aɪm hoʊm/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm hungry": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我饿了。",
+          "en": "I feel hungry; I need food."
+        },
+        "sentences": [
+          {
+            "en": "I'm hungry, so let's have lunch now.",
+            "role": "basic",
+            "zh": "我饿了，所以我们现在吃午饭吧。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪm ˈhʌŋɡri/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm late": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我迟到了；我来晚了",
+          "en": "used to say that you have arrived after the expected or arranged time"
+        },
+        "sentences": [
+          {
+            "en": "Sorry, I'm late.",
+            "role": "basic",
+            "zh": "对不起，我迟到了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪm leɪt/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm looking for some fruit": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我在找一些水果。",
+          "en": "I am trying to find some fruit."
+        },
+        "sentences": [
+          {
+            "en": "I'm looking for some fruit for my lunch.",
+            "role": "basic",
+            "zh": "我在找一些水果当午饭。"
+          },
+          {
+            "en": "Excuse me, I'm looking for some fruit that is easy to carry on the train.",
+            "role": "ext",
+            "zh": "打扰一下，我在找一些方便带上火车的水果。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪm ˈlʊkɪŋ fɔːr səm fruːt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm looking for some fruit.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我想买些水果。",
+          "en": "I want to buy some fruit."
+        },
+        "sentences": [
+          {
+            "en": "Excuse me, I'm looking for some fruit.",
+            "role": "basic",
+            "zh": "打扰一下，我想买些水果。"
+          },
+          {
+            "en": "I'm looking for some fruit for the party, so could you show me what's fresh today?",
+            "role": "ext",
+            "zh": "我想为聚会买些水果，你能给我看看今天有什么新鲜的吗？"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪm ˈlʊkɪŋ fɔːr sʌm fruːt/",
+      "us": "/aɪm ˈlʊkɪŋ fɔr sʌm frut/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm new here": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我是新来的；我刚到这里",
+          "en": "used to say that you have just arrived or started in a place and are not familiar with it"
+        },
+        "sentences": [
+          {
+            "en": "Hi, I'm new here. Can you tell me where the classroom is?",
+            "role": "basic",
+            "zh": "你好，我是新来的。你能告诉我教室在哪里吗？"
+          },
+          {
+            "en": "I'm new here, so I'm still learning how things work in this office.",
+            "role": "ext",
+            "zh": "我是新来的，所以还在熟悉这个办公室的运作方式。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪm njuː hɪə(r)/",
+      "us": "/aɪm nuː hɪr/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm new here.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我是新来的。",
+          "en": "used to say that you have just arrived or started in a place and are not familiar with it"
+        },
+        "sentences": [
+          {
+            "en": "Hi, I'm new here.",
+            "role": "basic",
+            "zh": "你好，我是新来的。"
+          },
+          {
+            "en": "I'm new here, so could you tell me where the meeting room is?",
+            "role": "ext",
+            "zh": "我是新来的，你能告诉我会议室在哪里吗？"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪm ˈnjuː hɪə/",
+      "us": "/aɪm ˈnuː hɪr/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm not ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我不是…；我不…",
+          "en": "used to say that you are not someone or something, or that you do not do something"
+        },
+        "sentences": [
+          {
+            "en": "I'm not a teacher.",
+            "role": "basic",
+            "zh": "我不是老师。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪm nɒt/",
+      "us": "/aɪm nɑːt/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm not so sure! what if ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我不太确定！要是……怎么办？",
+          "en": "used to express doubt or hesitation, followed by a question about a possible problem or consequence"
+        },
+        "sentences": [
+          {
+            "en": "I'm not so sure! What if we miss the last bus?",
+            "role": "basic",
+            "zh": "我不太确定！要是我们错过了末班车怎么办？"
+          },
+          {
+            "en": "I'm not so sure! What if the meeting runs late and we can't catch the train?",
+            "role": "ext",
+            "zh": "我不太确定！要是会议拖到很晚，我们赶不上火车怎么办？"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪm nɒt səʊ ʃʊə(r) wɒt ɪf/",
+      "us": "/aɪm nɑːt soʊ ʃʊr wʌt ɪf/"
+    },
+    "topic": "thinking",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm nothing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我什么都不是；我是无名小卒。",
+          "en": "used to say that one is unimportant or has no status"
+        },
+        "sentences": [
+          {
+            "en": "Don't listen to him—I'm nothing to him.",
+            "role": "basic",
+            "zh": "别听他的——我对他来说什么都不是。"
+          },
+          {
+            "en": "After the scandal, he felt that I'm nothing in the eyes of the public.",
+            "role": "ext",
+            "zh": "丑闻之后，他觉得在公众眼里自己什么都不是。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪm ˈnʌθɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm ok": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我没事；我还好。",
+          "en": "used to say that you are fine, not hurt, or not in trouble"
+        },
+        "sentences": [
+          {
+            "en": "Don't worry, I'm OK.",
+            "role": "basic",
+            "zh": "别担心，我没事。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪm ˌəʊˈkeɪ/",
+      "us": "/aɪm ˌoʊˈkeɪ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm ok.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我没事；我还好。",
+          "en": "used to say that you are fine or not hurt"
+        },
+        "sentences": [
+          {
+            "en": "Don't worry, I'm OK.",
+            "role": "basic",
+            "zh": "别担心，我没事。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪm ˌəʊˈkeɪ/",
+      "us": "/aɪm ˌoʊˈkeɪ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm so excited": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我太激动了；我太兴奋了",
+          "en": "used to say that you feel very excited or eager about something"
+        },
+        "sentences": [
+          {
+            "en": "I'm so excited about the trip!",
+            "role": "basic",
+            "zh": "我对这次旅行太兴奋了！"
+          },
+          {
+            "en": "I'm so excited that I can hardly sleep tonight.",
+            "role": "ext",
+            "zh": "我太兴奋了，今晚几乎睡不着。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪm səʊ ɪkˈsaɪtɪd/",
+      "us": "/aɪm soʊ ɪkˈsaɪtɪd/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm someone's": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我是某人的……",
+          "en": "used to say that you are a particular person's relative, friend, etc."
+        },
+        "sentences": [
+          {
+            "en": "I'm someone's sister, so I have to look after her.",
+            "role": "basic",
+            "zh": "我是某人的姐姐，所以我得照顾她。"
+          },
+          {
+            "en": "When I introduce myself, I often say, \"I'm someone's friend,\" but I never say whose.",
+            "role": "ext",
+            "zh": "自我介绍时，我常说“我是某人的朋友”，但从不说出是谁的。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪm ˈsʌmwʌnz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm someone's ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我是某人的……（用于说明自己与某人的关系或身份）",
+          "en": "used to say that you are a particular person's relative, friend, employee, etc."
+        },
+        "sentences": [
+          {
+            "en": "I'm someone's sister, so I have to look after her.",
+            "role": "basic",
+            "zh": "我是某人的姐姐，所以我得照顾她。"
+          },
+          {
+            "en": "When I introduce myself at work, I often say, \"I'm someone's assistant,\" to make my role clear.",
+            "role": "ext",
+            "zh": "在工作中自我介绍时，我常说“我是某人的助理”，以便说明自己的角色。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪm ˈsʌmwʌnz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm sorry": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对不起；抱歉",
+          "en": "used to apologize or express regret"
+        },
+        "sentences": [
+          {
+            "en": "I'm sorry, I'm late.",
+            "role": "basic",
+            "zh": "对不起，我迟到了。"
+          }
+        ],
+        "pos": "interj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪm ˈsɒri/",
+      "us": "/aɪm ˈsɑːri/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm sorry to hear that": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "听到这个消息我很难过；真替你感到难过",
+          "en": "used to express sympathy when someone tells you bad news"
+        },
+        "sentences": [
+          {
+            "en": "I'm sorry to hear that you lost your job.",
+            "role": "basic",
+            "zh": "听说你失业了，我很难过。"
+          },
+          {
+            "en": "I'm sorry to hear that your flight was canceled, but we can help you book another one.",
+            "role": "ext",
+            "zh": "听说你的航班取消了，我很难过，不过我们可以帮你再订一班。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪm ˈsɒri tuː hɪə ðæt/",
+      "us": "/aɪm ˈsɑːri tuː hɪr ðæt/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm sorry, mum": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对不起，妈妈",
+          "en": "an apology said to one's mother"
+        },
+        "sentences": [
+          {
+            "en": "I'm sorry, Mum. I broke your cup.",
+            "role": "basic",
+            "zh": "对不起，妈妈。我打碎了你的杯子。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪm ˈsɒri, mʌm/",
+      "us": "/aɪm ˈsɑːri, mʌm/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm sorry.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对不起；很抱歉",
+          "en": "used to apologize or to express regret"
+        },
+        "sentences": [
+          {
+            "en": "I'm sorry, I'm late.",
+            "role": "basic",
+            "zh": "对不起，我迟到了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪm ˈsɒri/",
+      "us": "/aɪm ˈsɑːri/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm sorry. / sorry.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对不起；抱歉",
+          "en": "used to apologize or express regret"
+        },
+        "sentences": [
+          {
+            "en": "I'm sorry, I'm late.",
+            "role": "basic",
+            "zh": "对不起，我迟到了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪm ˈsɒri/",
+      "us": "/aɪm ˈsɑːri/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm ten years old": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我十岁。",
+          "en": "used to say that the speaker is ten years old"
+        },
+        "sentences": [
+          {
+            "en": "I'm ten years old, and I'm in Grade Four.",
+            "role": "basic",
+            "zh": "我十岁，上四年级。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪm ten jɪəz əʊld/",
+      "us": "/aɪm ten jɪrz oʊld/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm the opposite of okay": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我一点也不好；我完全不好",
+          "en": "I am not okay at all; I am the exact opposite of fine."
+        },
+        "sentences": [
+          {
+            "en": "I'm the opposite of okay today, so I'm staying home.",
+            "role": "basic",
+            "zh": "我今天一点也不好，所以我要待在家里。"
+          },
+          {
+            "en": "After the bad news, I'm the opposite of okay, but I don't want to talk about it yet.",
+            "role": "ext",
+            "zh": "听到那个坏消息后，我一点也不好，但我还不想谈这件事。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪm ði ˈɒpəzɪt əv əʊˈkeɪ/",
+      "us": "/aɪm ði ˈɑːpəzɪt əv oʊˈkeɪ/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm thirsty": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我渴了",
+          "en": "used to say that you feel thirsty and need to drink something"
+        },
+        "sentences": [
+          {
+            "en": "I'm thirsty. Can I have some water?",
+            "role": "basic",
+            "zh": "我渴了。我可以喝点水吗？"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪm ˈθɜːsti/",
+      "us": "/aɪm ˈθɜːrsti/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm very well": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我很好；我身体很好",
+          "en": "a polite way of saying that you are well or in good health"
+        },
+        "sentences": [
+          {
+            "en": "I'm very well, thank you.",
+            "role": "basic",
+            "zh": "我很好，谢谢你。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪm ˈveri wel/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'm...years old": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我……岁；我……岁了",
+          "en": "used to say how old someone is"
+        },
+        "sentences": [
+          {
+            "en": "I'm ten years old.",
+            "role": "basic",
+            "zh": "我十岁了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪm ... jɪəz əʊld/",
+      "us": "/aɪm ... jɪrz oʊld/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i.m. pei": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "贝聿铭（华裔美国建筑师）",
+          "en": "I. M. Pei, a Chinese-American architect"
+        },
+        "sentences": [
+          {
+            "en": "I. M. Pei designed the glass pyramid at the Louvre.",
+            "role": "basic",
+            "zh": "贝聿铭设计了卢浮宫的玻璃金字塔。"
+          },
+          {
+            "en": "I. M. Pei's buildings are known for their bold geometry and elegant use of light.",
+            "role": "ext",
+            "zh": "贝聿铭的建筑以大胆的几何造型和对光线的优雅运用而闻名。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌaɪ em ˈpeɪ/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "imaginary film": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "虚构的电影；想象中的电影",
+          "en": "a film that is imagined or invented rather than real"
+        },
+        "sentences": [
+          {
+            "en": "The children made up an imaginary film about a talking dog.",
+            "role": "basic",
+            "zh": "孩子们编了一部关于会说话的狗的虚构电影。"
+          },
+          {
+            "en": "In her essay, she described an imaginary film that explores life on Mars.",
+            "role": "ext",
+            "zh": "在她的文章中，她描述了一部探索火星生活的虚构电影。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪˈmædʒɪnəri fɪlm/",
+      "us": "/ɪˈmædʒɪneri fɪlm/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "imagine doing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "想象做某事；设想做某事",
+          "en": "to picture or think about doing something"
+        },
+        "sentences": [
+          {
+            "en": "I can't imagine doing this job without a computer.",
+            "role": "basic",
+            "zh": "我无法想象没有电脑做这份工作。"
+          },
+          {
+            "en": "She finds it hard to imagine doing the same thing every day for years.",
+            "role": "ext",
+            "zh": "她觉得很难想象多年如一日地做同样的事情。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪˈmædʒɪn ˈduːɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "imagine doing sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "想象做某事；设想做某事",
+          "en": "to form a mental picture or idea of doing something"
+        },
+        "sentences": [
+          {
+            "en": "I can't imagine living in a big city.",
+            "role": "basic",
+            "zh": "我无法想象住在大城市里。"
+          },
+          {
+            "en": "Can you imagine doing this job without any training?",
+            "role": "ext",
+            "zh": "你能想象没有任何培训就做这份工作吗？"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪˈmædʒɪn ˈduːɪŋ ˈsʌmθɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "imagine myself walking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "想象自己在走路",
+          "en": "to picture oneself walking"
+        },
+        "sentences": [
+          {
+            "en": "I like to imagine myself walking along the beach.",
+            "role": "basic",
+            "zh": "我喜欢想象自己沿着海滩散步。"
+          },
+          {
+            "en": "Before the interview, she tried to imagine myself walking into the room calmly, but she still felt nervous.",
+            "role": "ext",
+            "zh": "面试前，她试着想象自己平静地走进房间，但还是感到紧张。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪˈmædʒɪn maɪˈself ˈwɔːkɪŋ/",
+      "us": "/ɪˈmædʒɪn maɪˈself ˈwɑːkɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "imagine sb. doing sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "想象某人做某事",
+          "en": "to picture in your mind someone doing something"
+        },
+        "sentences": [
+          {
+            "en": "I can imagine my sister singing on a big stage.",
+            "role": "basic",
+            "zh": "我能想象我姐姐在大舞台上唱歌。"
+          },
+          {
+            "en": "It is hard to imagine him working quietly in an office all day, because he is always so energetic.",
+            "role": "ext",
+            "zh": "很难想象他一整天安静地在办公室工作，因为他总是精力充沛。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪˈmædʒɪn ˈsʌmbədi ˈduːɪŋ ˈsʌmθɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "imagine sb. doing sth.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "想象某人做某事",
+          "en": "to picture in your mind someone doing something"
+        },
+        "sentences": [
+          {
+            "en": "I can imagine my sister singing on a big stage.",
+            "role": "basic",
+            "zh": "我能想象我姐姐在大舞台上唱歌。"
+          },
+          {
+            "en": "It is hard to imagine him living in a small village after working in the city for years.",
+            "role": "ext",
+            "zh": "他在城市工作多年后，很难想象他会住在小村庄里。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪˈmædʒɪn ˈsʌmbədi ˈduːɪŋ ˈsʌmθɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "immune system": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "免疫系统；生物体内抵御病原体、保护身体的防御系统",
+          "en": "the body's system that protects it against disease and infection"
+        },
+        "sentences": [
+          {
+            "en": "A healthy immune system helps your body fight illness.",
+            "role": "basic",
+            "zh": "健康的免疫系统有助于身体抵抗疾病。"
+          },
+          {
+            "en": "Sleep and a balanced diet can support the immune system, while long-term stress may weaken it.",
+            "role": "ext",
+            "zh": "睡眠和均衡饮食可以支持免疫系统，而长期压力可能会削弱它。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪˈmjuːn ˌsɪstəm/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "immune systems": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "免疫系统（复数）",
+          "en": "the body systems that protect against disease"
+        },
+        "sentences": [
+          {
+            "en": "Healthy food helps our immune systems stay strong.",
+            "role": "basic",
+            "zh": "健康的食物有助于我们的免疫系统保持强健。"
+          },
+          {
+            "en": "Scientists are studying how sleep affects people's immune systems.",
+            "role": "ext",
+            "zh": "科学家正在研究睡眠如何影响人们的免疫系统。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪˈmjuːn ˈsɪstəmz/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "imperative sentence": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "祈使句",
+          "en": "a sentence that gives a command, instruction, or request"
+        },
+        "sentences": [
+          {
+            "en": "Open the door is an imperative sentence.",
+            "role": "basic",
+            "zh": "“Open the door”是一个祈使句。"
+          },
+          {
+            "en": "The teacher asked us to turn each imperative sentence into a polite request.",
+            "role": "ext",
+            "zh": "老师让我们把每个祈使句改写成礼貌的请求。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪmˈperətɪv ˈsentəns/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "imperial court": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "皇家宫廷；帝国宫廷",
+          "en": "the royal court of an empire, including the emperor and the people who serve or advise him"
+        },
+        "sentences": [
+          {
+            "en": "The imperial court was full of officials and servants.",
+            "role": "basic",
+            "zh": "皇家宫廷里满是官员和仆人。"
+          },
+          {
+            "en": "Many artists hoped to gain the favor of the imperial court by presenting their works there.",
+            "role": "ext",
+            "zh": "许多艺术家希望通过向皇家宫廷献上作品来获得青睐。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪmˈpɪəriəl kɔːt/",
+      "us": "/ɪmˈpɪriəl kɔːrt/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "imperial palaces of the ming and qing dynasties in beijing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "北京明清故宫",
+          "en": "the imperial palace complex in Beijing used by the Ming and Qing dynasties"
+        },
+        "sentences": [
+          {
+            "en": "The imperial palaces of the Ming and Qing dynasties in Beijing are a famous historical site.",
+            "role": "basic",
+            "zh": "北京明清故宫是一处著名的历史遗址。"
+          },
+          {
+            "en": "Visitors can learn about court life by exploring the imperial palaces of the Ming and Qing dynasties in Beijing.",
+            "role": "ext",
+            "zh": "游客可以通过参观北京明清故宫了解宫廷生活。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪmˈpɪəriəl ˈpælɪsɪz əv ðə mɪŋ ənd tʃɪŋ ˈdaɪnəstiz ɪn ˈbeɪdʒɪŋ/",
+      "us": "/ɪmˈpɪriəl ˈpælɪsɪz əv ðə mɪŋ ənd tʃɪŋ ˈdaɪnəstiz ɪn ˈbeɪdʒɪŋ/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "import and export corporation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "进出口公司",
+          "en": "a company that buys and sells goods with other countries"
+        },
+        "sentences": [
+          {
+            "en": "My uncle works for an import and export corporation.",
+            "role": "basic",
+            "zh": "我叔叔在一家进出口公司工作。"
+          },
+          {
+            "en": "The import and export corporation signed a new contract with a foreign supplier last week.",
+            "role": "ext",
+            "zh": "这家进出口公司上周与一家外国供应商签订了一份新合同。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɪmpɔːt ənd ˈekspɔːt ˌkɔːpəˈreɪʃn/",
+      "us": "/ˈɪmpɔːrt ənd ˈekspɔːrt ˌkɔːrpəˈreɪʃn/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "import duty risk": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "进口关税险",
+          "en": "insurance covering the risk that imported goods may be subject to import duties"
+        },
+        "sentences": [
+          {
+            "en": "The company bought import duty risk insurance for its goods.",
+            "role": "basic",
+            "zh": "这家公司为货物购买了进口关税险。"
+          },
+          {
+            "en": "Before shipping the machinery abroad, the exporter arranged import duty risk cover to protect against unexpected customs charges.",
+            "role": "ext",
+            "zh": "在将机械运往国外之前，出口商安排了进口关税险，以防意外产生的海关费用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɪmpɔːt ˈdjuːti rɪsk/",
+      "us": "/ˈɪmpɔːrt ˈduːti rɪsk/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "important moment": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重要时刻",
+          "en": "a moment that is significant or important"
+        },
+        "sentences": [
+          {
+            "en": "Graduation was an important moment for my family.",
+            "role": "basic",
+            "zh": "毕业对我的家人来说是一个重要时刻。"
+          },
+          {
+            "en": "The signing of the agreement was an important moment in the history of the two countries.",
+            "role": "ext",
+            "zh": "签署这项协议是两国历史上的一个重要时刻。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪmˈpɔːtnt ˈməʊmənt/",
+      "us": "/ɪmˈpɔːrtnt ˈmoʊmənt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "imported potatoes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "进口土豆",
+          "en": "potatoes brought into a country from abroad"
+        },
+        "sentences": [
+          {
+            "en": "The shop sells imported potatoes from Egypt.",
+            "role": "basic",
+            "zh": "这家商店出售来自埃及的进口土豆。"
+          },
+          {
+            "en": "Because of the bad harvest, supermarkets had to rely on imported potatoes to keep prices stable.",
+            "role": "ext",
+            "zh": "由于收成不好，超市不得不依靠进口土豆来稳定价格。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪmˈpɔːtɪd pəˈteɪtəʊz/",
+      "us": "/ɪmˈpɔːrtɪd pəˈteɪtoʊz/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "impose ... on": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "把…强加于；对…征收（税、费用等）",
+          "en": "to force something such as a rule, tax, or opinion on someone or something"
+        },
+        "sentences": [
+          {
+            "en": "The school imposes a strict rule on students.",
+            "role": "basic",
+            "zh": "学校对学生实行严格的规定。"
+          },
+          {
+            "en": "The government imposed a new tax on imported cars.",
+            "role": "ext",
+            "zh": "政府对进口汽车征收了一项新税。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪmˈpəʊz ɒn/",
+      "us": "/ɪmˈpoʊz ɑːn/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "impose sth. on sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "把…强加于某人；强迫某人接受或承担某事物",
+          "en": "to force someone to accept or bear something, especially something unwelcome or burdensome"
+        },
+        "sentences": [
+          {
+            "en": "The teacher imposed extra homework on the students.",
+            "role": "basic",
+            "zh": "老师把额外的作业强加给了学生们。"
+          },
+          {
+            "en": "The new manager imposed strict rules on the team without asking for their opinions.",
+            "role": "ext",
+            "zh": "新经理没有征求团队的意见，就把严格的规定强加给了他们。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪmˈpəʊz ˈsʌmθɪŋ ɒn ˈsʌmbədi/",
+      "us": "/ɪmˈpoʊz ˈsʌmθɪŋ ɑːn ˈsʌmbədi/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "impress on": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使某人牢记；向某人强调（某事的重要性）",
+          "en": "to make someone understand or remember the importance of something"
+        },
+        "sentences": [
+          {
+            "en": "The teacher impressed on us the importance of reading every day.",
+            "role": "basic",
+            "zh": "老师让我们牢记每天阅读的重要性。"
+          },
+          {
+            "en": "Before the trip, my parents impressed on me that I should always keep my passport safe.",
+            "role": "ext",
+            "zh": "出发前，父母反复叮嘱我一定要保管好护照。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪmˈpres ɒn/",
+      "us": "/ɪmˈpres ɑːn/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "impress sb with sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用某事给某人留下深刻印象",
+          "en": "to make someone admire or respect you by showing a particular quality or thing"
+        },
+        "sentences": [
+          {
+            "en": "She impressed the interviewer with her clear answers.",
+            "role": "basic",
+            "zh": "她用清晰的回答给面试官留下了深刻印象。"
+          },
+          {
+            "en": "The young chef impressed the judges with his creative use of local ingredients.",
+            "role": "ext",
+            "zh": "这位年轻厨师对本地食材的创意运用给评委们留下了深刻印象。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪmˈpres ˈsʌmbədi wɪð ˈsʌmθɪŋ/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "impress sb. most": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "给某人留下最深的印象",
+          "en": "to make the strongest impression on someone"
+        },
+        "sentences": [
+          {
+            "en": "The music impressed me most at the concert.",
+            "role": "basic",
+            "zh": "音乐会上给我印象最深的是音乐。"
+          },
+          {
+            "en": "What impressed the visitors most was the old town's quiet streets and friendly people.",
+            "role": "ext",
+            "zh": "最让游客印象深刻的是古镇安静的街道和友善的人们。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪmˈpres ˈsʌmbədi ˈməʊst/",
+      "us": "/ɪmˈpres ˈsʌmbədi ˈmoʊst/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "impress sb. with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "给某人留下深刻印象；以……给某人留下印象",
+          "en": "to make someone admire or respect you by showing a particular quality or ability"
+        },
+        "sentences": [
+          {
+            "en": "The young pianist impressed everyone with her confidence.",
+            "role": "basic",
+            "zh": "这位年轻的钢琴家用她的自信给所有人留下了深刻印象。"
+          },
+          {
+            "en": "He impressed the interviewers with his clear answers and practical experience.",
+            "role": "ext",
+            "zh": "他清晰的回答和实际经验给面试官留下了深刻印象。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪmˈpres ˈsʌmbədi wɪð/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "impress sth on sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使某人牢记某事；向某人强调某事的重要性",
+          "en": "to make someone understand or remember something very clearly, especially its importance"
+        },
+        "sentences": [
+          {
+            "en": "The teacher impressed the safety rules on the students.",
+            "role": "basic",
+            "zh": "老师让学生们牢记安全规则。"
+          },
+          {
+            "en": "My grandfather impressed on me the value of honesty when I was young.",
+            "role": "ext",
+            "zh": "我小时候，祖父让我牢记诚实的价值。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪmˌpres sʌmθɪŋ ɒn ˈsʌmbədi/",
+      "us": "/ɪmˌpres sʌmθɪŋ ɑːn ˈsʌmbədi/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "impress sth upon sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使某人牢记某事；向某人强调某事的重要性",
+          "en": "to make someone remember or understand something very clearly, especially its importance"
+        },
+        "sentences": [
+          {
+            "en": "The teacher impressed the rule upon the students.",
+            "role": "basic",
+            "zh": "老师让学生们牢记这条规则。"
+          },
+          {
+            "en": "My grandfather impressed upon me the value of honesty when I was young.",
+            "role": "ext",
+            "zh": "我小时候，祖父让我牢记诚实的价值。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪmˌpres sʌmθɪŋ əˈpɒn ˈsʌmbədi/",
+      "us": "/ɪmˌpres sʌmθɪŋ əˈpɑːn ˈsʌmbədi/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "impress sth. on sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使某人铭记某事；使某人明白某事的重要性",
+          "en": "to make someone remember something or understand how important it is"
+        },
+        "sentences": [
+          {
+            "en": "The teacher impressed the rule on the students.",
+            "role": "basic",
+            "zh": "老师让学生们牢记这条规则。"
+          },
+          {
+            "en": "The coach impressed on the players that teamwork matters more than winning.",
+            "role": "ext",
+            "zh": "教练让队员们明白，团队合作比获胜更重要。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪmˈpres ˌsʌmθɪŋ ɒn ˈsʌmbədi/",
+      "us": "/ɪmˈpres ˌsʌmθɪŋ ɑːn ˈsʌmbədi/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "impress sth. upon sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使某人铭记某事；使某人深刻认识到某事",
+          "en": "to make someone understand or remember something very clearly and firmly"
+        },
+        "sentences": [
+          {
+            "en": "The teacher impressed the importance of honesty upon the students.",
+            "role": "basic",
+            "zh": "老师让学生们铭记诚实的重要性。"
+          },
+          {
+            "en": "The coach impressed upon the young players that hard work matters more than talent.",
+            "role": "ext",
+            "zh": "教练让年轻球员们深刻认识到，努力比天赋更重要。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪmˈpres ˈsʌmθɪŋ əˈpɒn ˈsʌmbədi/",
+      "us": "/ɪmˈpres ˈsʌmθɪŋ əˈpɑːn ˈsʌmbədi/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "impress with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使对……印象深刻；以……打动",
+          "en": "to make someone feel admiration for someone or something by showing a quality or skill"
+        },
+        "sentences": [
+          {
+            "en": "The young pianist impressed the audience with her skill.",
+            "role": "basic",
+            "zh": "这位年轻的钢琴家用她的技艺打动了观众。"
+          },
+          {
+            "en": "The company hopes to impress investors with its new plan for clean energy.",
+            "role": "ext",
+            "zh": "这家公司希望以其清洁能源新计划给投资者留下深刻印象。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪmˈpres wɪð/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "impressed by": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对…印象深刻；对…感到钦佩",
+          "en": "feeling admiration or respect for someone or something"
+        },
+        "sentences": [
+          {
+            "en": "I was impressed by her kindness.",
+            "role": "basic",
+            "zh": "她的善良让我印象深刻。"
+          },
+          {
+            "en": "The visitors were deeply impressed by the museum's new exhibition.",
+            "role": "ext",
+            "zh": "参观者对博物馆的新展览印象非常深刻。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪmˈprest baɪ/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "impressionist movement": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "印象主义运动；印象派运动",
+          "en": "an art movement that began in France in the late 19th century, characterized by loose brushwork and an emphasis on light and color"
+        },
+        "sentences": [
+          {
+            "en": "The impressionist movement began in France in the 1870s.",
+            "role": "basic",
+            "zh": "印象派运动于19世纪70年代在法国兴起。"
+          },
+          {
+            "en": "Although the impressionist movement was initially criticized, it later influenced many modern artists.",
+            "role": "ext",
+            "zh": "尽管印象派运动最初受到批评，但后来影响了许多现代艺术家。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪmˈpreʃənɪst ˈmuːvmənt/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "improve learning efficiency": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "提高学习效率",
+          "en": "to make learning more efficient; to achieve more learning in less time or with less effort"
+        },
+        "sentences": [
+          {
+            "en": "Taking short breaks can improve learning efficiency.",
+            "role": "basic",
+            "zh": "短暂休息可以提高学习效率。"
+          },
+          {
+            "en": "Many students use flashcards and spaced repetition to improve learning efficiency when preparing for exams.",
+            "role": "ext",
+            "zh": "许多学生在备考时使用抽认卡和间隔重复来提高学习效率。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪmˈpruːv ˈlɜːnɪŋ ɪˈfɪʃənsi/",
+      "us": "/ɪmˈpruːv ˈlɜːrnɪŋ ɪˈfɪʃənsi/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "improve my basketball skills": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "提高我的篮球技巧",
+          "en": "to make my basketball skills better"
+        },
+        "sentences": [
+          {
+            "en": "I practice every day to improve my basketball skills.",
+            "role": "basic",
+            "zh": "我每天练习以提高我的篮球技巧。"
+          },
+          {
+            "en": "If I want to improve my basketball skills, I should focus on both shooting and passing.",
+            "role": "ext",
+            "zh": "如果我想提高我的篮球技巧，我应该同时注重投篮和传球。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪmˈpruːv maɪ ˈbɑːskɪtbɔːl skɪlz/",
+      "us": "/ɪmˈpruːv maɪ ˈbæskɪtbɔːl skɪlz/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "improve my english": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "提高我的英语水平",
+          "en": "to make my English better"
+        },
+        "sentences": [
+          {
+            "en": "I want to improve my English.",
+            "role": "basic",
+            "zh": "我想提高我的英语水平。"
+          },
+          {
+            "en": "Reading English news every morning has helped me improve my English.",
+            "role": "ext",
+            "zh": "每天早上读英文新闻帮助我提高了英语水平。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪmˈpruːv maɪ ˈɪŋɡlɪʃ/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "improve my football skills": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "提高我的足球技巧",
+          "en": "to make my football skills better"
+        },
+        "sentences": [
+          {
+            "en": "I want to improve my football skills.",
+            "role": "basic",
+            "zh": "我想提高我的足球技巧。"
+          },
+          {
+            "en": "By practicing every evening, I hope to improve my football skills before the school match.",
+            "role": "ext",
+            "zh": "通过每天晚上练习，我希望在校际比赛前提高我的足球技巧。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪmˈpruːv maɪ ˈfʊtbɔːl skɪlz/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "improve myself": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "提升自己；改进自己",
+          "en": "to make oneself better, especially by learning or developing new skills"
+        },
+        "sentences": [
+          {
+            "en": "I want to improve myself by reading more books.",
+            "role": "basic",
+            "zh": "我想通过多读书来提升自己。"
+          },
+          {
+            "en": "She decided to improve herself by taking an evening course in public speaking.",
+            "role": "ext",
+            "zh": "她决定通过参加晚间演讲课程来提升自己。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪmˈpruːv maɪˈself/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "improve on": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在…基础上改进；比…做得更好",
+          "en": "to make something better than it was before, or to do better than something else"
+        },
+        "sentences": [
+          {
+            "en": "The new phone improves on the old model.",
+            "role": "basic",
+            "zh": "这款新手机比旧型号有所改进。"
+          },
+          {
+            "en": "The team hopes to improve on last year's results by using a more efficient training plan.",
+            "role": "ext",
+            "zh": "该团队希望通过更高效的训练计划，在去年的成绩基础上取得进步。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪmˈpruːv ɒn/",
+      "us": "/ɪmˈpruːv ɑːn/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "improve one's lives": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "改善某人的生活",
+          "en": "to make someone's life better"
+        },
+        "sentences": [
+          {
+            "en": "A new job can improve one's life.",
+            "role": "basic",
+            "zh": "一份新工作可以改善一个人的生活。"
+          },
+          {
+            "en": "Learning a useful skill may improve one's life in many ways.",
+            "role": "ext",
+            "zh": "学习一项有用的技能可能会在很多方面改善一个人的生活。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪmˈpruːv wʌnz laɪf/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "improve the ability to do": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "提高做某事的能力",
+          "en": "to make someone better at doing something"
+        },
+        "sentences": [
+          {
+            "en": "Reading every day can improve the ability to do difficult tasks.",
+            "role": "basic",
+            "zh": "每天阅读可以提高完成困难任务的能力。"
+          },
+          {
+            "en": "Regular practice helps students improve the ability to do well in exams.",
+            "role": "ext",
+            "zh": "经常练习有助于学生提高在考试中取得好成绩的能力。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪmˈpruːv ðə əˈbɪləti tə duː/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "improve upon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "改进；在……基础上提高",
+          "en": "to make something better than it was before"
+        },
+        "sentences": [
+          {
+            "en": "The new phone can improve upon the old model.",
+            "role": "basic",
+            "zh": "这款新手机能在旧型号的基础上有所改进。"
+          },
+          {
+            "en": "The team hopes to improve upon last year's results by using better training methods.",
+            "role": "ext",
+            "zh": "该团队希望通过采用更好的训练方法来超过去年的成绩。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪmˈpruːv əˈpɒn/",
+      "us": "/ɪmˈpruːv əˈpɑːn/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "improve working efficiency": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "提高工作效率",
+          "en": "to make work more efficient; to increase the efficiency of work"
+        },
+        "sentences": [
+          {
+            "en": "The new software helps us improve working efficiency.",
+            "role": "basic",
+            "zh": "这款新软件帮助我们提高工作效率。"
+          },
+          {
+            "en": "By reorganizing the team's daily tasks, the manager was able to improve working efficiency without asking anyone to work longer hours.",
+            "role": "ext",
+            "zh": "通过重新安排团队的日常任务，经理在不要求任何人加班的情况下提高了工作效率。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪmˈpruːv ˈwɜːkɪŋ ɪˈfɪʃənsi/",
+      "us": "/ɪmˈpruːv ˈwɜːrkɪŋ ɪˈfɪʃənsi/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

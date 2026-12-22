@@ -1,0 +1,32 @@
+{
+  "wysiwyg": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "所见即所得的（编辑时屏幕显示与最终输出效果一致）",
+          "en": "showing on screen exactly how the final document or page will look"
+        },
+        "sentences": [
+          {
+            "en": "This editor is WYSIWYG, so what you see is what you get.",
+            "role": "basic",
+            "zh": "这个编辑器是所见即所得的，所以你看到的就是最终效果。"
+          },
+          {
+            "en": "A WYSIWYG interface lets beginners format a page without learning code.",
+            "role": "ext",
+            "zh": "所见即所得的界面让初学者无需学习代码就能排版页面。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈwɪziwɪɡ/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

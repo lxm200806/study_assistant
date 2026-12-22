@@ -1,0 +1,142 @@
+{
+  "azalea": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "杜鹃花",
+          "en": "a flowering shrub with brightly colored blossoms"
+        },
+        "sentences": [
+          {
+            "en": "The azalea in our garden is blooming.",
+            "role": "basic",
+            "zh": "我们花园里的杜鹃花正在盛开。"
+          },
+          {
+            "en": "Every spring, visitors come to the park to see the azaleas in full bloom.",
+            "role": "ext",
+            "zh": "每年春天，游客们都会来公园欣赏盛开的杜鹃花。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈzeɪliə/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "azaleas": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "杜鹃花（azalea 的复数）",
+          "en": "flowering shrubs of the genus Rhododendron, often grown for their colorful blooms"
+        },
+        "sentences": [
+          {
+            "en": "The garden is full of pink azaleas in spring.",
+            "role": "basic",
+            "zh": "春天，花园里开满了粉色的杜鹃花。"
+          },
+          {
+            "en": "Visitors stopped to admire the azaleas blooming along the shaded path.",
+            "role": "ext",
+            "zh": "游客们停下来欣赏沿着阴凉小路盛开的杜鹃花。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈzeɪliə/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aztecs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阿兹特克人（墨西哥中部古代文明的居民）",
+          "en": "the people of an ancient civilization in central Mexico"
+        },
+        "sentences": [
+          {
+            "en": "The Aztecs built a large city in central Mexico.",
+            "role": "basic",
+            "zh": "阿兹特克人在墨西哥中部建造了一座大城市。"
+          },
+          {
+            "en": "Historians study the Aztecs to understand how their society was organized.",
+            "role": "ext",
+            "zh": "历史学家研究阿兹特克人，以了解他们的社会是如何组织的。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "阿兹特克人的；阿兹特克文明的",
+          "en": "relating to the Aztecs or their civilization"
+        },
+        "sentences": [
+          {
+            "en": "This museum shows Aztec art and tools.",
+            "role": "basic",
+            "zh": "这家博物馆展出阿兹特克艺术和工具。"
+          },
+          {
+            "en": "The Aztec calendar is an important example of early Mexican science.",
+            "role": "ext",
+            "zh": "阿兹特克历法是早期墨西哥科学的重要例证。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈæzteks/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "azure": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蔚蓝；天蓝色",
+          "en": "a bright blue color like a clear sky"
+        },
+        "sentences": [
+          {
+            "en": "The sky was a clear azure.",
+            "role": "basic",
+            "zh": "天空是一片清澈的蔚蓝色。"
+          },
+          {
+            "en": "The artist mixed white into the blue to create a soft azure for the background.",
+            "role": "ext",
+            "zh": "画家在蓝色中加入白色，调出柔和的蔚蓝色作为背景。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈæʒə(r)/",
+      "us": "/ˈæʒɚ/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

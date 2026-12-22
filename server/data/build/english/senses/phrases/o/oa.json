@@ -1,0 +1,64 @@
+{
+  "oak tree": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "橡树",
+          "en": "a large tree that produces acorns"
+        },
+        "sentences": [
+          {
+            "en": "There is a big oak tree in our garden.",
+            "role": "basic",
+            "zh": "我们花园里有一棵大橡树。"
+          },
+          {
+            "en": "The old oak tree has stood by the river for more than a hundred years.",
+            "role": "ext",
+            "zh": "那棵老橡树已经在河边矗立了一百多年。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈəʊk triː/",
+      "us": "/ˈoʊk triː/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oath of office": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "就职誓言；就职宣誓",
+          "en": "a formal promise made by someone when taking up a public office"
+        },
+        "sentences": [
+          {
+            "en": "The new mayor took the oath of office at the ceremony.",
+            "role": "basic",
+            "zh": "新市长在仪式上宣誓就职。"
+          },
+          {
+            "en": "Before beginning her duties, the judge recited the oath of office in front of the court.",
+            "role": "ext",
+            "zh": "在开始履行职责之前，这位法官在法庭上宣读了就职誓言。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əʊθ əv ˈɒfɪs/",
+      "us": "/oʊθ əv ˈɑːfɪs/"
+    },
+    "topic": "government",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

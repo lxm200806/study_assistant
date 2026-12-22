@@ -1,0 +1,3916 @@
+{
+  "afar": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在远处；从远处",
+          "en": "at or from a great distance"
+        },
+        "sentences": [
+          {
+            "en": "We saw the mountains afar.",
+            "role": "basic",
+            "zh": "我们远远地看到了群山。"
+          },
+          {
+            "en": "From afar, the old castle looked like a painting.",
+            "role": "ext",
+            "zh": "从远处看，那座古堡像一幅画。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˈfɑː(r)/",
+      "us": "/əˈfɑːr/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "affability": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "和蔼可亲；亲切；殷勤",
+          "en": "the quality of being friendly, pleasant, and easy to talk to"
+        },
+        "sentences": [
+          {
+            "en": "Her affability made every guest feel welcome.",
+            "role": "basic",
+            "zh": "她的和蔼可亲让每位客人都感到受欢迎。"
+          },
+          {
+            "en": "Although the manager was known for his affability, he could still be firm when necessary.",
+            "role": "ext",
+            "zh": "尽管这位经理以和蔼可亲著称，但在必要时他仍然可以很坚定。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌæfəˈbɪləti/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "affable": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "和蔼可亲的；友善的",
+          "en": "friendly, pleasant, and easy to talk to"
+        },
+        "sentences": [
+          {
+            "en": "Our new neighbor is very affable.",
+            "role": "basic",
+            "zh": "我们的新邻居非常和蔼可亲。"
+          },
+          {
+            "en": "Although he was the company's director, he remained affable and always made time to chat with new employees.",
+            "role": "ext",
+            "zh": "尽管他是公司主管，他仍然和蔼可亲，总是抽时间和新员工聊天。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈæfəb(ə)l/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "affably": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "和蔼可亲地；亲切地",
+          "en": "in a friendly, pleasant, and easy-going way"
+        },
+        "sentences": [
+          {
+            "en": "The shopkeeper smiled affably at the children.",
+            "role": "basic",
+            "zh": "店主和蔼可亲地对孩子们微笑。"
+          },
+          {
+            "en": "Although he was tired, he chatted affably with the visitors.",
+            "role": "ext",
+            "zh": "尽管他很累，还是亲切地和来访者聊天。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈæfəbli/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "affair": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "事务；事情；事件",
+          "en": "a thing to be done or a matter of concern; an event or situation"
+        },
+        "sentences": [
+          {
+            "en": "This is a private family affair.",
+            "role": "basic",
+            "zh": "这是一件私人的家庭事务。"
+          },
+          {
+            "en": "Schools can encourage young people to take an interest in current affairs through regular discussions of global events.",
+            "role": "ext",
+            "zh": "学校可以通过定期讨论全球事件，鼓励年轻人关注时事。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˈfeə(r)/",
+      "us": "/əˈfer/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "affairs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "事务；事情；（复数）事务性工作；关系",
+          "en": "matters or activities of a particular kind; business or public matters; (plural) personal or business relations"
+        },
+        "sentences": [
+          {
+            "en": "She often helps her mother with household affairs.",
+            "role": "basic",
+            "zh": "她经常帮母亲处理家务事。"
+          },
+          {
+            "en": "The manager is responsible for the daily affairs of the office.",
+            "role": "ext",
+            "zh": "经理负责办公室的日常事务。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˈfeəz/",
+      "us": "/əˈferz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "affect": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "影响",
+          "en": "to have an effect on"
+        },
+        "sentences": [
+          {
+            "en": "Cold weather can affect the plants.",
+            "role": "basic",
+            "zh": "寒冷的天气会影响植物。"
+          },
+          {
+            "en": "Rising food prices disproportionately affect poorer households, which spend a larger share of their income on essentials.",
+            "role": "ext",
+            "zh": "食品价格上涨对较贫困家庭的影响尤为严重，因为必需品支出占其收入的比例更大。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈfekt/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "contentType": "function",
+    "origin": "word-atlas"
+  },
+  "affectation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "做作；装腔作势；矫饰",
+          "en": "behaviour or speech that is artificial and intended to impress others"
+        },
+        "sentences": [
+          {
+            "en": "Her accent sounded like an affectation.",
+            "role": "basic",
+            "zh": "她的口音听起来很做作。"
+          },
+          {
+            "en": "He spoke with an air of affectation that made his colleagues uncomfortable.",
+            "role": "ext",
+            "zh": "他说话时带着一种装腔作势的派头，让同事们很不自在。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌæfekˈteɪʃn/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "affectations": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "矫揉造作的姿态或行为（affectation 的复数）",
+          "en": "unnatural or insincere ways of speaking or behaving, intended to impress others"
+        },
+        "sentences": [
+          {
+            "en": "Her affectations make her seem less sincere.",
+            "role": "basic",
+            "zh": "她那些矫揉造作的举止让她显得不那么真诚。"
+          },
+          {
+            "en": "Although he tried to sound sophisticated, his affectations were obvious to everyone at the meeting.",
+            "role": "ext",
+            "zh": "尽管他努力让自己听起来很有见识，但他在会上的矫揉造作对每个人来说都很明显。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˌfekˈteɪʃənz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "affected": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "假装的；做作的；不自然的",
+          "en": "not natural or sincere; artificial in manner"
+        },
+        "sentences": [
+          {
+            "en": "She spoke in an affected voice.",
+            "role": "basic",
+            "zh": "她用一种做作的声音说话。"
+          },
+          {
+            "en": "His affected politeness made everyone feel uncomfortable.",
+            "role": "ext",
+            "zh": "他假惺惺的礼貌让每个人都感到不自在。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "受影响的；受感动的",
+          "en": "influenced or touched by something"
+        },
+        "sentences": [
+          {
+            "en": "The affected areas need help.",
+            "role": "basic",
+            "zh": "受影响的地区需要帮助。"
+          },
+          {
+            "en": "Many families in the affected areas received food and medicine.",
+            "role": "ext",
+            "zh": "受影响地区的许多家庭收到了食物和药品。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "影响；感动（affect 的过去式和过去分词）",
+          "en": "past tense and past participle of affect: influenced or moved"
+        },
+        "sentences": [
+          {
+            "en": "The weather affected our plans.",
+            "role": "basic",
+            "zh": "天气影响了我们的计划。"
+          },
+          {
+            "en": "The story affected her deeply, and she could not stop thinking about it.",
+            "role": "ext",
+            "zh": "这个故事深深打动了她，她无法停止思考它。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈfektɪd/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "affecting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "感人的；动人的",
+          "en": "causing strong feelings of sadness or sympathy; moving"
+        },
+        "sentences": [
+          {
+            "en": "The film tells an affecting story about a lost child.",
+            "role": "basic",
+            "zh": "这部电影讲述了一个关于走失儿童的感人故事。"
+          },
+          {
+            "en": "Her affecting speech about her grandmother moved many people in the audience to tears.",
+            "role": "ext",
+            "zh": "她关于祖母的动人演讲让许多观众感动落泪。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈfektɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "affection": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "喜爱；关爱；感情",
+          "en": "feelings of love or fondness"
+        },
+        "sentences": [
+          {
+            "en": "The dog showed affection to its owner.",
+            "role": "basic",
+            "zh": "那只狗对主人表现出亲昵。"
+          },
+          {
+            "en": "Children who receive consistent affection from caregivers often develop greater emotional security and stronger social relationships.",
+            "role": "ext",
+            "zh": "持续得到照护者关爱的儿童，往往会形成更强的情感安全感和更稳固的社会关系。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈfekʃn/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "affectionate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "深情的；充满爱意的",
+          "en": "showing love or warm feelings"
+        },
+        "sentences": [
+          {
+            "en": "She gave her son an affectionate hug.",
+            "role": "basic",
+            "zh": "她深情地拥抱了儿子。"
+          },
+          {
+            "en": "His affectionate letter made her smile.",
+            "role": "ext",
+            "zh": "他那封充满爱意的信让她笑了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈfekʃənət/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "book:cet4"
+  },
+  "affectionately": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "充满深情地；亲切地",
+          "en": "in a way that shows love or warm affection"
+        },
+        "sentences": [
+          {
+            "en": "She smiled affectionately at her little brother.",
+            "role": "basic",
+            "zh": "她深情地朝弟弟微笑。"
+          },
+          {
+            "en": "The old teacher spoke affectionately about the students he had taught for many years.",
+            "role": "ext",
+            "zh": "这位老教师满怀深情地谈起他教了多年的学生。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈfekʃənətli/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "affections": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指爱慕、喜爱的）感情；情感",
+          "en": "feelings of love or fondness, especially for someone or something"
+        },
+        "sentences": [
+          {
+            "en": "She showed her affections openly to her family.",
+            "role": "basic",
+            "zh": "她毫不掩饰地向家人表达自己的感情。"
+          },
+          {
+            "en": "After years apart, he found it hard to express his affections for his old friends.",
+            "role": "ext",
+            "zh": "多年未见之后，他发现很难向老朋友表达自己的感情。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈfekʃənz/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "affective": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "情感的；情感方面的",
+          "en": "relating to feelings or emotions"
+        },
+        "sentences": [
+          {
+            "en": "Teachers should pay attention to students' affective needs.",
+            "role": "basic",
+            "zh": "教师应该关注学生的情感需求。"
+          },
+          {
+            "en": "The study found that affective factors such as anxiety can influence language learning.",
+            "role": "ext",
+            "zh": "研究发现，焦虑等情感因素会影响语言学习。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈfektɪv/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "affects": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "影响；对……产生作用",
+          "en": "to have an effect on someone or something"
+        },
+        "sentences": [
+          {
+            "en": "Smoking affects your health.",
+            "role": "basic",
+            "zh": "吸烟会影响你的健康。"
+          },
+          {
+            "en": "The new policy affects thousands of small businesses across the country.",
+            "role": "ext",
+            "zh": "这项新政策影响了全国数千家小企业。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈfekts/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "affidavit": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "宣誓书；书面证词",
+          "en": "a written statement made under oath"
+        },
+        "sentences": [
+          {
+            "en": "She signed an affidavit at the court.",
+            "role": "basic",
+            "zh": "她在法庭上签署了一份宣誓书。"
+          },
+          {
+            "en": "The lawyer submitted an affidavit confirming that the documents were authentic.",
+            "role": "ext",
+            "zh": "律师提交了一份书面证词，确认这些文件是真实的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌæfəˈdeɪvɪt/",
+      "us": "/ˌæfɪˈdevɪt/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "affidavits": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "宣誓书；证明书（affidavit 的复数）",
+          "en": "written statements made under oath, used as evidence in court"
+        },
+        "sentences": [
+          {
+            "en": "The lawyer asked the witness to sign two affidavits.",
+            "role": "basic",
+            "zh": "律师请证人签署了两份宣誓书。"
+          },
+          {
+            "en": "Before the hearing, both sides submitted affidavits describing what they had seen that night.",
+            "role": "ext",
+            "zh": "听证会前，双方都提交了宣誓书，描述他们当晚看到的情况。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˈfɪdɪvɪts/",
+      "us": "/əˈfɪdəvɪts/"
+    },
+    "topic": "government",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "affiliate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "附属机构；分支机构",
+          "en": "a group or organization that is officially linked to a larger one"
+        },
+        "sentences": [
+          {
+            "en": "This school is an affiliate of ours.",
+            "role": "basic",
+            "zh": "这所学校是我们的附属学校。"
+          },
+          {
+            "en": "Small research institutes often affiliate with universities to gain access to specialist equipment and academic expertise.",
+            "role": "ext",
+            "zh": "小型研究机构常与大学建立隶属关系，以获得使用专业设备和借助学术专长的机会。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "使隶属；加入；与…有关联",
+          "en": "to officially connect or join with a larger group or organization"
+        },
+        "sentences": [
+          {
+            "en": "The local club decided to affiliate with a national organization.",
+            "role": "basic",
+            "zh": "当地俱乐部决定加入一个全国性组织。"
+          },
+          {
+            "en": "Many independent bookstores affiliate with online platforms to expand their customer base.",
+            "role": "ext",
+            "zh": "许多独立书店与在线平台合作以扩大客户群。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈfɪliət/ (n.) /əˈfɪlieɪt/ (v.)"
+    },
+    "topic": "education",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "affiliated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "附属的；有关联的",
+          "en": "officially connected with or belonging to a larger organization"
+        },
+        "sentences": [
+          {
+            "en": "This school is affiliated with a local university.",
+            "role": "basic",
+            "zh": "这所学校附属于一所本地大学。"
+          },
+          {
+            "en": "The hospital is affiliated with several research centers across the country.",
+            "role": "ext",
+            "zh": "这家医院与全国多家研究中心有附属合作关系。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈfɪlieɪtɪd/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "affiliates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "附属机构；附属会员；联营公司",
+          "en": "organizations or companies connected with or controlled by a larger organization"
+        },
+        "sentences": [
+          {
+            "en": "The university has several affiliates in other cities.",
+            "role": "basic",
+            "zh": "这所大学在其他城市有几个附属机构。"
+          },
+          {
+            "en": "The company requires all its affiliates to follow the same safety rules.",
+            "role": "ext",
+            "zh": "该公司要求所有联营公司遵守同样的安全规定。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈfɪliəts/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "affiliating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使隶属，使成为成员；把…附属于",
+          "en": "to officially connect or associate a person or organization with a larger group"
+        },
+        "sentences": [
+          {
+            "en": "The school is affiliating with a local university.",
+            "role": "basic",
+            "zh": "这所学校正在与当地一所大学建立隶属关系。"
+          },
+          {
+            "en": "By affiliating the clinic with a major hospital, the town gained access to better medical resources.",
+            "role": "ext",
+            "zh": "通过让这家诊所隶属于一家大医院，该镇获得了更好的医疗资源。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈfɪlieɪtɪŋ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "affiliation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "隶属关系；附属机构",
+          "en": "a connection or association with an organization, group, or cause"
+        },
+        "sentences": [
+          {
+            "en": "Her affiliation with the university began ten years ago.",
+            "role": "basic",
+            "zh": "她与这所大学的隶属关系始于十年前。"
+          },
+          {
+            "en": "The candidate's political affiliations were questioned during the interview.",
+            "role": "ext",
+            "zh": "面试中，候选人的政治背景受到了质疑。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˌfɪliˈeɪʃn/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "book:cet6"
+  },
+  "affiliations": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "隶属关系；附属机构；联系；关系",
+          "en": "connections or relationships with an organization, group, or person; organizations that are officially connected with a larger one"
+        },
+        "sentences": [
+          {
+            "en": "She has no political affiliations.",
+            "role": "basic",
+            "zh": "她没有政治上的隶属关系。"
+          },
+          {
+            "en": "The university lists its international affiliations on its website.",
+            "role": "ext",
+            "zh": "这所大学在其网站上列出了它的国际附属机构。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˌfɪliˈeɪʃənz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "affinities": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "密切关系；相似性；亲和力（affinity 的复数）",
+          "en": "close relationships, similarities, or natural attractions between people or things"
+        },
+        "sentences": [
+          {
+            "en": "The two writers have many affinities in their style.",
+            "role": "basic",
+            "zh": "这两位作家在风格上有许多相似之处。"
+          },
+          {
+            "en": "Her affinities with local artists helped her settle into the new city quickly.",
+            "role": "ext",
+            "zh": "她与当地艺术家的亲近关系帮助她很快适应了这座新城市。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈfɪnɪtiz/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "affinity": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "密切关系；喜爱；亲和力",
+          "en": "a natural liking for or close connection with someone or something"
+        },
+        "sentences": [
+          {
+            "en": "She has an affinity for music.",
+            "role": "basic",
+            "zh": "她对音乐有浓厚的兴趣。"
+          },
+          {
+            "en": "There is a natural affinity between the two languages.",
+            "role": "ext",
+            "zh": "这两种语言之间有天然的密切关系。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈfɪnəti/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "affirm": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "肯定；明确声明",
+          "en": "To state firmly that something is true or supported."
+        },
+        "sentences": [
+          {
+            "en": "Both parents affirmed their support for her career choice.",
+            "role": "basic",
+            "zh": "父母双方都明确表示支持她的职业选择。"
+          },
+          {
+            "en": "Schools should affirm the value of cultural diversity by ensuring that teaching materials reflect different backgrounds and experiences.",
+            "role": "ext",
+            "zh": "学校应确保教材体现不同的背景与经历，以肯定文化多样性的价值。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˈfɜːm/",
+      "us": "/əˈfɜːrm/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "affirmation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "肯定；断言；确认",
+          "en": "a statement or sign that something is true or valid; the act of affirming something"
+        },
+        "sentences": [
+          {
+            "en": "Her nod was an affirmation that she agreed with the plan.",
+            "role": "basic",
+            "zh": "她点头表示她同意这个计划。"
+          },
+          {
+            "en": "The positive affirmations helped him stay confident during the interview.",
+            "role": "ext",
+            "zh": "积极的自我肯定帮助他在面试期间保持自信。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌæfəˈmeɪʃn/",
+      "us": "/ˌæfərˈmeɪʃn/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "book:cet4"
+  },
+  "affirmations": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "肯定语；积极的自我肯定话语",
+          "en": "positive statements that people repeat to themselves to encourage confidence or a positive mindset"
+        },
+        "sentences": [
+          {
+            "en": "She writes affirmations in her notebook every morning.",
+            "role": "basic",
+            "zh": "她每天早上都在笔记本里写下肯定语。"
+          },
+          {
+            "en": "Repeating affirmations before a presentation can help reduce nervousness and build confidence.",
+            "role": "ext",
+            "zh": "在演讲前重复肯定语有助于减轻紧张并增强信心。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌæfəˈmeɪʃənz/",
+      "us": "/ˌæfərˈmeɪʃənz/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "affirmative": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "肯定的；赞成的",
+          "en": "expressing agreement or a positive answer"
+        },
+        "sentences": [
+          {
+            "en": "She gave an affirmative answer to the question.",
+            "role": "basic",
+            "zh": "她对这个问题给出了肯定的回答。"
+          },
+          {
+            "en": "The committee's affirmative vote allowed the project to continue.",
+            "role": "ext",
+            "zh": "委员会的赞成票使该项目得以继续。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "同意；赞成",
+          "en": "a word or statement that means yes or agreement"
+        },
+        "sentences": [
+          {
+            "en": "Please answer with a simple affirmative.",
+            "role": "basic",
+            "zh": "请用一个简单的肯定回答。"
+          },
+          {
+            "en": "When asked whether he agreed, he nodded in the affirmative.",
+            "role": "ext",
+            "zh": "当被问及是否同意时，他点头表示赞成。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "<美>同意的；赞成的",
+          "en": "used to express agreement, especially in a formal or military context"
+        },
+        "sentences": [
+          {
+            "en": "“Affirmative,” the soldier replied.",
+            "role": "basic",
+            "zh": "“同意，”士兵回答道。"
+          },
+          {
+            "en": "The pilot answered “Affirmative” when the control tower asked if he could see the runway.",
+            "role": "ext",
+            "zh": "当控制塔询问他是否能看见跑道时，飞行员回答“是的”。"
+          }
+        ],
+        "pos": "int."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˈfɜːmətɪv/",
+      "us": "/əˈfɜːrmətɪv/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "affirmatively": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "肯定地；赞成地",
+          "en": "in a way that shows agreement or gives a positive answer"
+        },
+        "sentences": [
+          {
+            "en": "She nodded affirmatively when I asked if she was ready.",
+            "role": "basic",
+            "zh": "我问她是否准备好了，她肯定地点了点头。"
+          },
+          {
+            "en": "When asked whether the plan should continue, most members answered affirmatively.",
+            "role": "ext",
+            "zh": "当被问及该计划是否应继续时，大多数成员都表示赞成。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˈfɜːmətɪvli/",
+      "us": "/əˈfɜːrmətɪvli/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "affirmed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "肯定；断言；证实",
+          "en": "to state firmly that something is true or to confirm something"
+        },
+        "sentences": [
+          {
+            "en": "She affirmed that the report was correct.",
+            "role": "basic",
+            "zh": "她肯定这份报告是正确的。"
+          },
+          {
+            "en": "The committee affirmed its support for the new policy after a long discussion.",
+            "role": "ext",
+            "zh": "经过长时间讨论，委员会确认了对新政策的支持。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˈfɜːmd/",
+      "us": "/əˈfɝmd/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "affirming": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "肯定的；给予肯定或支持的",
+          "en": "giving support, confidence, or approval; expressing that something is true or good"
+        },
+        "sentences": [
+          {
+            "en": "Her affirming words made me feel much better.",
+            "role": "basic",
+            "zh": "她肯定的话语让我感觉好多了。"
+          },
+          {
+            "en": "The teacher's affirming response encouraged the shy student to share more ideas in class.",
+            "role": "ext",
+            "zh": "老师给予肯定的回应，鼓励那位害羞的学生在课堂上分享更多想法。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˈfɜːmɪŋ/",
+      "us": "/əˈfɝːmɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "affirms": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "断言；确认；证实",
+          "en": "to state or confirm that something is true"
+        },
+        "sentences": [
+          {
+            "en": "She affirms that she is ready to help.",
+            "role": "basic",
+            "zh": "她确认自己愿意帮忙。"
+          },
+          {
+            "en": "The report affirms the importance of regular exercise for older adults.",
+            "role": "ext",
+            "zh": "这份报告证实了规律锻炼对老年人很重要。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˈfɜːmz/",
+      "us": "/əˈfɝːmz/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "affix": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "贴上；附上（某物）",
+          "en": "to attach or stick something to something else"
+        },
+        "sentences": [
+          {
+            "en": "Please affix a stamp here.",
+            "role": "basic",
+            "zh": "请在这里贴一张邮票。"
+          },
+          {
+            "en": "The contract must be signed and affixed with the company seal.",
+            "role": "ext",
+            "zh": "合同必须签字并加盖公司印章。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈfɪks/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "affixation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "词缀法；附加法",
+          "en": "the process of forming words by adding affixes"
+        },
+        "sentences": [
+          {
+            "en": "Affixation is a common way to make new words.",
+            "role": "basic",
+            "zh": "词缀法是构成新词的常见方式。"
+          },
+          {
+            "en": "In English, affixation can change a word's meaning or part of speech.",
+            "role": "ext",
+            "zh": "在英语中，词缀法可以改变单词的意义或词性。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌæfɪkˈseɪʃən/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "affixed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "粘贴的；附着的",
+          "en": "attached or fastened to something"
+        },
+        "sentences": [
+          {
+            "en": "A small label was affixed to the box.",
+            "role": "basic",
+            "zh": "盒子上贴着一张小标签。"
+          },
+          {
+            "en": "The notice was affixed to the wall with tape so that everyone could read it.",
+            "role": "ext",
+            "zh": "通知用胶带贴在墙上，以便大家都能看到。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈfɪkst/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "affixes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "词缀（前缀或后缀）",
+          "en": "a letter or group of letters added to the beginning or end of a word to change its meaning or form"
+        },
+        "sentences": [
+          {
+            "en": "Affixes can change the meaning of a word.",
+            "role": "basic",
+            "zh": "词缀可以改变单词的意思。"
+          },
+          {
+            "en": "In English, affixes such as -er and un- are often used to form new words.",
+            "role": "ext",
+            "zh": "在英语中，-er 和 un- 这类词缀常被用来构成新词。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈæfɪksɪz/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "affixing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "粘贴；附上；把……固定在某物上",
+          "en": "to attach or fasten something to something else"
+        },
+        "sentences": [
+          {
+            "en": "She is affixing a label to the box.",
+            "role": "basic",
+            "zh": "她正在把标签贴到盒子上。"
+          },
+          {
+            "en": "Before mailing the package, please make sure you are affixing the correct postage.",
+            "role": "ext",
+            "zh": "寄包裹前，请确保贴上正确的邮资。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈfɪksɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "afflict": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "折磨；使苦恼",
+          "en": "to cause pain or trouble to someone or something"
+        },
+        "sentences": [
+          {
+            "en": "A high fever can afflict young children.",
+            "role": "basic",
+            "zh": "高烧会折磨幼儿。"
+          },
+          {
+            "en": "Water shortages continue to afflict rural communities, limiting agricultural production and increasing the burden on local families.",
+            "role": "ext",
+            "zh": "缺水问题持续困扰农村社区，限制农业生产，并加重当地家庭的负担。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈflɪkt/"
+    },
+    "topic": "health",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "afflicted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "受折磨的；患病的",
+          "en": "suffering from pain, illness, or another serious problem"
+        },
+        "sentences": [
+          {
+            "en": "The afflicted man needed help.",
+            "role": "basic",
+            "zh": "那个受折磨的男子需要帮助。"
+          },
+          {
+            "en": "The village was badly afflicted by the long drought.",
+            "role": "ext",
+            "zh": "这个村庄深受长期干旱之苦。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈflɪktɪd/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "afflicting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使苦恼，使痛苦；折磨",
+          "en": "causing pain, suffering, or trouble to someone or something"
+        },
+        "sentences": [
+          {
+            "en": "The disease is afflicting many older people in the village.",
+            "role": "basic",
+            "zh": "这种疾病正在折磨村里的许多老人。"
+          },
+          {
+            "en": "Poverty and poor housing continue to afflict the region, afflicting families for generations.",
+            "role": "ext",
+            "zh": "贫困和恶劣的住房条件继续困扰着这个地区，使许多家庭世代受苦。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈflɪktɪŋ/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "affliction": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "痛苦；折磨；苦恼",
+          "en": "great suffering or distress, often lasting for a long time"
+        },
+        "sentences": [
+          {
+            "en": "His illness was a great affliction to the whole family.",
+            "role": "basic",
+            "zh": "他的病给全家带来了极大的痛苦。"
+          },
+          {
+            "en": "For many years she bore the affliction of chronic pain without complaining.",
+            "role": "ext",
+            "zh": "多年来她默默忍受着慢性疼痛的折磨，从不抱怨。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈflɪkʃ(ə)n/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "afflictions": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "痛苦；苦难；折磨（affliction 的复数）",
+          "en": "plural of affliction: pain, suffering, or a cause of suffering"
+        },
+        "sentences": [
+          {
+            "en": "The old man has suffered many afflictions in his life.",
+            "role": "basic",
+            "zh": "这位老人一生中经历了许多苦难。"
+          },
+          {
+            "en": "Despite his physical afflictions, he continued to help his neighbors.",
+            "role": "ext",
+            "zh": "尽管身体饱受病痛折磨，他仍继续帮助邻居。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈflɪkʃənz/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "afflicts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使遭受痛苦；困扰；折磨",
+          "en": "to cause pain, suffering, or trouble to someone or something"
+        },
+        "sentences": [
+          {
+            "en": "The disease afflicts many older people.",
+            "role": "basic",
+            "zh": "这种疾病困扰着许多老年人。"
+          },
+          {
+            "en": "The region is often afflicted by severe droughts, which makes farming difficult.",
+            "role": "ext",
+            "zh": "该地区经常遭受严重干旱，这使得农业耕作十分困难。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈflɪkt/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "affluence": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "富裕；富足",
+          "en": "the state of having a lot of money and a high standard of living"
+        },
+        "sentences": [
+          {
+            "en": "The family lived in affluence after the business became successful.",
+            "role": "basic",
+            "zh": "生意成功后，这家人过上了富裕的生活。"
+          },
+          {
+            "en": "Rising affluence has changed the way many people spend their leisure time.",
+            "role": "ext",
+            "zh": "日益富裕改变了许多人度过闲暇时间的方式。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈæfluəns/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "affluent": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "富裕的；丰富的",
+          "en": "having a lot of money and a high standard of living"
+        },
+        "sentences": [
+          {
+            "en": "They live in an affluent neighborhood.",
+            "role": "basic",
+            "zh": "他们住在一个富裕的社区。"
+          },
+          {
+            "en": "The country has become more affluent over the past two decades.",
+            "role": "ext",
+            "zh": "过去二十年里，这个国家变得更加富裕了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈæfluənt/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "afford": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "买得起；负担得起",
+          "en": "to be able to pay for something"
+        },
+        "sentences": [
+          {
+            "en": "We cannot afford a new car now.",
+            "role": "basic",
+            "zh": "我们这个月买不起新沙发。"
+          },
+          {
+            "en": "Without financial assistance, many students cannot afford to attend university despite having strong academic potential.",
+            "role": "ext",
+            "zh": "如果没有经济援助，许多学生即使有很强的学术潜力，也无力负担大学费用。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˈfɔːd/",
+      "us": "/əˈfɔːrd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "affordability": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "可负担性；负担得起的能力",
+          "en": "the state of being cheap enough for people to be able to buy or pay for"
+        },
+        "sentences": [
+          {
+            "en": "The affordability of housing is a big problem in many cities.",
+            "role": "basic",
+            "zh": "住房的可负担性在许多城市是个大问题。"
+          },
+          {
+            "en": "The report examines the affordability of healthcare for low-income families.",
+            "role": "ext",
+            "zh": "该报告考察了低收入家庭对医疗服务的可负担性。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˌfɔːdəˈbɪləti/",
+      "us": "/əˌfɔːrdəˈbɪləti/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "affordable": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "负担得起的；价格合理的",
+          "en": "Inexpensive enough for most people to buy or use."
+        },
+        "sentences": [
+          {
+            "en": "This small flat is affordable on my current salary.",
+            "role": "basic",
+            "zh": "以我目前的工资，租得起这套小公寓。"
+          },
+          {
+            "en": "Governments should provide affordable housing so that essential workers can live close to their workplaces.",
+            "role": "ext",
+            "zh": "政府应提供可负担的住房，让必要服务岗位的工作人员能住在工作地点附近。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˈfɔːdəbl/",
+      "us": "/əˈfɔːrdəbl/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "word-atlas"
+  },
+  "affordably": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "付得起地；负担得起地",
+          "en": "in a way that is cheap enough to pay for"
+        },
+        "sentences": [
+          {
+            "en": "The shop sells clothes affordably.",
+            "role": "basic",
+            "zh": "这家店卖的衣服价格让人负担得起。"
+          },
+          {
+            "en": "The city is trying to provide affordably priced housing for young families.",
+            "role": "ext",
+            "zh": "这座城市正努力为年轻家庭提供价格可负担的住房。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˈfɔːdəbli/",
+      "us": "/əˈfɔːrdəbli/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "afforded": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "负担得起（费用、责任等）；给予；提供",
+          "en": "to have enough money or time for something; to provide or give something"
+        },
+        "sentences": [
+          {
+            "en": "We cannot afford a new car this year.",
+            "role": "basic",
+            "zh": "我们今年买不起新车。"
+          },
+          {
+            "en": "The scholarship afforded her the chance to study abroad.",
+            "role": "ext",
+            "zh": "这项奖学金给了她出国留学的机会。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˈfɔːd/",
+      "us": "/əˈfɔːrd/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "affording": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "提供；给予（afford 的现在分词形式）",
+          "en": "providing or giving something (present participle of afford)"
+        },
+        "sentences": [
+          {
+            "en": "The new library is affording students a quiet place to study.",
+            "role": "basic",
+            "zh": "新图书馆正在为学生提供一个安静的学习场所。"
+          },
+          {
+            "en": "By affording employees flexible hours, the company has improved morale and reduced turnover.",
+            "role": "ext",
+            "zh": "通过为员工提供弹性工作时间，公司提高了士气并降低了人员流动率。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˈfɔːdɪŋ/",
+      "us": "/əˈfɔːrdɪŋ/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "affords": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "负担得起；提供",
+          "en": "to have enough money or time for something; to provide or give something"
+        },
+        "sentences": [
+          {
+            "en": "This small town affords many quiet places to read.",
+            "role": "basic",
+            "zh": "这个小镇提供了许多安静的阅读场所。"
+          },
+          {
+            "en": "The new job affords her the chance to travel abroad every year.",
+            "role": "ext",
+            "zh": "这份新工作让她每年都有机会出国旅行。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˈfɔːdz/",
+      "us": "/əˈfɔːrdz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "afforestation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "植树造林",
+          "en": "the process of planting trees on land that has few or no trees"
+        },
+        "sentences": [
+          {
+            "en": "Afforestation can help protect the soil.",
+            "role": "basic",
+            "zh": "植树造林有助于保护土壤。"
+          },
+          {
+            "en": "The government has launched a large afforestation project to restore the damaged hills.",
+            "role": "ext",
+            "zh": "政府启动了一项大型植树造林工程，以恢复受损的山丘。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˌfɒrɪˈsteɪʃn/",
+      "us": "/əˌfɔːrɪˈsteɪʃn/"
+    },
+    "topic": "environment",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "affray": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指在公共场所的）打架滋事，大吵大闹",
+          "en": "a noisy fight or disturbance, especially in a public place"
+        },
+        "sentences": [
+          {
+            "en": "The police were called after an affray outside the pub.",
+            "role": "basic",
+            "zh": "酒吧外发生打架滋事后，有人报了警。"
+          },
+          {
+            "en": "Two men were arrested and charged with affray following the violent confrontation in the town centre.",
+            "role": "ext",
+            "zh": "市中心发生暴力冲突后，两名男子被逮捕并被控打架滋事。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈfreɪ/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "affront": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "侮辱；冒犯",
+          "en": "a remark or action that offends or insults someone"
+        },
+        "sentences": [
+          {
+            "en": "The rude joke was an affront to everyone at the table.",
+            "role": "basic",
+            "zh": "那个粗鲁的玩笑是对在座每个人的冒犯。"
+          },
+          {
+            "en": "He regarded the offer as an affront to his professional integrity.",
+            "role": "ext",
+            "zh": "他把这个提议看作是对他职业操守的侮辱。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈfrʌnt/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "affronted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "感到受冒犯的；被触怒的",
+          "en": "feeling offended or insulted"
+        },
+        "sentences": [
+          {
+            "en": "She looked affronted when he forgot her name.",
+            "role": "basic",
+            "zh": "他忘了她的名字时，她看起来像是受到了冒犯。"
+          },
+          {
+            "en": "The manager seemed affronted by the suggestion that his team had been careless.",
+            "role": "ext",
+            "zh": "有人暗示他的团队粗心大意，经理似乎因此感到受了冒犯。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈfrʌntɪd/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "affronting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "冒犯；侮辱（affront 的现在分词/动名词形式）",
+          "en": "offending or insulting someone openly"
+        },
+        "sentences": [
+          {
+            "en": "He was afraid of affronting his teacher.",
+            "role": "basic",
+            "zh": "他害怕冒犯老师。"
+          },
+          {
+            "en": "By ignoring the local customs, the visitors risked affronting their hosts.",
+            "role": "ext",
+            "zh": "游客们无视当地习俗，可能会冒犯东道主。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈfrʌntɪŋ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "affronts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "冒犯；侮辱；公然挑衅",
+          "en": "an action or remark that insults or offends someone"
+        },
+        "sentences": [
+          {
+            "en": "His rude remark was an affront to everyone at the table.",
+            "role": "basic",
+            "zh": "他粗鲁的话是对桌上每个人的冒犯。"
+          },
+          {
+            "en": "The decision to ignore the workers' complaints was seen as a direct affront to their dignity.",
+            "role": "ext",
+            "zh": "无视工人投诉的决定被视为对他们尊严的直接侮辱。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈfrʌnts/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "afghan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阿富汗的；阿富汗人的；阿富汗语的",
+          "en": "relating to Afghanistan, its people, or their language"
+        },
+        "sentences": [
+          {
+            "en": "She is reading an Afghan story.",
+            "role": "basic",
+            "zh": "她正在读一个阿富汗故事。"
+          },
+          {
+            "en": "The Afghan government has promised to improve education in rural areas.",
+            "role": "ext",
+            "zh": "阿富汗政府已承诺改善农村地区的教育。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "阿富汗人；阿富汗语",
+          "en": "a person from Afghanistan; the language of Afghanistan"
+        },
+        "sentences": [
+          {
+            "en": "My new neighbor is an Afghan.",
+            "role": "basic",
+            "zh": "我的新邻居是阿富汗人。"
+          },
+          {
+            "en": "Many Afghans have moved abroad in recent years.",
+            "role": "ext",
+            "zh": "近年来许多阿富汗人移居国外。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈæfɡæn/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "afghani": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阿富汗尼（阿富汗货币单位）",
+          "en": "the basic unit of currency in Afghanistan"
+        },
+        "sentences": [
+          {
+            "en": "The shopkeeper asked for 100 afghanis.",
+            "role": "basic",
+            "zh": "店主索要100阿富汗尼。"
+          },
+          {
+            "en": "After exchanging his dollars, he counted the afghanis carefully before paying for the meal.",
+            "role": "ext",
+            "zh": "兑换完美元后，他仔细数了数阿富汗尼，然后才付饭钱。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/æfˈɡɑːni/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "afghanistan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阿富汗（国家名称）",
+          "en": "a country in South Asia"
+        },
+        "sentences": [
+          {
+            "en": "Afghanistan is a country in Asia.",
+            "role": "basic",
+            "zh": "阿富汗是亚洲的一个国家。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/æfˈɡænɪstæn/"
+    },
+    "topic": "travel",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "afghans": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阿富汗人（afghan 的复数）",
+          "en": "people from Afghanistan; plural of Afghan"
+        },
+        "sentences": [
+          {
+            "en": "Many Afghans live in this city.",
+            "role": "basic",
+            "zh": "许多阿富汗人住在这座城市。"
+          },
+          {
+            "en": "The charity provides language classes for Afghans who have recently arrived in the country.",
+            "role": "ext",
+            "zh": "这家慈善机构为最近抵达该国的阿富汗人提供语言课程。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈæfɡæn/"
+    },
+    "topic": "society",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aficionado": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "狂热爱好者；迷",
+          "en": "a person who is very enthusiastic and knowledgeable about a particular activity or subject"
+        },
+        "sentences": [
+          {
+            "en": "My uncle is an aficionado of old jazz records.",
+            "role": "basic",
+            "zh": "我叔叔是一位老爵士唱片迷。"
+          },
+          {
+            "en": "As a lifelong aficionado of classical architecture, she can identify the style of almost any old building at a glance.",
+            "role": "ext",
+            "zh": "作为一位终生的古典建筑爱好者，她几乎一眼就能辨认出任何老建筑的风格。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˌfɪʃiəˈnɑːdəʊ/",
+      "us": "/əˌfɪʃiəˈnɑːdoʊ/"
+    },
+    "topic": "arts",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aficionados": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "爱好者（尤指对艺术、运动等的热衷者）",
+          "en": "people who are very enthusiastic and knowledgeable about a particular activity or subject"
+        },
+        "sentences": [
+          {
+            "en": "The museum was full of aficionados who wanted to see the new exhibition.",
+            "role": "basic",
+            "zh": "博物馆里挤满了想参观新展览的爱好者。"
+          },
+          {
+            "en": "Among the aficionados at the festival, she was known for her detailed knowledge of traditional music.",
+            "role": "ext",
+            "zh": "在音乐节的爱好者中，她因对传统音乐的深入了解而闻名。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˌfɪʃiˈɑːdəʊz/",
+      "us": "/əˌfɪʃiˈɑːdoʊz/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "afield": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在远处；远离家乡；到远处",
+          "en": "far away from home or from the usual place"
+        },
+        "sentences": [
+          {
+            "en": "The farmer walked far afield to find his lost sheep.",
+            "role": "basic",
+            "zh": "农夫走到很远的地方去找他丢失的羊。"
+          },
+          {
+            "en": "After the storm, the rescue team searched far afield for missing hikers.",
+            "role": "ext",
+            "zh": "暴风雨过后，救援队到很远的地方搜寻失踪的徒步者。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈfiːld/"
+    },
+    "topic": "travel",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "afire": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "着火的；燃烧着的；充满热情的",
+          "en": "burning; on fire; full of strong feeling or excitement"
+        },
+        "sentences": [
+          {
+            "en": "The old barn was afire before the firefighters arrived.",
+            "role": "basic",
+            "zh": "消防员赶到之前，那座旧谷仓已经着火了。"
+          },
+          {
+            "en": "After the announcement, the whole room was afire with excitement.",
+            "role": "ext",
+            "zh": "宣布消息后，整个房间都洋溢着兴奋之情。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˈfaɪə/",
+      "us": "/əˈfaɪr/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aflame": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "燃烧着的；着火的；炽热的",
+          "en": "burning; on fire; glowing with heat or strong feeling"
+        },
+        "sentences": [
+          {
+            "en": "The old house was aflame when the firefighters arrived.",
+            "role": "basic",
+            "zh": "消防员到达时，那座老房子正在燃烧。"
+          },
+          {
+            "en": "After the announcement, the whole room was aflame with excitement.",
+            "role": "ext",
+            "zh": "宣布消息后，整个房间都因兴奋而沸腾起来。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈfleɪm/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "afloat": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "漂浮地；在水上；在船上",
+          "en": "floating on water; on a ship or boat"
+        },
+        "sentences": [
+          {
+            "en": "The empty bottle stayed afloat on the water.",
+            "role": "basic",
+            "zh": "那个空瓶子一直漂在水面上。"
+          },
+          {
+            "en": "Despite the storm, the small boat remained afloat until help arrived.",
+            "role": "ext",
+            "zh": "尽管遭遇风暴，小船仍漂浮着，直到救援到来。"
+          }
+        ],
+        "pos": "adv."
+      },
+      {
+        "meaning": {
+          "zh": "漂浮的；在水上的；在船上的",
+          "en": "floating on water; on a ship or boat"
+        },
+        "sentences": [
+          {
+            "en": "The wooden boat is still afloat.",
+            "role": "basic",
+            "zh": "那条木船仍然漂浮着。"
+          },
+          {
+            "en": "The company struggled to stay afloat during the economic crisis.",
+            "role": "ext",
+            "zh": "在经济危机期间，这家公司努力维持运营。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˈfləʊt/",
+      "us": "/əˈfloʊt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "afoot": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在准备中的；正在进行的（常作表语）；徒步的（较旧或文学用法）",
+          "en": "being planned or happening; (old-fashioned or literary) on foot"
+        },
+        "sentences": [
+          {
+            "en": "There is a plan afoot to build a new library.",
+            "role": "basic",
+            "zh": "正在筹划建一座新图书馆。"
+          },
+          {
+            "en": "Rumors of a change in leadership were afoot long before the meeting.",
+            "role": "ext",
+            "zh": "早在会议之前，关于领导层变动的传言就已经在流传了。"
+          }
+        ],
+        "pos": "adj./adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈfʊt/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aforementioned": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "前面提到的；上述的",
+          "en": "mentioned earlier in the same text or speech"
+        },
+        "sentences": [
+          {
+            "en": "The aforementioned book is on the top shelf.",
+            "role": "basic",
+            "zh": "前面提到的那本书在最上面的架子上。"
+          },
+          {
+            "en": "Please read the aforementioned guidelines carefully before submitting your application.",
+            "role": "ext",
+            "zh": "请在提交申请前仔细阅读上述指南。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˌfɔːˈmenʃənd/",
+      "us": "/əˌfɔːrˈmenʃənd/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aforesaid": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "上述的；前述的",
+          "en": "previously mentioned in the same document or statement"
+        },
+        "sentences": [
+          {
+            "en": "The contract says we must pay the aforesaid fee.",
+            "role": "basic",
+            "zh": "合同规定我们必须支付上述费用。"
+          },
+          {
+            "en": "The aforesaid conditions must be satisfied before the council can approve any construction within the protected area.",
+            "role": "ext",
+            "zh": "必须满足上述条件，地方议会才能批准保护区内的任何建设项目。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə'fɔ:sed/",
+      "us": "/əˈfɔrˌsed, əˈfor-/"
+    },
+    "topic": "government",
+    "level": "C2",
+    "origin": "word-atlas"
+  },
+  "afoul": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（常用于 run afoul of）与…冲突；与…相撞；陷入麻烦",
+          "en": "into conflict or difficulty with someone or something, especially in the phrase run afoul of"
+        },
+        "sentences": [
+          {
+            "en": "The small boat ran afoul of a rock near the shore.",
+            "role": "basic",
+            "zh": "那条小船在岸边附近撞上了岩石。"
+          },
+          {
+            "en": "If the company runs afoul of the new regulations, it could face a heavy fine.",
+            "role": "ext",
+            "zh": "如果这家公司违反新规定，可能会面临巨额罚款。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈfaʊl/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "afraid": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "害怕的；担心的",
+          "en": "feeling fear or worry about something"
+        },
+        "sentences": [
+          {
+            "en": "I am not afraid of the dark.",
+            "role": "basic",
+            "zh": "我不怕黑。"
+          },
+          {
+            "en": "Some employees are afraid to report workplace problems because they worry about losing their jobs.",
+            "role": "ext",
+            "zh": "有些员工不敢反映职场问题，因为他们担心失去工作。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈfreɪd/"
+    },
+    "topic": "emotion",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "afresh": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重新；从头再来",
+          "en": "again, starting from the beginning"
+        },
+        "sentences": [
+          {
+            "en": "After the mistake, she started the work afresh.",
+            "role": "basic",
+            "zh": "犯了错误之后，她重新开始了这项工作。"
+          },
+          {
+            "en": "The team decided to look at the problem afresh rather than rely on old assumptions.",
+            "role": "ext",
+            "zh": "团队决定重新审视这个问题，而不是依赖旧的假设。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈfreʃ/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "africa": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "非洲",
+          "en": "the second-largest continent, located south of Europe and between the Atlantic and Indian Oceans"
+        },
+        "sentences": [
+          {
+            "en": "My cousin returned from Africa with beautiful handwoven baskets.",
+            "role": "basic",
+            "zh": "我的表亲从非洲回来，带回了漂亮的手工编织篮子。"
+          },
+          {
+            "en": "Investment in renewable energy across Africa could expand electricity access while supporting sustainable economic development.",
+            "role": "ext",
+            "zh": "在非洲各地投资可再生能源可以扩大电力覆盖范围，同时支持经济的可持续发展。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈæfrɪkə/"
+    },
+    "topic": "society",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "african": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "非洲的；非洲人的",
+          "en": "relating to Africa or its people"
+        },
+        "sentences": [
+          {
+            "en": "We saw several African elephants near a muddy pond.",
+            "role": "basic",
+            "zh": "我们在一个泥泞的水塘边发现了几头非洲象。"
+          },
+          {
+            "en": "Many African countries are investing in solar energy to improve electricity access in remote rural communities.",
+            "role": "ext",
+            "zh": "许多非洲国家正投资太阳能，以改善偏远农村社区的电力供应。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "非洲人",
+          "en": "a person from Africa"
+        },
+        "sentences": [
+          {
+            "en": "She is an African who grew up in Kenya.",
+            "role": "basic",
+            "zh": "她是在肯尼亚长大的非洲人。"
+          },
+          {
+            "en": "The conference brought together Africans from different countries to discuss regional trade.",
+            "role": "ext",
+            "zh": "这次会议汇集了来自不同国家的非洲人讨论区域贸易。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈæfrɪkən/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "african-american": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "非裔美国人；美国黑人",
+          "en": "an American of African descent"
+        },
+        "sentences": [
+          {
+            "en": "She is an African-American writer.",
+            "role": "basic",
+            "zh": "她是一位非裔美国作家。"
+          },
+          {
+            "en": "The museum's new exhibition celebrates the history and culture of African-Americans in the United States.",
+            "role": "ext",
+            "zh": "这家博物馆的新展览展示了美国非裔美国人的历史与文化。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌæfrɪkən əˈmerɪkən/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "african-americans": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "非裔美国人；非洲裔美国人",
+          "en": "Americans of African descent, especially Black Americans"
+        },
+        "sentences": [
+          {
+            "en": "African Americans have made important contributions to American music.",
+            "role": "basic",
+            "zh": "非裔美国人对美国音乐作出了重要贡献。"
+          },
+          {
+            "en": "Many African Americans played a central role in the civil rights movement.",
+            "role": "ext",
+            "zh": "许多非裔美国人在民权运动中发挥了核心作用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌæfrɪkən əˈmerɪkənz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "african-caribbean": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "非裔加勒比人的；非洲裔加勒比文化的",
+          "en": "relating to people of African descent living in the Caribbean or their culture"
+        },
+        "sentences": [
+          {
+            "en": "She is African-Caribbean and grew up in Jamaica.",
+            "role": "basic",
+            "zh": "她是非裔加勒比人，在牙买加长大。"
+          },
+          {
+            "en": "The festival celebrates African-Caribbean music, food and traditions in the city.",
+            "role": "ext",
+            "zh": "这个节日庆祝该市的非裔加勒比音乐、食物和传统。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌæfrɪkən kærɪˈbiːən/",
+      "us": "/ˌæfrɪkən ˌkærəˈbiːən/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "african-caribbeans": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "非裔加勒比人（复数）",
+          "en": "people of African descent who are from or live in the Caribbean"
+        },
+        "sentences": [
+          {
+            "en": "African Caribbeans have made important contributions to music and food in the Caribbean.",
+            "role": "basic",
+            "zh": "非裔加勒比人对加勒比地区的音乐和饮食作出了重要贡献。"
+          },
+          {
+            "en": "Many African Caribbeans in Britain trace their family histories to islands such as Jamaica and Barbados.",
+            "role": "ext",
+            "zh": "许多在英国的非裔加勒比人可以将家族历史追溯到牙买加、巴巴多斯等岛屿。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌæfrɪkən kærɪˈbiːənz/",
+      "us": "/ˌæfrɪkən ˌkærəˈbiːənz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "africans": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "非洲人（African 的复数）",
+          "en": "people from Africa; the plural of African"
+        },
+        "sentences": [
+          {
+            "en": "Many Africans live in cities.",
+            "role": "basic",
+            "zh": "许多非洲人住在城市里。"
+          },
+          {
+            "en": "Africans from different countries brought their music and food to the festival.",
+            "role": "ext",
+            "zh": "来自不同国家的非洲人把他们的音乐和食物带到了这个节日上。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈæfrɪkənz/"
+    },
+    "topic": "society",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "afrikaans": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "南非荷兰语（南非的官方语言之一）",
+          "en": "a language spoken mainly in South Africa, one of its official languages"
+        },
+        "sentences": [
+          {
+            "en": "Afrikaans is one of the official languages of South Africa.",
+            "role": "basic",
+            "zh": "南非荷兰语是南非的官方语言之一。"
+          },
+          {
+            "en": "Many street signs in Cape Town are written in both English and Afrikaans.",
+            "role": "ext",
+            "zh": "开普敦的许多路标同时用英语和南非荷兰语书写。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌæfrɪˈkɑːns/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "afrikaner": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阿非利卡人（南非白人，尤指荷兰裔/布尔人后裔）",
+          "en": "a white South African, especially one of Dutch descent"
+        },
+        "sentences": [
+          {
+            "en": "Her grandfather was an Afrikaner from a small town in South Africa.",
+            "role": "basic",
+            "zh": "她的祖父是一位来自南非小镇的阿非利卡人。"
+          },
+          {
+            "en": "Many Afrikaners speak Afrikaans as their first language, and it remains an important part of their cultural identity.",
+            "role": "ext",
+            "zh": "许多阿非利卡人以阿非利卡语为母语，这种语言至今仍是他们文化认同的重要组成部分。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌæfrɪˈkɑːnə(r)/",
+      "us": "/ˌæfrɪˈkɑːnər/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "afrikaners": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阿非利卡人（南非荷兰裔白人）",
+          "en": "white South Africans of Dutch descent, especially those who speak Afrikaans"
+        },
+        "sentences": [
+          {
+            "en": "Many Afrikaners live in South Africa.",
+            "role": "basic",
+            "zh": "许多阿非利卡人生活在南非。"
+          },
+          {
+            "en": "The museum tells the history of Afrikaners and their language.",
+            "role": "ext",
+            "zh": "这座博物馆讲述了阿非利卡人及其语言的历史。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌæfrɪˈkɑːnəz/",
+      "us": "/ˌæfrɪˈkɑːnərz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "afro": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "非洲式发型，埃弗罗发式（一种圆形紧密鬈发）",
+          "en": "a hairstyle in which tightly curled hair is styled into a large, rounded shape"
+        },
+        "sentences": [
+          {
+            "en": "She has a big afro.",
+            "role": "basic",
+            "zh": "她留着大大的非洲式发型。"
+          },
+          {
+            "en": "His afro became a distinctive part of his look in the 1970s.",
+            "role": "ext",
+            "zh": "在20世纪70年代，他的非洲式发型成了他外形中很有辨识度的一部分。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "（发型）非洲式的，埃弗罗发式的",
+          "en": "relating to or having an afro hairstyle"
+        },
+        "sentences": [
+          {
+            "en": "He has afro hair.",
+            "role": "basic",
+            "zh": "他留着非洲式鬈发。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈæfrəʊ/",
+      "us": "/ˈæfroʊ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "afro-": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（用以构成形容词和名词）表示“非洲的”",
+          "en": "used to form adjectives and nouns meaning 'of or relating to Africa'"
+        },
+        "sentences": [
+          {
+            "en": "The museum has a large collection of Afro-Asian art.",
+            "role": "basic",
+            "zh": "这家博物馆收藏了大量亚非艺术藏品。"
+          },
+          {
+            "en": "The conference brought together Afro-European scholars to discuss shared cultural heritage.",
+            "role": "ext",
+            "zh": "这次会议汇集了非欧学者，共同探讨共同的文化遗产。"
+          }
+        ],
+        "pos": "prefix"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈæfrəʊ-/",
+      "us": "/ˈæfroʊ-/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "afro-caribbean": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "非裔加勒比人的；非洲裔加勒比文化的",
+          "en": "relating to people of African descent living in or from the Caribbean, or their culture"
+        },
+        "sentences": [
+          {
+            "en": "She is an Afro-Caribbean writer.",
+            "role": "basic",
+            "zh": "她是一位非裔加勒比作家。"
+          },
+          {
+            "en": "The festival celebrates Afro-Caribbean music and food.",
+            "role": "ext",
+            "zh": "这个节日庆祝非裔加勒比音乐和美食。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌæfrəʊˌkærəˈbiːən/",
+      "us": "/ˌæfroʊˌkærəˈbiən/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "afro-caribbeans": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "非裔加勒比人（复数）",
+          "en": "people of African descent living in or from the Caribbean"
+        },
+        "sentences": [
+          {
+            "en": "Many Afro-Caribbeans live in London.",
+            "role": "basic",
+            "zh": "许多非裔加勒比人住在伦敦。"
+          },
+          {
+            "en": "The festival celebrates the music and traditions of Afro-Caribbeans in Britain.",
+            "role": "ext",
+            "zh": "这个节日庆祝英国非裔加勒比人的音乐和传统。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌæfrəʊ kærəˈbiːənz/",
+      "us": "/ˌæfroʊ kærəˈbiənz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "afros": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指黑人男性的）蓬松发型，爆炸头（afro 的复数）",
+          "en": "plural of afro: a hairstyle in which tightly curled hair is styled into a large, rounded shape"
+        },
+        "sentences": [
+          {
+            "en": "Many people wore afros in the 1970s.",
+            "role": "basic",
+            "zh": "20世纪70年代，很多人留爆炸头。"
+          },
+          {
+            "en": "The barber showed us photos of different afros before we chose a style.",
+            "role": "ext",
+            "zh": "理发师先给我们看了不同爆炸头的照片，然后我们才选定了发型。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈæfrəʊz/",
+      "us": "/ˈæfroʊz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aft": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在船尾；向船尾；在机尾；向机尾",
+          "en": "at or toward the back part of a ship or aircraft"
+        },
+        "sentences": [
+          {
+            "en": "The captain stood aft and looked at the sea.",
+            "role": "basic",
+            "zh": "船长站在船尾，望着大海。"
+          },
+          {
+            "en": "Passengers were asked to move aft while the crew checked the front cabin.",
+            "role": "ext",
+            "zh": "船员检查前舱时，乘客被要求向机尾方向移动。"
+          }
+        ],
+        "pos": "adv."
+      },
+      {
+        "meaning": {
+          "zh": "船尾的；后部的；机尾的",
+          "en": "located at or toward the back part of a ship or aircraft"
+        },
+        "sentences": [
+          {
+            "en": "The aft door was closed before the ship left.",
+            "role": "basic",
+            "zh": "船离开前，后门关上了。"
+          },
+          {
+            "en": "The aft cabin is quieter, but it is farther from the main exit.",
+            "role": "ext",
+            "zh": "后舱更安静，但离主出口更远。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɑːft/",
+      "us": "/æft/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "after": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在……之后",
+          "en": "later than something else"
+        },
+        "sentences": [
+          {
+            "en": "We play football after school.",
+            "role": "basic",
+            "zh": "我们放学后踢足球。"
+          },
+          {
+            "en": "After cities improve public transport, more residents may choose to leave their cars at home.",
+            "role": "ext",
+            "zh": "城市改善公共交通后，更多居民可能会选择不开车出门。"
+          }
+        ],
+        "pos": "prep."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɑːftə/",
+      "us": "/ˈæftər/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "after-": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在……之后；后来的；随后的（用于构成复合词）",
+          "en": "after; later; following (used to form compound words)"
+        },
+        "sentences": [
+          {
+            "en": "The after-school club meets every Tuesday.",
+            "role": "basic",
+            "zh": "课后俱乐部每周二活动。"
+          },
+          {
+            "en": "The after-effects of the storm were still visible weeks later.",
+            "role": "ext",
+            "zh": "几周后，这场风暴的后续影响仍然清晰可见。"
+          }
+        ],
+        "pos": "prefix"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɑːftə/",
+      "us": "/ˈæftər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "after-class": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "课后的；课外活动的",
+          "en": "happening or done after classes at school"
+        },
+        "sentences": [
+          {
+            "en": "We have an after-class reading club on Fridays.",
+            "role": "basic",
+            "zh": "我们每周五有一个课后阅读俱乐部。"
+          },
+          {
+            "en": "The school offers after-class activities such as music and sports to help students develop new interests.",
+            "role": "ext",
+            "zh": "学校提供音乐、体育等课后活动，帮助学生培养新的兴趣。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɑːftə klɑːs/",
+      "us": "/ˈæftər klæs/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "after-effect": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "后效；事后影响；副作用；后遗症",
+          "en": "an effect that happens later as a result of something"
+        },
+        "sentences": [
+          {
+            "en": "The medicine may have a bad after-effect.",
+            "role": "basic",
+            "zh": "这种药可能会有不良的副作用。"
+          },
+          {
+            "en": "The after-effect of the long strike was felt by many small businesses for months.",
+            "role": "ext",
+            "zh": "这场长期罢工的后续影响在数月内被许多小企业感受到。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɑːftər ɪˌfekt/",
+      "us": "/ˈæftər ɪˌfekt/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "after-effects": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指不良的）后效，余波，后遗症",
+          "en": "the later or indirect effects of an event, illness, or action, especially bad ones"
+        },
+        "sentences": [
+          {
+            "en": "The medicine may have some after-effects, such as tiredness.",
+            "role": "basic",
+            "zh": "这种药可能会有一些后效，比如疲倦。"
+          },
+          {
+            "en": "The after-effects of the long strike were still felt by local businesses months later.",
+            "role": "ext",
+            "zh": "这场长期罢工的余波在几个月后仍影响着当地企业。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɑːftər ɪˌfekts/",
+      "us": "/ˈæftər ɪˌfekts/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "after-hours": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "业余时间的；工余时间的；营业（或规定）时间以后的",
+          "en": "happening or available outside normal working or opening hours"
+        },
+        "sentences": [
+          {
+            "en": "The shop offers after-hours service for busy customers.",
+            "role": "basic",
+            "zh": "这家商店为忙碌的顾客提供营业时间以外的服务。"
+          },
+          {
+            "en": "After-hours access to the lab is limited to staff with special cards.",
+            "role": "ext",
+            "zh": "非工作时间的实验室出入权限仅限于持有特殊卡片的员工。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɑːftər ˈaʊəz/",
+      "us": "/ˌæftər ˈaʊərz/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "after-school": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "课后的；课外的",
+          "en": "happening or provided after regular school classes"
+        },
+        "sentences": [
+          {
+            "en": "She joins an after-school club on Fridays.",
+            "role": "basic",
+            "zh": "她每周五参加课后俱乐部。"
+          },
+          {
+            "en": "The school offers after-school activities to help students develop new skills.",
+            "role": "ext",
+            "zh": "学校提供课外活动，帮助学生培养新技能。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɑːftəˌskuːl/",
+      "us": "/ˈæftərˌskuːl/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aftercare": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "病后护理；病后调养",
+          "en": "care and support given to a patient after medical treatment or surgery"
+        },
+        "sentences": [
+          {
+            "en": "The hospital provides aftercare for patients who have had surgery.",
+            "role": "basic",
+            "zh": "医院为接受过手术的病人提供病后护理。"
+          },
+          {
+            "en": "Good aftercare can help patients recover more quickly and reduce the risk of complications.",
+            "role": "ext",
+            "zh": "良好的病后护理能帮助病人更快康复，并降低并发症的风险。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɑːftəkeə(r)/",
+      "us": "/ˈæftərker/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "afterglow": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "余晖；晚霞；残光；余韵；美好的回忆",
+          "en": "the light left in the sky after sunset; a pleasant feeling or memory that remains after an event"
+        },
+        "sentences": [
+          {
+            "en": "The afterglow of the sunset made the sky pink.",
+            "role": "basic",
+            "zh": "日落的余晖把天空染成了粉红色。"
+          },
+          {
+            "en": "Even after the concert ended, the afterglow of the music stayed with the audience.",
+            "role": "ext",
+            "zh": "即使音乐会已经结束，音乐的余韵仍留在观众心中。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɑːftəɡləʊ/",
+      "us": "/ˈæftərɡloʊ/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "afterlife": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "来世；死后生活",
+          "en": "the life that some people believe continues after death"
+        },
+        "sentences": [
+          {
+            "en": "Many people believe in an afterlife.",
+            "role": "basic",
+            "zh": "许多人相信有来世。"
+          },
+          {
+            "en": "The novel explores how different cultures imagine the afterlife.",
+            "role": "ext",
+            "zh": "这部小说探讨了不同文化如何想象来世。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɑːftəlaɪf/",
+      "us": "/ˈæftərlaɪf/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "afterlives": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "来世（afterlife 的复数）",
+          "en": "plural of afterlife; lives after death, or the continued existence of something after its end"
+        },
+        "sentences": [
+          {
+            "en": "Many ancient cultures believed in different afterlives.",
+            "role": "basic",
+            "zh": "许多古代文化相信存在不同的来世。"
+          },
+          {
+            "en": "The novel explores the afterlives of its characters through memory and legend.",
+            "role": "ext",
+            "zh": "这部小说通过记忆和传说探讨了人物死后的延续。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɑːftəlaɪvz/",
+      "us": "/ˈæftərˌlaɪvz/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aftermarket": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "售后市场；（尤指汽车的）零配件市场",
+          "en": "the market for parts and accessories sold after the original purchase, especially for cars"
+        },
+        "sentences": [
+          {
+            "en": "The aftermarket for car parts is growing quickly.",
+            "role": "basic",
+            "zh": "汽车零配件的售后市场正在快速增长。"
+          },
+          {
+            "en": "Many drivers buy cheaper aftermarket parts instead of original equipment from the dealer.",
+            "role": "ext",
+            "zh": "许多司机购买更便宜的售后零配件，而不是经销商的原厂配件。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "后市，二级市场（指股票发行之后的交易）",
+          "en": "the secondary market where securities are traded after their initial offering"
+        },
+        "sentences": [
+          {
+            "en": "Investors can trade the shares in the aftermarket.",
+            "role": "basic",
+            "zh": "投资者可以在二级市场交易这些股票。"
+          },
+          {
+            "en": "The company's shares rose sharply in the aftermarket following a strong earnings report.",
+            "role": "ext",
+            "zh": "在强劲的财报发布后，该公司股票在二级市场大幅上涨。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɑːftəˌmɑːkɪt/",
+      "us": "/ˈæftɚˌmɑːrkɪt/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aftermath": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（战争、灾难等）后果，余波",
+          "en": "the consequences or aftereffects of a significant unpleasant event"
+        },
+        "sentences": [
+          {
+            "en": "The town faced the aftermath of the flood.",
+            "role": "basic",
+            "zh": "小镇面临洪水过后的余波。"
+          },
+          {
+            "en": "In the aftermath of the war, many families were left homeless.",
+            "role": "ext",
+            "zh": "战争结束后，许多家庭无家可归。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɑːftəmɑːθ/",
+      "us": "/ˈæftərmæθ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "afternoon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "下午",
+          "en": "the time after lunch before evening"
+        },
+        "sentences": [
+          {
+            "en": "We have art class this afternoon.",
+            "role": "basic",
+            "zh": "我们今天下午有美术课。"
+          },
+          {
+            "en": "Schools could offer afternoon sports sessions to help students develop healthier habits and stronger friendships.",
+            "role": "ext",
+            "zh": "学校可以在下午安排体育活动，帮助学生养成更健康的习惯并增进友谊。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɑːftəˈnuːn/",
+      "us": "/ˌæftərˈnuːn/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "afternoons": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在下午；每逢下午",
+          "en": "in the afternoon; on afternoons, especially regularly"
+        },
+        "sentences": [
+          {
+            "en": "I usually read afternoons.",
+            "role": "basic",
+            "zh": "我通常在下午读书。"
+          },
+          {
+            "en": "Afternoons are often quieter in the office, so I save my paperwork for then.",
+            "role": "ext",
+            "zh": "办公室里下午通常更安静，所以我把文书工作留到那时做。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɑːftəˈnuːnz/",
+      "us": "/ˌæftərˈnuːnz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "afterparties": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（演出、活动等之后的）余兴派对",
+          "en": "parties held after a main event, especially after a concert or show"
+        },
+        "sentences": [
+          {
+            "en": "The band went to several afterparties after the concert.",
+            "role": "basic",
+            "zh": "演出结束后，乐队参加了几场余兴派对。"
+          },
+          {
+            "en": "Fans waited outside the venue, hoping to get into the afterparties.",
+            "role": "ext",
+            "zh": "粉丝们在场馆外等候，希望能进入余兴派对。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɑːftərˌpɑːtiz/",
+      "us": "/ˈæftərˌpɑːrtiz/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "afterparty": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "会后派对；活动后的派对",
+          "en": "a party held after a main event such as a concert, wedding, or formal gathering"
+        },
+        "sentences": [
+          {
+            "en": "We went to an afterparty after the concert.",
+            "role": "basic",
+            "zh": "音乐会结束后，我们去参加了一个会后派对。"
+          },
+          {
+            "en": "The wedding reception ended at ten, but many guests stayed for the afterparty at a nearby hotel.",
+            "role": "ext",
+            "zh": "婚宴十点结束，但许多客人留下来参加了附近酒店举行的会后派对。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɑːftərˌpɑːti/",
+      "us": "/ˈæftərˌpɑːrti/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "afterschool": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "课外的；放学后的",
+          "en": "happening or provided after regular school hours"
+        },
+        "sentences": [
+          {
+            "en": "My sister goes to an afterschool art class.",
+            "role": "basic",
+            "zh": "我妹妹参加一个课后美术班。"
+          },
+          {
+            "en": "The school offers free afterschool programs for children whose parents work late.",
+            "role": "ext",
+            "zh": "学校为父母工作到很晚的孩子提供免费的课后项目。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɑːftəskuːl/",
+      "us": "/ˈæftərskuːl/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aftershave": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（剃须后擦的）须后水，润肤水",
+          "en": "a liquid with a pleasant smell that a man puts on his face after shaving"
+        },
+        "sentences": [
+          {
+            "en": "He put some aftershave on his face after shaving.",
+            "role": "basic",
+            "zh": "他剃须后在脸上抹了些须后水。"
+          },
+          {
+            "en": "The strong smell of aftershave filled the small bathroom as he got ready for the meeting.",
+            "role": "ext",
+            "zh": "他准备去开会时，须后水浓烈的气味弥漫了整个小浴室。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɑːftəʃeɪv/",
+      "us": "/ˈæftərʃeɪv/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aftershaves": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "须后水",
+          "en": "a liquid with a pleasant smell that a man puts on his face after shaving"
+        },
+        "sentences": [
+          {
+            "en": "He put some aftershave on his face after shaving.",
+            "role": "basic",
+            "zh": "他刮完胡子后在脸上涂了些须后水。"
+          },
+          {
+            "en": "The strong smell of aftershave filled the small bathroom.",
+            "role": "ext",
+            "zh": "浓烈的须后水气味弥漫在狭小的浴室里。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɑːftəʃeɪv/",
+      "us": "/ˈæftərʃeɪv/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aftershock": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "余震；余悸",
+          "en": "a smaller earthquake that follows a larger one; a lingering feeling of shock or fear after an event"
+        },
+        "sentences": [
+          {
+            "en": "A strong aftershock shook the town after the main earthquake.",
+            "role": "basic",
+            "zh": "主震之后，一次强烈的余震震动了这座小镇。"
+          },
+          {
+            "en": "Even weeks after the accident, she still felt an aftershock of fear whenever she heard a loud noise.",
+            "role": "ext",
+            "zh": "事故发生数周后，每当听到巨响，她仍会感到一阵余悸。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɑːftəʃɒk/",
+      "us": "/ˈæftərʃɑːk/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aftershocks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "余震（地震后发生的一系列较小地震）",
+          "en": "smaller earthquakes that happen after a larger earthquake"
+        },
+        "sentences": [
+          {
+            "en": "Several aftershocks followed the main earthquake.",
+            "role": "basic",
+            "zh": "主震之后发生了几次余震。"
+          },
+          {
+            "en": "Rescue teams had to pause their work because strong aftershocks made the damaged buildings unsafe.",
+            "role": "ext",
+            "zh": "由于强烈的余震使受损建筑变得不安全，救援队不得不暂停工作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɑːftəʃɒks/",
+      "us": "/ˈæftərʃɑːks/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aftertaste": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "回味；余味",
+          "en": "a taste that remains in the mouth after food or drink has been swallowed"
+        },
+        "sentences": [
+          {
+            "en": "This tea has a sweet aftertaste.",
+            "role": "basic",
+            "zh": "这种茶有甜美的余味。"
+          },
+          {
+            "en": "The coffee left a bitter aftertaste that stayed with me for hours.",
+            "role": "ext",
+            "zh": "咖啡留下苦涩的余味，在我口中持续了好几个小时。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɑːftəteɪst/",
+      "us": "/ˈæftərteɪst/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "afterthought": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "事后的想法；事后才想到的事；计划外的加添物",
+          "en": "something thought of or added later, often without much planning"
+        },
+        "sentences": [
+          {
+            "en": "The gift was just an afterthought.",
+            "role": "basic",
+            "zh": "这份礼物只是事后才想到的。"
+          },
+          {
+            "en": "The safety rules seemed like an afterthought rather than a central part of the plan.",
+            "role": "ext",
+            "zh": "这些安全规则看起来像是事后才补上的，而不是计划的核心部分。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɑːftəθɔːt/",
+      "us": "/ˈæftərθɔːt/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "afterthoughts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "事后的想法；事后才想到的事",
+          "en": "thoughts or things added or considered after the main event or decision"
+        },
+        "sentences": [
+          {
+            "en": "The gift was just an afterthought, but she loved it.",
+            "role": "basic",
+            "zh": "这份礼物只是事后才想到的，但她很喜欢。"
+          },
+          {
+            "en": "His apology sounded like an afterthought rather than a sincere response.",
+            "role": "ext",
+            "zh": "他的道歉听起来像是事后补上的，而不是真诚的回应。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɑːftəθɔːts/",
+      "us": "/ˈæftərθɔːts/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "afterward": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "后来，之后",
+          "en": "at a later time, following an event already mentioned"
+        },
+        "sentences": [
+          {
+            "en": "We watched a movie and discussed the ending afterward.",
+            "role": "basic",
+            "zh": "我们看了一部电影，之后讨论了结局。"
+          },
+          {
+            "en": "Students who review new material shortly afterward are more likely to remember it over the long term.",
+            "role": "ext",
+            "zh": "学生学习新内容后若及时复习，就更有可能长期记住它。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɑːftəwəd/",
+      "us": "/ˈæftərwərd/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "afterwards": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "后来，之后",
+          "en": "at a later or succeeding time"
+        },
+        "sentences": [
+          {
+            "en": "We watched a movie and ate dinner afterwards.",
+            "role": "basic",
+            "zh": "我们看了一部电影，之后吃了晚饭。"
+          },
+          {
+            "en": "Students who discuss a lecture afterwards may remember its key ideas more clearly than those who do not.",
+            "role": "ext",
+            "zh": "课后讨论讲座内容的学生，可能比不讨论的学生更清楚地记住其中的要点。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɑːftəwədz/",
+      "us": "/ˈæftərwərdz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "afterword": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "跋；后记",
+          "en": "a short section at the end of a book, often giving extra information or comments"
+        },
+        "sentences": [
+          {
+            "en": "The afterword explains how the author wrote the book.",
+            "role": "basic",
+            "zh": "后记解释了作者是如何写这本书的。"
+          },
+          {
+            "en": "In the afterword, the historian reflects on how new evidence changed her interpretation of the events.",
+            "role": "ext",
+            "zh": "在后记中，这位历史学家反思了新证据如何改变了她对这些事件的解读。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɑːftəwɜːd/",
+      "us": "/ˈæftərwɜːrd/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

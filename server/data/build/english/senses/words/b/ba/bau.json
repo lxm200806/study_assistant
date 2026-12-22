@@ -1,0 +1,167 @@
+{
+  "bauble": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "廉价小饰物；小装饰品",
+          "en": "a cheap and showy ornament or trinket"
+        },
+        "sentences": [
+          {
+            "en": "She hung a small bauble on the tree.",
+            "role": "basic",
+            "zh": "她在树上挂了一个小饰物。"
+          },
+          {
+            "en": "The shop sells glass baubles for Christmas decorations.",
+            "role": "ext",
+            "zh": "这家店出售用于圣诞装饰的玻璃小饰物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɔːbl/",
+      "us": "/ˈbɔːbəl/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "baubles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小装饰品；小玩意儿（常指圣诞树上的装饰球）",
+          "en": "small decorative objects, especially shiny balls hung on a Christmas tree"
+        },
+        "sentences": [
+          {
+            "en": "The Christmas tree is covered with colorful baubles.",
+            "role": "basic",
+            "zh": "圣诞树上挂满了五颜六色的小装饰球。"
+          },
+          {
+            "en": "She packed the glass baubles carefully so they wouldn't break during the move.",
+            "role": "ext",
+            "zh": "她小心地把玻璃装饰球包好，以免搬家时打碎。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbɔːblz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "baulk": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "退缩；犹豫；阻止",
+          "en": "to hesitate or refuse to do something; to stop or prevent something"
+        },
+        "sentences": [
+          {
+            "en": "He baulked at the idea of moving to another city.",
+            "role": "basic",
+            "zh": "一想到要搬到另一个城市，他就犹豫了。"
+          },
+          {
+            "en": "The company baulked at the high cost of the project and decided to delay it.",
+            "role": "ext",
+            "zh": "公司对项目的高昂成本望而却步，决定推迟。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "障碍；阻碍",
+          "en": "something that stops or blocks progress"
+        },
+        "sentences": [
+          {
+            "en": "Lack of money was a baulk to their plans.",
+            "role": "basic",
+            "zh": "缺钱成了他们计划的障碍。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bɔːk/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "baulked": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "犹豫；畏缩；阻止，妨碍（baulk 的过去式和过去分词）",
+          "en": "hesitated or refused to do something; also prevented or hindered something (past tense and past participle of baulk)"
+        },
+        "sentences": [
+          {
+            "en": "She baulked at the high price and walked away.",
+            "role": "basic",
+            "zh": "她看到价格太高，犹豫了一下就走开了。"
+          },
+          {
+            "en": "The team baulked at the idea of working through the weekend, so the manager changed the schedule.",
+            "role": "ext",
+            "zh": "团队对周末加班的想法很抵触，所以经理调整了安排。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bɔːkt/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bauxite": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "铝土矿；铝矾土",
+          "en": "a reddish rock from which aluminium is obtained"
+        },
+        "sentences": [
+          {
+            "en": "Bauxite is a rock used to make aluminium.",
+            "role": "basic",
+            "zh": "铝土矿是一种用来制造铝的岩石。"
+          },
+          {
+            "en": "The country exports large amounts of bauxite to factories that produce aluminium.",
+            "role": "ext",
+            "zh": "这个国家向生产铝的工厂出口大量铝土矿。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbɔːksaɪt/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,1898 @@
+{
+  "food": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "食物",
+          "en": "things you eat to live and grow"
+        },
+        "sentences": [
+          {
+            "en": "Rice is my favorite food.",
+            "role": "basic",
+            "zh": "米饭是我最喜欢的食物。"
+          },
+          {
+            "en": "Reducing food waste at home can save money and lower the environmental impact of household consumption.",
+            "role": "ext",
+            "zh": "减少家庭食物浪费既能省钱，也能降低家庭消费对环境的影响。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/fuːd/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "foodie": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "美食爱好者；美食家",
+          "en": "a person who is very interested in food and enjoys trying different kinds of food"
+        },
+        "sentences": [
+          {
+            "en": "My sister is a foodie, so she loves trying new restaurants.",
+            "role": "basic",
+            "zh": "我姐姐是个美食爱好者，所以她喜欢尝试新餐厅。"
+          },
+          {
+            "en": "As a foodie, he always reads reviews carefully before choosing a place to eat.",
+            "role": "ext",
+            "zh": "作为一名美食爱好者，他在选择吃饭的地方之前总是会仔细阅读评论。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfuːdi/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "foodies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "美食爱好者；美食家",
+          "en": "a person who is very interested in food and enjoys trying different kinds of food"
+        },
+        "sentences": [
+          {
+            "en": "My sister is a foodie, so she loves trying new restaurants.",
+            "role": "basic",
+            "zh": "我姐姐是个美食爱好者，所以她喜欢尝试新餐厅。"
+          },
+          {
+            "en": "As a foodie, he always reads reviews before choosing where to eat.",
+            "role": "ext",
+            "zh": "作为一名美食爱好者，他选择去哪里吃饭前总会先看评论。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfuːdi/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "foods": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "食物（food 的复数形式）",
+          "en": "the plural of food; things that people or animals eat"
+        },
+        "sentences": [
+          {
+            "en": "There are many foods on the table.",
+            "role": "basic",
+            "zh": "桌子上有很多食物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/fuːdz/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "foodstuff": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "食品；粮食",
+          "en": "a substance used as food, especially one considered as a basic or processed food product"
+        },
+        "sentences": [
+          {
+            "en": "Rice is an important foodstuff in many countries.",
+            "role": "basic",
+            "zh": "大米在许多国家是重要的食品。"
+          },
+          {
+            "en": "The factory processes various foodstuffs, including flour, sugar, and cooking oil.",
+            "role": "ext",
+            "zh": "这家工厂加工多种食品，包括面粉、糖和食用油。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfuːdstʌf/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "foodstuffs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "食品；食物原料",
+          "en": "food and food ingredients, especially as goods or supplies"
+        },
+        "sentences": [
+          {
+            "en": "The shop sells basic foodstuffs such as rice, flour, and oil.",
+            "role": "basic",
+            "zh": "这家商店出售大米、面粉和食用油等基本食品。"
+          },
+          {
+            "en": "Because of the storm, the town had to store enough foodstuffs to last for several days.",
+            "role": "ext",
+            "zh": "由于暴风雨，镇上不得不储备足够维持数天的食品。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfuːdˌstʌfs/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "foody": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "美食爱好者；对食物很讲究的人",
+          "en": "a person who is very interested in food and enjoys trying or discussing it"
+        },
+        "sentences": [
+          {
+            "en": "My uncle is a real foody who loves trying new dishes.",
+            "role": "basic",
+            "zh": "我叔叔是个十足的美食爱好者，喜欢尝试新菜。"
+          },
+          {
+            "en": "As a foody, she always checks restaurant reviews before choosing where to eat.",
+            "role": "ext",
+            "zh": "作为一名美食爱好者，她选择餐厅前总会先查看评价。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfuːdi/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fool": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "傻瓜，蠢人",
+          "en": "a silly person"
+        },
+        "sentences": [
+          {
+            "en": "Do not be a fool in class.",
+            "role": "basic",
+            "zh": "不要在课堂上犯傻。"
+          },
+          {
+            "en": "Misleading advertisements can fool consumers into buying products that offer little practical benefit.",
+            "role": "ext",
+            "zh": "误导性广告可能诱使消费者购买几乎没有实际用处的产品。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/fuːl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "fooled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "愚弄；欺骗；使上当",
+          "en": "to trick or deceive someone, or to be tricked"
+        },
+        "sentences": [
+          {
+            "en": "He fooled me with a simple trick.",
+            "role": "basic",
+            "zh": "他用一个简单的把戏骗了我。"
+          },
+          {
+            "en": "I was fooled by the advertisement into buying a product I didn't need.",
+            "role": "ext",
+            "zh": "我被那则广告骗了，买了一个自己不需要的产品。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfuːld/"
+    },
+    "topic": "thinking",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "foolery": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "愚蠢行为；胡闹",
+          "en": "silly or foolish behavior; nonsense"
+        },
+        "sentences": [
+          {
+            "en": "Stop this foolery and get back to work.",
+            "role": "basic",
+            "zh": "别胡闹了，回去工作吧。"
+          },
+          {
+            "en": "The meeting was delayed by an hour of pointless foolery.",
+            "role": "ext",
+            "zh": "会议因为一小时的毫无意义的胡闹而推迟了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfuːləri/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "foolhardiness": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鲁莽；蛮勇",
+          "en": "the quality of being reckless and taking unnecessary risks"
+        },
+        "sentences": [
+          {
+            "en": "His foolhardiness nearly caused a serious accident.",
+            "role": "basic",
+            "zh": "他的鲁莽差点造成一场严重事故。"
+          },
+          {
+            "en": "The team's foolhardiness in ignoring the safety warnings led to a costly delay.",
+            "role": "ext",
+            "zh": "团队无视安全警告的鲁莽行为导致了代价高昂的延误。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfuːlhɑːdinəs/",
+      "us": "/ˈfuːlhɑːrdinəs/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "foolhardy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有勇无谋的；蛮干的",
+          "en": "taking unnecessary risks without thinking carefully"
+        },
+        "sentences": [
+          {
+            "en": "It was foolhardy to climb the mountain in such bad weather.",
+            "role": "basic",
+            "zh": "在这么恶劣的天气里爬山是有勇无谋的。"
+          },
+          {
+            "en": "Investing all his savings in one risky company seemed foolhardy to his friends.",
+            "role": "ext",
+            "zh": "把全部积蓄投入一家高风险公司，在朋友们看来是蛮干。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfuːlhɑːdi/",
+      "us": "/ˈfuːlhɑːrdi/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fooling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "欺骗；愚弄（fool 的现在分词）",
+          "en": "the present participle of fool; deceiving or tricking someone"
+        },
+        "sentences": [
+          {
+            "en": "Stop fooling me; I know the truth.",
+            "role": "basic",
+            "zh": "别再骗我了，我知道真相。"
+          },
+          {
+            "en": "He was only fooling around, but his joke upset everyone.",
+            "role": "ext",
+            "zh": "他只是在开玩笑，但他的玩笑让所有人都不高兴。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfuːlɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "foolish": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "愚蠢的；不明智的",
+          "en": "Showing poor judgement or a lack of good sense."
+        },
+        "sentences": [
+          {
+            "en": "It was foolish to leave the umbrella at home.",
+            "role": "basic",
+            "zh": "把伞留在家里真是不明智。"
+          },
+          {
+            "en": "It would be foolish to expand road networks without considering their long-term effects on air quality.",
+            "role": "ext",
+            "zh": "不考虑道路扩张对空气质量的长期影响就扩大路网，是不明智的。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfuːlɪʃ/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "foolishly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "愚蠢地；不明智地",
+          "en": "in a way that shows a lack of good sense or judgment"
+        },
+        "sentences": [
+          {
+            "en": "He foolishly left his phone on the bus.",
+            "role": "basic",
+            "zh": "他愚蠢地把手机落在了公交车上。"
+          },
+          {
+            "en": "She foolishly trusted a stranger with her bank details.",
+            "role": "ext",
+            "zh": "她不明智地把自己的银行信息托付给了一个陌生人。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfuːlɪʃli/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "foolishness": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "愚蠢；愚蠢的行为；胡言",
+          "en": "the quality of being foolish, or foolish behavior or ideas"
+        },
+        "sentences": [
+          {
+            "en": "His foolishness made everyone laugh.",
+            "role": "basic",
+            "zh": "他的愚蠢让大家都笑了。"
+          },
+          {
+            "en": "The manager's foolishness cost the company a lot of money.",
+            "role": "ext",
+            "zh": "经理的愚蠢行为让公司损失了很多钱。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfuːlɪʃnəs/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "foolproof": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "容易操作的；万无一失的",
+          "en": "so simple or reliable that it cannot go wrong"
+        },
+        "sentences": [
+          {
+            "en": "This new app is foolproof, so even my grandmother can use it.",
+            "role": "basic",
+            "zh": "这个新应用很容易操作，连我奶奶都会用。"
+          },
+          {
+            "en": "The instructions were designed to be foolproof, but I still managed to make a mistake.",
+            "role": "ext",
+            "zh": "这些说明本来设计得万无一失，但我还是犯了个错误。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfuːlpruːf/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fools": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "愚人，傻瓜（fool 的复数形式）",
+          "en": "people who are foolish or easily deceived; plural of fool"
+        },
+        "sentences": [
+          {
+            "en": "Only fools would believe that story.",
+            "role": "basic",
+            "zh": "只有傻瓜才会相信那个故事。"
+          },
+          {
+            "en": "The play shows how fools can sometimes speak the truth.",
+            "role": "ext",
+            "zh": "这部剧展示了愚人有时也能说出真话。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/fuːlz/"
+    },
+    "topic": "thinking",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "foolscap": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大裁纸（一种约 34×43 厘米的书写纸规格）",
+          "en": "a large size of writing paper, about 34 by 43 cm"
+        },
+        "sentences": [
+          {
+            "en": "The old letters were written on foolscap.",
+            "role": "basic",
+            "zh": "那些旧信件是写在大裁纸上的。"
+          },
+          {
+            "en": "Before buying a new folder, check that it is large enough to hold foolscap sheets.",
+            "role": "ext",
+            "zh": "买新文件夹之前，先确认它足够大，能装下大裁纸。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfuːlskæp/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "foot": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "脚，足",
+          "en": "the part of the body at the end of the leg, on which you stand"
+        },
+        "sentences": [
+          {
+            "en": "A small stone in my shoe hurt my foot.",
+            "role": "basic",
+            "zh": "鞋里的一颗小石子硌疼了我的脚。"
+          },
+          {
+            "en": "Making essential services accessible on foot can encourage physical activity and reduce dependence on private cars.",
+            "role": "ext",
+            "zh": "让人们步行就能获得基本服务，可以促进身体活动并减少对私家车的依赖。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/fʊt/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "foot-dragging": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "故意拖延；有意放缓；拖拉",
+          "en": "the act of deliberately delaying or slowing down a process"
+        },
+        "sentences": [
+          {
+            "en": "The foot-dragging by the company made the project late.",
+            "role": "basic",
+            "zh": "公司的故意拖延使项目延期了。"
+          },
+          {
+            "en": "Residents accused the council of foot-dragging over the repair of the old bridge.",
+            "role": "ext",
+            "zh": "居民指责市政委员会在修复旧桥一事上故意拖延。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʊtˌdræɡɪŋ/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "footage": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "影片片段；录像",
+          "en": "recorded film or video of an event"
+        },
+        "sentences": [
+          {
+            "en": "The news showed footage of the fire.",
+            "role": "basic",
+            "zh": "新闻播放了火灾的录像片段。"
+          },
+          {
+            "en": "Police are reviewing security footage to identify the suspect.",
+            "role": "ext",
+            "zh": "警方正在查看监控录像以确认嫌疑人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʊtɪdʒ/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "football": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "足球（运动）；足球（球）",
+          "en": "a game played by two teams who kick a round ball and try to score goals; the ball used in this game"
+        },
+        "sentences": [
+          {
+            "en": "The boys play football after school.",
+            "role": "basic",
+            "zh": "男孩们放学后踢足球。"
+          },
+          {
+            "en": "Local football clubs can strengthen community relationships by bringing together people from different social backgrounds.",
+            "role": "ext",
+            "zh": "地方足球俱乐部能够聚集不同社会背景的人，从而增进社区联系。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʊtbɔːl/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "footballer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "足球运动员",
+          "en": "a person who plays football"
+        },
+        "sentences": [
+          {
+            "en": "He is a professional footballer.",
+            "role": "basic",
+            "zh": "他是一名职业足球运动员。"
+          },
+          {
+            "en": "The young footballer scored his first goal for the national team.",
+            "role": "ext",
+            "zh": "这名年轻足球运动员为国家队打进了他的第一个进球。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʊtbɔːlə(r)/",
+      "us": "/ˈfʊtbɔːlər/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "book:mse-ket"
+  },
+  "footballers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "足球运动员（复数）",
+          "en": "people who play football, especially as a profession"
+        },
+        "sentences": [
+          {
+            "en": "The footballers are training on the field.",
+            "role": "basic",
+            "zh": "这些足球运动员正在球场上训练。"
+          },
+          {
+            "en": "Many professional footballers begin their careers in local youth clubs before joining larger teams.",
+            "role": "ext",
+            "zh": "许多职业足球运动员在加入更大的球队之前，都是从当地青年俱乐部开始职业生涯的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʊtbɔːləz/",
+      "us": "/ˈfʊtbɔːlərz/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "footballing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "足球的；与足球运动有关的",
+          "en": "relating to football or the sport of football"
+        },
+        "sentences": [
+          {
+            "en": "He has a footballing background.",
+            "role": "basic",
+            "zh": "他有足球运动背景。"
+          },
+          {
+            "en": "Her footballing skills impressed the coach during the trial.",
+            "role": "ext",
+            "zh": "她在试训中的足球技术给教练留下了深刻印象。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʊtbɔːlɪŋ/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "footballs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "足球（复数）",
+          "en": "more than one football; balls used for playing football"
+        },
+        "sentences": [
+          {
+            "en": "The children have three footballs.",
+            "role": "basic",
+            "zh": "孩子们有三个足球。"
+          },
+          {
+            "en": "After the match, the coach collected all the footballs and put them in the storeroom.",
+            "role": "ext",
+            "zh": "比赛结束后，教练把所有足球收起来放进了储藏室。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʊtbɔːlz/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "footbridge": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "人行桥",
+          "en": "A bridge for people walking rather than vehicles."
+        },
+        "sentences": [
+          {
+            "en": "We crossed the wooden footbridge above the stream.",
+            "role": "basic",
+            "zh": "我们走过了小溪上的木制人行桥。"
+          },
+          {
+            "en": "Building a footbridge near the station would allow pedestrians to cross the busy road safely.",
+            "role": "ext",
+            "zh": "在车站附近修建人行桥，可以让行人安全地穿过繁忙的道路。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʊtbrɪdʒ/"
+    },
+    "topic": "city",
+    "level": "B1",
+    "origin": "word-atlas"
+  },
+  "footbridges": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "人行桥；步行桥",
+          "en": "a bridge designed for people to walk across"
+        },
+        "sentences": [
+          {
+            "en": "We walked across the footbridge to the other side of the river.",
+            "role": "basic",
+            "zh": "我们走过人行桥，到了河的另一边。"
+          },
+          {
+            "en": "The new footbridge connects the park with the shopping center and makes it safer for pedestrians to cross the busy road.",
+            "role": "ext",
+            "zh": "新的人行桥连接了公园和购物中心，让行人过繁忙马路更安全。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʊtbrɪdʒ/"
+    },
+    "topic": "city",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "footer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "页脚；页尾",
+          "en": "the bottom part of a page, often containing page numbers or other information"
+        },
+        "sentences": [
+          {
+            "en": "The page number is in the footer.",
+            "role": "basic",
+            "zh": "页码在页脚里。"
+          },
+          {
+            "en": "Please check the footer for the document's last updated date.",
+            "role": "ext",
+            "zh": "请查看页脚，了解文档的最后更新日期。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʊtə(r)/",
+      "us": "/ˈfʊtɚ/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "footers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "页脚；页底",
+          "en": "the bottom part of a page, often containing page numbers or other information"
+        },
+        "sentences": [
+          {
+            "en": "The page number is in the footer.",
+            "role": "basic",
+            "zh": "页码在页脚里。"
+          },
+          {
+            "en": "Please add your name and the date to the footer of the document.",
+            "role": "ext",
+            "zh": "请在文档的页脚中加上你的姓名和日期。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʊtə(r)/",
+      "us": "/ˈfʊtər/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "footfall": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "脚步声；脚步",
+          "en": "the sound of a person walking, or a step"
+        },
+        "sentences": [
+          {
+            "en": "I heard a footfall behind me.",
+            "role": "basic",
+            "zh": "我听到身后有脚步声。"
+          },
+          {
+            "en": "In the quiet hallway, every footfall echoed loudly.",
+            "role": "ext",
+            "zh": "在安静的走廊里，每一声脚步都回响得很响。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʊtfɔːl/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "footfalls": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "脚步声（复数）",
+          "en": "the sounds made by someone walking"
+        },
+        "sentences": [
+          {
+            "en": "I heard soft footfalls in the hall.",
+            "role": "basic",
+            "zh": "我听到大厅里有轻轻的脚步声。"
+          },
+          {
+            "en": "The guard's heavy footfalls echoed through the empty corridor as he made his final rounds.",
+            "role": "ext",
+            "zh": "警卫沉重的脚步声在空荡荡的走廊里回响，他正在进行最后一轮巡逻。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʊtˌfɔːlz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "foothill": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "山麓小丘；山脚丘陵",
+          "en": "a low hill at the foot of a mountain or mountain range"
+        },
+        "sentences": [
+          {
+            "en": "A small village lies at the foothill of the mountain.",
+            "role": "basic",
+            "zh": "一个小村庄坐落在山脚下。"
+          },
+          {
+            "en": "The hikers rested in the foothill area before climbing the steep mountain.",
+            "role": "ext",
+            "zh": "徒步者在攀登陡峭的山之前，在山麓地区休息。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʊt.hɪl/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "foothills": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "山麓小丘；山脚丘陵",
+          "en": "low hills at the base of a mountain or mountain range"
+        },
+        "sentences": [
+          {
+            "en": "The village lies in the foothills.",
+            "role": "basic",
+            "zh": "这个村庄位于山麓小丘地带。"
+          },
+          {
+            "en": "Hikers often stop in the foothills before climbing the higher peaks.",
+            "role": "ext",
+            "zh": "徒步者常常在攀登更高的山峰之前，先在山麓小丘地带停留。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʊthɪlz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "foothold": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "立足处；稳固的起点（可指攀登时的踏脚处，或事业、市场等的初步地位）",
+          "en": "a place where a person can stand safely, especially when climbing; a position from which further progress can be made"
+        },
+        "sentences": [
+          {
+            "en": "He found a foothold on the rock and pulled himself up.",
+            "role": "basic",
+            "zh": "他在岩石上找到一处立足点，把自己拉了上去。"
+          },
+          {
+            "en": "The company is trying to gain a foothold in the Asian market.",
+            "role": "ext",
+            "zh": "这家公司正努力在亚洲市场取得立足之地。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʊthəʊld/",
+      "us": "/ˈfʊthoʊld/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "book:cet4"
+  },
+  "footholds": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "立足点；据点；稳固的起点",
+          "en": "a place or position that gives support or a secure starting point"
+        },
+        "sentences": [
+          {
+            "en": "The climber found a foothold on the rock.",
+            "role": "basic",
+            "zh": "登山者在岩石上找到了一个立足点。"
+          },
+          {
+            "en": "The company is trying to gain a foothold in the local market.",
+            "role": "ext",
+            "zh": "这家公司正试图在当地市场站稳脚跟。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʊthəʊldz/",
+      "us": "/ˈfʊthoʊldz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "footie": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "足球（football 的非正式说法，常用于英式英语）",
+          "en": "an informal word for football, especially in British English"
+        },
+        "sentences": [
+          {
+            "en": "The boys are playing footie in the park.",
+            "role": "basic",
+            "zh": "男孩们正在公园里踢足球。"
+          },
+          {
+            "en": "After work, he often joins his friends for a quick game of footie.",
+            "role": "ext",
+            "zh": "下班后，他经常和朋友们踢一场快节奏的足球。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʊti/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "footing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "立足点；基础；地位",
+          "en": "a secure position or basis from which to start or operate"
+        },
+        "sentences": [
+          {
+            "en": "The team gained a footing in the market.",
+            "role": "basic",
+            "zh": "该团队在市场中获得了一席之地。"
+          },
+          {
+            "en": "Public funding can help place rural schools on an equal footing with their urban counterparts.",
+            "role": "ext",
+            "zh": "公共资金能帮助农村学校获得与城市学校平等的地位。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "站稳；平衡",
+          "en": "a secure grip with the feet; balance"
+        },
+        "sentences": [
+          {
+            "en": "She lost her footing on the wet steps.",
+            "role": "basic",
+            "zh": "她在湿滑的台阶上没站稳。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʊtɪŋ/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "footlights": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（舞台前沿的）脚灯",
+          "en": "a row of lights along the front edge of a stage, used to light performers from below"
+        },
+        "sentences": [
+          {
+            "en": "The footlights were on during the play.",
+            "role": "basic",
+            "zh": "演出期间，舞台脚灯亮着。"
+          },
+          {
+            "en": "From the stage, the actors could barely see the audience beyond the bright footlights.",
+            "role": "ext",
+            "zh": "从舞台上望去，演员们几乎看不清明亮脚灯之外的观众。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʊtlaɪts/",
+      "us": "/ˈfʊtˌlaɪts/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "footlocker": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "床脚柜；床脚储物箱",
+          "en": "a low chest or trunk kept at the foot of a bed, used for storing clothes or personal items"
+        },
+        "sentences": [
+          {
+            "en": "She keeps her winter clothes in a footlocker at the end of her bed.",
+            "role": "basic",
+            "zh": "她把冬天的衣服放在床尾的床脚柜里。"
+          },
+          {
+            "en": "During the summer camp, the children were told to pack everything into one footlocker and label it with their names.",
+            "role": "ext",
+            "zh": "夏令营期间，孩子们被要求把所有东西装进一个床脚储物箱，并在上面写上自己的名字。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʊtˌlɒkə/",
+      "us": "/ˈfʊtˌlɑːkər/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "footlockers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（士兵或学生用的）床脚储物箱（footlocker 的复数）",
+          "en": "plural of footlocker: a small trunk kept at the foot of a bed, used for storing personal belongings"
+        },
+        "sentences": [
+          {
+            "en": "The soldiers kept their clothes in footlockers.",
+            "role": "basic",
+            "zh": "士兵们把衣服放在床脚储物箱里。"
+          },
+          {
+            "en": "At the summer camp, each camper was given a footlocker to store personal items.",
+            "role": "ext",
+            "zh": "在夏令营里，每个营员都分到一个床脚储物箱来存放个人物品。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʊtˌlɒkəz/",
+      "us": "/ˈfʊtˌlɑːkərz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "footloose": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自由自在的；无拘无束的；无牵无挂的",
+          "en": "free to go or do as one likes, without responsibilities or ties"
+        },
+        "sentences": [
+          {
+            "en": "After graduation, he felt footloose and decided to travel for a year.",
+            "role": "basic",
+            "zh": "毕业后，他感到无牵无挂，决定旅行一年。"
+          },
+          {
+            "en": "She enjoyed a footloose lifestyle for a few years before settling down in a small town.",
+            "role": "ext",
+            "zh": "她在小城镇安定下来之前，享受了几年自由自在的生活方式。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʊtluːs/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "footman": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（旧时负责开门、上菜等的）男仆，侍者",
+          "en": "a male servant, especially in the past, whose duties included opening doors and serving at table"
+        },
+        "sentences": [
+          {
+            "en": "The footman opened the door for the guests.",
+            "role": "basic",
+            "zh": "男仆为客人们开了门。"
+          },
+          {
+            "en": "In the old house, a footman in a dark coat served dinner to the family and their visitors.",
+            "role": "ext",
+            "zh": "在那座老宅里，一名身穿深色外套的男仆为这家人和来访者上晚餐。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʊtmən/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "footmen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "男仆；随从（尤指旧时穿制服的）",
+          "en": "male servants, especially those wearing uniforms in the past"
+        },
+        "sentences": [
+          {
+            "en": "The footmen stood by the door in old uniforms.",
+            "role": "basic",
+            "zh": "男仆们穿着旧制服站在门旁。"
+          },
+          {
+            "en": "In the old house, the footmen served dinner to the guests.",
+            "role": "ext",
+            "zh": "在那座老宅里，男仆们为客人端上晚餐。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʊtmen/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "footnote": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "脚注；注脚",
+          "en": "a note printed at the bottom of a page that gives extra information about something on that page"
+        },
+        "sentences": [
+          {
+            "en": "The author added a footnote to explain the term.",
+            "role": "basic",
+            "zh": "作者加了一个脚注来解释这个术语。"
+          },
+          {
+            "en": "Please check the footnotes for the sources of the data.",
+            "role": "ext",
+            "zh": "请查看脚注以了解数据来源。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʊtnəʊt/",
+      "us": "/ˈfʊtnoʊt/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "book:cet6"
+  },
+  "footnotes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "脚注（复数）",
+          "en": "notes printed at the bottom of a page that give extra information or sources"
+        },
+        "sentences": [
+          {
+            "en": "The footnotes at the bottom of the page explain the difficult words.",
+            "role": "basic",
+            "zh": "页面底部的脚注解释了难词。"
+          },
+          {
+            "en": "The author uses footnotes to cite sources and add brief comments without interrupting the main text.",
+            "role": "ext",
+            "zh": "作者用脚注引用资料来源并添加简短评论，而不打断正文。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʊtnəʊts/",
+      "us": "/ˈfʊtnoʊts/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "footpath": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "步行小径；人行道",
+          "en": "a path for people to walk on"
+        },
+        "sentences": [
+          {
+            "en": "A narrow footpath leads from our village to the lake.",
+            "role": "basic",
+            "zh": "一条狭窄的小径从我们村通向湖边。"
+          },
+          {
+            "en": "Maintaining rural footpaths encourages outdoor recreation while helping visitors avoid damage to surrounding farmland.",
+            "role": "ext",
+            "zh": "维护乡村步道既能鼓励户外休闲，也能帮助游客避免破坏周围的农田。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʊtpɑːθ/",
+      "us": "/ˈfʊtpæθ/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "footpaths": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小径，人行道（供步行者使用）",
+          "en": "a narrow path for people to walk on, especially in the countryside or beside a road"
+        },
+        "sentences": [
+          {
+            "en": "The footpaths in the park are clean and safe.",
+            "role": "basic",
+            "zh": "公园里的小径干净又安全。"
+          },
+          {
+            "en": "Heavy rain made the footpaths muddy, so we walked slowly along the edge.",
+            "role": "ext",
+            "zh": "大雨把小径弄得泥泞不堪，所以我们沿着边缘慢慢走。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʊtpɑːθ/",
+      "us": "/ˈfʊtpæθ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "footplate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（蒸汽机车的）司机室平台，脚踏板",
+          "en": "the platform in a steam locomotive cab where the driver and fireman stand"
+        },
+        "sentences": [
+          {
+            "en": "The driver stood on the footplate and looked ahead.",
+            "role": "basic",
+            "zh": "司机站在司机室平台上向前看。"
+          },
+          {
+            "en": "During the railway museum visit, visitors were not allowed to climb onto the footplate of the old steam engine.",
+            "role": "ext",
+            "zh": "参观铁路博物馆时，游客不允许爬上那台老式蒸汽机车的司机室平台。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʊtpleɪt/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "footplates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "脚踏板；踏板（如乐器、机器或车辆上的）",
+          "en": "a flat plate or platform for a person's foot, especially on a musical instrument, machine, or vehicle"
+        },
+        "sentences": [
+          {
+            "en": "The organ has two footplates for the player's feet.",
+            "role": "basic",
+            "zh": "这台管风琴有两个供演奏者双脚使用的脚踏板。"
+          },
+          {
+            "en": "He pressed the footplates carefully while playing the old organ.",
+            "role": "ext",
+            "zh": "他演奏那台旧管风琴时小心地踩着脚踏板。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʊtpleɪt/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "footprint": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "脚印；足迹",
+          "en": "a mark left on a surface by a person's foot or shoe"
+        },
+        "sentences": [
+          {
+            "en": "We saw a footprint in the snow.",
+            "role": "basic",
+            "zh": "我们在雪地里看到一个脚印。"
+          },
+          {
+            "en": "Choosing locally grown food can sometimes reduce the carbon footprint associated with transporting agricultural products.",
+            "role": "ext",
+            "zh": "选择本地种植的食物有时可以减少运输农产品产生的碳足迹。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʊtprɪnt/"
+    },
+    "topic": "environment",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "footprints": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "脚印；足迹（footprint 的复数）",
+          "en": "marks left by feet on a surface; plural of footprint"
+        },
+        "sentences": [
+          {
+            "en": "We saw footprints in the snow outside the house.",
+            "role": "basic",
+            "zh": "我们在房子外面的雪地上看到了脚印。"
+          },
+          {
+            "en": "The detective followed the footprints across the muddy field to the edge of the woods.",
+            "role": "ext",
+            "zh": "侦探沿着泥地里的脚印穿过田野，一直追到树林边。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʊtprɪnts/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "footrest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "脚架；脚凳；搁脚处",
+          "en": "a support on which a person can rest their feet"
+        },
+        "sentences": [
+          {
+            "en": "This chair has a footrest.",
+            "role": "basic",
+            "zh": "这把椅子有一个搁脚处。"
+          },
+          {
+            "en": "She adjusted the footrest before settling into the recliner to read.",
+            "role": "ext",
+            "zh": "她在躺椅上坐好准备看书前，先调整了搁脚处。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʊtrest/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "footsie": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（在桌下）用脚碰脚调情，用脚挑逗",
+          "en": "the act of touching someone's feet with your feet under a table, especially as a playful or flirtatious gesture"
+        },
+        "sentences": [
+          {
+            "en": "The couple played footsie under the table.",
+            "role": "basic",
+            "zh": "这对情侣在桌子底下用脚碰脚调情。"
+          },
+          {
+            "en": "They were playing footsie during dinner, hoping no one at the table would notice.",
+            "role": "ext",
+            "zh": "他们吃晚饭时在桌下用脚碰脚调情，希望同桌的人不会注意到。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʊtsi/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "footsore": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（因走路过多）脚痛的",
+          "en": "having sore or painful feet, especially from walking a long way"
+        },
+        "sentences": [
+          {
+            "en": "After the long walk, the children were footsore and tired.",
+            "role": "basic",
+            "zh": "走了很长的路后，孩子们脚痛又疲惫。"
+          },
+          {
+            "en": "The hikers arrived at the village footsore but happy, having walked more than twenty kilometers.",
+            "role": "ext",
+            "zh": "徒步者们走了二十多公里后到达村庄，虽然脚痛但很开心。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʊt.sɔːr/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "footstep": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "脚步声",
+          "en": "the sound made by a person walking"
+        },
+        "sentences": [
+          {
+            "en": "I heard a footstep outside the door.",
+            "role": "basic",
+            "zh": "我听见门外有脚步声。"
+          },
+          {
+            "en": "In shared housing, footsteps from upstairs can disturb residents and highlight the need for better sound insulation.",
+            "role": "ext",
+            "zh": "在合住房屋中，楼上的脚步声可能打扰住户，凸显改善隔音的必要性。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʊtstep/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "footsteps": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "脚步声；脚步",
+          "en": "the sound or movement of a person's feet when walking"
+        },
+        "sentences": [
+          {
+            "en": "I heard footsteps outside the door.",
+            "role": "basic",
+            "zh": "我听到门外有脚步声。"
+          },
+          {
+            "en": "She followed the footsteps in the snow until they disappeared near the river.",
+            "role": "ext",
+            "zh": "她沿着雪地上的脚印走，直到脚印在河边消失。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʊtsteps/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "footstool": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "脚凳；搁脚凳",
+          "en": "a small, low stool used to rest your feet on"
+        },
+        "sentences": [
+          {
+            "en": "There is a small footstool beside the sofa.",
+            "role": "basic",
+            "zh": "沙发旁边有一个小脚凳。"
+          },
+          {
+            "en": "She put her feet on the footstool while reading a book.",
+            "role": "ext",
+            "zh": "她看书时把脚放在脚凳上。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʊtstuːl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "footstools": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "搁脚凳（复数）",
+          "en": "small stools used to rest one's feet on"
+        },
+        "sentences": [
+          {
+            "en": "There are two footstools beside the sofa.",
+            "role": "basic",
+            "zh": "沙发旁边有两张搁脚凳。"
+          },
+          {
+            "en": "She moved the footstools closer to the armchair so her guests could rest their feet.",
+            "role": "ext",
+            "zh": "她把搁脚凳挪近扶手椅，好让客人把脚放上去休息。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʊtstuːlz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "footwear": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鞋类；鞋袜",
+          "en": "shoes and other things worn on the feet"
+        },
+        "sentences": [
+          {
+            "en": "This shop sells footwear for children.",
+            "role": "basic",
+            "zh": "这家店出售儿童鞋类。"
+          },
+          {
+            "en": "Workers in the factory must wear protective footwear.",
+            "role": "ext",
+            "zh": "工厂里的工人必须穿防护鞋。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʊtweə(r)/",
+      "us": "/ˈfʊtwer/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "footwork": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "步法；脚法；（应对困境的）策略，手腕",
+          "en": "the way a person moves their feet, especially in dance or sport; skill in dealing with a difficult situation"
+        },
+        "sentences": [
+          {
+            "en": "The dancer's footwork was quick and light.",
+            "role": "basic",
+            "zh": "这位舞者的步法又快又轻。"
+          },
+          {
+            "en": "Good footwork helps boxers move around the ring without losing balance.",
+            "role": "ext",
+            "zh": "良好的步法能帮助拳击手在拳台上移动而不失去平衡。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʊtwɜːk/",
+      "us": "/ˈfʊtwɜːrk/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

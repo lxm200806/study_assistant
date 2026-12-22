@@ -1,0 +1,94 @@
+{
+  "in uniform": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "穿着制服",
+          "en": "wearing a uniform"
+        },
+        "sentences": [
+          {
+            "en": "The students are in uniform today.",
+            "role": "basic",
+            "zh": "学生们今天穿着制服。"
+          },
+          {
+            "en": "All the security guards on duty were in uniform and stood near the entrance.",
+            "role": "ext",
+            "zh": "所有值班的保安都穿着制服，站在入口附近。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪn ˈjuːnɪfɔːm/",
+      "us": "/ɪn ˈjuːnɪfɔːrm/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in urgent need of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "急需；迫切需要",
+          "en": "needing something very much and very soon"
+        },
+        "sentences": [
+          {
+            "en": "The village is in urgent need of clean water.",
+            "role": "basic",
+            "zh": "这个村庄急需干净的水。"
+          },
+          {
+            "en": "After the flood, the local hospital was in urgent need of medical supplies and extra staff.",
+            "role": "ext",
+            "zh": "洪水过后，当地医院急需医疗物资和额外人手。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪn ˈɜːdʒənt niːd əv/",
+      "us": "/ɪn ˈɜːrdʒənt niːd əv/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in use": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使用中；正在被使用",
+          "en": "being used at the present time"
+        },
+        "sentences": [
+          {
+            "en": "This computer is in use.",
+            "role": "basic",
+            "zh": "这台电脑正在使用中。"
+          },
+          {
+            "en": "The meeting room is in use until noon, so we should wait outside.",
+            "role": "ext",
+            "zh": "会议室到中午前都在使用中，所以我们应该在外面等。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn juːz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

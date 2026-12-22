@@ -1,0 +1,32 @@
+{
+  "taj mahal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "泰姬陵（印度阿格拉的白色大理石陵墓）",
+          "en": "a white marble mausoleum in Agra, India"
+        },
+        "sentences": [
+          {
+            "en": "The Taj Mahal is a famous building in India.",
+            "role": "basic",
+            "zh": "泰姬陵是印度一座著名的建筑。"
+          },
+          {
+            "en": "Visitors often take photos of the Taj Mahal at sunrise, when its white marble looks especially beautiful.",
+            "role": "ext",
+            "zh": "游客常在日出时拍摄泰姬陵，那时它的白色大理石显得格外美丽。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌtɑːdʒ məˈhɑːl/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "caw": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（乌鸦）发出呱呱叫声",
+          "en": "to make the loud, harsh cry of a crow"
+        },
+        "sentences": [
+          {
+            "en": "A crow cawed loudly in the tree.",
+            "role": "basic",
+            "zh": "一只乌鸦在树上大声呱呱叫。"
+          },
+          {
+            "en": "As we walked through the quiet woods, crows cawed overhead and made the place feel strangely still.",
+            "role": "ext",
+            "zh": "我们穿过安静的树林时，乌鸦在头顶呱呱叫，让这里显得格外寂静。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kɔː/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cawed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（乌鸦等）发出呱呱叫声",
+          "en": "to make the loud, harsh cry of a crow or similar bird"
+        },
+        "sentences": [
+          {
+            "en": "The crow cawed loudly in the tree.",
+            "role": "basic",
+            "zh": "乌鸦在树上大声呱呱叫。"
+          },
+          {
+            "en": "As we walked through the quiet park, a crow cawed from a high branch and startled us.",
+            "role": "ext",
+            "zh": "我们穿过安静的公园时，一只乌鸦在高处的树枝上呱呱叫，把我们吓了一跳。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kɔːd/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cawing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乌鸦的叫声；发出乌鸦般的叫声",
+          "en": "the harsh cry of a crow, or the act of making this sound"
+        },
+        "sentences": [
+          {
+            "en": "We heard the cawing of a crow in the tree.",
+            "role": "basic",
+            "zh": "我们听到树上乌鸦的叫声。"
+          },
+          {
+            "en": "The constant cawing from the tall trees made it hard to concentrate on my reading.",
+            "role": "ext",
+            "zh": "高树上持续不断的乌鸦叫声让我很难专心阅读。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkɔːɪŋ/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "caws": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乌鸦的叫声",
+          "en": "the loud, harsh cry of a crow"
+        },
+        "sentences": [
+          {
+            "en": "We heard the caws of crows in the trees.",
+            "role": "basic",
+            "zh": "我们听到树上的乌鸦叫声。"
+          },
+          {
+            "en": "The caws of the crows echoed across the empty field at dawn.",
+            "role": "ext",
+            "zh": "黎明时分，乌鸦的叫声在空旷的田野上回荡。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kɔːz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

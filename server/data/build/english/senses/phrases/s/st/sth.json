@@ -1,0 +1,669 @@
+{
+  "sth aim to do": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "某事物旨在做某事",
+          "en": "used to say that something is intended to do a particular thing"
+        },
+        "sentences": [
+          {
+            "en": "This new app aims to help students learn English.",
+            "role": "basic",
+            "zh": "这个新应用旨在帮助学生学英语。"
+          },
+          {
+            "en": "The campaign aims to raise public awareness of air pollution in large cities.",
+            "role": "ext",
+            "zh": "这项活动旨在提高公众对大城市空气污染的认识。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌmθɪŋ eɪmz tuː duː/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sth be aimed at": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "旨在；以……为目标；针对",
+          "en": "to be intended for a particular purpose or audience"
+        },
+        "sentences": [
+          {
+            "en": "This book is aimed at young children.",
+            "role": "basic",
+            "zh": "这本书是面向幼儿的。"
+          },
+          {
+            "en": "The new campaign is aimed at reducing plastic waste in local schools.",
+            "role": "ext",
+            "zh": "这项新活动旨在减少当地学校的塑料垃圾。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bi eɪmd æt/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sth be available to sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "某物可供某人使用（或获得）",
+          "en": "used to say that something can be used or obtained by someone"
+        },
+        "sentences": [
+          {
+            "en": "Free Wi-Fi is available to all guests.",
+            "role": "basic",
+            "zh": "所有客人都可以使用免费无线网络。"
+          },
+          {
+            "en": "This service is available to students who have registered online.",
+            "role": "ext",
+            "zh": "这项服务可供已在网上注册的学生使用。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈveɪləbl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sth be familiar to sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "某事对某人来说很熟悉",
+          "en": "used to say that something is known or recognized by someone"
+        },
+        "sentences": [
+          {
+            "en": "This song is familiar to my grandmother.",
+            "role": "basic",
+            "zh": "这首歌对我奶奶来说很熟悉。"
+          },
+          {
+            "en": "The smell of fresh bread is familiar to anyone who grew up in a small town.",
+            "role": "ext",
+            "zh": "新鲜面包的香味对任何在小镇长大的人来说都很熟悉。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌmθɪŋ bi ˈfəˈmɪliər tə ˈsʌmbədi/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sth be likely to do": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "某事很可能发生；某人很可能做某事",
+          "en": "used to say that something is probable or that someone will probably do something"
+        },
+        "sentences": [
+          {
+            "en": "The bus is likely to be late today.",
+            "role": "basic",
+            "zh": "今天公交车很可能会晚点。"
+          },
+          {
+            "en": "People who exercise regularly are likely to sleep better at night.",
+            "role": "ext",
+            "zh": "经常锻炼的人晚上很可能睡得更好。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈlaɪkli/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sth be reported to do": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "据报道某事……；有报道称某事物……",
+          "en": "used to say that something is reported to do or be something, especially in news reports"
+        },
+        "sentences": [
+          {
+            "en": "The bridge is reported to be closed today.",
+            "role": "basic",
+            "zh": "据报道，这座桥今天关闭。"
+          },
+          {
+            "en": "The new drug is reported to reduce pain within an hour, according to early hospital reports.",
+            "role": "ext",
+            "zh": "据医院早期报告，这种新药据报道能在一小时内减轻疼痛。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈpɔːtɪd/",
+      "us": "/rɪˈpɔːrtɪd/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sth be said to do": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "据说某事物会做某事；某事物被说成会做某事",
+          "en": "used to report what people say something does or will do"
+        },
+        "sentences": [
+          {
+            "en": "This plant is said to grow very fast.",
+            "role": "basic",
+            "zh": "据说这种植物长得很快。"
+          },
+          {
+            "en": "The new bridge is said to reduce traffic in the city center.",
+            "role": "ext",
+            "zh": "据说这座新桥会缓解市中心的交通。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌmθɪŋ biː sed tə duː/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sth be sure to do": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（某事）一定会发生；肯定会做某事",
+          "en": "used to say that something will certainly happen or that someone will certainly do something"
+        },
+        "sentences": [
+          {
+            "en": "The train is sure to arrive on time.",
+            "role": "basic",
+            "zh": "火车一定会准时到达。"
+          },
+          {
+            "en": "If you keep practicing, you are sure to improve your English.",
+            "role": "ext",
+            "zh": "如果你坚持练习，你的英语一定会提高。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ʃʊə(r) tə duː/",
+      "us": "/biː ʃʊr tə duː/"
+    },
+    "topic": "thinking",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sth benefit sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "某物对某人有益；使某人受益",
+          "en": "to be helpful or advantageous to someone"
+        },
+        "sentences": [
+          {
+            "en": "Regular exercise benefits everyone.",
+            "role": "basic",
+            "zh": "经常锻炼对每个人都有益。"
+          },
+          {
+            "en": "Learning a second language benefits children in many ways.",
+            "role": "ext",
+            "zh": "学习第二语言在许多方面使儿童受益。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbenɪfɪt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sth dawned on sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "某人突然明白某事",
+          "en": "someone suddenly realizes or understands something"
+        },
+        "sentences": [
+          {
+            "en": "It dawned on me that I had left my keys at home.",
+            "role": "basic",
+            "zh": "我突然意识到我把钥匙落在家里了。"
+          },
+          {
+            "en": "As she read the email again, it dawned on her that the deadline had been moved forward.",
+            "role": "ext",
+            "zh": "当她再次读那封邮件时，她突然明白截止日期已经被提前了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsʌmθɪŋ dɔːnd ɒn ˈsʌmbədi/",
+      "us": "/ˈsʌmθɪŋ dɔːnd ɑːn ˈsʌmbədi/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sth deeply impress sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "某事给某人留下深刻印象",
+          "en": "something makes a strong and lasting impression on someone"
+        },
+        "sentences": [
+          {
+            "en": "The beautiful music deeply impressed the little girl.",
+            "role": "basic",
+            "zh": "这段优美的音乐给小女孩留下了深刻的印象。"
+          },
+          {
+            "en": "The teacher's patience and kindness deeply impressed every student in the class.",
+            "role": "ext",
+            "zh": "老师的耐心和善良给班里的每个学生都留下了深刻的印象。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌmθɪŋ ˈdiːpli ɪmˈpresɪz ˈsʌmbədi/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sth give out": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（某物）用尽；停止工作",
+          "en": "to stop working or be used up"
+        },
+        "sentences": [
+          {
+            "en": "The batteries in my remote control give out quickly.",
+            "role": "basic",
+            "zh": "我遥控器里的电池很快就用完了。"
+          },
+          {
+            "en": "Our old printer finally gave out after years of heavy use.",
+            "role": "ext",
+            "zh": "我们那台旧打印机在多年高强度使用后终于坏了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɡɪv aʊt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sth happen to do": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "碰巧做某事",
+          "en": "to do something by chance"
+        },
+        "sentences": [
+          {
+            "en": "I happened to see your brother at the station.",
+            "role": "basic",
+            "zh": "我碰巧在车站看到了你哥哥。"
+          },
+          {
+            "en": "She happened to be passing by when the accident occurred, so she was able to help.",
+            "role": "ext",
+            "zh": "事故发生时她碰巧路过，所以能够帮忙。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæpən tə duː/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sth happen to sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "某事发生在某人身上",
+          "en": "used to say that an event or situation affects someone"
+        },
+        "sentences": [
+          {
+            "en": "Something strange happened to me yesterday.",
+            "role": "basic",
+            "zh": "昨天我身上发生了一件奇怪的事。"
+          },
+          {
+            "en": "If something happens to you on the way home, call me immediately.",
+            "role": "ext",
+            "zh": "如果你在回家的路上出了什么事，马上给我打电话。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌmθɪŋ ˈhæpənz tu ˈsʌmbədi/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sth occurred to sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "某人突然想到某事",
+          "en": "used when an idea comes into someone's mind"
+        },
+        "sentences": [
+          {
+            "en": "It occurred to me that I had left my keys at home.",
+            "role": "basic",
+            "zh": "我突然想到我把钥匙落在家里了。"
+          },
+          {
+            "en": "It never occurred to her that the meeting had been moved to Friday.",
+            "role": "ext",
+            "zh": "她从未想到会议已经改到星期五了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsʌmθɪŋ əˈkɜːd tə ˈsʌmbədi/",
+      "us": "/ˈsʌmθɪŋ əˈkɜːrd tə ˈsʌmbədi/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sth run out": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（某物）用完，耗尽",
+          "en": "to be used up or no longer available"
+        },
+        "sentences": [
+          {
+            "en": "We need to buy milk because it has run out.",
+            "role": "basic",
+            "zh": "我们需要买牛奶，因为牛奶已经用完了。"
+          },
+          {
+            "en": "By the end of the long meeting, the team had run out of coffee and patience.",
+            "role": "ext",
+            "zh": "漫长的会议结束时，团队的咖啡和耐心都已经耗尽了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rʌn aʊt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sth seem to do": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "似乎做某事；好像做某事",
+          "en": "to appear to do something"
+        },
+        "sentences": [
+          {
+            "en": "She seems to know the answer.",
+            "role": "basic",
+            "zh": "她似乎知道答案。"
+          },
+          {
+            "en": "The children seem to enjoy the new game.",
+            "role": "ext",
+            "zh": "孩子们似乎很喜欢这个新游戏。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsiːm tə duː/"
+    },
+    "topic": "thinking",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sth struck sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "某事让某人感到震惊（或深受触动）",
+          "en": "something shocked or deeply affected somebody"
+        },
+        "sentences": [
+          {
+            "en": "The news struck her.",
+            "role": "basic",
+            "zh": "这个消息让她感到震惊。"
+          },
+          {
+            "en": "The sudden change in his tone struck me as strange.",
+            "role": "ext",
+            "zh": "他语气的突然变化让我觉得奇怪。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/straɪk/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sth will surely do": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "某物/某事就足够了；某物/某事就行",
+          "en": "something will be enough or suitable"
+        },
+        "sentences": [
+          {
+            "en": "A simple card will surely do for her birthday.",
+            "role": "basic",
+            "zh": "一张简单的卡片就足够作为她的生日礼物了。"
+          },
+          {
+            "en": "We don't need a fancy restaurant; a small café will surely do.",
+            "role": "ext",
+            "zh": "我们不需要高档餐厅，一家小咖啡馆就足够了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsʌmθɪŋ wɪl ˈʃʊəli duː/",
+      "us": "/ˈsʌmθɪŋ wɪl ˈʃʊrli duː/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sth. cost sb. some money": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "某物花费某人一些钱；某事使某人花一些钱",
+          "en": "used to say that something requires someone to pay some money"
+        },
+        "sentences": [
+          {
+            "en": "This new bike cost me some money.",
+            "role": "basic",
+            "zh": "这辆新自行车花了我一些钱。"
+          },
+          {
+            "en": "The repair cost us some money, but it was worth it.",
+            "role": "ext",
+            "zh": "这次维修花了我们一些钱，但很值得。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsʌmθɪŋ kɒst ˈsʌmbədi sʌm ˈmʌni/",
+      "us": "/ˈsʌmθɪŋ kɔːst ˈsʌmbədi sʌm ˈmʌni/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sth. happen to sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "某事发生在某人身上；某人遭遇某事",
+          "en": "used to say that an event or situation affects someone"
+        },
+        "sentences": [
+          {
+            "en": "Something strange happened to me yesterday.",
+            "role": "basic",
+            "zh": "昨天我遇到了一件奇怪的事。"
+          },
+          {
+            "en": "If something bad happens to you, tell a teacher or a parent right away.",
+            "role": "ext",
+            "zh": "如果你遇到不好的事，要马上告诉老师或家长。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌmθɪŋ ˈhæpən tuː ˈsʌmbədi/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sth. last some time": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "某事持续了一段时间",
+          "en": "used to say that something continues for a period of time"
+        },
+        "sentences": [
+          {
+            "en": "The meeting lasted some time.",
+            "role": "basic",
+            "zh": "会议持续了一段时间。"
+          },
+          {
+            "en": "The rain lasted some time, so we stayed indoors and played cards.",
+            "role": "ext",
+            "zh": "雨下了一段时间，所以我们待在室内打牌。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsʌmθɪŋ lɑːst sʌm taɪm/",
+      "us": "/ˈsʌmθɪŋ læst sʌm taɪm/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

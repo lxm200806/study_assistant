@@ -1,0 +1,62 @@
+{
+  "hg": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "百克（=hectogram）；标准德语（High German）",
+          "en": "abbreviation for hectogram; also for High German"
+        },
+        "sentences": [
+          {
+            "en": "The label says 5 hg of flour.",
+            "role": "basic",
+            "zh": "标签上写着 5 百克面粉。"
+          },
+          {
+            "en": "In the recipe, 2 hg of sugar is enough for this cake.",
+            "role": "ext",
+            "zh": "在这个食谱中，2 百克糖就够做这个蛋糕了。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌeɪtʃ ˈdʒiː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hgh": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "人类生长激素（Human Growth Hormone）",
+          "en": "human growth hormone, a hormone that stimulates growth and cell reproduction"
+        },
+        "sentences": [
+          {
+            "en": "HGH is a hormone that helps the body grow.",
+            "role": "basic",
+            "zh": "HGH 是一种帮助身体生长的激素。"
+          },
+          {
+            "en": "Doctors sometimes prescribe HGH for children with growth disorders.",
+            "role": "ext",
+            "zh": "医生有时会为患有生长障碍的儿童开具 HGH。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌeɪtʃ dʒiː ˈeɪtʃ/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,685 @@
+{
+  "bad": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "坏的；不好的；有害的",
+          "en": "not good, wrong, or harmful"
+        },
+        "sentences": [
+          {
+            "en": "Eating too much candy is bad.",
+            "role": "basic",
+            "zh": "吃太多糖果不好。"
+          },
+          {
+            "en": "Bad air quality can discourage outdoor exercise and increase health risks among children and older adults.",
+            "role": "ext",
+            "zh": "空气质量差会使人减少户外锻炼，并增加儿童和老年人的健康风险。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bæd/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "bad-mouth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指背后）说…的坏话，诽谤",
+          "en": "to speak badly or critically about someone, especially when they are not present"
+        },
+        "sentences": [
+          {
+            "en": "It is not nice to bad-mouth your classmates.",
+            "role": "basic",
+            "zh": "说同学的坏话是不好的。"
+          },
+          {
+            "en": "Some employees bad-mouthed the manager behind his back, which made the atmosphere tense.",
+            "role": "ext",
+            "zh": "一些员工在经理背后说他的坏话，这让气氛变得紧张。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbædˌmaʊθ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bad-mouthed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被说坏话的；遭诽谤的",
+          "en": "criticized or spoken ill of by others"
+        },
+        "sentences": [
+          {
+            "en": "The bad-mouthed manager felt upset after the meeting.",
+            "role": "basic",
+            "zh": "那位被说坏话的经理在会议后感到很难过。"
+          },
+          {
+            "en": "Although he was bad-mouthed by his rivals, he refused to respond with anger.",
+            "role": "ext",
+            "zh": "尽管遭到对手的诋毁，他仍拒绝以愤怒回应。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌbæd ˈmaʊðd/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bad-mouthing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "说坏话；诽谤",
+          "en": "the act of saying unpleasant or critical things about someone or something"
+        },
+        "sentences": [
+          {
+            "en": "Bad-mouthing other people is not a good habit.",
+            "role": "basic",
+            "zh": "说别人的坏话不是好习惯。"
+          },
+          {
+            "en": "The manager was criticized for bad-mouthing his colleagues behind their backs.",
+            "role": "ext",
+            "zh": "经理因在背后说同事坏话而受到批评。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌbædˈmaʊðɪŋ/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bad-mouths": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "说……的坏话；诽谤",
+          "en": "to speak badly about someone or something"
+        },
+        "sentences": [
+          {
+            "en": "She often bad-mouths her coworkers.",
+            "role": "basic",
+            "zh": "她经常说同事的坏话。"
+          },
+          {
+            "en": "It is unprofessional to bad-mouth a former employer during a job interview.",
+            "role": "ext",
+            "zh": "在求职面试中说前雇主的坏话是不专业的。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbædˌmaʊθ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bad-tempered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "脾气不好的；易怒的",
+          "en": "Often angry or annoyed; easily irritated."
+        },
+        "sentences": [
+          {
+            "en": "Our neighbor is a bad-tempered old man.",
+            "role": "basic",
+            "zh": "我们的邻居是个脾气不好的老人。"
+          },
+          {
+            "en": "He became bad-tempered after working long hours without a break.",
+            "role": "ext",
+            "zh": "连续工作很长时间没有休息后，他变得脾气暴躁。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌbæd ˈtempəd/",
+      "us": "/ˌbæd ˈtempərd/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "badal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "巴达尔（专有名词，常见于人名或地名）",
+          "en": "Badal, a proper name used for a person or place"
+        },
+        "sentences": [
+          {
+            "en": "Badal is the name of a small town.",
+            "role": "basic",
+            "zh": "巴达尔是一个小镇的名字。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbɑːdəl/"
+    },
+    "topic": "uncategorized",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "baddie": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（非正式）坏人；（尤指小说、电影等中的）反派角色",
+          "en": "a bad person, especially a villain in a story or film"
+        },
+        "sentences": [
+          {
+            "en": "The baddie in the film wears a black hat.",
+            "role": "basic",
+            "zh": "电影里的反派戴着一顶黑帽子。"
+          },
+          {
+            "en": "In the final scene, the hero finally catches the baddie and saves the town.",
+            "role": "ext",
+            "zh": "在最后一幕中，英雄终于抓住了反派，拯救了小镇。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbædi/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "baddies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "坏人（bad 的复数，非正式）",
+          "en": "bad people, especially in stories or films (plural of bad, informal)"
+        },
+        "sentences": [
+          {
+            "en": "In the story, the baddies are caught at the end.",
+            "role": "basic",
+            "zh": "在故事里，坏人最后被抓住了。"
+          },
+          {
+            "en": "The children cheered when the baddies lost the fight.",
+            "role": "ext",
+            "zh": "坏人们打输了，孩子们欢呼起来。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbædiz/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "baddy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（多指小说或电影中的）反角，坏人，恶人",
+          "en": "a bad person, especially a villain in a story or film"
+        },
+        "sentences": [
+          {
+            "en": "In the cartoon, the baddy always loses at the end.",
+            "role": "basic",
+            "zh": "在这部动画片里，坏人最后总是失败。"
+          },
+          {
+            "en": "The film is more interesting because the baddy is not completely evil.",
+            "role": "ext",
+            "zh": "这部电影更有趣，因为那个反派并非完全邪恶。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbædi/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bade": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（bid 的过去式）吩咐；命令；向……说（问候语）",
+          "en": "past tense of bid: to order or tell someone to do something; to say a greeting to someone"
+        },
+        "sentences": [
+          {
+            "en": "She bade me sit down and wait.",
+            "role": "basic",
+            "zh": "她吩咐我坐下等着。"
+          },
+          {
+            "en": "He bade his guests farewell before they left the house.",
+            "role": "ext",
+            "zh": "客人们离开房子前，他向客人们道别。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/beɪd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "badge": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "徽章；证章",
+          "en": "a small piece of metal or plastic worn to show who you are or what organization you belong to"
+        },
+        "sentences": [
+          {
+            "en": "The officer wore a silver badge.",
+            "role": "basic",
+            "zh": "她把新徽章别在了夹克上。"
+          },
+          {
+            "en": "Requiring visitors to wear a visible badge can improve security in schools and other public buildings.",
+            "role": "ext",
+            "zh": "要求访客佩戴醒目的身份徽章，有助于提高学校及其他公共建筑的安全性。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bædʒ/"
+    },
+    "topic": "society",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "badger": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "獾",
+          "en": "a wild animal with a black-and-white face that lives in holes in the ground"
+        },
+        "sentences": [
+          {
+            "en": "A badger lives in a hole in the ground.",
+            "role": "basic",
+            "zh": "獾住在地下的洞里。"
+          },
+          {
+            "en": "The badger came out of its hole at night and looked for food.",
+            "role": "ext",
+            "zh": "那只獾夜里从洞里出来找食物。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "纠缠；一再烦扰",
+          "en": "to keep asking or telling someone to do something, in a way that annoys them"
+        },
+        "sentences": [
+          {
+            "en": "Stop badgering me about the money.",
+            "role": "basic",
+            "zh": "别再为钱的事纠缠我了。"
+          },
+          {
+            "en": "The reporters badgered the manager with questions until he finally agreed to speak.",
+            "role": "ext",
+            "zh": "记者们不停地追问经理，直到他最终同意发言。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbædʒə(r)/",
+      "us": "/ˈbædʒər/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "badgered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被纠缠；被烦扰（badger 的过去式和过去分词）",
+          "en": "past tense and past participle of badger: repeatedly asked or pressured someone to do something"
+        },
+        "sentences": [
+          {
+            "en": "The child badgered his mother for a new toy.",
+            "role": "basic",
+            "zh": "那个孩子缠着妈妈要新玩具。"
+          },
+          {
+            "en": "After being badgered by reporters for hours, the manager finally agreed to make a short statement.",
+            "role": "ext",
+            "zh": "被记者纠缠了几个小时后，经理终于同意发表简短声明。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbædʒəd/",
+      "us": "/ˈbædʒɚd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "badgering": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "纠缠不休，烦扰不休",
+          "en": "the act of repeatedly asking or urging someone in an annoying way"
+        },
+        "sentences": [
+          {
+            "en": "His badgering made her feel tired.",
+            "role": "basic",
+            "zh": "他的纠缠不休让她感到很累。"
+          },
+          {
+            "en": "After hours of badgering, the manager finally agreed to review the proposal.",
+            "role": "ext",
+            "zh": "经过几个小时的纠缠，经理终于同意审阅这份提案。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbædʒərɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "badgers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "獾（badger 的复数）",
+          "en": "plural of badger; small wild animals with short legs and a black-and-white face"
+        },
+        "sentences": [
+          {
+            "en": "Badgers live in holes in the ground.",
+            "role": "basic",
+            "zh": "獾住在地下的洞里。"
+          },
+          {
+            "en": "At night, badgers often come out to look for food near the forest.",
+            "role": "ext",
+            "zh": "夜里，獾常常出来在森林附近寻找食物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbædʒəz/",
+      "us": "/ˈbædʒərz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "badges": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "徽章；标记",
+          "en": "a small piece of metal, cloth, etc. worn to show identity, rank, or membership; a mark or symbol"
+        },
+        "sentences": [
+          {
+            "en": "The students wear badges on their school uniforms.",
+            "role": "basic",
+            "zh": "学生们在校服上佩戴徽章。"
+          },
+          {
+            "en": "Visitors must wear badges while they are inside the factory.",
+            "role": "ext",
+            "zh": "参观者在工厂内必须佩戴徽章。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bædʒ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "badinage": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "打趣；轻松的玩笑话",
+          "en": "light, playful conversation or joking"
+        },
+        "sentences": [
+          {
+            "en": "Their badinage made everyone at the table laugh.",
+            "role": "basic",
+            "zh": "他们的打趣让桌边每个人都笑了。"
+          },
+          {
+            "en": "The meeting began with a little badinage before the serious discussion.",
+            "role": "ext",
+            "zh": "会议在严肃讨论开始前先进行了一些轻松的玩笑。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbædɪnɑːʒ/",
+      "us": "/ˌbædəˈnɑːʒ/"
+    },
+    "topic": "daily",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "badly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "非常，很（尤指不好的事）；严重地；差劲地",
+          "en": "very much; severely; poorly"
+        },
+        "sentences": [
+          {
+            "en": "Students study the word badly in this book.",
+            "role": "basic",
+            "zh": "房间太热，我睡得很不好。"
+          },
+          {
+            "en": "Poorly maintained roads can badly affect rural communities by limiting access to schools, hospitals, and markets.",
+            "role": "ext",
+            "zh": "维护不善的道路会限制人们前往学校、医院和市场，严重影响农村社区。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbæd.li/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "badly-dressed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "穿着不整齐的；衣着不佳的",
+          "en": "wearing clothes that are untidy or not suitable"
+        },
+        "sentences": [
+          {
+            "en": "The badly-dressed man looked untidy.",
+            "role": "basic",
+            "zh": "那个衣着不佳的男人看起来不整洁。"
+          },
+          {
+            "en": "Although he was badly-dressed, he spoke with great confidence.",
+            "role": "ext",
+            "zh": "尽管他衣着不佳，他说话时却非常自信。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌbædli ˈdrest/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "badminton": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "羽毛球（运动）",
+          "en": "a sport in which players hit a shuttlecock over a net with rackets"
+        },
+        "sentences": [
+          {
+            "en": "We play badminton in the gym.",
+            "role": "basic",
+            "zh": "我们在体育馆打羽毛球。"
+          },
+          {
+            "en": "Schools can encourage regular exercise by offering accessible activities such as badminton and swimming.",
+            "role": "ext",
+            "zh": "学校可以通过提供羽毛球和游泳等易于参与的活动来鼓励学生经常锻炼。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbædmɪntən/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "badness": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "恶劣；坏；邪恶",
+          "en": "the quality or state of being bad"
+        },
+        "sentences": [
+          {
+            "en": "The badness of the weather kept us indoors.",
+            "role": "basic",
+            "zh": "恶劣的天气使我们待在室内。"
+          },
+          {
+            "en": "The story shows the badness of the man's character.",
+            "role": "ext",
+            "zh": "这个故事展现了那个人品性的恶劣。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbædnəs/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "jnr": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小（Junior 的缩写，用于姓名后表示与父亲同名但较年轻者）",
+          "en": "abbreviation for Junior, used after a name to show that someone is the younger of two people with the same name, especially a son named after his father"
+        },
+        "sentences": [
+          {
+            "en": "John Smith Jnr is the son of John Smith.",
+            "role": "basic",
+            "zh": "小约翰·史密斯是约翰·史密斯的儿子。"
+          },
+          {
+            "en": "The letter was addressed to Mr. Brown Jnr, so it was meant for the son, not the father.",
+            "role": "ext",
+            "zh": "这封信是写给小布朗先生的，所以是给儿子而不是父亲的。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈdʒuːniə(r)/",
+      "us": "/ˈdʒuːniər/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

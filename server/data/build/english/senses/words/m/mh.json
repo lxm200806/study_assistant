@@ -1,0 +1,33 @@
+{
+  "mhz": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "兆赫兹（频率单位，等于一百万赫兹）",
+          "en": "megahertz; a unit of frequency equal to one million hertz"
+        },
+        "sentences": [
+          {
+            "en": "This radio station broadcasts at 98.5 MHz.",
+            "role": "basic",
+            "zh": "这家广播电台以 98.5 兆赫兹的频率播出。"
+          },
+          {
+            "en": "The processor's clock speed is measured in MHz, which helps compare older and newer computers.",
+            "role": "ext",
+            "zh": "处理器的时钟速度以兆赫兹为单位，这有助于比较新旧计算机。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈemˌeɪtʃˈɜːz/",
+      "us": "/ˈemˌeɪtʃˈerz/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

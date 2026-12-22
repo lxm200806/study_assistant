@@ -1,0 +1,625 @@
+{
+  "cog": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "轮齿；齿轮",
+          "en": "A tooth on a gear, or the gear itself"
+        },
+        "sentences": [
+          {
+            "en": "A broken cog stopped the old clock from working.",
+            "role": "basic",
+            "zh": "一个断裂的轮齿让那座老钟停止了运转。"
+          },
+          {
+            "en": "Employees may lose motivation if they feel like a cog in a machine rather than valued contributors.",
+            "role": "ext",
+            "zh": "如果员工觉得自己只是机器中的小零件，而非受到重视的贡献者，就可能失去动力。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kɒɡ/",
+      "us": "/kɑːɡ/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "word-atlas"
+  },
+  "cogency": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "说服力；论证的严密性",
+          "en": "the quality of being clear, logical, and convincing"
+        },
+        "sentences": [
+          {
+            "en": "The cogency of her argument convinced everyone in the room.",
+            "role": "basic",
+            "zh": "她论证的说服力让房间里的每个人都信服了。"
+          },
+          {
+            "en": "What impressed the committee most was the cogency with which the report connected the evidence to its conclusions.",
+            "role": "ext",
+            "zh": "最令委员会印象深刻的是，这份报告将证据与结论联系起来时展现出的严密说服力。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkəʊdʒənsi/",
+      "us": "/ˈkoʊdʒənsi/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cogent": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有说服力的；令人信服的",
+          "en": "clear, logical, and convincing"
+        },
+        "sentences": [
+          {
+            "en": "She gave a cogent reason for her decision.",
+            "role": "basic",
+            "zh": "她为自己的决定给出了一个令人信服的理由。"
+          },
+          {
+            "en": "The lawyer's cogent argument persuaded the jury to reconsider the evidence.",
+            "role": "ext",
+            "zh": "律师有说服力的论证使陪审团重新考虑证据。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkəʊdʒənt/",
+      "us": "/ˈkoʊdʒənt/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cogently": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有力地；有说服力地",
+          "en": "in a clear and convincing way"
+        },
+        "sentences": [
+          {
+            "en": "She explained her idea cogently.",
+            "role": "basic",
+            "zh": "她有力地解释了自己的想法。"
+          },
+          {
+            "en": "The lawyer cogently argued that the evidence was unreliable.",
+            "role": "ext",
+            "zh": "律师有力地论证了该证据并不可靠。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkəʊdʒəntli/",
+      "us": "/ˈkoʊdʒəntli/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cogitate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "仔细考虑；深入思考",
+          "en": "to think carefully and deeply about something"
+        },
+        "sentences": [
+          {
+            "en": "She sat quietly to cogitate on the problem.",
+            "role": "basic",
+            "zh": "她安静地坐着，仔细思考这个问题。"
+          },
+          {
+            "en": "Before making a final decision, the committee cogitated for several days over the proposal.",
+            "role": "ext",
+            "zh": "在做出最终决定之前，委员会花了几天时间深入考虑这项提议。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkɒdʒɪteɪt/",
+      "us": "/ˈkɑdʒɪteɪt/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cogitated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "沉思；仔细考虑",
+          "en": "to think deeply and carefully about something"
+        },
+        "sentences": [
+          {
+            "en": "She cogitated for a long time before answering the question.",
+            "role": "basic",
+            "zh": "她在回答问题前沉思了很久。"
+          },
+          {
+            "en": "The committee cogitated over the proposal for weeks before making a final decision.",
+            "role": "ext",
+            "zh": "委员会对这项提案仔细考虑了数周，才作出最终决定。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkɒdʒɪteɪt/",
+      "us": "/ˈkɑːdʒɪteɪt/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cogitates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "沉思；仔细考虑",
+          "en": "to think deeply and carefully about something"
+        },
+        "sentences": [
+          {
+            "en": "She often cogitates before making an important decision.",
+            "role": "basic",
+            "zh": "她在做重要决定前常常会仔细思考。"
+          },
+          {
+            "en": "The professor cogitates on the problem for hours before writing his conclusion.",
+            "role": "ext",
+            "zh": "教授在写下结论前会花几个小时深入思考这个问题。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkɒdʒɪteɪts/",
+      "us": "/ˈkoʊdʒɪteɪts/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cogitating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "沉思；仔细思考",
+          "en": "thinking deeply and carefully about something"
+        },
+        "sentences": [
+          {
+            "en": "She sat by the window, cogitating on the problem.",
+            "role": "basic",
+            "zh": "她坐在窗边，仔细思考那个问题。"
+          },
+          {
+            "en": "After cogitating for several days, he finally decided to accept the job offer.",
+            "role": "ext",
+            "zh": "经过几天的深思熟虑，他最终决定接受这份工作。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkɒdʒɪteɪtɪŋ/",
+      "us": "/ˈkoʊdʒɪteɪtɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cogitation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "沉思；思考；熟虑",
+          "en": "the act or process of thinking deeply and carefully"
+        },
+        "sentences": [
+          {
+            "en": "After a long cogitation, she decided to accept the offer.",
+            "role": "basic",
+            "zh": "经过长时间思考，她决定接受这个提议。"
+          },
+          {
+            "en": "His cogitation on the problem lasted several days before he finally reached a conclusion.",
+            "role": "ext",
+            "zh": "他对这个问题的深思持续了好几天，最后才得出结论。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌkɒdʒɪˈteɪʃn/",
+      "us": "/ˌkɑːdʒɪˈteɪʃn/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cognac": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "干邑白兰地（产于法国干邑地区的白兰地）",
+          "en": "a type of brandy produced in the Cognac region of France"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather keeps a bottle of cognac for special occasions.",
+            "role": "basic",
+            "zh": "我祖父留着一瓶干邑白兰地，在特殊场合才喝。"
+          },
+          {
+            "en": "The restaurant pairs its cognac with dark chocolate, which brings out the drink's warm, fruity notes.",
+            "role": "ext",
+            "zh": "这家餐厅把干邑白兰地与黑巧克力搭配，能凸显酒中温暖的水果香气。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkɒnjæk/",
+      "us": "/ˈkoʊnjæk/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cognacs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "干邑白兰地（cognac 的复数形式）",
+          "en": "a type of high-quality brandy produced in the Cognac region of France; plural form of cognac"
+        },
+        "sentences": [
+          {
+            "en": "The shop sells several cognacs from France.",
+            "role": "basic",
+            "zh": "这家店出售几种来自法国的干邑白兰地。"
+          },
+          {
+            "en": "At the tasting, guests compared three aged cognacs and discussed their different aromas.",
+            "role": "ext",
+            "zh": "在品鉴会上，客人们比较了三款陈年干邑白兰地，并讨论了它们不同的香气。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkɒnjæk/",
+      "us": "/ˈkoʊnjæk/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cognate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "同源的；同类的",
+          "en": "related by origin or of the same kind"
+        },
+        "sentences": [
+          {
+            "en": "English and German are cognate languages.",
+            "role": "basic",
+            "zh": "英语和德语是同源语言。"
+          },
+          {
+            "en": "The two words are cognate, so they share a common historical root.",
+            "role": "ext",
+            "zh": "这两个词是同源的，因此它们有共同的历史词根。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkɒɡneɪt/",
+      "us": "/ˈkɑːɡneɪt/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cognisance": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "认知；察觉；知晓",
+          "en": "awareness or knowledge of something"
+        },
+        "sentences": [
+          {
+            "en": "She had no cognisance of the danger ahead.",
+            "role": "basic",
+            "zh": "她对前方的危险毫无察觉。"
+          },
+          {
+            "en": "The report shows that the company had full cognisance of the risks before making the decision.",
+            "role": "ext",
+            "zh": "报告显示，公司在作出决定之前已充分知晓这些风险。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkɒɡnɪzəns/",
+      "us": "/ˈkɑːɡnɪzəns/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cognisant": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "认识到的；察知的；了解的",
+          "en": "aware of or having knowledge of something"
+        },
+        "sentences": [
+          {
+            "en": "She is cognisant of the risks involved.",
+            "role": "basic",
+            "zh": "她意识到其中涉及的风险。"
+          },
+          {
+            "en": "Managers should be cognisant of the legal implications before signing the contract.",
+            "role": "ext",
+            "zh": "经理在签署合同前应当了解其法律影响。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkɒɡnɪzənt/",
+      "us": "/ˈkɑːɡnɪzənt/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cognition": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "认知；认知过程",
+          "en": "the mental process of knowing, understanding, and thinking"
+        },
+        "sentences": [
+          {
+            "en": "Sleep helps human cognition.",
+            "role": "basic",
+            "zh": "睡眠有助于人类的认知。"
+          },
+          {
+            "en": "The study examines how bilingual experience influences cognition in older adults.",
+            "role": "ext",
+            "zh": "这项研究考察双语经验如何影响老年人的认知。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kɒɡˈnɪʃn/",
+      "us": "/kɑːɡˈnɪʃn/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "cognitive": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "认知的",
+          "en": "Related to mental processes such as learning, remembering, and understanding."
+        },
+        "sentences": [
+          {
+            "en": "These puzzles help my grandmother keep her cognitive skills sharp.",
+            "role": "basic",
+            "zh": "这些益智游戏帮助我祖母保持敏锐的认知能力。"
+          },
+          {
+            "en": "Regular physical activity may support cognitive development in children and help older adults maintain their memory.",
+            "role": "ext",
+            "zh": "规律的身体活动可能促进儿童认知发展，并帮助老年人保持记忆力。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkɒɡnətɪv/",
+      "us": "/ˈkɑːɡnətɪv/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "cognizance": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "认知；察觉；承认",
+          "en": "awareness or knowledge of something; recognition or acknowledgment"
+        },
+        "sentences": [
+          {
+            "en": "She showed no cognizance of the problem.",
+            "role": "basic",
+            "zh": "她对这个问题毫无察觉。"
+          },
+          {
+            "en": "The committee took cognizance of the residents' concerns before making its final decision.",
+            "role": "ext",
+            "zh": "委员会在作出最终决定前注意到了居民们的关切。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkɒɡnɪzəns/",
+      "us": "/ˈkɑːɡnɪzəns/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cognizant": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "知晓的；认识到的",
+          "en": "aware of or knowing about something"
+        },
+        "sentences": [
+          {
+            "en": "I am cognizant of the risk.",
+            "role": "basic",
+            "zh": "我知晓其中的风险。"
+          },
+          {
+            "en": "Employees should be cognizant of the company's data protection policies.",
+            "role": "ext",
+            "zh": "员工应当了解公司的数据保护政策。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkɒɡnɪzənt/",
+      "us": "/ˈkɑːɡnɪzənt/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "cognoscenti": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "行家；鉴赏家（尤指艺术、文化等领域的专家）",
+          "en": "people who have expert knowledge of a particular subject, especially art or culture"
+        },
+        "sentences": [
+          {
+            "en": "The cognoscenti praised the young artist's work.",
+            "role": "basic",
+            "zh": "行家们称赞了这位年轻艺术家的作品。"
+          },
+          {
+            "en": "Although the exhibition was open to everyone, it mainly attracted the cognoscenti of modern art.",
+            "role": "ext",
+            "zh": "尽管展览对所有人开放，但它主要吸引的是现代艺术的行家。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌkɒɡnəˈʃenti/",
+      "us": "/ˌkɑːɡnəˈʃenti/"
+    },
+    "topic": "arts",
+    "level": "C2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cogs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "齿轮（cog 的复数形式）",
+          "en": "the plural of cog; toothed wheels in a machine"
+        },
+        "sentences": [
+          {
+            "en": "The old clock has many small cogs inside.",
+            "role": "basic",
+            "zh": "这只旧钟里面有许多小齿轮。"
+          },
+          {
+            "en": "When one of the cogs broke, the whole machine stopped working.",
+            "role": "ext",
+            "zh": "当一个齿轮损坏时，整台机器就停止运转了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kɒdz/",
+      "us": "/koʊdz/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

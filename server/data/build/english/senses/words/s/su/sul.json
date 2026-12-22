@@ -1,0 +1,875 @@
+{
+  "sule": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "海鸥（苏格兰方言）",
+          "en": "a seagull (Scottish dialect)"
+        },
+        "sentences": [
+          {
+            "en": "A sule flew over the harbor.",
+            "role": "basic",
+            "zh": "一只海鸥飞过港口。"
+          },
+          {
+            "en": "The old fisherman called the bird a sule, a word his grandfather had used.",
+            "role": "ext",
+            "zh": "那位老渔夫把这只鸟叫作 sule，这是他祖父用过的词。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/suːl/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sulfate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "硫酸盐",
+          "en": "a salt or ester of sulfuric acid"
+        },
+        "sentences": [
+          {
+            "en": "This shampoo contains sulfate.",
+            "role": "basic",
+            "zh": "这款洗发水含有硫酸盐。"
+          },
+          {
+            "en": "Scientists found a high level of sulfate in the water sample.",
+            "role": "ext",
+            "zh": "科学家在水样中发现了高含量的硫酸盐。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌlfeɪt/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sulfide": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "硫化物",
+          "en": "a chemical compound containing sulfur and another element"
+        },
+        "sentences": [
+          {
+            "en": "Hydrogen sulfide has a strong smell of rotten eggs.",
+            "role": "basic",
+            "zh": "硫化氢有一股强烈的臭鸡蛋味。"
+          },
+          {
+            "en": "Scientists found that the sulfide in the water came from nearby factories.",
+            "role": "ext",
+            "zh": "科学家发现水中的硫化物来自附近的工厂。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌlfaɪd/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sulfur": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "硫（一种化学元素，符号 S）",
+          "en": "a chemical element that is a yellow nonmetal, used in industry and biology"
+        },
+        "sentences": [
+          {
+            "en": "Sulfur is a yellow element found in nature.",
+            "role": "basic",
+            "zh": "硫是一种在自然界中发现的黄色元素。"
+          },
+          {
+            "en": "The burning of fossil fuels releases sulfur dioxide, which can cause acid rain.",
+            "role": "ext",
+            "zh": "化石燃料的燃烧会释放二氧化硫，这可能导致酸雨。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsʌlfə(r)/",
+      "us": "/ˈsʌlfər/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "book:cet4"
+  },
+  "sulfurous": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "含硫的；有硫黄气味的",
+          "en": "containing sulfur or having the smell of sulfur"
+        },
+        "sentences": [
+          {
+            "en": "The hot spring has a sulfurous smell.",
+            "role": "basic",
+            "zh": "这个温泉有一股硫黄味。"
+          },
+          {
+            "en": "Workers wore masks because the sulfurous fumes from the factory were harmful.",
+            "role": "ext",
+            "zh": "工人们戴着口罩，因为工厂排出的含硫烟气有害健康。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌlfərəs/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sulk": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "生闷气；愠怒不语",
+          "en": "to be silent and bad-tempered because you are angry or upset about something"
+        },
+        "sentences": [
+          {
+            "en": "Do not sulk after a small defeat.",
+            "role": "basic",
+            "zh": "不要因为一次小失败就生闷气。"
+          },
+          {
+            "en": "Instead of sulking when he lost the game, he asked his coach what he could improve.",
+            "role": "ext",
+            "zh": "比赛输了之后，他没有生闷气，而是问教练自己可以改进什么。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sʌlk/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "sulked": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "生闷气；愠怒地待着",
+          "en": "to be silent and angry because you are annoyed or upset"
+        },
+        "sentences": [
+          {
+            "en": "He sulked in his room after losing the game.",
+            "role": "basic",
+            "zh": "比赛输了以后，他待在房间里生闷气。"
+          },
+          {
+            "en": "She sulked for the rest of the evening because nobody listened to her idea.",
+            "role": "ext",
+            "zh": "因为没人听她的想法，她整个晚上都在生闷气。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sʌlkt/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sulkily": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "愠怒地；闷闷不乐地",
+          "en": "in a sulky manner; in a bad-tempered and silent way"
+        },
+        "sentences": [
+          {
+            "en": "He answered sulkily and looked away.",
+            "role": "basic",
+            "zh": "他闷闷不乐地回答，然后把目光移开了。"
+          },
+          {
+            "en": "After losing the game, she sat sulkily in the corner, refusing to talk to anyone.",
+            "role": "ext",
+            "zh": "输掉比赛后，她闷闷不乐地坐在角落里，不肯和任何人说话。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌlkɪli/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sulking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "生闷气的；愠怒的；使性子的",
+          "en": "silent and angry because you are annoyed about something"
+        },
+        "sentences": [
+          {
+            "en": "The sulking boy sat alone in the corner.",
+            "role": "basic",
+            "zh": "那个生闷气的男孩独自坐在角落里。"
+          },
+          {
+            "en": "After losing the game, he spent the whole afternoon sulking in his room and refused to talk to anyone.",
+            "role": "ext",
+            "zh": "输掉比赛后，他整个下午都闷在房间里生闷气，拒绝和任何人说话。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌlkɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sulks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "生闷气；噘嘴生气",
+          "en": "to be silent and bad-tempered because you are annoyed about something"
+        },
+        "sentences": [
+          {
+            "en": "He sulks when he doesn't get what he wants.",
+            "role": "basic",
+            "zh": "他得不到想要的东西时就生闷气。"
+          },
+          {
+            "en": "Instead of sulking after the argument, she calmly explained why she was upset.",
+            "role": "ext",
+            "zh": "争吵之后，她没有生闷气，而是平静地解释了自己为什么不高兴。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sʌlks/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sulky": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "面有愠色的；生闷气的；闷闷不乐的",
+          "en": "bad-tempered and silent because you are annoyed or unhappy"
+        },
+        "sentences": [
+          {
+            "en": "The boy looked sulky after he lost the game.",
+            "role": "basic",
+            "zh": "那个男孩输了比赛后看起来闷闷不乐。"
+          },
+          {
+            "en": "She became sulky when her suggestion was ignored at the meeting.",
+            "role": "ext",
+            "zh": "会上她的建议被忽视后，她变得闷闷不乐。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌlki/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sullen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阴郁的；闷闷不乐的",
+          "en": "silent and bad-tempered; gloomy and unwilling to speak"
+        },
+        "sentences": [
+          {
+            "en": "He sat in sullen silence after lunch.",
+            "role": "basic",
+            "zh": "午饭后他闷闷不乐地坐着，一言不发。"
+          },
+          {
+            "en": "Students who feel excluded may become sullen and less willing to participate in classroom discussions.",
+            "role": "ext",
+            "zh": "感到被排斥的学生可能变得郁郁不乐，也更不愿参与课堂讨论。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌlən/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "sullenly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "闷闷不乐地；愠怒地",
+          "en": "in a bad-tempered, silent, and unwilling way"
+        },
+        "sentences": [
+          {
+            "en": "He answered sullenly and looked away.",
+            "role": "basic",
+            "zh": "他闷闷不乐地回答，然后把目光移开了。"
+          },
+          {
+            "en": "She sat sullenly by the window, refusing to join the conversation.",
+            "role": "ext",
+            "zh": "她闷闷不乐地坐在窗边，拒绝加入谈话。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌlənli/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sullied": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被弄脏的；被玷污的；名誉受损的",
+          "en": "made dirty or damaged in reputation"
+        },
+        "sentences": [
+          {
+            "en": "His white shirt was sullied with mud.",
+            "role": "basic",
+            "zh": "他的白衬衫被泥弄脏了。"
+          },
+          {
+            "en": "The scandal left the company's once clean reputation sullied.",
+            "role": "ext",
+            "zh": "这起丑闻使公司曾经清白的声誉受到了玷污。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌlid/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sullies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "玷污；弄脏；败坏（名声等）",
+          "en": "to make dirty or to damage the reputation of something"
+        },
+        "sentences": [
+          {
+            "en": "Mud sullies his new shoes.",
+            "role": "basic",
+            "zh": "泥巴弄脏了他的新鞋。"
+          },
+          {
+            "en": "One careless remark can sully a company's reputation for years.",
+            "role": "ext",
+            "zh": "一句不慎的话可能会在多年内败坏一家公司的声誉。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌliz/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sullivan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "沙利文（姓氏）",
+          "en": "Sullivan, a surname"
+        },
+        "sentences": [
+          {
+            "en": "Mr. Sullivan teaches English at our school.",
+            "role": "basic",
+            "zh": "沙利文先生在我们学校教英语。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsʌləvən/",
+      "us": "/ˈsʌlɪvən/"
+    },
+    "topic": "uncategorized",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sully": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "败坏；玷污；弄脏",
+          "en": "to damage or dirty something, especially someone's reputation"
+        },
+        "sentences": [
+          {
+            "en": "The scandal sullied his good name.",
+            "role": "basic",
+            "zh": "这桩丑闻败坏了他的好名声。"
+          },
+          {
+            "en": "She refused to let the false accusation sully her reputation.",
+            "role": "ext",
+            "zh": "她拒绝让这项不实指控玷污自己的名声。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌli/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sullying": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "玷污；弄脏；败坏（名誉等）",
+          "en": "present participle of sully: making something dirty or damaging its reputation"
+        },
+        "sentences": [
+          {
+            "en": "The muddy shoes were sullying the clean floor.",
+            "role": "basic",
+            "zh": "沾满泥的鞋子正在弄脏干净的地板。"
+          },
+          {
+            "en": "The scandal was sullying the company's reputation, so its leaders quickly issued a public apology.",
+            "role": "ext",
+            "zh": "这起丑闻正在败坏公司的声誉，因此公司领导层迅速发表了公开道歉。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌliɪŋ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sulphate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "硫酸盐",
+          "en": "a salt or ester of sulfuric acid"
+        },
+        "sentences": [
+          {
+            "en": "The water contains a small amount of sulphate.",
+            "role": "basic",
+            "zh": "这种水含有少量硫酸盐。"
+          },
+          {
+            "en": "Scientists measured the sulphate levels in the river to check for pollution.",
+            "role": "ext",
+            "zh": "科学家测量了河水中的硫酸盐含量以检查污染情况。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌlfeɪt/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sulphates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "硫酸盐（sulphate 的复数）",
+          "en": "salts or esters containing the sulphate group, especially as chemical compounds"
+        },
+        "sentences": [
+          {
+            "en": "Sulphates are common in many chemical products.",
+            "role": "basic",
+            "zh": "硫酸盐常见于许多化学产品中。"
+          },
+          {
+            "en": "Scientists measured the sulphates in the water to check its quality.",
+            "role": "ext",
+            "zh": "科学家测量了水中的硫酸盐以检查水质。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌlfeɪt/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sulphide": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "硫化物",
+          "en": "A compound of sulfur with another element or group"
+        },
+        "sentences": [
+          {
+            "en": "Our teacher showed us a sample of iron sulphide.",
+            "role": "basic",
+            "zh": "老师给我们展示了一份硫化铁样品。"
+          },
+          {
+            "en": "When exposed to air and water, some sulphide minerals can generate acidic drainage that damages nearby ecosystems.",
+            "role": "ext",
+            "zh": "一些硫化物矿物接触空气和水后，会产生酸性排水，损害附近的生态系统。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌlfaɪd/"
+    },
+    "topic": "science",
+    "level": "C2",
+    "origin": "word-atlas"
+  },
+  "sulphides": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "硫化物",
+          "en": "a compound containing sulphur and another element"
+        },
+        "sentences": [
+          {
+            "en": "Sulphides are compounds that contain sulphur.",
+            "role": "basic",
+            "zh": "硫化物是含有硫的化合物。"
+          },
+          {
+            "en": "Some sulphides are found in rocks and can be harmful to the environment.",
+            "role": "ext",
+            "zh": "一些硫化物存在于岩石中，可能对环境有害。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌlfaɪd/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sulphur": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "硫；硫磺",
+          "en": "a yellow chemical element used in industry and agriculture"
+        },
+        "sentences": [
+          {
+            "en": "The guide showed us yellow sulphur near the volcano.",
+            "role": "basic",
+            "zh": "导游给我们看了火山附近黄色的硫磺。"
+          },
+          {
+            "en": "Burning fuels containing sulphur releases gases that contribute to acid rain and damage natural ecosystems.",
+            "role": "ext",
+            "zh": "燃烧含硫燃料会释放促成酸雨的气体，破坏自然生态系统。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsʌlfə(r)/",
+      "us": "/ˈsʌlfər/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "sulphurous": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "含硫的；有硫黄味的；硫黄色的",
+          "en": "containing sulphur or smelling of sulphur; also used to describe a yellowish colour"
+        },
+        "sentences": [
+          {
+            "en": "The hot spring has a sulphurous smell.",
+            "role": "basic",
+            "zh": "这个温泉有一股硫黄味。"
+          },
+          {
+            "en": "The factory released sulphurous gases into the air, and nearby residents complained about the smell.",
+            "role": "ext",
+            "zh": "这家工厂向空气中排放含硫气体，附近居民抱怨气味难闻。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌlfərəs/"
+    },
+    "topic": "environment",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sultan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "苏丹（某些穆斯林国家统治者的称号）",
+          "en": "a title for a Muslim ruler in some countries"
+        },
+        "sentences": [
+          {
+            "en": "The sultan lived in a large palace.",
+            "role": "basic",
+            "zh": "苏丹住在一座大宫殿里。"
+          },
+          {
+            "en": "In the story, the sultan ordered his servants to prepare a great feast for the visitors.",
+            "role": "ext",
+            "zh": "故事中，苏丹命令仆人为来访者准备一场盛大的宴会。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌltən/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sultana": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无核小葡萄干",
+          "en": "a small dried grape without seeds, often used in baking"
+        },
+        "sentences": [
+          {
+            "en": "I put some sultanas in my cake.",
+            "role": "basic",
+            "zh": "我在蛋糕里放了一些无核小葡萄干。"
+          },
+          {
+            "en": "The recipe calls for a handful of sultanas, but you can leave them out if you prefer.",
+            "role": "ext",
+            "zh": "这个食谱需要一把无核小葡萄干，不过如果你愿意也可以不放。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sʌlˈtɑːnə/",
+      "us": "/sʌlˈtænə/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sultanas": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无核小葡萄干（sultana 的复数）",
+          "en": "small dried grapes without seeds (plural of sultana)"
+        },
+        "sentences": [
+          {
+            "en": "I like sultanas in my breakfast cereal.",
+            "role": "basic",
+            "zh": "我喜欢在早餐麦片里放无核小葡萄干。"
+          },
+          {
+            "en": "She added a handful of sultanas to the cake mixture before baking it.",
+            "role": "ext",
+            "zh": "她在烘烤前往蛋糕糊里加了一把无核小葡萄干。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sʌlˈtɑːnəz/",
+      "us": "/sʌlˈtænəz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sultans": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "苏丹（旧时某些伊斯兰教国家的统治者）",
+          "en": "a ruler of some Muslim countries in the past"
+        },
+        "sentences": [
+          {
+            "en": "The old palace was built for a sultan long ago.",
+            "role": "basic",
+            "zh": "这座古老的宫殿是很久以前为一位苏丹建造的。"
+          },
+          {
+            "en": "In history class, we learned how different sultans ruled their lands and traded with neighboring countries.",
+            "role": "ext",
+            "zh": "在历史课上，我们学习了不同的苏丹如何统治他们的土地并与邻国进行贸易。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌltən/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sultry": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "湿热的；闷热的；迷人的；撩人的",
+          "en": "hot and humid; also attractive or sexually suggestive"
+        },
+        "sentences": [
+          {
+            "en": "It was a sultry afternoon, and everyone felt tired.",
+            "role": "basic",
+            "zh": "那是一个闷热的下午，大家都觉得很累。"
+          },
+          {
+            "en": "The singer's sultry voice made the slow song even more memorable.",
+            "role": "ext",
+            "zh": "歌手那撩人的嗓音让这首慢歌更加令人难忘。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌltri/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,5192 @@
+{
+  "aubergine": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "茄子；紫红色",
+          "en": "a purple vegetable with a smooth skin; the color purple"
+        },
+        "sentences": [
+          {
+            "en": "I bought an aubergine at the market.",
+            "role": "basic",
+            "zh": "我在市场买了一个茄子。"
+          },
+          {
+            "en": "She cooked the aubergine with garlic and tomatoes.",
+            "role": "ext",
+            "zh": "她用大蒜和西红柿烹制了茄子。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "紫红色的",
+          "en": "of a dark purple color"
+        },
+        "sentences": [
+          {
+            "en": "She wore an aubergine dress to the party.",
+            "role": "basic",
+            "zh": "她穿了一条紫红色的连衣裙去参加聚会。"
+          },
+          {
+            "en": "The walls were painted a deep aubergine color.",
+            "role": "ext",
+            "zh": "墙壁被刷成了深紫红色。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈəʊbəʒiːn/",
+      "us": "/ˈoʊbərʒiːn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aubergines": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "茄子（aubergine 的复数）",
+          "en": "eggplants; purple vegetables eaten as food"
+        },
+        "sentences": [
+          {
+            "en": "I bought two aubergines at the market.",
+            "role": "basic",
+            "zh": "我在市场上买了两个茄子。"
+          },
+          {
+            "en": "She roasted the aubergines with garlic and olive oil before adding them to the salad.",
+            "role": "ext",
+            "zh": "她先把茄子和大蒜、橄榄油一起烤，然后加进沙拉里。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈəʊbəʒiːnz/",
+      "us": "/ˈoʊbɚʒinz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "auburn": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（头发）赤褐色的，红褐色的",
+          "en": "of a reddish-brown color, especially of hair"
+        },
+        "sentences": [
+          {
+            "en": "She has auburn hair.",
+            "role": "basic",
+            "zh": "她有一头赤褐色的头发。"
+          },
+          {
+            "en": "The sunlight made her auburn hair look even brighter.",
+            "role": "ext",
+            "zh": "阳光让她的赤褐色头发显得更加明亮。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːbən/",
+      "us": "/ˈɔːbərn/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "auckland": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "奥克兰（新西兰北岛西北岸港市）",
+          "en": "a major city and port in New Zealand, on the North Island"
+        },
+        "sentences": [
+          {
+            "en": "Auckland is a big city in New Zealand.",
+            "role": "basic",
+            "zh": "奥克兰是新西兰的一座大城市。"
+          },
+          {
+            "en": "Many visitors to New Zealand start their trip in Auckland because it has a major international airport.",
+            "role": "ext",
+            "zh": "许多到新西兰的游客从奥克兰开始旅程，因为那里有一座大型国际机场。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːklənd/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "auction": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拍卖",
+          "en": "a sale where goods are sold to the person who bids the highest amount"
+        },
+        "sentences": [
+          {
+            "en": "The painting was sold at an auction.",
+            "role": "basic",
+            "zh": "这幅画在拍卖会上售出。"
+          },
+          {
+            "en": "Charities often auction donated artwork to raise funds for educational programmes in communities with limited resources.",
+            "role": "ext",
+            "zh": "慈善机构常拍卖获捐的艺术品，为资源匮乏社区的教育项目筹款。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːkʃən/",
+      "us": "/ˈɔːkʃ(ə)n/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "auctioned": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拍卖（auction 的过去式和过去分词）",
+          "en": "sold at an auction; past tense and past participle of auction"
+        },
+        "sentences": [
+          {
+            "en": "The old bike was auctioned last week.",
+            "role": "basic",
+            "zh": "那辆旧自行车上周被拍卖了。"
+          },
+          {
+            "en": "Several rare paintings were auctioned to raise money for the local museum.",
+            "role": "ext",
+            "zh": "几幅珍稀画作被拍卖，为当地博物馆筹款。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːkʃənd/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "auctioneer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拍卖人；拍卖商",
+          "en": "a person who conducts an auction and sells goods to the highest bidder"
+        },
+        "sentences": [
+          {
+            "en": "The auctioneer asked for a higher bid.",
+            "role": "basic",
+            "zh": "拍卖人要求更高的出价。"
+          },
+          {
+            "en": "The auctioneer spoke quickly as the price of the painting rose.",
+            "role": "ext",
+            "zh": "随着这幅画的价格上涨，拍卖人语速很快。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɔːkʃəˈnɪə(r)/",
+      "us": "/ˌɔːkʃəˈnɪr/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "auctioneers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拍卖商；拍卖师（auctioneer 的复数）",
+          "en": "people whose job is to conduct auctions"
+        },
+        "sentences": [
+          {
+            "en": "The auctioneers sold the old furniture quickly.",
+            "role": "basic",
+            "zh": "拍卖商很快卖掉了那些旧家具。"
+          },
+          {
+            "en": "Before the sale began, the auctioneers checked every item and explained the rules to the buyers.",
+            "role": "ext",
+            "zh": "拍卖开始前，拍卖商检查了每件物品，并向买家说明了规则。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɔːkʃəˈnɪəz/",
+      "us": "/ˌɔːkʃəˈnɪrz/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "auctioning": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拍卖（auction 的现在分词/动名词形式）",
+          "en": "the present participle or gerund of auction; selling something to the highest bidder"
+        },
+        "sentences": [
+          {
+            "en": "They are auctioning an old painting this weekend.",
+            "role": "basic",
+            "zh": "他们这个周末要拍卖一幅旧画。"
+          },
+          {
+            "en": "The charity is auctioning donated furniture to raise money for local schools.",
+            "role": "ext",
+            "zh": "这家慈善机构正在拍卖捐赠的家具，为当地学校筹款。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːkʃənɪŋ/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "auctions": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拍卖；拍卖会",
+          "en": "a public sale in which goods are sold to the person who offers the highest price"
+        },
+        "sentences": [
+          {
+            "en": "The old furniture was sold at an auction.",
+            "role": "basic",
+            "zh": "那件旧家具在拍卖会上卖掉了。"
+          },
+          {
+            "en": "Several rare paintings will be offered at auction next month.",
+            "role": "ext",
+            "zh": "下个月将有几幅珍稀画作被拍卖。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːkʃən/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "audacious": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大胆的；敢于冒险的；鲁莽的",
+          "en": "showing a willingness to take bold risks; daring, sometimes in a reckless way"
+        },
+        "sentences": [
+          {
+            "en": "She made an audacious plan to start her own business.",
+            "role": "basic",
+            "zh": "她制定了一个大胆的计划，要自己创业。"
+          },
+          {
+            "en": "The company's audacious decision to enter a new market surprised many analysts.",
+            "role": "ext",
+            "zh": "这家公司大胆决定进入一个新市场，令许多分析师感到意外。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔːˈdeɪʃəs/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "audaciously": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大胆地；厚颜无耻地",
+          "en": "in a bold or shamelessly daring way"
+        },
+        "sentences": [
+          {
+            "en": "She audaciously asked the manager for a raise on her first day.",
+            "role": "basic",
+            "zh": "她第一天就大胆地向经理要求加薪。"
+          },
+          {
+            "en": "The startup audaciously claimed it could replace traditional banks within five years.",
+            "role": "ext",
+            "zh": "这家初创公司大胆宣称能在五年内取代传统银行。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔːˈdeɪʃəsli/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "audacity": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大胆无礼；放肆",
+          "en": "bold and rude behavior that shows a lack of respect"
+        },
+        "sentences": [
+          {
+            "en": "He had the audacity to lie.",
+            "role": "basic"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔ:ˈdæsəti/",
+      "us": "/ɔˈdæsɪti/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "auden": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "奥登（英国诗人 W. H. Auden）",
+          "en": "W. H. Auden, a British poet"
+        },
+        "sentences": [
+          {
+            "en": "Auden was a famous British poet.",
+            "role": "basic",
+            "zh": "奥登是一位著名的英国诗人。"
+          },
+          {
+            "en": "Many students study Auden's poetry in their English literature class.",
+            "role": "ext",
+            "zh": "许多学生在英国文学课上学习奥登的诗歌。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːdən/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "audible": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "听得见的",
+          "en": "loud enough to be heard"
+        },
+        "sentences": [
+          {
+            "en": "Her voice was barely audible.",
+            "role": "basic",
+            "zh": "她的声音几乎听不见。"
+          },
+          {
+            "en": "The lecturer spoke clearly so that everyone in the hall remained audible.",
+            "role": "ext",
+            "zh": "讲师吐字清晰，因此大厅里每个人都能听得见。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːdəbl/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "audibly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "可听见地；出声地",
+          "en": "in a way that can be heard"
+        },
+        "sentences": [
+          {
+            "en": "She sighed audibly when she heard the news.",
+            "role": "basic",
+            "zh": "她听到这个消息时，明显叹了口气。"
+          },
+          {
+            "en": "Although he tried to stay calm, he audibly swallowed before answering the difficult question.",
+            "role": "ext",
+            "zh": "尽管他努力保持镇定，但在回答那个难题前，还是能听见他咽口水的声音。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːdəbli/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "audience": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "观众；听众；受众",
+          "en": "the people who watch, listen to, or read a performance, broadcast, or publication"
+        },
+        "sentences": [
+          {
+            "en": "The audience claps after the play.",
+            "role": "basic",
+            "zh": "演出结束后，观众鼓掌。"
+          },
+          {
+            "en": "Online platforms enable museums to reach a wider audience, including people who cannot visit their collections in person.",
+            "role": "ext",
+            "zh": "网络平台使博物馆能够接触更广泛的受众，包括无法亲自参观馆藏的人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːdiəns/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "audiences": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "观众；听众；读者群；受众（audience 的复数）",
+          "en": "groups of people who watch, listen to, or read something"
+        },
+        "sentences": [
+          {
+            "en": "The audiences clapped loudly after the show.",
+            "role": "basic",
+            "zh": "演出结束后，观众们热烈鼓掌。"
+          },
+          {
+            "en": "Online audiences are often more diverse than those in traditional theaters.",
+            "role": "ext",
+            "zh": "网络受众往往比传统剧场的观众更加多元化。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːdiənsɪz/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "audio": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "音频的；声音的",
+          "en": "relating to sound or the recording and reproduction of sound"
+        },
+        "sentences": [
+          {
+            "en": "The audio quality of this recording is excellent.",
+            "role": "basic",
+            "zh": "这段录音的音质非常好。"
+          },
+          {
+            "en": "You can adjust the audio settings in the control panel.",
+            "role": "ext",
+            "zh": "你可以在控制面板中调整音频设置。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːdiəʊ/",
+      "us": "/ˈɔːdioʊ/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "book:cet4"
+  },
+  "audio-visual": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "视听的",
+          "en": "Using both sound and images to communicate information"
+        },
+        "sentences": [
+          {
+            "en": "We tested the audio-visual equipment before the film started.",
+            "role": "basic",
+            "zh": "电影开始前，我们测试了视听设备。"
+          },
+          {
+            "en": "Audio-visual materials can support language learning by connecting spoken words with meaningful images and situations.",
+            "role": "ext",
+            "zh": "视听材料将口语词句与有意义的图像和情境联系起来，有助于语言学习。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɔːdiəʊ ˈvɪʒuəl/",
+      "us": "/ˌɔːdioʊ ˈvɪʒuəl/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "word-atlas"
+  },
+  "audiobook": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有声书；有声读物",
+          "en": "a book that is read aloud and recorded for listening"
+        },
+        "sentences": [
+          {
+            "en": "I listen to an audiobook on the bus.",
+            "role": "basic",
+            "zh": "我在公交车上听有声书。"
+          },
+          {
+            "en": "She downloaded the audiobook so she could listen to it while cooking dinner.",
+            "role": "ext",
+            "zh": "她下载了这本有声书，这样就能在做晚饭时听。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːdiəʊbʊk/",
+      "us": "/ˈɔːdioʊbʊk/"
+    },
+    "topic": "media",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "audiotape": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "录音磁带；录了音的磁带",
+          "en": "a tape used for recording sound, or a tape with sound recorded on it"
+        },
+        "sentences": [
+          {
+            "en": "She found an old audiotape in the drawer.",
+            "role": "basic",
+            "zh": "她在抽屉里找到了一盘旧录音磁带。"
+          },
+          {
+            "en": "The interview was saved on an audiotape, so we could listen to it again later.",
+            "role": "ext",
+            "zh": "那次采访被保存在一盘录音磁带上，所以我们后来可以再听一遍。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "用磁带给…录音",
+          "en": "to record sound on tape"
+        },
+        "sentences": [
+          {
+            "en": "They audiotaped the meeting for the people who were absent.",
+            "role": "basic",
+            "zh": "他们用磁带录下了会议，供缺席的人听。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːdiəʊteɪp/",
+      "us": "/ˈɔːdioʊteɪp/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "audiotaped": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "录音的；已录成音频的",
+          "en": "recorded on audio tape or as an audio recording"
+        },
+        "sentences": [
+          {
+            "en": "The audiotaped interview is easy to listen to.",
+            "role": "basic",
+            "zh": "这段录音采访很容易听。"
+          },
+          {
+            "en": "The audiotaped conversation was later used as evidence in the investigation.",
+            "role": "ext",
+            "zh": "这段录音对话后来被用作调查中的证据。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːdiəʊteɪpt/",
+      "us": "/ˈɔːdioʊteɪpt/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "audiotapes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "录音带（audiotape 的复数）",
+          "en": "cassette tapes used for recording or playing sound"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather still keeps a box of audiotapes in his study.",
+            "role": "basic",
+            "zh": "我爷爷的书房里还留着一盒录音带。"
+          },
+          {
+            "en": "The library is slowly converting its old audiotapes into digital files so that researchers can access them more easily.",
+            "role": "ext",
+            "zh": "图书馆正在慢慢把旧录音带转换成数字文件，以便研究人员更方便地使用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːdiəʊteɪps/",
+      "us": "/ˈɔːdioʊteɪps/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "audiotaping": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "录音；用磁带录音",
+          "en": "the act or process of recording sound on tape"
+        },
+        "sentences": [
+          {
+            "en": "Audiotaping the interview helped the reporter check the facts later.",
+            "role": "basic",
+            "zh": "对采访进行录音帮助记者后来核实事实。"
+          },
+          {
+            "en": "The school banned audiotaping in class without the teacher's permission.",
+            "role": "ext",
+            "zh": "学校禁止未经老师允许在课堂上录音。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːdiəʊteɪpɪŋ/",
+      "us": "/ˈɔːdioʊteɪpɪŋ/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "audiovisual": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "视听的；视听教学的",
+          "en": "involving both sound and images, especially in teaching or media"
+        },
+        "sentences": [
+          {
+            "en": "The school uses audiovisual materials in class.",
+            "role": "basic",
+            "zh": "学校在课堂上使用视听材料。"
+          },
+          {
+            "en": "The museum offers an audiovisual guide that combines narration with short videos.",
+            "role": "ext",
+            "zh": "博物馆提供视听导览，将讲解与短视频结合起来。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "视听教材；视听设备",
+          "en": "audiovisual materials or equipment used for teaching or presentation"
+        },
+        "sentences": [
+          {
+            "en": "The teacher prepared audiovisuals for the lesson.",
+            "role": "basic",
+            "zh": "老师为这节课准备了视听教材。"
+          },
+          {
+            "en": "The conference room is equipped with audiovisuals for online presentations.",
+            "role": "ext",
+            "zh": "会议室配备了用于在线演示的视听设备。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɔːdiəʊˈvɪʒuəl/",
+      "us": "/ˌɔːdioʊˈvɪʒuəl/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "audit": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "审计；查账",
+          "en": "to officially examine a company's financial records"
+        },
+        "sentences": [
+          {
+            "en": "The firm will audit the accounts.",
+            "role": "basic",
+            "zh": "该公司将审计账目。"
+          },
+          {
+            "en": "Independent accountants were hired to audit the company's annual financial statements.",
+            "role": "ext",
+            "zh": "公司聘请了独立会计师来审计年度财务报表。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːdɪt/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "audited": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "经过审计的；已审计的",
+          "en": "having been officially examined, especially of financial records"
+        },
+        "sentences": [
+          {
+            "en": "The audited report was sent to the manager.",
+            "role": "basic",
+            "zh": "经过审计的报告被送给了经理。"
+          },
+          {
+            "en": "Only audited financial statements can be used for the official review.",
+            "role": "ext",
+            "zh": "只有经过审计的财务报表才能用于正式审查。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːdɪtɪd/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "auditing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "审计；查账",
+          "en": "the process of examining a company's or organization's financial records"
+        },
+        "sentences": [
+          {
+            "en": "Auditing helps companies find mistakes in their accounts.",
+            "role": "basic",
+            "zh": "审计帮助公司发现账目中的错误。"
+          },
+          {
+            "en": "The firm introduced stricter auditing procedures after the financial scandal.",
+            "role": "ext",
+            "zh": "那起财务丑闻之后，这家公司引入了更严格的审计程序。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːdɪtɪŋ/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "audition": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "试镜；试音；试演",
+          "en": "a short performance to test whether an actor or musician is suitable for a role or job"
+        },
+        "sentences": [
+          {
+            "en": "She has an audition this afternoon.",
+            "role": "basic",
+            "zh": "她今天下午有一场试镜。"
+          },
+          {
+            "en": "Open auditions can help local theatres discover talented performers who lack professional training or industry connections.",
+            "role": "ext",
+            "zh": "公开试演能帮助地方剧院发现缺乏专业训练或行业人脉的优秀表演者。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔːˈdɪʃn/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "auditioned": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "试镜；试演；试唱（audition 的过去式和过去分词）",
+          "en": "past tense and past participle of audition: to perform a short piece to try to get a role or job in a play, film, or music group"
+        },
+        "sentences": [
+          {
+            "en": "She auditioned for the school play last week.",
+            "role": "basic",
+            "zh": "她上周参加了学校话剧的试演。"
+          },
+          {
+            "en": "After auditioning for several roles, he was finally offered a small part in the film.",
+            "role": "ext",
+            "zh": "试镜了几个角色之后，他终于在这部电影里得到了一个小角色。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔːˈdɪʃənd/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "auditioning": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "试镜；试音；试唱；试听",
+          "en": "taking part in an audition to test one's suitability for a role or performance"
+        },
+        "sentences": [
+          {
+            "en": "She is auditioning for a small part in the school play.",
+            "role": "basic",
+            "zh": "她正在为学校话剧中的一个小角色试镜。"
+          },
+          {
+            "en": "After months of auditioning for different bands, he finally got a place as their drummer.",
+            "role": "ext",
+            "zh": "在为不同乐队试音数月后，他终于成为其中一支乐队的鼓手。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔːˈdɪʃənɪŋ/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "auditions": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "试镜；试听（audition 的复数形式）",
+          "en": "short performances or tests in which actors, singers, or musicians show their skills to be chosen for a role or part"
+        },
+        "sentences": [
+          {
+            "en": "The auditions for the school play are on Friday.",
+            "role": "basic",
+            "zh": "学校话剧的试镜在星期五。"
+          },
+          {
+            "en": "Hundreds of young singers came to the auditions, hoping to win a place in the choir.",
+            "role": "ext",
+            "zh": "数百名年轻歌手前来参加试听，希望能赢得合唱团的一席之地。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔːˈdɪʃnz/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "auditor": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "审计员；（大学课程的）旁听生",
+          "en": "a person who officially examines a company's or organization's financial records; a student who attends a course without taking it for credit"
+        },
+        "sentences": [
+          {
+            "en": "The auditor checked the company's financial records carefully.",
+            "role": "basic",
+            "zh": "审计员仔细检查了公司的财务记录。"
+          },
+          {
+            "en": "As an auditor, she attends the lectures but does not take the final exam.",
+            "role": "ext",
+            "zh": "作为旁听生，她参加讲座但不参加期末考试。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːdɪtə(r)/",
+      "us": "/ˈɔːdɪtər/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "auditoria": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "礼堂；听众席；讲堂（auditorium 的复数）",
+          "en": "the plural of auditorium: large rooms or halls used for meetings, performances, or lectures"
+        },
+        "sentences": [
+          {
+            "en": "The school has two auditoria for concerts and meetings.",
+            "role": "basic",
+            "zh": "这所学校有两个用于音乐会和集会的礼堂。"
+          },
+          {
+            "en": "Many modern auditoria are designed with excellent acoustics so that every seat can hear clearly.",
+            "role": "ext",
+            "zh": "许多现代礼堂都采用优良的声学设计，使每个座位都能听清楚。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɔːdɪˈtɔːriə/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "auditorium": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "礼堂；会堂；观众厅",
+          "en": "a large room or building where people sit to watch or listen to a performance, speech, etc."
+        },
+        "sentences": [
+          {
+            "en": "Families filled the auditorium for the school concert.",
+            "role": "basic",
+            "zh": "家长们坐满了礼堂，观看学校音乐会。"
+          },
+          {
+            "en": "A modern auditorium allows the university to host public lectures and strengthen links with the local community.",
+            "role": "ext",
+            "zh": "现代化的礼堂使大学能够举办公开讲座，并加强与当地社区的联系。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɔːdɪˈtɔːriəm/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "word-atlas"
+  },
+  "auditoriums": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "礼堂；观众席；讲堂（auditorium 的复数）",
+          "en": "large rooms or buildings with rows of seats where audiences gather for events or lectures"
+        },
+        "sentences": [
+          {
+            "en": "The school has two auditoriums for concerts and meetings.",
+            "role": "basic",
+            "zh": "这所学校有两个用于音乐会和集会的礼堂。"
+          },
+          {
+            "en": "Because both auditoriums were fully booked, the organizers moved the lecture to the main hall.",
+            "role": "ext",
+            "zh": "由于两个礼堂都已订满，组织者把讲座移到了主厅。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɔːdɪˈtɔːriəmz/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "auditors": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "审计员；查账员",
+          "en": "people who officially examine a company's financial records"
+        },
+        "sentences": [
+          {
+            "en": "The auditors checked the company's accounts last week.",
+            "role": "basic",
+            "zh": "审计员上周检查了公司的账目。"
+          },
+          {
+            "en": "External auditors were invited to review the annual report before it was published.",
+            "role": "ext",
+            "zh": "年度报告发布前，公司邀请了外部审计员进行审查。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːdɪtəz/",
+      "us": "/ˈɔːdɪtərz/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "auditory": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "听觉的；听的",
+          "en": "relating to the sense of hearing"
+        },
+        "sentences": [
+          {
+            "en": "The doctor checked her auditory system.",
+            "role": "basic",
+            "zh": "医生检查了她的听觉系统。"
+          },
+          {
+            "en": "Loud music can damage the auditory nerves over time.",
+            "role": "ext",
+            "zh": "长时间听大声的音乐可能会损伤听觉神经。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːdətri/",
+      "us": "/ˈɔːdətɔːri/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "audits": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "审计；审查（audit 的复数）",
+          "en": "official examinations of financial records or accounts"
+        },
+        "sentences": [
+          {
+            "en": "The company has two audits every year.",
+            "role": "basic",
+            "zh": "这家公司每年进行两次审计。"
+          },
+          {
+            "en": "Regular audits help the organization find problems before they become serious.",
+            "role": "ext",
+            "zh": "定期审计有助于该组织在问题变得严重之前发现它们。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːdɪts/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aug": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "八月（August 的缩写）",
+          "en": "abbreviation for August"
+        },
+        "sentences": [
+          {
+            "en": "The meeting is on 12 Aug.",
+            "role": "basic",
+            "zh": "会议在8月12日举行。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔːɡ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "augment": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "增加；增强；扩大",
+          "en": "to make something larger, greater, or more effective by adding to it"
+        },
+        "sentences": [
+          {
+            "en": "They augment the team with two players.",
+            "role": "basic",
+            "zh": "他们增加两名球员来增强队伍实力。"
+          },
+          {
+            "en": "Digital resources can augment classroom teaching, but they should not replace meaningful interaction between teachers and students.",
+            "role": "ext",
+            "zh": "数字资源能增强课堂教学效果，但不应取代师生之间有意义的互动。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔːɡˈment/"
+    },
+    "topic": "education",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "augmentation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "增强；增加；增大",
+          "en": "the act or process of making something larger or greater"
+        },
+        "sentences": [
+          {
+            "en": "The augmentation of the team helped them finish the project faster.",
+            "role": "basic",
+            "zh": "团队的扩充帮助他们更快地完成了项目。"
+          },
+          {
+            "en": "The company announced an augmentation of its research budget for the coming year.",
+            "role": "ext",
+            "zh": "公司宣布将在来年增加研究预算。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɔːɡmenˈteɪʃn/",
+      "us": "/ˌɔːɡmenˈteɪʃən/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "augmented": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "增强的；增大的",
+          "en": "made greater or stronger by adding something"
+        },
+        "sentences": [
+          {
+            "en": "The augmented image looks clearer than the original.",
+            "role": "basic",
+            "zh": "增强后的图像看起来比原图更清晰。"
+          },
+          {
+            "en": "The museum uses augmented reality to show visitors how the ancient city once looked.",
+            "role": "ext",
+            "zh": "这家博物馆利用增强现实技术向参观者展示这座古城过去的样子。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔːɡˈmentɪd/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "augmenting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "增加；扩充；增强",
+          "en": "to make something larger or greater by adding to it"
+        },
+        "sentences": [
+          {
+            "en": "The company is augmenting its staff with new engineers.",
+            "role": "basic",
+            "zh": "公司正在通过招聘新工程师来扩充员工队伍。"
+          },
+          {
+            "en": "By augmenting the data with additional records, the researchers improved the model's accuracy.",
+            "role": "ext",
+            "zh": "通过用额外记录扩充数据，研究人员提高了模型的准确率。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔːɡˈmentɪŋ/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "augments": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "增强；增加；扩大",
+          "en": "to make something greater or stronger by adding to it"
+        },
+        "sentences": [
+          {
+            "en": "Regular exercise augments your energy.",
+            "role": "basic",
+            "zh": "经常锻炼能增强你的精力。"
+          },
+          {
+            "en": "The new evidence augments the case for stricter safety rules.",
+            "role": "ext",
+            "zh": "新证据进一步支持了制定更严格安全规定的理由。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːɡmənts/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "augur": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "预示；是……的征兆",
+          "en": "to be a sign that something will happen, especially something good or bad"
+        },
+        "sentences": [
+          {
+            "en": "Dark clouds augur rain.",
+            "role": "basic",
+            "zh": "乌云预示着要下雨。"
+          },
+          {
+            "en": "The early election results augur a decisive victory for the ruling party.",
+            "role": "ext",
+            "zh": "早期选举结果预示着执政党将取得决定性胜利。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "（古罗马的）占兆官；占卜师",
+          "en": "a Roman religious official who interpreted omens"
+        },
+        "sentences": [
+          {
+            "en": "The augur studied the birds' flight for signs from the gods.",
+            "role": "basic",
+            "zh": "占兆官观察鸟的飞行，以寻找神明的征兆。"
+          },
+          {
+            "en": "In ancient Rome, an augur was consulted before important public decisions.",
+            "role": "ext",
+            "zh": "在古罗马，重大公共决策前会咨询占兆官。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːɡə(r)/",
+      "us": "/ˈɔːɡər/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "augured": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "预示；是……的征兆",
+          "en": "to be a sign that something will happen, especially something bad or important"
+        },
+        "sentences": [
+          {
+            "en": "Dark clouds augured a storm.",
+            "role": "basic",
+            "zh": "乌云预示着暴风雨。"
+          },
+          {
+            "en": "The early results augured well for the team's chances in the final.",
+            "role": "ext",
+            "zh": "早期结果预示着这支球队在决赛中很有希望。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːɡə(r)/",
+      "us": "/ˈɔːɡər/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "auguries": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "预兆；征兆（auguries 为复数形式）",
+          "en": "a sign of what will happen in the future, especially a sign of good or bad luck"
+        },
+        "sentences": [
+          {
+            "en": "The old sailors believed that a calm sea was a good augury.",
+            "role": "basic",
+            "zh": "老水手们相信平静的海面是个好兆头。"
+          },
+          {
+            "en": "Ancient rulers often consulted auguries before making important decisions.",
+            "role": "ext",
+            "zh": "古代统治者常常在做出重要决定前查看预兆。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːɡjəri/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "auguring": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "预示；预兆",
+          "en": "being a sign that something will happen, especially something bad"
+        },
+        "sentences": [
+          {
+            "en": "Dark clouds are auguring a storm.",
+            "role": "basic",
+            "zh": "乌云预示着暴风雨即将来临。"
+          },
+          {
+            "en": "The sudden drop in sales is auguring trouble for the company.",
+            "role": "ext",
+            "zh": "销售额突然下降预示着公司将面临麻烦。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːɡərɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "augurs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "预示；是……的征兆",
+          "en": "to be a sign of something that will happen in the future"
+        },
+        "sentences": [
+          {
+            "en": "Dark clouds augur rain.",
+            "role": "basic",
+            "zh": "乌云预示着要下雨。"
+          },
+          {
+            "en": "The early results augur well for the team's chances this season.",
+            "role": "ext",
+            "zh": "早期结果预示着这支球队本赛季前景良好。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "占卜师；预言者",
+          "en": "a person who predicts the future, especially by observing signs"
+        },
+        "sentences": [
+          {
+            "en": "The augur studied the birds before the ceremony.",
+            "role": "basic",
+            "zh": "占卜师在仪式前观察鸟的飞行。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːɡə(r)/",
+      "us": "/ˈɔːɡər/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "augury": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "预兆；征兆；占卜",
+          "en": "a sign of what will happen in the future; the practice of predicting the future"
+        },
+        "sentences": [
+          {
+            "en": "The dark clouds were seen as an augury of a storm.",
+            "role": "basic",
+            "zh": "乌云被视为暴风雨的预兆。"
+          },
+          {
+            "en": "In ancient Rome, priests studied the flight of birds as an augury before important decisions.",
+            "role": "ext",
+            "zh": "在古罗马，祭司会在重大决定前观察鸟的飞行来占卜吉凶。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːɡjəri/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "august": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "威严的；令人敬畏的",
+          "en": "impressive and respected; causing feelings of awe"
+        },
+        "sentences": [
+          {
+            "en": "The old professor had an august presence that commanded respect.",
+            "role": "basic",
+            "zh": "这位老教授有一种令人肃然起敬的威严气质。"
+          },
+          {
+            "en": "The ceremony was held in an august hall decorated with portraits of past leaders.",
+            "role": "ext",
+            "zh": "仪式在一座装饰着历任领导人肖像的庄严大厅里举行。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔ:ˈgʌst/",
+      "us": "/'ɔːɡəst/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "augusts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "威严的人（或事物）；尊贵者（august 的复数）",
+          "en": "people or things that are august; dignified or venerable persons or things"
+        },
+        "sentences": [
+          {
+            "en": "The old professors were treated as augusts of the university.",
+            "role": "basic",
+            "zh": "那些老教授被当作这所大学里德高望重的人。"
+          },
+          {
+            "en": "In the ceremony, the young students paid respect to the augusts who had shaped the school's history.",
+            "role": "ext",
+            "zh": "在典礼上，年轻学生向那些塑造了学校历史的尊贵前辈致敬。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔːˈɡʌsts/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "auk": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "海雀（一种海鸟）",
+          "en": "a seabird with a thick body and short wings, found in northern seas"
+        },
+        "sentences": [
+          {
+            "en": "An auk is a kind of seabird.",
+            "role": "basic",
+            "zh": "海雀是一种海鸟。"
+          },
+          {
+            "en": "The auk dived into the cold sea to catch fish.",
+            "role": "ext",
+            "zh": "那只海雀潜入冰冷的海水中捕鱼。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔːk/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "auks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "海雀（海雀科鸟类的复数）",
+          "en": "seabirds of the family Alcidae, such as puffins and guillemots"
+        },
+        "sentences": [
+          {
+            "en": "Auks live near cold seas.",
+            "role": "basic",
+            "zh": "海雀生活在寒冷的海域附近。"
+          },
+          {
+            "en": "During the breeding season, auks gather in large colonies on rocky cliffs.",
+            "role": "ext",
+            "zh": "在繁殖季节，海雀会聚集在岩石悬崖上的大型群落中。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔːks/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "auld": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（苏格兰）老的；旧的",
+          "en": "old (used especially in Scottish English)"
+        },
+        "sentences": [
+          {
+            "en": "My auld grandfather still tells us stories every night.",
+            "role": "basic",
+            "zh": "我年迈的祖父仍然每晚给我们讲故事。"
+          },
+          {
+            "en": "In the auld town, many stone houses have stood for centuries.",
+            "role": "ext",
+            "zh": "在这座古老的小镇里，许多石屋已经矗立了几个世纪。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔːld/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aunt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阿姨；姑妈；伯母；舅妈；婶婶",
+          "en": "the sister of your mother or father, or the wife of your uncle"
+        },
+        "sentences": [
+          {
+            "en": "My aunt bakes a sweet cake.",
+            "role": "basic",
+            "zh": "我阿姨烤了一个甜蛋糕。"
+          },
+          {
+            "en": "Extended family members, such as aunts and uncles, often provide valuable childcare support for working parents.",
+            "role": "ext",
+            "zh": "姑姨叔舅等大家庭成员常为在职父母提供宝贵的育儿支持。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɑːnt/",
+      "us": "/ænt/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "auntie": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "伯母；婶母；姑母；姨妈（aunt 的非正式称呼）",
+          "en": "an informal word for aunt"
+        },
+        "sentences": [
+          {
+            "en": "Auntie Li gave me a big hug.",
+            "role": "basic",
+            "zh": "李阿姨给了我一个大大的拥抱。"
+          },
+          {
+            "en": "When we visited my auntie in the countryside, she cooked us a delicious dinner.",
+            "role": "ext",
+            "zh": "我们去乡下看望姨妈时，她给我们做了一顿美味的晚餐。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɑːnti/",
+      "us": "/ˈænti/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aunties": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阿姨们（aunt 的复数形式，指多位阿姨或姑妈、姨妈等）",
+          "en": "plural of aunt; more than one aunt, or a group of aunts"
+        },
+        "sentences": [
+          {
+            "en": "My aunties live in the same city.",
+            "role": "basic",
+            "zh": "我的阿姨们都住在同一个城市。"
+          },
+          {
+            "en": "At the family dinner, my aunties talked and laughed for hours.",
+            "role": "ext",
+            "zh": "在家庭聚餐上，我的阿姨们又说又笑了好几个小时。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɑːntiz/",
+      "us": "/ˈæntiz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aunts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "姑母；姨母；伯母；婶母；舅母（aunt 的复数）",
+          "en": "the plural of aunt; the sisters of one's parents or the wives of one's uncles"
+        },
+        "sentences": [
+          {
+            "en": "My two aunts live in the same city.",
+            "role": "basic",
+            "zh": "我的两位姑母住在同一个城市。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɑːnts/",
+      "us": "/ænts/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aura": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "气质；气氛；氛围",
+          "en": "a distinctive quality or atmosphere that seems to surround a person, place, or thing"
+        },
+        "sentences": [
+          {
+            "en": "The old library has a quiet aura.",
+            "role": "basic",
+            "zh": "这座旧图书馆有一种安静的氛围。"
+          },
+          {
+            "en": "Her calm aura made everyone in the room feel more relaxed.",
+            "role": "ext",
+            "zh": "她沉静的气质让房间里的每个人都感到更放松。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːrə/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aural": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "听觉的；听力的",
+          "en": "Relating to hearing or the sense of hearing"
+        },
+        "sentences": [
+          {
+            "en": "Our music teacher uses games to develop aural skills.",
+            "role": "basic",
+            "zh": "我们的音乐老师通过游戏培养听辨能力。"
+          },
+          {
+            "en": "Language courses should include regular aural practice so that learners can understand different accents in everyday communication.",
+            "role": "ext",
+            "zh": "语言课程应安排定期的听力练习，使学习者能在日常交流中听懂不同口音。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːrəl/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "auras": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指宗教或神秘经验中的）光环，灵气",
+          "en": "a glowing ring or field of light believed to surround a person or thing, especially in religious or mystical contexts"
+        },
+        "sentences": [
+          {
+            "en": "The painting shows a bright aura around the saint's head.",
+            "role": "basic",
+            "zh": "这幅画描绘了圣人头部周围明亮的光环。"
+          },
+          {
+            "en": "Some people believe that meditation can help you sense the aura around another person.",
+            "role": "ext",
+            "zh": "有些人相信冥想能帮助你感知他人周围的光环。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːrə/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aurochs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "原牛（古代欧洲野牛；已灭绝）",
+          "en": "an extinct wild ox that once lived in Europe, Asia, and North Africa"
+        },
+        "sentences": [
+          {
+            "en": "The aurochs was a large wild ox that is now extinct.",
+            "role": "basic",
+            "zh": "原牛是一种现已灭绝的大型野牛。"
+          },
+          {
+            "en": "Cave paintings in Europe often show aurochs, which suggests that these animals were important to early human hunters.",
+            "role": "ext",
+            "zh": "欧洲的洞穴壁画中经常出现原牛，这表明这种动物对早期人类猎人很重要。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːrɒks/",
+      "us": "/ˈɔːrɑːks/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aurora": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "极光",
+          "en": "a natural display of colored lights in the sky, usually seen near the polar regions"
+        },
+        "sentences": [
+          {
+            "en": "We saw a green aurora in the night sky.",
+            "role": "basic",
+            "zh": "我们在夜空中看到了绿色的极光。"
+          },
+          {
+            "en": "The aurora appeared above the mountains after the storm, attracting many photographers.",
+            "role": "ext",
+            "zh": "暴风雨过后，极光出现在群山之上，吸引了许多摄影师。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔːˈrɔːrə/",
+      "us": "/əˈrɔːrə/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "auspice": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吉兆；预兆（常以复数 auspices 表示“赞助、主办”）",
+          "en": "a sign of good fortune; (plural) support or sponsorship"
+        },
+        "sentences": [
+          {
+            "en": "The clear sky was seen as an auspice of good luck.",
+            "role": "basic",
+            "zh": "晴朗的天空被视为好运的吉兆。"
+          },
+          {
+            "en": "The festival was held under the auspices of the local government.",
+            "role": "ext",
+            "zh": "该节日在当地政府的赞助下举办。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːspɪs/"
+    },
+    "topic": "uncategorized",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "auspices": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在…的赞助（或支持）下；由…主办",
+          "en": "with the support or sponsorship of someone or something"
+        },
+        "sentences": [
+          {
+            "en": "The concert was held under the auspices of the local music club.",
+            "role": "basic",
+            "zh": "这场音乐会由当地音乐俱乐部主办。"
+          },
+          {
+            "en": "The research project, carried out under the auspices of the university, aims to improve air quality in nearby neighborhoods.",
+            "role": "ext",
+            "zh": "这项由该大学支持开展的研究项目旨在改善附近社区的空气质量。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːspɪsɪz/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "auspicious": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吉利的；有利的；预示成功的",
+          "en": "showing signs of future success; favorable"
+        },
+        "sentences": [
+          {
+            "en": "The clear sky was an auspicious sign for the trip.",
+            "role": "basic",
+            "zh": "晴朗的天空是这次旅行的好兆头。"
+          },
+          {
+            "en": "The company chose an auspicious date to open its new office.",
+            "role": "ext",
+            "zh": "公司选了一个吉利的日期来开设新办公室。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔːˈspɪʃəs/"
+    },
+    "topic": "uncategorized",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aussie": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "澳大利亚人（非正式）",
+          "en": "an Australian person (informal)"
+        },
+        "sentences": [
+          {
+            "en": "My new neighbor is an Aussie.",
+            "role": "basic",
+            "zh": "我的新邻居是澳大利亚人。"
+          },
+          {
+            "en": "The Aussie I met at the conference invited me to visit Sydney.",
+            "role": "ext",
+            "zh": "我在会议上遇到的那位澳大利亚人邀请我去悉尼玩。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "澳大利亚的；澳大利亚人的（非正式）",
+          "en": "Australian; relating to Australia or Australians (informal)"
+        },
+        "sentences": [
+          {
+            "en": "She loves Aussie food.",
+            "role": "basic",
+            "zh": "她喜欢澳大利亚食物。"
+          },
+          {
+            "en": "The café serves Aussie-style breakfast all day.",
+            "role": "ext",
+            "zh": "这家咖啡馆全天供应澳式早餐。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɒzi/",
+      "us": "/ˈɔzi/"
+    },
+    "topic": "society",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aussies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "澳大利亚人（Aussie 的复数，非正式）",
+          "en": "Australians (informal plural of Aussie)"
+        },
+        "sentences": [
+          {
+            "en": "The Aussies are very friendly to visitors.",
+            "role": "basic",
+            "zh": "澳大利亚人对游客很友好。"
+          },
+          {
+            "en": "Many Aussies enjoy spending their weekends at the beach.",
+            "role": "ext",
+            "zh": "许多澳大利亚人喜欢在海滩度过周末。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɒziz/",
+      "us": "/ˈɔːziz/"
+    },
+    "topic": "society",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "austere": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "简朴的；朴素的；无装饰的",
+          "en": "very simple and without luxury or decoration"
+        },
+        "sentences": [
+          {
+            "en": "The room was austere and bare.",
+            "role": "basic",
+            "zh": "这个房间简朴而空荡。"
+          },
+          {
+            "en": "They lived an austere life, with few possessions and no unnecessary comforts.",
+            "role": "ext",
+            "zh": "他们过着简朴的生活，几乎没有财产，也没有不必要的舒适享受。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɒˈstɪə/",
+      "us": "/ɔːˈstɪr/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "austerities": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "紧缩措施；苦行",
+          "en": "strict economic measures to reduce spending, or practices of severe self-discipline and simplicity"
+        },
+        "sentences": [
+          {
+            "en": "The government introduced austerities to cut public spending.",
+            "role": "basic",
+            "zh": "政府推出了紧缩措施以减少公共开支。"
+          },
+          {
+            "en": "After years of economic austerities, many families struggled to afford basic necessities.",
+            "role": "ext",
+            "zh": "经过多年的经济紧缩，许多家庭难以负担基本生活必需品。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɒˈsterətiz/",
+      "us": "/ɔːˈsterətiz/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "austerity": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "紧缩；节约；简朴",
+          "en": "the state of being extremely simple and without comfort or luxury; a government policy of reducing public spending"
+        },
+        "sentences": [
+          {
+            "en": "The family lived in austerity after the father lost his job.",
+            "role": "basic",
+            "zh": "父亲失业后，这家人过着节俭的生活。"
+          },
+          {
+            "en": "The government introduced a period of austerity to reduce the national debt.",
+            "role": "ext",
+            "zh": "政府推行了一段紧缩时期以减少国债。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɒˈsterəti/",
+      "us": "/ɔːˈsterəti/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "australasia": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "澳大拉西亚（包括澳大利亚、新西兰及附近岛屿的地区）",
+          "en": "the region consisting of Australia, New Zealand, and nearby islands"
+        },
+        "sentences": [
+          {
+            "en": "Australasia includes Australia and New Zealand.",
+            "role": "basic",
+            "zh": "澳大拉西亚包括澳大利亚和新西兰。"
+          },
+          {
+            "en": "The report compares climate policies across Australasia, noting that Australia and New Zealand face similar environmental challenges.",
+            "role": "ext",
+            "zh": "该报告比较了澳大拉西亚各地的气候政策，并指出澳大利亚和新西兰面临相似的环境挑战。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɒstrəˈleɪʒə/",
+      "us": "/ˌɑːstrəˈleɪʒə/"
+    },
+    "topic": "travel",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "australasian": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "澳大拉西亚的",
+          "en": "relating to Australasia, the region including Australia, New Zealand, and nearby islands"
+        },
+        "sentences": [
+          {
+            "en": "The Australasian team won the match.",
+            "role": "basic",
+            "zh": "这支澳大拉西亚队赢得了比赛。"
+          },
+          {
+            "en": "The conference brought together Australasian researchers to discuss climate change.",
+            "role": "ext",
+            "zh": "这次会议汇集了澳大拉西亚的研究人员，共同讨论气候变化。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɒˈstreɪleɪʒ(ə)n/",
+      "us": "/ɔːˈstreɪleɪʒən/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "australia": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "澳大利亚",
+          "en": "a country and continent in the southern hemisphere"
+        },
+        "sentences": [
+          {
+            "en": "My cousin moved to Australia to study marine biology.",
+            "role": "basic",
+            "zh": "我的表亲搬到澳大利亚学习海洋生物学。"
+          },
+          {
+            "en": "Australia attracts international students through its universities, diverse cities, and opportunities to study in English.",
+            "role": "ext",
+            "zh": "澳大利亚凭借其大学、多元化城市以及英语授课的学习机会吸引国际学生。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɒˈstreɪliə/",
+      "us": "/ɔːˈstreɪliə/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "australian": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "澳大利亚的；澳大利亚人的",
+          "en": "relating to Australia or its people"
+        },
+        "sentences": [
+          {
+            "en": "She is studying Australian history at university.",
+            "role": "basic",
+            "zh": "她在大学学习澳大利亚历史。"
+          },
+          {
+            "en": "Australian universities attract international students through a combination of research opportunities and diverse academic programmes.",
+            "role": "ext",
+            "zh": "澳大利亚的大学通过提供研究机会和多样的学术课程来吸引国际学生。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "澳大利亚人",
+          "en": "a person from Australia"
+        },
+        "sentences": [
+          {
+            "en": "My neighbour is an Australian who moved here last year.",
+            "role": "basic",
+            "zh": "我的邻居是一位去年搬到这里来的澳大利亚人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɒˈstreɪliən/",
+      "us": "/ɔːˈstreɪliən/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "australians": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "澳大利亚人（复数）",
+          "en": "people from Australia; the plural of Australian"
+        },
+        "sentences": [
+          {
+            "en": "Many Australians live near the coast.",
+            "role": "basic",
+            "zh": "许多澳大利亚人住在海岸附近。"
+          },
+          {
+            "en": "Australians often celebrate Australia Day with family and friends.",
+            "role": "ext",
+            "zh": "澳大利亚人常常和家人朋友一起庆祝澳大利亚日。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɒˈstreɪliənz/",
+      "us": "/ɔːˈstreɪliənz/"
+    },
+    "topic": "society",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "austria": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "奥地利",
+          "en": "a country in central Europe"
+        },
+        "sentences": [
+          {
+            "en": "Austria is a country in Europe.",
+            "role": "basic",
+            "zh": "奥地利是欧洲的一个国家。"
+          },
+          {
+            "en": "Many tourists visit Austria in winter to go skiing in the Alps.",
+            "role": "ext",
+            "zh": "许多游客冬天去奥地利，在阿尔卑斯山滑雪。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɒstriə/",
+      "us": "/ˈɔːstriə/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "austrian": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "奥地利的；奥地利人的",
+          "en": "relating to Austria or its people"
+        },
+        "sentences": [
+          {
+            "en": "She likes Austrian music.",
+            "role": "basic",
+            "zh": "她喜欢奥地利音乐。"
+          },
+          {
+            "en": "The Austrian team arrived in Vienna before the final match.",
+            "role": "ext",
+            "zh": "奥地利队在决赛前抵达了维也纳。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "奥地利人",
+          "en": "a person from Austria"
+        },
+        "sentences": [
+          {
+            "en": "My neighbor is an Austrian.",
+            "role": "basic",
+            "zh": "我的邻居是奥地利人。"
+          },
+          {
+            "en": "An Austrian explained the local customs to the visitors.",
+            "role": "ext",
+            "zh": "一位奥地利人向游客解释了当地的风俗。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɒstriən/",
+      "us": "/ˈɔːstriən/"
+    },
+    "topic": "society",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "austrians": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "奥地利人（复数）",
+          "en": "people from Austria"
+        },
+        "sentences": [
+          {
+            "en": "Many Austrians speak German.",
+            "role": "basic",
+            "zh": "许多奥地利人说德语。"
+          },
+          {
+            "en": "Austrians are known for their love of classical music and coffee houses.",
+            "role": "ext",
+            "zh": "奥地利人以热爱古典音乐和咖啡馆文化而闻名。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɒstriənz/",
+      "us": "/ˈɔːstriənz/"
+    },
+    "topic": "society",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "austro-": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（构词成分）表示“奥地利的；与奥地利有关的”",
+          "en": "used in compounds to mean 'Austrian' or 'relating to Austria'"
+        },
+        "sentences": [
+          {
+            "en": "The Austro-Hungarian Empire was a large state in Europe.",
+            "role": "basic",
+            "zh": "奥匈帝国是欧洲的一个大国。"
+          },
+          {
+            "en": "The museum has a collection of Austro-German folk music from the nineteenth century.",
+            "role": "ext",
+            "zh": "这家博物馆收藏了一批十九世纪的奥德民间音乐。"
+          }
+        ],
+        "pos": "comb. form"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɒstrəʊ-/",
+      "us": "/ˈɔːstroʊ-/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "auteur": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（对所拍电影具有很强艺术影响力的）风格导演",
+          "en": "a film director whose personal style and creative control strongly shape the film"
+        },
+        "sentences": [
+          {
+            "en": "The director is often called an auteur because his films all have a very personal style.",
+            "role": "basic",
+            "zh": "这位导演常被称为风格导演，因为他的电影都有非常鲜明的个人风格。"
+          },
+          {
+            "en": "Critics praised her as a true auteur, noting that she wrote, directed, and edited every film in the series.",
+            "role": "ext",
+            "zh": "评论家称赞她是一位真正的风格导演，指出她编写、执导并剪辑了该系列中的每一部电影。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əʊˈtɜː(r)/",
+      "us": "/oʊˈtɝː/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "auteurs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "作者导演（尤指对影片有鲜明个人风格和创作控制权的导演）；auteur 的复数形式",
+          "en": "film directors who are considered the main creative authors of their films, especially those with a distinctive personal style"
+        },
+        "sentences": [
+          {
+            "en": "The festival celebrates young auteurs from around the world.",
+            "role": "basic",
+            "zh": "这个电影节表彰来自世界各地的年轻作者导演。"
+          },
+          {
+            "en": "Critics often debate whether commercial studios still give auteurs enough creative freedom.",
+            "role": "ext",
+            "zh": "评论家常常争论商业制片公司是否仍给作者导演足够的创作自由。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔːˈtɜːz/",
+      "us": "/ɔːˈtɝːz/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "authentic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "真实的；真正的；正宗的",
+          "en": "real or genuine, not fake or copied"
+        },
+        "sentences": [
+          {
+            "en": "This is an authentic old letter.",
+            "role": "basic",
+            "zh": "这是一封真实的旧信。"
+          },
+          {
+            "en": "Museums should preserve authentic objects while using digital tools to make local history more accessible.",
+            "role": "ext",
+            "zh": "博物馆应保存真品，同时利用数字工具让公众更容易了解当地历史。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔːˈθentɪk/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "authentically": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "真实地；真诚地；可靠地",
+          "en": "in a way that is real, genuine, or true to oneself"
+        },
+        "sentences": [
+          {
+            "en": "She spoke authentically about her feelings.",
+            "role": "basic",
+            "zh": "她真诚地谈了自己的感受。"
+          },
+          {
+            "en": "The restaurant aims to serve authentically prepared local dishes.",
+            "role": "ext",
+            "zh": "这家餐厅致力于提供地道烹制的当地菜肴。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔːˈθentɪkli/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "authenticate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "证明…是真实的；鉴别；验证",
+          "en": "to prove that something is real, genuine, or valid"
+        },
+        "sentences": [
+          {
+            "en": "The bank asked me to authenticate my identity with a code.",
+            "role": "basic",
+            "zh": "银行要求我用验证码验证身份。"
+          },
+          {
+            "en": "Before accepting the document, the officer authenticated the signature.",
+            "role": "ext",
+            "zh": "在接受这份文件之前，官员验证了签名的真实性。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔːˈθentɪkeɪt/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "authenticated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "经过验证的；已认证的",
+          "en": "proved to be genuine or valid; officially verified"
+        },
+        "sentences": [
+          {
+            "en": "The website shows an authenticated badge next to the seller's name.",
+            "role": "basic",
+            "zh": "该网站卖家名字旁边显示一个已认证标志。"
+          },
+          {
+            "en": "Only authenticated users can access the confidential documents in the system.",
+            "role": "ext",
+            "zh": "只有经过身份验证的用户才能访问系统中的机密文件。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔːˈθentɪkeɪtɪd/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "authenticates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "验证；证明……是真实的（尤指核实身份或信息）",
+          "en": "to prove that someone or something is real or genuine, especially by checking identity or information"
+        },
+        "sentences": [
+          {
+            "en": "The app authenticates your identity before you can log in.",
+            "role": "basic",
+            "zh": "在你登录之前，这个应用会验证你的身份。"
+          },
+          {
+            "en": "The system authenticates each user with a password and a one-time code.",
+            "role": "ext",
+            "zh": "该系统通过密码和一次性验证码来验证每位用户的身份。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔːˈθentɪkeɪt/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "authenticating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "验证（身份或信息）",
+          "en": "proving that a person or thing is real or genuine"
+        },
+        "sentences": [
+          {
+            "en": "The app is authenticating the user's identity.",
+            "role": "basic",
+            "zh": "这个应用正在验证用户的身份。"
+          },
+          {
+            "en": "Before granting access, the system is authenticating the request with a digital certificate.",
+            "role": "ext",
+            "zh": "在授予访问权限之前，系统正在用数字证书验证该请求。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔːˈθentɪkeɪtɪŋ/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "authentication": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "认证；身份验证",
+          "en": "the process of proving that someone or something is genuine or has permission to use a system"
+        },
+        "sentences": [
+          {
+            "en": "The app asks for authentication before you can see your account.",
+            "role": "basic",
+            "zh": "这个应用要求先进行身份验证，然后你才能查看账户。"
+          },
+          {
+            "en": "Two-factor authentication adds an extra step to protect your online accounts.",
+            "role": "ext",
+            "zh": "双重身份验证增加了一个额外步骤，用来保护你的在线账户。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔːˌθentɪˈkeɪʃn/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "authenticity": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "真实性；确实性",
+          "en": "the quality of being real, genuine, or true"
+        },
+        "sentences": [
+          {
+            "en": "The museum checked the authenticity of the old painting.",
+            "role": "basic",
+            "zh": "博物馆检查了这幅古画的真实性。"
+          },
+          {
+            "en": "Many readers value the authenticity of the writer's personal stories.",
+            "role": "ext",
+            "zh": "许多读者看重这位作家个人故事的真实性。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɔːθenˈtɪsəti/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "author": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "作者；作家",
+          "en": "a person who writes books, articles, etc., especially as a profession"
+        },
+        "sentences": [
+          {
+            "en": "The author writes a funny story.",
+            "role": "basic",
+            "zh": "这位作者写了一个有趣的故事。"
+          },
+          {
+            "en": "An author can challenge social attitudes by presenting familiar problems through the experiences of unfamiliar characters.",
+            "role": "ext",
+            "zh": "作者可以借助陌生人物的经历呈现熟悉的问题，从而挑战社会观念。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːθə/",
+      "us": "/ˈɔːθər/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "authored": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "撰写；创作（authored 为 author 的过去式/过去分词）",
+          "en": "wrote or created a book, article, report, etc."
+        },
+        "sentences": [
+          {
+            "en": "She authored a short book about her hometown.",
+            "role": "basic",
+            "zh": "她撰写了一本关于自己家乡的短书。"
+          },
+          {
+            "en": "The report was authored by a team of researchers who studied the effects of air pollution on children.",
+            "role": "ext",
+            "zh": "这份报告由一组研究空气污染对儿童影响的研究人员撰写。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːθəd/",
+      "us": "/ˈɔːθərd/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "authoress": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "女作家（旧式称呼；许多女作家更愿意被称为 author）",
+          "en": "an old-fashioned word for a female author; many female writers prefer to be called authors"
+        },
+        "sentences": [
+          {
+            "en": "The authoress wrote a book for children.",
+            "role": "basic",
+            "zh": "这位女作家写了一本儿童读物。"
+          },
+          {
+            "en": "Although the word authoress is still found in older texts, many modern writers consider it outdated.",
+            "role": "ext",
+            "zh": "尽管 authoress 一词仍见于较早的文本中，许多现代作家认为它已经过时。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːθəres/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "authoresses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "女作家（复数）",
+          "en": "female authors; women who write books or other works"
+        },
+        "sentences": [
+          {
+            "en": "The authoresses wrote stories for children.",
+            "role": "basic",
+            "zh": "这些女作家为孩子们写故事。"
+          },
+          {
+            "en": "Several authoresses were invited to the book fair to discuss their new novels.",
+            "role": "ext",
+            "zh": "几位女作家受邀参加书展，讨论她们的新小说。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːθərɪsɪz/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "authorial": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "著者的；作家的；作者特有的",
+          "en": "relating to an author or the author's own style, voice, or intention"
+        },
+        "sentences": [
+          {
+            "en": "The editor changed the authorial voice in the novel.",
+            "role": "basic",
+            "zh": "编辑改变了这部小说中作者的声音。"
+          },
+          {
+            "en": "Her authorial intention is clear from the repeated symbols in the story.",
+            "role": "ext",
+            "zh": "故事中反复出现的象征清楚地表明了她的作者意图。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔːˈθɔːriəl/"
+    },
+    "topic": "arts",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "authoring": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "创作；编写（尤指内容、教材或软件的编写）",
+          "en": "the act or process of creating or writing content, materials, or software"
+        },
+        "sentences": [
+          {
+            "en": "She is responsible for the authoring of the new online course.",
+            "role": "basic",
+            "zh": "她负责新在线课程的编写工作。"
+          },
+          {
+            "en": "The authoring of interactive teaching materials requires both subject knowledge and technical skills.",
+            "role": "ext",
+            "zh": "编写互动教学材料既需要学科知识，也需要技术技能。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːθərɪŋ/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "authorise": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "授权；批准",
+          "en": "to give official permission for someone to do something or for something to happen"
+        },
+        "sentences": [
+          {
+            "en": "The manager authorised the payment.",
+            "role": "basic",
+            "zh": "经理批准了这笔付款。"
+          },
+          {
+            "en": "Only the head teacher can authorise a student to leave school early.",
+            "role": "ext",
+            "zh": "只有校长可以批准学生提前离校。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːθəraɪz/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "authoritarian": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "专制的；独裁的",
+          "en": "demanding total obedience and limiting individual freedom"
+        },
+        "sentences": [
+          {
+            "en": "An authoritarian boss never asks for advice.",
+            "role": "basic",
+            "zh": "专制的老板从不征求意见。"
+          },
+          {
+            "en": "The country has moved toward a more authoritarian style of government.",
+            "role": "ext",
+            "zh": "这个国家已经转向更加专制的治理方式。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔːˌθɒrɪˈteəriən/",
+      "us": "/ɔːˌθɔːrɪˈteriən/"
+    },
+    "topic": "government",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "authoritarianism": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "独裁主义；威权主义",
+          "en": "a system of government in which one person or a small group has complete power and people have little or no freedom"
+        },
+        "sentences": [
+          {
+            "en": "The country suffered under authoritarianism for many years.",
+            "role": "basic",
+            "zh": "这个国家多年来一直饱受威权主义之苦。"
+          },
+          {
+            "en": "Critics argue that authoritarianism can grow quietly when citizens stop questioning the government.",
+            "role": "ext",
+            "zh": "批评者认为，当公民不再质疑政府时，威权主义可能会悄然滋长。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔːˌθɒrɪˈteəriənɪzəm/",
+      "us": "/ɔːˌθɔːrəˈteriənɪzəm/"
+    },
+    "topic": "government",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "authoritarians": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "专制主义者；威权主义者（authoritarian 的复数）",
+          "en": "people who support or favor authoritarian rule or strict obedience to authority"
+        },
+        "sentences": [
+          {
+            "en": "Authoritarians often want strong control over society.",
+            "role": "basic",
+            "zh": "威权主义者往往希望对社会实行强有力的控制。"
+          },
+          {
+            "en": "The debate showed how authoritarians and democrats can disagree about the limits of personal freedom.",
+            "role": "ext",
+            "zh": "这场辩论显示出威权主义者和民主派在个人自由的界限问题上可能有多大分歧。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔːˌθɒrɪˈteəriənz/",
+      "us": "/ɔːˌθɔːrəˈteriənz/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "authoritative": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "权威的；有权威性的",
+          "en": "reliable and likely to be trusted because it comes from an expert or official source"
+        },
+        "sentences": [
+          {
+            "en": "She gave an authoritative answer.",
+            "role": "basic",
+            "zh": "这本园艺指南提供了种植蔬菜的权威建议。"
+          },
+          {
+            "en": "Students should consult authoritative sources when evaluating health claims shared widely through social media platforms.",
+            "role": "ext",
+            "zh": "学生评估社交媒体平台上广泛传播的健康说法时，应查阅权威资料。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔːˈθɒrətətɪv/",
+      "us": "/ɔːˈθɔːrəteɪtɪv/"
+    },
+    "topic": "education",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "authoritatively": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "权威地；有权威地；以权威口吻",
+          "en": "in a way that shows authority or is based on reliable knowledge"
+        },
+        "sentences": [
+          {
+            "en": "The teacher spoke authoritatively about the new rules.",
+            "role": "basic",
+            "zh": "老师以权威的口吻谈到了新规定。"
+          },
+          {
+            "en": "The report authoritatively states that the bridge is safe, but some residents still have doubts.",
+            "role": "ext",
+            "zh": "这份报告权威地指出这座桥是安全的，但一些居民仍然心存疑虑。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔːˈθɒrətətɪvli/",
+      "us": "/ɔːˈθɔːrəteɪtɪvli/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "authorities": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "当局；官方；政府部门",
+          "en": "the organizations or officials that have the power to make decisions and enforce rules in a particular area"
+        },
+        "sentences": [
+          {
+            "en": "The authorities have promised to improve public safety.",
+            "role": "basic",
+            "zh": "当局已承诺改善公共安全。"
+          },
+          {
+            "en": "Local authorities are responsible for collecting waste and maintaining roads.",
+            "role": "ext",
+            "zh": "地方当局负责收集垃圾和维护道路。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔːˈθɒrətiz/",
+      "us": "/əˈθɔːrətiz/"
+    },
+    "topic": "government",
+    "level": "B1",
+    "origin": "book:cet6"
+  },
+  "authority": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "权力；权威",
+          "en": "the power to make decisions and tell people what to do"
+        },
+        "sentences": [
+          {
+            "en": "The teacher has authority in the classroom.",
+            "role": "basic",
+            "zh": "老师在课堂上有权威。"
+          },
+          {
+            "en": "Local authorities should consult residents before introducing policies that significantly affect access to public services.",
+            "role": "ext",
+            "zh": "地方当局在推出显著影响公共服务获取的政策前，应征求居民意见。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔːˈθɒrəti/",
+      "us": "/əˈθɔːrəti/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "authorization": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "授权；批准；授权书",
+          "en": "official permission or approval to do something, or a document giving this permission"
+        },
+        "sentences": [
+          {
+            "en": "You need authorization from the manager before you can enter the room.",
+            "role": "basic",
+            "zh": "你需要经理的授权才能进入这个房间。"
+          },
+          {
+            "en": "The hospital requires written authorization before it releases a patient's medical records.",
+            "role": "ext",
+            "zh": "医院在公开病人的医疗记录前需要书面授权。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɔːθəraɪˈzeɪʃn/",
+      "us": "/ˌɔːθərəˈzeɪʃn/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "book:cet6"
+  },
+  "authorizations": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "授权；批准；授权书；授权证明文件",
+          "en": "official permission or approval, or documents that give such permission"
+        },
+        "sentences": [
+          {
+            "en": "The manager checked all the authorizations before the meeting.",
+            "role": "basic",
+            "zh": "经理在会议前检查了所有授权文件。"
+          },
+          {
+            "en": "Without the required authorizations, the company cannot release the patient's records to the insurance provider.",
+            "role": "ext",
+            "zh": "如果没有所需的授权，公司不能向保险公司提供病人的记录。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɔːθəraɪˈzeɪʃənz/",
+      "us": "/ˌɔːθərəˈzeɪʃənz/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "authorize": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "授权；正式批准",
+          "en": "To give official permission or approval for something."
+        },
+        "sentences": [
+          {
+            "en": "Only the manager can authorize a refund this large.",
+            "role": "basic",
+            "zh": "只有经理才能批准这么大一笔退款。"
+          },
+          {
+            "en": "Local authorities may authorize new housing developments only after assessing their likely effects on traffic and public services.",
+            "role": "ext",
+            "zh": "地方政府可能只有在评估新住宅开发对交通及公共服务的潜在影响后，才会批准项目。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːθəraɪz/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "authorized": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "经授权的；获准的",
+          "en": "having official permission or approval"
+        },
+        "sentences": [
+          {
+            "en": "Only authorized staff can enter this room.",
+            "role": "basic",
+            "zh": "只有获授权的工作人员才能进入这个房间。"
+          },
+          {
+            "en": "The company said the repair was done by an authorized dealer.",
+            "role": "ext",
+            "zh": "公司表示这项维修是由授权经销商完成的。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːθəraɪzd/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "authorizes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "授权；批准",
+          "en": "to give someone official permission or power to do something"
+        },
+        "sentences": [
+          {
+            "en": "The manager authorizes overtime work.",
+            "role": "basic",
+            "zh": "经理批准加班。"
+          },
+          {
+            "en": "Only the director can authorize payments above this amount.",
+            "role": "ext",
+            "zh": "只有主管才能批准超过这个金额的付款。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːθəraɪz/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "authorizing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "授权；批准",
+          "en": "giving official permission or power to do something"
+        },
+        "sentences": [
+          {
+            "en": "The manager is authorizing the payment today.",
+            "role": "basic",
+            "zh": "经理今天正在批准这笔付款。"
+          },
+          {
+            "en": "By authorizing the new policy, the board gave the team more freedom to act.",
+            "role": "ext",
+            "zh": "通过批准这项新政策，董事会给了团队更大的行动自由。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːθəraɪzɪŋ/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "authors": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "作者们；作家们",
+          "en": "people who write books, articles, or other texts"
+        },
+        "sentences": [
+          {
+            "en": "The authors are from China.",
+            "role": "basic",
+            "zh": "这些作者来自中国。"
+          },
+          {
+            "en": "The authors of the report interviewed more than 200 local residents.",
+            "role": "ext",
+            "zh": "这份报告的作者采访了200多名当地居民。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːθəz/",
+      "us": "/ˈɔːθərz/"
+    },
+    "topic": "media",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "authorship": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "作者身份；写作活动；作家职业",
+          "en": "the fact of being the writer of a book, article, etc.; the activity or profession of writing"
+        },
+        "sentences": [
+          {
+            "en": "The authorship of the novel is still unknown.",
+            "role": "basic",
+            "zh": "这部小说的作者身份仍然未知。"
+          },
+          {
+            "en": "She has spent her whole life in authorship, publishing more than twenty books.",
+            "role": "ext",
+            "zh": "她一生从事写作，出版了二十多本书。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːθəʃɪp/",
+      "us": "/ˈɔːθərʃɪp/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "autism": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "孤独症，自闭症",
+          "en": "a developmental condition that affects how a person communicates and interacts with others"
+        },
+        "sentences": [
+          {
+            "en": "Autism affects how a person communicates and interacts with others.",
+            "role": "basic",
+            "zh": "自闭症会影响一个人与他人交流和互动的方式。"
+          },
+          {
+            "en": "Early support can make a big difference for children with autism and their families.",
+            "role": "ext",
+            "zh": "早期支持对自闭症儿童及其家庭能产生很大影响。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːtɪzəm/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "autistic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "患孤独症的；患自闭症的",
+          "en": "having autism, or relating to autism"
+        },
+        "sentences": [
+          {
+            "en": "The autistic boy enjoys drawing pictures.",
+            "role": "basic",
+            "zh": "这个患自闭症的男孩喜欢画画。"
+          },
+          {
+            "en": "The school provides special support for autistic students to help them learn comfortably.",
+            "role": "ext",
+            "zh": "学校为自闭症学生提供特殊支持，帮助他们舒适地学习。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔːˈtɪstɪk/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "auto": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "汽车（尤用于美式英语）",
+          "en": "A car, especially in American English"
+        },
+        "sentences": [
+          {
+            "en": "He took his car to an auto repair shop.",
+            "role": "basic",
+            "zh": "他把车送到了一家汽车修理店。"
+          },
+          {
+            "en": "The auto industry faces growing pressure to produce affordable electric vehicles and reduce its environmental impact.",
+            "role": "ext",
+            "zh": "汽车行业面临越来越大的压力，需要生产价格亲民的电动汽车并减少环境影响。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːtəʊ/",
+      "us": "/ˈɔːtoʊ/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "auto-immune": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自身免疫的",
+          "en": "relating to the immune system attacking the body's own tissues"
+        },
+        "sentences": [
+          {
+            "en": "She has an auto-immune disease.",
+            "role": "basic",
+            "zh": "她患有一种自身免疫性疾病。"
+          },
+          {
+            "en": "Doctors are studying how auto-immune reactions can damage healthy organs.",
+            "role": "ext",
+            "zh": "医生们正在研究自身免疫反应如何损害健康的器官。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɔːtəʊ ɪˈmjuːn/",
+      "us": "/ˌɔːtoʊ ɪˈmjuːn/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "auto-loving": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "热爱汽车的",
+          "en": "loving cars; very fond of cars"
+        },
+        "sentences": [
+          {
+            "en": "My uncle is an auto-loving man who washes his car every weekend.",
+            "role": "basic",
+            "zh": "我叔叔是个热爱汽车的人，每个周末都洗车。"
+          },
+          {
+            "en": "The auto-loving community gathered at the exhibition to admire the newest models.",
+            "role": "ext",
+            "zh": "热爱汽车的群体聚集在展览会上欣赏最新车型。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːtəʊ ˈlʌvɪŋ/",
+      "us": "/ˈɔːtoʊ ˈlʌvɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "autobahn": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（德国的）高速公路",
+          "en": "a German motorway with no general speed limit"
+        },
+        "sentences": [
+          {
+            "en": "The autobahn is famous for having no speed limit in many sections.",
+            "role": "basic",
+            "zh": "这条德国高速公路以许多路段没有限速而闻名。"
+          },
+          {
+            "en": "Driving on the autobahn requires extra care because traffic can move very fast.",
+            "role": "ext",
+            "zh": "在德国高速公路上开车需要格外小心，因为车流可能非常快。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːtəʊbɑːn/",
+      "us": "/ˈɔːtoʊbɑːn/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "autobahns": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（德国）高速公路（autobahn 的复数）",
+          "en": "German motorways; plural of autobahn"
+        },
+        "sentences": [
+          {
+            "en": "German autobahns are famous around the world.",
+            "role": "basic",
+            "zh": "德国高速公路闻名世界。"
+          },
+          {
+            "en": "Many autobahns have no general speed limit, but drivers are still expected to drive safely.",
+            "role": "ext",
+            "zh": "许多德国高速公路没有普遍限速，但司机仍应安全驾驶。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːtəʊbɑːnz/",
+      "us": "/ˈɔːtoʊbɑːnz/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "autobi-ographies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自传（复数）",
+          "en": "plural of autobiography; written accounts of a person's own life"
+        },
+        "sentences": [
+          {
+            "en": "She wrote two autobiographies about her life.",
+            "role": "basic",
+            "zh": "她写了两部关于自己生活的自传。"
+          },
+          {
+            "en": "Many famous writers have published autobiographies that reveal their personal struggles.",
+            "role": "ext",
+            "zh": "许多著名作家出版过自传，揭示他们个人的奋斗经历。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɔːtəbaɪˈɒɡrəfiz/",
+      "us": "/ˌɔːtəbaɪˈɑːɡrəfiz/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "autobiographical": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自传的；自传体的",
+          "en": "relating to or in the style of an autobiography"
+        },
+        "sentences": [
+          {
+            "en": "She wrote an autobiographical novel about her childhood.",
+            "role": "basic",
+            "zh": "她写了一部关于自己童年的自传体小说。"
+          },
+          {
+            "en": "His latest book is largely autobiographical, drawing on his years as a young journalist.",
+            "role": "ext",
+            "zh": "他的新书很大程度上是自传性的，取材于他年轻时做记者的经历。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɔːtəˌbaɪəˈɡræfɪk(ə)l/",
+      "us": "/ˌɔːtoʊˌbaɪəˈɡræfɪk(ə)l/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "autobiographies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自传（复数）；自传作品",
+          "en": "books or written accounts in which people tell the story of their own lives"
+        },
+        "sentences": [
+          {
+            "en": "She likes reading autobiographies of famous writers.",
+            "role": "basic",
+            "zh": "她喜欢读著名作家的自传。"
+          },
+          {
+            "en": "Many autobiographies reveal how childhood experiences shaped the authors' later choices.",
+            "role": "ext",
+            "zh": "许多自传揭示了童年经历如何影响作者后来的选择。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɔːtəʊbaɪˈɒɡrəfiz/",
+      "us": "/ˌɔːtoʊbaɪˈɑːɡrəfiz/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "autobiography": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自传",
+          "en": "the story of a person's life written by that person"
+        },
+        "sentences": [
+          {
+            "en": "She wrote her autobiography.",
+            "role": "basic",
+            "zh": "她写了自己的自传。"
+          },
+          {
+            "en": "An autobiography offers insights into personal experience, although its account of historical events may be selective.",
+            "role": "ext",
+            "zh": "自传有助于深入了解个人经历，但其中对历史事件的叙述可能有所取舍。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɔːtəbaɪˈɒɡrəfi/",
+      "us": "/ˌɔːtəbaɪˈɑːɡrəfi/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "autocracies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "专制政体；独裁统治（autocracy 的复数）",
+          "en": "plural of autocracy: governments in which one person or a small group has total power"
+        },
+        "sentences": [
+          {
+            "en": "Many autocracies limit freedom of speech.",
+            "role": "basic",
+            "zh": "许多专制政体限制言论自由。"
+          },
+          {
+            "en": "Historians often compare how autocracies maintain power through censorship and fear.",
+            "role": "ext",
+            "zh": "历史学家常常比较专制政体如何通过审查和恐惧来维持权力。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔːˈtɒkrəsiz/",
+      "us": "/ɔːˈtɑːkrəsiz/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "autocracy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "专制制度；独裁制度",
+          "en": "a system of government in which one person or a small group has complete power"
+        },
+        "sentences": [
+          {
+            "en": "The country lived under autocracy for many years.",
+            "role": "basic",
+            "zh": "这个国家多年来一直处于专制统治之下。"
+          },
+          {
+            "en": "Critics argue that the new law could gradually push the country toward autocracy.",
+            "role": "ext",
+            "zh": "批评者认为，这项新法律可能会逐渐把这个国家推向专制。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔːˈtɒkrəsi/",
+      "us": "/ɔːˈtɑːkrəsi/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "autocrat": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "独裁者；专制统治者",
+          "en": "a ruler who has complete power and does not allow others to share it"
+        },
+        "sentences": [
+          {
+            "en": "The country was ruled by an autocrat for many years.",
+            "role": "basic",
+            "zh": "这个国家多年来由一位独裁者统治。"
+          },
+          {
+            "en": "Critics argued that the new law would turn the president into an autocrat.",
+            "role": "ext",
+            "zh": "批评者认为，这项新法律会使总统变成独裁者。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːtəkræt/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "autocratic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "独裁的；专制的；独断专行的",
+          "en": "relating to or characteristic of an autocrat; ruling with absolute power and without consulting others"
+        },
+        "sentences": [
+          {
+            "en": "The country was ruled by an autocratic leader for many years.",
+            "role": "basic",
+            "zh": "这个国家多年来由一位独裁领导人统治。"
+          },
+          {
+            "en": "Her autocratic management style made employees reluctant to share their ideas.",
+            "role": "ext",
+            "zh": "她独断专行的管理风格使员工不愿分享自己的想法。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɔːtəˈkrætɪk/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "autocrats": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "独裁者；专制统治者（autocrat 的复数）",
+          "en": "rulers who have complete power and do not allow others to share it"
+        },
+        "sentences": [
+          {
+            "en": "The country was ruled by autocrats for many years.",
+            "role": "basic",
+            "zh": "这个国家多年来由独裁者统治。"
+          },
+          {
+            "en": "Historians often compare how autocrats in different countries kept control of the press.",
+            "role": "ext",
+            "zh": "历史学家常常比较不同国家的独裁者如何控制新闻媒体。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːtəkræts/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "autocue": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（电视上或公共活动中使用的）电子提词机，自动提示器",
+          "en": "an electronic device that displays text for a speaker or presenter to read"
+        },
+        "sentences": [
+          {
+            "en": "The newsreader read the text from the autocue.",
+            "role": "basic",
+            "zh": "新闻播音员看着提词机念稿。"
+          },
+          {
+            "en": "During the live broadcast, the presenter glanced at the autocue to make sure she didn't miss any key points.",
+            "role": "ext",
+            "zh": "在直播过程中，主持人瞥了一眼提词机，以确保没有漏掉任何要点。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːtəʊkjuː/",
+      "us": "/ˈɔːtoʊkjuː/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "autocues": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自动提词器（复数）",
+          "en": "electronic devices that display text for a speaker to read, especially on television"
+        },
+        "sentences": [
+          {
+            "en": "The news presenter read the script from autocues.",
+            "role": "basic",
+            "zh": "新闻主播看着自动提词器念稿。"
+          },
+          {
+            "en": "Before the live broadcast, the technicians checked the autocues to make sure the text would scroll smoothly.",
+            "role": "ext",
+            "zh": "直播开始前，技术人员检查了自动提词器，以确保文字能顺畅滚动。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːtəʊkjuːz/",
+      "us": "/ˈɔːtoʊkjuːz/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "autograph": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "亲笔签名",
+          "en": "a famous person's own signature"
+        },
+        "sentences": [
+          {
+            "en": "She asked for his autograph.",
+            "role": "basic",
+            "zh": "她向他要了亲笔签名。"
+          },
+          {
+            "en": "The fans waited outside the stadium, hoping to get an autograph from the player.",
+            "role": "ext",
+            "zh": "球迷们在体育场外等候，希望能得到那位球员的亲笔签名。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːtəɡrɑːf/",
+      "us": "/ˈɔːtəɡræf/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "autographed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "亲笔签名的",
+          "en": "bearing a person's own signature, especially as a keepsake"
+        },
+        "sentences": [
+          {
+            "en": "She showed me an autographed photo of the singer.",
+            "role": "basic",
+            "zh": "她给我看了一张那位歌手的亲笔签名照片。"
+          },
+          {
+            "en": "The autographed first edition sold for far more than the bookseller had expected.",
+            "role": "ext",
+            "zh": "那本亲笔签名的初版书卖出的价格远超书商的预期。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːtəɡrɑːft/",
+      "us": "/ˈɔːtəɡræft/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "autographing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "亲笔签名（的动作）",
+          "en": "the act of signing one's name, especially for a fan"
+        },
+        "sentences": [
+          {
+            "en": "The singer spent an hour autographing books for fans.",
+            "role": "basic",
+            "zh": "这位歌手花了一个小时为粉丝亲笔签名书籍。"
+          },
+          {
+            "en": "Autographing merchandise after the show has become a regular part of the band's routine.",
+            "role": "ext",
+            "zh": "演出后为周边商品亲笔签名已成为这支乐队例行活动的一部分。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːtəɡrɑːfɪŋ/",
+      "us": "/ˈɔːtəɡræfɪŋ/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "autographs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "亲笔签名；名人签名（autograph 的复数）",
+          "en": "signatures written by famous people, especially for fans; plural of autograph"
+        },
+        "sentences": [
+          {
+            "en": "The singer signed autographs after the show.",
+            "role": "basic",
+            "zh": "演出结束后，这位歌手给粉丝签了名。"
+          },
+          {
+            "en": "She keeps a box of autographs from famous athletes and actors.",
+            "role": "ext",
+            "zh": "她保存着一盒著名运动员和演员的亲笔签名。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːtəɡrɑːfs/",
+      "us": "/ˈɔːtəɡræfs/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "automata": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自动机（automaton 的复数）",
+          "en": "the plural of automaton; machines or systems that operate automatically"
+        },
+        "sentences": [
+          {
+            "en": "The museum displays several old automata that move like people.",
+            "role": "basic",
+            "zh": "博物馆展出了几个像人一样活动的古老自动机。"
+          },
+          {
+            "en": "In computer science, finite automata are used to recognize patterns in text.",
+            "role": "ext",
+            "zh": "在计算机科学中，有限自动机被用来识别文本中的模式。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔːˈtɒmətə/",
+      "us": "/ɔːˈtɑːmətə/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "automate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使自动化；用机器代替人工操作",
+          "en": "to make a process or system work automatically by using machines or computers instead of people"
+        },
+        "sentences": [
+          {
+            "en": "They automate the packing line.",
+            "role": "basic",
+            "zh": "他们使包装线自动化。"
+          },
+          {
+            "en": "Many companies are investing in software to automate routine office tasks.",
+            "role": "ext",
+            "zh": "许多公司正在投资软件，使日常办公任务自动化。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːtəmeɪt/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "automated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自动化的；由自动化设备操作的",
+          "en": "operated or controlled automatically, especially by machines or computers"
+        },
+        "sentences": [
+          {
+            "en": "The factory uses automated machines to pack the boxes.",
+            "role": "basic",
+            "zh": "这家工厂使用自动化机器来装箱。"
+          },
+          {
+            "en": "Many companies are investing in automated systems to reduce human error and improve efficiency.",
+            "role": "ext",
+            "zh": "许多公司正在投资自动化系统，以减少人为错误并提高效率。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːtəmeɪtɪd/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "automates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使自动化；用自动化设备操作",
+          "en": "to make a process or system operate automatically, especially by using machines or computers"
+        },
+        "sentences": [
+          {
+            "en": "This machine automates the packing process.",
+            "role": "basic",
+            "zh": "这台机器使包装过程自动化。"
+          },
+          {
+            "en": "The new software automates routine tasks, allowing staff to focus on more complex work.",
+            "role": "ext",
+            "zh": "新软件使日常任务自动化，让员工能够专注于更复杂的工作。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːtəmeɪt/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "automatic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自动的",
+          "en": "able to operate independently of human control"
+        },
+        "sentences": [
+          {
+            "en": "The door is automatic and opens itself.",
+            "role": "basic",
+            "zh": "这扇门是自动的，会自己打开。"
+          },
+          {
+            "en": "Automatic lighting systems can reduce energy consumption by switching off when nobody is present in a room.",
+            "role": "ext",
+            "zh": "自动照明系统能在房间无人时关闭灯光，从而降低能耗。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɔːtəˈmætɪk/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "automatically": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自动地；无意识地；必然地",
+          "en": "by itself without human control; without thinking; as a natural result"
+        },
+        "sentences": [
+          {
+            "en": "The door opens automatically when you stand in front of it.",
+            "role": "basic",
+            "zh": "当你站在门前时，门会自动打开。"
+          },
+          {
+            "en": "She answered automatically during the interview, without really thinking about the question.",
+            "role": "ext",
+            "zh": "面试时她无意识地回答了问题，并没有真正思考。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɔːtəˈmætɪkli/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "book:cet6"
+  },
+  "automatics": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自动装置；自动控制系统",
+          "en": "automatic devices or automatic control systems"
+        },
+        "sentences": [
+          {
+            "en": "The factory uses automatics to move the boxes.",
+            "role": "basic",
+            "zh": "这家工厂用自动装置搬运箱子。"
+          },
+          {
+            "en": "Modern automatics can detect problems and stop the machine before damage occurs.",
+            "role": "ext",
+            "zh": "现代自动控制系统能够检测问题，并在机器受损前将其停止。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɔːtəˈmætɪks/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "automating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使自动化；用自动化设备操作",
+          "en": "making a process or task operate automatically, especially by using machines or computers"
+        },
+        "sentences": [
+          {
+            "en": "The factory is automating its packing line to save time.",
+            "role": "basic",
+            "zh": "这家工厂正在把包装线自动化以节省时间。"
+          },
+          {
+            "en": "By automating routine reports, the team can focus on more creative work.",
+            "role": "ext",
+            "zh": "通过将常规报告自动化，团队可以专注于更有创造性的工作。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːtəmeɪtɪŋ/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "automation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自动化；自动操作",
+          "en": "the use of machines or computers to do work that was previously done by people"
+        },
+        "sentences": [
+          {
+            "en": "Automation has made the factory much more efficient.",
+            "role": "basic",
+            "zh": "自动化使工厂效率大大提高。"
+          },
+          {
+            "en": "Many workers worry that increasing automation will lead to job losses.",
+            "role": "ext",
+            "zh": "许多工人担心日益增加的自动化会导致失业。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɔːtəˈmeɪʃn/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "book:cet4"
+  },
+  "automaton": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（动作机械的）人；自动机，机器人",
+          "en": "a person who acts in a mechanical way; a machine that works automatically"
+        },
+        "sentences": [
+          {
+            "en": "He worked like an automaton, repeating the same task all day.",
+            "role": "basic",
+            "zh": "他像个机器人一样工作，整天重复着同样的任务。"
+          },
+          {
+            "en": "The factory uses an automaton to assemble the small parts quickly and accurately.",
+            "role": "ext",
+            "zh": "这家工厂使用自动机来快速而准确地组装小零件。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔːˈtɒmətən/",
+      "us": "/ɔːˈtɑːmətən/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "automatons": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自动机；自动装置；机器人",
+          "en": "machines or robots that can perform tasks automatically, often resembling humans"
+        },
+        "sentences": [
+          {
+            "en": "The factory uses automatons to move heavy boxes.",
+            "role": "basic",
+            "zh": "这家工厂使用自动装置搬运重箱子。"
+          },
+          {
+            "en": "In the story, the automatons worked all night without stopping.",
+            "role": "ext",
+            "zh": "在故事里，那些自动机整夜不停地工作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔːˈtɒmətənz/",
+      "us": "/ɔːˈtɑːmətənz/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "automobile": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "汽车",
+          "en": "a car, especially a passenger vehicle"
+        },
+        "sentences": [
+          {
+            "en": "The automobile stopped at the red light.",
+            "role": "basic",
+            "zh": "那辆汽车在红灯前停了下来。"
+          },
+          {
+            "en": "Growth in automobile ownership has increased pressure on road networks and contributed to urban air pollution.",
+            "role": "ext",
+            "zh": "汽车保有量的增长加重了道路网络的压力，也加剧了城市空气污染。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːtəməbiːl/",
+      "us": "/ˈɔːtəmoʊbiːl/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "automobiles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "汽车（automobile 的复数）",
+          "en": "cars; plural of automobile"
+        },
+        "sentences": [
+          {
+            "en": "Many automobiles are parked outside the building.",
+            "role": "basic",
+            "zh": "许多汽车停在大楼外面。"
+          },
+          {
+            "en": "The city is trying to reduce traffic by encouraging people to use fewer automobiles.",
+            "role": "ext",
+            "zh": "这座城市正试图通过鼓励人们少用汽车来减少交通拥堵。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːtəməbiːlz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "automotive": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "汽车的；汽车工业的",
+          "en": "relating to cars and the car industry"
+        },
+        "sentences": [
+          {
+            "en": "He works in the automotive industry.",
+            "role": "basic",
+            "zh": "他在汽车行业工作。"
+          },
+          {
+            "en": "The city has attracted several automotive companies that produce electric vehicles.",
+            "role": "ext",
+            "zh": "这座城市吸引了几家生产电动汽车的汽车公司。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɔːtəˈməʊtɪv/",
+      "us": "/ˌɔːtəˈmoʊtɪv/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "autonomic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自主的；不受意志支配的（尤指神经系统）",
+          "en": "relating to functions of the body that happen without conscious control, especially the autonomic nervous system"
+        },
+        "sentences": [
+          {
+            "en": "Breathing is partly controlled by the autonomic nervous system.",
+            "role": "basic",
+            "zh": "呼吸部分受自主神经系统控制。"
+          },
+          {
+            "en": "Stress can trigger autonomic responses such as a faster heartbeat and sweaty palms.",
+            "role": "ext",
+            "zh": "压力会引发自主反应，比如心跳加快和手心出汗。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɔːtəˈnɒmɪk/",
+      "us": "/ˌɔːtəˈnɑːmɪk/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "autonomous": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自治的；自主的",
+          "en": "self-governing; acting or operating independently"
+        },
+        "sentences": [
+          {
+            "en": "It is an autonomous region.",
+            "role": "basic",
+            "zh": "它是一个自治区。"
+          },
+          {
+            "en": "The car is designed to be fully autonomous on the highway.",
+            "role": "ext",
+            "zh": "这辆汽车被设计为在高速公路上可以完全自动驾驶。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔːˈtɒnəməs/",
+      "us": "/ɔːˈtɑːnəməs/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "autonomously": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自主地；独立地",
+          "en": "in a way that is independent and self-governing"
+        },
+        "sentences": [
+          {
+            "en": "The robot can move autonomously around the room.",
+            "role": "basic",
+            "zh": "这个机器人可以在房间里自主移动。"
+          },
+          {
+            "en": "After the training, the team was able to work autonomously and make decisions without waiting for approval.",
+            "role": "ext",
+            "zh": "培训之后，团队能够自主工作并做出决定，而不必等待批准。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔːˈtɒnəməsli/",
+      "us": "/ɔːˈtɑːnəməsli/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "autonomy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自主权；自治权",
+          "en": "the right or ability to make your own decisions and govern yourself"
+        },
+        "sentences": [
+          {
+            "en": "The region wants more autonomy.",
+            "role": "basic",
+            "zh": "该地区想要更多自治权。"
+          },
+          {
+            "en": "Giving schools greater autonomy may help teachers adapt their lessons to the specific needs of local communities.",
+            "role": "ext",
+            "zh": "赋予学校更大的自主权，可能有助于教师根据当地社区的具体需求调整课程。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔːˈtɒnəmi/",
+      "us": "/ɔːˈtɑːnəmi/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "autopilot": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自动驾驶仪；自动导航装置",
+          "en": "a device that keeps an aircraft, ship, or vehicle on a set course without a person controlling it"
+        },
+        "sentences": [
+          {
+            "en": "The pilot turned on the autopilot during the long flight.",
+            "role": "basic",
+            "zh": "飞行员在长途飞行中打开了自动驾驶仪。"
+          },
+          {
+            "en": "With the autopilot engaged, the crew could focus on checking the weather and communicating with air traffic control.",
+            "role": "ext",
+            "zh": "自动驾驶仪开启后，机组人员可以专注于查看天气并与空中交通管制部门沟通。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːtəʊpaɪlət/",
+      "us": "/ˈɔːtoʊpaɪlət/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "autopilots": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自动驾驶仪（复数）",
+          "en": "devices that automatically control an aircraft, ship, or vehicle"
+        },
+        "sentences": [
+          {
+            "en": "Modern planes have autopilots to help pilots fly safely.",
+            "role": "basic",
+            "zh": "现代飞机装有自动驾驶仪，帮助飞行员安全飞行。"
+          },
+          {
+            "en": "During the long flight, the crew relied on the autopilots while monitoring the instruments.",
+            "role": "ext",
+            "zh": "在长途飞行中，机组人员依靠自动驾驶仪，同时监控仪表。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːtəpaɪlət/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "autopsies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "尸体剖检；验尸",
+          "en": "a medical examination of a dead body to find the cause of death"
+        },
+        "sentences": [
+          {
+            "en": "The doctor performed an autopsy to find the cause of death.",
+            "role": "basic",
+            "zh": "医生进行了尸体剖检以查明死因。"
+          },
+          {
+            "en": "The autopsy revealed that the man had died from a rare heart condition.",
+            "role": "ext",
+            "zh": "尸检显示，这名男子死于一种罕见的心脏疾病。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːtɒpsi/",
+      "us": "/ˈɔːtɑːpsi/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "autopsy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "尸体剖检；验尸",
+          "en": "a medical examination of a dead body to find the cause of death"
+        },
+        "sentences": [
+          {
+            "en": "The doctor performed an autopsy to find out why the man died.",
+            "role": "basic",
+            "zh": "医生进行了尸体剖检，以查明这名男子死亡的原因。"
+          },
+          {
+            "en": "The autopsy revealed that the patient had suffered a heart attack several hours before being found.",
+            "role": "ext",
+            "zh": "尸检显示，这名患者在被发现前数小时曾发生心脏病发作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːtɒpsi/",
+      "us": "/ˈɔːtɑːpsi/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "autos": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "汽车（auto 的复数）",
+          "en": "cars; plural of auto"
+        },
+        "sentences": [
+          {
+            "en": "The museum has many old autos.",
+            "role": "basic",
+            "zh": "这家博物馆有许多旧汽车。"
+          },
+          {
+            "en": "Electric autos are becoming more common in large cities.",
+            "role": "ext",
+            "zh": "电动汽车在大城市里正变得越来越常见。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːtəʊz/",
+      "us": "/ˈɔːtoʊz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "autumn": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "秋天，秋季",
+          "en": "the season between summer and winter, when leaves change color and fall"
+        },
+        "sentences": [
+          {
+            "en": "Leaves turn red in autumn.",
+            "role": "basic",
+            "zh": "秋天树叶变红。"
+          },
+          {
+            "en": "Warmer autumn temperatures may delay leaf fall and affect the seasonal behaviour of local wildlife.",
+            "role": "ext",
+            "zh": "秋季气温升高可能推迟落叶，并影响当地野生动物的季节性行为。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːtəm/",
+      "us": "/ˈɔːt̬əm/"
+    },
+    "topic": "nature",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "autumnal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "秋天的；秋季的；有秋天气息的",
+          "en": "relating to or typical of autumn"
+        },
+        "sentences": [
+          {
+            "en": "The park looks beautiful in autumnal colors.",
+            "role": "basic",
+            "zh": "公园在秋天的色彩中显得很美。"
+          },
+          {
+            "en": "The cool, autumnal air made everyone want to walk outside after lunch.",
+            "role": "ext",
+            "zh": "凉爽的秋日空气让每个人午饭后都想出去走走。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔːˈtʌmnəl/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "autumns": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "秋天（autumn 的复数形式，指多个秋天或不同年份的秋季）",
+          "en": "the plural of autumn; more than one autumn or autumns in different years"
+        },
+        "sentences": [
+          {
+            "en": "We have spent three autumns in this small town.",
+            "role": "basic",
+            "zh": "我们在这个小镇度过了三个秋天。"
+          },
+          {
+            "en": "The old photographs remind her of autumns spent walking through the park with her grandfather.",
+            "role": "ext",
+            "zh": "这些老照片让她想起和祖父一起在公园散步度过的那些秋天。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːtəmz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "auxiliaries": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "辅助人员；助手；辅助物；附属品",
+          "en": "people or things that provide help or support to others"
+        },
+        "sentences": [
+          {
+            "en": "The hospital hired more auxiliaries to help the nurses.",
+            "role": "basic",
+            "zh": "医院雇用了更多辅助人员来帮助护士。"
+          },
+          {
+            "en": "During the busy season, the company relies on temporary auxiliaries to handle routine tasks.",
+            "role": "ext",
+            "zh": "在旺季，公司依靠临时辅助人员处理日常事务。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔːɡˈzɪliəriz/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "auxiliary": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "辅助的；备用的",
+          "en": "providing extra help or support when needed"
+        },
+        "sentences": [
+          {
+            "en": "The boat has an auxiliary engine for emergencies.",
+            "role": "basic",
+            "zh": "这艘船装有一台应急用的备用发动机。"
+          },
+          {
+            "en": "Hospitals require auxiliary power systems to maintain essential medical services during unexpected electricity failures.",
+            "role": "ext",
+            "zh": "医院需要备用供电系统，以便在意外停电时维持必要的医疗服务。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔːɡˈzɪliəri/",
+      "us": "/ɔːɡˈzɪlieri/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  }
+}

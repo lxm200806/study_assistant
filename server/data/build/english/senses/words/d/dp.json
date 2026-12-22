@@ -1,0 +1,32 @@
+{
+  "dp": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "数据处理（data processing 的缩写）",
+          "en": "short for data processing"
+        },
+        "sentences": [
+          {
+            "en": "The company uses DP to handle customer records.",
+            "role": "basic",
+            "zh": "这家公司用数据处理来管理客户记录。"
+          },
+          {
+            "en": "Before the system upgrade, all DP tasks were completed manually.",
+            "role": "ext",
+            "zh": "在系统升级之前，所有数据处理任务都是手动完成的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdiː ˈpiː/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

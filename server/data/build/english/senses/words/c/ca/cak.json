@@ -1,0 +1,192 @@
+{
+  "cake": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蛋糕",
+          "en": "a sweet food made from flour, eggs, butter, and sugar, usually baked in an oven"
+        },
+        "sentences": [
+          {
+            "en": "We eat cake at the party.",
+            "role": "basic",
+            "zh": "我们在聚会上吃蛋糕。"
+          },
+          {
+            "en": "Schools can encourage healthier eating by offering fresh fruit instead of cake at school celebrations.",
+            "role": "ext",
+            "zh": "学校可以在校内庆祝活动中提供新鲜水果而非蛋糕，以鼓励更健康的饮食。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/keɪk/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "caked": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（表面）结满硬块的；沾满干结物的；涂满糖霜的",
+          "en": "covered with a thick, dry layer of something; (of food) covered with icing"
+        },
+        "sentences": [
+          {
+            "en": "His boots were caked with mud after the walk.",
+            "role": "basic",
+            "zh": "散步回来后，他的靴子上结满了泥。"
+          },
+          {
+            "en": "The old pan was caked with grease and needed a good scrub.",
+            "role": "ext",
+            "zh": "那个旧锅上结了一层厚厚的油垢，需要好好刷洗。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/keɪkt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cakes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蛋糕（cake 的复数）",
+          "en": "more than one cake; cakes as a plural noun"
+        },
+        "sentences": [
+          {
+            "en": "There are three cakes on the table.",
+            "role": "basic",
+            "zh": "桌上有三个蛋糕。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/keɪks/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cakewalk": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "易如反掌的事；轻而易举的事",
+          "en": "something that is very easy to do"
+        },
+        "sentences": [
+          {
+            "en": "The test was a cakewalk for her.",
+            "role": "basic",
+            "zh": "这次考试对她来说易如反掌。"
+          },
+          {
+            "en": "After months of training, the final race felt like a cakewalk.",
+            "role": "ext",
+            "zh": "经过几个月的训练，最后一场比赛感觉轻而易举。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkeɪkwɔːk/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cake，please！": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "请给我蛋糕！",
+          "en": "a polite request for cake"
+        },
+        "sentences": [
+          {
+            "en": "Cake, please!",
+            "role": "basic",
+            "zh": "请给我蛋糕！"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/keɪk pliːz/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "caking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "结块；结硬壳",
+          "en": "the process or result of forming hard lumps or a crust"
+        },
+        "sentences": [
+          {
+            "en": "Caking can happen when sugar gets wet.",
+            "role": "basic",
+            "zh": "糖受潮时可能会结块。"
+          },
+          {
+            "en": "The caking of the powder made it difficult to pour.",
+            "role": "ext",
+            "zh": "粉末结块后很难倒出来。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "（使）结块；（使）结硬壳；涂糖霜",
+          "en": "to form or cause to form hard lumps or a crust; to cover with icing"
+        },
+        "sentences": [
+          {
+            "en": "The sugar is caking in the bowl.",
+            "role": "basic",
+            "zh": "碗里的糖正在结块。"
+          },
+          {
+            "en": "She is caking the cake with chocolate icing.",
+            "role": "ext",
+            "zh": "她正在给蛋糕涂巧克力糖霜。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/keɪkɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

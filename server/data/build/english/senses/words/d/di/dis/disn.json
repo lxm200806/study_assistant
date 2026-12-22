@@ -1,0 +1,62 @@
+{
+  "disney": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "迪士尼（公司、品牌或人名）",
+          "en": "Disney, especially the entertainment company and brand, or a person with this name"
+        },
+        "sentences": [
+          {
+            "en": "My little sister loves Disney movies.",
+            "role": "basic",
+            "zh": "我妹妹很喜欢迪士尼电影。"
+          },
+          {
+            "en": "The new Disney park attracted visitors from all over the world.",
+            "role": "ext",
+            "zh": "新的迪士尼乐园吸引了来自世界各地的游客。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪzni/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "disneyland": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "迪士尼乐园（主题公园）",
+          "en": "a large theme park based on Disney characters and stories"
+        },
+        "sentences": [
+          {
+            "en": "We took our children to Disneyland last summer.",
+            "role": "basic",
+            "zh": "去年夏天我们带孩子们去了迪士尼乐园。"
+          },
+          {
+            "en": "Disneyland attracts millions of visitors from around the world every year.",
+            "role": "ext",
+            "zh": "迪士尼乐园每年吸引数百万来自世界各地的游客。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪzniˌlænd/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "seed:jt-g6b"
+  }
+}

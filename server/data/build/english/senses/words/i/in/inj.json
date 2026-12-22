@@ -1,0 +1,592 @@
+{
+  "inject": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "注射；注入",
+          "en": "To put a liquid, especially medicine, into a person or animal with a needle; to add something such as money or energy."
+        },
+        "sentences": [
+          {
+            "en": "The nurse will inject the medicine into my arm.",
+            "role": "basic",
+            "zh": "护士会把药注射到我的手臂里。"
+          },
+          {
+            "en": "Public investment can inject new energy into declining towns by supporting local businesses and improving transport.",
+            "role": "ext",
+            "zh": "公共投资可以通过扶持当地企业和改善交通，为衰落的城镇注入新活力。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈdʒekt/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "injected": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "注射；注入（inject 的过去式和过去分词）",
+          "en": "past tense and past participle of inject; put a liquid or substance into something, especially by using a needle"
+        },
+        "sentences": [
+          {
+            "en": "The nurse injected the medicine into his arm.",
+            "role": "basic",
+            "zh": "护士把药注射进了他的手臂。"
+          },
+          {
+            "en": "The new policy injected fresh energy into the local economy.",
+            "role": "ext",
+            "zh": "这项新政策为当地经济注入了新的活力。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈdʒektɪd/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "injecting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "注射；注入",
+          "en": "to put a liquid, especially medicine, into a person or animal using a needle; to introduce something into a system or situation"
+        },
+        "sentences": [
+          {
+            "en": "The nurse is injecting the medicine into his arm.",
+            "role": "basic",
+            "zh": "护士正在往他的手臂里注射药物。"
+          },
+          {
+            "en": "The government plans to inject more money into public transport to reduce traffic congestion.",
+            "role": "ext",
+            "zh": "政府计划向公共交通注入更多资金，以减少交通拥堵。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈdʒekt/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "injection": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "注射",
+          "en": "the act of putting a liquid into the body with a needle"
+        },
+        "sentences": [
+          {
+            "en": "The nurse gave an injection in his arm.",
+            "role": "basic",
+            "zh": "护士在他的手臂上打了一针。"
+          },
+          {
+            "en": "An injection of public funding could help local libraries modernise their facilities and expand community services.",
+            "role": "ext",
+            "zh": "注入公共资金可以帮助当地图书馆更新设施并拓展社区服务。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈdʒekʃn/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "injections": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "注射；注射剂（injection 的复数）",
+          "en": "the act of putting a drug into the body with a needle, or a drug given in this way; plural of injection"
+        },
+        "sentences": [
+          {
+            "en": "The nurse gave the patient two injections.",
+            "role": "basic",
+            "zh": "护士给病人打了两针。"
+          },
+          {
+            "en": "Some patients need regular injections to control their symptoms.",
+            "role": "ext",
+            "zh": "有些病人需要定期注射来控制症状。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈdʒekʃnz/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "injects": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "注入；注射；投入；插入",
+          "en": "to put a liquid, money, energy, or an idea into something"
+        },
+        "sentences": [
+          {
+            "en": "The nurse injects the medicine into his arm.",
+            "role": "basic",
+            "zh": "护士把药注射进他的手臂。"
+          },
+          {
+            "en": "The new policy injects fresh energy into the local economy.",
+            "role": "ext",
+            "zh": "这项新政策为当地经济注入了新的活力。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈdʒekt/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "injudicious": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不明智的；缺乏判断力的；考虑不周到的",
+          "en": "showing poor judgment; not wise or sensible"
+        },
+        "sentences": [
+          {
+            "en": "It was an injudicious decision to spend all your money on that phone.",
+            "role": "basic",
+            "zh": "把所有的钱都花在那部手机上是个不明智的决定。"
+          },
+          {
+            "en": "Her injudicious remarks during the meeting made the negotiation much more difficult.",
+            "role": "ext",
+            "zh": "她在会议上的欠考虑言论使谈判变得更加困难。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɪndʒuˈdɪʃəs/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "injunction": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "禁令；强制令",
+          "en": "an official court order that requires someone to do or stop doing something"
+        },
+        "sentences": [
+          {
+            "en": "The judge issued an injunction.",
+            "role": "basic",
+            "zh": "法官发布了禁令。"
+          },
+          {
+            "en": "The company sought a court injunction to prevent the publication of the report.",
+            "role": "ext",
+            "zh": "该公司寻求法院禁令，以阻止该报告的发布。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈdʒʌŋkʃn/",
+      "us": "/ɪnˈdʒʌŋkʃən/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "injunctions": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "禁令；强制令；命令",
+          "en": "an official order, especially a court order, that tells someone to do or stop doing something"
+        },
+        "sentences": [
+          {
+            "en": "The court issued an injunction to stop the construction.",
+            "role": "basic",
+            "zh": "法院发布禁令，要求停止施工。"
+          },
+          {
+            "en": "The company sought a temporary injunction to prevent its former employee from sharing trade secrets.",
+            "role": "ext",
+            "zh": "该公司申请临时禁令，以防止前员工泄露商业秘密。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈdʒʌŋkʃn/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "injure": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "伤害，损害，损伤",
+          "en": "to hurt a person, animal, or part of the body"
+        },
+        "sentences": [
+          {
+            "en": "Lifting that heavy box may injure your back.",
+            "role": "basic",
+            "zh": "搬那个重箱子可能会让你的背部受伤。"
+          },
+          {
+            "en": "Employers should provide safety training to reduce the risk of workers injuring themselves while operating machinery.",
+            "role": "ext",
+            "zh": "雇主应提供安全培训，以降低工人操作机器时受伤的风险。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɪndʒə/",
+      "us": "/ˈɪndʒər/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "injured": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "受伤的；受损害的",
+          "en": "Having physical damage to part of the body, usually because of an accident or fighting."
+        },
+        "sentences": [
+          {
+            "en": "The injured player was taken to hospital.",
+            "role": "basic",
+            "zh": "那名受伤的球员被送往医院。"
+          },
+          {
+            "en": "Several injured passengers were treated at the scene before being moved to a nearby clinic.",
+            "role": "ext",
+            "zh": "几名受伤乘客在现场接受了治疗，随后被送往附近诊所。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "损害；伤害",
+          "en": "To harm or damage someone or something."
+        },
+        "sentences": [
+          {
+            "en": "He injured his knee while playing football.",
+            "role": "basic",
+            "zh": "他踢足球时伤了膝盖。"
+          },
+          {
+            "en": "The fall injured her shoulder badly enough that she could not lift her arm.",
+            "role": "ext",
+            "zh": "这一摔严重伤到了她的肩膀，以至于她抬不起手臂。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "伤者；伤员（the injured）",
+          "en": "People who have been hurt, especially in an accident or attack."
+        },
+        "sentences": [
+          {
+            "en": "The injured were given food and water.",
+            "role": "basic",
+            "zh": "伤者得到了食物和水。"
+          },
+          {
+            "en": "Rescue workers carried the injured down the mountain on stretchers.",
+            "role": "ext",
+            "zh": "救援人员用担架把伤者抬下了山。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɪndʒəd/",
+      "us": "/ˈɪndʒərd/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "injures": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使受伤；使受损害",
+          "en": "to hurt someone or damage something"
+        },
+        "sentences": [
+          {
+            "en": "The fall injured his arm.",
+            "role": "basic",
+            "zh": "这次摔倒伤了他的手臂。"
+          },
+          {
+            "en": "Careless driving can injure other road users.",
+            "role": "ext",
+            "zh": "粗心驾驶可能会伤及其他道路使用者。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɪndʒə(r)/",
+      "us": "/ˈɪndʒər/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "injuries": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "伤害，损伤（injury 的复数）",
+          "en": "physical harm or damage to the body, especially from an accident or attack"
+        },
+        "sentences": [
+          {
+            "en": "The player missed three games because of injuries.",
+            "role": "basic",
+            "zh": "这名球员因伤缺席了三场比赛。"
+          },
+          {
+            "en": "The report says that most workplace injuries can be prevented with better training.",
+            "role": "ext",
+            "zh": "报告称，大多数工伤都可以通过更好的培训来预防。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɪn.dʒə.riz/",
+      "us": "/ˈɪn.dʒər.iz/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "injuring": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "伤害；使受伤",
+          "en": "to hurt someone or damage part of the body"
+        },
+        "sentences": [
+          {
+            "en": "He fell off his bike, injuring his knee.",
+            "role": "basic",
+            "zh": "他从自行车上摔下来，伤了膝盖。"
+          },
+          {
+            "en": "The accident injured two workers, with one injuring his back badly.",
+            "role": "ext",
+            "zh": "这起事故造成两名工人受伤，其中一人背部严重受伤。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɪndʒərɪŋ/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "injurious": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有害的；造成伤害的",
+          "en": "causing harm or damage to someone or something"
+        },
+        "sentences": [
+          {
+            "en": "Smoking is injurious to your health.",
+            "role": "basic",
+            "zh": "吸烟有害健康。"
+          },
+          {
+            "en": "The report warned that the new chemical could be injurious to workers who handle it without protection.",
+            "role": "ext",
+            "zh": "该报告警告说，这种新化学品可能对未采取防护措施而接触它的工人造成伤害。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈdʒʊəriəs/",
+      "us": "/ɪnˈdʒʊriəs/"
+    },
+    "topic": "health",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "injury": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "伤害；损伤",
+          "en": "damage to a person's body, especially caused by an accident"
+        },
+        "sentences": [
+          {
+            "en": "His injury comes from a fall.",
+            "role": "basic",
+            "zh": "他的伤是摔伤造成的。"
+          },
+          {
+            "en": "Employers should provide regular safety training to reduce the risk of injury among workers operating heavy machinery.",
+            "role": "ext",
+            "zh": "雇主应定期提供安全培训，以降低操作重型机械的工人受伤的风险。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɪndʒəri/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "injustice": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不公正；不公正的事",
+          "en": "Unfair treatment or a particular example of it."
+        },
+        "sentences": [
+          {
+            "en": "We challenged the injustice of excluding her from the team.",
+            "role": "basic",
+            "zh": "我们对将她排除在队伍之外的不公正做法提出了质疑。"
+          },
+          {
+            "en": "Access to affordable legal advice is essential for people seeking to challenge injustice in the workplace.",
+            "role": "ext",
+            "zh": "对于想要挑战职场不公的人来说，获得负担得起的法律咨询至关重要。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈdʒʌstɪs/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "injustices": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不公正；非正义行为（injustice 的复数）",
+          "en": "unfair treatment or unfair acts; plural of injustice"
+        },
+        "sentences": [
+          {
+            "en": "The workers complained about the injustices they faced.",
+            "role": "basic",
+            "zh": "工人们抱怨他们所遭受的不公正待遇。"
+          },
+          {
+            "en": "The report describes several injustices that occurred during the trial.",
+            "role": "ext",
+            "zh": "这份报告描述了审判期间发生的几起不公正事件。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈdʒʌstɪsɪz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,866 @@
+{
+  "x chromosome": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "X 染色体（性染色体的一种）",
+          "en": "one of the sex chromosomes, typically found in pairs in females and singly in males"
+        },
+        "sentences": [
+          {
+            "en": "A female usually has two X chromosomes.",
+            "role": "basic",
+            "zh": "女性通常有两条 X 染色体。"
+          },
+          {
+            "en": "Scientists study the X chromosome to understand why some genetic conditions are more common in males.",
+            "role": "ext",
+            "zh": "科学家研究 X 染色体，以了解为什么某些遗传病在男性中更常见。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈeks ˌkrəʊməsəʊm/",
+      "us": "/ˈeks ˌkroʊməsoʊm/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "x chromosomes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "X染色体（一组与性别决定等有关的染色体）",
+          "en": "X chromosomes: chromosomes that help determine sex and carry many genes"
+        },
+        "sentences": [
+          {
+            "en": "Human females usually have two X chromosomes.",
+            "role": "basic",
+            "zh": "人类女性通常有两条X染色体。"
+          },
+          {
+            "en": "Because males have only one X chromosome, some genetic conditions are more common in men.",
+            "role": "ext",
+            "zh": "由于男性只有一条X染色体，某些遗传病在男性中更常见。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈeks ˈkrəʊməsəʊmz/",
+      "us": "/ˈeks ˈkroʊməsoʊmz/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "x miles per hour": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "每小时…英里；每小时X英里",
+          "en": "used to state a speed as a number of miles traveled in one hour"
+        },
+        "sentences": [
+          {
+            "en": "The sign says 30 miles per hour.",
+            "role": "basic",
+            "zh": "标志上写着每小时30英里。"
+          },
+          {
+            "en": "The train was traveling at 120 miles per hour when the driver applied the brakes.",
+            "role": "ext",
+            "zh": "司机踩下刹车时，火车正以每小时120英里的速度行驶。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/eks maɪlz pə ˈaʊə(r)/",
+      "us": "/eks maɪlz pər ˈaʊər/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "x ray": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "X光；X射线",
+          "en": "a type of radiation that can pass through the body and is used to take pictures of bones and other internal parts"
+        },
+        "sentences": [
+          {
+            "en": "The doctor took an X-ray of my arm.",
+            "role": "basic",
+            "zh": "医生给我的手臂拍了一张X光片。"
+          },
+          {
+            "en": "After the accident, the hospital used an X-ray to check whether any bones were broken.",
+            "role": "ext",
+            "zh": "事故发生后，医院用X光检查是否有骨头骨折。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈeks reɪ/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "x ray dept": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "放射科；X光科",
+          "en": "the department in a hospital that takes X-ray images"
+        },
+        "sentences": [
+          {
+            "en": "The X-ray department is on the second floor.",
+            "role": "basic",
+            "zh": "放射科在二楼。"
+          },
+          {
+            "en": "After the accident, she was sent to the X-ray department for a check.",
+            "role": "ext",
+            "zh": "事故发生后，她被送到放射科检查。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈeks reɪ dɪˌpɑːtmənt/",
+      "us": "/ˈeks reɪ dɪˌpɑːrtmənt/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "x, x": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "某某；某物（用于列举或占位，表示未具体说明的人或事物）",
+          "en": "used to stand for an unspecified person or thing in a list or example"
+        },
+        "sentences": [
+          {
+            "en": "Please write x, x on the form where the names are missing.",
+            "role": "basic",
+            "zh": "请在表格上缺少姓名的位置写上“某某、某某”。"
+          },
+          {
+            "en": "The report lists x, x and other items that still need to be checked.",
+            "role": "ext",
+            "zh": "报告中列出了某某、某某以及其他仍需核查的项目。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/eks, eks/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "x-ray image": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "X射线图像；X光片：通过X射线照射物体并记录其穿透情况而得到的图像",
+          "en": "an image produced by passing X-rays through an object and recording how they are absorbed"
+        },
+        "sentences": [
+          {
+            "en": "The doctor looked at the X-ray image of my arm.",
+            "role": "basic",
+            "zh": "医生看了我手臂的X光片。"
+          },
+          {
+            "en": "The X-ray image showed a small crack in the bone that was not visible from the outside.",
+            "role": "ext",
+            "zh": "这张X光片显示出骨头上一处从外面看不出来的小裂缝。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈeks reɪ ˈɪmɪdʒ/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "x-ray machine": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "X 光机；爱克斯光机",
+          "en": "a machine that uses X-rays to take images of the inside of the body or objects"
+        },
+        "sentences": [
+          {
+            "en": "The hospital has a new X-ray machine.",
+            "role": "basic",
+            "zh": "这家医院有一台新的 X 光机。"
+          },
+          {
+            "en": "Before the operation, the doctor used an X-ray machine to check the patient's chest.",
+            "role": "ext",
+            "zh": "手术前，医生用 X 光机检查了病人的胸部。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈeks reɪ məˌʃiːn/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "x-ray technician": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "X光技术员；放射技师",
+          "en": "a person trained to take X-ray images and operate X-ray equipment"
+        },
+        "sentences": [
+          {
+            "en": "The X-ray technician asked me to stand still.",
+            "role": "basic",
+            "zh": "X光技术员让我站着别动。"
+          },
+          {
+            "en": "After the accident, an X-ray technician took images of my arm to check for fractures.",
+            "role": "ext",
+            "zh": "事故发生后，一名X光技术员给我的手臂拍了片子，以检查是否有骨折。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈeks reɪ tekˈnɪʃən/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xi'an bell tower": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "西安钟楼",
+          "en": "the Bell Tower in Xi'an, a historic tower in the center of Xi'an, China"
+        },
+        "sentences": [
+          {
+            "en": "The Xi'an Bell Tower is in the center of the city.",
+            "role": "basic",
+            "zh": "西安钟楼位于市中心。"
+          },
+          {
+            "en": "Many visitors take photos of the Xi'an Bell Tower at night, when its lights make it look especially beautiful.",
+            "role": "ext",
+            "zh": "许多游客在夜晚拍摄西安钟楼，那时灯光让它显得格外美丽。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌʃiːˈæn bel ˈtaʊə/",
+      "us": "/ˌʃiːˈæn bel ˈtaʊər/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xia jun": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "夏俊（汉语人名，按拼音书写）",
+          "en": "Xia Jun, a Chinese personal name written in pinyin"
+        },
+        "sentences": [
+          {
+            "en": "Xia Jun is the name written on the form.",
+            "role": "basic",
+            "zh": "表格上写的名字是夏俊。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌʃjɑː ˈdʒuːn/"
+    },
+    "topic": "uncategorized",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xia wei": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "下位（指较低的位置、级别或地位）",
+          "en": "a lower position, rank, or status"
+        },
+        "sentences": [
+          {
+            "en": "The xia wei team sits on the lower floor.",
+            "role": "basic",
+            "zh": "下位团队坐在较低的楼层。"
+          },
+          {
+            "en": "In the company's ranking, the xia wei group has less decision-making power than the top team.",
+            "role": "ext",
+            "zh": "在公司的排名中，下位群体的决策权比顶层团队小。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌʃjɑː ˈweɪ/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xiamen horticulture expo garden": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "厦门园林博览苑",
+          "en": "a large public garden in Xiamen known for its horticultural displays and expo-style landscaping"
+        },
+        "sentences": [
+          {
+            "en": "We visited the Xiamen Horticulture Expo Garden on Sunday.",
+            "role": "basic",
+            "zh": "我们星期天参观了厦门园林博览苑。"
+          },
+          {
+            "en": "The Xiamen Horticulture Expo Garden attracts visitors with its themed gardens and seasonal flower shows.",
+            "role": "ext",
+            "zh": "厦门园林博览苑以其主题花园和季节性花展吸引游客。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌʃjɑːˈmɛn ˌhɔːtɪˈkʌltʃə ˈɛkspəʊ ˈɡɑːdən/",
+      "us": "/ˌʃjɑːˈmɛn ˌhɔːrtɪˈkʌltʃər ˈɛkspoʊ ˈɡɑːrdən/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xian xinghai": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "冼星海（中国音乐家）",
+          "en": "Xian Xinghai, a Chinese composer and musician"
+        },
+        "sentences": [
+          {
+            "en": "Xian Xinghai was a famous Chinese musician.",
+            "role": "basic",
+            "zh": "冼星海是一位著名的中国音乐家。"
+          },
+          {
+            "en": "Many students learn about Xian Xinghai and his music in history class.",
+            "role": "ext",
+            "zh": "许多学生在历史课上了解冼星海和他的音乐。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʃjɛn ʃɪŋˈhaɪ/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xianghu lake": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "湘湖（中国浙江省杭州市萧山区的一处湖泊）",
+          "en": "Xianghu Lake, a lake in Xiaoshan District, Hangzhou, Zhejiang Province, China"
+        },
+        "sentences": [
+          {
+            "en": "Xianghu Lake is in Hangzhou.",
+            "role": "basic",
+            "zh": "湘湖在杭州。"
+          },
+          {
+            "en": "We walked around Xianghu Lake and enjoyed the quiet scenery.",
+            "role": "ext",
+            "zh": "我们绕着湘湖散步，欣赏宁静的景色。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌʃjɑːŋˈhuː leɪk/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xiao chen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小陈（对姓陈的年轻同事或熟人的称呼）",
+          "en": "a friendly way of addressing a young colleague or acquaintance surnamed Chen"
+        },
+        "sentences": [
+          {
+            "en": "Xiao Chen, can you help me carry this box?",
+            "role": "basic",
+            "zh": "小陈，你能帮我搬这个箱子吗？"
+          },
+          {
+            "en": "At the meeting, Xiao Chen suggested a simpler way to organize the schedule.",
+            "role": "ext",
+            "zh": "会上，小陈提出了一个更简单的日程安排办法。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌʃaʊ ˈtʃen/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xiao min": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小敏（中文人名“Xiao Min”的拼音写法，常见于“肖敏”“小敏”等）",
+          "en": "a Chinese personal name written in pinyin as Xiao Min, commonly used for names such as 肖敏 or 小敏"
+        },
+        "sentences": [
+          {
+            "en": "Xiao Min is a common Chinese name.",
+            "role": "basic",
+            "zh": "小敏是一个常见的中文名字。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌʃaʊ ˈmɪn/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xiao wei": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "箫（一种中国传统竖吹管乐器）",
+          "en": "a traditional Chinese vertical bamboo flute"
+        },
+        "sentences": [
+          {
+            "en": "She played a xiao in the music class.",
+            "role": "basic",
+            "zh": "她在音乐课上吹了一支箫。"
+          },
+          {
+            "en": "The soft sound of the xiao made the old garden feel peaceful.",
+            "role": "ext",
+            "zh": "箫声轻柔，让这座古老的园子显得格外宁静。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʃaʊ/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xiaoshan chicken": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "萧山鸡（中国浙江萧山地区的一种地方鸡品种）",
+          "en": "a local breed of chicken from Xiaoshan, Zhejiang, China"
+        },
+        "sentences": [
+          {
+            "en": "Xiaoshan chicken is a local breed from Zhejiang.",
+            "role": "basic",
+            "zh": "萧山鸡是来自浙江的一种地方鸡品种。"
+          },
+          {
+            "en": "The farm raises Xiaoshan chicken for both meat and eggs, and local cooks value its firm texture.",
+            "role": "ext",
+            "zh": "这家农场饲养萧山鸡，既用于产肉也用于产蛋，当地厨师看重它紧实的肉质。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌʃaʊˈʃæn ˈtʃɪkɪn/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xie ling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "谢灵（中文人名，按拼音转写）",
+          "en": "Xie Ling, a Chinese personal name written in pinyin"
+        },
+        "sentences": [
+          {
+            "en": "Xie Ling is the name written on the card.",
+            "role": "basic",
+            "zh": "卡片上写的名字是谢灵。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʃeɪ lɪŋ/"
+    },
+    "topic": "uncategorized",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xinjiang chess": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "新疆方棋（一种流行于新疆地区的传统棋类游戏）",
+          "en": "a traditional board game played in Xinjiang, China"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather taught me how to play Xinjiang chess.",
+            "role": "basic",
+            "zh": "我爷爷教我下新疆方棋。"
+          },
+          {
+            "en": "At the cultural festival, visitors watched a lively match of Xinjiang chess and learned about its local history.",
+            "role": "ext",
+            "zh": "在文化节上，参观者观看了一场热闹的新疆方棋比赛，并了解了它的地方历史。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌʃɪnˈdʒjɑːŋ tʃes/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xishuangbanna rainforest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（云南）西双版纳热带雨林",
+          "en": "the tropical rainforest in Xishuangbanna, Yunnan, China"
+        },
+        "sentences": [
+          {
+            "en": "The Xishuangbanna rainforest is home to many rare plants and animals.",
+            "role": "basic",
+            "zh": "西双版纳热带雨林是许多珍稀动植物的家园。"
+          },
+          {
+            "en": "Scientists studying the Xishuangbanna rainforest have recorded hundreds of bird species there.",
+            "role": "ext",
+            "zh": "研究西双版纳热带雨林的科学家已在那里记录到数百种鸟类。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌʃiːʃwɑːŋˈbɑːnə ˈreɪnfɒrɪst/",
+      "us": "/ˌʃiːʃwɑːŋˈbɑːnə ˈreɪnfɔːrɪst/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xizang autonomous region": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "西藏自治区（中国自治区名）",
+          "en": "an autonomous region of China, located in the southwest of the country"
+        },
+        "sentences": [
+          {
+            "en": "Xizang Autonomous Region is in the southwest of China.",
+            "role": "basic",
+            "zh": "西藏自治区位于中国西南部。"
+          },
+          {
+            "en": "The Xizang Autonomous Region has a high plateau climate and is known for its mountains and lakes.",
+            "role": "ext",
+            "zh": "西藏自治区属于高原气候，以山脉和湖泊闻名。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌsiːˈzɑːŋ ɔːˈtɒnəməs ˈriːdʒən/",
+      "us": "/ˌsiːˈzɑːŋ ɔːˈtɑːnəməs ˈriːdʒən/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xu beihong": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "徐悲鸿（中国画家）",
+          "en": "Xu Beihong, a famous Chinese painter"
+        },
+        "sentences": [
+          {
+            "en": "Xu Beihong was a famous Chinese painter.",
+            "role": "basic",
+            "zh": "徐悲鸿是一位著名的中国画家。"
+          },
+          {
+            "en": "Many art students study Xu Beihong's paintings to learn about modern Chinese art.",
+            "role": "ext",
+            "zh": "许多艺术生研究徐悲鸿的画作，以了解中国现代艺术。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌʃuː beɪˈhʊŋ/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xu haifeng": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "许海峰（中国射击运动员）",
+          "en": "Xu Haifeng, a Chinese shooting athlete"
+        },
+        "sentences": [
+          {
+            "en": "Xu Haifeng is a famous Chinese shooter.",
+            "role": "basic",
+            "zh": "许海峰是一位著名的中国射击运动员。"
+          },
+          {
+            "en": "Xu Haifeng won China's first Olympic gold medal in 1984.",
+            "role": "ext",
+            "zh": "许海峰在1984年为中国赢得了第一枚奥运金牌。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌʃuː haɪˈfʌŋ/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xu xiake's travel notes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《徐霞客游记》",
+          "en": "a famous Chinese travel book by Xu Xiake, recording his journeys and geographical observations"
+        },
+        "sentences": [
+          {
+            "en": "Xu Xiake's Travel Notes is a famous book about travel in China.",
+            "role": "basic",
+            "zh": "《徐霞客游记》是一本关于中国旅行的著名书籍。"
+          },
+          {
+            "en": "Many geography students read Xu Xiake's Travel Notes to learn about the landscapes of ancient China.",
+            "role": "ext",
+            "zh": "许多地理专业的学生阅读《徐霞客游记》，以了解古代中国的山川地貌。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃuː ˈʃjɑːkəz ˈtrævəl nəʊts/",
+      "us": "/ˈʃuː ˈʃjɑːkeɪz ˈtrævəl noʊts/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xu xiujuan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "徐秀娟（中国环保工作者，因保护丹顶鹤而闻名）",
+          "en": "Xu Xiujuan, a Chinese environmental worker known for protecting red-crowned cranes"
+        },
+        "sentences": [
+          {
+            "en": "Xu Xiujuan is remembered for her work protecting red-crowned cranes.",
+            "role": "basic",
+            "zh": "徐秀娟因保护丹顶鹤的工作而被人们铭记。"
+          },
+          {
+            "en": "Many visitors to the nature reserve learn about Xu Xiujuan and her dedication to wildlife protection.",
+            "role": "ext",
+            "zh": "许多到访自然保护区的游客都会了解徐秀娟以及她对野生动物保护事业的奉献。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌʃuː ʃiˈdʒwæn/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xu yuanchong": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "许渊冲（中国翻译家）",
+          "en": "Xu Yuanchong, a Chinese translator known for translating Chinese literature into English and French"
+        },
+        "sentences": [
+          {
+            "en": "Xu Yuanchong was a famous Chinese translator.",
+            "role": "basic",
+            "zh": "许渊冲是一位著名的中国翻译家。"
+          },
+          {
+            "en": "Xu Yuanchong is widely remembered for his translations of classical Chinese poetry.",
+            "role": "ext",
+            "zh": "许渊冲因其对中国古典诗歌的翻译而广受铭记。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌʃuː juːənˈtʃʊŋ/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "xuhui district": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "徐汇区（中国上海市的一个市辖区）",
+          "en": "Xuhui District, a district of Shanghai, China"
+        },
+        "sentences": [
+          {
+            "en": "Xuhui District is in Shanghai.",
+            "role": "basic",
+            "zh": "徐汇区位于上海。"
+          },
+          {
+            "en": "Many visitors enjoy walking around Xuhui District because it has both old streets and modern buildings.",
+            "role": "ext",
+            "zh": "许多游客喜欢在徐汇区散步，因为那里既有老街，也有现代建筑。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌʃuːˈhweɪ ˈdɪstrɪkt/"
+    },
+    "topic": "city",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

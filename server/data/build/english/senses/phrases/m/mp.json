@@ -1,0 +1,95 @@
+{
+  "mp3 player": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "MP3 播放器",
+          "en": "a portable device used for storing and playing MP3 audio files"
+        },
+        "sentences": [
+          {
+            "en": "My father still uses an old MP3 player when he goes running.",
+            "role": "basic",
+            "zh": "我父亲跑步时仍然用一台旧的 MP3 播放器。"
+          },
+          {
+            "en": "Before smartphones became common, students often carried an MP3 player to listen to English recordings on the bus.",
+            "role": "ext",
+            "zh": "在智能手机普及之前，学生常常带着 MP3 播放器，在公交车上听英语录音。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌem piː ˈθriː ˌpleɪə(r)/",
+      "us": "/ˌem piː ˈθriː ˌpleɪər/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mp3 players": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "MP3播放器（复数）",
+          "en": "portable devices that play MP3 audio files"
+        },
+        "sentences": [
+          {
+            "en": "Many students still use MP3 players to listen to music.",
+            "role": "basic",
+            "zh": "许多学生仍然用MP3播放器听音乐。"
+          },
+          {
+            "en": "Before smartphones became common, MP3 players were popular for listening to music on the go.",
+            "role": "ext",
+            "zh": "在智能手机普及之前，MP3播放器很流行，人们常用它们随时随地听音乐。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌem piː ˈθriː ˌpleɪəz/",
+      "us": "/ˌem piː ˈθriː ˌpleɪərz/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mp4 player": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "MP4播放器",
+          "en": "a portable device that plays MP4 video files"
+        },
+        "sentences": [
+          {
+            "en": "My father still uses an old MP4 player to watch videos.",
+            "role": "basic",
+            "zh": "我父亲仍然用一台旧的MP4播放器看视频。"
+          },
+          {
+            "en": "Before smartphones became common, many students carried an MP4 player to watch downloaded videos on the bus.",
+            "role": "ext",
+            "zh": "在智能手机普及之前，许多学生带着MP4播放器，在公交车上观看下载好的视频。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌem piː ˈfɔː ˈpleɪə/",
+      "us": "/ˌem piː ˈfɔːr ˈpleɪər/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

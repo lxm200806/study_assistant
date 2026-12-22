@@ -1,0 +1,126 @@
+{
+  "cox": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "为（划艇）掌舵；担任舵手",
+          "en": "to steer a rowing boat and direct its crew"
+        },
+        "sentences": [
+          {
+            "en": "She will cox the boat in the race.",
+            "role": "basic",
+            "zh": "她将在比赛中为这条船掌舵。"
+          },
+          {
+            "en": "The experienced rower was asked to cox the eight for the final race.",
+            "role": "ext",
+            "zh": "这位经验丰富的划船手被请来在决赛中为八人艇掌舵。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kɒks/",
+      "us": "/kɑːks/"
+    },
+    "topic": "sport",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "coxes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "舵手（cox 的复数形式，尤指赛艇舵手）",
+          "en": "plural of cox: the person who steers a racing boat and directs the crew"
+        },
+        "sentences": [
+          {
+            "en": "The coxes sit at the back of the boat and steer.",
+            "role": "basic",
+            "zh": "舵手坐在船尾并负责掌舵。"
+          },
+          {
+            "en": "Experienced coxes must keep the crew in rhythm during a long race.",
+            "role": "ext",
+            "zh": "经验丰富的舵手必须在长距离比赛中让船员保持节奏。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkɒksɪz/",
+      "us": "/ˈkɑːksɪz/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "coxswain": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（救生艇或其他小船的）艇长，舵手",
+          "en": "the person who steers a lifeboat or other small boat and is in charge of its crew"
+        },
+        "sentences": [
+          {
+            "en": "The coxswain steered the lifeboat safely back to shore.",
+            "role": "basic",
+            "zh": "艇长把救生艇安全地驶回了岸边。"
+          },
+          {
+            "en": "During the rescue training, the coxswain kept the crew calm and gave clear orders over the radio.",
+            "role": "ext",
+            "zh": "在救援训练中，艇长让船员保持冷静，并通过无线电下达了明确的指令。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkɒksn/",
+      "us": "/ˈkɑksn/"
+    },
+    "topic": "travel",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "coxswains": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "舵手（划艇或赛艇上负责掌舵和指挥的人）",
+          "en": "the person who steers a rowing boat or racing shell and directs the crew"
+        },
+        "sentences": [
+          {
+            "en": "The coxswains steered the boats carefully during the race.",
+            "role": "basic",
+            "zh": "比赛期间，舵手们小心地驾驶着船只。"
+          },
+          {
+            "en": "Experienced coxswains must keep the crew synchronized while steering through narrow channels.",
+            "role": "ext",
+            "zh": "经验丰富的舵手在狭窄水道中掌舵时，必须让全体船员保持动作一致。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkɒksweɪnz/",
+      "us": "/ˈkɑːksweɪnz/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

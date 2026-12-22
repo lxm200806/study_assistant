@@ -1,0 +1,32 @@
+{
+  "sebum": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "皮脂",
+          "en": "an oily substance produced by glands in the skin"
+        },
+        "sentences": [
+          {
+            "en": "Sebum helps keep the skin soft.",
+            "role": "basic",
+            "zh": "皮脂有助于保持皮肤柔软。"
+          },
+          {
+            "en": "Too much sebum can make the skin look shiny and may lead to acne.",
+            "role": "ext",
+            "zh": "皮脂过多会使皮肤看起来油亮，并可能导致痤疮。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsiːbəm/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

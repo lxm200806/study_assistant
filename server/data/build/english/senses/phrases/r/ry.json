@@ -1,0 +1,63 @@
+{
+  "rye bread": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "黑麦面包；裸麦面包",
+          "en": "bread made from rye flour, usually dark and slightly sour in taste"
+        },
+        "sentences": [
+          {
+            "en": "I bought a loaf of rye bread at the bakery.",
+            "role": "basic",
+            "zh": "我在面包店买了一条黑麦面包。"
+          },
+          {
+            "en": "She toasted two slices of rye bread and topped them with cheese for breakfast.",
+            "role": "ext",
+            "zh": "她早餐烤了两片黑麦面包，上面放了奶酪。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/raɪ ˈbred/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rye grass": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "黑麦草（常用作动物饲料）",
+          "en": "a type of grass grown as food for animals"
+        },
+        "sentences": [
+          {
+            "en": "The farmer grows rye grass for his sheep.",
+            "role": "basic",
+            "zh": "这位农民种植黑麦草来喂羊。"
+          },
+          {
+            "en": "Rye grass grows quickly in cool weather and is often used as feed for cattle.",
+            "role": "ext",
+            "zh": "黑麦草在凉爽天气里生长迅速，常被用作牛的饲料。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/raɪ ɡrɑːs/",
+      "us": "/raɪ ɡræs/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

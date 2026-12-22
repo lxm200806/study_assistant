@@ -1,0 +1,859 @@
+{
+  "disobedience": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不服从；不顺从；违抗",
+          "en": "the act of refusing to obey a person, rule, or authority"
+        },
+        "sentences": [
+          {
+            "en": "The teacher punished the boy for his disobedience.",
+            "role": "basic",
+            "zh": "老师因这个男孩不服从管教而惩罚了他。"
+          },
+          {
+            "en": "The workers' disobedience of the safety rules led to a serious accident.",
+            "role": "ext",
+            "zh": "工人们违反安全规定，导致了一起严重事故。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌdɪsəˈbiːdiəns/",
+      "us": "/ˌdɪsəˈbidiəns/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "disobedient": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不听话的；不顺从的",
+          "en": "not willing to obey rules, parents, teachers, etc."
+        },
+        "sentences": [
+          {
+            "en": "The disobedient child refused to go to bed.",
+            "role": "basic",
+            "zh": "那个不听话的孩子拒绝上床睡觉。"
+          },
+          {
+            "en": "The teacher found it difficult to manage the disobedient students in her class.",
+            "role": "ext",
+            "zh": "老师发现很难管住班上的那些不听话的学生。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdɪsəˈbiːdiənt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "disobey": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不服从；违抗",
+          "en": "to refuse to obey a rule, order, or person in authority"
+        },
+        "sentences": [
+          {
+            "en": "Children should not disobey their parents.",
+            "role": "basic",
+            "zh": "孩子不应该不服从父母。"
+          },
+          {
+            "en": "Anyone who disobeys the safety regulations will be fined.",
+            "role": "ext",
+            "zh": "任何违反安全规定的人都将被罚款。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdɪsəˈbeɪ/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "disobeyed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不服从；违抗；不遵守",
+          "en": "to refuse to obey a person, rule, or order"
+        },
+        "sentences": [
+          {
+            "en": "The boy disobeyed his mother.",
+            "role": "basic",
+            "zh": "那个男孩不听妈妈的话。"
+          },
+          {
+            "en": "Anyone who disobeys the safety rules will be asked to leave the building.",
+            "role": "ext",
+            "zh": "任何不遵守安全规定的人都会被要求离开大楼。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdɪsəˈbeɪ/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "disobeying": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不服从；违抗（disobey 的现在分词/动名词）",
+          "en": "the present participle or gerund of disobey: refusing to obey a person, rule, or order"
+        },
+        "sentences": [
+          {
+            "en": "The boy was punished for disobeying his teacher.",
+            "role": "basic",
+            "zh": "那个男孩因为不服从老师而受到了惩罚。"
+          },
+          {
+            "en": "Disobeying the safety rules can put everyone on the site at risk.",
+            "role": "ext",
+            "zh": "违反安全规定可能会使工地上的每个人都处于危险之中。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdɪsəˈbeɪ/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "disobeys": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不服从；不遵守",
+          "en": "to refuse to obey a person, rule, or order"
+        },
+        "sentences": [
+          {
+            "en": "The boy often disobeys his parents.",
+            "role": "basic",
+            "zh": "这个男孩经常不听父母的话。"
+          },
+          {
+            "en": "Anyone who disobeys the safety rules will be asked to leave the laboratory.",
+            "role": "ext",
+            "zh": "任何不遵守安全规定的人都会被要求离开实验室。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdɪsəˈbeɪ/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "disorder": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（身心）失调，障碍；紊乱",
+          "en": "a problem with the body or mind, or a lack of order"
+        },
+        "sentences": [
+          {
+            "en": "Anxiety is a common mental disorder.",
+            "role": "basic",
+            "zh": "睡眠障碍让他大多数夜晚都无法入睡。"
+          },
+          {
+            "en": "Early treatment of anxiety disorders can improve students' wellbeing and help them participate more fully in education.",
+            "role": "ext",
+            "zh": "尽早治疗焦虑障碍能改善学生的身心状态，帮助他们更充分地参与学习。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪsˈɔːdə(r)/",
+      "us": "/dɪsˈɔːrdər/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "disordered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "混乱的；杂乱的；（精神）失调的，错乱的",
+          "en": "not neat or organized; (of the mind or body) not functioning normally"
+        },
+        "sentences": [
+          {
+            "en": "The room was disordered after the party.",
+            "role": "basic",
+            "zh": "聚会后房间一片杂乱。"
+          },
+          {
+            "en": "His disordered thoughts made it hard for him to focus on the task.",
+            "role": "ext",
+            "zh": "他思绪混乱，很难专注于这项任务。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪsˈɔːdəd/",
+      "us": "/dɪsˈɔːrdərd/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "disorderly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "混乱的；无秩序的；扰乱治安的",
+          "en": "not organized or controlled; causing public trouble"
+        },
+        "sentences": [
+          {
+            "en": "The classroom was disorderly after the children left.",
+            "role": "basic",
+            "zh": "孩子们离开后，教室里一片混乱。"
+          },
+          {
+            "en": "He was arrested for disorderly conduct outside the stadium.",
+            "role": "ext",
+            "zh": "他因在体育场外扰乱治安而被逮捕。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪsˈɔːdəli/",
+      "us": "/dɪsˈɔːrdərli/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "book:cet4"
+  },
+  "disorders": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "疾病；失调；紊乱；骚乱；动乱",
+          "en": "medical conditions that affect the body or mind; disturbances or public unrest"
+        },
+        "sentences": [
+          {
+            "en": "Doctors treat many different disorders.",
+            "role": "basic",
+            "zh": "医生治疗许多不同的疾病。"
+          },
+          {
+            "en": "Sleep disorders can seriously affect a person's daily life and health.",
+            "role": "ext",
+            "zh": "睡眠障碍会严重影响一个人的日常生活和健康。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪsˈɔːdəz/",
+      "us": "/dɪsˈɔːrdərz/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "disorganisation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "混乱；组织涣散；瓦解",
+          "en": "a state of being badly organized or lacking order"
+        },
+        "sentences": [
+          {
+            "en": "The disorganisation of the office made it hard to find the files.",
+            "role": "basic",
+            "zh": "办公室的混乱让人很难找到文件。"
+          },
+          {
+            "en": "Poor planning led to serious disorganisation during the school trip.",
+            "role": "ext",
+            "zh": "计划不周导致学校旅行期间出现了严重的组织混乱。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪsˌɔːɡənaɪˈzeɪʃ(ə)n/",
+      "us": "/dɪsˌɔːrɡənəˈzeɪʃ(ə)n/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "disorganised": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无组织的；没有条理的；混乱的",
+          "en": "not organized; badly planned or untidy"
+        },
+        "sentences": [
+          {
+            "en": "His desk is always disorganised.",
+            "role": "basic",
+            "zh": "他的书桌总是乱七八糟的。"
+          },
+          {
+            "en": "The meeting was so disorganised that nobody knew what to do next.",
+            "role": "ext",
+            "zh": "会议组织得如此混乱，以至于没人知道接下来该做什么。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪsˈɔːɡənaɪzd/",
+      "us": "/dɪsˈɔːrɡənaɪzd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "disorganization": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "缺乏组织；无系统；杂乱无章",
+          "en": "the state of being badly organized or lacking order"
+        },
+        "sentences": [
+          {
+            "en": "The disorganization of the office made it hard to find anything.",
+            "role": "basic",
+            "zh": "办公室杂乱无章，找什么都很难。"
+          },
+          {
+            "en": "Poor planning led to complete disorganization during the event.",
+            "role": "ext",
+            "zh": "计划不周导致活动期间一片混乱。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪsˌɔːɡənaɪˈzeɪʃn/",
+      "us": "/dɪsˌɔːrɡənəˈzeɪʃn/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "disorganize": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "扰乱；使混乱；破坏（安排、系统或秩序）",
+          "en": "to disrupt or destroy the order, arrangement, or system of something"
+        },
+        "sentences": [
+          {
+            "en": "The heavy rain disorganized our picnic plans.",
+            "role": "basic",
+            "zh": "大雨打乱了我们的野餐计划。"
+          },
+          {
+            "en": "The sudden power cut disorganized the whole production schedule.",
+            "role": "ext",
+            "zh": "突然停电打乱了整个生产计划。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪsˈɔːɡənaɪz/",
+      "us": "/dɪsˈɔːrɡənaɪz/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "disorganized": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "缺乏组织的；无系统的；杂乱无章的；（指人做事）无条理的，计划不周的",
+          "en": "not arranged or planned in an orderly way; lacking organization or method"
+        },
+        "sentences": [
+          {
+            "en": "His desk is always disorganized.",
+            "role": "basic",
+            "zh": "他的书桌总是乱七八糟的。"
+          },
+          {
+            "en": "Because the meeting was completely disorganized, nobody knew what to do next.",
+            "role": "ext",
+            "zh": "由于会议完全没有组织好，没人知道接下来该做什么。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪsˈɔːɡənaɪzd/",
+      "us": "/dɪsˈɔːrɡənaɪzd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "disorient": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使迷失方向；使觉得迷惘",
+          "en": "to make someone lose their sense of direction or feel confused"
+        },
+        "sentences": [
+          {
+            "en": "The dark streets disoriented the visitors.",
+            "role": "basic",
+            "zh": "黑暗的街道让游客们迷失了方向。"
+          },
+          {
+            "en": "The sudden change in schedule disoriented the whole team for a while.",
+            "role": "ext",
+            "zh": "日程的突然变化让整个团队一时感到有些迷惘。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪsˈɔːrient/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "disorientate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使迷失方向；使迷惘",
+          "en": "to make someone lose their sense of direction or feel confused"
+        },
+        "sentences": [
+          {
+            "en": "The strange streets disorientated the visitors.",
+            "role": "basic",
+            "zh": "陌生的街道让游客们迷失了方向。"
+          },
+          {
+            "en": "The sudden change of schedule disorientated the new employees, so the manager explained the plan again.",
+            "role": "ext",
+            "zh": "日程的突然变化让新员工们感到迷惘，因此经理又解释了一遍计划。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪsˈɔːriənteɪt/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "disorientated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "迷失方向的；困惑的；不知所措的",
+          "en": "confused about where you are or what is happening"
+        },
+        "sentences": [
+          {
+            "en": "After the long flight, I felt disorientated.",
+            "role": "basic",
+            "zh": "长途飞行后，我感到有些迷失方向。"
+          },
+          {
+            "en": "The sudden change in schedule left the new employees disorientated and unsure of what to do next.",
+            "role": "ext",
+            "zh": "日程的突然变动让新员工们不知所措，不知道接下来该做什么。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪsˈɔːriənteɪtɪd/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "disorientates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使迷失方向；使困惑",
+          "en": "to make someone lose their sense of direction or feel confused"
+        },
+        "sentences": [
+          {
+            "en": "The sudden turn disorientates new visitors.",
+            "role": "basic",
+            "zh": "突然的转弯让新来的访客迷失了方向。"
+          },
+          {
+            "en": "Too much information at once often disorientates learners who are new to the subject.",
+            "role": "ext",
+            "zh": "一次接收太多信息常常会让刚接触这门学科的学习者感到困惑。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪsˈɔːriənteɪts/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "disorientating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使人迷失方向的；令人困惑的",
+          "en": "making someone feel confused about where they are or what is happening"
+        },
+        "sentences": [
+          {
+            "en": "The dark streets were disorientating for the new visitor.",
+            "role": "basic",
+            "zh": "黑暗的街道让新来的访客感到迷失方向。"
+          },
+          {
+            "en": "The sudden change of schedule was disorientating, so the team needed time to adjust.",
+            "role": "ext",
+            "zh": "日程的突然变化令人困惑，因此团队需要时间适应。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪsˈɔːriənteɪtɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "disorientation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "迷失方向；方向感丧失；茫然不知所措",
+          "en": "the state of losing one's sense of direction or feeling confused about where one is or what is happening"
+        },
+        "sentences": [
+          {
+            "en": "After spinning around, the child felt a brief disorientation.",
+            "role": "basic",
+            "zh": "转了几圈之后，那个孩子感到一阵短暂的迷失方向。"
+          },
+          {
+            "en": "The sudden change in time zones caused several days of disorientation for the travelers.",
+            "role": "ext",
+            "zh": "时区的突然变化让旅行者们好几天都感到方向感混乱。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪsˌɔːriənˈteɪʃn/",
+      "us": "/dɪsˌɔːriənˈteɪʃən/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "disoriented": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "迷失方向的；晕头转向的；不知所措的",
+          "en": "confused about where you are or what is happening"
+        },
+        "sentences": [
+          {
+            "en": "After the long flight, I felt disoriented and tired.",
+            "role": "basic",
+            "zh": "长途飞行后，我感到晕头转向，而且很累。"
+          },
+          {
+            "en": "The sudden power cut left everyone in the building disoriented for a few minutes.",
+            "role": "ext",
+            "zh": "突然停电让楼里的每个人在几分钟内都感到不知所措。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪsˈɔːriəntɪd/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "disorienting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使人迷失方向的；令人困惑的",
+          "en": "making someone feel confused about where they are or what is happening"
+        },
+        "sentences": [
+          {
+            "en": "The dark streets were disorienting for the new visitor.",
+            "role": "basic",
+            "zh": "黑暗的街道让这位新来的访客感到迷失方向。"
+          },
+          {
+            "en": "After the long flight, the sudden change in time zones was disorienting, and she needed a day to adjust.",
+            "role": "ext",
+            "zh": "长途飞行后，时差的突然变化让她感到晕头转向，她需要一天时间来适应。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪsˈɔːriənteɪtɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "disorients": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使迷失方向；使困惑",
+          "en": "to make someone lose their sense of direction or feel confused"
+        },
+        "sentences": [
+          {
+            "en": "The bright lights disorient the driver at night.",
+            "role": "basic",
+            "zh": "夜间明亮的灯光会让司机迷失方向。"
+          },
+          {
+            "en": "The sudden change in schedule disoriented the new employees, so they needed time to adjust.",
+            "role": "ext",
+            "zh": "日程的突然变化让新员工感到困惑，因此他们需要时间适应。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪsˈɔːriənt/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "disown": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "与…断绝关系；否认对…的责任；否认…是自己的",
+          "en": "to refuse to acknowledge or be responsible for someone or something, especially a family member"
+        },
+        "sentences": [
+          {
+            "en": "He disowned his son after a serious argument.",
+            "role": "basic",
+            "zh": "一场激烈争吵后，他与儿子断绝了关系。"
+          },
+          {
+            "en": "The writer later disowned the novel, saying it no longer represented his views.",
+            "role": "ext",
+            "zh": "这位作家后来否认那部小说是自己的作品，称它已不再代表自己的观点。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪsˈəʊn/",
+      "us": "/dɪsˈoʊn/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "disowned": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被断绝关系的；被否认的",
+          "en": "no longer accepted or acknowledged by one's family or group"
+        },
+        "sentences": [
+          {
+            "en": "The disowned son left home and never returned.",
+            "role": "basic",
+            "zh": "那个被断绝关系的儿子离家后再也没有回来。"
+          },
+          {
+            "en": "After the scandal, the disowned heir was removed from the family will.",
+            "role": "ext",
+            "zh": "丑闻发生后，这位被断绝关系的继承人被从家族遗嘱中除名。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪsˈəʊnd/",
+      "us": "/dɪsˈoʊnd/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "disowning": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "否认拥有；与…断绝关系；不承认",
+          "en": "refusing to acknowledge ownership of or connection with someone or something"
+        },
+        "sentences": [
+          {
+            "en": "He is disowning his old car because it is too expensive to repair.",
+            "role": "basic",
+            "zh": "他正打算不再认那辆旧车，因为修理费用太高了。"
+          },
+          {
+            "en": "By disowning responsibility for the mistake, the manager lost the trust of his team.",
+            "role": "ext",
+            "zh": "经理否认对错误负责，因此失去了团队的信任。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪsˈəʊnɪŋ/",
+      "us": "/dɪsˈoʊnɪŋ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "disowns": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "否认拥有（责任、观点等）；拒绝承认",
+          "en": "to refuse to acknowledge or accept responsibility for something"
+        },
+        "sentences": [
+          {
+            "en": "He disowns his mistake and blames others.",
+            "role": "basic",
+            "zh": "他否认自己的错误，把责任推给别人。"
+          },
+          {
+            "en": "The company disowns any responsibility for the accident, claiming the equipment was misused.",
+            "role": "ext",
+            "zh": "该公司否认对事故负有任何责任，声称设备被不当使用。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪsˈəʊnz/",
+      "us": "/dɪsˈoʊnz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,801 @@
+{
+  "pouch": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小袋；囊状袋",
+          "en": "A small flexible bag used for carrying things."
+        },
+        "sentences": [
+          {
+            "en": "She keeps her keys in a small pouch.",
+            "role": "basic",
+            "zh": "她把钥匙放在一个小袋子里。"
+          },
+          {
+            "en": "The kangaroo carries its baby in a pouch on its belly.",
+            "role": "ext",
+            "zh": "袋鼠把幼崽放在腹部的育儿袋里。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "装入袋中；把……放入袋中",
+          "en": "To put something into a pouch."
+        },
+        "sentences": [
+          {
+            "en": "He pouched the coins and left.",
+            "role": "basic",
+            "zh": "他把硬币装进袋子里就离开了。"
+          },
+          {
+            "en": "The clerk pouched the receipts before handing them to the manager.",
+            "role": "ext",
+            "zh": "职员把收据装进袋子里，然后交给了经理。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/paʊtʃ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pouches": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小袋子；小包",
+          "en": "a small bag, especially one used for carrying small things"
+        },
+        "sentences": [
+          {
+            "en": "She keeps her keys in a small pouch.",
+            "role": "basic",
+            "zh": "她把钥匙放在一个小袋子里。"
+          },
+          {
+            "en": "The hikers carried their snacks in waterproof pouches.",
+            "role": "ext",
+            "zh": "徒步旅行者把零食装在水袋里。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/paʊtʃ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pouf": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蒲团；软垫凳",
+          "en": "a soft, round cushion or low padded seat"
+        },
+        "sentences": [
+          {
+            "en": "She put a pouf beside the sofa.",
+            "role": "basic",
+            "zh": "她在沙发旁边放了一个蒲团。"
+          },
+          {
+            "en": "The living room was furnished with a small pouf and two armchairs.",
+            "role": "ext",
+            "zh": "客厅里摆着一个小蒲团和两把扶手椅。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/puːf/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "poulterer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "家禽贩；禽肉商",
+          "en": "a person who sells poultry and poultry meat"
+        },
+        "sentences": [
+          {
+            "en": "The poulterer sells fresh chicken and duck.",
+            "role": "basic",
+            "zh": "这位家禽贩出售新鲜的鸡肉和鸭肉。"
+          },
+          {
+            "en": "Before the holiday, the local poulterer received many orders for turkeys.",
+            "role": "ext",
+            "zh": "节日前，当地的家禽贩收到了许多火鸡订单。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpəʊltərə(r)/",
+      "us": "/ˈpoʊltərər/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "poultice": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "泥敷剂；泥罨剂；膏药",
+          "en": "a soft, moist mass of herbs or other material applied to the skin to reduce pain or swelling"
+        },
+        "sentences": [
+          {
+            "en": "The nurse put a warm poultice on his sore knee.",
+            "role": "basic",
+            "zh": "护士在他的疼痛膝盖上敷了一块温热的泥敷剂。"
+          },
+          {
+            "en": "In traditional medicine, a poultice made from crushed herbs was often used to soothe swelling and draw out infection.",
+            "role": "ext",
+            "zh": "在传统医学中，用捣碎的草药制成的泥敷剂常被用来缓解肿胀并帮助排出感染。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpəʊltɪs/",
+      "us": "/ˈpoʊltɪs/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "poultices": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "膏药，敷药（poultice 的复数）",
+          "en": "soft, moist masses of herbs or other material applied to the skin to reduce pain or swelling; plural of poultice"
+        },
+        "sentences": [
+          {
+            "en": "The nurse put warm poultices on his sore back.",
+            "role": "basic",
+            "zh": "护士在他疼痛的背上敷了温热的膏药。"
+          },
+          {
+            "en": "In the past, people often used herbal poultices to treat minor injuries at home.",
+            "role": "ext",
+            "zh": "过去，人们常在家用草药敷药处理小伤。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpəʊltɪsɪz/",
+      "us": "/ˈpoʊltɪsɪz/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "poultry": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "家禽（如鸡、鸭、鹅等，供肉或蛋用）",
+          "en": "birds such as chickens, ducks, and geese kept for their meat or eggs"
+        },
+        "sentences": [
+          {
+            "en": "The farm raises poultry and pigs.",
+            "role": "basic",
+            "zh": "这个农场饲养家禽和猪。"
+          },
+          {
+            "en": "Higher welfare standards for poultry can improve animal health, although they may increase production costs.",
+            "role": "ext",
+            "zh": "提高家禽福利标准可以改善动物健康，但可能增加生产成本。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpəʊltri/",
+      "us": "/ˈpoʊltri/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "pounce": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "猛扑；突然袭击",
+          "en": "to jump or move suddenly toward someone or something in order to attack or catch them"
+        },
+        "sentences": [
+          {
+            "en": "Cats pounce on the toy mouse.",
+            "role": "basic",
+            "zh": "猫猛扑向玩具老鼠。"
+          },
+          {
+            "en": "News outlets often pounce on minor errors, distracting audiences from more important policy debates.",
+            "role": "ext",
+            "zh": "新闻媒体常常抓住小错误不放，使受众忽略更重要的政策讨论。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/paʊns/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "pounced": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "猛扑；猛然攫取（尤指猎物）",
+          "en": "to jump or move suddenly to attack or seize something"
+        },
+        "sentences": [
+          {
+            "en": "The cat pounced on the mouse.",
+            "role": "basic",
+            "zh": "猫猛扑向老鼠。"
+          },
+          {
+            "en": "The reporter pounced on the chance to interview the famous writer.",
+            "role": "ext",
+            "zh": "记者抓住机会采访了那位著名作家。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/paʊns/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pounces": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "猛扑；突然袭击",
+          "en": "to jump or move suddenly toward someone or something in order to attack or catch them"
+        },
+        "sentences": [
+          {
+            "en": "The cat pounces on the toy mouse.",
+            "role": "basic",
+            "zh": "那只猫猛扑向玩具老鼠。"
+          },
+          {
+            "en": "The hawk pounced on its prey before it could escape.",
+            "role": "ext",
+            "zh": "那只鹰在猎物逃走之前猛扑了上去。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/paʊns/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pouncing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "猛扑；猛击（pounce 的现在分词）",
+          "en": "the present participle of pounce; leaping or springing suddenly to attack or seize"
+        },
+        "sentences": [
+          {
+            "en": "The cat is pouncing on the toy mouse.",
+            "role": "basic",
+            "zh": "那只猫正猛扑向玩具老鼠。"
+          },
+          {
+            "en": "After waiting quietly by the hole, the fox was pouncing on its prey before it could escape.",
+            "role": "ext",
+            "zh": "狐狸在洞口静静等待后，趁猎物还没来得及逃跑就猛扑了上去。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpaʊnsɪŋ/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pound": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "猛击；连续重击",
+          "en": "to hit something with great force, often repeatedly"
+        },
+        "sentences": [
+          {
+            "en": "Waves pound the rocks during a big storm.",
+            "role": "basic",
+            "zh": "大风暴期间，海浪猛烈拍打着岩石。"
+          },
+          {
+            "en": "The boxer pounded his opponent with a series of heavy blows.",
+            "role": "ext",
+            "zh": "拳击手用一连串重拳猛击对手。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "英镑；磅（重量单位）",
+          "en": "the British unit of money, or a unit of weight equal to about 0.45 kilograms"
+        },
+        "sentences": [
+          {
+            "en": "I bought this bag of apples for one pound.",
+            "role": "basic",
+            "zh": "我花了一英镑买了这袋苹果。"
+          },
+          {
+            "en": "A weaker pound can attract international tourists, but it also raises the cost of imported goods.",
+            "role": "ext",
+            "zh": "英镑贬值可以吸引国际游客，但也会提高进口商品的成本。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/paʊnd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "pounded": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（心脏）剧烈跳动；连续重击；捣碎（pound 的过去式和过去分词）",
+          "en": "to beat or hit repeatedly with force; (of the heart) to beat very fast and strongly; to crush something into a soft mass (past tense and past participle of pound)"
+        },
+        "sentences": [
+          {
+            "en": "My heart pounded after I ran up the stairs.",
+            "role": "basic",
+            "zh": "我跑上楼梯后，心脏剧烈地跳动。"
+          },
+          {
+            "en": "The heavy rain pounded on the roof all night, making it hard to sleep.",
+            "role": "ext",
+            "zh": "大雨整夜猛烈地敲打着屋顶，让人难以入睡。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/paʊnd/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pounding": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "猛烈的敲打；强烈的跳动",
+          "en": "a heavy repeated hitting or beating; a strong, regular throbbing"
+        },
+        "sentences": [
+          {
+            "en": "I could hear the pounding of the rain on the roof.",
+            "role": "basic",
+            "zh": "我能听到雨点猛烈敲打屋顶的声音。"
+          },
+          {
+            "en": "After running up the stairs, she felt a pounding in her chest.",
+            "role": "ext",
+            "zh": "跑上楼梯后，她感到胸口怦怦直跳。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpaʊndɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "poundings": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "连续重击；猛击（常指反复、猛烈地敲打）",
+          "en": "repeated heavy blows or hits, especially loud or forceful ones"
+        },
+        "sentences": [
+          {
+            "en": "The poundings on the door woke everyone in the house.",
+            "role": "basic",
+            "zh": "门上连续的猛敲声把屋里所有人都吵醒了。"
+          },
+          {
+            "en": "After hours of poundings from the waves, the old wooden boat began to leak.",
+            "role": "ext",
+            "zh": "经过海浪数小时的连续拍打，那艘旧木船开始漏水了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpaʊndɪŋz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pounds": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "磅（质量或重量的单位，在英国和美国使用）",
+          "en": "a unit of weight equal to about 0.45 kilograms, used especially in the UK and the US"
+        },
+        "sentences": [
+          {
+            "en": "The baby weighs seven pounds.",
+            "role": "basic",
+            "zh": "这个婴儿重七磅。"
+          },
+          {
+            "en": "She bought three pounds of apples at the market.",
+            "role": "ext",
+            "zh": "她在市场上买了三磅苹果。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/paʊndz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pour": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "倒出；倾倒",
+          "en": "to make a liquid flow from a container"
+        },
+        "sentences": [
+          {
+            "en": "Pour the milk into the cup.",
+            "role": "basic",
+            "zh": "她把温牛奶倒进一个蓝色的大杯子里。"
+          },
+          {
+            "en": "When factories pour untreated waste into rivers, they threaten aquatic ecosystems and nearby communities' drinking water.",
+            "role": "ext",
+            "zh": "工厂将未经处理的废弃物排入河流时，会威胁水生生态系统及附近社区的饮用水安全。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/pɔː/",
+      "us": "/pɔːr/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "poured": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "倾倒；倒出；涌出",
+          "en": "to cause a liquid to flow from a container; to flow or come out in large amounts"
+        },
+        "sentences": [
+          {
+            "en": "She poured some milk into the glass.",
+            "role": "basic",
+            "zh": "她往杯子里倒了一些牛奶。"
+          },
+          {
+            "en": "After the heavy rain, water poured down the street and into the drains.",
+            "role": "ext",
+            "zh": "大雨过后，水顺着街道涌进下水道。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/pɔːd/",
+      "us": "/pɔːrd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pouring": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "倾泻；倾注；下大雨；倒；灌",
+          "en": "flowing or falling heavily; the present participle of pour"
+        },
+        "sentences": [
+          {
+            "en": "It is pouring outside, so take an umbrella.",
+            "role": "basic",
+            "zh": "外面正下着大雨，所以带把伞吧。"
+          },
+          {
+            "en": "She stood by the window, watching the rain pouring down the glass.",
+            "role": "ext",
+            "zh": "她站在窗边，看着雨水顺着玻璃倾泻而下。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpɔːrɪŋ/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pours": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "倒；倾泻；流出",
+          "en": "to cause a liquid to flow from a container, or to flow quickly"
+        },
+        "sentences": [
+          {
+            "en": "She pours milk into the cup.",
+            "role": "basic",
+            "zh": "她把牛奶倒进杯子里。"
+          },
+          {
+            "en": "Rain poured down all afternoon, so we stayed indoors.",
+            "role": "ext",
+            "zh": "整个下午大雨倾盆，所以我们待在室内。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/pɔː/",
+      "us": "/pɔːr/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pout": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（恼怒或性感地）撅嘴；撅着嘴说",
+          "en": "to push out your lips, especially because you are annoyed or want to look attractive; to say something with a pout"
+        },
+        "sentences": [
+          {
+            "en": "The little girl pouted because she could not have any ice cream.",
+            "role": "basic",
+            "zh": "小女孩因为吃不到冰淇淋而撅起了嘴。"
+          },
+          {
+            "en": "She pouted and turned away when her brother teased her in front of the guests.",
+            "role": "ext",
+            "zh": "哥哥在客人面前取笑她时，她撅起嘴转过身去。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/paʊt/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pouted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "噘起（嘴唇）；噘嘴（pout 的过去式和过去分词）",
+          "en": "pushed the lips forward, especially to show displeasure; past tense and past participle of pout"
+        },
+        "sentences": [
+          {
+            "en": "The little girl pouted when she could not have another cookie.",
+            "role": "basic",
+            "zh": "小女孩吃不到另一块饼干时噘起了嘴。"
+          },
+          {
+            "en": "He pouted for a moment, then laughed and apologized for being so stubborn.",
+            "role": "ext",
+            "zh": "他噘了一会儿嘴，随后笑着为自己太固执而道歉。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpaʊtɪd/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "poutine": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "肉汁奶酪薯条（加拿大特色食品）",
+          "en": "a Canadian dish of French fries topped with cheese curds and gravy"
+        },
+        "sentences": [
+          {
+            "en": "Poutine is a popular dish in Canada.",
+            "role": "basic",
+            "zh": "肉汁奶酪薯条是加拿大很受欢迎的一道菜。"
+          },
+          {
+            "en": "After the hockey game, we shared a large plate of poutine at a small restaurant.",
+            "role": "ext",
+            "zh": "冰球比赛结束后，我们在一家小餐馆分享了一大盘肉汁奶酪薯条。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/puːˈtiːn/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pouting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "噘嘴的；生气的",
+          "en": "pushing the lips forward, especially to show anger or displeasure"
+        },
+        "sentences": [
+          {
+            "en": "The little boy sat there with a pouting face.",
+            "role": "basic",
+            "zh": "那个小男孩坐在那里，一脸不高兴地噘着嘴。"
+          },
+          {
+            "en": "She left the room with a pouting expression after losing the argument.",
+            "role": "ext",
+            "zh": "争论输了之后，她噘着嘴、一脸不悦地离开了房间。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpaʊtɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pouts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "撅嘴（表示不高兴或生气）",
+          "en": "to push out your lips, especially to show that you are unhappy or annoyed"
+        },
+        "sentences": [
+          {
+            "en": "The little boy pouts when he cannot have ice cream.",
+            "role": "basic",
+            "zh": "这个小男孩吃不到冰淇淋时就撅嘴。"
+          },
+          {
+            "en": "Whenever she feels ignored, she pouts for a few minutes before telling us what is wrong.",
+            "role": "ext",
+            "zh": "每当她觉得自己被忽视时，就会先撅几分钟嘴，然后才告诉我们出了什么事。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/paʊts/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

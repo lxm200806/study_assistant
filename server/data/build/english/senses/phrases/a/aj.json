@@ -1,0 +1,463 @@
+{
+  "a jacket": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一件夹克；一件短外套",
+          "en": "a short coat, usually worn outdoors"
+        },
+        "sentences": [
+          {
+            "en": "He is wearing a jacket.",
+            "role": "basic",
+            "zh": "他穿着一件夹克。"
+          },
+          {
+            "en": "Take a jacket with you because it may get cold this evening.",
+            "role": "ext",
+            "zh": "带上一件夹克，因为今晚可能会变冷。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə ˈdʒækɪt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a janitor": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "看门人；清洁工",
+          "en": "a person whose job is to clean and take care of a building"
+        },
+        "sentences": [
+          {
+            "en": "A janitor cleans the school every evening.",
+            "role": "basic",
+            "zh": "一名清洁工每天晚上打扫学校。"
+          },
+          {
+            "en": "The office hired a janitor to keep the building clean and safe.",
+            "role": "ext",
+            "zh": "办公室雇了一名清洁工来保持大楼干净和安全。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈdʒænɪtə/",
+      "us": "/ə ˈdʒænɪtɚ/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a jar of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一罐（的量）",
+          "en": "a container of a particular amount, or the amount it holds"
+        },
+        "sentences": [
+          {
+            "en": "She bought a jar of honey at the shop.",
+            "role": "basic",
+            "zh": "她在商店买了一罐蜂蜜。"
+          },
+          {
+            "en": "We keep a jar of homemade jam in the cupboard for breakfast.",
+            "role": "ext",
+            "zh": "我们在橱柜里放着一罐自制果酱，供早餐时吃。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə dʒɑːr ɒv/",
+      "us": "/ə dʒɑːr əv/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a jar of honey": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一罐蜂蜜",
+          "en": "a jar containing honey"
+        },
+        "sentences": [
+          {
+            "en": "She bought a jar of honey at the shop.",
+            "role": "basic",
+            "zh": "她在商店买了一罐蜂蜜。"
+          },
+          {
+            "en": "We keep a jar of honey in the kitchen for tea and breakfast.",
+            "role": "ext",
+            "zh": "我们在厨房里放着一罐蜂蜜，用来泡茶和吃早餐。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə dʒɑːr əv ˈhʌni/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a jar of jam": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一罐果酱",
+          "en": "a container filled with jam, a sweet spread made from fruit"
+        },
+        "sentences": [
+          {
+            "en": "She bought a jar of jam at the supermarket.",
+            "role": "basic",
+            "zh": "她在超市买了一罐果酱。"
+          },
+          {
+            "en": "We finished a jar of jam in less than a week because the children loved it on toast.",
+            "role": "ext",
+            "zh": "我们不到一周就吃完了一罐果酱，因为孩子们喜欢把它涂在吐司上。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə dʒɑːr əv dʒæm/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a jar of peanut butter": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一罐花生酱",
+          "en": "a jar containing peanut butter"
+        },
+        "sentences": [
+          {
+            "en": "I bought a jar of peanut butter at the supermarket.",
+            "role": "basic",
+            "zh": "我在超市买了一罐花生酱。"
+          },
+          {
+            "en": "She keeps a jar of peanut butter in the cupboard for quick breakfasts.",
+            "role": "ext",
+            "zh": "她在橱柜里放着一罐花生酱，方便快速做早餐。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə dʒɑːr əv ˈpiːnʌt ˈbʌtə/",
+      "us": "/ə dʒɑːr əv ˈpiːnʌt ˈbʌtər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a jellyfish": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "水母",
+          "en": "a soft sea animal with a bell-shaped body and long trailing tentacles"
+        },
+        "sentences": [
+          {
+            "en": "We saw a jellyfish in the sea.",
+            "role": "basic",
+            "zh": "我们在海里看到了一只水母。"
+          },
+          {
+            "en": "A jellyfish can sting swimmers, so it is best to stay away from it.",
+            "role": "ext",
+            "zh": "水母会蜇游泳的人，所以最好离它远一点。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə ˈdʒeliˌfɪʃ/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a jet fighter": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "喷气式战斗机",
+          "en": "a military aircraft powered by a jet engine and designed for fighting"
+        },
+        "sentences": [
+          {
+            "en": "A jet fighter flew over the city.",
+            "role": "basic",
+            "zh": "一架喷气式战斗机飞过了城市上空。"
+          },
+          {
+            "en": "The museum displays a jet fighter from the 1960s, and visitors can learn how it was used in combat.",
+            "role": "ext",
+            "zh": "博物馆展出一架20世纪60年代的喷气式战斗机，参观者可以了解它在战斗中的用途。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈdʒet ˈfaɪtə(r)/",
+      "us": "/ˈdʒet ˈfaɪtər/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a jewellery shop": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "珠宝店",
+          "en": "a shop that sells jewellery"
+        },
+        "sentences": [
+          {
+            "en": "There is a jewellery shop near my home.",
+            "role": "basic",
+            "zh": "我家附近有一家珠宝店。"
+          },
+          {
+            "en": "She stopped at a jewellery shop to look for a birthday present for her mother.",
+            "role": "ext",
+            "zh": "她在一家珠宝店停下来，想给妈妈挑一份生日礼物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈdʒuːəlri ʃɒp/",
+      "us": "/ə ˈdʒuːəlri ʃɑːp/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a job as a secretary": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一份秘书工作",
+          "en": "a position working as a secretary"
+        },
+        "sentences": [
+          {
+            "en": "She found a job as a secretary in a small office.",
+            "role": "basic",
+            "zh": "她在一家小办公室找到了一份秘书工作。"
+          },
+          {
+            "en": "After finishing her training, she applied for a job as a secretary at a local company.",
+            "role": "ext",
+            "zh": "完成培训后，她申请了当地一家公司的秘书职位。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə dʒɒb æz ə ˈsekrətri/",
+      "us": "/ə dʒɑːb æz ə ˈsekrəteri/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a jogging trail": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "慢跑道；慢跑小径",
+          "en": "a path or route used for jogging"
+        },
+        "sentences": [
+          {
+            "en": "There is a jogging trail near my home.",
+            "role": "basic",
+            "zh": "我家附近有一条慢跑道。"
+          },
+          {
+            "en": "The park's jogging trail is shaded by tall trees, making it a pleasant place to exercise in summer.",
+            "role": "ext",
+            "zh": "公园的慢跑道被高大的树木遮荫，是夏天锻炼的好去处。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈdʒɒɡɪŋ treɪl/",
+      "us": "/ə ˈdʒɑːɡɪŋ treɪl/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a jug of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一壶（的量）",
+          "en": "a container filled with a jug's amount of liquid"
+        },
+        "sentences": [
+          {
+            "en": "She put a jug of water on the table.",
+            "role": "basic",
+            "zh": "她把一壶水放在桌子上。"
+          },
+          {
+            "en": "The waiter brought us a jug of lemonade for the whole family.",
+            "role": "ext",
+            "zh": "服务员给我们全家端来了一壶柠檬水。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə dʒʌɡ ɒv/",
+      "us": "/ə dʒʌɡ ʌv/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a jump rope": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一根跳绳",
+          "en": "a rope used for skipping, especially one with handles"
+        },
+        "sentences": [
+          {
+            "en": "She bought a jump rope for her daughter.",
+            "role": "basic",
+            "zh": "她给女儿买了一根跳绳。"
+          },
+          {
+            "en": "The coach told the students to bring a jump rope to practice.",
+            "role": "ext",
+            "zh": "教练让学生们带一根跳绳来训练。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə dʒʌmp rəʊp/",
+      "us": "/ə dʒʌmp roʊp/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a jumper": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "套头毛衣",
+          "en": "a knitted piece of clothing for the upper body, usually with long sleeves and no front opening"
+        },
+        "sentences": [
+          {
+            "en": "She is wearing a jumper today.",
+            "role": "basic",
+            "zh": "她今天穿着一件套头毛衣。"
+          },
+          {
+            "en": "It was cold in the classroom, so he put on a jumper before the lesson started.",
+            "role": "ext",
+            "zh": "教室里很冷，所以他在上课前穿上了一件套头毛衣。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈdʒʌmpə/",
+      "us": "/ə ˈdʒʌmpɚ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a jungle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一片丛林",
+          "en": "an area of dense tropical forest"
+        },
+        "sentences": [
+          {
+            "en": "We saw a jungle on the map.",
+            "role": "basic",
+            "zh": "我们在地图上看到了一片丛林。"
+          },
+          {
+            "en": "The explorers spent three days crossing a jungle full of strange plants and insects.",
+            "role": "ext",
+            "zh": "探险者们花了三天时间穿越一片长满奇特植物和昆虫的丛林。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈdʒʌŋɡl/",
+      "us": "/ə ˈdʒʌŋɡəl/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

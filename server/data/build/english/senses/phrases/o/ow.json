@@ -1,0 +1,642 @@
+{
+  "ow help": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "哎呦！救命！",
+          "en": "used to express sudden pain and a call for help"
+        },
+        "sentences": [
+          {
+            "en": "Ow! Help! I hurt my foot.",
+            "role": "basic",
+            "zh": "哎呦！救命！我的脚受伤了。"
+          }
+        ],
+        "pos": "interj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aʊ help/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "owe it all to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "把……完全归功于；认为……全靠……",
+          "en": "to say that someone or something is completely responsible for one's success or achievement"
+        },
+        "sentences": [
+          {
+            "en": "I owe it all to my parents.",
+            "role": "basic",
+            "zh": "我把这一切都归功于我的父母。"
+          },
+          {
+            "en": "She owes it all to her teacher, who encouraged her to keep studying.",
+            "role": "ext",
+            "zh": "她把这一切都归功于她的老师，是老师鼓励她继续学习。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈəʊ ɪt ɔːl tuː/",
+      "us": "/ˈoʊ ɪt ɔːl tuː/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "owe money": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "欠钱；欠款",
+          "en": "to be in debt; to have money that one must pay back"
+        },
+        "sentences": [
+          {
+            "en": "I owe money to my friend.",
+            "role": "basic",
+            "zh": "我欠我朋友钱。"
+          },
+          {
+            "en": "He owes money to several people, so he is trying to spend less.",
+            "role": "ext",
+            "zh": "他欠好几个人钱，所以他正尽量少花钱。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əʊ ˈmʌni/",
+      "us": "/oʊ ˈmʌni/"
+    },
+    "topic": "economy",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "owe one's thanks to sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "感谢某人；应该向某人表示感谢",
+          "en": "to feel grateful to someone and want to thank them for something"
+        },
+        "sentences": [
+          {
+            "en": "I owe my thanks to my teacher for her help.",
+            "role": "basic",
+            "zh": "我应该感谢老师对我的帮助。"
+          },
+          {
+            "en": "After the rescue, the whole village owed its thanks to the young doctor who had worked through the night.",
+            "role": "ext",
+            "zh": "救援之后，整个村子都应该感谢那位通宵工作的年轻医生。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əʊ wʌnz θæŋks tuː ˈsʌmbədi/",
+      "us": "/oʊ wʌnz θæŋks tuː ˈsʌmbədi/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "owe sb sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "欠某人某物",
+          "en": "to be in debt to someone for something"
+        },
+        "sentences": [
+          {
+            "en": "I owe my friend ten dollars.",
+            "role": "basic",
+            "zh": "我欠我朋友十美元。"
+          },
+          {
+            "en": "She still owes her brother the money she borrowed last month.",
+            "role": "ext",
+            "zh": "她仍然欠她哥哥上个月借的钱。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əʊ ˈsʌmbədi ˈsʌmθɪŋ/",
+      "us": "/oʊ ˈsʌmbədi ˈsʌmθɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "owe sb. sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "欠（某人）钱；欠（某人）人情",
+          "en": "to be under obligation to give someone money or something else, such as thanks or a favour"
+        },
+        "sentences": [
+          {
+            "en": "I owe my friend ten dollars.",
+            "role": "basic",
+            "zh": "我欠我朋友十美元。"
+          },
+          {
+            "en": "After he helped me move house, I owe him a big favour.",
+            "role": "ext",
+            "zh": "他帮我搬家后，我欠他一个大人情。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əʊ ˈsʌmbədi ˈsʌmθɪŋ/",
+      "us": "/oʊ ˈsʌmbədi ˈsʌmθɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "owe sth to sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "欠某人某物；把某事归功于某人",
+          "en": "to be indebted to someone for something, or to attribute something to someone"
+        },
+        "sentences": [
+          {
+            "en": "I owe this book to my teacher.",
+            "role": "basic",
+            "zh": "这本书是我向老师借的。"
+          },
+          {
+            "en": "She owes her success to hard work and the support of her family.",
+            "role": "ext",
+            "zh": "她把成功归功于努力工作和家人的支持。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əʊ ˈsʌmθɪŋ tə ˈsʌmbədi/",
+      "us": "/oʊ ˈsʌmθɪŋ tə ˈsʌmbədi/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "owe sth. to sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "把…归功于（某人）；欠（某人）…",
+          "en": "to be grateful to someone for something, or to be in debt to someone for something"
+        },
+        "sentences": [
+          {
+            "en": "I owe my success to my parents.",
+            "role": "basic",
+            "zh": "我把我的成功归功于我的父母。"
+          },
+          {
+            "en": "She owes her fluency in English to years of practice abroad.",
+            "role": "ext",
+            "zh": "她英语流利，要归功于多年在国外的练习。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əʊ ˈsʌmθɪŋ tuː ˈsʌmbədi/",
+      "us": "/oʊ ˈsʌmθɪŋ tuː ˈsʌmbədi/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "owe success to sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "把成功归功于某人",
+          "en": "to say that someone is responsible for one's success"
+        },
+        "sentences": [
+          {
+            "en": "She owes her success to her teacher.",
+            "role": "basic",
+            "zh": "她把自己的成功归功于她的老师。"
+          },
+          {
+            "en": "The young athlete owes his success to the coach who trained him for years.",
+            "role": "ext",
+            "zh": "这位年轻运动员把自己的成功归功于多年来训练他的教练。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əʊ səkˈses tuː ˈsʌmbədi/",
+      "us": "/oʊ səkˈses tuː ˈsʌmbədi/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "owe to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "欠；归功于",
+          "en": "to be in debt to someone for something; to be indebted to someone or something for a benefit or achievement"
+        },
+        "sentences": [
+          {
+            "en": "I owe ten dollars to my sister.",
+            "role": "basic",
+            "zh": "我欠我姐姐十美元。"
+          },
+          {
+            "en": "She owes her success to hard work and the support of her family.",
+            "role": "ext",
+            "zh": "她把成功归功于努力工作和家人的支持。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əʊ tuː/",
+      "us": "/oʊ tuː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "owen smith": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "欧文·史密斯（人名）",
+          "en": "a personal name, Owen Smith"
+        },
+        "sentences": [
+          {
+            "en": "Owen Smith is my new teacher.",
+            "role": "basic",
+            "zh": "欧文·史密斯是我的新老师。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈəʊən smɪθ/",
+      "us": "/ˈoʊən smɪθ/"
+    },
+    "topic": "uncategorized",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "owing to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "由于；因为",
+          "en": "because of; as a result of"
+        },
+        "sentences": [
+          {
+            "en": "The game was canceled owing to the rain.",
+            "role": "basic",
+            "zh": "由于下雨，比赛取消了。"
+          },
+          {
+            "en": "Owing to the heavy traffic, we arrived at the airport much later than planned.",
+            "role": "ext",
+            "zh": "由于交通拥堵，我们到达机场的时间比计划晚了很多。"
+          }
+        ],
+        "pos": "prep. phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈəʊɪŋ tuː/",
+      "us": "/ˈoʊɪŋ tuː/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "own a laptop": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拥有一台笔记本电脑",
+          "en": "to have a laptop of one's own"
+        },
+        "sentences": [
+          {
+            "en": "I own a laptop for my online classes.",
+            "role": "basic",
+            "zh": "我有一台笔记本电脑用于上网课。"
+          },
+          {
+            "en": "Since she started working from home, she has owned a laptop that she uses for both work and study.",
+            "role": "ext",
+            "zh": "自从开始居家办公以来，她就拥有一台笔记本电脑，既用于工作也用于学习。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əʊn ə ˈlæptɒp/",
+      "us": "/oʊn ə ˈlæptɑːp/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "own brand": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指连锁超市通常较为廉价的）自有品牌，自家品牌",
+          "en": "a product sold under a store's own name, usually cheaper than other brands"
+        },
+        "sentences": [
+          {
+            "en": "This supermarket's own brand of milk is cheaper than the famous brand.",
+            "role": "basic",
+            "zh": "这家超市的自有品牌牛奶比名牌牛奶便宜。"
+          },
+          {
+            "en": "Many shoppers now choose own brand products because they offer good value for money.",
+            "role": "ext",
+            "zh": "如今许多购物者选择自有品牌产品，因为它们性价比高。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əʊn brænd/",
+      "us": "/oʊn brænd/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "own brands": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自有品牌（零售商或企业自己拥有并销售的商品品牌）",
+          "en": "brands that a retailer or company owns and sells itself"
+        },
+        "sentences": [
+          {
+            "en": "This supermarket sells its own brands at lower prices.",
+            "role": "basic",
+            "zh": "这家超市以更低的价格销售自有品牌商品。"
+          },
+          {
+            "en": "Many shoppers now choose own brands because they offer good value for money.",
+            "role": "ext",
+            "zh": "如今许多购物者选择自有品牌，因为它们性价比高。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əʊn brændz/",
+      "us": "/oʊn brændz/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "own goal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乌龙球；无意中伤害自身利益的行为",
+          "en": "a goal scored accidentally into one's own team's net; an action that unintentionally harms one's own interests"
+        },
+        "sentences": [
+          {
+            "en": "The defender scored an own goal in the last minute.",
+            "role": "basic",
+            "zh": "那名后卫在最后一分钟打进了一个乌龙球。"
+          },
+          {
+            "en": "By refusing to compromise, the party scored an own goal and lost public support.",
+            "role": "ext",
+            "zh": "该党因拒绝妥协而做了件损害自身利益的事，失去了公众支持。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌəʊn ˈɡəʊl/",
+      "us": "/ˌoʊn ˈɡoʊl/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "own goals": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乌龙球（复数）",
+          "en": "goals scored accidentally by a player against their own team"
+        },
+        "sentences": [
+          {
+            "en": "The team lost the match because of two own goals.",
+            "role": "basic",
+            "zh": "这支球队因为两个乌龙球输掉了比赛。"
+          },
+          {
+            "en": "Own goals can change the mood of a game, especially when they happen late in the match.",
+            "role": "ext",
+            "zh": "乌龙球会改变比赛的走势，尤其是发生在比赛末段时。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əʊn ɡəʊlz/",
+      "us": "/oʊn ɡoʊlz/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "own label": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自有品牌（零售商以自己品牌销售的商品）",
+          "en": "a product sold under a retailer's own brand name rather than a manufacturer's"
+        },
+        "sentences": [
+          {
+            "en": "This supermarket sells its own label milk.",
+            "role": "basic",
+            "zh": "这家超市销售自有品牌的牛奶。"
+          },
+          {
+            "en": "Many shoppers choose own label products because they are cheaper than famous brands.",
+            "role": "ext",
+            "zh": "许多购物者选择自有品牌产品，因为它们比知名品牌便宜。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əʊn ˈleɪbl/",
+      "us": "/oʊn ˈleɪbl/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "own labels": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自有品牌标签（零售商或企业用于自有品牌商品的标签）",
+          "en": "labels used by a retailer or company for its own-brand products"
+        },
+        "sentences": [
+          {
+            "en": "The supermarket uses own labels on its cheaper products.",
+            "role": "basic",
+            "zh": "这家超市在较便宜的商品上使用自有品牌标签。"
+          },
+          {
+            "en": "Many shoppers choose products with own labels because they offer good value for money.",
+            "role": "ext",
+            "zh": "许多购物者选择带有自有品牌标签的商品，因为它们物有所值。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əʊn ˈleɪblz/",
+      "us": "/oʊn ˈleɪblz/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "own up to something": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "承认某事（尤指错误或过失）",
+          "en": "to admit that you have done something wrong or made a mistake"
+        },
+        "sentences": [
+          {
+            "en": "He finally owned up to breaking the window.",
+            "role": "basic",
+            "zh": "他最终承认打破了窗户。"
+          },
+          {
+            "en": "If you own up to the mistake now, your teacher will respect you more than if you try to hide it.",
+            "role": "ext",
+            "zh": "如果你现在承认错误，老师会比你想方设法隐瞒时更尊重你。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əʊn ʌp tə ˈsʌmθɪŋ/",
+      "us": "/oʊn ʌp tə ˈsʌmθɪŋ/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "owned a laptop": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "曾拥有一台笔记本电脑",
+          "en": "had a laptop in the past"
+        },
+        "sentences": [
+          {
+            "en": "She owned a laptop when she was in college.",
+            "role": "basic",
+            "zh": "她上大学时曾拥有一台笔记本电脑。"
+          },
+          {
+            "en": "Before the company gave him a new computer, he owned a laptop that was too old to run the latest software.",
+            "role": "ext",
+            "zh": "在公司给他配新电脑之前，他曾拥有一台笔记本电脑，但那台电脑太旧，无法运行最新软件。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əʊnd ə ˈlæptɒp/",
+      "us": "/oʊnd ə ˈlæptɑːp/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

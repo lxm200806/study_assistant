@@ -1,0 +1,155 @@
+{
+  "ewe": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "母羊",
+          "en": "a female sheep"
+        },
+        "sentences": [
+          {
+            "en": "The ewe is eating grass in the field.",
+            "role": "basic",
+            "zh": "那只母羊正在田里吃草。"
+          },
+          {
+            "en": "The farmer kept the ewe with her lambs in a separate pen.",
+            "role": "ext",
+            "zh": "农夫把母羊和她的羊羔关在单独的圈里。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/juː/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ewell": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "尤厄尔（姓氏）；尤厄尔（地名）",
+          "en": "a surname or place name (proper noun)"
+        },
+        "sentences": [
+          {
+            "en": "Mr. Ewell lives next to the school.",
+            "role": "basic",
+            "zh": "尤厄尔先生住在学校旁边。"
+          },
+          {
+            "en": "The Ewell family has lived in this town for many years.",
+            "role": "ext",
+            "zh": "尤厄尔一家已经在这个小镇住了很多年。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈjuːəl/"
+    },
+    "topic": "uncategorized",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ewer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大口水壶；带柄和壶嘴的罐",
+          "en": "a large jug with a handle and a spout, used for holding and pouring water"
+        },
+        "sentences": [
+          {
+            "en": "The old ewer stood on the table beside the basin.",
+            "role": "basic",
+            "zh": "那个旧水壶放在盆旁边的桌子上。"
+          },
+          {
+            "en": "In the museum, visitors can see a silver ewer that was once used at royal banquets.",
+            "role": "ext",
+            "zh": "在博物馆里，参观者可以看到一只曾在皇家宴会上使用过的银水壶。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈjuːə(r)/",
+      "us": "/ˈjuɚ/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ewers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "水罐；执壶（尤指带柄和壶嘴、用于盛水或酒的壶，常成对出现）",
+          "en": "pitchers or jugs, especially decorative ones with a handle and spout, often used in pairs for water or wine"
+        },
+        "sentences": [
+          {
+            "en": "The museum displays two silver ewers from the eighteenth century.",
+            "role": "basic",
+            "zh": "博物馆展出了两把十八世纪的银质水罐。"
+          },
+          {
+            "en": "Before the banquet, servants filled the ewers with water and placed them at both ends of the table.",
+            "role": "ext",
+            "zh": "宴会开始前，仆人们把水罐装满水，放在长桌的两端。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈjuːəz/",
+      "us": "/ˈjuːərz/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ewes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "母羊",
+          "en": "a female sheep"
+        },
+        "sentences": [
+          {
+            "en": "The ewes stayed close to the lambs.",
+            "role": "basic",
+            "zh": "母羊们紧挨着小羊待着。"
+          },
+          {
+            "en": "Farmers often separate ewes from rams before lambing.",
+            "role": "ext",
+            "zh": "农民常常在产羔前把母羊和公羊分开。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/juː/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  }
+}

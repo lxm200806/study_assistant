@@ -1,0 +1,1005 @@
+{
+  "waikiki beach": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "威基基海滩（美国夏威夷檀香山著名海滩）",
+          "en": "a famous beach in Honolulu, Hawaii"
+        },
+        "sentences": [
+          {
+            "en": "Waikiki Beach is in Hawaii.",
+            "role": "basic",
+            "zh": "威基基海滩在夏威夷。"
+          },
+          {
+            "en": "Many visitors go to Waikiki Beach to swim and watch the sunset.",
+            "role": "ext",
+            "zh": "许多游客去威基基海滩游泳和看日落。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/waɪˈkiːkiː biːtʃ/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "wait a few days": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "等几天",
+          "en": "to wait for several days"
+        },
+        "sentences": [
+          {
+            "en": "Please wait a few days before you call us again.",
+            "role": "basic",
+            "zh": "请等几天再给我们打电话。"
+          },
+          {
+            "en": "If the package does not arrive, wait a few days and then contact the seller.",
+            "role": "ext",
+            "zh": "如果包裹没有送到，先等几天，然后再联系卖家。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/weɪt ə fjuː deɪz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "wait a minute": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "等一下；稍等（用于打断或请求对方暂停）",
+          "en": "used to ask someone to pause or wait briefly"
+        },
+        "sentences": [
+          {
+            "en": "Wait a minute, I need to find my keys.",
+            "role": "basic",
+            "zh": "等一下，我得找找我的钥匙。"
+          },
+          {
+            "en": "Wait a minute—did you say the meeting starts at eight?",
+            "role": "ext",
+            "zh": "等一下——你是说会议八点开始吗？"
+          }
+        ],
+        "pos": "interj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/weɪt ə ˈmɪnɪt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "wait a minute.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "等一下；稍等（也可表示“且慢，让我想想”）",
+          "en": "used to ask someone to wait briefly or to pause before saying or doing something"
+        },
+        "sentences": [
+          {
+            "en": "Wait a minute, I need to find my keys.",
+            "role": "basic",
+            "zh": "等一下，我得找找我的钥匙。"
+          },
+          {
+            "en": "Wait a minute—if the train leaves at eight, we should leave home by seven.",
+            "role": "ext",
+            "zh": "等一下——如果火车八点开，我们七点前就该出门。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/weɪt ə ˈmɪnɪt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "wait a moment": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "等一下；稍等片刻",
+          "en": "used to ask someone to wait for a short time"
+        },
+        "sentences": [
+          {
+            "en": "Wait a moment, please. I need to find my key.",
+            "role": "basic",
+            "zh": "请稍等一下，我需要找我的钥匙。"
+          },
+          {
+            "en": "Could you wait a moment while I check the schedule?",
+            "role": "ext",
+            "zh": "您能稍等片刻，让我查一下日程安排吗？"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/weɪt ə ˈməʊmənt/",
+      "us": "/weɪt ə ˈmoʊmənt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "wait a second": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "等一下；稍等片刻",
+          "en": "used to ask someone to pause briefly or wait for a short time"
+        },
+        "sentences": [
+          {
+            "en": "Wait a second, I need to find my keys.",
+            "role": "basic",
+            "zh": "等一下，我得找一下我的钥匙。"
+          },
+          {
+            "en": "Wait a second—did you just say the meeting has been moved to Friday?",
+            "role": "ext",
+            "zh": "等一下——你刚才说会议改到星期五了吗？"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/weɪt ə ˈsekənd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "wait and see": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "等着瞧；等待观察（先不采取行动，等事情发展后再决定）",
+          "en": "to wait for events to develop before taking action or making a decision"
+        },
+        "sentences": [
+          {
+            "en": "We don't know the result yet, so let's wait and see.",
+            "role": "basic",
+            "zh": "我们还不知道结果，所以先等着瞧吧。"
+          },
+          {
+            "en": "The company decided to wait and see how the new policy affected sales before changing its plan.",
+            "role": "ext",
+            "zh": "公司决定先观察新政策对销售的影响，再调整计划。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/weɪt ænd siː/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "wait and see.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "等等看；拭目以待",
+          "en": "to wait before making a decision or forming an opinion until more information is available"
+        },
+        "sentences": [
+          {
+            "en": "We don't know the result yet, so let's wait and see.",
+            "role": "basic",
+            "zh": "我们还不知道结果，所以先等等看吧。"
+          },
+          {
+            "en": "The company has not announced its new plan, so investors are waiting and seeing before they act.",
+            "role": "ext",
+            "zh": "公司尚未公布新计划，因此投资者在采取行动前都在观望。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/weɪt ænd siː/"
+    },
+    "topic": "thinking",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "wait for": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "等待；等候",
+          "en": "to stay somewhere or not do something until someone or something arrives or happens"
+        },
+        "sentences": [
+          {
+            "en": "Please wait for me at the school gate.",
+            "role": "basic",
+            "zh": "请在学校门口等我。"
+          },
+          {
+            "en": "We had to wait for the rain to stop before we could leave.",
+            "role": "ext",
+            "zh": "我们不得不等雨停了才能离开。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/weɪt fɔː(r)/",
+      "us": "/weɪt fɔːr/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "wait for a classmate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "等同学",
+          "en": "to stay somewhere until a classmate arrives"
+        },
+        "sentences": [
+          {
+            "en": "I wait for a classmate at the school gate.",
+            "role": "basic",
+            "zh": "我在校门口等同学。"
+          },
+          {
+            "en": "She often waits for a classmate after the last lesson so they can walk home together.",
+            "role": "ext",
+            "zh": "她经常在最后一节课后等同学，这样他们可以一起走回家。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/weɪt fɔː(r) ə ˈklɑːsmeɪt/",
+      "us": "/weɪt fɔːr ə ˈklæsmeɪt/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "wait for sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "等候某人；等待某人",
+          "en": "to stay somewhere until a particular person arrives or is ready"
+        },
+        "sentences": [
+          {
+            "en": "I will wait for you at the school gate.",
+            "role": "basic",
+            "zh": "我会在学校门口等你。"
+          },
+          {
+            "en": "We had to wait for the manager for nearly an hour before the meeting could start.",
+            "role": "ext",
+            "zh": "我们不得不等经理将近一个小时，会议才能开始。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/weɪt fɔː ˈsʌmbədi/",
+      "us": "/weɪt fɔːr ˈsʌmbədi/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "wait for sb to do": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "等待某人做某事",
+          "en": "to stay until someone does something"
+        },
+        "sentences": [
+          {
+            "en": "We are waiting for Tom to come home.",
+            "role": "basic",
+            "zh": "我们在等汤姆回家。"
+          },
+          {
+            "en": "The manager is waiting for the team to finish the report before making a decision.",
+            "role": "ext",
+            "zh": "经理正在等团队完成报告后再作决定。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/weɪt fə ˈsʌmbədi tə duː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "wait for sb. to do": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "等某人做…；等待某人做某事",
+          "en": "to stay until someone does something"
+        },
+        "sentences": [
+          {
+            "en": "I am waiting for my friend to come.",
+            "role": "basic",
+            "zh": "我在等我的朋友来。"
+          },
+          {
+            "en": "We waited for the manager to finish the meeting before we left.",
+            "role": "ext",
+            "zh": "我们等经理开完会才离开。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/weɪt fɔː ˈsʌmbədi tuː duː/",
+      "us": "/weɪt fɔːr ˈsʌmbədi tuː duː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "wait for the bus": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "等公交车",
+          "en": "to stay at a bus stop until a bus arrives"
+        },
+        "sentences": [
+          {
+            "en": "We wait for the bus every morning.",
+            "role": "basic",
+            "zh": "我们每天早上等公交车。"
+          },
+          {
+            "en": "It was raining, so we had to wait for the bus under a small shelter.",
+            "role": "ext",
+            "zh": "当时正在下雨，所以我们只好在一个小候车棚下等公交车。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/weɪt fə ðə bʌs/",
+      "us": "/weɪt fər ðə bʌs/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "wait for your turn": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "等候轮到你",
+          "en": "to wait until it is your turn to do something"
+        },
+        "sentences": [
+          {
+            "en": "Please wait for your turn in line.",
+            "role": "basic",
+            "zh": "请排队等候轮到你。"
+          },
+          {
+            "en": "The children were told to wait for their turn before using the computer.",
+            "role": "ext",
+            "zh": "孩子们被告知在使用电脑前要等候轮到自己。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/weɪt fɔː jɔː tɜːn/",
+      "us": "/weɪt fɔːr jʊr tɜːrn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "wait impatiently": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不耐烦地等待",
+          "en": "to wait in an annoyed or restless way"
+        },
+        "sentences": [
+          {
+            "en": "We had to wait impatiently for the bus.",
+            "role": "basic",
+            "zh": "我们不得不不耐烦地等公交车。"
+          },
+          {
+            "en": "The passengers waited impatiently at the gate as the flight was delayed again.",
+            "role": "ext",
+            "zh": "航班再次延误，乘客们在登机口不耐烦地等待着。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/weɪt ɪmˈpeɪʃəntli/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "wait in a queue": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "排队等候",
+          "en": "to stand in a line and wait for your turn"
+        },
+        "sentences": [
+          {
+            "en": "We have to wait in a queue for the bus.",
+            "role": "basic",
+            "zh": "我们得排队等公交车。"
+          },
+          {
+            "en": "Because the ticket office was short of staff, passengers had to wait in a queue for nearly half an hour.",
+            "role": "ext",
+            "zh": "由于售票处人手不足，乘客们不得不排队等了将近半个小时。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/weɪt ɪn ə kjuː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "wait in line": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "排队等候",
+          "en": "to stand in a queue and wait for your turn"
+        },
+        "sentences": [
+          {
+            "en": "We have to wait in line for the bus.",
+            "role": "basic",
+            "zh": "我们得排队等公交车。"
+          },
+          {
+            "en": "Passengers waited in line for nearly an hour before the ticket office opened.",
+            "role": "ext",
+            "zh": "售票处开门前，乘客们排了将近一个小时的队。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/weɪt ɪn laɪn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "wait on": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "服侍；招待（顾客）",
+          "en": "to serve food and drinks to customers, especially in a restaurant"
+        },
+        "sentences": [
+          {
+            "en": "A young waiter came to wait on us.",
+            "role": "basic",
+            "zh": "一位年轻的服务员过来招待我们。"
+          },
+          {
+            "en": "During the busy lunch hour, she had to wait on six tables at once.",
+            "role": "ext",
+            "zh": "在繁忙的午餐时段，她不得不同时招待六桌客人。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/weɪt ɒn/",
+      "us": "/weɪt ɑːn/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "wait on sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "服侍某人；伺候某人",
+          "en": "to serve or attend to someone, especially as a waiter or servant"
+        },
+        "sentences": [
+          {
+            "en": "A waiter came to wait on us at the table.",
+            "role": "basic",
+            "zh": "一位服务员过来在桌边为我们服务。"
+          },
+          {
+            "en": "During the busy dinner service, she had to wait on several tables at once.",
+            "role": "ext",
+            "zh": "在繁忙的晚餐时段，她不得不同时照应好几桌客人。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/weɪt ɒn ˈsʌmbədi/",
+      "us": "/weɪt ɑːn ˈsʌmbədi/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "wait outside in the line": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在外面排队等候",
+          "en": "to wait outside while standing in a line"
+        },
+        "sentences": [
+          {
+            "en": "Please wait outside in the line.",
+            "role": "basic",
+            "zh": "请在外面排队等候。"
+          },
+          {
+            "en": "We had to wait outside in the line for nearly an hour before the museum opened.",
+            "role": "ext",
+            "zh": "博物馆开门前，我们不得不在外面排队等了将近一个小时。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌweɪt aʊtˈsaɪd ɪn ðə ˈlaɪn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "wait patiently": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "耐心地等待",
+          "en": "to wait calmly without becoming annoyed or impatient"
+        },
+        "sentences": [
+          {
+            "en": "Please wait patiently for your turn.",
+            "role": "basic",
+            "zh": "请耐心等待轮到你。"
+          },
+          {
+            "en": "We had to wait patiently in line for over an hour because the ticket office was short-staffed.",
+            "role": "ext",
+            "zh": "由于售票处人手不足，我们不得不耐心排队等了一个多小时。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/weɪt ˈpeɪʃəntli/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "wait patiently to be seated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "耐心等待入座",
+          "en": "to wait calmly until one is given a seat"
+        },
+        "sentences": [
+          {
+            "en": "Please wait patiently to be seated.",
+            "role": "basic",
+            "zh": "请耐心等待入座。"
+          },
+          {
+            "en": "Guests are asked to wait patiently to be seated while the staff prepare the tables.",
+            "role": "ext",
+            "zh": "工作人员准备餐桌时，请客人耐心等待入座。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/weɪt ˈpeɪʃəntli tə bi ˈsiːtɪd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "wait upon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "侍候；服侍；招待",
+          "en": "to serve or attend to someone, especially as a servant or host"
+        },
+        "sentences": [
+          {
+            "en": "The young servant waited upon the old man at dinner.",
+            "role": "basic",
+            "zh": "晚餐时，年轻的仆人侍候着那位老人。"
+          },
+          {
+            "en": "In the past, wealthy families often had several servants to wait upon their guests.",
+            "role": "ext",
+            "zh": "过去，富裕家庭常常有好几个仆人招待客人。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/weɪt əˈpɒn/",
+      "us": "/weɪt əˈpɑːn/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "wait your turn": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "等着轮到你；按顺序等候",
+          "en": "to wait until it is your turn to do or receive something"
+        },
+        "sentences": [
+          {
+            "en": "Please wait your turn at the counter.",
+            "role": "basic",
+            "zh": "请在柜台前等着轮到你。"
+          },
+          {
+            "en": "The children were told to wait their turn before going down the slide.",
+            "role": "ext",
+            "zh": "孩子们被告知要按顺序等候，再滑下滑梯。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/weɪt jɔːr tɜːn/",
+      "us": "/weɪt jʊr tɜːrn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "waiting for": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "等待（某人或某物）",
+          "en": "remaining in a place or state until someone or something arrives or happens"
+        },
+        "sentences": [
+          {
+            "en": "I am waiting for the bus.",
+            "role": "basic",
+            "zh": "我在等公共汽车。"
+          },
+          {
+            "en": "We have been waiting for the test results for almost a week, and everyone is getting anxious.",
+            "role": "ext",
+            "zh": "我们已经等考试结果等了快一周了，大家都很着急。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈweɪtɪŋ fɔː/",
+      "us": "/ˈweɪtɪŋ fɔːr/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "waiting game": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "等待策略；观望战术（指故意拖延、等待有利时机的做法）",
+          "en": "a strategy of delaying action and waiting for a favorable opportunity"
+        },
+        "sentences": [
+          {
+            "en": "The two teams are playing a waiting game.",
+            "role": "basic",
+            "zh": "两支队伍都在采取观望策略。"
+          },
+          {
+            "en": "Instead of making an offer immediately, the company decided to play a waiting game and see how the market would change.",
+            "role": "ext",
+            "zh": "公司没有立即出价，而是决定采取观望策略，看看市场会如何变化。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈweɪtɪŋ ɡeɪm/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "waiting games": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "等待游戏（指在等待期间进行的游戏或消遣活动）",
+          "en": "games or activities played to pass the time while waiting"
+        },
+        "sentences": [
+          {
+            "en": "The children played waiting games at the airport.",
+            "role": "basic",
+            "zh": "孩子们在机场玩等待游戏。"
+          },
+          {
+            "en": "To make the long queue less boring, the teacher suggested some simple waiting games.",
+            "role": "ext",
+            "zh": "为了让漫长的排队不那么无聊，老师建议玩一些简单的等待游戏。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈweɪtɪŋ ɡeɪmz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "waiting in the road": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在道路上等待",
+          "en": "waiting on the road"
+        },
+        "sentences": [
+          {
+            "en": "The children are waiting in the road for the bus.",
+            "role": "basic",
+            "zh": "孩子们正在路上等公交车。"
+          },
+          {
+            "en": "A cyclist was waiting in the road while the traffic light was red.",
+            "role": "ext",
+            "zh": "红灯亮着时，一名骑自行车的人在路上等着。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈweɪtɪŋ ɪn ðə rəʊd/",
+      "us": "/ˈweɪtɪŋ ɪn ðə roʊd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "waiting list": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "等候者名单；候补名单",
+          "en": "a list of people who are waiting for something, such as a service, a place, or an appointment"
+        },
+        "sentences": [
+          {
+            "en": "I put my name on the waiting list for the swimming class.",
+            "role": "basic",
+            "zh": "我把名字写进了游泳班的候补名单。"
+          },
+          {
+            "en": "Because the restaurant was full, we joined the waiting list and were seated after twenty minutes.",
+            "role": "ext",
+            "zh": "因为餐厅客满，我们加入了等候名单，二十分钟后才有座位。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈweɪtɪŋ lɪst/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "waiting lists": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "等待名单；候补名单",
+          "en": "lists of people who are waiting for something, such as medical treatment or a service"
+        },
+        "sentences": [
+          {
+            "en": "My name is on the waiting list for a new flat.",
+            "role": "basic",
+            "zh": "我的名字在申请新公寓的等待名单上。"
+          },
+          {
+            "en": "Because so many patients need specialist care, hospitals often use waiting lists to decide who is seen first.",
+            "role": "ext",
+            "zh": "由于许多患者需要专科治疗，医院常常用等待名单来决定谁先就诊。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈweɪtɪŋ lɪsts/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "waiting room": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "候诊室；等候室",
+          "en": "a room where people wait, especially in a doctor's office or station"
+        },
+        "sentences": [
+          {
+            "en": "Please wait in the waiting room until the doctor calls your name.",
+            "role": "basic",
+            "zh": "请在候诊室等候，直到医生叫你的名字。"
+          },
+          {
+            "en": "The waiting room was crowded with passengers whose flight had been delayed.",
+            "role": "ext",
+            "zh": "候机室里挤满了航班延误的乘客。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈweɪtɪŋ ruːm/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "book:mse-pet"
+  },
+  "waiting rooms": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "候诊室；等候室（复数）",
+          "en": "rooms where people wait, especially in a hospital or clinic"
+        },
+        "sentences": [
+          {
+            "en": "The waiting rooms are clean and bright.",
+            "role": "basic",
+            "zh": "候诊室干净又明亮。"
+          },
+          {
+            "en": "In many hospitals, waiting rooms are designed to make patients feel more comfortable before their appointments.",
+            "role": "ext",
+            "zh": "在许多医院里，候诊室的设计旨在让病人在就诊前感到更舒适。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈweɪtɪŋ ruːmz/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

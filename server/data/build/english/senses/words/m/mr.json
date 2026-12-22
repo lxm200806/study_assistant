@@ -1,0 +1,230 @@
+{
+  "mr": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "先生（用于男子姓氏或姓名前）",
+          "en": "a title used before a man's family name or full name"
+        },
+        "sentences": [
+          {
+            "en": "Mr Smith is our English teacher.",
+            "role": "basic",
+            "zh": "史密斯先生是我们的英语老师。"
+          },
+          {
+            "en": "Please address the letter to Mr John Brown.",
+            "role": "ext",
+            "zh": "请把这封信寄给约翰·布朗先生。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmɪstə(r)/",
+      "us": "/ˈmɪstər/"
+    },
+    "topic": "society",
+    "level": "A1",
+    "origin": "book:mse-ket"
+  },
+  "mr.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "先生（用于男性姓氏或姓名前）",
+          "en": "a title used before a man's family name or full name"
+        },
+        "sentences": [
+          {
+            "en": "Mr. Wang is our English teacher.",
+            "role": "basic",
+            "zh": "王先生是我们的英语老师。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmɪstə/",
+      "us": "/ˈmɪstər/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mr.white": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "怀特先生（对姓怀特的男性的尊称）",
+          "en": "a polite title used before the surname White when addressing or referring to a man"
+        },
+        "sentences": [
+          {
+            "en": "Mr. White is our new neighbor.",
+            "role": "basic",
+            "zh": "怀特先生是我们的新邻居。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmɪstə(r) waɪt/",
+      "us": "/ˈmɪstər waɪt/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mri": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "磁共振成像；核磁共振成像",
+          "en": "magnetic resonance imaging: a medical imaging technique that uses strong magnetic fields and radio waves to produce detailed images of the body"
+        },
+        "sentences": [
+          {
+            "en": "The doctor ordered an MRI to check her knee.",
+            "role": "basic",
+            "zh": "医生安排她做磁共振成像检查，以检查她的膝盖。"
+          },
+          {
+            "en": "Because the X-ray did not show the cause of his back pain, the hospital scheduled an MRI for the following morning.",
+            "role": "ext",
+            "zh": "由于X光片没有显示他背痛的原因，医院安排他第二天上午做磁共振成像检查。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌem ɑːr ˈaɪ/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mris": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "磁共振成像；核磁共振检查",
+          "en": "a medical imaging technique that uses strong magnetic fields and radio waves to produce detailed pictures of the inside of the body"
+        },
+        "sentences": [
+          {
+            "en": "The doctor ordered an MRI to check her knee.",
+            "role": "basic",
+            "zh": "医生安排她做核磁共振检查膝盖。"
+          },
+          {
+            "en": "An MRI scan can show soft tissues such as muscles and ligaments more clearly than a standard X-ray.",
+            "role": "ext",
+            "zh": "与普通X光相比，核磁共振扫描能更清楚地显示肌肉和韧带等软组织。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌem ɑːr ˈaɪ/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mrs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "夫人；太太（用于已婚女性姓氏或姓名前）",
+          "en": "a title used before the surname or full name of a married woman"
+        },
+        "sentences": [
+          {
+            "en": "Mrs Smith is our English teacher.",
+            "role": "basic",
+            "zh": "史密斯夫人是我们的英语老师。"
+          },
+          {
+            "en": "Please give this letter to Mrs Brown.",
+            "role": "ext",
+            "zh": "请把这封信交给布朗夫人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmɪsɪz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "book:mse-ket"
+  },
+  "mrs.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "夫人；太太（用于已婚女性姓氏前）",
+          "en": "a title used before the surname of a married woman"
+        },
+        "sentences": [
+          {
+            "en": "Mrs. Brown is our English teacher.",
+            "role": "basic",
+            "zh": "布朗夫人是我们的英语老师。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmɪsɪz/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mrsa": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "耐甲氧西林金黄色葡萄球菌",
+          "en": "a type of bacteria that is resistant to several antibiotics, including methicillin"
+        },
+        "sentences": [
+          {
+            "en": "MRSA is a type of bacteria that is hard to treat.",
+            "role": "basic",
+            "zh": "MRSA 是一种难以治疗的金黄色葡萄球菌。"
+          },
+          {
+            "en": "Hospitals take special precautions to prevent the spread of MRSA among patients.",
+            "role": "ext",
+            "zh": "医院采取特别预防措施，防止 MRSA 在患者之间传播。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌem ɑːr es ˈeɪ/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

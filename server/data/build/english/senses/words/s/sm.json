@@ -1,0 +1,5081 @@
+{
+  "s'mores": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "烤棉花糖夹饼（通常用饼干夹烤棉花糖和巧克力）",
+          "en": "a sweet snack made by sandwiching toasted marshmallow and chocolate between crackers"
+        },
+        "sentences": [
+          {
+            "en": "We made s'mores by the campfire.",
+            "role": "basic",
+            "zh": "我们在篝火旁做了烤棉花糖夹饼。"
+          },
+          {
+            "en": "After the hike, everyone gathered around the fire to toast marshmallows and make s'mores.",
+            "role": "ext",
+            "zh": "徒步结束后，大家围在火边烤棉花糖、做烤棉花糖夹饼。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmɔːrz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smack": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拍打；用手掌打",
+          "en": "to hit with a flat hand"
+        },
+        "sentences": [
+          {
+            "en": "Do not smack the table so hard.",
+            "role": "basic",
+            "zh": "别那么用力拍桌子。"
+          },
+          {
+            "en": "She smacked the ball across the court.",
+            "role": "ext",
+            "zh": "她用力把球击过球场。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/smæk/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "smacked": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（smack 的过去式和过去分词）啪地打；猛击；撞击",
+          "en": "past tense and past participle of smack: to hit or strike sharply, often with a flat hand or object"
+        },
+        "sentences": [
+          {
+            "en": "She smacked the table with her hand.",
+            "role": "basic",
+            "zh": "她用手啪地拍了一下桌子。"
+          },
+          {
+            "en": "The ball smacked against the wall and bounced back.",
+            "role": "ext",
+            "zh": "球猛地撞到墙上，又弹了回来。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/smækt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smacking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拍打；掌掴；啪的一声",
+          "en": "the act or sound of hitting someone or something with a flat hand or object"
+        },
+        "sentences": [
+          {
+            "en": "The smacking of the waves against the boat kept us awake.",
+            "role": "basic",
+            "zh": "海浪拍打船身的声音让我们睡不着。"
+          },
+          {
+            "en": "Some parents still believe that smacking children is an acceptable form of discipline, but many experts disagree.",
+            "role": "ext",
+            "zh": "一些父母仍然认为打孩子是可以接受的管教方式，但许多专家不同意。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "强烈的；明显的；啪的一声的",
+          "en": "very strong, noticeable, or making a sharp sound"
+        },
+        "sentences": [
+          {
+            "en": "She gave the table a smacking blow with her hand.",
+            "role": "basic",
+            "zh": "她用手在桌子上啪地拍了一下。"
+          },
+          {
+            "en": "The story moves at a smacking pace, with a new surprise in almost every chapter.",
+            "role": "ext",
+            "zh": "这个故事节奏明快，几乎每一章都有新的惊喜。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmækɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smacks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（非正式）拍打，击打（尤指用拳头或手掌）",
+          "en": "to hit someone or something with the hand or fist, especially in an informal or humorous way"
+        },
+        "sentences": [
+          {
+            "en": "He smacks the table when he gets angry.",
+            "role": "basic",
+            "zh": "他生气时会拍桌子。"
+          },
+          {
+            "en": "The little boy smacks his lips happily after tasting the ice cream.",
+            "role": "ext",
+            "zh": "小男孩尝了冰淇淋后开心地咂嘴。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/smæks/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "small": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小的",
+          "en": "little in size, not big"
+        },
+        "sentences": [
+          {
+            "en": "The ant is very small.",
+            "role": "basic",
+            "zh": "这只蚂蚁非常小。"
+          },
+          {
+            "en": "Even small improvements in home insulation can reduce energy consumption and lower household bills.",
+            "role": "ext",
+            "zh": "即使对住宅保温做出小幅改善，也能减少能源消耗并降低家庭开支。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/smɔːl/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "small-minded": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "思想狭隘的；气量小的；顽固不化的",
+          "en": "having narrow or limited views; unwilling to accept new ideas or other people's opinions"
+        },
+        "sentences": [
+          {
+            "en": "He is small-minded and refuses to listen to anyone else.",
+            "role": "basic",
+            "zh": "他思想狭隘，拒绝听别人的意见。"
+          },
+          {
+            "en": "It was small-minded of the committee to reject the proposal without even discussing it.",
+            "role": "ext",
+            "zh": "委员会连讨论都没讨论就否决了这项提议，真是心胸狭隘。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsmɔːlˈmaɪndɪd/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "small-mindedness": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "心胸狭窄；气量小",
+          "en": "the quality of being unwilling to accept different ideas or ways of life"
+        },
+        "sentences": [
+          {
+            "en": "His small-mindedness made it hard for him to make new friends.",
+            "role": "basic",
+            "zh": "他的心胸狭窄使他很难交到新朋友。"
+          },
+          {
+            "en": "The debate was spoiled by the small-mindedness of a few people who refused to listen to any other view.",
+            "role": "ext",
+            "zh": "这场辩论被少数几个拒绝听取任何其他观点的人的心胸狭窄破坏了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsmɔːlˈmaɪndɪdnəs/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "small-scale": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小规模的；小型的",
+          "en": "involving a small number of people, things, or a small amount of activity"
+        },
+        "sentences": [
+          {
+            "en": "They started a small-scale farm behind their house.",
+            "role": "basic",
+            "zh": "他们在房子后面办了一个小规模的农场。"
+          },
+          {
+            "en": "The city supports small-scale businesses by offering low-interest loans and free training.",
+            "role": "ext",
+            "zh": "这座城市通过提供低息贷款和免费培训来支持小规模企业。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsmɔːl ˈskeɪl/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "small-time": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小规模的；小本经营的；不重要的；不入流的",
+          "en": "small in scale or importance; minor or not very successful"
+        },
+        "sentences": [
+          {
+            "en": "He runs a small-time shop in a quiet town.",
+            "role": "basic",
+            "zh": "他在一个安静的小镇经营一家小本商店。"
+          },
+          {
+            "en": "The police were not interested in a small-time thief when a much bigger case was open.",
+            "role": "ext",
+            "zh": "当一桩大得多的案子正在侦办时，警方对一个小毛贼并不感兴趣。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmɔːl taɪm/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smaller": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更小的；较小的（small 的比较级）",
+          "en": "comparative of small: less large in size, amount, or degree"
+        },
+        "sentences": [
+          {
+            "en": "This shirt is smaller than that one.",
+            "role": "basic",
+            "zh": "这件衬衫比那件小。"
+          },
+          {
+            "en": "The smaller of the two rooms gets more sunlight in the morning.",
+            "role": "ext",
+            "zh": "两个房间中较小的那个早上阳光更充足。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmɔːlə(r)/",
+      "us": "/ˈsmɔːlər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g6b-legacy"
+  },
+  "smallest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最小的（small 的最高级）",
+          "en": "superlative of small; the least in size, amount, or degree"
+        },
+        "sentences": [
+          {
+            "en": "This is the smallest room in the house.",
+            "role": "basic",
+            "zh": "这是房子里最小的房间。"
+          },
+          {
+            "en": "Among all the candidates, she had the smallest chance of winning, yet she never gave up.",
+            "role": "ext",
+            "zh": "在所有候选人中，她获胜的机会最小，但她从未放弃。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmɔːlɪst/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smallholder": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小农；小土地所有者",
+          "en": "a farmer who owns or works a small area of land"
+        },
+        "sentences": [
+          {
+            "en": "The smallholder grows vegetables for his family.",
+            "role": "basic",
+            "zh": "这位小农为家人种植蔬菜。"
+          },
+          {
+            "en": "Many smallholders in the region depend on seasonal rainfall to grow their crops.",
+            "role": "ext",
+            "zh": "该地区的许多小农依靠季节性降雨来种植作物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmɔːlhəʊldə(r)/",
+      "us": "/ˈsmɔːlhoʊldər/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smallholders": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小农户；小农场主",
+          "en": "a farmer who owns or works a small farm"
+        },
+        "sentences": [
+          {
+            "en": "Many smallholders grow vegetables for their own families.",
+            "role": "basic",
+            "zh": "许多小农户种植蔬菜供自家食用。"
+          },
+          {
+            "en": "The government is offering loans to smallholders who want to buy better seeds and equipment.",
+            "role": "ext",
+            "zh": "政府正在向希望购买更好种子和设备的小农户提供贷款。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmɔːlhəʊldə(r)/",
+      "us": "/ˈsmɔːlhoʊldər/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smallholding": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小块农田；小农场",
+          "en": "a small farm or piece of land used for farming"
+        },
+        "sentences": [
+          {
+            "en": "They live on a smallholding in the countryside.",
+            "role": "basic",
+            "zh": "他们住在乡下的一个小农场里。"
+          },
+          {
+            "en": "After retiring, she bought a smallholding and began growing vegetables for the local market.",
+            "role": "ext",
+            "zh": "退休后，她买下了一块小农田，开始种植蔬菜供应本地市场。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmɔːlhəʊldɪŋ/",
+      "us": "/ˈsmɔːlhoʊldɪŋ/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smallholdings": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小农场；小块农田（复数）",
+          "en": "small farms or pieces of land used for farming, especially in plural"
+        },
+        "sentences": [
+          {
+            "en": "Many smallholdings in this area grow vegetables for local markets.",
+            "role": "basic",
+            "zh": "这个地区的许多小农场种植蔬菜供应本地市场。"
+          },
+          {
+            "en": "The government is offering loans to help smallholdings modernize their equipment and improve productivity.",
+            "role": "ext",
+            "zh": "政府正在提供贷款，帮助小农场更新设备并提高生产力。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmɔːlˌhəʊldɪŋz/",
+      "us": "/ˈsmɔlˌhoʊldɪŋz/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smallish": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "略小的；较小的",
+          "en": "fairly small; somewhat small"
+        },
+        "sentences": [
+          {
+            "en": "They live in a smallish house near the park.",
+            "role": "basic",
+            "zh": "他们住在公园附近一栋略小的房子里。"
+          },
+          {
+            "en": "The room was smallish but bright, so it felt comfortable enough for two people.",
+            "role": "ext",
+            "zh": "这个房间略小但很明亮，所以两个人住着还算舒适。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmɔːlɪʃ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smallness": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小；微小；渺小",
+          "en": "the quality or state of being small in size, amount, or importance"
+        },
+        "sentences": [
+          {
+            "en": "The smallness of the room surprised me.",
+            "role": "basic",
+            "zh": "这个房间的小让我感到惊讶。"
+          },
+          {
+            "en": "Despite the smallness of the village, it has a lively market every weekend.",
+            "role": "ext",
+            "zh": "尽管这个村庄很小，但每个周末都有一个热闹的集市。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmɔːlnəs/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smallpox": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "天花",
+          "en": "a serious infectious disease caused by a virus, marked by fever and a rash, now largely eliminated by vaccination"
+        },
+        "sentences": [
+          {
+            "en": "Smallpox killed many people in the past.",
+            "role": "basic",
+            "zh": "过去天花夺去了许多人的生命。"
+          },
+          {
+            "en": "Vaccination played a key role in wiping out smallpox worldwide.",
+            "role": "ext",
+            "zh": "疫苗接种在全世界消灭天花的过程中发挥了关键作用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmɔːlpɒks/",
+      "us": "/ˈsmɔːlpɑːks/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smalls": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "内衣（尤指内裤等小件衣物）",
+          "en": "underwear, especially small items such as underpants"
+        },
+        "sentences": [
+          {
+            "en": "He packed some clean smalls for the trip.",
+            "role": "basic",
+            "zh": "他为这次旅行带了一些干净的内衣。"
+          },
+          {
+            "en": "After the long hike, she washed her smalls in the hotel sink and hung them by the window.",
+            "role": "ext",
+            "zh": "长途徒步之后，她在酒店洗手池里洗了内衣，并挂在窗边晾干。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/smɔːlz/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smarmier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（非正式，贬义）更过分殷勤的，更谄媚的",
+          "en": "more excessively flattering or insincerely friendly"
+        },
+        "sentences": [
+          {
+            "en": "The new salesman was even smarmier than the last one.",
+            "role": "basic",
+            "zh": "新来的销售员比上一个还要谄媚。"
+          },
+          {
+            "en": "His smarmier tone made everyone at the meeting feel uncomfortable.",
+            "role": "ext",
+            "zh": "他那种更加油滑谄媚的语气让会上每个人都感到不舒服。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmɑːmiə(r)/",
+      "us": "/ˈsmɑːrmiər/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smarmiest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最油腔滑调的；最谄媚的",
+          "en": "most excessively flattering or insincerely polite"
+        },
+        "sentences": [
+          {
+            "en": "He is the smarmiest salesman in the shop.",
+            "role": "basic",
+            "zh": "他是店里最油腔滑调的销售员。"
+          },
+          {
+            "en": "Of all the politicians at the meeting, she gave the smarmiest speech, full of empty praise.",
+            "role": "ext",
+            "zh": "会上所有政客中，她的讲话最谄媚，满是空洞的赞美。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmɑːmiɪst/",
+      "us": "/ˈsmɑːrmiɪst/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smarmy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "讨好的；拍马屁的；虚情假意的",
+          "en": "excessively polite or flattering in a way that seems insincere"
+        },
+        "sentences": [
+          {
+            "en": "The smarmy salesman kept smiling and calling me his friend.",
+            "role": "basic",
+            "zh": "那个虚情假意的推销员一直笑着叫我朋友。"
+          },
+          {
+            "en": "His smarmy compliments made everyone at the meeting feel uncomfortable.",
+            "role": "ext",
+            "zh": "他那些讨好奉承的话让会上每个人都感到不自在。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmɑːmi/",
+      "us": "/ˈsmɑːrmi/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smart": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "聪明的",
+          "en": "quick to learn and think well"
+        },
+        "sentences": [
+          {
+            "en": "The smart girl finishes the puzzle.",
+            "role": "basic",
+            "zh": "那个聪明的女孩完成了拼图。"
+          },
+          {
+            "en": "Smart irrigation systems can reduce water waste by adjusting supply according to soil conditions.",
+            "role": "ext",
+            "zh": "智能灌溉系统可根据土壤状况调节供水，从而减少水资源浪费。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/smɑːt/",
+      "us": "/smɑːrt/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "smartboard": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "智能白板",
+          "en": "an interactive whiteboard connected to a computer, used for teaching or presentations"
+        },
+        "sentences": [
+          {
+            "en": "The teacher wrote the new words on the smartboard.",
+            "role": "basic",
+            "zh": "老师在智能白板上写下了新单词。"
+          },
+          {
+            "en": "During the science lesson, the students used the smartboard to move pictures and answer questions together.",
+            "role": "ext",
+            "zh": "在科学课上，学生们用智能白板移动图片并一起回答问题。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmɑːtbɔːd/",
+      "us": "/ˈsmɑːrtbɔːrd/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smarted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "感到刺痛；感到难受（或懊恼）",
+          "en": "felt a sharp stinging pain, or felt upset and embarrassed"
+        },
+        "sentences": [
+          {
+            "en": "My eyes smarted after I cut the onions.",
+            "role": "basic",
+            "zh": "我切洋葱后眼睛感到刺痛。"
+          },
+          {
+            "en": "His pride smarted for days after he failed the interview.",
+            "role": "ext",
+            "zh": "面试失败后，他的自尊心难受了好几天。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmɑːtɪd/",
+      "us": "/ˈsmɑːrtɪd/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smarten": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使更整洁；打扮；修饰",
+          "en": "to make someone or something neater, more attractive, or more stylish"
+        },
+        "sentences": [
+          {
+            "en": "She smartened her hair before the party.",
+            "role": "basic",
+            "zh": "聚会前她把头发整理得更漂亮了。"
+          },
+          {
+            "en": "The company smartened up its website to attract younger customers.",
+            "role": "ext",
+            "zh": "公司改进了网站设计，以吸引更年轻的顾客。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmɑːtn/",
+      "us": "/ˈsmɑːrtn/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smartened": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使整洁；使时髦；使精明",
+          "en": "to make someone or something neater, more stylish, or more intelligent"
+        },
+        "sentences": [
+          {
+            "en": "She smartened her room before the guests arrived.",
+            "role": "basic",
+            "zh": "客人到来之前，她把房间收拾得更整洁了。"
+          },
+          {
+            "en": "The new manager smartened up the office by replacing the old furniture and improving the lighting.",
+            "role": "ext",
+            "zh": "新经理更换了旧家具并改善了照明，使办公室变得更整洁现代。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmɑːtnd/",
+      "us": "/ˈsmɑːrtnd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smartening": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使整洁；使漂亮；使精明",
+          "en": "making someone or something neater, more attractive, or more stylish"
+        },
+        "sentences": [
+          {
+            "en": "She is smartening her room before the guests arrive.",
+            "role": "basic",
+            "zh": "客人到来之前，她正在把房间收拾得更整洁。"
+          },
+          {
+            "en": "Smartening up the old shopfront took less time than the owner had expected.",
+            "role": "ext",
+            "zh": "把旧店面整修得更漂亮所花的时间比店主预想的要少。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmɑːtɪnɪŋ/",
+      "us": "/ˈsmɑːrtɪnɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smartens": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使变得整洁；使更体面；使更精明",
+          "en": "to make someone or something neater, more attractive, or more effective"
+        },
+        "sentences": [
+          {
+            "en": "A new jacket smartens his look.",
+            "role": "basic",
+            "zh": "一件新夹克让他的外表更体面。"
+          },
+          {
+            "en": "The manager smartens the shop display before customers arrive.",
+            "role": "ext",
+            "zh": "经理在顾客到来前把商店的陈列整理得更整洁。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmɑːtənz/",
+      "us": "/ˈsmɑːrtənz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smarter": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更聪明的；更机敏的（smart 的比较级）",
+          "en": "more intelligent or quicker to understand than someone or something else; comparative of smart"
+        },
+        "sentences": [
+          {
+            "en": "She is smarter than her brother.",
+            "role": "basic",
+            "zh": "她比她弟弟更聪明。"
+          },
+          {
+            "en": "Using a dictionary can make you a smarter language learner.",
+            "role": "ext",
+            "zh": "使用词典能让你成为更聪明的语言学习者。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmɑːtə(r)/",
+      "us": "/ˈsmɑːrtər/"
+    },
+    "topic": "thinking",
+    "level": "A2",
+    "origin": "seed:pep-g6b-legacy"
+  },
+  "smartest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最聪明的；最机灵的",
+          "en": "most intelligent or clever"
+        },
+        "sentences": [
+          {
+            "en": "She is the smartest student in our class.",
+            "role": "basic",
+            "zh": "她是我们班最聪明的学生。"
+          },
+          {
+            "en": "Among all the candidates, he was the smartest at solving difficult problems quickly.",
+            "role": "ext",
+            "zh": "在所有候选人中，他最善于迅速解决难题。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmɑːtɪst/",
+      "us": "/ˈsmɑːrtɪst/"
+    },
+    "topic": "thinking",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smartie": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "彩色糖衣巧克力豆（Smarties 品牌糖果）",
+          "en": "a small round chocolate sweet with a coloured sugar shell, especially one of the Smarties brand"
+        },
+        "sentences": [
+          {
+            "en": "The child put a red smartie in his mouth.",
+            "role": "basic",
+            "zh": "那个孩子把一颗红色糖衣巧克力豆放进了嘴里。"
+          },
+          {
+            "en": "She shared a tube of smarties with her classmates after the exam.",
+            "role": "ext",
+            "zh": "考试结束后，她和同学们分享了一管彩色糖衣巧克力豆。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmɑːti/",
+      "us": "/ˈsmɑːrti/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smarting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（伤口等）疼痛的，刺痛的；（感情上）痛苦的，难受的",
+          "en": "painful, especially from a wound or sting; feeling hurt or upset"
+        },
+        "sentences": [
+          {
+            "en": "His smarting knee made it hard to walk.",
+            "role": "basic",
+            "zh": "他疼痛的膝盖让他走路很困难。"
+          },
+          {
+            "en": "Still smarting from the criticism, she avoided the meeting.",
+            "role": "ext",
+            "zh": "她仍因受到批评而心里难受，所以避开了那次会议。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmɑːtɪŋ/",
+      "us": "/ˈsmɑːrtɪŋ/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smartly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "潇洒地；漂亮地；整洁地",
+          "en": "in a neat, stylish, or attractive way"
+        },
+        "sentences": [
+          {
+            "en": "She dressed smartly for the party.",
+            "role": "basic",
+            "zh": "她为参加聚会打扮得很漂亮。"
+          },
+          {
+            "en": "He walked smartly into the meeting room, carrying a folder under his arm.",
+            "role": "ext",
+            "zh": "他腋下夹着文件夹，利落地走进会议室。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmɑːtli/",
+      "us": "/ˈsmɑːrtli/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smartness": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "聪颖，机智，智慧",
+          "en": "the quality of being intelligent or clever"
+        },
+        "sentences": [
+          {
+            "en": "Her smartness helped her solve the problem quickly.",
+            "role": "basic",
+            "zh": "她的聪颖帮助她很快解决了问题。"
+          },
+          {
+            "en": "The smartness of the design impressed everyone at the meeting.",
+            "role": "ext",
+            "zh": "这个设计的巧妙之处给会议上的每个人都留下了深刻印象。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmɑːtnəs/",
+      "us": "/ˈsmɑːrtnəs/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smartphone": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "智能手机",
+          "en": "A mobile phone with internet access and computer-like functions."
+        },
+        "sentences": [
+          {
+            "en": "I used my smartphone to photograph the evening sky.",
+            "role": "basic",
+            "zh": "我用智能手机拍下了傍晚的天空。"
+          },
+          {
+            "en": "Although smartphones provide convenient access to information, excessive use may disrupt sleep and reduce concentration.",
+            "role": "ext",
+            "zh": "虽然智能手机让获取信息更加方便，但过度使用可能干扰睡眠并降低专注力。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmɑːtfəʊn/",
+      "us": "/ˈsmɑːrtfoʊn/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "smartphones": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "智能手机",
+          "en": "a mobile phone that can run apps and connect to the internet"
+        },
+        "sentences": [
+          {
+            "en": "My parents gave me a smartphone for my birthday.",
+            "role": "basic",
+            "zh": "父母在我生日时送了我一部智能手机。"
+          },
+          {
+            "en": "Many students use smartphones to look up new words and check their schedules.",
+            "role": "ext",
+            "zh": "许多学生用智能手机查生词、查看课程表。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmɑːtfəʊn/",
+      "us": "/ˈsmɑːrtfoʊn/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smarts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "才智；智慧；聪明",
+          "en": "intelligence or practical ability"
+        },
+        "sentences": [
+          {
+            "en": "She has the smarts to solve this problem.",
+            "role": "basic",
+            "zh": "她有解决这个问题的才智。"
+          },
+          {
+            "en": "Running a small business takes both courage and smarts.",
+            "role": "ext",
+            "zh": "经营小生意既需要勇气，也需要智慧。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/smɑːts/",
+      "us": "/smɑːrts/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smartwatch": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "智能手表",
+          "en": "a watch that can connect to a phone and run apps"
+        },
+        "sentences": [
+          {
+            "en": "My smartwatch shows the time and my messages.",
+            "role": "basic",
+            "zh": "我的智能手表显示时间和消息。"
+          },
+          {
+            "en": "She uses her smartwatch to track her daily steps and heart rate.",
+            "role": "ext",
+            "zh": "她用智能手表记录每天的步数和心率。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmɑːtwɒtʃ/",
+      "us": "/ˈsmɑːrtwɑːtʃ/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smash": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "打碎；砸碎",
+          "en": "to hit, usually violently, and cause to break into pieces"
+        },
+        "sentences": [
+          {
+            "en": "Do not smash the glass on the floor.",
+            "role": "basic",
+            "zh": "不要把玻璃杯砸碎在地上。"
+          },
+          {
+            "en": "The angry crowd smashed the windows of the shop.",
+            "role": "ext",
+            "zh": "愤怒的人群砸碎了商店的窗户。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/smæʃ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "smash-and-grab": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "砸橱窗抢劫",
+          "en": "a robbery in which a thief smashes a shop window and quickly grabs goods"
+        },
+        "sentences": [
+          {
+            "en": "The police are investigating a smash-and-grab at a jewelry store.",
+            "role": "basic",
+            "zh": "警方正在调查一起珠宝店的砸橱窗抢劫案。"
+          },
+          {
+            "en": "A smash-and-grab happened on the main street last night, and the thieves escaped before anyone could stop them.",
+            "role": "ext",
+            "zh": "昨晚主街上发生了一起砸橱窗抢劫案，窃贼在任何人来得及阻止之前就逃走了。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "砸橱窗抢劫的",
+          "en": "relating to or involving a robbery in which a shop window is smashed and goods are quickly taken"
+        },
+        "sentences": [
+          {
+            "en": "The shop installed stronger glass after a smash-and-grab attack.",
+            "role": "basic",
+            "zh": "这家商店在一次砸橱窗抢劫后安装了更坚固的玻璃。"
+          },
+          {
+            "en": "Police warned local businesses about a recent smash-and-grab crime wave in the area.",
+            "role": "ext",
+            "zh": "警方提醒当地商家注意该地区最近发生的一波砸橱窗抢劫犯罪。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsmæʃ ən ˈɡræb/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smash-and-grabs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "打砸抢（尤指闯入商店抢走商品）",
+          "en": "a robbery in which thieves break into a shop and quickly steal goods"
+        },
+        "sentences": [
+          {
+            "en": "The police are investigating a smash-and-grab at a local shop.",
+            "role": "basic",
+            "zh": "警方正在调查当地一家商店发生的打砸抢案件。"
+          },
+          {
+            "en": "Smash-and-grabs often happen at night, when shops are closed and streets are quiet.",
+            "role": "ext",
+            "zh": "打砸抢案件常发生在夜间，那时商店已关门，街道也很安静。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmæʃ ən ˈɡræb/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smashed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "粉碎；打碎（smash 的过去式和过去分词）",
+          "en": "past tense and past participle of smash; broken into pieces with force"
+        },
+        "sentences": [
+          {
+            "en": "The boy smashed the old cup by accident.",
+            "role": "basic",
+            "zh": "那个男孩不小心打碎了旧杯子。"
+          },
+          {
+            "en": "The storm smashed several windows in the school building.",
+            "role": "ext",
+            "zh": "暴风雨打碎了学校大楼的几扇窗户。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/smæʃt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smashes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "猛击；打碎；粉碎；大败",
+          "en": "to hit something very hard, often breaking it; to defeat someone completely"
+        },
+        "sentences": [
+          {
+            "en": "He smashes the old box with a hammer.",
+            "role": "basic",
+            "zh": "他用锤子把旧箱子砸碎了。"
+          },
+          {
+            "en": "The player smashes the ball over the net and wins the point.",
+            "role": "ext",
+            "zh": "这名球员把球猛击过网，赢得了这一分。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmæʃɪz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smashing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "极好的，了不起的，精彩的",
+          "en": "excellent; very good or impressive"
+        },
+        "sentences": [
+          {
+            "en": "We had a smashing time at the party.",
+            "role": "basic",
+            "zh": "我们在聚会上玩得非常开心。"
+          },
+          {
+            "en": "The team put on a smashing performance and won the final easily.",
+            "role": "ext",
+            "zh": "这支队伍表现出色，轻松赢得了决赛。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmæʃɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smattering": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "浅薄的知识；一知半解；少量",
+          "en": "a small amount of knowledge about a subject, or a small number of things"
+        },
+        "sentences": [
+          {
+            "en": "He has only a smattering of French.",
+            "role": "basic",
+            "zh": "他只懂一点点法语。"
+          },
+          {
+            "en": "The audience included a smattering of experts and many curious beginners.",
+            "role": "ext",
+            "zh": "听众中只有少数专家，还有许多好奇的初学者。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmætərɪŋ/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smear": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "涂抹（黏稠或软性物质）；弄脏",
+          "en": "to spread a soft or sticky substance over a surface, often carelessly"
+        },
+        "sentences": [
+          {
+            "en": "Do not smear paint on the wall.",
+            "role": "basic",
+            "zh": "不要把颜料涂抹在墙上。"
+          },
+          {
+            "en": "She smeared sunscreen on her arms before going outside.",
+            "role": "ext",
+            "zh": "出门前她在手臂上涂了防晒霜。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/smɪə/",
+      "us": "/smɪr/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "smeared": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被涂抹的；弄脏的",
+          "en": "covered or marked with a substance that has been spread over it"
+        },
+        "sentences": [
+          {
+            "en": "The window was smeared with mud.",
+            "role": "basic",
+            "zh": "窗户上沾满了泥。"
+          },
+          {
+            "en": "After the children finished painting, the table was smeared with bright colors.",
+            "role": "ext",
+            "zh": "孩子们画完画后，桌子上沾满了鲜艳的颜料。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/smɪəd/",
+      "us": "/smɪrd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smearing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "涂抹；弄脏；玷污",
+          "en": "the act of spreading a substance over a surface, or the act of damaging someone's reputation"
+        },
+        "sentences": [
+          {
+            "en": "The smearing of paint on the wall made a big mess.",
+            "role": "basic",
+            "zh": "把颜料涂抹在墙上弄得一团糟。"
+          },
+          {
+            "en": "The newspaper was criticized for the smearing of the politician's name without evidence.",
+            "role": "ext",
+            "zh": "这家报纸因在没有证据的情况下玷污那位政客的名声而受到批评。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "涂抹；弄脏；玷污（smear 的现在分词）",
+          "en": "present participle of smear: spreading a substance over a surface or damaging someone's reputation"
+        },
+        "sentences": [
+          {
+            "en": "She is smearing butter on the bread.",
+            "role": "basic",
+            "zh": "她正在把黄油涂在面包上。"
+          },
+          {
+            "en": "He was accused of smearing his opponent during the election campaign.",
+            "role": "ext",
+            "zh": "他被指责在竞选期间诋毁对手。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmɪərɪŋ/",
+      "us": "/ˈsmɪrɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smears": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "污迹；涂抹物（smear 的复数）",
+          "en": "marks or patches of a substance spread over a surface; plural of smear"
+        },
+        "sentences": [
+          {
+            "en": "There were smears of paint on the table.",
+            "role": "basic",
+            "zh": "桌子上有油漆的污迹。"
+          },
+          {
+            "en": "The doctor examined the smears under a microscope to look for signs of infection.",
+            "role": "ext",
+            "zh": "医生在显微镜下检查涂片，寻找感染迹象。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "涂抹；弄脏；诽谤（smear 的第三人称单数）",
+          "en": "spreads a substance over a surface; makes dirty; damages someone's reputation; third-person singular of smear"
+        },
+        "sentences": [
+          {
+            "en": "She smears cream on her hands every night.",
+            "role": "basic",
+            "zh": "她每晚都在手上涂乳霜。"
+          },
+          {
+            "en": "The article smears the company without providing any evidence.",
+            "role": "ext",
+            "zh": "这篇文章没有提供任何证据就诽谤这家公司。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/smɪəz/",
+      "us": "/smɪrz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smell": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "闻；嗅到",
+          "en": "to notice something using your nose"
+        },
+        "sentences": [
+          {
+            "en": "Smell the fresh flowers.",
+            "role": "basic",
+            "zh": "闻一闻这些新鲜的花。"
+          },
+          {
+            "en": "A reduced sense of smell can affect appetite and make it harder to detect spoiled food.",
+            "role": "ext",
+            "zh": "嗅觉减退会影响食欲，也会让人更难察觉变质的食物。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/smel/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "smelled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "嗅；闻（smell 的过去式和过去分词）",
+          "en": "past tense and past participle of smell; perceived or tried to perceive something by using the nose"
+        },
+        "sentences": [
+          {
+            "en": "She smelled the flowers in the garden.",
+            "role": "basic",
+            "zh": "她闻了闻花园里的花。"
+          },
+          {
+            "en": "When I opened the window, I smelled fresh rain in the air.",
+            "role": "ext",
+            "zh": "我打开窗户时，闻到了空气中清新的雨水味。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/smeld/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smellier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更臭的；更难闻的（smelly 的比较级）",
+          "en": "more smelly; having a stronger unpleasant smell"
+        },
+        "sentences": [
+          {
+            "en": "This sock is smellier than that one.",
+            "role": "basic",
+            "zh": "这只袜子比那只更臭。"
+          },
+          {
+            "en": "After the long hike, his shoes became even smellier than before.",
+            "role": "ext",
+            "zh": "长途徒步之后，他的鞋子变得比之前更臭了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmeliə(r)/",
+      "us": "/ˈsmeliər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smelliest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最臭的；气味最重的",
+          "en": "having the strongest or most unpleasant smell; superlative of smelly"
+        },
+        "sentences": [
+          {
+            "en": "This is the smelliest sock in the basket.",
+            "role": "basic",
+            "zh": "这是篮子里最臭的袜子。"
+          },
+          {
+            "en": "After the long hike, his boots were the smelliest thing in the car.",
+            "role": "ext",
+            "zh": "长途徒步之后，他的靴子是车里气味最重的东西。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmeliɪst/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smelling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "闻；嗅；有……气味（smell 的现在分词/动名词）",
+          "en": "the present participle or gerund of smell: noticing a smell with your nose, or having a particular smell"
+        },
+        "sentences": [
+          {
+            "en": "She is smelling the flowers in the garden.",
+            "role": "basic",
+            "zh": "她正在闻花园里的花。"
+          },
+          {
+            "en": "The kitchen was smelling of fresh bread when we came home.",
+            "role": "ext",
+            "zh": "我们回家时，厨房里飘着新鲜面包的香味。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmelɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smells": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "闻；嗅（smell 的第三人称单数形式）",
+          "en": "third-person singular present of smell; to notice something by using your nose"
+        },
+        "sentences": [
+          {
+            "en": "She smells the flowers in the garden.",
+            "role": "basic",
+            "zh": "她在花园里闻花。"
+          },
+          {
+            "en": "He always smells the milk before he drinks it.",
+            "role": "ext",
+            "zh": "他喝牛奶前总会先闻一闻。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/smelz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smelly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有臭味的；发臭的",
+          "en": "having an unpleasant smell"
+        },
+        "sentences": [
+          {
+            "en": "The smelly socks were left in the gym bag.",
+            "role": "basic",
+            "zh": "那双发臭的袜子被留在了健身包里。"
+          },
+          {
+            "en": "We had to open the windows because the kitchen was so smelly after cooking fish.",
+            "role": "ext",
+            "zh": "做完鱼后厨房太臭了，我们不得不打开窗户。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmeli/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "smelt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "熔炼；冶炼（矿石）",
+          "en": "to melt ore in order to extract metal from it"
+        },
+        "sentences": [
+          {
+            "en": "They smelt iron ore in a large furnace.",
+            "role": "basic",
+            "zh": "他们在大熔炉里冶炼铁矿石。"
+          },
+          {
+            "en": "Before the factory could open, engineers had to find a cheaper way to smelt the local ore.",
+            "role": "ext",
+            "zh": "工厂开工前，工程师们必须找到一种更便宜的方法来冶炼当地的矿石。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "胡瓜鱼；香鱼",
+          "en": "a small fish with a silvery body, often found in cold water"
+        },
+        "sentences": [
+          {
+            "en": "We caught a smelt in the river.",
+            "role": "basic",
+            "zh": "我们在河里捕到一条胡瓜鱼。"
+          },
+          {
+            "en": "Smelt are common in these cold northern waters, especially in spring.",
+            "role": "ext",
+            "zh": "胡瓜鱼在这些寒冷的北方水域很常见，尤其是在春天。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/smelt/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smelted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "熔炼（矿石）；冶炼（smelt 的过去式和过去分词）",
+          "en": "past tense and past participle of smelt: melted ore to extract metal"
+        },
+        "sentences": [
+          {
+            "en": "The workers smelted the iron ore in a hot furnace.",
+            "role": "basic",
+            "zh": "工人们在炽热的炉子里熔炼铁矿石。"
+          },
+          {
+            "en": "The copper was smelted at high temperatures before it was shaped into sheets.",
+            "role": "ext",
+            "zh": "铜在高温下被熔炼，然后被加工成薄板。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmeltɪd/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smelter": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "冶炼厂；熔炼炉",
+          "en": "a factory or furnace where metal is extracted from ore or melted"
+        },
+        "sentences": [
+          {
+            "en": "The smelter is near the river.",
+            "role": "basic",
+            "zh": "冶炼厂在河边。"
+          },
+          {
+            "en": "The new smelter will process copper ore from nearby mines.",
+            "role": "ext",
+            "zh": "这座新冶炼厂将处理附近矿山的铜矿石。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmeltə(r)/",
+      "us": "/ˈsmeltɚ/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smelters": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "冶炼厂；熔炼工（smelter 的复数）",
+          "en": "plural of smelter: factories where metal is extracted from ore, or workers who do this"
+        },
+        "sentences": [
+          {
+            "en": "The smelters in this area produce copper.",
+            "role": "basic",
+            "zh": "这个地区的冶炼厂生产铜。"
+          },
+          {
+            "en": "Environmental groups are urging the government to tighten emissions rules for local smelters.",
+            "role": "ext",
+            "zh": "环保组织正敦促政府收紧对当地冶炼厂的排放规定。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmeltəz/",
+      "us": "/ˈsmeltərz/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smelting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "冶炼；熔炼",
+          "en": "the process of extracting metal from ore by heating it"
+        },
+        "sentences": [
+          {
+            "en": "Smelting is used to get metal from rock.",
+            "role": "basic",
+            "zh": "冶炼用于从矿石中提取金属。"
+          },
+          {
+            "en": "The factory reduced pollution by improving its smelting process.",
+            "role": "ext",
+            "zh": "这家工厂通过改进冶炼工艺减少了污染。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmeltɪŋ/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smelts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "熔炼；冶炼（smelt 的第三人称单数形式）",
+          "en": "third-person singular of smelt: to melt ore in order to extract metal"
+        },
+        "sentences": [
+          {
+            "en": "The factory smelts iron ore.",
+            "role": "basic",
+            "zh": "这家工厂冶炼铁矿石。"
+          },
+          {
+            "en": "This old plant smelts copper from ore brought in from nearby mines.",
+            "role": "ext",
+            "zh": "这座老厂从附近矿山运来的矿石中冶炼铜。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/smelts/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smidgen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一点点；少量",
+          "en": "a very small amount of something"
+        },
+        "sentences": [
+          {
+            "en": "Add just a smidgen of salt to the soup.",
+            "role": "basic",
+            "zh": "往汤里只加一点点盐。"
+          },
+          {
+            "en": "The recipe calls for a smidgen of cinnamon, but I added a little more by mistake.",
+            "role": "ext",
+            "zh": "这个食谱只需要一点点肉桂，但我不小心多放了一些。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmɪdʒən/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smidgens": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "微量；少许",
+          "en": "a very small amount of something"
+        },
+        "sentences": [
+          {
+            "en": "Add a smidgen of salt to the soup.",
+            "role": "basic",
+            "zh": "往汤里加一点点盐。"
+          },
+          {
+            "en": "She was just a smidgen late for the meeting, but nobody seemed to notice.",
+            "role": "ext",
+            "zh": "她开会只迟到了一点点，但似乎没人注意到。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmɪdʒɪn/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smile": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "微笑",
+          "en": "to make a happy expression by turning up the ends of your mouth"
+        },
+        "sentences": [
+          {
+            "en": "Please smile for the photo.",
+            "role": "basic",
+            "zh": "请对着照片微笑。"
+          },
+          {
+            "en": "A friendly smile can help patients feel more comfortable when discussing their concerns with healthcare professionals.",
+            "role": "ext",
+            "zh": "友善的微笑能让患者在与医护人员讨论自己的顾虑时感到更自在。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/smaɪl/"
+    },
+    "topic": "emotion",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "smiled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "微笑",
+          "en": "to make a happy or friendly expression with the corners of your mouth turned up"
+        },
+        "sentences": [
+          {
+            "en": "She smiled at the baby.",
+            "role": "basic",
+            "zh": "她对婴儿微笑。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/smaɪl/"
+    },
+    "topic": "emotion",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smiles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "微笑（复数形式）",
+          "en": "the plural of smile; expressions of happiness or friendliness with the mouth"
+        },
+        "sentences": [
+          {
+            "en": "Her smiles make everyone feel welcome.",
+            "role": "basic",
+            "zh": "她的微笑让每个人都感到受欢迎。"
+          },
+          {
+            "en": "The children's smiles grew wider as they opened their gifts.",
+            "role": "ext",
+            "zh": "孩子们打开礼物时，笑容变得更灿烂了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/smaɪlz/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smiley": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "笑脸符号；笑脸表情",
+          "en": "a simple drawing or symbol of a smiling face, often used in messages"
+        },
+        "sentences": [
+          {
+            "en": "She added a smiley at the end of her message.",
+            "role": "basic",
+            "zh": "她在消息末尾加了一个笑脸符号。"
+          },
+          {
+            "en": "The teacher put a yellow smiley on each student's paper to show encouragement.",
+            "role": "ext",
+            "zh": "老师在每个学生的试卷上贴了一个黄色笑脸，以示鼓励。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "面带微笑的；笑容满面的",
+          "en": "smiling and cheerful"
+        },
+        "sentences": [
+          {
+            "en": "The shop assistant was very smiley and friendly.",
+            "role": "basic",
+            "zh": "那位店员笑容满面，非常友好。"
+          },
+          {
+            "en": "After hearing the good news, he became more smiley than usual.",
+            "role": "ext",
+            "zh": "听到好消息后，他比平时更爱笑了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmaɪli/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smileys": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "笑脸符号；表情符号（smiley 的复数）",
+          "en": "plural of smiley: small symbols showing a smiling face, often used in messages"
+        },
+        "sentences": [
+          {
+            "en": "She often uses smileys in her messages.",
+            "role": "basic",
+            "zh": "她经常在消息里使用笑脸符号。"
+          },
+          {
+            "en": "Some people think smileys make online conversations feel friendlier.",
+            "role": "ext",
+            "zh": "有些人认为笑脸符号能让网上对话显得更友好。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmaɪliz/"
+    },
+    "topic": "media",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smiling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "微笑的；面带笑容的",
+          "en": "smiling or having a smile on one's face"
+        },
+        "sentences": [
+          {
+            "en": "The smiling girl waved to her teacher.",
+            "role": "basic",
+            "zh": "那个面带微笑的女孩向老师挥手。"
+          },
+          {
+            "en": "Despite the long meeting, she remained smiling and calm.",
+            "role": "ext",
+            "zh": "尽管会议很长，她仍然面带微笑，保持平静。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmaɪlɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smilingly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "微笑地；笑眯眯地；含笑地",
+          "en": "in a smiling way; with a smile"
+        },
+        "sentences": [
+          {
+            "en": "She answered smilingly.",
+            "role": "basic",
+            "zh": "她微笑着回答。"
+          },
+          {
+            "en": "He greeted the guests smilingly at the door.",
+            "role": "ext",
+            "zh": "他在门口微笑着迎接客人。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmaɪlɪŋli/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smirk": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "得意地笑；幸灾乐祸地笑",
+          "en": "to smile in a smug or annoying way, often showing satisfaction or superiority"
+        },
+        "sentences": [
+          {
+            "en": "He smirked after the cheap joke.",
+            "role": "basic",
+            "zh": "那个低俗笑话之后，他得意地笑了。"
+          },
+          {
+            "en": "She smirked at her rival's mistake, unable to hide her satisfaction.",
+            "role": "ext",
+            "zh": "看到对手犯错，她幸灾乐祸地笑了，无法掩饰自己的满足。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/smɜːk/",
+      "us": "/smɝːk/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "smirked": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "得意地笑；假笑；冷笑",
+          "en": "to smile in a way that shows you are pleased with yourself or not sincere"
+        },
+        "sentences": [
+          {
+            "en": "He smirked when he won the game.",
+            "role": "basic",
+            "zh": "他赢了比赛时得意地笑了笑。"
+          },
+          {
+            "en": "She smirked at her brother after telling their parents who had broken the vase.",
+            "role": "ext",
+            "zh": "她告诉父母是谁打碎了花瓶后，冲哥哥得意地笑了笑。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/smɜːk/",
+      "us": "/smɜːrk/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smirking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "得意地笑的；嘲讽地笑的",
+          "en": "smiling in a way that shows you are pleased with yourself or mocking someone"
+        },
+        "sentences": [
+          {
+            "en": "He stood there with a smirking face.",
+            "role": "basic",
+            "zh": "他站在那里，脸上带着得意的笑。"
+          },
+          {
+            "en": "The boy kept smirking after he won the game, which annoyed his friends.",
+            "role": "ext",
+            "zh": "那个男孩赢了比赛后一直得意地笑，这让他的朋友们很恼火。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmɜːkɪŋ/",
+      "us": "/ˈsmɜːrkɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smirks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "得意地笑；轻蔑地笑；调皮地笑",
+          "en": "to smile in a way that shows you are pleased with yourself or are being rude or playful"
+        },
+        "sentences": [
+          {
+            "en": "He smirks when he wins the game.",
+            "role": "basic",
+            "zh": "他赢了游戏时得意地笑。"
+          },
+          {
+            "en": "She smirked at her brother after telling their parents about his mistake.",
+            "role": "ext",
+            "zh": "她把弟弟的错误告诉父母后，冲他得意地笑了笑。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/smɜːk/",
+      "us": "/smɜːrk/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smite": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重击；猛打",
+          "en": "to hit someone or something with great force"
+        },
+        "sentences": [
+          {
+            "en": "The hero will smite the dragon.",
+            "role": "basic",
+            "zh": "英雄将重击那条龙。"
+          },
+          {
+            "en": "In the old legend, the god would smite his enemies with thunder.",
+            "role": "ext",
+            "zh": "在古老的传说中，那位神会用雷电猛击他的敌人。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/smaɪt/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "smites": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重击；打击；使遭受重创",
+          "en": "to hit someone or something with great force; to cause serious damage or harm"
+        },
+        "sentences": [
+          {
+            "en": "The storm smites the small village with heavy rain.",
+            "role": "basic",
+            "zh": "暴风雨以大雨重创这个小村庄。"
+          },
+          {
+            "en": "A sense of guilt smites him whenever he remembers what he said.",
+            "role": "ext",
+            "zh": "每当他想起自己说过的话，内疚感就会狠狠地打击他。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/smaɪts/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smith": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "铁匠；锻工",
+          "en": "a person who makes and repairs things made of iron, especially by heating and hammering metal"
+        },
+        "sentences": [
+          {
+            "en": "The smith made a new horseshoe for the horse.",
+            "role": "basic",
+            "zh": "铁匠为那匹马做了一个新马蹄铁。"
+          },
+          {
+            "en": "In the old village, the smith's workshop was always busy before the harvest.",
+            "role": "ext",
+            "zh": "在那个古老的村庄里，收获前铁匠铺总是很忙。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/smɪθ/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smithereens": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "碎片；小片（常用于短语 in/into smithereens）",
+          "en": "small pieces or fragments, especially after something is broken or destroyed"
+        },
+        "sentences": [
+          {
+            "en": "The glass fell and broke into smithereens.",
+            "role": "basic",
+            "zh": "玻璃杯掉下来，摔成了碎片。"
+          },
+          {
+            "en": "The old shed was blown to smithereens by the storm.",
+            "role": "ext",
+            "zh": "那座旧棚屋被暴风雨吹得粉碎。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsmɪðəˈriːnz/"
+    },
+    "topic": "uncategorized",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smithies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "铁匠铺；锻工车间（smithy 的复数）",
+          "en": "plural of smithy: workshops where a blacksmith works metal"
+        },
+        "sentences": [
+          {
+            "en": "The old village had two smithies near the river.",
+            "role": "basic",
+            "zh": "这个古老的村庄在河边有两家铁匠铺。"
+          },
+          {
+            "en": "In the past, smithies were important places for making and repairing tools.",
+            "role": "ext",
+            "zh": "过去，铁匠铺是制作和修理工具的重要场所。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmɪðiz/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smithy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "铁匠铺；打铁铺",
+          "en": "a workshop where a blacksmith works with iron"
+        },
+        "sentences": [
+          {
+            "en": "The old smithy is next to the village school.",
+            "role": "basic",
+            "zh": "那家老铁匠铺就在村小学旁边。"
+          },
+          {
+            "en": "Visitors can watch a blacksmith at work in the restored smithy.",
+            "role": "ext",
+            "zh": "游客可以在修复后的铁匠铺里观看铁匠工作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmɪði/",
+      "us": "/ˈsmɪθi/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smiting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重击；打击；惩罚（smite 的现在分词/动名词）",
+          "en": "the present participle or gerund of smite: striking hard or punishing"
+        },
+        "sentences": [
+          {
+            "en": "The knight was smiting the enemy with his sword.",
+            "role": "basic",
+            "zh": "骑士正用剑重击敌人。"
+          },
+          {
+            "en": "In the old story, the god is shown smiting those who broke their promises.",
+            "role": "ext",
+            "zh": "在这个古老的故事中，神被描绘成惩罚那些违背诺言的人。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmaɪtɪŋ/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smitten": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "迷恋的；被深深吸引的",
+          "en": "strongly attracted to or in love with someone or something"
+        },
+        "sentences": [
+          {
+            "en": "She was smitten with the new puppy.",
+            "role": "basic",
+            "zh": "她非常喜欢那只新来的小狗。"
+          },
+          {
+            "en": "After one trip to the city, he was completely smitten with its old streets and quiet cafés.",
+            "role": "ext",
+            "zh": "去过一次那座城市后，他就完全迷上了那里古老的街道和安静的咖啡馆。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmɪtn/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smock": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "罩衫；工作服",
+          "en": "a loose garment worn over other clothes to protect them, especially while working or painting"
+        },
+        "sentences": [
+          {
+            "en": "The painter put on a smock before starting work.",
+            "role": "basic",
+            "zh": "画家开始工作前穿上了罩衫。"
+          },
+          {
+            "en": "She wore a loose smock over her dress to keep it clean while she painted.",
+            "role": "ext",
+            "zh": "她在连衣裙外面穿了一件宽松的罩衫，以免画画时弄脏衣服。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/smɒk/",
+      "us": "/smɑːk/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smocked": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有抽褶装饰的",
+          "en": "decorated with smocking, a pattern of gathered stitches"
+        },
+        "sentences": [
+          {
+            "en": "She wore a smocked dress to the party.",
+            "role": "basic",
+            "zh": "她穿了一条有抽褶装饰的连衣裙去参加聚会。"
+          },
+          {
+            "en": "The smocked bodice gives the blouse a soft, vintage look.",
+            "role": "ext",
+            "zh": "抽褶的上身设计让这件衬衫有一种柔和的复古感。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsməʊkt/",
+      "us": "/ˈsmoʊkt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smocking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "缩褶绣；褶裥刺绣（用线将布料抽褶并绣出装饰性图案的工艺）",
+          "en": "decorative embroidery used to gather fabric into small folds"
+        },
+        "sentences": [
+          {
+            "en": "The dress has smocking on the front.",
+            "role": "basic",
+            "zh": "这条连衣裙的前面有缩褶绣。"
+          },
+          {
+            "en": "She learned smocking to make the baby's clothes look more special.",
+            "role": "ext",
+            "zh": "她学习缩褶绣，是为了让宝宝的衣服看起来更特别。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmɒkɪŋ/",
+      "us": "/ˈsmɑːkɪŋ/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smocks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "罩衣；工作服（尤指厨师、画家或实验室工作人员穿的）",
+          "en": "a loose protective garment worn over other clothes, especially by cooks, painters, or laboratory workers"
+        },
+        "sentences": [
+          {
+            "en": "The cook put on a clean smock before starting work.",
+            "role": "basic",
+            "zh": "厨师开始工作前穿上了一件干净的罩衣。"
+          },
+          {
+            "en": "The painter's smock was covered in bright spots of paint after a long day in the studio.",
+            "role": "ext",
+            "zh": "在画室工作了一整天后，画家的罩衣上沾满了鲜艳的颜料点。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/smɒk/",
+      "us": "/smɑːk/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smog": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "雾霾；烟雾",
+          "en": "Thick, polluted air that forms a cloud over a city or area, especially from vehicles and factories."
+        },
+        "sentences": [
+          {
+            "en": "Thick smog covered the city and made it hard to see the hills.",
+            "role": "basic",
+            "zh": "浓重的雾霾笼罩着城市，让人很难看清远处的山丘。"
+          },
+          {
+            "en": "Reducing vehicle emissions can help cities tackle smog and protect residents from respiratory diseases.",
+            "role": "ext",
+            "zh": "减少机动车排放有助于城市治理雾霾，保护居民免受呼吸系统疾病的侵害。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/smɒɡ/",
+      "us": "/smɑːɡ/"
+    },
+    "topic": "environment",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "smoggier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更烟雾弥漫的；烟雾更重的",
+          "en": "more affected by or filled with smog; more smoggy"
+        },
+        "sentences": [
+          {
+            "en": "Today the city is smoggier than yesterday.",
+            "role": "basic",
+            "zh": "今天这座城市比昨天烟雾更重。"
+          },
+          {
+            "en": "As more cars enter the valley, the air becomes smoggier and people are advised to stay indoors.",
+            "role": "ext",
+            "zh": "随着更多汽车驶入山谷，空气变得更加烟雾弥漫，人们被建议待在室内。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmɒɡiə(r)/",
+      "us": "/ˈsmɑːɡiər/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smoggiest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "烟雾最浓的；雾霾最严重的",
+          "en": "most affected by or filled with smog; having the most smog"
+        },
+        "sentences": [
+          {
+            "en": "This is the smoggiest city I have ever visited.",
+            "role": "basic",
+            "zh": "这是我到过雾霾最严重的城市。"
+          },
+          {
+            "en": "Winter is often the smoggiest season in the valley, so many people wear masks when they go out.",
+            "role": "ext",
+            "zh": "冬天往往是这个山谷雾霾最严重的季节，所以很多人外出时会戴口罩。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmɒɡiɪst/",
+      "us": "/ˈsmɑːɡiɪst/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smoggy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "烟雾弥漫的，有烟雾的",
+          "en": "full of or affected by smog"
+        },
+        "sentences": [
+          {
+            "en": "The city is very smoggy today.",
+            "role": "basic",
+            "zh": "今天这座城市烟雾弥漫。"
+          },
+          {
+            "en": "People were advised to stay indoors because the air was smoggy.",
+            "role": "ext",
+            "zh": "由于空气烟雾弥漫，人们被建议待在室内。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmɒɡi/",
+      "us": "/ˈsmɑːɡi/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smogs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "烟雾（尤指由污染造成的大面积烟雾）",
+          "en": "thick dirty air caused by smoke and pollution, especially over a city"
+        },
+        "sentences": [
+          {
+            "en": "Smog makes it hard to see the city.",
+            "role": "basic",
+            "zh": "烟雾使城市很难看清。"
+          },
+          {
+            "en": "The government has introduced new rules to reduce smog in large cities.",
+            "role": "ext",
+            "zh": "政府已出台新规定，以减少大城市的烟雾。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/smɒɡ/",
+      "us": "/smɑːɡ/"
+    },
+    "topic": "environment",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smoke": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "烟；烟雾",
+          "en": "the grey or black cloud that comes from a fire"
+        },
+        "sentences": [
+          {
+            "en": "The camp fire makes white smoke.",
+            "role": "basic",
+            "zh": "营火冒出白烟。"
+          },
+          {
+            "en": "Smoke from forest fires can reduce air quality in cities hundreds of kilometres away.",
+            "role": "ext",
+            "zh": "森林火灾产生的烟雾会降低数百公里外城市的空气质量。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sməʊk/",
+      "us": "/smoʊk/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "smoke-free": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无烟的；禁止吸烟的",
+          "en": "having no smoke; where smoking is not allowed"
+        },
+        "sentences": [
+          {
+            "en": "This is a smoke-free restaurant.",
+            "role": "basic",
+            "zh": "这是一家禁烟的餐厅。"
+          },
+          {
+            "en": "The hotel has been smoke-free since last year, so guests must go outside to smoke.",
+            "role": "ext",
+            "zh": "这家酒店从去年起全面禁烟，因此客人必须到室外吸烟。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌsməʊk ˈfriː/",
+      "us": "/ˌsmoʊk ˈfriː/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smoked": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "熏制过的；烟熏的",
+          "en": "preserved or flavored by smoke"
+        },
+        "sentences": [
+          {
+            "en": "I bought some smoked fish for dinner.",
+            "role": "basic",
+            "zh": "我买了一些熏鱼当晚餐。"
+          },
+          {
+            "en": "The restaurant is famous for its smoked salmon sandwich.",
+            "role": "ext",
+            "zh": "这家餐厅以烟熏三文鱼三明治闻名。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sməʊkt/",
+      "us": "/smoʊkt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smokejumper": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "空降消防员",
+          "en": "a firefighter trained to parachute into remote areas to fight wildfires"
+        },
+        "sentences": [
+          {
+            "en": "A smokejumper jumped from the plane to fight the forest fire.",
+            "role": "basic",
+            "zh": "一名空降消防员从飞机上跳下，去扑灭森林火灾。"
+          },
+          {
+            "en": "Because the fire was deep in the mountains, the team sent a smokejumper to reach it quickly.",
+            "role": "ext",
+            "zh": "由于火灾发生在深山之中，团队派了一名空降消防员迅速赶到现场。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsməʊkˌdʒʌmpə/",
+      "us": "/ˈsmoʊkˌdʒʌmpər/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smokeless": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无烟的；不冒烟的",
+          "en": "producing little or no smoke"
+        },
+        "sentences": [
+          {
+            "en": "This stove uses smokeless coal.",
+            "role": "basic",
+            "zh": "这个炉子使用无烟煤。"
+          },
+          {
+            "en": "The factory switched to smokeless fuel to reduce air pollution in the city.",
+            "role": "ext",
+            "zh": "这家工厂改用无烟燃料，以减少城市空气污染。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsməʊkləs/",
+      "us": "/ˈsmoʊkləs/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smoker": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吸烟者",
+          "en": "a person who smokes tobacco regularly"
+        },
+        "sentences": [
+          {
+            "en": "My uncle is a heavy smoker.",
+            "role": "basic",
+            "zh": "我叔叔是个烟瘾很大的人。"
+          },
+          {
+            "en": "The restaurant has a separate area for smokers.",
+            "role": "ext",
+            "zh": "这家餐厅有一个独立的吸烟区。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsməʊkə(r)/",
+      "us": "/ˈsmoʊkər/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "smokers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吸烟者（smoker 的复数）",
+          "en": "people who smoke"
+        },
+        "sentences": [
+          {
+            "en": "Smokers often stand outside the building.",
+            "role": "basic",
+            "zh": "吸烟者常常站在大楼外面。"
+          },
+          {
+            "en": "The new rule requires smokers to use the area near the back entrance.",
+            "role": "ext",
+            "zh": "新规定要求吸烟者使用后门附近的区域。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsməʊkəz/",
+      "us": "/ˈsmoʊkərz/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smokes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吸烟；冒烟",
+          "en": "third-person singular of smoke: to inhale and exhale tobacco smoke, or to produce smoke"
+        },
+        "sentences": [
+          {
+            "en": "My uncle smokes after dinner.",
+            "role": "basic",
+            "zh": "我叔叔晚饭后吸烟。"
+          },
+          {
+            "en": "The old chimney smokes heavily in winter.",
+            "role": "ext",
+            "zh": "冬天时那座旧烟囱冒烟很厉害。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sməʊks/",
+      "us": "/smoʊks/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smokescreen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "烟幕；幌子（掩盖真实意图或活动的事物）",
+          "en": "something used to hide someone's real intentions or activities"
+        },
+        "sentences": [
+          {
+            "en": "The company's promise to change was just a smokescreen.",
+            "role": "basic",
+            "zh": "这家公司承诺改变，其实只是个幌子。"
+          },
+          {
+            "en": "Critics argued that the new policy was a smokescreen designed to distract the public from the real problem.",
+            "role": "ext",
+            "zh": "批评者认为，这项新政策是一个烟幕，旨在转移公众对真正问题的注意力。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsməʊk.skriːn/",
+      "us": "/ˈsmoʊk.skriːn/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smokescreens": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "烟幕；掩饰真相的烟幕弹或手段（smokescreen 的复数）",
+          "en": "plural of smokescreen: clouds of smoke used to hide something, or actions meant to conceal the truth"
+        },
+        "sentences": [
+          {
+            "en": "The company used smokescreens to hide its financial problems.",
+            "role": "basic",
+            "zh": "这家公司用烟幕弹来掩盖其财务问题。"
+          },
+          {
+            "en": "Critics argued that the new regulations were smokescreens designed to distract the public from the real issue.",
+            "role": "ext",
+            "zh": "批评者认为，新规定是烟幕弹，旨在转移公众对真正问题的注意力。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsməʊkskriːnz/",
+      "us": "/ˈsmoʊkskriːnz/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smokestack": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "(工厂的)高烟囱",
+          "en": "a tall chimney, especially one on a factory, that carries smoke away"
+        },
+        "sentences": [
+          {
+            "en": "The old factory has a tall smokestack.",
+            "role": "basic",
+            "zh": "那座旧工厂有一根高高的烟囱。"
+          },
+          {
+            "en": "Dark smoke poured from the smokestack, and nearby residents complained about the air quality.",
+            "role": "ext",
+            "zh": "黑烟从烟囱里冒出，附近居民抱怨空气质量变差。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsməʊkstæk/",
+      "us": "/ˈsmoʊkstæk/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smokestacks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "烟囱（尤指工厂的）",
+          "en": "a tall chimney, especially one on a factory"
+        },
+        "sentences": [
+          {
+            "en": "The old factory has a tall smokestack.",
+            "role": "basic",
+            "zh": "那座旧工厂有一根高高的烟囱。"
+          },
+          {
+            "en": "Smoke from the smokestack spread across the town.",
+            "role": "ext",
+            "zh": "烟囱里冒出的烟弥漫了整个小镇。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsməʊkstæk/",
+      "us": "/ˈsmoʊkstæk/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smokier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "烟雾更浓的；烟更多的（smoky 的比较级）",
+          "en": "comparative of smoky: having more smoke or being more full of smoke"
+        },
+        "sentences": [
+          {
+            "en": "The kitchen became smokier after the pan got too hot.",
+            "role": "basic",
+            "zh": "锅太热之后，厨房里的烟更大了。"
+          },
+          {
+            "en": "As the wind died down, the air over the valley grew even smokier and harder to breathe.",
+            "role": "ext",
+            "zh": "随着风势减弱，山谷上空的空气变得更加烟雾弥漫，也更难呼吸了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsməʊkiə(r)/",
+      "us": "/ˈsmoʊkiər/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smokiest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "烟雾最浓的；烟最多的（smoky 的最高级）",
+          "en": "superlative of smoky: having the most smoke or the heaviest smoke"
+        },
+        "sentences": [
+          {
+            "en": "This is the smokiest room in the house.",
+            "role": "basic",
+            "zh": "这是房子里烟雾最浓的房间。"
+          },
+          {
+            "en": "After the barbecue, the kitchen became the smokiest place in the building.",
+            "role": "ext",
+            "zh": "烧烤之后，厨房成了整栋楼里烟雾最浓的地方。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsməʊkiɪst/",
+      "us": "/ˈsmoʊkiɪst/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smoking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吸烟；抽烟",
+          "en": "the act or habit of smoking cigarettes, cigars, etc."
+        },
+        "sentences": [
+          {
+            "en": "Smoking is bad for your health.",
+            "role": "basic",
+            "zh": "吸烟有害健康。"
+          },
+          {
+            "en": "Banning smoking in public buildings can protect workers and visitors from the harmful effects of tobacco smoke.",
+            "role": "ext",
+            "zh": "禁止在公共建筑内吸烟可以保护工作人员和访客免受烟草烟雾的危害。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsməʊkɪŋ/",
+      "us": "/ˈsmoʊkɪŋ/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "smoky": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "充满烟的；冒烟的",
+          "en": "full of smoke or producing smoke"
+        },
+        "sentences": [
+          {
+            "en": "The kitchen was smoky after I burned the toast.",
+            "role": "basic",
+            "zh": "我把吐司烤焦后，厨房里满是烟。"
+          },
+          {
+            "en": "We left the smoky restaurant and walked into the cool night air.",
+            "role": "ext",
+            "zh": "我们离开烟雾缭绕的餐馆，走进凉爽的夜色中。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsməʊki/",
+      "us": "/ˈsmoʊki/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smolder": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "闷烧，阴燃；（情绪等）郁积",
+          "en": "to burn slowly without a flame; (of feelings) to exist in a suppressed state"
+        },
+        "sentences": [
+          {
+            "en": "The wet wood began to smolder.",
+            "role": "basic",
+            "zh": "湿木头开始闷烧。"
+          },
+          {
+            "en": "Resentment smoldered in his heart for years.",
+            "role": "ext",
+            "zh": "怨恨在他心中郁积多年。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsməʊldə/",
+      "us": "/ˈsmoʊldər/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "smoldering": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "闷烧的；压抑的，郁积的",
+          "en": "burning slowly without flames; (of feelings) existing strongly but not openly expressed"
+        },
+        "sentences": [
+          {
+            "en": "The smoldering fire in the fireplace kept the room warm.",
+            "role": "basic",
+            "zh": "壁炉里闷烧的火让房间保持温暖。"
+          },
+          {
+            "en": "After the argument, a smoldering anger remained between the two brothers for years.",
+            "role": "ext",
+            "zh": "那次争吵之后，兄弟俩之间郁积的怒气持续了好几年。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsməʊldərɪŋ/",
+      "us": "/ˈsmoʊldərɪŋ/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smolts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "幼鲑（准备从淡水迁入海中的幼年鲑鱼）",
+          "en": "a young salmon that has developed the ability to live in salt water and is ready to migrate to the sea"
+        },
+        "sentences": [
+          {
+            "en": "The smolts swim down the river toward the sea.",
+            "role": "basic",
+            "zh": "幼鲑顺河游向大海。"
+          },
+          {
+            "en": "Scientists track smolts to learn how dams affect their migration.",
+            "role": "ext",
+            "zh": "科学家追踪幼鲑，以了解水坝如何影响它们的迁徙。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sməʊlt/",
+      "us": "/smoʊlt/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smooch": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拥吻；搂抱亲吻",
+          "en": "to kiss and hold someone closely, especially in a romantic way"
+        },
+        "sentences": [
+          {
+            "en": "The couple smooched on the sofa.",
+            "role": "basic",
+            "zh": "这对情侣在沙发上拥吻。"
+          },
+          {
+            "en": "They were smooching in the corner of the party, completely ignoring everyone else.",
+            "role": "ext",
+            "zh": "他们在派对角落里拥吻，完全没注意到其他人。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/smuːtʃ/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smooched": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "亲吻；亲热地吻",
+          "en": "to kiss, especially in a romantic or affectionate way"
+        },
+        "sentences": [
+          {
+            "en": "They smooched under the tree.",
+            "role": "basic",
+            "zh": "他们在树下亲吻。"
+          },
+          {
+            "en": "The couple smooched on the bench and didn't notice the rain.",
+            "role": "ext",
+            "zh": "那对情侣在长椅上亲吻，没注意到下雨了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/smuːtʃt/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smooches": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "亲吻（尤指表达爱意）",
+          "en": "kisses, especially ones expressing affection"
+        },
+        "sentences": [
+          {
+            "en": "She gave her baby two smooches on the cheek.",
+            "role": "basic",
+            "zh": "她在宝宝的脸颊上亲了两下。"
+          },
+          {
+            "en": "After the long trip, he greeted his dog with hugs and smooches.",
+            "role": "ext",
+            "zh": "长途旅行回来后，他抱着狗又亲又抱。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/smuːtʃɪz/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smooching": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "接吻；拥吻（尤指长时间或亲昵地）",
+          "en": "kissing and holding someone closely, especially in a romantic way"
+        },
+        "sentences": [
+          {
+            "en": "The couple was smooching on the sofa.",
+            "role": "basic",
+            "zh": "那对情侣正在沙发上接吻。"
+          },
+          {
+            "en": "They kept smooching in the corner of the party, completely ignoring everyone else.",
+            "role": "ext",
+            "zh": "他们在派对角落里一直拥吻，完全没理会其他人。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmuːtʃɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smooth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "光滑的；平滑的",
+          "en": "having an even surface with no rough parts"
+        },
+        "sentences": [
+          {
+            "en": "The ice is smooth and shiny.",
+            "role": "basic",
+            "zh": "冰面光滑闪亮。"
+          },
+          {
+            "en": "The polished marble felt cool and smooth under her fingers.",
+            "role": "ext",
+            "zh": "抛光的大理石在她手指下感觉凉爽而光滑。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "顺利的；平稳的",
+          "en": "happening without problems or difficulties"
+        },
+        "sentences": [
+          {
+            "en": "The project went smoothly from start to finish.",
+            "role": "basic",
+            "zh": "项目从开始到结束进展顺利。"
+          },
+          {
+            "en": "Clear communication between departments is essential for a smooth transition to a new working system.",
+            "role": "ext",
+            "zh": "部门之间清晰的沟通对于顺利过渡到新的工作制度至关重要。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/smuːð/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "smooth-talking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "能言善辩的；花言巧语的",
+          "en": "speaking in a way that is charming and persuasive, often to deceive or manipulate others"
+        },
+        "sentences": [
+          {
+            "en": "The smooth-talking salesman convinced my grandmother to buy a very expensive vacuum cleaner.",
+            "role": "basic",
+            "zh": "那个花言巧语的推销员说服我奶奶买了一台非常贵的吸尘器。"
+          },
+          {
+            "en": "Although the smooth-talking politician promised to lower taxes, many voters doubted whether he would keep his word.",
+            "role": "ext",
+            "zh": "尽管那位能言善辩的政客承诺减税，许多选民仍怀疑他是否会信守诺言。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmuːθ ˌtɔːkɪŋ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smoothed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "平滑的；被弄平的",
+          "en": "made smooth or even"
+        },
+        "sentences": [
+          {
+            "en": "The smoothed surface feels very soft.",
+            "role": "basic",
+            "zh": "这个被弄平的表面摸起来很柔软。"
+          },
+          {
+            "en": "After the workers smoothed the road, cars could pass more easily.",
+            "role": "ext",
+            "zh": "工人们把路面弄平后，汽车通行更容易了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/smuːðd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smoother": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更平滑的；更顺畅的",
+          "en": "more smooth; having a more even surface or proceeding more easily"
+        },
+        "sentences": [
+          {
+            "en": "This road is smoother than the old one.",
+            "role": "basic",
+            "zh": "这条路比那条旧路更平坦。"
+          },
+          {
+            "en": "After the software update, the app's interface feels much smoother and responds faster.",
+            "role": "ext",
+            "zh": "软件更新后，这个应用的界面感觉顺畅多了，响应也更快了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmuːðə/",
+      "us": "/ˈsmuːðər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smoothest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最平滑的；最光滑的；最顺畅的",
+          "en": "superlative of smooth: having the most even surface, or being the most free from problems"
+        },
+        "sentences": [
+          {
+            "en": "This is the smoothest road in our town.",
+            "role": "basic",
+            "zh": "这是我们镇上最平坦的路。"
+          },
+          {
+            "en": "After the software update, the app became the smoothest way to book tickets.",
+            "role": "ext",
+            "zh": "软件更新后，这个应用成了订票最顺畅的方式。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmuːðɪst/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smoothie": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "果昔；冰沙（用水果等搅打成的浓稠冷饮）",
+          "en": "a thick cold drink made by mixing fruit, and sometimes yogurt or ice, in a blender"
+        },
+        "sentences": [
+          {
+            "en": "I often have a banana smoothie for breakfast.",
+            "role": "basic",
+            "zh": "我早餐经常喝香蕉果昔。"
+          },
+          {
+            "en": "She blended mango, yogurt, and ice to make a refreshing smoothie.",
+            "role": "ext",
+            "zh": "她把芒果、酸奶和冰搅打在一起，做了一杯清爽的果昔。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmu:ði/",
+      "us": "/ˈsmuði/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "smoothies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "思慕雪（一种由水果等搅打成的浓稠饮品）",
+          "en": "thick drinks made by blending fruit, often with milk or yogurt"
+        },
+        "sentences": [
+          {
+            "en": "We made two smoothies with bananas and milk.",
+            "role": "basic",
+            "zh": "我们用香蕉和牛奶做了两杯思慕雪。"
+          },
+          {
+            "en": "The café sells fresh fruit smoothies, and many customers order them after a workout.",
+            "role": "ext",
+            "zh": "这家咖啡馆出售新鲜水果思慕雪，许多顾客锻炼后会点这些饮品。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmuːðiz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smoothing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "平滑化；使平滑的过程",
+          "en": "the process of making something smooth or smoother"
+        },
+        "sentences": [
+          {
+            "en": "The smoothing of the road took two days.",
+            "role": "basic",
+            "zh": "把这条路修平花了两天时间。"
+          },
+          {
+            "en": "Image smoothing can reduce noise, but it may also blur fine details.",
+            "role": "ext",
+            "zh": "图像平滑可以减少噪点，但也可能使细节变得模糊。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmuːðɪŋ/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smoothly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "顺利地；流畅地",
+          "en": "in a way that is easy, continuous, or without problems"
+        },
+        "sentences": [
+          {
+            "en": "The meeting went smoothly.",
+            "role": "basic",
+            "zh": "会议进行得很顺利。"
+          },
+          {
+            "en": "She spoke smoothly during the presentation, even though she was nervous.",
+            "role": "ext",
+            "zh": "尽管她很紧张，演讲时还是说得很流畅。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmuːðli/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smoothness": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "平滑；光滑；顺畅",
+          "en": "the quality of being smooth, even, or free from roughness or difficulty"
+        },
+        "sentences": [
+          {
+            "en": "The smoothness of the table makes it easy to clean.",
+            "role": "basic",
+            "zh": "这张桌子表面光滑，容易清洁。"
+          },
+          {
+            "en": "The smoothness of the road made the long drive more comfortable.",
+            "role": "ext",
+            "zh": "路面平整，使长途驾驶更加舒适。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmuːðnəs/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smooths": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使光滑；使平滑；抚平；消除（皱纹等）；使顺利；使平稳",
+          "en": "to make something smooth or flat; to remove wrinkles; to make a process or situation easier or calmer"
+        },
+        "sentences": [
+          {
+            "en": "She smooths the tablecloth with her hands.",
+            "role": "basic",
+            "zh": "她用手把桌布抚平。"
+          },
+          {
+            "en": "The new manager smooths the transition between the two teams.",
+            "role": "ext",
+            "zh": "新经理使两个团队之间的过渡更加顺利。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/smuːð/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smorgasbord": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "斯堪的纳维亚式自助餐；大杂烩，五花八门的东西",
+          "en": "a buffet meal with many cold and hot dishes; a wide variety of things"
+        },
+        "sentences": [
+          {
+            "en": "The hotel serves a smorgasbord every evening.",
+            "role": "basic",
+            "zh": "这家酒店每晚都提供自助餐。"
+          },
+          {
+            "en": "The conference offered a smorgasbord of topics, from climate policy to digital art.",
+            "role": "ext",
+            "zh": "这次会议提供了五花八门的议题，从气候政策到数字艺术。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmɔːɡəsbɔːd/",
+      "us": "/ˈsmɔːrɡəsbɔːrd/"
+    },
+    "topic": "daily",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smote": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "击打；打击；重创（smite 的过去式）",
+          "en": "past tense of smite: to hit or strike someone or something hard"
+        },
+        "sentences": [
+          {
+            "en": "The knight smote the dragon with his sword.",
+            "role": "basic",
+            "zh": "骑士用剑击打了那条龙。"
+          },
+          {
+            "en": "A sudden storm smote the coast, destroying several fishing boats.",
+            "role": "ext",
+            "zh": "一场突如其来的风暴袭击了海岸，毁坏了几艘渔船。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sməʊt/",
+      "us": "/smoʊt/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smother": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使窒息；闷死",
+          "en": "to kill someone by covering their nose and mouth so they cannot breathe"
+        },
+        "sentences": [
+          {
+            "en": "Thick smoke can smother a fire.",
+            "role": "basic",
+            "zh": "浓烟可以闷熄火焰。"
+          },
+          {
+            "en": "She tried to smother her baby with a pillow.",
+            "role": "ext",
+            "zh": "她试图用枕头闷死自己的婴儿。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmʌðə/",
+      "us": "/ˈsmʌðər/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "smothered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被闷住的；被覆盖的；（食物）焖制的",
+          "en": "covered or suffocated; (of food) cooked by covering with a lid or sauce"
+        },
+        "sentences": [
+          {
+            "en": "The fire was smothered with a wet blanket.",
+            "role": "basic",
+            "zh": "火被一条湿毯子闷灭了。"
+          },
+          {
+            "en": "The chicken was smothered in a rich mushroom sauce.",
+            "role": "ext",
+            "zh": "鸡肉上浇满了浓郁的蘑菇酱。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmʌðəd/",
+      "us": "/ˈsmʌðərd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smothering": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "令人窒息的；压抑的；使人喘不过气的",
+          "en": "making it difficult to breathe or feel comfortable; oppressive"
+        },
+        "sentences": [
+          {
+            "en": "The room was hot and smothering.",
+            "role": "basic",
+            "zh": "房间里又热又闷，让人喘不过气。"
+          },
+          {
+            "en": "She felt smothering pressure from her parents to choose a career they approved of.",
+            "role": "ext",
+            "zh": "父母要求她选择他们认可的职业，这让她感到一种令人窒息的压迫感。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmʌðərɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smothers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使窒息；闷住；抑制；覆盖",
+          "en": "to kill or harm someone by covering their nose and mouth; to stop something from developing or being expressed; to cover something completely"
+        },
+        "sentences": [
+          {
+            "en": "The thick smoke smothers the fire.",
+            "role": "basic",
+            "zh": "浓烟把火闷住了。"
+          },
+          {
+            "en": "He smothers his anger and says nothing.",
+            "role": "ext",
+            "zh": "他压住怒火，什么也没说。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmʌðəz/",
+      "us": "/ˈsmʌðərz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smoulder": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（有烟、无火焰地）闷烧，阴燃；（愤怒、仇恨等）郁积，憋在心里",
+          "en": "to burn slowly with smoke but no flame; (of anger, hatred, etc.) to exist in a suppressed or hidden way"
+        },
+        "sentences": [
+          {
+            "en": "The fire was still smouldering under the ashes.",
+            "role": "basic",
+            "zh": "灰烬下面的火还在闷烧。"
+          },
+          {
+            "en": "His anger smouldered for weeks before he finally spoke out.",
+            "role": "ext",
+            "zh": "他的怒气郁积了好几周，最后才终于说了出来。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsməʊldə(r)/",
+      "us": "/ˈsmoʊldər/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smouldered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（使）闷烧，阴燃",
+          "en": "to burn slowly with smoke but without flames"
+        },
+        "sentences": [
+          {
+            "en": "The fire smouldered all night.",
+            "role": "basic",
+            "zh": "火整夜都在闷烧。"
+          },
+          {
+            "en": "Anger smouldered inside him long after the argument ended.",
+            "role": "ext",
+            "zh": "争吵结束后很久，愤怒仍在他心中暗暗燃烧。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsməʊldəd/",
+      "us": "/ˈsmoʊldərd/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smouldering": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "闷燃的；阴燃的；冒烟的",
+          "en": "burning slowly without flames, often producing smoke"
+        },
+        "sentences": [
+          {
+            "en": "The smouldering fire gave off a lot of smoke.",
+            "role": "basic",
+            "zh": "那堆闷燃的火冒出很多烟。"
+          },
+          {
+            "en": "After the campfire was put out, a smouldering log still glowed in the dark.",
+            "role": "ext",
+            "zh": "篝火熄灭后，一根阴燃的木头仍在黑暗中发着微光。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsməʊldərɪŋ/",
+      "us": "/ˈsmoʊldərɪŋ/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smoulders": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "闷烧；阴燃；冒烟",
+          "en": "to burn slowly with smoke but without flames"
+        },
+        "sentences": [
+          {
+            "en": "The fire smoulders under the ashes.",
+            "role": "basic",
+            "zh": "火在灰烬下闷烧。"
+          },
+          {
+            "en": "After the campfire was put out, the logs continued to smoulder for hours, sending up thin trails of smoke.",
+            "role": "ext",
+            "zh": "营火被扑灭后，木头仍阴燃了好几个小时，冒出细细的烟。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsməʊldə(r)/",
+      "us": "/ˈsmoʊldər/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sms": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "短信；短消息服务",
+          "en": "a text message sent by mobile phone; the short message service"
+        },
+        "sentences": [
+          {
+            "en": "I sent her an SMS to say I was late.",
+            "role": "basic",
+            "zh": "我给她发了一条短信，说我会迟到。"
+          },
+          {
+            "en": "Many companies now use SMS to send appointment reminders to customers.",
+            "role": "ext",
+            "zh": "许多公司现在用短信向客户发送预约提醒。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌes em ˈes/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smudge": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "污迹，污点",
+          "en": "a dirty or blurred mark"
+        },
+        "sentences": [
+          {
+            "en": "There is a smudge on the glass.",
+            "role": "basic",
+            "zh": "玻璃上有一块污迹。"
+          },
+          {
+            "en": "She wiped the smudge off the mirror with her sleeve.",
+            "role": "ext",
+            "zh": "她用袖子擦掉了镜子上的污迹。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/smʌdʒ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "smudged": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "弄脏的；模糊不清的",
+          "en": "dirty or blurred, especially with a smear or smudge"
+        },
+        "sentences": [
+          {
+            "en": "The glass was smudged with fingerprints.",
+            "role": "basic",
+            "zh": "玻璃上满是模糊的指纹印。"
+          },
+          {
+            "en": "After the rain, the ink on the old letter had become smudged and difficult to read.",
+            "role": "ext",
+            "zh": "雨后，旧信上的墨水已经晕开，变得难以辨认。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmʌdʒd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smudges": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "污迹，污点（smudge 的复数）",
+          "en": "dirty marks or spots, especially ones made by rubbing or smearing"
+        },
+        "sentences": [
+          {
+            "en": "There are smudges on the window.",
+            "role": "basic",
+            "zh": "窗户上有污迹。"
+          },
+          {
+            "en": "After the children finished painting, there were colorful smudges all over the table.",
+            "role": "ext",
+            "zh": "孩子们画完画后，桌子上到处都是彩色的污迹。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmʌdʒɪz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smudgier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更模糊的；更脏污的（smudgy 的比较级）",
+          "en": "more blurred or more marked with smudges; comparative of smudgy"
+        },
+        "sentences": [
+          {
+            "en": "This copy is smudgier than the one on the screen.",
+            "role": "basic",
+            "zh": "这份复印件比屏幕上的那份更模糊。"
+          },
+          {
+            "en": "After the rain, the chalk drawing on the pavement looked even smudgier than before.",
+            "role": "ext",
+            "zh": "下雨后，人行道上的粉笔画看起来比之前更加模糊不清。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmʌdʒiə(r)/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smudgiest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最污迹斑斑的；最模糊不清的",
+          "en": "most covered with smudges or most blurred"
+        },
+        "sentences": [
+          {
+            "en": "This is the smudgiest page in my notebook.",
+            "role": "basic",
+            "zh": "这是我笔记本里最脏的一页。"
+          },
+          {
+            "en": "After the rain, the window became the smudgiest one in the whole classroom.",
+            "role": "ext",
+            "zh": "下雨后，这扇窗户成了整个教室里最模糊不清的一扇。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmʌdʒiɪst/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smudging": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "涂抹；弄脏；使模糊",
+          "en": "the act of making something dirty or blurry by spreading a substance over it"
+        },
+        "sentences": [
+          {
+            "en": "The smudging on the glass made it hard to see through.",
+            "role": "basic",
+            "zh": "玻璃上的污迹让人很难看透。"
+          },
+          {
+            "en": "Careful smudging of the charcoal created a soft shadow in the drawing.",
+            "role": "ext",
+            "zh": "小心地涂抹炭笔在画中形成了柔和的阴影。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmʌdʒɪŋ/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smudgy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有污迹的；模糊不清的",
+          "en": "covered with smudges or not clear because of smudges"
+        },
+        "sentences": [
+          {
+            "en": "The window is smudgy, so I can't see clearly.",
+            "role": "basic",
+            "zh": "窗户上有污迹，所以我看不清楚。"
+          },
+          {
+            "en": "After the rain, the smudgy glass made the streetlights look soft and blurry.",
+            "role": "ext",
+            "zh": "雨后，沾满污迹的玻璃让街灯看起来柔和而模糊。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmʌdʒi/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smug": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自鸣得意的，沾沾自喜的",
+          "en": "too pleased with yourself, often in a way that annoys others"
+        },
+        "sentences": [
+          {
+            "en": "He looked smug after winning so easily.",
+            "role": "basic",
+            "zh": "他轻松获胜后显得很自鸣得意。"
+          },
+          {
+            "en": "She gave a smug smile when her prediction turned out to be right.",
+            "role": "ext",
+            "zh": "当她的预测被证明是对的时，她露出了沾沾自喜的微笑。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/smʌɡ/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "smuggle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "走私；偷运",
+          "en": "to take goods or people illegally into or out of a country"
+        },
+        "sentences": [
+          {
+            "en": "They tried to smuggle the goods.",
+            "role": "basic",
+            "zh": "他们试图走私这些货物。"
+          },
+          {
+            "en": "Stronger international cooperation is needed to stop criminal groups that smuggle endangered animals across national borders.",
+            "role": "ext",
+            "zh": "需要加强国际合作，以阻止跨境走私濒危动物的犯罪团伙。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmʌɡl/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "smuggled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "走私，偷运（smuggled 是 smuggle 的过去式和过去分词）",
+          "en": "to move goods or people secretly and illegally across a border or into a place"
+        },
+        "sentences": [
+          {
+            "en": "They smuggled the goods across the border at night.",
+            "role": "basic",
+            "zh": "他们夜里把货物偷运过边境。"
+          },
+          {
+            "en": "The police found that the company had smuggled rare animals into the country for years.",
+            "role": "ext",
+            "zh": "警方发现这家公司多年来一直向国内走私珍稀动物。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmʌɡld/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smuggler": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "走私者；走私犯",
+          "en": "a person who illegally takes goods or people across a border"
+        },
+        "sentences": [
+          {
+            "en": "The police caught the smuggler at the airport.",
+            "role": "basic",
+            "zh": "警察在机场抓住了那名走私犯。"
+          },
+          {
+            "en": "Border officials believe the smuggler was working with a larger criminal group.",
+            "role": "ext",
+            "zh": "边境官员认为这名走私者与一个更大的犯罪团伙合作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmʌɡlə(r)/",
+      "us": "/ˈsmʌɡlər/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smugglers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "走私者；走私犯（smuggler 的复数）",
+          "en": "people who illegally take goods or people across a border"
+        },
+        "sentences": [
+          {
+            "en": "The police caught three smugglers at the airport.",
+            "role": "basic",
+            "zh": "警察在机场抓获了三名走私者。"
+          },
+          {
+            "en": "Border guards are working with neighboring countries to stop smugglers from bringing illegal goods across the border.",
+            "role": "ext",
+            "zh": "边防人员正与邻国合作，阻止走私者将非法货物带过边境。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmʌɡləz/",
+      "us": "/ˈsmʌɡlərz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smuggles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "走私；偷运（smuggle 的第三人称单数形式）",
+          "en": "to take goods or people illegally or secretly from one place to another; third-person singular of smuggle"
+        },
+        "sentences": [
+          {
+            "en": "He smuggles cigarettes across the border.",
+            "role": "basic",
+            "zh": "他走私香烟过境。"
+          },
+          {
+            "en": "The gang smuggles rare animals into the country and sells them illegally.",
+            "role": "ext",
+            "zh": "该团伙将珍稀动物偷运入境并非法出售。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmʌɡlz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smuggling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "走私；非法偷运",
+          "en": "Illegally moving goods or people across borders or past controls."
+        },
+        "sentences": [
+          {
+            "en": "The documentary explained how smuggling puts rare animals at risk.",
+            "role": "basic",
+            "zh": "这部纪录片解释了走私如何危及珍稀动物。"
+          },
+          {
+            "en": "International cooperation is essential for tackling wildlife smuggling, which threatens biodiversity and undermines conservation efforts.",
+            "role": "ext",
+            "zh": "国际合作对于打击野生动物走私至关重要，因为这种行为威胁生物多样性并破坏保护工作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsmʌglɪŋ/",
+      "us": "/ˈsmʌɡlɪŋ/"
+    },
+    "topic": "government",
+    "level": "C1",
+    "origin": "word-atlas"
+  },
+  "smugly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自鸣得意地；沾沾自喜地",
+          "en": "in a way that shows you are too pleased with yourself or your achievements"
+        },
+        "sentences": [
+          {
+            "en": "He smiled smugly after winning the game.",
+            "role": "basic",
+            "zh": "赢了比赛后，他自鸣得意地笑了。"
+          },
+          {
+            "en": "She smugly pointed out that her plan had worked better than everyone else's.",
+            "role": "ext",
+            "zh": "她沾沾自喜地指出，她的计划比别人的都更奏效。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmʌɡli/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smugness": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自鸣得意；沾沾自喜",
+          "en": "the feeling of being too pleased with yourself or your achievements"
+        },
+        "sentences": [
+          {
+            "en": "His smugness annoyed everyone at the meeting.",
+            "role": "basic",
+            "zh": "他的自鸣得意让会上所有人都很恼火。"
+          },
+          {
+            "en": "There was a hint of smugness in her voice when she mentioned her promotion.",
+            "role": "ext",
+            "zh": "她提到自己升职时，语气里带着一丝沾沾自喜。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmʌɡnəs/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smushy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "软烂的；糊状的",
+          "en": "soft and easily squashed or mashed"
+        },
+        "sentences": [
+          {
+            "en": "The banana is too smushy to eat.",
+            "role": "basic",
+            "zh": "这根香蕉太软烂了，没法吃。"
+          },
+          {
+            "en": "After sitting in the sun, the fruit became smushy and sticky.",
+            "role": "ext",
+            "zh": "在太阳下放了一会儿后，水果变得软烂又黏糊。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmʌʃi/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smut": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "淫秽作品；污言秽语",
+          "en": "obscene material, such as pictures or writing, or obscene language"
+        },
+        "sentences": [
+          {
+            "en": "The website was closed because it contained smut.",
+            "role": "basic",
+            "zh": "这个网站因含有淫秽内容而被关闭。"
+          },
+          {
+            "en": "Parents complained that the magazine was full of smut and unsuitable for teenagers.",
+            "role": "ext",
+            "zh": "家长们抱怨这本杂志充斥淫秽内容，不适合青少年阅读。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "煤烟；污垢",
+          "en": "dirt or soot, especially from smoke or coal"
+        },
+        "sentences": [
+          {
+            "en": "There was black smut on the walls near the fire.",
+            "role": "basic",
+            "zh": "炉火附近的墙上有黑色的煤烟污垢。"
+          },
+          {
+            "en": "After cleaning the old chimney, the workers were covered in smut.",
+            "role": "ext",
+            "zh": "清理完旧烟囱后，工人们满身都是煤烟污垢。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/smʌt/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smuts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "斯穆茨（姓氏，复数形式）",
+          "en": "the plural form of Smuts, a surname"
+        },
+        "sentences": [
+          {
+            "en": "The Smuts family lives in this town.",
+            "role": "basic",
+            "zh": "斯穆茨一家住在这个镇上。"
+          },
+          {
+            "en": "Several Smuts were listed among the guests at the ceremony.",
+            "role": "ext",
+            "zh": "典礼的宾客名单上有几位姓斯穆茨的人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/smʌts/"
+    },
+    "topic": "uncategorized",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smuttier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更下流的；更淫秽的（smutty 的比较级）",
+          "en": "more obscene or sexually explicit; comparative of smutty"
+        },
+        "sentences": [
+          {
+            "en": "This joke is smuttier than the last one.",
+            "role": "basic",
+            "zh": "这个笑话比上一个更下流。"
+          },
+          {
+            "en": "The editor removed the smuttier passages before the book was published.",
+            "role": "ext",
+            "zh": "编辑在书出版前删掉了那些更淫秽的段落。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmʌtiə(r)/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smuttiest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最粗俗的；最下流的（smutty 的最高级）",
+          "en": "superlative of smutty: most obscene or indecent"
+        },
+        "sentences": [
+          {
+            "en": "That was the smuttiest joke I have ever heard.",
+            "role": "basic",
+            "zh": "那是我听过的最粗俗的笑话。"
+          },
+          {
+            "en": "The editor removed the smuttiest lines from the manuscript before publication.",
+            "role": "ext",
+            "zh": "编辑在出版前删掉了手稿中最下流的几行。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmʌtiɪst/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "smutty": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "猥亵的；淫秽的",
+          "en": "dealing with sex in an offensive or vulgar way"
+        },
+        "sentences": [
+          {
+            "en": "The magazine was criticized for its smutty jokes.",
+            "role": "basic",
+            "zh": "这本杂志因其低俗下流的笑话而受到批评。"
+          },
+          {
+            "en": "Some parents complained that the show contained smutty language unsuitable for young viewers.",
+            "role": "ext",
+            "zh": "一些家长抱怨该节目含有不适合年轻观众观看的淫秽语言。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsmʌti/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

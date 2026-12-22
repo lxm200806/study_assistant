@@ -1,0 +1,32 @@
+{
+  "kph": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "千米每小时；公里每小时",
+          "en": "kilometres per hour (a unit of speed)"
+        },
+        "sentences": [
+          {
+            "en": "The speed limit here is 50 kph.",
+            "role": "basic",
+            "zh": "这里的限速是每小时50公里。"
+          },
+          {
+            "en": "Strong winds of over 100 kph forced the airport to cancel several flights.",
+            "role": "ext",
+            "zh": "超过每小时100公里的强风迫使机场取消了多个航班。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌkeɪ piː ˈeɪtʃ/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

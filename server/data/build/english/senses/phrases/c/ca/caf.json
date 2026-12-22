@@ -1,0 +1,64 @@
+{
+  "café bar": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "兼卖酒的咖啡屋；咖啡酒吧",
+          "en": "a café that also serves alcoholic drinks"
+        },
+        "sentences": [
+          {
+            "en": "We had coffee at a small café bar near the station.",
+            "role": "basic",
+            "zh": "我们在车站附近的一家小咖啡酒吧喝了咖啡。"
+          },
+          {
+            "en": "The café bar stays open late on weekends, so you can enjoy a drink after dinner.",
+            "role": "ext",
+            "zh": "这家咖啡酒吧周末营业到很晚，所以晚饭后你可以去喝一杯。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkæfeɪ bɑː/",
+      "us": "/kæˈfeɪ bɑːr/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "café bars": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "咖啡馆酒吧（兼营咖啡和酒水的休闲场所）",
+          "en": "café-style bars that serve coffee and alcoholic drinks"
+        },
+        "sentences": [
+          {
+            "en": "There are several café bars near the station.",
+            "role": "basic",
+            "zh": "车站附近有几家咖啡馆酒吧。"
+          },
+          {
+            "en": "After work, we often meet at a café bar on the corner to relax and chat.",
+            "role": "ext",
+            "zh": "下班后，我们经常在街角的一家咖啡馆酒吧见面，放松聊天。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkæfeɪ bɑːz/",
+      "us": "/kæˈfeɪ bɑːrz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

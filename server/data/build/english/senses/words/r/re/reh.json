@@ -1,0 +1,672 @@
+{
+  "rehab": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "康复；恢复（全写为 rehabilitation）",
+          "en": "the process of returning to health or normal life after illness, injury, or addiction; short for rehabilitation"
+        },
+        "sentences": [
+          {
+            "en": "He is in rehab after his knee operation.",
+            "role": "basic",
+            "zh": "他膝盖手术后正在康复。"
+          },
+          {
+            "en": "The clinic offers a six-week rehab program for patients recovering from serious injuries.",
+            "role": "ext",
+            "zh": "这家诊所为重伤康复患者提供为期六周的康复项目。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈriːhæb/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rehabilitate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使康复；使恢复正常生活",
+          "en": "to help someone return to a normal life or healthy condition after illness, injury, or addiction"
+        },
+        "sentences": [
+          {
+            "en": "They work to rehabilitate patients after serious injuries.",
+            "role": "basic",
+            "zh": "他们致力于帮助重伤患者康复。"
+          },
+          {
+            "en": "The program aims to rehabilitate young offenders and help them rejoin society.",
+            "role": "ext",
+            "zh": "该项目旨在帮助年轻罪犯改过自新并重新融入社会。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːəˈbɪlɪteɪt/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "rehabilitated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "已康复的；已改造好的",
+          "en": "having been restored to health or normal life, or helped to return to a lawful life"
+        },
+        "sentences": [
+          {
+            "en": "After months of treatment, the patient was fully rehabilitated.",
+            "role": "basic",
+            "zh": "经过几个月的治疗，这位病人完全康复了。"
+          },
+          {
+            "en": "The program helps rehabilitated offenders find stable jobs and rebuild their lives.",
+            "role": "ext",
+            "zh": "该项目帮助已改造好的违法者找到稳定工作并重建生活。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈhæbɪlɪteɪtɪd/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rehabilitates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使康复；使恢复（健康、正常状况等）",
+          "en": "to help someone or something return to a healthy or normal condition"
+        },
+        "sentences": [
+          {
+            "en": "The clinic rehabilitates patients after serious injuries.",
+            "role": "basic",
+            "zh": "这家诊所在重伤后帮助病人康复。"
+          },
+          {
+            "en": "The program rehabilitates young offenders by teaching them practical skills.",
+            "role": "ext",
+            "zh": "该项目通过教授实用技能帮助年轻违法者改过自新。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈhæbɪlɪteɪt/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rehabilitating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使康复；使复原；修复",
+          "en": "helping someone or something return to a healthy, normal, or good condition"
+        },
+        "sentences": [
+          {
+            "en": "The hospital is rehabilitating patients after their operations.",
+            "role": "basic",
+            "zh": "这家医院正在帮助病人术后康复。"
+          },
+          {
+            "en": "The city is rehabilitating old buildings to make them safe and useful again.",
+            "role": "ext",
+            "zh": "这座城市正在修复老建筑，使它们重新变得安全实用。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːəˈbɪlɪteɪtɪŋ/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rehabilitation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "康复；恢复；改造",
+          "en": "the process of helping someone return to a normal, healthy, or law-abiding life"
+        },
+        "sentences": [
+          {
+            "en": "She is in rehabilitation after her knee operation.",
+            "role": "basic",
+            "zh": "她膝盖手术后正在康复。"
+          },
+          {
+            "en": "The prison offers rehabilitation programs to help prisoners prepare for life after release.",
+            "role": "ext",
+            "zh": "监狱提供改造项目，帮助囚犯为获释后的生活做准备。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːəˌbɪlɪˈteɪʃn/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rehabilitators": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "康复治疗人员；使（病人、罪犯等）康复者（rehabilitator 的复数）",
+          "en": "people who help someone recover from illness, injury, or addiction, or who help someone return to normal life"
+        },
+        "sentences": [
+          {
+            "en": "The rehabilitators helped the injured birds fly again.",
+            "role": "basic",
+            "zh": "康复人员帮助受伤的鸟重新飞翔。"
+          },
+          {
+            "en": "After the flood, trained rehabilitators worked with families to help them rebuild their daily routines.",
+            "role": "ext",
+            "zh": "洪水过后，受过培训的康复人员与家庭合作，帮助他们重建日常生活。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌriːhəˈbɪlɪteɪtəz/",
+      "us": "/ˌriːhəˈbɪlɪteɪtərz/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rehash": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "把（旧内容）稍作改动后重复；老调重弹；改头换面地重复",
+          "en": "to repeat old material with only slight changes"
+        },
+        "sentences": [
+          {
+            "en": "The newspaper rehashed last year's story.",
+            "role": "basic",
+            "zh": "这家报纸把去年的报道稍作改动后又登了一遍。"
+          },
+          {
+            "en": "Critics said the sequel merely rehashes the plot of the original film without adding anything new.",
+            "role": "ext",
+            "zh": "评论家说这部续集只是把原电影的情节改头换面地重复了一遍，没有增加任何新内容。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈhæʃ/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rehashed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "旧调重弹的；翻新的",
+          "en": "repeated or reused without new ideas; presented again in a slightly changed form"
+        },
+        "sentences": [
+          {
+            "en": "The article was just rehashed old news.",
+            "role": "basic",
+            "zh": "这篇文章只是旧闻重炒。"
+          },
+          {
+            "en": "Critics dismissed the film as a rehashed version of a familiar story.",
+            "role": "ext",
+            "zh": "评论家认为这部电影只是老故事的翻版，缺乏新意。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈhæʃt/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rehashes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重述，重复（旧内容）；重新处理",
+          "en": "to repeat or present old material again, often without adding anything new"
+        },
+        "sentences": [
+          {
+            "en": "The article rehashes the same old story.",
+            "role": "basic",
+            "zh": "这篇文章重复了同样的旧故事。"
+          },
+          {
+            "en": "Instead of offering fresh ideas, the report rehashes arguments that were already discussed last year.",
+            "role": "ext",
+            "zh": "这份报告没有提出新想法，而是重复了去年已经讨论过的论点。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈhæʃɪz/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rehashing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重述，重新讨论（旧话题）",
+          "en": "discussing or presenting old material again, often without adding anything new"
+        },
+        "sentences": [
+          {
+            "en": "The teacher is rehashing the same grammar rules again.",
+            "role": "basic",
+            "zh": "老师又在重复讲同样的语法规则。"
+          },
+          {
+            "en": "Instead of rehashing old arguments, the committee focused on practical solutions.",
+            "role": "ext",
+            "zh": "委员会没有重复争论旧问题，而是集中讨论实际解决方案。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈhæʃɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rehearsal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "排练；预演",
+          "en": "A practice session before a performance or important event."
+        },
+        "sentences": [
+          {
+            "en": "Our final rehearsal finished just before the audience arrived.",
+            "role": "basic",
+            "zh": "我们的最后一次排练在观众到来前刚刚结束。"
+          },
+          {
+            "en": "Regular rehearsal helps students develop confidence and teamwork skills before they perform in front of an audience.",
+            "role": "ext",
+            "zh": "定期排练有助于学生在登台表演前培养信心和团队合作能力。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈhɜːsəl/",
+      "us": "/rɪˈhɜːrsəl/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "rehearsals": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "排练；排演（rehearsal 的复数）",
+          "en": "practice sessions for a performance, such as a play, concert, or dance"
+        },
+        "sentences": [
+          {
+            "en": "The actors have rehearsals every afternoon this week.",
+            "role": "basic",
+            "zh": "演员们这周每天下午都有排练。"
+          },
+          {
+            "en": "After several long rehearsals, the orchestra finally felt ready for opening night.",
+            "role": "ext",
+            "zh": "经过几次长时间的排练，管弦乐队终于觉得可以迎接首演之夜了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈhɜːs(ə)lz/",
+      "us": "/rɪˈhɜːrs(ə)lz/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rehearse": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "排练",
+          "en": "to practice in preparation for a performance"
+        },
+        "sentences": [
+          {
+            "en": "The actors rehearse the play each evening.",
+            "role": "basic",
+            "zh": "演员们每天晚上排练这部戏。"
+          },
+          {
+            "en": "Students who rehearse their presentations with classmates often develop greater confidence and communicate their ideas more clearly.",
+            "role": "ext",
+            "zh": "与同学一起预演展示的学生，往往会更自信，也能更清晰地表达观点。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈhɜːs/",
+      "us": "/rɪˈhɜːrs/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "rehearsed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "排练过的；经过排练的",
+          "en": "practised in advance, especially for a performance"
+        },
+        "sentences": [
+          {
+            "en": "The rehearsed dance looked very smooth.",
+            "role": "basic",
+            "zh": "这支经过排练的舞蹈看起来非常流畅。"
+          },
+          {
+            "en": "Although his speech was carefully rehearsed, he still sounded nervous on stage.",
+            "role": "ext",
+            "zh": "尽管他的演讲经过精心排练，他在台上听起来仍然很紧张。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈhɜːst/",
+      "us": "/rɪˈhɜːrst/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rehearses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "排练；演习；练习",
+          "en": "to practise a play, concert, or other performance before presenting it"
+        },
+        "sentences": [
+          {
+            "en": "The band rehearses every Tuesday evening.",
+            "role": "basic",
+            "zh": "这支乐队每周二晚上排练。"
+          },
+          {
+            "en": "Before the school play opens, the director rehearses the final scene with the whole cast.",
+            "role": "ext",
+            "zh": "学校话剧开演前，导演会和全体演员排练最后一场戏。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈhɜːsɪz/",
+      "us": "/rɪˈhɝːsɪz/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rehearsing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "排练；彩排",
+          "en": "to practise a play, concert, etc. before a public performance"
+        },
+        "sentences": [
+          {
+            "en": "The students are rehearsing a short play for the school show.",
+            "role": "basic",
+            "zh": "学生们正在为学校演出排练一个短剧。"
+          },
+          {
+            "en": "After rehearsing the scene several times, the actors felt much more confident on stage.",
+            "role": "ext",
+            "zh": "把这个场景排练了几遍之后，演员们在舞台上自信多了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈhɜːsɪŋ/",
+      "us": "/rɪˈhɜːrsɪŋ/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reheat": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重新加热；再热",
+          "en": "to heat something again, especially food"
+        },
+        "sentences": [
+          {
+            "en": "Please reheat the soup before you eat it.",
+            "role": "basic",
+            "zh": "吃之前请把汤重新加热一下。"
+          },
+          {
+            "en": "If you reheat the rice in the microwave, cover the bowl so it doesn't dry out.",
+            "role": "ext",
+            "zh": "如果你用微波炉重新加热米饭，盖上碗，以免变干。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈhiːt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rehouse": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "给…重新安置住房；为…提供新住房",
+          "en": "to provide someone with a new place to live"
+        },
+        "sentences": [
+          {
+            "en": "The city will rehouse the families next month.",
+            "role": "basic",
+            "zh": "市政府下个月将为这些家庭重新安置住房。"
+          },
+          {
+            "en": "After the flood, volunteers helped rehouse hundreds of residents in temporary apartments.",
+            "role": "ext",
+            "zh": "洪水过后，志愿者们帮助数百名居民重新安置到临时公寓中。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈhaʊz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rehoused": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被重新安置的；被安排到新住所的",
+          "en": "given a new place to live, especially after losing a home"
+        },
+        "sentences": [
+          {
+            "en": "The rehoused family moved into a small flat near the school.",
+            "role": "basic",
+            "zh": "被重新安置的那家人搬进了学校附近的一套小公寓。"
+          },
+          {
+            "en": "Many rehoused residents said they missed their old neighborhood, even though their new homes were safer.",
+            "role": "ext",
+            "zh": "许多被重新安置的居民说，尽管新家更安全，他们仍然想念原来的街区。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈhaʊst/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rehouses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重新安置（到房屋中）；为……重新提供住房",
+          "en": "to provide someone with a new house or place to live"
+        },
+        "sentences": [
+          {
+            "en": "The city rehouses families whose homes were damaged.",
+            "role": "basic",
+            "zh": "这座城市为房屋受损的家庭重新提供住房。"
+          },
+          {
+            "en": "After the flood, the local government rehouses displaced residents in temporary apartments.",
+            "role": "ext",
+            "zh": "洪水过后，当地政府把流离失所的居民重新安置到临时公寓里。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈhaʊzɪz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rehousing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重新安置住房；重新提供住房",
+          "en": "the act of providing someone with a new home, especially after they have lost their previous one"
+        },
+        "sentences": [
+          {
+            "en": "The rehousing of the flood victims began last week.",
+            "role": "basic",
+            "zh": "洪水灾民的重新安置工作上周开始了。"
+          },
+          {
+            "en": "The council promised that the rehousing programme would give priority to families with young children.",
+            "role": "ext",
+            "zh": "市政委员会承诺，重新安置住房计划将优先考虑有幼儿的家庭。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈhaʊzɪŋ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

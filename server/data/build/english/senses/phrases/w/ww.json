@@ -1,0 +1,51 @@
+{
+  "w, w": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "波浪；挥手；波",
+          "en": "a raised line of water moving across the sea; a movement of the hand; a wave-like pattern or signal"
+        },
+        "sentences": [
+          {
+            "en": "A big wave hit the boat.",
+            "role": "basic",
+            "zh": "一个大浪打中了小船。"
+          },
+          {
+            "en": "The teacher gave us a friendly wave as we left.",
+            "role": "ext",
+            "zh": "我们离开时，老师友好地向我们挥了挥手。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "挥手；挥动；摇摆",
+          "en": "to move your hand or an object from side to side, especially to greet someone or attract attention"
+        },
+        "sentences": [
+          {
+            "en": "She waved to her friend.",
+            "role": "basic",
+            "zh": "她向朋友挥手。"
+          },
+          {
+            "en": "He waved his ticket above his head to get the driver's attention.",
+            "role": "ext",
+            "zh": "他把票举过头顶挥动，以引起司机的注意。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/weɪv/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

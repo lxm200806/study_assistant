@@ -1,0 +1,32 @@
+{
+  "cgi": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "通用网关接口（Common Gateway Interface），一种让网页服务器运行程序并与浏览器交互的标准",
+          "en": "Common Gateway Interface, a standard that lets a web server run programs and interact with a browser"
+        },
+        "sentences": [
+          {
+            "en": "The website uses CGI to process the form.",
+            "role": "basic",
+            "zh": "这个网站使用 CGI 来处理表单。"
+          },
+          {
+            "en": "Although CGI is an older technology, some small websites still rely on it to run server-side scripts.",
+            "role": "ext",
+            "zh": "尽管 CGI 是一项较旧的技术，一些小型网站仍然依靠它来运行服务器端脚本。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsiː dʒiː ˈaɪ/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

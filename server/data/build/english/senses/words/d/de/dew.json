@@ -1,0 +1,158 @@
+{
+  "dew": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "露水",
+          "en": "tiny drops of water that form on cool surfaces outdoors at night"
+        },
+        "sentences": [
+          {
+            "en": "Morning dew covers the green grass.",
+            "role": "basic",
+            "zh": "晨露覆盖着绿草。"
+          },
+          {
+            "en": "In some dry environments, plants collect dew on their leaves to supplement the limited water available in soil.",
+            "role": "ext",
+            "zh": "在一些干燥环境中，植物利用叶片收集露水，以补充土壤中有限的水分。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/djuː/",
+      "us": "/duː/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "dewdrop": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "露珠；水珠",
+          "en": "a small drop of dew on a leaf or other surface"
+        },
+        "sentences": [
+          {
+            "en": "A dewdrop fell from the leaf.",
+            "role": "basic",
+            "zh": "一滴露珠从叶子上落了下来。"
+          },
+          {
+            "en": "In the early morning, each dewdrop on the grass shone like a tiny jewel.",
+            "role": "ext",
+            "zh": "清晨时分，草叶上的每一滴露珠都像一颗小宝石般闪闪发光。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈdjuːdrɒp/",
+      "us": "/ˈduːdrɑːp/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dewordiner": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "限定词",
+          "en": "a word such as 'the', 'a', 'this', or 'some' that comes before a noun and limits its meaning"
+        },
+        "sentences": [
+          {
+            "en": "In the phrase 'this book', 'this' is a determiner.",
+            "role": "basic",
+            "zh": "在短语“this book”中，“this”是一个限定词。"
+          },
+          {
+            "en": "Learners often confuse determiners with adjectives because both can appear before nouns.",
+            "role": "ext",
+            "zh": "学习者常常把限定词和形容词混淆，因为两者都可以出现在名词前。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪˈtɜːmɪnə(r)/",
+      "us": "/dɪˈtɝːmɪnɚ/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dewy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "露湿的；带露水的；（皮肤）湿润的，润泽的",
+          "en": "covered with dew; moist and fresh, especially of skin"
+        },
+        "sentences": [
+          {
+            "en": "The grass was dewy in the early morning.",
+            "role": "basic",
+            "zh": "清晨的草地带着露水。"
+          },
+          {
+            "en": "After a short walk through the garden, her shoes were dewy and her face felt cool and fresh.",
+            "role": "ext",
+            "zh": "在花园里走了一小会儿后，她的鞋子沾了露水，脸上感觉清凉清新。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈdjuːi/",
+      "us": "/ˈduːi/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dewy-eyed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "天真的；易轻信的；不切实际的",
+          "en": "innocent and easily trusting, often in a naive or unrealistic way"
+        },
+        "sentences": [
+          {
+            "en": "The dewy-eyed child believed every story her grandfather told.",
+            "role": "basic",
+            "zh": "那个天真的孩子相信爷爷讲的每一个故事。"
+          },
+          {
+            "en": "He was still dewy-eyed about the job, unaware of how demanding it would be.",
+            "role": "ext",
+            "zh": "他对这份工作仍然抱着天真的幻想，没有意识到它会有多辛苦。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌdjuːiˈaɪd/",
+      "us": "/ˌduːiˈaɪd/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

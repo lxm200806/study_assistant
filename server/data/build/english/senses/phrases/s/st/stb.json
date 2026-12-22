@@ -1,0 +1,64 @@
+{
+  "st basil's cathedral": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "圣巴西尔大教堂（位于俄罗斯莫斯科）",
+          "en": "a famous cathedral in Moscow, Russia, known for its colorful onion-shaped domes"
+        },
+        "sentences": [
+          {
+            "en": "St Basil's Cathedral is in Moscow.",
+            "role": "basic",
+            "zh": "圣巴西尔大教堂位于莫斯科。"
+          },
+          {
+            "en": "Many tourists take photos in front of St Basil's Cathedral because its colorful domes are so striking.",
+            "role": "ext",
+            "zh": "许多游客在圣巴西尔大教堂前拍照，因为它色彩缤纷的圆顶非常引人注目。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/seɪnt ˈbæzɪlz kəˈθiːdrəl/",
+      "us": "/seɪnt ˈbæzəlz kəˈθidrəl/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "st. bernard": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "圣伯纳德犬（一种大型山地救援犬）",
+          "en": "a large dog breed historically used for mountain rescue"
+        },
+        "sentences": [
+          {
+            "en": "A St. Bernard is a very large dog.",
+            "role": "basic",
+            "zh": "圣伯纳德犬是一种体型很大的狗。"
+          },
+          {
+            "en": "The St. Bernard waited patiently beside the hiker until help arrived.",
+            "role": "ext",
+            "zh": "那只圣伯纳德犬在徒步者身旁耐心等待，直到救援到来。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌseɪnt ˈbɜːnəd/",
+      "us": "/ˌseɪnt bərˈnɑːrd/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

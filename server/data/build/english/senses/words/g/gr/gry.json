@@ -1,0 +1,32 @@
+{
+  "gryphon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "狮鹫（神话中半狮半鹫的怪兽）",
+          "en": "a mythical creature with the body of a lion and the head and wings of an eagle"
+        },
+        "sentences": [
+          {
+            "en": "The story says a gryphon guards the treasure.",
+            "role": "basic",
+            "zh": "故事里说一只狮鹫守护着宝藏。"
+          },
+          {
+            "en": "In the old legend, the gryphon was said to protect the mountain village from danger.",
+            "role": "ext",
+            "zh": "在古老的传说中，据说狮鹫保护着山村免受危险。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɡrɪfən/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,883 @@
+{
+  "a v-neck sweater": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "V领毛衣",
+          "en": "a sweater with a V-shaped neckline"
+        },
+        "sentences": [
+          {
+            "en": "She is wearing a v-neck sweater today.",
+            "role": "basic",
+            "zh": "她今天穿着一件V领毛衣。"
+          },
+          {
+            "en": "He bought a v-neck sweater for the cold weather, but it was too thin for winter.",
+            "role": "ext",
+            "zh": "他因为天气寒冷买了一件V领毛衣，但它对冬天来说太薄了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈviː nek ˈswetə/",
+      "us": "/ə ˈviː nek ˈswetər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a valley": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一个山谷",
+          "en": "a low area of land between hills or mountains"
+        },
+        "sentences": [
+          {
+            "en": "We walked through a valley near the village.",
+            "role": "basic",
+            "zh": "我们穿过村庄附近的一个山谷。"
+          },
+          {
+            "en": "A valley can be much cooler than the surrounding hills in summer.",
+            "role": "ext",
+            "zh": "夏天，山谷可能比周围的山丘凉爽得多。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə ˈvæli/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a van": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一辆厢式货车；一辆面包车",
+          "en": "a small truck with an enclosed cargo area"
+        },
+        "sentences": [
+          {
+            "en": "There is a van outside the shop.",
+            "role": "basic",
+            "zh": "商店外面有一辆厢式货车。"
+          },
+          {
+            "en": "A van blocked the narrow street while the driver was unloading boxes.",
+            "role": "ext",
+            "zh": "司机卸箱子时，一辆厢式货车堵住了这条窄街。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə væn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a variety of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "各种各样的；多种的",
+          "en": "of many different kinds"
+        },
+        "sentences": [
+          {
+            "en": "The shop sells a variety of fruit.",
+            "role": "basic",
+            "zh": "这家商店出售各种各样的水果。"
+          },
+          {
+            "en": "The museum offers a variety of activities for children during the summer holidays.",
+            "role": "ext",
+            "zh": "暑假期间，这家博物馆为孩子们提供各种各样的活动。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə vəˈraɪəti əv/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a variety of complicated moves": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "各种复杂的动作",
+          "en": "many different complicated movements or actions"
+        },
+        "sentences": [
+          {
+            "en": "The dancer performed a variety of complicated moves on stage.",
+            "role": "basic",
+            "zh": "这位舞者在舞台上表演了各种复杂的动作。"
+          },
+          {
+            "en": "Learning a variety of complicated moves takes patience and regular practice.",
+            "role": "ext",
+            "zh": "学习各种复杂的动作需要耐心和经常练习。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈveərɪəti ɒv kəmˈplɪkeɪtɪd muːvz/",
+      "us": "/ə ˈveəriəti ʌv kəmˈplɪkeɪtɪd moʊvz/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a vase": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一个花瓶",
+          "en": "a container, usually made of glass or ceramic, used for holding flowers"
+        },
+        "sentences": [
+          {
+            "en": "There is a vase on the table.",
+            "role": "basic",
+            "zh": "桌子上有一个花瓶。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə vɑːz/",
+      "us": "/ə veɪs/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a vast floating city": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一座巨大的漂浮城市；巨大的水上城市",
+          "en": "a very large city that floats on water"
+        },
+        "sentences": [
+          {
+            "en": "The story is about a vast floating city on the sea.",
+            "role": "basic",
+            "zh": "这个故事讲的是一座海上的巨大漂浮城市。"
+          },
+          {
+            "en": "Engineers are studying whether a vast floating city could help people live safely as sea levels rise.",
+            "role": "ext",
+            "zh": "工程师们正在研究，随着海平面上升，一座巨大的漂浮城市是否能帮助人们安全居住。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə vɑːst ˈfləʊtɪŋ ˈsɪti/",
+      "us": "/ə væst ˈfloʊtɪŋ ˈsɪti/"
+    },
+    "topic": "city",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a vast stretch of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一大片；一大段（土地、水面、时间等）",
+          "en": "a very large area or long continuous extent of land, water, time, etc."
+        },
+        "sentences": [
+          {
+            "en": "We drove across a vast stretch of desert.",
+            "role": "basic",
+            "zh": "我们开车穿过了一大片沙漠。"
+          },
+          {
+            "en": "From the hill, you can see a vast stretch of farmland stretching to the horizon.",
+            "role": "ext",
+            "zh": "从山上望去，可以看到一大片农田一直延伸到地平线。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈvɑːst stretʃ əv/",
+      "us": "/ə ˈvæst stretʃ əv/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a vast stretch of ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一大片……；一大段……",
+          "en": "a very large area or length of something"
+        },
+        "sentences": [
+          {
+            "en": "We drove across a vast stretch of desert.",
+            "role": "basic",
+            "zh": "我们开车穿过了一大片沙漠。"
+          },
+          {
+            "en": "The storm damaged a vast stretch of coastline, forcing many families to leave their homes.",
+            "role": "ext",
+            "zh": "这场风暴破坏了一大片海岸线，迫使许多家庭离开家园。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə vɑːst stretʃ ɒv/",
+      "us": "/ə væst stretʃ əv/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a very sporty person": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一个非常爱运动的人；一个很擅长运动的人",
+          "en": "a person who likes sports very much or is very good at sports"
+        },
+        "sentences": [
+          {
+            "en": "Tom is a very sporty person, and he plays football every weekend.",
+            "role": "basic",
+            "zh": "汤姆是个非常爱运动的人，他每个周末都踢足球。"
+          },
+          {
+            "en": "Because she is a very sporty person, she often joins school sports events and encourages her classmates to stay active.",
+            "role": "ext",
+            "zh": "因为她非常爱运动，她经常参加学校的体育活动，并鼓励同学们保持活力。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈveri ˈspɔːti ˈpɜːs(ə)n/",
+      "us": "/ə ˈveri ˈspɔːrti ˈpɜːrs(ə)n/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a vest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一件背心",
+          "en": "a sleeveless garment worn on the upper body"
+        },
+        "sentences": [
+          {
+            "en": "He is wearing a vest under his shirt.",
+            "role": "basic",
+            "zh": "他在衬衫里面穿了一件背心。"
+          },
+          {
+            "en": "Before going out in the cold, she put on a vest to keep warm.",
+            "role": "ext",
+            "zh": "天冷出门前，她穿上一件背心来保暖。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə vest/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a vet": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "兽医",
+          "en": "a person who treats sick or injured animals"
+        },
+        "sentences": [
+          {
+            "en": "My dog is sick, so we need to see a vet.",
+            "role": "basic",
+            "zh": "我的狗生病了，所以我们需要去看兽医。"
+          },
+          {
+            "en": "After the cat fell from the fence, a vet examined it carefully and said it would recover soon.",
+            "role": "ext",
+            "zh": "猫从栅栏上摔下来后，一位兽医仔细检查了它，并说它很快就会康复。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə vet/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a veterinarian": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "兽医",
+          "en": "a doctor who treats animals"
+        },
+        "sentences": [
+          {
+            "en": "My dog is sick, so we need to see a veterinarian.",
+            "role": "basic",
+            "zh": "我的狗生病了，所以我们需要去看兽医。"
+          },
+          {
+            "en": "After the horse injured its leg, the farmer called a veterinarian to examine it.",
+            "role": "ext",
+            "zh": "那匹马伤了腿后，农夫打电话请了一位兽医来检查。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˌvetərɪˈneəriən/",
+      "us": "/ə ˌvetərɪˈneriən/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a video clip": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一小段视频",
+          "en": "a short piece of video"
+        },
+        "sentences": [
+          {
+            "en": "She showed me a video clip of her cat.",
+            "role": "basic",
+            "zh": "她给我看了一段她家猫的视频。"
+          },
+          {
+            "en": "The teacher played a video clip to help us understand the experiment.",
+            "role": "ext",
+            "zh": "老师播放了一段视频，帮助我们理解这个实验。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈvɪdiəʊ klɪp/",
+      "us": "/ə ˈvɪdioʊ klɪp/"
+    },
+    "topic": "media",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a video game": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一款视频游戏",
+          "en": "a game played on a computer, console, or other electronic device"
+        },
+        "sentences": [
+          {
+            "en": "My brother is playing a video game in his room.",
+            "role": "basic",
+            "zh": "我哥哥正在他的房间里玩一款视频游戏。"
+          },
+          {
+            "en": "The new video game lets players build and manage their own city.",
+            "role": "ext",
+            "zh": "这款新视频游戏让玩家建造并管理自己的城市。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈvɪdɪəʊ ɡeɪm/",
+      "us": "/ə ˈvɪdioʊ ɡeɪm/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a village school": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一所乡村学校",
+          "en": "a school located in a village"
+        },
+        "sentences": [
+          {
+            "en": "My aunt teaches at a village school.",
+            "role": "basic",
+            "zh": "我姑姑在一所乡村学校教书。"
+          },
+          {
+            "en": "The children from a village school visited the city museum last week.",
+            "role": "ext",
+            "zh": "上周，一所乡村学校的学生参观了城市博物馆。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ə ˈvɪlɪdʒ skuːl/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a visitor centre": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "游客中心",
+          "en": "a place that provides information and services for visitors"
+        },
+        "sentences": [
+          {
+            "en": "We asked for a map at a visitor centre near the station.",
+            "role": "basic",
+            "zh": "我们在车站附近的一个游客中心要了一张地图。"
+          },
+          {
+            "en": "Before setting off into the mountains, the group stopped at a visitor centre to check the weather and trail conditions.",
+            "role": "ext",
+            "zh": "在出发进山之前，这群人在一个游客中心停下来查看天气和步道状况。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈvɪzɪtə ˈsɛntə/",
+      "us": "/ə ˈvɪzɪtər ˈsɛntər/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a volcanic eruption": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "火山爆发",
+          "en": "the sudden release of lava, ash, and gas from a volcano"
+        },
+        "sentences": [
+          {
+            "en": "A volcanic eruption can be very dangerous.",
+            "role": "basic",
+            "zh": "火山爆发可能非常危险。"
+          },
+          {
+            "en": "The town was evacuated after a volcanic eruption sent ash into the sky.",
+            "role": "ext",
+            "zh": "火山爆发把火山灰喷向天空后，这座城镇被疏散了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə vɒlˈkænɪk ɪˈrʌpʃən/",
+      "us": "/ə vɑːlˈkænɪk ɪˈrʌpʃən/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a volcano": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "火山",
+          "en": "a mountain with an opening in the earth's surface through which hot rock and gas can come out"
+        },
+        "sentences": [
+          {
+            "en": "A volcano can be very dangerous.",
+            "role": "basic",
+            "zh": "火山可能非常危险。"
+          },
+          {
+            "en": "Scientists are studying a volcano that has been quiet for many years.",
+            "role": "ext",
+            "zh": "科学家们正在研究一座多年来一直沉寂的火山。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə vɒlˈkeɪnəʊ/",
+      "us": "/ə vɑːlˈkeɪnoʊ/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a voluntary organization": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "志愿组织；自愿组织",
+          "en": "an organization that is run by volunteers and usually does not aim to make a profit"
+        },
+        "sentences": [
+          {
+            "en": "She works for a voluntary organization that helps older people.",
+            "role": "basic",
+            "zh": "她在一个帮助老年人的志愿组织工作。"
+          },
+          {
+            "en": "A voluntary organization can provide support to local families without charging them.",
+            "role": "ext",
+            "zh": "志愿组织可以为当地家庭提供支持而不收取费用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˈvɒləntri ˌɔːɡənaɪˈzeɪʃ(ə)n/",
+      "us": "/ə ˈvɑːlənteri ˌɔːrɡənəˈzeɪʃ(ə)n/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "a volunteer group": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一个志愿者团体",
+          "en": "a group of people who do unpaid work to help others or a community"
+        },
+        "sentences": [
+          {
+            "en": "A volunteer group cleaned the park last Sunday.",
+            "role": "basic",
+            "zh": "一个志愿者团体上周日打扫了公园。"
+          },
+          {
+            "en": "Our school joined a volunteer group that helps elderly people in the neighborhood.",
+            "role": "ext",
+            "zh": "我们学校加入了一个帮助社区老年人的志愿者团体。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ə ˌvɒlənˈtɪə ɡruːp/",
+      "us": "/ə ˌvɑːlənˈtɪr ɡruːp/"
+    },
+    "topic": "society",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "av function": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "音视频功能；AV函数",
+          "en": "a function that handles audio and video (AV)"
+        },
+        "sentences": [
+          {
+            "en": "This app has an AV function for playing music and videos.",
+            "role": "basic",
+            "zh": "这个应用有一个用于播放音乐和视频的音视频功能。"
+          },
+          {
+            "en": "Before the online meeting, the technician checked the AV function to make sure both sound and video worked properly.",
+            "role": "ext",
+            "zh": "在线会议开始前，技术人员检查了音视频功能，以确保声音和画面都能正常工作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌeɪ ˈviː ˈfʌŋkʃən/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "average speed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "平均速度",
+          "en": "the total distance traveled divided by the total time taken"
+        },
+        "sentences": [
+          {
+            "en": "The average speed of the bus is 40 kilometers per hour.",
+            "role": "basic",
+            "zh": "这辆公交车的平均速度是每小时40公里。"
+          },
+          {
+            "en": "Although the car reached 100 kilometers per hour on the highway, its average speed for the whole trip was much lower because of heavy traffic.",
+            "role": "ext",
+            "zh": "尽管这辆车在高速公路上达到了每小时100公里，但由于交通拥堵，整个行程的平均速度要低得多。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈævərɪdʒ spiːd/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "avian flu": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "禽流感",
+          "en": "a disease that infects birds and can sometimes spread to humans"
+        },
+        "sentences": [
+          {
+            "en": "Avian flu is a disease that affects birds.",
+            "role": "basic",
+            "zh": "禽流感是一种影响鸟类的疾病。"
+          },
+          {
+            "en": "Health officials warned that avian flu could spread quickly among farm birds.",
+            "role": "ext",
+            "zh": "卫生官员警告说，禽流感可能会在农场禽类中迅速传播。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈeɪviən fluː/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "avoid doing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "避免做（某事）",
+          "en": "to try not to do something"
+        },
+        "sentences": [
+          {
+            "en": "Try to avoid doing too much work at night.",
+            "role": "basic",
+            "zh": "尽量避免晚上做太多工作。"
+          },
+          {
+            "en": "The doctor advised him to avoid doing heavy exercise until his back felt better.",
+            "role": "ext",
+            "zh": "医生建议他在背部好转之前避免做剧烈运动。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈvɔɪd ˈduːɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "avoid doing sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "避免做某事；有意识地不做某事",
+          "en": "to try not to do something"
+        },
+        "sentences": [
+          {
+            "en": "You should avoid doing sth that makes you feel uncomfortable.",
+            "role": "basic",
+            "zh": "你应该避免做让你感到不舒服的事情。"
+          },
+          {
+            "en": "To stay healthy, many people avoid doing sth that keeps them up late at night.",
+            "role": "ext",
+            "zh": "为了保持健康，许多人避免做让他们深夜熬夜的事情。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈvɔɪd ˈduːɪŋ ˈsʌmθɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "avoid eye contact": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "避免眼神接触",
+          "en": "to deliberately not look directly at someone's eyes"
+        },
+        "sentences": [
+          {
+            "en": "She avoids eye contact when she feels nervous.",
+            "role": "basic",
+            "zh": "她紧张时会避免眼神接触。"
+          },
+          {
+            "en": "During the interview, he avoided eye contact and spoke in a low voice.",
+            "role": "ext",
+            "zh": "面试时，他避免眼神接触，说话声音也很低。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˈvɔɪd aɪ ˈkɒntækt/",
+      "us": "/əˈvɔɪd aɪ ˈkɑːntækt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "avoid heavy traffic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "避开交通拥堵",
+          "en": "to avoid heavy traffic"
+        },
+        "sentences": [
+          {
+            "en": "We left early to avoid heavy traffic.",
+            "role": "basic",
+            "zh": "我们早早出发，以避开交通拥堵。"
+          },
+          {
+            "en": "Taking the subway is a good way to avoid heavy traffic during rush hour.",
+            "role": "ext",
+            "zh": "在高峰时段乘坐地铁是避开交通拥堵的好办法。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈvɔɪd ˈhevi ˈtræfɪk/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "avoid sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "避免某事；避免做某事",
+          "en": "to prevent something from happening or to stay away from something"
+        },
+        "sentences": [
+          {
+            "en": "We should avoid sth that makes us feel uncomfortable.",
+            "role": "basic",
+            "zh": "我们应该避免那些让我们感到不舒服的事情。"
+          },
+          {
+            "en": "To avoid sth like a serious misunderstanding, the manager asked everyone to confirm the details in writing.",
+            "role": "ext",
+            "zh": "为了避免像严重误解这样的情况，经理要求大家以书面形式确认细节。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈvɔɪd ˈsʌmθɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

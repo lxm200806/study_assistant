@@ -1,0 +1,1095 @@
+{
+  "dye": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "给…染色",
+          "en": "to change the color of something by using a special liquid"
+        },
+        "sentences": [
+          {
+            "en": "They dye the cloth a deep blue.",
+            "role": "basic",
+            "zh": "他们把这块布染成深蓝色。"
+          },
+          {
+            "en": "She dyed her hair blonde before the wedding.",
+            "role": "ext",
+            "zh": "她在婚礼前把头发染成了金黄色。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/daɪ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "dyed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "染过色的；染色的",
+          "en": "having been colored with dye"
+        },
+        "sentences": [
+          {
+            "en": "She wore a dyed blue scarf.",
+            "role": "basic",
+            "zh": "她戴了一条染成蓝色的围巾。"
+          },
+          {
+            "en": "The dyed fabric kept its bright color after several washes.",
+            "role": "ext",
+            "zh": "这种染色布料洗了几次后仍保持着鲜艳的颜色。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/daɪd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dyed-in-the-wool": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（信念、观念等）根深蒂固的，彻头彻尾的",
+          "en": "having strong, fixed beliefs or qualities that are unlikely to change"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather is a dyed-in-the-wool football fan.",
+            "role": "basic",
+            "zh": "我爷爷是个彻头彻尾的足球迷。"
+          },
+          {
+            "en": "As a dyed-in-the-wool traditionalist, she refuses to use any new technology in her classroom.",
+            "role": "ext",
+            "zh": "作为一个根深蒂固的传统主义者，她拒绝在课堂上使用任何新技术。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdaɪd ɪn ðə ˈwʊl/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dyeing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "染色；染色工艺",
+          "en": "the process or activity of coloring cloth, hair, etc. with dye"
+        },
+        "sentences": [
+          {
+            "en": "Dyeing is a common way to change the color of cloth.",
+            "role": "basic",
+            "zh": "染色是改变布料颜色的常见方法。"
+          },
+          {
+            "en": "The factory uses a new dyeing process to reduce water use.",
+            "role": "ext",
+            "zh": "这家工厂采用新的染色工艺来减少用水。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdaɪɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dyes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "染料（dye 的复数）",
+          "en": "substances used to give color to materials such as cloth or hair"
+        },
+        "sentences": [
+          {
+            "en": "These dyes are safe for children to use.",
+            "role": "basic",
+            "zh": "这些染料儿童可以安全使用。"
+          },
+          {
+            "en": "Natural dyes made from plants were widely used before synthetic dyes became common.",
+            "role": "ext",
+            "zh": "在合成染料普及之前，用植物制成的天然染料被广泛使用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/daɪz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dying": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "垂死的；临终的；即将消亡的",
+          "en": "about to die or end; happening at the time of death"
+        },
+        "sentences": [
+          {
+            "en": "The doctor comforted the dying patient.",
+            "role": "basic",
+            "zh": "医生安慰了那位垂死的病人。"
+          },
+          {
+            "en": "Many traditional crafts are dying arts that need protection.",
+            "role": "ext",
+            "zh": "许多传统手工艺是濒临消亡的艺术，需要保护。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdaɪɪŋ/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "book:cet4"
+  },
+  "dyke": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "堤；坝；堰",
+          "en": "a long wall or bank built to control water or prevent flooding"
+        },
+        "sentences": [
+          {
+            "en": "The dyke keeps the river from flooding the village.",
+            "role": "basic",
+            "zh": "这道堤坝防止河水淹没村庄。"
+          },
+          {
+            "en": "After the heavy rain, workers checked the dyke for cracks.",
+            "role": "ext",
+            "zh": "大雨过后，工人们检查了堤坝是否有裂缝。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "（贬义或冒犯性）女同性恋者",
+          "en": "an offensive word for a lesbian"
+        },
+        "sentences": [
+          {
+            "en": "The word \"dyke\" is often considered offensive and should be used with care.",
+            "role": "basic",
+            "zh": "“dyke”一词常被视为冒犯性用语，使用时应谨慎。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/daɪk/"
+    },
+    "topic": "environment",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dykes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "堤坝（dyke 的复数形式）",
+          "en": "plural of dyke: a long wall or bank built to prevent flooding"
+        },
+        "sentences": [
+          {
+            "en": "The dykes along the river protect the town from floods.",
+            "role": "basic",
+            "zh": "河边的堤坝保护城镇免受洪水侵袭。"
+          },
+          {
+            "en": "Engineers inspected the dykes after the heavy rain to make sure they were still safe.",
+            "role": "ext",
+            "zh": "大雨过后，工程师检查了堤坝，以确保它们仍然安全。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/daɪks/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dylan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "迪伦（男子名）",
+          "en": "Dylan, a male given name"
+        },
+        "sentences": [
+          {
+            "en": "Dylan is my new classmate.",
+            "role": "basic",
+            "zh": "迪伦是我的新同学。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪlən/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dynamic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有活力的；动态的",
+          "en": "energetic and full of activity; constantly changing or developing"
+        },
+        "sentences": [
+          {
+            "en": "She is a dynamic leader of the club.",
+            "role": "basic",
+            "zh": "她是俱乐部里一位充满活力的领导者。"
+          },
+          {
+            "en": "A dynamic economy requires businesses to adapt quickly to technological advances and changing consumer preferences.",
+            "role": "ext",
+            "zh": "充满活力的经济需要企业迅速适应技术进步和消费者偏好的变化。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/daɪˈnæmɪk/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "dynamically": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "动态地；以动态方式",
+          "en": "in a way that changes or develops continuously, or in a way that involves movement or energy"
+        },
+        "sentences": [
+          {
+            "en": "The website updates dynamically as new information arrives.",
+            "role": "basic",
+            "zh": "随着新信息的到来，这个网站会动态更新。"
+          },
+          {
+            "en": "The team works dynamically, adjusting its plans whenever the situation changes.",
+            "role": "ext",
+            "zh": "这个团队以动态方式工作，每当情况变化时都会调整计划。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/daɪˈnæmɪkli/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dynamics": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "动力学（力学分支，研究力与运动的关系）",
+          "en": "the branch of mechanics that deals with the motion of bodies under the action of forces"
+        },
+        "sentences": [
+          {
+            "en": "Dynamics is a fundamental part of physics.",
+            "role": "basic",
+            "zh": "动力学是物理学的基础部分。"
+          },
+          {
+            "en": "The course covers both statics and dynamics.",
+            "role": "ext",
+            "zh": "这门课程涵盖静力学和动力学。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/daɪˈnæmɪks/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "book:cet6"
+  },
+  "dynamism": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "活力；精力；动态性",
+          "en": "energy, liveliness, and a strong sense of activity or change"
+        },
+        "sentences": [
+          {
+            "en": "The small town is full of dynamism.",
+            "role": "basic",
+            "zh": "这个小镇充满活力。"
+          },
+          {
+            "en": "Her dynamism helped the team finish the project ahead of schedule.",
+            "role": "ext",
+            "zh": "她的干劲帮助团队提前完成了项目。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdaɪnəmɪzəm/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dynamite": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "炸药；引起轰动的人（或物）",
+          "en": "a powerful explosive; a very exciting or impressive person or thing"
+        },
+        "sentences": [
+          {
+            "en": "The workers used dynamite to break the rock.",
+            "role": "basic",
+            "zh": "工人们用炸药炸开岩石。"
+          },
+          {
+            "en": "Her new song is dynamite—everyone is talking about it.",
+            "role": "ext",
+            "zh": "她的新歌非常轰动——人人都在谈论它。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "炸毁",
+          "en": "to destroy or blow up with dynamite"
+        },
+        "sentences": [
+          {
+            "en": "They dynamited the old bridge.",
+            "role": "basic",
+            "zh": "他们炸毁了那座旧桥。"
+          },
+          {
+            "en": "The company dynamited the tunnel to stop the water.",
+            "role": "ext",
+            "zh": "公司炸毁了隧道以阻止水流。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "令人印象深刻的；激动人心的",
+          "en": "very impressive or exciting"
+        },
+        "sentences": [
+          {
+            "en": "That was a dynamite performance!",
+            "role": "basic",
+            "zh": "那是一场非常精彩的表演！"
+          },
+          {
+            "en": "The team came up with a dynamite plan to win the game.",
+            "role": "ext",
+            "zh": "团队想出了一个绝妙的计划来赢得比赛。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdaɪnəmaɪt/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dynamited": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用炸药炸毁；炸开",
+          "en": "to destroy or blow up something with dynamite"
+        },
+        "sentences": [
+          {
+            "en": "The old bridge was dynamited last year.",
+            "role": "basic",
+            "zh": "那座旧桥去年被炸毁了。"
+          },
+          {
+            "en": "Workers dynamited the rock to make a new road through the mountain.",
+            "role": "ext",
+            "zh": "工人们炸开岩石，在山中修出一条新路。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdaɪnəmaɪtɪd/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dynamites": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "炸药（尤指威力强大的炸药，如硝化甘油炸药）",
+          "en": "a powerful explosive, especially one containing nitroglycerin"
+        },
+        "sentences": [
+          {
+            "en": "The workers used dynamite to break the rock.",
+            "role": "basic",
+            "zh": "工人们用炸药炸开岩石。"
+          },
+          {
+            "en": "The old mine was closed after a truck carrying dynamite was involved in an accident.",
+            "role": "ext",
+            "zh": "一辆运载炸药的卡车发生事故后，这座旧矿被关闭了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdaɪnəmaɪt/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dynamiting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "爆破；炸毁（dynamite 的现在分词）",
+          "en": "the present participle of dynamite; blowing something up with explosives"
+        },
+        "sentences": [
+          {
+            "en": "The workers are dynamiting the old bridge.",
+            "role": "basic",
+            "zh": "工人们正在炸毁那座旧桥。"
+          },
+          {
+            "en": "Engineers warned that dynamiting the tunnel could damage nearby buildings.",
+            "role": "ext",
+            "zh": "工程师警告说，爆破这条隧道可能会损坏附近的建筑。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdaɪnəmaɪtɪŋ/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dynamo": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发电机；精力充沛的人",
+          "en": "a machine that converts mechanical energy into electrical energy; a very energetic person"
+        },
+        "sentences": [
+          {
+            "en": "The dynamo generates electricity for the whole village.",
+            "role": "basic",
+            "zh": "这台发电机为整个村庄发电。"
+          },
+          {
+            "en": "She is a dynamo of energy, always organizing events and helping others.",
+            "role": "ext",
+            "zh": "她是个精力充沛的人，总是组织活动并帮助他人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈdaɪnəməʊ/",
+      "us": "/ˈdaɪnəmoʊ/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "book:cet6"
+  },
+  "dynamos": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发电机；充满活力的人",
+          "en": "a machine that produces electricity; a person full of energy"
+        },
+        "sentences": [
+          {
+            "en": "The old factory still uses a dynamo to make electricity.",
+            "role": "basic",
+            "zh": "这家老工厂仍然用发电机发电。"
+          },
+          {
+            "en": "She is a real dynamo at work and always keeps the team moving.",
+            "role": "ext",
+            "zh": "她在工作中精力充沛，总能带动团队前进。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈdaɪnəməʊ/",
+      "us": "/ˈdaɪnəmoʊ/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dynast": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "君主；（世袭王朝的）统治者",
+          "en": "a ruler who belongs to a hereditary ruling family or dynasty"
+        },
+        "sentences": [
+          {
+            "en": "The dynast ruled the country for many years.",
+            "role": "basic",
+            "zh": "这位君主统治这个国家很多年。"
+          },
+          {
+            "en": "Historians often compare the policies of one dynast with those of his successors.",
+            "role": "ext",
+            "zh": "历史学家常常把一位君主的政策与其继任者的政策进行比较。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈdɪnəst/",
+      "us": "/ˈdaɪnæst/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dynastic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "朝代的；王朝的",
+          "en": "relating to a dynasty or the rule of a dynasty"
+        },
+        "sentences": [
+          {
+            "en": "The museum shows many dynastic treasures.",
+            "role": "basic",
+            "zh": "这家博物馆展出了许多王朝时期的珍宝。"
+          },
+          {
+            "en": "Historians often study dynastic change to understand how power passed from one ruling family to another.",
+            "role": "ext",
+            "zh": "历史学家常常研究王朝更替，以了解权力如何从一个统治家族转移到另一个家族。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪˈnæstɪk/",
+      "us": "/daɪˈnæstɪk/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dynasties": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "朝代（dynasty 的复数）",
+          "en": "plural of dynasty: a series of rulers from the same family"
+        },
+        "sentences": [
+          {
+            "en": "The museum has objects from several ancient dynasties.",
+            "role": "basic",
+            "zh": "这家博物馆收藏着来自几个古代朝代的物品。"
+          },
+          {
+            "en": "Historians compare how different dynasties managed trade and taxation.",
+            "role": "ext",
+            "zh": "历史学家比较不同朝代如何管理贸易和税收。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdaɪnəstiz/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dynasty": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "王朝；朝代",
+          "en": "a family of rulers who rule over a country for a long period"
+        },
+        "sentences": [
+          {
+            "en": "The dynasty lasted many years.",
+            "role": "basic",
+            "zh": "这个王朝延续了很多年。"
+          },
+          {
+            "en": "The Tang dynasty is remembered for its poetry and cultural achievements.",
+            "role": "ext",
+            "zh": "唐朝因其诗歌和文化成就而被人们铭记。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈdɪnəsti/",
+      "us": "/ˈdaɪnəsti/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "dyou": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（口语连写）do you 的缩略形式，意为“你……吗”",
+          "en": "informal spelling of 'do you', used in casual writing such as text messages"
+        },
+        "sentences": [
+          {
+            "en": "Dyou want some tea?",
+            "role": "basic",
+            "zh": "你想喝点茶吗？"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/djuː/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dysentery": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "痢疾",
+          "en": "an infectious disease of the intestines that causes severe diarrhea with blood and mucus"
+        },
+        "sentences": [
+          {
+            "en": "Dysentery is a serious disease that affects the intestines.",
+            "role": "basic",
+            "zh": "痢疾是一种影响肠道的严重疾病。"
+          },
+          {
+            "en": "Poor sanitation can increase the risk of dysentery, especially in crowded areas.",
+            "role": "ext",
+            "zh": "卫生条件差会增加患痢疾的风险，尤其是在拥挤的地区。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈdɪsəntri/",
+      "us": "/ˈdɪsənteri/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dysfunction": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "功能障碍；功能失调",
+          "en": "the state of not working normally, especially of a body part or system"
+        },
+        "sentences": [
+          {
+            "en": "The patient suffers from liver dysfunction.",
+            "role": "basic",
+            "zh": "这位患者患有肝功能障碍。"
+          },
+          {
+            "en": "Economic dysfunction can lead to social unrest.",
+            "role": "ext",
+            "zh": "经济失调可能导致社会动荡。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪs'fʌŋkʃn/",
+      "us": "/dɪsˈfʌŋkʃən/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "book:cet6"
+  },
+  "dysfunctional": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "机能失调的；功能紊乱的；不能正常运转的",
+          "en": "not working or behaving normally; unable to function properly"
+        },
+        "sentences": [
+          {
+            "en": "The old printer is dysfunctional and needs to be replaced.",
+            "role": "basic",
+            "zh": "这台旧打印机不能正常工作了，需要更换。"
+          },
+          {
+            "en": "Years of poor communication left the team dysfunctional, so managers brought in a consultant to help rebuild trust.",
+            "role": "ext",
+            "zh": "多年的沟通不畅使团队运转失灵，因此管理层请来顾问帮助重建信任。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪsˈfʌŋkʃən(ə)l/",
+      "us": "/dɪsˈfʌŋkʃənəl/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dysfunctions": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "机能障碍；功能紊乱（dysfunction 的复数）",
+          "en": "plural of dysfunction: conditions in which something does not work or operate normally"
+        },
+        "sentences": [
+          {
+            "en": "The doctor said the patient's kidney dysfunctions need careful treatment.",
+            "role": "basic",
+            "zh": "医生说这位病人的肾功能障碍需要仔细治疗。"
+          },
+          {
+            "en": "Researchers found that long-term stress can cause serious dysfunctions in the body's immune system.",
+            "role": "ext",
+            "zh": "研究人员发现，长期压力会导致人体免疫系统出现严重功能紊乱。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪsˈfʌŋkʃənz/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dyslexia": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阅读障碍；诵读困难",
+          "en": "a learning difficulty that makes it hard to read and spell accurately"
+        },
+        "sentences": [
+          {
+            "en": "Dyslexia can make reading difficult for some children.",
+            "role": "basic",
+            "zh": "阅读障碍会让一些孩子觉得阅读很困难。"
+          },
+          {
+            "en": "With early support, students with dyslexia can develop effective reading strategies and gain confidence in school.",
+            "role": "ext",
+            "zh": "通过早期支持，有阅读障碍的学生可以形成有效的阅读策略，并在学校中建立信心。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪsˈleksiə/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dyslexic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "患有阅读障碍的；阅读困难的",
+          "en": "having dyslexia, a condition that makes reading and spelling difficult"
+        },
+        "sentences": [
+          {
+            "en": "Tom is dyslexic, so he finds reading difficult.",
+            "role": "basic",
+            "zh": "汤姆有阅读障碍，所以觉得阅读很困难。"
+          },
+          {
+            "en": "The school provides extra support for dyslexic students to help them keep up with their classmates.",
+            "role": "ext",
+            "zh": "学校为有阅读障碍的学生提供额外支持，帮助他们跟上同学。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪsˈleksɪk/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dyspepsia": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "消化不良",
+          "en": "indigestion; discomfort in the stomach after eating"
+        },
+        "sentences": [
+          {
+            "en": "He often has dyspepsia after eating too much.",
+            "role": "basic",
+            "zh": "他吃太多后经常消化不良。"
+          },
+          {
+            "en": "The doctor asked whether her dyspepsia was worse after fatty meals.",
+            "role": "ext",
+            "zh": "医生问她吃油腻食物后消化不良是否加重。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪsˈpepsiə/",
+      "us": "/dɪsˈpepʃə/"
+    },
+    "topic": "health",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dyspeptic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "消化不良的；脾气暴躁的",
+          "en": "suffering from indigestion; bad-tempered and irritable"
+        },
+        "sentences": [
+          {
+            "en": "He felt dyspeptic after eating too much.",
+            "role": "basic",
+            "zh": "他吃得太多了，感觉消化不良。"
+          },
+          {
+            "en": "The dyspeptic old man complained about everything in the restaurant.",
+            "role": "ext",
+            "zh": "那位脾气暴躁的老人对餐馆里的一切都抱怨个不停。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "消化不良的人；消化不良者",
+          "en": "a person suffering from indigestion"
+        },
+        "sentences": [
+          {
+            "en": "The doctor advised the dyspeptic to eat smaller meals.",
+            "role": "basic",
+            "zh": "医生建议这位消化不良者少食多餐。"
+          },
+          {
+            "en": "As a chronic dyspeptic, she avoided spicy food and late-night snacks.",
+            "role": "ext",
+            "zh": "作为一个长期消化不良的人，她避免吃辛辣食物和夜宵。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪsˈpeptɪk/"
+    },
+    "topic": "health",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dystrophy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "营养不良；营养障碍",
+          "en": "a condition in which the body or a part of it does not receive enough nutrients, or a disorder of tissue growth or nutrition"
+        },
+        "sentences": [
+          {
+            "en": "Dystrophy can result from a poor diet.",
+            "role": "basic",
+            "zh": "营养不良可能由饮食不良引起。"
+          },
+          {
+            "en": "Doctors use the term dystrophy to describe several disorders in which tissue weakens over time.",
+            "role": "ext",
+            "zh": "医生用“dystrophy”一词来描述几种组织随时间逐渐衰弱的疾病。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪstrəfi/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "d’you": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "你（do you 的非正式口语缩略形式）",
+          "en": "informal spoken contraction of 'do you'"
+        },
+        "sentences": [
+          {
+            "en": "D’you like coffee?",
+            "role": "basic",
+            "zh": "你喜欢咖啡吗？"
+          },
+          {
+            "en": "D’you know where the nearest bus stop is?",
+            "role": "ext",
+            "zh": "你知道最近的公交车站在哪儿吗？"
+          }
+        ],
+        "pos": "contraction"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dʒuː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

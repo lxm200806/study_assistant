@@ -1,0 +1,913 @@
+{
+  "spud": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "马铃薯；土豆（非正式）",
+          "en": "a potato (informal)"
+        },
+        "sentences": [
+          {
+            "en": "I ate a spud for lunch.",
+            "role": "basic",
+            "zh": "我午饭吃了一个土豆。"
+          },
+          {
+            "en": "The farmer dug up a basket of spuds before the rain came.",
+            "role": "ext",
+            "zh": "下雨前，农民挖出了一篮土豆。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/spʌd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spuds": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "土豆（非正式用语，通常用复数，尤见于英国英语）",
+          "en": "potatoes (informal, usually plural, especially in British English)"
+        },
+        "sentences": [
+          {
+            "en": "We had spuds for dinner.",
+            "role": "basic",
+            "zh": "我们晚饭吃了土豆。"
+          },
+          {
+            "en": "The farmer dug up a basket of spuds before the rain came.",
+            "role": "ext",
+            "zh": "下雨前，农夫挖了一篮土豆。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/spʌdz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spun": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "旋转；纺（spin 的过去式和过去分词）",
+          "en": "past tense and past participle of spin; turned around quickly or made thread from fibers"
+        },
+        "sentences": [
+          {
+            "en": "The dancer spun around on the stage.",
+            "role": "basic",
+            "zh": "舞者在舞台上旋转。"
+          },
+          {
+            "en": "She spun the wool into fine thread before weaving it.",
+            "role": "ext",
+            "zh": "她先把羊毛纺成细线，然后再织布。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/spʌn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spunk": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "勇气；胆量",
+          "en": "courage and determination, especially in difficult situations"
+        },
+        "sentences": [
+          {
+            "en": "She showed real spunk when she spoke up in class.",
+            "role": "basic",
+            "zh": "她在课堂上大胆发言，展现了真正的勇气。"
+          },
+          {
+            "en": "Despite the setbacks, the young team kept their spunk and finished the project on time.",
+            "role": "ext",
+            "zh": "尽管遭遇挫折，这支年轻的团队仍保持干劲，按时完成了项目。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/spʌŋk/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spunkier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更有活力的；更有勇气的；更泼辣的",
+          "en": "more lively, courageous, or spirited"
+        },
+        "sentences": [
+          {
+            "en": "After a good night's sleep, she felt spunkier than before.",
+            "role": "basic",
+            "zh": "睡了一夜好觉后，她感觉比之前更有活力了。"
+          },
+          {
+            "en": "The younger players seemed spunkier and more willing to take risks in the final minutes.",
+            "role": "ext",
+            "zh": "年轻球员在最后几分钟显得更有冲劲，也更愿意冒险。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈspʌŋkiə/",
+      "us": "/ˈspʌŋkiər/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spunkiest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最有活力的；最勇敢的",
+          "en": "most lively, energetic, or brave"
+        },
+        "sentences": [
+          {
+            "en": "She is the spunkiest girl in our class.",
+            "role": "basic",
+            "zh": "她是我们班最有活力的女孩。"
+          },
+          {
+            "en": "Even after a long day at work, he was the spunkiest person at the party.",
+            "role": "ext",
+            "zh": "即使工作了一整天，他仍是聚会上最有活力的人。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspʌŋkiɪst/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spunky": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "勇敢的；有胆量的；有精神的",
+          "en": "brave, determined, and full of energy"
+        },
+        "sentences": [
+          {
+            "en": "The spunky little girl wasn't afraid to speak up.",
+            "role": "basic",
+            "zh": "这个勇敢的小女孩不怕大声说出自己的想法。"
+          },
+          {
+            "en": "Despite being the youngest player on the team, she showed a spunky attitude and kept encouraging her teammates.",
+            "role": "ext",
+            "zh": "尽管是队里最年轻的球员，她仍表现出勇敢进取的态度，并不断鼓励队友。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspʌŋki/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spur": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "激励；促进",
+          "en": "To encourage action or cause something to develop faster"
+        },
+        "sentences": [
+          {
+            "en": "Her friend's encouragement spurred her to finish the race.",
+            "role": "basic",
+            "zh": "朋友的鼓励激励她跑完了比赛。"
+          },
+          {
+            "en": "Investment in reliable public transport can spur economic growth by connecting workers with a wider range of jobs.",
+            "role": "ext",
+            "zh": "投资可靠的公共交通可以让劳动者接触到更多就业机会，从而促进经济增长。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/spɜː(r)/",
+      "us": "/spɜːr/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "spur-of-the-moment": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一时冲动的；即兴的",
+          "en": "done suddenly without planning or thinking carefully"
+        },
+        "sentences": [
+          {
+            "en": "We made a spur-of-the-moment decision to go to the beach.",
+            "role": "basic",
+            "zh": "我们一时冲动决定去海滩。"
+          },
+          {
+            "en": "It was a spur-of-the-moment trip, so we didn't book a hotel in advance.",
+            "role": "ext",
+            "zh": "那是一次即兴旅行，所以我们没有提前订酒店。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌspɜːr əv ðə ˈməʊmənt/",
+      "us": "/ˌspɝːr əv ðə ˈmoʊmənt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spurious": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "虚假的；伪造的；站不住脚的",
+          "en": "false or not genuine, especially when intended to deceive"
+        },
+        "sentences": [
+          {
+            "en": "The report was based on spurious evidence.",
+            "role": "basic",
+            "zh": "这份报告基于虚假的证据。"
+          },
+          {
+            "en": "Critics argued that the study drew a spurious connection between the two events.",
+            "role": "ext",
+            "zh": "批评者认为，这项研究在两个事件之间得出了站不住脚的联系。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈspjʊəriəs/",
+      "us": "/ˈspjʊriəs/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spuriously": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "虚假地；似是而非地；伪造地",
+          "en": "in a false or misleading way; not genuinely or validly"
+        },
+        "sentences": [
+          {
+            "en": "The report was spuriously presented as official evidence.",
+            "role": "basic",
+            "zh": "这份报告被虚假地当作官方证据呈现。"
+          },
+          {
+            "en": "Critics argued that the study had spuriously linked the two events to support its conclusion.",
+            "role": "ext",
+            "zh": "批评者认为，这项研究虚假地将两件事联系起来，以支持其结论。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈspjʊəriəsli/",
+      "us": "/ˈspjʊriəsli/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spurn": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "轻蔑地拒绝；摒弃",
+          "en": "to reject someone or something with contempt"
+        },
+        "sentences": [
+          {
+            "en": "She spurned his offer of help.",
+            "role": "basic",
+            "zh": "她轻蔑地拒绝了他的帮助。"
+          },
+          {
+            "en": "The company spurned the chance to expand into new markets, believing the risk was too great.",
+            "role": "ext",
+            "zh": "公司认为风险太大，轻蔑地放弃了进入新市场的机会。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "藐视；摒弃",
+          "en": "contemptuous rejection or disdain"
+        },
+        "sentences": [
+          {
+            "en": "His spurn of the award surprised everyone.",
+            "role": "basic",
+            "zh": "他对该奖项的摒弃让所有人感到惊讶。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/spɜːn/",
+      "us": "/spɜːrn/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spurned": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拒绝，蔑视，不屑一顾",
+          "en": "to reject or refuse someone or something with contempt"
+        },
+        "sentences": [
+          {
+            "en": "She spurned his offer of help.",
+            "role": "basic",
+            "zh": "她拒绝了他的帮助。"
+          },
+          {
+            "en": "The company spurned the chance to expand into new markets, believing the risk was too high.",
+            "role": "ext",
+            "zh": "公司拒绝了进入新市场的机会，认为风险太高。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/spɜːnd/",
+      "us": "/spɜːrnd/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spurning": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蔑视；鄙视；拒绝",
+          "en": "the act of rejecting or treating someone or something with contempt"
+        },
+        "sentences": [
+          {
+            "en": "His spurning of the offer surprised everyone.",
+            "role": "basic",
+            "zh": "他拒绝这个提议让所有人都很惊讶。"
+          },
+          {
+            "en": "The spurning of her advice left him feeling isolated and unsure.",
+            "role": "ext",
+            "zh": "对她建议的轻视让他感到孤立和不安。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈspɜːnɪŋ/",
+      "us": "/ˈspɜːrnɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spurns": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "轻蔑地拒绝；摒弃",
+          "en": "to reject or refuse something or someone with contempt"
+        },
+        "sentences": [
+          {
+            "en": "She spurns his offer of help.",
+            "role": "basic",
+            "zh": "她轻蔑地拒绝了他的帮助。"
+          },
+          {
+            "en": "The committee spurned the proposal as impractical and refused to discuss it further.",
+            "role": "ext",
+            "zh": "委员会认为该提议不切实际而予以摒弃，并拒绝进一步讨论。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/spɜːn/",
+      "us": "/spɜːrn/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spurred": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "刺激；促使；激励（spur 的过去式和过去分词）",
+          "en": "past tense and past participle of spur; encouraged or caused someone to act"
+        },
+        "sentences": [
+          {
+            "en": "The good news spurred her to try again.",
+            "role": "basic",
+            "zh": "这个好消息促使她再试一次。"
+          },
+          {
+            "en": "Rising costs spurred the company to find cheaper materials.",
+            "role": "ext",
+            "zh": "成本上升促使这家公司寻找更便宜的材料。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/spɜːd/",
+      "us": "/spɜːrd/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spurring": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "刺激；激励；促使",
+          "en": "encouraging or causing someone to act or something to happen"
+        },
+        "sentences": [
+          {
+            "en": "The teacher's praise was spurring the students to work harder.",
+            "role": "basic",
+            "zh": "老师的表扬激励着学生们更加努力学习。"
+          },
+          {
+            "en": "Rising costs are spurring many small businesses to look for cheaper suppliers.",
+            "role": "ext",
+            "zh": "不断上升的成本正促使许多小企业寻找更便宜的供应商。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspɜːrɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spurs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "马刺（骑手靴后跟上的尖刺，用来催马前进）",
+          "en": "sharp metal points worn on a rider's boots to make a horse go faster"
+        },
+        "sentences": [
+          {
+            "en": "The rider wore a pair of spurs on his boots.",
+            "role": "basic",
+            "zh": "骑手的靴子上装着一副马刺。"
+          },
+          {
+            "en": "He touched the horse's sides with his spurs and it moved forward.",
+            "role": "ext",
+            "zh": "他用马刺轻碰马的两侧，马便向前走了。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "激励；促使（spur 的第三人称单数形式）",
+          "en": "encourages or causes someone to act (third-person singular of spur)"
+        },
+        "sentences": [
+          {
+            "en": "Her success spurs me to work harder.",
+            "role": "basic",
+            "zh": "她的成功激励我更加努力。"
+          },
+          {
+            "en": "The new policy spurs small businesses to invest in technology.",
+            "role": "ext",
+            "zh": "这项新政策促使小企业投资技术。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/spɜːz/",
+      "us": "/spɝːz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spurt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（使）喷射，喷出；突然加速，冲刺",
+          "en": "to flow out suddenly and forcefully; to move or increase suddenly and quickly"
+        },
+        "sentences": [
+          {
+            "en": "Water spurted out of the broken pipe.",
+            "role": "basic",
+            "zh": "水从破裂的管子里喷了出来。"
+          },
+          {
+            "en": "The runner spurted forward in the final meters and won the race.",
+            "role": "ext",
+            "zh": "那名跑步运动员在最后几米突然加速，赢得了比赛。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "一股（喷出的液体）；一阵（短暂的活动或努力）",
+          "en": "a sudden short burst of liquid, activity, or effort"
+        },
+        "sentences": [
+          {
+            "en": "A spurt of water came from the tap.",
+            "role": "basic",
+            "zh": "水龙头里喷出一股水。"
+          },
+          {
+            "en": "After a brief spurt of energy, he sat down to rest.",
+            "role": "ext",
+            "zh": "在一阵短暂的精力迸发之后，他坐下来休息。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/spɜːt/",
+      "us": "/spɜːrt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spurted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "喷出；突然涌出；猛增",
+          "en": "to flow out suddenly and forcefully; to increase suddenly"
+        },
+        "sentences": [
+          {
+            "en": "Water spurted from the broken pipe.",
+            "role": "basic",
+            "zh": "水从破裂的管子里喷了出来。"
+          },
+          {
+            "en": "Oil spurted high into the air when the valve was opened.",
+            "role": "ext",
+            "zh": "阀门打开时，石油高高地喷向空中。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈspɜːtɪd/",
+      "us": "/ˈspɜːrtɪd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spurting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "喷涌；喷射；涌出",
+          "en": "gushing or shooting out suddenly and forcefully"
+        },
+        "sentences": [
+          {
+            "en": "Water was spurting from the broken pipe.",
+            "role": "basic",
+            "zh": "水正从破裂的管子里喷涌出来。"
+          },
+          {
+            "en": "Blood was spurting from the wound, so the nurse pressed a clean cloth against it at once.",
+            "role": "ext",
+            "zh": "血正从伤口喷涌而出，护士立刻用一块干净的布压住伤口。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈspɜːtɪŋ/",
+      "us": "/ˈspɜːrtɪŋ/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spurts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一阵阵；间歇性的喷发、加速或努力",
+          "en": "short periods of sudden activity, speed, or flow, often repeated with pauses in between"
+        },
+        "sentences": [
+          {
+            "en": "The water came out in spurts.",
+            "role": "basic",
+            "zh": "水一阵一阵地喷出来。"
+          },
+          {
+            "en": "After a slow start, the runner moved forward in short spurts and gradually caught up with the group.",
+            "role": "ext",
+            "zh": "起步较慢之后，这名跑者一阵一阵地向前冲，逐渐追上了队伍。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/spɜːts/",
+      "us": "/spɜːrts/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sputnik": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "人造卫星（尤指苏联发射的“斯普特尼克”号）",
+          "en": "an artificial satellite, especially one launched by the Soviet Union"
+        },
+        "sentences": [
+          {
+            "en": "Sputnik was the first artificial satellite in space.",
+            "role": "basic",
+            "zh": "斯普特尼克号是第一颗进入太空的人造卫星。"
+          },
+          {
+            "en": "The launch of Sputnik in 1957 surprised many people and started the space race.",
+            "role": "ext",
+            "zh": "1957年斯普特尼克号的发射让许多人感到惊讶，并开启了太空竞赛。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspʌtnɪk/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sputter": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "(发动机)发出噼啪声；(火焰)发出毕剥声；(过程、行动或事态)缓慢不稳地进行，慢慢结束；(尤指因生气、震惊或激动)结结巴巴地说话，语无伦次地说话",
+          "en": "to make a series of short, explosive sounds, as an engine or fire does; to proceed weakly and unevenly, often before stopping; to speak in a confused or hesitant way, especially because of anger, shock, or excitement"
+        },
+        "sentences": [
+          {
+            "en": "The old engine began to sputter and then stopped.",
+            "role": "basic",
+            "zh": "那台旧发动机开始噼啪作响，然后停了下来。"
+          },
+          {
+            "en": "The negotiations sputtered along for weeks before finally collapsing.",
+            "role": "ext",
+            "zh": "谈判断断续续地进行了几周，最后终于破裂。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈspʌtə(r)/",
+      "us": "/ˈspʌtɚ/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sputtered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（发动机等）发出噼啪声；断断续续地说",
+          "en": "to make a series of short explosive sounds, or to speak in a confused, interrupted way"
+        },
+        "sentences": [
+          {
+            "en": "The old car sputtered and then stopped.",
+            "role": "basic",
+            "zh": "那辆旧车噼啪响了几声，然后停了下来。"
+          },
+          {
+            "en": "He sputtered an apology before hurrying out of the room.",
+            "role": "ext",
+            "zh": "他结结巴巴地道了歉，然后匆匆离开了房间。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈspʌtəd/",
+      "us": "/ˈspʌtərd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sputtering": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "喷溅；喷吐；断断续续地说",
+          "en": "to make a series of short, explosive sounds or to speak in a halting, intermittent way"
+        },
+        "sentences": [
+          {
+            "en": "The old engine was sputtering as it tried to start.",
+            "role": "basic",
+            "zh": "那台旧发动机在试图启动时发出断断续续的喷溅声。"
+          },
+          {
+            "en": "He kept sputtering apologies between coughs, unable to finish a sentence.",
+            "role": "ext",
+            "zh": "他一边咳嗽一边断断续续地道歉，连一句话都说不完整。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspʌtərɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sputters": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发出噼啪声；断断续续地说；（机器）运转不顺畅",
+          "en": "to make short crackling sounds; to speak in a broken, hesitant way; (of a machine) to work unevenly"
+        },
+        "sentences": [
+          {
+            "en": "The old radio sputters when you turn the dial.",
+            "role": "basic",
+            "zh": "你转动旋钮时，那台旧收音机会发出噼啪声。"
+          },
+          {
+            "en": "He sputters nervously whenever he has to speak in front of the class.",
+            "role": "ext",
+            "zh": "每次必须在全班面前发言时，他都会紧张得断断续续地说。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈspʌtəz/",
+      "us": "/ˈspʌtərz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sputum": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "痰",
+          "en": "mucus or phlegm coughed up from the lungs or airways"
+        },
+        "sentences": [
+          {
+            "en": "The doctor asked him to collect a sputum sample.",
+            "role": "basic",
+            "zh": "医生让他留取一份痰液样本。"
+          },
+          {
+            "en": "A persistent cough with sputum may need medical attention.",
+            "role": "ext",
+            "zh": "持续咳嗽并伴有痰液可能需要就医。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspjuːtəm/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

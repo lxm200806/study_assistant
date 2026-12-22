@@ -1,0 +1,64 @@
+{
+  "mozambique": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "莫桑比克（非洲东南部国家；首都马普托）",
+          "en": "a country in southeastern Africa; its capital is Maputo"
+        },
+        "sentences": [
+          {
+            "en": "Mozambique is a country in Africa.",
+            "role": "basic",
+            "zh": "莫桑比克是非洲的一个国家。"
+          },
+          {
+            "en": "Many tourists visit Mozambique to enjoy its long coastline and beaches.",
+            "role": "ext",
+            "zh": "许多游客前往莫桑比克，欣赏它漫长的海岸线和海滩。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌməʊzæmˈbiːk/",
+      "us": "/ˌmoʊzæmˈbiːk/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mozart": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "莫扎特（奥地利作曲家）",
+          "en": "Mozart, the Austrian composer Wolfgang Amadeus Mozart"
+        },
+        "sentences": [
+          {
+            "en": "Mozart was a famous composer.",
+            "role": "basic",
+            "zh": "莫扎特是一位著名的作曲家。"
+          },
+          {
+            "en": "Many students enjoy listening to Mozart while they study.",
+            "role": "ext",
+            "zh": "许多学生喜欢在学习时听莫扎特的音乐。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈməʊtsɑːt/",
+      "us": "/ˈmoʊzɑːrt/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

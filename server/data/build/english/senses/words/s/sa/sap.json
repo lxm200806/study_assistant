@@ -1,0 +1,435 @@
+{
+  "sap": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "削弱；使逐渐消耗",
+          "en": "to make someone or something weaker over time"
+        },
+        "sentences": [
+          {
+            "en": "Long hours sap her remaining energy.",
+            "role": "basic",
+            "zh": "长时间工作消耗了她剩余的精力。"
+          },
+          {
+            "en": "The constant criticism sapped his confidence.",
+            "role": "ext",
+            "zh": "不断的批评削弱了他的信心。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "树液",
+          "en": "the liquid inside a plant or tree"
+        },
+        "sentences": [
+          {
+            "en": "Maple sap is used to make syrup.",
+            "role": "basic",
+            "zh": "枫树液被用来制作糖浆。"
+          },
+          {
+            "en": "In spring, sap rises in the trees.",
+            "role": "ext",
+            "zh": "春天，树液在树木中上升。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sæp/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "sapiens": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "智人（现代人的学名）",
+          "en": "the scientific name for modern humans"
+        },
+        "sentences": [
+          {
+            "en": "Homo sapiens is the scientific name for modern humans.",
+            "role": "basic",
+            "zh": "智人是现代人的学名。"
+          },
+          {
+            "en": "Scientists believe that Homo sapiens first appeared in Africa about 300,000 years ago.",
+            "role": "ext",
+            "zh": "科学家认为智人最早大约在30万年前出现在非洲。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseɪpiənz/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sapient": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "聪明的；有智慧的；有见识的",
+          "en": "wise and intelligent; showing good judgment"
+        },
+        "sentences": [
+          {
+            "en": "The old teacher was a sapient woman who gave good advice.",
+            "role": "basic",
+            "zh": "这位年长的老师是一位有智慧的女性，给出了很好的建议。"
+          },
+          {
+            "en": "Her sapient remarks during the meeting helped the team avoid a costly mistake.",
+            "role": "ext",
+            "zh": "她在会议上的明智言论帮助团队避免了一个代价高昂的错误。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "智人（Homo sapiens）",
+          "en": "a human being, especially as a member of Homo sapiens"
+        },
+        "sentences": [
+          {
+            "en": "Scientists study how sapient humans developed language.",
+            "role": "basic",
+            "zh": "科学家研究智人如何发展出语言。"
+          },
+          {
+            "en": "The exhibition compares the tools of early sapients with those of modern people.",
+            "role": "ext",
+            "zh": "这个展览将早期智人的工具与现代人的工具进行比较。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseɪpiənt/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sapling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "树苗；小树",
+          "en": "a young tree, especially one that is small and has not yet grown tall"
+        },
+        "sentences": [
+          {
+            "en": "We planted a sapling in the garden.",
+            "role": "basic",
+            "zh": "我们在花园里种了一棵树苗。"
+          },
+          {
+            "en": "The sapling needs plenty of sunlight and water before it can grow into a strong tree.",
+            "role": "ext",
+            "zh": "这棵树苗需要充足的阳光和水分，才能长成一棵强壮的树。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsæplɪŋ/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "saplings": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "树苗（sapling 的复数）",
+          "en": "young trees with thin trunks"
+        },
+        "sentences": [
+          {
+            "en": "The farmer planted saplings along the road.",
+            "role": "basic",
+            "zh": "农民沿着路边种下了树苗。"
+          },
+          {
+            "en": "After the storm, volunteers replanted saplings in the damaged park.",
+            "role": "ext",
+            "zh": "暴风雨过后，志愿者们在被破坏的公园里重新种上了树苗。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsæplɪŋ/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sapped": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "耗尽（精力、体力等）；削弱",
+          "en": "to gradually weaken or drain someone's energy, strength, or confidence"
+        },
+        "sentences": [
+          {
+            "en": "The long walk sapped my energy.",
+            "role": "basic",
+            "zh": "长途步行耗尽了我的精力。"
+          },
+          {
+            "en": "Months of uncertainty had sapped the team's confidence, leaving everyone reluctant to take risks.",
+            "role": "ext",
+            "zh": "数月的不确定性削弱了团队的信心，使大家都不愿冒险。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sæpt/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sapper": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "工兵；坑道工兵",
+          "en": "a soldier whose job is to build or repair military structures and clear obstacles"
+        },
+        "sentences": [
+          {
+            "en": "The sapper dug a trench for the soldiers.",
+            "role": "basic",
+            "zh": "工兵为士兵们挖了一条战壕。"
+          },
+          {
+            "en": "After the bridge was damaged, a team of sappers worked through the night to make it safe for vehicles.",
+            "role": "ext",
+            "zh": "桥梁受损后，一队工兵连夜抢修，使车辆能够安全通行。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsæpə(r)/",
+      "us": "/ˈsæpɚ/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sappers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "工兵（复数；尤指负责挖壕、爆破等任务的士兵）",
+          "en": "soldiers, especially in the plural, who do engineering work such as digging trenches or clearing obstacles"
+        },
+        "sentences": [
+          {
+            "en": "The sappers dug a trench before the attack.",
+            "role": "basic",
+            "zh": "工兵们在进攻前挖了一条战壕。"
+          },
+          {
+            "en": "After the bridge was damaged, a team of sappers worked through the night to clear the road.",
+            "role": "ext",
+            "zh": "桥梁受损后，一队工兵连夜清理道路。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsæpəz/",
+      "us": "/ˈsæpərz/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sapphire": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蓝宝石；宝石蓝色，天蓝色",
+          "en": "a precious blue gemstone; a deep blue color"
+        },
+        "sentences": [
+          {
+            "en": "She wore a ring with a small sapphire.",
+            "role": "basic",
+            "zh": "她戴着一枚镶有小蓝宝石的戒指。"
+          },
+          {
+            "en": "The evening sky turned a deep sapphire just after sunset.",
+            "role": "ext",
+            "zh": "日落之后，傍晚的天空变成了深宝石蓝色。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsæfaɪə(r)/",
+      "us": "/ˈsæfaɪr/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sapphires": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蓝宝石（sapphire 的复数）",
+          "en": "blue gemstones, or the plural of sapphire"
+        },
+        "sentences": [
+          {
+            "en": "The ring has two small sapphires.",
+            "role": "basic",
+            "zh": "这枚戒指上有两颗小蓝宝石。"
+          },
+          {
+            "en": "The museum displays sapphires from several countries, each cut to show its deep blue color.",
+            "role": "ext",
+            "zh": "博物馆展出来自几个国家的蓝宝石，每一颗都经过切割以展现其深蓝色泽。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsæfaɪəz/",
+      "us": "/ˈsæfaɪərz/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sapping": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "消耗体力；使精力衰竭",
+          "en": "gradually draining someone's energy or strength"
+        },
+        "sentences": [
+          {
+            "en": "The long walk was sapping her energy.",
+            "role": "basic",
+            "zh": "这段长途步行正在消耗她的体力。"
+          },
+          {
+            "en": "Working night shifts for months was slowly sapping his strength.",
+            "role": "ext",
+            "zh": "连续几个月上夜班正在慢慢耗尽他的体力。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsæpɪŋ/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sappy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "多汁的；汁液丰富的；过于感伤的；愚蠢的",
+          "en": "full of sap; overly sentimental or foolish"
+        },
+        "sentences": [
+          {
+            "en": "The sappy branches bent under the weight of the fruit.",
+            "role": "basic",
+            "zh": "多汁的树枝因果实的重量而弯了下来。"
+          },
+          {
+            "en": "He dismissed the movie as a sappy romance with no real depth.",
+            "role": "ext",
+            "zh": "他认为这部电影只是一部没有真正深度的感伤爱情片。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsæpi/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "saps": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "逐渐削弱；消耗（精力、力量等）",
+          "en": "gradually weakens or uses up someone's energy, strength, or confidence"
+        },
+        "sentences": [
+          {
+            "en": "Long hours of work saps my energy.",
+            "role": "basic",
+            "zh": "长时间工作会消耗我的精力。"
+          },
+          {
+            "en": "Constant criticism saps a child's confidence over time.",
+            "role": "ext",
+            "zh": "不断的批评会逐渐削弱孩子的自信心。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sæps/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

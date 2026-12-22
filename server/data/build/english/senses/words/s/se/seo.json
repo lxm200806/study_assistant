@@ -1,0 +1,33 @@
+{
+  "seoul": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "首尔（韩国首都和最大城市）",
+          "en": "the capital and largest city of South Korea"
+        },
+        "sentences": [
+          {
+            "en": "Seoul is the capital of South Korea.",
+            "role": "basic",
+            "zh": "首尔是韩国的首都。"
+          },
+          {
+            "en": "Many tourists visit Seoul to explore its palaces, markets, and modern neighborhoods.",
+            "role": "ext",
+            "zh": "许多游客到首尔参观宫殿、市场和现代街区。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/səʊl/",
+      "us": "/soʊl/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

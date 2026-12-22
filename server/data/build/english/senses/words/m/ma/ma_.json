@@ -1,0 +1,57 @@
+{
+  "m.a": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "文学硕士（Master of Arts）",
+          "en": "a master's degree in an arts or humanities subject"
+        },
+        "sentences": [
+          {
+            "en": "She has an M.A. in English.",
+            "role": "basic",
+            "zh": "她拥有英语文学硕士学位。"
+          },
+          {
+            "en": "After earning her M.A., she began teaching at a local college.",
+            "role": "ext",
+            "zh": "获得文学硕士学位后，她开始在一所当地学院任教。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌem ˈeɪ/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ma": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "妈妈；母亲（口语）",
+          "en": "mother (informal)"
+        },
+        "sentences": [
+          {
+            "en": "Ma, can I have some water?",
+            "role": "basic",
+            "zh": "妈妈，我可以喝点水吗？"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/mɑː/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

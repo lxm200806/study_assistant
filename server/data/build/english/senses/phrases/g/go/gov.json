@@ -1,0 +1,95 @@
+{
+  "go viral": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（在网络上）迅速走红，疯传",
+          "en": "to become very popular and spread quickly online"
+        },
+        "sentences": [
+          {
+            "en": "The funny video went viral last week.",
+            "role": "basic",
+            "zh": "那个搞笑视频上周在网上迅速走红。"
+          },
+          {
+            "en": "After a famous singer shared it, the song went viral and was played everywhere.",
+            "role": "ext",
+            "zh": "一位著名歌手分享后，这首歌迅速走红，到处都在播放。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ ˈvaɪrəl/",
+      "us": "/ɡoʊ ˈvaɪrəl/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "government officials": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "政府官员",
+          "en": "people who hold official positions in a government"
+        },
+        "sentences": [
+          {
+            "en": "Government officials visited the new school yesterday.",
+            "role": "basic",
+            "zh": "政府官员昨天参观了这所新学校。"
+          },
+          {
+            "en": "Several government officials promised to review the policy after hearing complaints from local residents.",
+            "role": "ext",
+            "zh": "几位政府官员在听取当地居民的投诉后承诺重新审查这项政策。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɡʌvənmənt əˈfɪʃlz/",
+      "us": "/ˈɡʌvərnmənt əˈfɪʃlz/"
+    },
+    "topic": "government",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "government service": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "政府服务；公共服务",
+          "en": "services provided by the government to the public"
+        },
+        "sentences": [
+          {
+            "en": "Government service helps people get official documents.",
+            "role": "basic",
+            "zh": "政府服务帮助人们办理官方文件。"
+          },
+          {
+            "en": "Many residents rely on government service for health care and education.",
+            "role": "ext",
+            "zh": "许多居民依靠政府服务获得医疗和教育。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɡʌvənmənt ˈsɜːvɪs/",
+      "us": "/ˈɡʌvərnmənt ˈsɜːrvɪs/"
+    },
+    "topic": "government",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "oyster bed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "牡蛎繁殖地；牡蛎养殖场",
+          "en": "an area of the sea floor where oysters grow or are farmed"
+        },
+        "sentences": [
+          {
+            "en": "The fishermen work at an oyster bed near the coast.",
+            "role": "basic",
+            "zh": "渔民们在海岸附近的牡蛎养殖场工作。"
+          },
+          {
+            "en": "Pollution from the nearby factory has damaged the oyster bed, threatening the local fishing industry.",
+            "role": "ext",
+            "zh": "附近工厂的污染破坏了牡蛎繁殖地，威胁着当地的渔业。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔɪstə bed/",
+      "us": "/ˈɔɪstɚ bed/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oyster beds": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "牡蛎床；牡蛎养殖区",
+          "en": "areas on the seabed where oysters grow or are farmed"
+        },
+        "sentences": [
+          {
+            "en": "The oyster beds are near the shore.",
+            "role": "basic",
+            "zh": "牡蛎床在海岸附近。"
+          },
+          {
+            "en": "Local fishermen have worked these oyster beds for generations, but pollution now threatens their harvest.",
+            "role": "ext",
+            "zh": "当地渔民世代在这些牡蛎养殖区劳作，但污染如今威胁着他们的收成。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔɪstə bedz/",
+      "us": "/ˈɔɪstɚ bedz/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oyster bread": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "牡蛎面包（一种加入牡蛎或牡蛎风味的咸味面包）",
+          "en": "a savory bread made with oysters or oyster flavoring"
+        },
+        "sentences": [
+          {
+            "en": "We bought some oyster bread at the bakery.",
+            "role": "basic",
+            "zh": "我们在面包店买了一些牡蛎面包。"
+          },
+          {
+            "en": "The restaurant serves warm oyster bread with butter as a starter.",
+            "role": "ext",
+            "zh": "这家餐厅把热腾腾的牡蛎面包配黄油作为开胃菜。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔɪstə bred/",
+      "us": "/ˈɔɪstər bred/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oyster sauce": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蚝油",
+          "en": "a thick, dark brown sauce made from oysters, used in cooking"
+        },
+        "sentences": [
+          {
+            "en": "Add a spoonful of oyster sauce to the vegetables.",
+            "role": "basic",
+            "zh": "往蔬菜里加一勺蚝油。"
+          },
+          {
+            "en": "The recipe calls for oyster sauce, garlic, and a little sugar.",
+            "role": "ext",
+            "zh": "这个食谱需要蚝油、大蒜和少量糖。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔɪstə sɔːs/",
+      "us": "/ˈɔɪstər sɔːs/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

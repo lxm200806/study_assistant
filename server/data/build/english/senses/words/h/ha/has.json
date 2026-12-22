@@ -1,0 +1,872 @@
+{
+  "has": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有（have 的第三人称单数现在式）",
+          "en": "third-person singular present of have; used with he, she, it, or a singular noun to mean possesses, owns, or contains"
+        },
+        "sentences": [
+          {
+            "en": "She has a new bike.",
+            "role": "basic",
+            "zh": "她有一辆新自行车。"
+          },
+          {
+            "en": "The city has many parks, and each has its own character.",
+            "role": "ext",
+            "zh": "这座城市有很多公园，每个公园都有自己的特色。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/hæz/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "seed:pep-g3b-2025"
+  },
+  "has-been": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "过气的人物；风光不再的人",
+          "en": "a person who was once famous or successful but is no longer so"
+        },
+        "sentences": [
+          {
+            "en": "The singer is now a has-been.",
+            "role": "basic",
+            "zh": "这位歌手现在已经过气了。"
+          },
+          {
+            "en": "After his last film flopped, critics treated him as a has-been, though he still had a loyal fan base.",
+            "role": "ext",
+            "zh": "他的上一部电影失败后，评论界便把他当作过气明星，尽管他仍有一批忠实粉丝。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæz biːn/",
+      "us": "/ˈhæz ˌbɪn/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "has-beens": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "过气的人；昔日红极一时的人（has-been 的复数）",
+          "en": "people who were once famous or successful but are no longer so"
+        },
+        "sentences": [
+          {
+            "en": "The show invited several has-beens to talk about their past fame.",
+            "role": "basic",
+            "zh": "这个节目邀请了几位过气名人来谈论他们过去的辉煌。"
+          },
+          {
+            "en": "Some critics dismissed the festival as a gathering of has-beens, but the audience clearly enjoyed the performances.",
+            "role": "ext",
+            "zh": "一些评论家把这场音乐节贬为过气明星的聚会，但观众显然很享受这些演出。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæz biːnz/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hash": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "把…弄糟；搞砸",
+          "en": "to spoil or make a mess of something"
+        },
+        "sentences": [
+          {
+            "en": "He hashed the job by forgetting the most important step.",
+            "role": "basic",
+            "zh": "他忘了最重要的步骤，把工作搞砸了。"
+          },
+          {
+            "en": "The team hashed the presentation at the last minute, so the audience was confused.",
+            "role": "ext",
+            "zh": "团队在最后一刻把演示搞砸了，观众听得很困惑。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "蔬菜肉丁；肉末马铃薯",
+          "en": "a dish of chopped meat and potatoes, often with vegetables"
+        },
+        "sentences": [
+          {
+            "en": "We had hash for dinner.",
+            "role": "basic",
+            "zh": "我们晚饭吃了肉末马铃薯。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "（电话或键盘上的）#号",
+          "en": "the symbol # on a telephone or computer keyboard"
+        },
+        "sentences": [
+          {
+            "en": "Press the hash key to confirm.",
+            "role": "basic",
+            "zh": "按#号键确认。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/hæʃ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hashish": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "哈希什（由大麻制成的麻醉品）",
+          "en": "a drug made from cannabis resin"
+        },
+        "sentences": [
+          {
+            "en": "Hashish is an illegal drug in many countries.",
+            "role": "basic",
+            "zh": "哈希什在许多国家是非法毒品。"
+          },
+          {
+            "en": "Customs officers found a small amount of hashish hidden in his luggage.",
+            "role": "ext",
+            "zh": "海关人员在行李中发现了少量藏匿的哈希什。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæʃiːʃ/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hashtag": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "话题标签（社交媒体上以 # 开头的标签）",
+          "en": "a word or phrase preceded by # that labels a topic on social media"
+        },
+        "sentences": [
+          {
+            "en": "She added a hashtag to her photo.",
+            "role": "basic",
+            "zh": "她给照片加了一个话题标签。"
+          },
+          {
+            "en": "The campaign used the hashtag #SaveWater to raise awareness online.",
+            "role": "ext",
+            "zh": "这项活动使用了话题标签 #SaveWater 来提高网络上的关注度。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæʃtæɡ/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hashtags": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "话题标签（社交媒体中以 # 开头的标签）",
+          "en": "a word or phrase preceded by # that labels and groups social media posts"
+        },
+        "sentences": [
+          {
+            "en": "Many people use hashtags to share their photos online.",
+            "role": "basic",
+            "zh": "许多人在网上用话题标签分享照片。"
+          },
+          {
+            "en": "The campaign used popular hashtags to reach a wider audience.",
+            "role": "ext",
+            "zh": "这项活动使用了热门话题标签来触达更广泛的受众。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæʃtæɡz/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hasn't": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "没有；还没有（has not 的缩写）",
+          "en": "short form of 'has not'"
+        },
+        "sentences": [
+          {
+            "en": "She hasn't eaten breakfast yet.",
+            "role": "basic",
+            "zh": "她还没有吃早饭。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæz(ə)nt/",
+      "us": "/ˈhæzənt/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hasnt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "has not 的缩写形式，表示“没有”或“尚未”",
+          "en": "short form of 'has not'"
+        },
+        "sentences": [
+          {
+            "en": "She hasn't finished her homework yet.",
+            "role": "basic",
+            "zh": "她还没有完成作业。"
+          },
+          {
+            "en": "The manager hasn't decided whether to accept the proposal.",
+            "role": "ext",
+            "zh": "经理尚未决定是否接受这项提议。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæznt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hasn’t": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "没有（has not 的缩写形式）",
+          "en": "short form of 'has not'"
+        },
+        "sentences": [
+          {
+            "en": "She hasn’t finished her homework yet.",
+            "role": "basic",
+            "zh": "她还没有完成作业。"
+          },
+          {
+            "en": "The manager hasn’t decided whether to accept the proposal.",
+            "role": "ext",
+            "zh": "经理还没有决定是否接受这项提议。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæznt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hasp": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（门、盖子上的）搭扣",
+          "en": "a metal fastening with a hinged part that fits over a staple and is secured by a pin or padlock"
+        },
+        "sentences": [
+          {
+            "en": "The old wooden box has a metal hasp on the front.",
+            "role": "basic",
+            "zh": "这个旧木箱前面有一个金属搭扣。"
+          },
+          {
+            "en": "He lifted the hasp and opened the lid of the storage chest.",
+            "role": "ext",
+            "zh": "他抬起搭扣，打开了储物箱的盖子。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/hɑːsp/",
+      "us": "/hæsp/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hasps": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "搭扣，扣环（尤指用于箱盖、门等的金属扣环）",
+          "en": "metal fasteners with a hinged part that fits over a staple, used to secure lids, doors, etc."
+        },
+        "sentences": [
+          {
+            "en": "The old wooden box has two metal hasps on the front.",
+            "role": "basic",
+            "zh": "这个旧木箱前面有两个金属搭扣。"
+          },
+          {
+            "en": "Before locking the shed, he checked that both hasps were firmly fastened.",
+            "role": "ext",
+            "zh": "锁棚屋之前，他检查了两个搭扣是否都扣紧了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/hæps/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hassle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "麻烦；困难",
+          "en": "a situation that is annoying or difficult to deal with"
+        },
+        "sentences": [
+          {
+            "en": "Parking here is a real hassle.",
+            "role": "basic",
+            "zh": "在这里停车真是件麻烦事。"
+          },
+          {
+            "en": "Getting a visa can be a huge hassle, especially if you're in a hurry.",
+            "role": "ext",
+            "zh": "办签证可能会非常麻烦，尤其是如果你赶时间的话。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæsl/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "hassled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "受到烦扰的；被纠缠的；感到心烦的",
+          "en": "annoyed or bothered by repeated requests or problems"
+        },
+        "sentences": [
+          {
+            "en": "She felt hassled by all the phone calls.",
+            "role": "basic",
+            "zh": "她被这些电话弄得心烦。"
+          },
+          {
+            "en": "After a long day of meetings, he looked tired and hassled.",
+            "role": "ext",
+            "zh": "开了一整天会后，他看起来又累又心烦。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæsld/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hassles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "麻烦事；烦人的事",
+          "en": "a thing that causes trouble or annoyance"
+        },
+        "sentences": [
+          {
+            "en": "The traffic is a hassle every morning.",
+            "role": "basic",
+            "zh": "每天早上交通都很麻烦。"
+          },
+          {
+            "en": "Dealing with the paperwork was a real hassle, but it was worth it in the end.",
+            "role": "ext",
+            "zh": "处理这些文书工作真是件麻烦事，但最终是值得的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæsl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hassling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "烦扰；纠缠；反复打扰",
+          "en": "annoying or bothering someone repeatedly"
+        },
+        "sentences": [
+          {
+            "en": "Stop hassling me while I'm working.",
+            "role": "basic",
+            "zh": "我工作的时候别再烦我了。"
+          },
+          {
+            "en": "The reporters kept hassling the actor for a comment as he left the hotel.",
+            "role": "ext",
+            "zh": "那位演员离开酒店时，记者们一直缠着他要评论。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæslɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hassock": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（教堂里的）跪垫；脚凳",
+          "en": "a cushion used for kneeling on in a church, or a small padded footstool"
+        },
+        "sentences": [
+          {
+            "en": "She knelt on a hassock to pray.",
+            "role": "basic",
+            "zh": "她跪在跪垫上祈祷。"
+          },
+          {
+            "en": "The old church had wooden pews and worn hassocks along the aisle.",
+            "role": "ext",
+            "zh": "这座老教堂有木制长椅，过道旁放着磨损的跪垫。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæsək/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hassocks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（教堂里的）跪垫；软垫",
+          "en": "a soft cushion used for kneeling, especially in a church"
+        },
+        "sentences": [
+          {
+            "en": "The old church has soft hassocks for people to kneel on.",
+            "role": "basic",
+            "zh": "这座老教堂有柔软的跪垫供人们跪着用。"
+          },
+          {
+            "en": "Before the service began, the volunteers arranged the hassocks neatly along the pews.",
+            "role": "ext",
+            "zh": "礼拜开始前，志愿者们把跪垫整齐地摆放在长椅旁。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæsək/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hast": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（古）have 的第二人称单数现在时形式，通常与 thou 连用",
+          "en": "archaic second-person singular present of have, used with thou"
+        },
+        "sentences": [
+          {
+            "en": "Thou hast a kind heart.",
+            "role": "basic",
+            "zh": "你有一颗善良的心。"
+          },
+          {
+            "en": "If thou hast finished thy work, thou mayest rest.",
+            "role": "ext",
+            "zh": "如果你已经完成了工作，就可以休息了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/hæst/"
+    },
+    "topic": "uncategorized",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "haste": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "匆忙；仓促",
+          "en": "the act of hurrying, or too much speed in doing something"
+        },
+        "sentences": [
+          {
+            "en": "In her haste she left the keys at home.",
+            "role": "basic",
+            "zh": "她匆忙之中把钥匙落在了家里。"
+          },
+          {
+            "en": "Policies developed in haste may overlook the needs of vulnerable groups and create additional social problems.",
+            "role": "ext",
+            "zh": "仓促制定的政策可能忽视弱势群体的需求，并引发更多社会问题。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/heɪst/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "hasten": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "加速；促使提前",
+          "en": "To make something happen sooner or develop more quickly."
+        },
+        "sentences": [
+          {
+            "en": "The warm sunshine hastened the melting of the snow.",
+            "role": "basic",
+            "zh": "温暖的阳光加快了积雪融化。"
+          },
+          {
+            "en": "Investment in renewable energy could hasten the transition towards a more sustainable and resilient economy.",
+            "role": "ext",
+            "zh": "对可再生能源的投资可以加快向更可持续、更具韧性的经济转型。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈheɪsən/"
+    },
+    "topic": "environment",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "hastened": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "加速；使加快；急忙做",
+          "en": "to make something happen sooner or more quickly; to move or act quickly"
+        },
+        "sentences": [
+          {
+            "en": "She hastened to the door when she heard the bell.",
+            "role": "basic",
+            "zh": "听到门铃响，她急忙走向门口。"
+          },
+          {
+            "en": "The new policy hastened the company's recovery after the crisis.",
+            "role": "ext",
+            "zh": "新政策加快了公司在危机后的复苏。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈheɪsənd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hastening": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "催促；使加速；加快",
+          "en": "to make something happen sooner or faster; to urge someone to act quickly"
+        },
+        "sentences": [
+          {
+            "en": "The heavy rain is hastening the harvest.",
+            "role": "basic",
+            "zh": "大雨正在促使人们加快收割。"
+          },
+          {
+            "en": "Rising costs are hastening the company's decision to close the old factory.",
+            "role": "ext",
+            "zh": "不断上升的成本正促使公司加快作出关闭旧工厂的决定。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈheɪsnɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hastens": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使加速；催促；匆忙进行（hastens 是 hasten 的第三人称单数形式）",
+          "en": "to make something happen sooner or faster; to hurry"
+        },
+        "sentences": [
+          {
+            "en": "The doctor says that exercise hastens recovery.",
+            "role": "basic",
+            "zh": "医生说运动能加快康复。"
+          },
+          {
+            "en": "Warm weather hastens the growth of the plants in our garden.",
+            "role": "ext",
+            "zh": "温暖的天气会加快我们花园里植物的生长。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈheɪsnz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hastier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更匆忙的；更急躁的",
+          "en": "more hurried or more rash than someone or something else"
+        },
+        "sentences": [
+          {
+            "en": "This plan is hastier than the first one.",
+            "role": "basic",
+            "zh": "这个计划比第一个更仓促。"
+          },
+          {
+            "en": "After the meeting ran late, he made a hastier decision than usual and later regretted it.",
+            "role": "ext",
+            "zh": "会议拖到很晚后，他比平时更仓促地做了决定，后来后悔了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈheɪstiə(r)/",
+      "us": "/ˈheɪstiər/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hastiest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最匆忙的；最仓促的；最草率的",
+          "en": "superlative of hasty; most hurried or rushed"
+        },
+        "sentences": [
+          {
+            "en": "This is the hastiest decision I have ever made.",
+            "role": "basic",
+            "zh": "这是我做过的最仓促的决定。"
+          },
+          {
+            "en": "Of all the plans we discussed, his was the hastiest and the least carefully checked.",
+            "role": "ext",
+            "zh": "在我们讨论过的所有计划中，他的计划最仓促，也最欠仔细核查。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈheɪstiɪst/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hastily": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "匆忙地；仓促地",
+          "en": "quickly and often too quickly, without enough care or thought"
+        },
+        "sentences": [
+          {
+            "en": "She hastily packed her bag and ran to the bus stop.",
+            "role": "basic",
+            "zh": "她匆忙收拾好包，跑向公交车站。"
+          },
+          {
+            "en": "The report was written hastily, so it contained several mistakes.",
+            "role": "ext",
+            "zh": "这份报告写得很仓促，因此有几处错误。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈheɪstɪli/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hasty": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "匆忙的；仓促的；草率的",
+          "en": "done or made quickly, often without enough thought or care"
+        },
+        "sentences": [
+          {
+            "en": "She made a hasty decision and later regretted it.",
+            "role": "basic",
+            "zh": "她做了一个仓促的决定，后来后悔了。"
+          },
+          {
+            "en": "Let's not be hasty; we should consider all the options before we act.",
+            "role": "ext",
+            "zh": "我们不要草率行事；行动前应该考虑所有选择。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈheɪsti/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "book:cet4"
+  }
+}

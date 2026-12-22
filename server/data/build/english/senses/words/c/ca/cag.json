@@ -1,0 +1,153 @@
+{
+  "cage": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "笼子",
+          "en": "a box of bars for keeping an animal"
+        },
+        "sentences": [
+          {
+            "en": "The bird sits in a cage.",
+            "role": "basic",
+            "zh": "那只鸟待在笼子里。"
+          },
+          {
+            "en": "Animal welfare groups argue that small cages prevent birds from flying freely and expressing natural behaviour.",
+            "role": "ext",
+            "zh": "动物福利组织认为，小笼子使鸟类无法自由飞翔和表现自然行为。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/keɪdʒ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "caged": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "关在笼中的；被囚禁的",
+          "en": "kept in a cage; confined"
+        },
+        "sentences": [
+          {
+            "en": "The caged bird sang softly.",
+            "role": "basic",
+            "zh": "笼中的鸟轻轻地唱着歌。"
+          },
+          {
+            "en": "After years in a caged environment, the rescued animals slowly learned to explore open spaces.",
+            "role": "ext",
+            "zh": "在笼养环境中度过多年后，这些获救的动物慢慢学会了探索开阔的空间。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/keɪdʒd/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cages": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "笼子；鸟笼；兽笼",
+          "en": "a box or enclosure made of bars or wire for keeping animals or birds"
+        },
+        "sentences": [
+          {
+            "en": "The bird lives in a small cage.",
+            "role": "basic",
+            "zh": "这只鸟住在一个小笼子里。"
+          },
+          {
+            "en": "The zoo keeps the monkeys in large cages so they can move around.",
+            "role": "ext",
+            "zh": "动物园把猴子养在大笼子里，以便它们能四处活动。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/keɪdʒ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cagey": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "讳莫如深的；守口如瓶的；谨慎的",
+          "en": "unwilling to give information or answer questions directly; cautious about revealing details"
+        },
+        "sentences": [
+          {
+            "en": "He was cagey about where he had been.",
+            "role": "basic",
+            "zh": "他对自己去过哪里守口如瓶。"
+          },
+          {
+            "en": "The company remained cagey about its plans for the new product, refusing to confirm any details.",
+            "role": "ext",
+            "zh": "该公司对其新产品的计划讳莫如深，拒绝确认任何细节。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkeɪdʒi/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cagily": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "谨慎地；狡猾地；不露声色地",
+          "en": "in a careful and secretive way, avoiding giving too much information"
+        },
+        "sentences": [
+          {
+            "en": "She answered cagily when I asked where she had been.",
+            "role": "basic",
+            "zh": "我问她去了哪里时，她回答得很谨慎。"
+          },
+          {
+            "en": "The manager spoke cagily about the company's future, refusing to confirm any details.",
+            "role": "ext",
+            "zh": "经理谈到公司的未来时措辞谨慎，拒绝确认任何细节。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkeɪdʒɪli/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

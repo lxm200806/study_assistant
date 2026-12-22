@@ -1,0 +1,65 @@
+{
+  "cone": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "圆锥；锥形物",
+          "en": "a shape or object that is round at one end and narrows to a point at the other"
+        },
+        "sentences": [
+          {
+            "en": "The ice cream sat in a cone.",
+            "role": "basic",
+            "zh": "冰淇淋放在一个圆锥形蛋筒里。"
+          },
+          {
+            "en": "The traffic cone was placed on the road to warn drivers.",
+            "role": "ext",
+            "zh": "交通锥被放在路上以提醒司机。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəʊn/",
+      "us": "/koʊn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "cones": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "圆锥体；锥形物；甜筒（cone 的复数）",
+          "en": "plural of cone: cone-shaped objects, or ice cream cones"
+        },
+        "sentences": [
+          {
+            "en": "The children bought two ice cream cones.",
+            "role": "basic",
+            "zh": "孩子们买了两个甜筒冰淇淋。"
+          },
+          {
+            "en": "Traffic cones were placed along the road to warn drivers of the repair work.",
+            "role": "ext",
+            "zh": "路边摆放了交通锥，提醒司机注意维修施工。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəʊnz/",
+      "us": "/koʊnz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

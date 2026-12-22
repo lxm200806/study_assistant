@@ -1,0 +1,424 @@
+{
+  "inoculate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "给…接种疫苗；给…打预防针",
+          "en": "to give someone a vaccine to protect them from a disease"
+        },
+        "sentences": [
+          {
+            "en": "The doctor inoculated the child against measles.",
+            "role": "basic",
+            "zh": "医生给这个孩子接种了麻疹疫苗。"
+          },
+          {
+            "en": "Before traveling to the region, she was inoculated against several diseases.",
+            "role": "ext",
+            "zh": "前往该地区旅行前，她接种了几种疾病的疫苗。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪˈnɒkjuleɪt/",
+      "us": "/ɪˈnɑːkjuleɪt/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inoculated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "给……接种（疫苗）；使获得免疫力",
+          "en": "to give someone a vaccine to protect them from a disease"
+        },
+        "sentences": [
+          {
+            "en": "The doctor inoculated the children against measles.",
+            "role": "basic",
+            "zh": "医生给孩子们接种了麻疹疫苗。"
+          },
+          {
+            "en": "All the workers were inoculated before they traveled to the area.",
+            "role": "ext",
+            "zh": "所有工人在前往该地区之前都接种了疫苗。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪˈnɒkjʊleɪtɪd/",
+      "us": "/ɪˈnoʊkjəleɪtɪd/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inoculates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "给…接种；给…注射疫苗",
+          "en": "to introduce a vaccine or similar substance into a person or animal to protect against disease"
+        },
+        "sentences": [
+          {
+            "en": "The nurse inoculates the children against measles.",
+            "role": "basic",
+            "zh": "护士给孩子们接种麻疹疫苗。"
+          },
+          {
+            "en": "Before the trip, the clinic inoculates travelers against several common diseases.",
+            "role": "ext",
+            "zh": "旅行前，诊所会给旅行者接种几种常见疾病的疫苗。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪˈnɒkjuleɪts/",
+      "us": "/ɪˈnoʊkjuleɪts/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inoculating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "给……接种（疫苗）；给……注入（微生物等）",
+          "en": "giving someone a vaccine or introducing a microorganism into a person, animal, or plant"
+        },
+        "sentences": [
+          {
+            "en": "The nurse is inoculating the children against flu.",
+            "role": "basic",
+            "zh": "护士正在给孩子们接种流感疫苗。"
+          },
+          {
+            "en": "By inoculating healthy plants with a weak form of the virus, researchers can study how resistance develops.",
+            "role": "ext",
+            "zh": "通过给健康植物接种弱化病毒，研究人员可以研究抗性是如何形成的。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪˈnɒkjuleɪtɪŋ/",
+      "us": "/ɪˈnɑːkjuleɪtɪŋ/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inoculation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "接种（疫苗等）",
+          "en": "the act of introducing a vaccine or similar substance into the body to protect against disease"
+        },
+        "sentences": [
+          {
+            "en": "Inoculation helps protect children from serious diseases.",
+            "role": "basic",
+            "zh": "接种有助于保护儿童免受严重疾病的侵害。"
+          },
+          {
+            "en": "The clinic launched a campaign to increase inoculation rates among elderly residents before the winter flu season.",
+            "role": "ext",
+            "zh": "这家诊所在冬季流感季前发起了一项活动，以提高老年居民的接种率。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪˌnɒkjuˈleɪʃn/",
+      "us": "/ɪˌnɑːkjuˈleɪʃn/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inoculations": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "接种；预防接种（inoculation 的复数）",
+          "en": "the act of introducing a vaccine or similar substance into the body to protect against disease; vaccinations"
+        },
+        "sentences": [
+          {
+            "en": "The doctor said the children need two inoculations before school starts.",
+            "role": "basic",
+            "zh": "医生说孩子们开学前需要接种两次疫苗。"
+          },
+          {
+            "en": "Because the region had suffered several outbreaks, health workers organized free inoculations for families in remote villages.",
+            "role": "ext",
+            "zh": "由于该地区曾多次暴发疫情，卫生工作者为偏远村庄的家庭组织了免费接种。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪˌnɒkjuˈleɪʃənz/",
+      "us": "/ɪˌnɑːkjuˈleɪʃənz/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inoffensive": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不冒犯人的；无害的；不令人反感的",
+          "en": "not likely to offend or upset anyone; harmless and unobjectionable"
+        },
+        "sentences": [
+          {
+            "en": "The movie is inoffensive and suitable for children.",
+            "role": "basic",
+            "zh": "这部电影不冒犯人，适合儿童观看。"
+          },
+          {
+            "en": "Although the speech was rather dull, it was carefully worded to remain inoffensive to everyone in the audience.",
+            "role": "ext",
+            "zh": "尽管这场演讲相当乏味，但措辞谨慎，尽量不冒犯在场的任何人。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɪnəˈfensɪv/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inoperable": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不宜动手术的；手术无法治愈的",
+          "en": "not able to be treated by surgery"
+        },
+        "sentences": [
+          {
+            "en": "The doctors said the tumor was inoperable.",
+            "role": "basic",
+            "zh": "医生说这个肿瘤不宜动手术。"
+          },
+          {
+            "en": "Because the patient's heart was too weak, the doctors decided the condition was inoperable and recommended other treatments.",
+            "role": "ext",
+            "zh": "由于患者心脏太弱，医生判定这种情况不宜手术，并建议采用其他治疗方法。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "无法运行的；不能使用的",
+          "en": "not working or not able to be used"
+        },
+        "sentences": [
+          {
+            "en": "The old machine is inoperable.",
+            "role": "basic",
+            "zh": "这台旧机器无法运行了。"
+          },
+          {
+            "en": "After the storm, the airport's radar system was inoperable for several hours, causing many flights to be delayed.",
+            "role": "ext",
+            "zh": "暴风雨过后，机场的雷达系统瘫痪了好几个小时，导致许多航班延误。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈɒpərəbl/",
+      "us": "/ɪnˈɑːpərəbl/"
+    },
+    "topic": "health",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inoperative": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（规则、法律、设备等）无效的，不能生效的，不起作用的",
+          "en": "not working or not legally effective"
+        },
+        "sentences": [
+          {
+            "en": "The old machine has been inoperative for years.",
+            "role": "basic",
+            "zh": "这台旧机器已经好几年不能运转了。"
+          },
+          {
+            "en": "The new safety rule remained inoperative until the company updated its training program.",
+            "role": "ext",
+            "zh": "在更新培训计划之前，这项新的安全规定一直没有生效。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈɒpərətɪv/",
+      "us": "/ɪnˈɑːpərətɪv/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inopportune": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不合时宜的；不合适的",
+          "en": "happening at a bad or unsuitable time"
+        },
+        "sentences": [
+          {
+            "en": "His phone call came at an inopportune moment.",
+            "role": "basic",
+            "zh": "他的电话来得不是时候。"
+          },
+          {
+            "en": "The manager's inopportune remark during the meeting made everyone uncomfortable.",
+            "role": "ext",
+            "zh": "经理在会议上不合时宜的发言让所有人都感到不自在。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈɒpətjuːn/",
+      "us": "/ɪnˌɑːpərˈtuːn/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inordinate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "过度的；过分的；极度的",
+          "en": "much greater than is reasonable or normal"
+        },
+        "sentences": [
+          {
+            "en": "She spends an inordinate amount of time on her phone.",
+            "role": "basic",
+            "zh": "她花在手机上的时间多得过分。"
+          },
+          {
+            "en": "The project suffered an inordinate delay because of repeated changes to the plan.",
+            "role": "ext",
+            "zh": "由于计划一再更改，这个项目遭遇了过度的延误。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈɔːdɪnət/",
+      "us": "/ɪnˈɔːrdɪnət/"
+    },
+    "topic": "uncategorized",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inordinately": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "极度地；过分地；不适当地",
+          "en": "to an unusually or excessively great degree"
+        },
+        "sentences": [
+          {
+            "en": "The tickets were inordinately expensive.",
+            "role": "basic",
+            "zh": "这些票贵得离谱。"
+          },
+          {
+            "en": "She seemed inordinately pleased with such a small success.",
+            "role": "ext",
+            "zh": "她对这么小的成功似乎高兴得过了头。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈɔːdɪnətli/",
+      "us": "/ɪnˈɔːrdɪnətli/"
+    },
+    "topic": "uncategorized",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inorganic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无机的",
+          "en": "not containing carbon bonded to hydrogen, especially in chemistry"
+        },
+        "sentences": [
+          {
+            "en": "Today we examined inorganic compounds, including salt, in science class.",
+            "role": "basic",
+            "zh": "今天科学课上，我们研究了包括盐在内的无机化合物。"
+          },
+          {
+            "en": "Excessive use of inorganic fertilisers can damage soil quality and contribute to pollution in nearby rivers.",
+            "role": "ext",
+            "zh": "过量使用无机肥料可能损害土壤质量，并造成附近河流污染。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɪnɔːˈɡænɪk/",
+      "us": "/ˌɪnɔːrˈɡænɪk/"
+    },
+    "topic": "science",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "ibid": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "出处同上（或同前）",
+          "en": "used in citations to refer to the same source as the one just mentioned"
+        },
+        "sentences": [
+          {
+            "en": "The second note says “ibid.”",
+            "role": "basic",
+            "zh": "第二条注释写着“出处同上”。"
+          },
+          {
+            "en": "In the bibliography, “ibid.” is used to avoid repeating the same source.",
+            "role": "ext",
+            "zh": "在参考文献中，“ibid.”用于避免重复同一出处。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɪbɪd/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ibis": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鹮；朱鹭",
+          "en": "a large wading bird with a long curved bill and long legs"
+        },
+        "sentences": [
+          {
+            "en": "An ibis stood in the shallow water.",
+            "role": "basic",
+            "zh": "一只鹮站在浅水里。"
+          },
+          {
+            "en": "The ibis uses its long, curved bill to search for food in the mud.",
+            "role": "ext",
+            "zh": "鹮用又长又弯的喙在泥里寻找食物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈaɪbɪs/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ibm": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（美国）国际商用机器公司；“International Business Machines”的缩写",
+          "en": "abbreviation for International Business Machines, a US technology company"
+        },
+        "sentences": [
+          {
+            "en": "IBM is a famous American technology company.",
+            "role": "basic",
+            "zh": "IBM 是一家著名的美国科技公司。"
+          },
+          {
+            "en": "Many companies use IBM's cloud services to store and manage their data.",
+            "role": "ext",
+            "zh": "许多公司使用 IBM 的云服务来存储和管理数据。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌaɪ biː ˈem/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

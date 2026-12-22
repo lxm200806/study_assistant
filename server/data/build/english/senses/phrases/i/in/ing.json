@@ -1,0 +1,426 @@
+{
+  "in general": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "通常；一般情况下；总的说来",
+          "en": "usually; generally speaking; as a whole"
+        },
+        "sentences": [
+          {
+            "en": "In general, I get up at seven.",
+            "role": "basic",
+            "zh": "一般来说，我七点起床。"
+          },
+          {
+            "en": "In general, people in this city prefer to travel by subway because it is faster and cheaper.",
+            "role": "ext",
+            "zh": "总的来说，这座城市的人更喜欢乘地铁出行，因为地铁更快也更便宜。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn ˈdʒenrəl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in good": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "状况良好；处于良好状态",
+          "en": "in a good condition or state"
+        },
+        "sentences": [
+          {
+            "en": "The old bike is still in good condition.",
+            "role": "basic",
+            "zh": "这辆旧自行车状况仍然良好。"
+          },
+          {
+            "en": "Despite the long journey, the package arrived in good shape.",
+            "role": "ext",
+            "zh": "尽管路途遥远，包裹到达时仍然完好无损。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn ɡʊd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in good / bad shape": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "健康状况良好/不佳；状态良好/不佳",
+          "en": "in a good or bad physical condition or state"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather is still in good shape at eighty.",
+            "role": "basic",
+            "zh": "我爷爷八十岁了，身体仍然很好。"
+          },
+          {
+            "en": "After the long illness, she was in bad shape for several weeks.",
+            "role": "ext",
+            "zh": "久病之后，她有好几周身体状况都很差。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn ɡʊd ʃeɪp; ɪn bæd ʃeɪp/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in good condition": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "状况良好；状态良好",
+          "en": "in a good state; not damaged or unhealthy"
+        },
+        "sentences": [
+          {
+            "en": "The old bike is still in good condition.",
+            "role": "basic",
+            "zh": "那辆旧自行车状况仍然良好。"
+          },
+          {
+            "en": "Before you buy a used car, make sure it is in good condition.",
+            "role": "ext",
+            "zh": "买二手车之前，要确保车况良好。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn ɡʊd kənˈdɪʃ(ə)n/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in good order": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "井然有序；状况良好",
+          "en": "arranged neatly or in a proper condition"
+        },
+        "sentences": [
+          {
+            "en": "Please keep your desk in good order.",
+            "role": "basic",
+            "zh": "请保持你的书桌整洁有序。"
+          },
+          {
+            "en": "Before the guests arrived, the whole house was in good order.",
+            "role": "ext",
+            "zh": "客人到来之前，整栋房子都收拾得井井有条。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪn ɡʊd ˈɔːdə/",
+      "us": "/ɪn ɡʊd ˈɔːrdər/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in good shape": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "身体状况好；状态良好",
+          "en": "in good physical condition or in a good state"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather is still in good shape at eighty.",
+            "role": "basic",
+            "zh": "我爷爷八十岁了，身体仍然很好。"
+          },
+          {
+            "en": "After months of regular exercise, she is finally in good shape again.",
+            "role": "ext",
+            "zh": "经过几个月的规律锻炼，她终于又恢复了良好的身体状态。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn ɡʊd ʃeɪp/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in good spirits": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "精神好；心情愉快",
+          "en": "happy and cheerful; in a positive mood"
+        },
+        "sentences": [
+          {
+            "en": "She is in good spirits today.",
+            "role": "basic",
+            "zh": "她今天精神很好。"
+          },
+          {
+            "en": "Although he had a long day at work, he was still in good spirits when he got home.",
+            "role": "ext",
+            "zh": "尽管他工作了一整天，回到家时心情仍然很好。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn ɡʊd ˈspɪrɪts/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in good taste": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "得体；有品味；不低俗",
+          "en": "polite, appropriate, and not offensive or vulgar"
+        },
+        "sentences": [
+          {
+            "en": "Her dress is simple and in good taste.",
+            "role": "basic",
+            "zh": "她的裙子简洁得体。"
+          },
+          {
+            "en": "The way he handled the disagreement was in good taste, even though he was clearly upset.",
+            "role": "ext",
+            "zh": "尽管他显然很不高兴，但他处理分歧的方式仍然很得体。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn ɡʊd teɪst/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in great detail": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "非常详细地；详尽地",
+          "en": "with a lot of specific information or explanation"
+        },
+        "sentences": [
+          {
+            "en": "The teacher explained the rule in great detail.",
+            "role": "basic",
+            "zh": "老师非常详细地解释了这条规则。"
+          },
+          {
+            "en": "Before signing the contract, she asked the lawyer to describe the risks in great detail.",
+            "role": "ext",
+            "zh": "在签署合同之前，她请律师非常详细地说明其中的风险。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn ɡreɪt ˈdiːteɪl/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in great disturbance": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "处于极大的骚动（或不安）之中",
+          "en": "in a state of great agitation or unrest"
+        },
+        "sentences": [
+          {
+            "en": "The whole village was in great disturbance after the storm.",
+            "role": "basic",
+            "zh": "暴风雨过后，整个村子都处于极大的骚动之中。"
+          },
+          {
+            "en": "When the news spread, the crowd was in great disturbance, and many people began shouting.",
+            "role": "ext",
+            "zh": "消息传开后，人群陷入极大的骚动，许多人开始喊叫。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪn ɡreɪt dɪˈstɜːbəns/",
+      "us": "/ɪn ɡreɪt dɪˈstɜːrbəns/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in great numbers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大量地，数量众多地",
+          "en": "in large quantities or with many individuals"
+        },
+        "sentences": [
+          {
+            "en": "Birds came to the lake in great numbers.",
+            "role": "basic",
+            "zh": "许多鸟来到湖边。"
+          },
+          {
+            "en": "After the rain, insects appeared in great numbers around the garden.",
+            "role": "ext",
+            "zh": "雨后，花园周围出现了大量昆虫。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪn ɡreɪt ˈnʌmbəz/",
+      "us": "/ɪn ɡreɪt ˈnʌmbərz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in groups": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "成群地；分组地",
+          "en": "in groups; in small sets of people or things"
+        },
+        "sentences": [
+          {
+            "en": "The children sat in groups on the floor.",
+            "role": "basic",
+            "zh": "孩子们分组坐在地板上。"
+          },
+          {
+            "en": "During the science lesson, the students worked in groups to test their ideas.",
+            "role": "ext",
+            "zh": "科学课上，学生们分组合作来验证他们的想法。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn ɡruːps/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inga falls": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "印加瀑布（专有地名）",
+          "en": "Inga Falls, a proper name for a waterfall"
+        },
+        "sentences": [
+          {
+            "en": "Inga Falls is a famous waterfall.",
+            "role": "basic",
+            "zh": "印加瀑布是一处著名的瀑布。"
+          },
+          {
+            "en": "Visitors often take photos of Inga Falls during the rainy season.",
+            "role": "ext",
+            "zh": "游客常在雨季拍摄印加瀑布的照片。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɪŋɡə ˈfɔːlz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ingrid bergman": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "英格丽·褒曼（瑞典女演员）",
+          "en": "Ingrid Bergman, a Swedish actress"
+        },
+        "sentences": [
+          {
+            "en": "Ingrid Bergman was a famous actress.",
+            "role": "basic",
+            "zh": "英格丽·褒曼是一位著名女演员。"
+          },
+          {
+            "en": "Many film fans still admire Ingrid Bergman for her powerful performances.",
+            "role": "ext",
+            "zh": "许多影迷仍然钦佩英格丽·褒曼富有感染力的表演。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɪŋɡrɪd ˈbɜːɡmæn/",
+      "us": "/ˈɪŋɡrɪd ˈbɜːrɡmæn/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

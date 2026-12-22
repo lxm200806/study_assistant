@@ -1,0 +1,611 @@
+{
+  "hop": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "单脚跳；蹦跳",
+          "en": "to move by jumping on one foot, or (of small animals) to jump with both feet together"
+        },
+        "sentences": [
+          {
+            "en": "The rabbit can hop across the grass.",
+            "role": "basic",
+            "zh": "兔子能蹦跳着穿过草地。"
+          },
+          {
+            "en": "Activities that encourage children to hop and balance can support physical development in early education.",
+            "role": "ext",
+            "zh": "在早期教育中，鼓励儿童单脚跳和平衡身体的活动有助于身体发育。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/hɒp/",
+      "us": "/hɑːp/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "hope": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "希望",
+          "en": "to want something good to happen"
+        },
+        "sentences": [
+          {
+            "en": "I hope we play outside today.",
+            "role": "basic",
+            "zh": "我希望我们今天在外面玩。"
+          },
+          {
+            "en": "Many graduates hope to find meaningful employment that allows them to contribute positively to society.",
+            "role": "ext",
+            "zh": "许多毕业生希望找到有意义的工作，使自己能够为社会作出积极贡献。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/həʊp/",
+      "us": "/hoʊp/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "hoped": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "希望（hope 的过去式和过去分词）",
+          "en": "past tense and past participle of hope; wished or expected that something would happen"
+        },
+        "sentences": [
+          {
+            "en": "She hoped to see her friends soon.",
+            "role": "basic",
+            "zh": "她希望很快见到朋友们。"
+          },
+          {
+            "en": "We hoped the weather would improve before the trip, but it rained all weekend.",
+            "role": "ext",
+            "zh": "我们本希望旅行前天气会好转，但整个周末都在下雨。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/həʊpt/",
+      "us": "/hoʊpt/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hoped-for": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "期盼的；希望得到的",
+          "en": "wanted or expected with hope"
+        },
+        "sentences": [
+          {
+            "en": "The hoped-for rain finally came.",
+            "role": "basic",
+            "zh": "期盼已久的雨终于来了。"
+          },
+          {
+            "en": "The hoped-for agreement was reached after weeks of talks.",
+            "role": "ext",
+            "zh": "经过数周谈判，人们期盼的协议终于达成。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhəʊpt fɔː(r)/",
+      "us": "/ˈhoʊpt fɔːr/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hopeful": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "充满希望的；抱有希望的",
+          "en": "feeling or showing hope that something good will happen"
+        },
+        "sentences": [
+          {
+            "en": "She felt hopeful about the test.",
+            "role": "basic",
+            "zh": "她对这次考试感到充满希望。"
+          },
+          {
+            "en": "Scientists remain hopeful that improved battery technology will make renewable energy more reliable and affordable.",
+            "role": "ext",
+            "zh": "科学家仍抱有希望，认为电池技术的改进将使可再生能源更加可靠且价格更亲民。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhəʊpfl/",
+      "us": "/ˈhoʊpfl/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "hopefully": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "但愿；希望如此",
+          "en": "Used to express what you hope will happen."
+        },
+        "sentences": [
+          {
+            "en": "Hopefully, the weather will stay dry for our walk.",
+            "role": "basic",
+            "zh": "但愿我们散步时天气能保持晴好。"
+          },
+          {
+            "en": "Hopefully, improvements in cycling infrastructure will encourage more residents to leave their cars at home.",
+            "role": "ext",
+            "zh": "希望自行车基础设施的改善能鼓励更多居民放弃开车出行。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhəʊpfəli/",
+      "us": "/ˈhoʊpfəli/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "hopefulness": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "希望；充满希望的状态",
+          "en": "the feeling or state of being hopeful"
+        },
+        "sentences": [
+          {
+            "en": "Her hopefulness gave the whole family courage.",
+            "role": "basic",
+            "zh": "她的满怀希望给了全家人勇气。"
+          },
+          {
+            "en": "Despite the difficult situation, there was a quiet hopefulness in his voice.",
+            "role": "ext",
+            "zh": "尽管处境艰难，他的声音里仍带着一种平静的希望。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhəʊpfʊlnəs/",
+      "us": "/ˈhoʊpfʊlnəs/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hopefuls": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "满怀希望的人；有望成功的人（hopeful 的复数）",
+          "en": "people who hope to succeed or achieve something, especially in a competition or job"
+        },
+        "sentences": [
+          {
+            "en": "Many hopefuls came to the audition.",
+            "role": "basic",
+            "zh": "许多满怀希望的人来参加试镜。"
+          },
+          {
+            "en": "Hundreds of hopefuls applied for the few jobs available at the new factory.",
+            "role": "ext",
+            "zh": "数百名求职者申请了新工厂仅有的几个职位。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhəʊpfʊlz/",
+      "us": "/ˈhoʊpfʊlz/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hopeless": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "没有希望的；绝望的",
+          "en": "Having no hope; feeling despair."
+        },
+        "sentences": [
+          {
+            "en": "The situation seemed hopeless, but the neighbors' help changed everything.",
+            "role": "basic",
+            "zh": "情况似乎毫无希望，但邻居们的帮助改变了一切。"
+          },
+          {
+            "en": "Students who feel hopeless about their academic progress may benefit from individual guidance and achievable learning goals.",
+            "role": "ext",
+            "zh": "对学业进步感到绝望的学生可能会受益于个别指导和可实现的学习目标。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhəʊpləs/",
+      "us": "/ˈhoʊpləs/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "hopelessly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "绝望地；无可奈何地；毫无希望地",
+          "en": "in a way that shows no hope or in a completely unsuccessful way"
+        },
+        "sentences": [
+          {
+            "en": "She looked hopelessly at the broken door.",
+            "role": "basic",
+            "zh": "她绝望地看着那扇坏掉的门。"
+          },
+          {
+            "en": "The team was hopelessly behind after the first half.",
+            "role": "ext",
+            "zh": "上半场结束后，这支球队已经落后得毫无希望了。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhəʊpləsli/",
+      "us": "/ˈhoʊpləsli/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hopelessness": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "绝望；无望",
+          "en": "the feeling that there is no hope"
+        },
+        "sentences": [
+          {
+            "en": "He felt a deep sense of hopelessness after losing his job.",
+            "role": "basic",
+            "zh": "失业后，他感到深深的绝望。"
+          },
+          {
+            "en": "The long winter and constant failures filled her with hopelessness.",
+            "role": "ext",
+            "zh": "漫长的冬天和接连不断的失败让她充满了绝望。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhəʊpləsnəs/",
+      "us": "/ˈhoʊpləsnəs/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hopes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "希望；期望（hope 的复数形式）",
+          "en": "feelings of wanting something to happen or be true; expectations"
+        },
+        "sentences": [
+          {
+            "en": "Her hopes are simple: a safe home and a happy family.",
+            "role": "basic",
+            "zh": "她的希望很简单：一个安全的家和幸福的家庭。"
+          },
+          {
+            "en": "Although the project faced many difficulties, the team's hopes remained high.",
+            "role": "ext",
+            "zh": "尽管这个项目面临许多困难，团队的希望依然很高。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/həʊps/",
+      "us": "/hoʊps/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hoping": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "希望；期望（hope 的现在分词/动名词形式）",
+          "en": "the present participle or gerund of hope; wishing or expecting that something will happen"
+        },
+        "sentences": [
+          {
+            "en": "She is hoping for a sunny day.",
+            "role": "basic",
+            "zh": "她希望有个晴天。"
+          },
+          {
+            "en": "We are hoping that the new plan will work.",
+            "role": "ext",
+            "zh": "我们希望新计划能够奏效。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhəʊpɪŋ/",
+      "us": "/ˈhoʊpɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hopped": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "单脚跳；跳跃（hop 的过去式和过去分词）",
+          "en": "past tense and past participle of hop; jumped on one foot or made a short jump"
+        },
+        "sentences": [
+          {
+            "en": "The little boy hopped across the room.",
+            "role": "basic",
+            "zh": "那个小男孩单脚跳着穿过房间。"
+          },
+          {
+            "en": "A rabbit hopped into the garden and disappeared behind the bushes.",
+            "role": "ext",
+            "zh": "一只兔子跳进花园，消失在灌木丛后面。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/hɒpt/",
+      "us": "/hɑːpt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hopper": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "料斗；漏斗（用于向机器供料）",
+          "en": "a container that feeds material into a machine"
+        },
+        "sentences": [
+          {
+            "en": "Grain poured into the mill hopper.",
+            "role": "basic",
+            "zh": "谷物倒进了磨坊的料斗里。"
+          },
+          {
+            "en": "The hopper slowly released seeds into the planting machine.",
+            "role": "ext",
+            "zh": "料斗慢慢将种子送入播种机。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhɒpə/",
+      "us": "/ˈhɑːpər/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "hoppers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "漏斗；料斗（复数）；跳跃者；蚱蜢（复数）",
+          "en": "plural of hopper: funnel-shaped containers for grain or other materials; also people or animals that hop, or grasshoppers"
+        },
+        "sentences": [
+          {
+            "en": "The factory uses large hoppers to hold the grain.",
+            "role": "basic",
+            "zh": "这家工厂用大料斗来装谷物。"
+          },
+          {
+            "en": "The hoppers were filled with seeds before the machine started.",
+            "role": "ext",
+            "zh": "机器启动前，料斗里装满了种子。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhɒpəz/",
+      "us": "/ˈhɑːpərz/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hopping": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（hop的现在分词）单脚跳；跳跃",
+          "en": "the present participle of hop; jumping on one foot or making short jumps"
+        },
+        "sentences": [
+          {
+            "en": "The little boy is hopping on one foot.",
+            "role": "basic",
+            "zh": "那个小男孩正在单脚跳。"
+          },
+          {
+            "en": "The rabbit kept hopping across the garden until it disappeared behind the bushes.",
+            "role": "ext",
+            "zh": "兔子一直蹦跳着穿过花园，直到消失在灌木丛后面。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhɒpɪŋ/",
+      "us": "/ˈhɑːpɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hops": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "啤酒花（复数形式）",
+          "en": "the dried flowers of a climbing plant, used to give beer a bitter flavor"
+        },
+        "sentences": [
+          {
+            "en": "Hops are used to make beer.",
+            "role": "basic",
+            "zh": "啤酒花被用来酿造啤酒。"
+          },
+          {
+            "en": "The brewery imports fresh hops from a local farm to give its beer a distinctive bitter taste.",
+            "role": "ext",
+            "zh": "这家啤酒厂从当地农场进口新鲜啤酒花，使其啤酒具有独特的苦味。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/hɒps/",
+      "us": "/hɑːps/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hopscotch": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "跳房子（一种儿童游戏）",
+          "en": "a children's game in which players hop through numbered squares drawn on the ground"
+        },
+        "sentences": [
+          {
+            "en": "The children played hopscotch on the playground.",
+            "role": "basic",
+            "zh": "孩子们在操场上玩跳房子。"
+          },
+          {
+            "en": "She drew a hopscotch grid with chalk and taught her little brother how to play.",
+            "role": "ext",
+            "zh": "她用粉笔画了一个跳房子格子，教弟弟怎么玩。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "像玩跳房子那样跳着走",
+          "en": "to hop or move in a way like playing hopscotch"
+        },
+        "sentences": [
+          {
+            "en": "The little girl hopscotched across the sidewalk.",
+            "role": "basic",
+            "zh": "小女孩跳着穿过人行道。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhɒpskɒtʃ/",
+      "us": "/ˈhɑːpskɑːtʃ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

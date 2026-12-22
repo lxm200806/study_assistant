@@ -1,0 +1,1211 @@
+{
+  "boa": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蟒蛇",
+          "en": "a large snake that kills its prey by squeezing it"
+        },
+        "sentences": [
+          {
+            "en": "A boa can grow very long.",
+            "role": "basic",
+            "zh": "蟒蛇可以长得很长。"
+          },
+          {
+            "en": "The zoo keeper explained how a boa catches its food.",
+            "role": "ext",
+            "zh": "动物园管理员解释了蟒蛇如何捕捉食物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊə/",
+      "us": "/ˈboʊə/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boar": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "野猪；公猪",
+          "en": "a wild pig, or a male pig"
+        },
+        "sentences": [
+          {
+            "en": "A boar was walking near the trees.",
+            "role": "basic",
+            "zh": "一头野猪正在树附近走动。"
+          },
+          {
+            "en": "The farmer kept a large boar in a separate pen.",
+            "role": "ext",
+            "zh": "农夫把一头大公猪养在单独的猪圈里。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bɔː(r)/",
+      "us": "/bɔːr/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "board": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "黑板",
+          "en": "a flat surface, especially in a classroom, on which you can write or draw"
+        },
+        "sentences": [
+          {
+            "en": "Write your name on the board.",
+            "role": "basic",
+            "zh": "把你的名字写在黑板上。"
+          },
+          {
+            "en": "The board approved a plan to reduce factory emissions without cutting jobs or lowering wages.",
+            "role": "ext",
+            "zh": "董事会批准了一项在不裁员、不降薪的前提下减少工厂排放的计划。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bɔːd/",
+      "us": "/bɔːrd/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "boarded": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "登上（船、飞机、火车等）；上（车、船、飞机）",
+          "en": "got on or into a ship, aircraft, train, or other vehicle"
+        },
+        "sentences": [
+          {
+            "en": "We boarded the train at nine o'clock.",
+            "role": "basic",
+            "zh": "我们九点钟登上了火车。"
+          },
+          {
+            "en": "After checking their tickets, the passengers boarded the plane quickly.",
+            "role": "ext",
+            "zh": "乘客们检票后迅速登上了飞机。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "用木板封住的；装有木板的",
+          "en": "covered or closed with boards; having boards attached"
+        },
+        "sentences": [
+          {
+            "en": "The old house has boarded windows.",
+            "role": "basic",
+            "zh": "那座老房子的窗户用木板封住了。"
+          },
+          {
+            "en": "The shop was boarded up after the storm damaged its front window.",
+            "role": "ext",
+            "zh": "暴风雨损坏了商店的前窗后，商店被木板封了起来。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɔːdɪd/",
+      "us": "/ˈbɔːrdɪd/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boarder": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "寄宿生；寄宿者",
+          "en": "a person who pays to live and eat in someone else's house or at a school"
+        },
+        "sentences": [
+          {
+            "en": "The boarder lives at the school.",
+            "role": "basic",
+            "zh": "这个寄宿生住在学校里。"
+          },
+          {
+            "en": "The landlady provides three meals a day for her boarders.",
+            "role": "ext",
+            "zh": "女房东为她的寄宿者提供一日三餐。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɔːdə(r)/",
+      "us": "/ˈbɔːrdər/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "boarders": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "寄宿生；寄宿者（boarder 的复数）",
+          "en": "people who live and eat at a school or other place for a fee"
+        },
+        "sentences": [
+          {
+            "en": "The school has many boarders from other cities.",
+            "role": "basic",
+            "zh": "这所学校有很多来自其他城市的寄宿生。"
+          },
+          {
+            "en": "Every evening, the boarders gather in the dining hall for dinner.",
+            "role": "ext",
+            "zh": "每天晚上，寄宿生们都会聚集在餐厅吃晚饭。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɔːdəz/",
+      "us": "/ˈbɔːrdərz/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boarding": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "登机；上船；上车",
+          "en": "The process of getting onto an aircraft, ship, or other vehicle."
+        },
+        "sentences": [
+          {
+            "en": "We bought some sandwiches before boarding began this morning.",
+            "role": "basic",
+            "zh": "今天早上开始登机前，我们买了些三明治。"
+          },
+          {
+            "en": "Airports can reduce boarding delays by providing clearer instructions and additional assistance for passengers with limited mobility.",
+            "role": "ext",
+            "zh": "机场可以通过提供更清晰的指引及为行动不便的旅客增加协助，减少登机延误。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɔːdɪŋ/",
+      "us": "/ˈbɔːrdɪŋ/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "word-atlas"
+  },
+  "boardinghouse": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "寄宿公寓；供人长期租住的公寓",
+          "en": "a house where people pay to live, usually with meals provided"
+        },
+        "sentences": [
+          {
+            "en": "She lives in a small boardinghouse near the station.",
+            "role": "basic",
+            "zh": "她住在车站附近的一间小寄宿公寓里。"
+          },
+          {
+            "en": "The boardinghouse was cheap, but the rooms were noisy and the meals were simple.",
+            "role": "ext",
+            "zh": "那家寄宿公寓很便宜，但房间很吵，饭菜也很简单。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɔːdɪŋhaʊs/",
+      "us": "/ˈbɔːrdɪŋˌhaʊs/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boardroom": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "董事会会议室",
+          "en": "a room where a company's board of directors meets"
+        },
+        "sentences": [
+          {
+            "en": "The boardroom is on the top floor.",
+            "role": "basic",
+            "zh": "董事会会议室在顶层。"
+          },
+          {
+            "en": "Before the meeting, the manager checked that the boardroom was clean and ready.",
+            "role": "ext",
+            "zh": "会议开始前，经理检查了董事会会议室是否干净并准备就绪。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɔːdruːm/",
+      "us": "/ˈbɔːrdruːm/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boardrooms": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "董事会会议室（复数）",
+          "en": "rooms where a company's board of directors meets"
+        },
+        "sentences": [
+          {
+            "en": "The boardrooms are on the top floor.",
+            "role": "basic",
+            "zh": "董事会会议室在顶层。"
+          },
+          {
+            "en": "Executives from several companies gathered in the boardrooms to discuss the merger.",
+            "role": "ext",
+            "zh": "几家公司的管理人员聚集在董事会会议室里讨论合并事宜。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɔːdruːmz/",
+      "us": "/ˈbɔːrdruːmz/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boards": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "木板；板；董事会；布告板；黑板；棋盘",
+          "en": "plural of board: flat pieces of wood or other material; groups of directors; notice boards; blackboards; game boards"
+        },
+        "sentences": [
+          {
+            "en": "The workers carried several wooden boards into the room.",
+            "role": "basic",
+            "zh": "工人们把几块木板搬进了房间。"
+          },
+          {
+            "en": "The school put up new notice boards outside the main office.",
+            "role": "ext",
+            "zh": "学校在主办公室外面安装了新的布告板。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bɔːdz/",
+      "us": "/bɔːrdz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boardwalk": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指海滩边的）木板人行道",
+          "en": "a path made of wooden boards, especially one along a beach or through a natural area"
+        },
+        "sentences": [
+          {
+            "en": "We walked along the boardwalk by the sea.",
+            "role": "basic",
+            "zh": "我们沿着海边的木板人行道散步。"
+          },
+          {
+            "en": "The old boardwalk was rebuilt after the storm so that visitors could safely enjoy the coastal view.",
+            "role": "ext",
+            "zh": "暴风雨过后，旧木板人行道被重建，以便游客安全地欣赏海岸景色。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɔːdwɔːk/",
+      "us": "/ˈbɔːrdwɔːk/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boardwalks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "木板人行道；木栈道",
+          "en": "a path made of wooden boards, often along a beach or through a natural area"
+        },
+        "sentences": [
+          {
+            "en": "We walked along the boardwalk by the sea.",
+            "role": "basic",
+            "zh": "我们沿着海边的木板人行道散步。"
+          },
+          {
+            "en": "The new boardwalk makes it easier for visitors to cross the wet ground without damaging the plants.",
+            "role": "ext",
+            "zh": "新修的木板栈道让游客更容易穿过潮湿地面，同时不会破坏植物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɔːdwɔːk/",
+      "us": "/ˈbɔːrdwɔːk/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boars": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "野猪",
+          "en": "a wild pig, especially a male one"
+        },
+        "sentences": [
+          {
+            "en": "We saw two boars in the forest.",
+            "role": "basic",
+            "zh": "我们在森林里看到了两头野猪。"
+          },
+          {
+            "en": "The farmers built a strong fence to keep the boars away from their crops.",
+            "role": "ext",
+            "zh": "农民们建了一道结实的围栏，防止野猪靠近庄稼。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bɔː(r)/",
+      "us": "/bɔːr/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boas": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蟒蛇（boa 的复数）",
+          "en": "large snakes that kill their prey by squeezing it; plural of boa"
+        },
+        "sentences": [
+          {
+            "en": "The zoo has two boas in the reptile house.",
+            "role": "basic",
+            "zh": "动物园的爬行动物馆里有两条蟒蛇。"
+          },
+          {
+            "en": "Unlike venomous snakes, boas usually catch their prey by wrapping around it and squeezing.",
+            "role": "ext",
+            "zh": "与毒蛇不同，蟒蛇通常通过缠绕并挤压来捕捉猎物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊəz/",
+      "us": "/ˈboʊəz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boast": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吹嘘，自夸",
+          "en": "to talk proudly about things you have or have done"
+        },
+        "sentences": [
+          {
+            "en": "He likes to boast about his new bike.",
+            "role": "basic",
+            "zh": "他喜欢吹嘘自己的新自行车。"
+          },
+          {
+            "en": "The city boasts an extensive public transport network, making it an attractive destination for sustainable tourism.",
+            "role": "ext",
+            "zh": "这座城市拥有完善的公共交通网络，使其成为颇具吸引力的可持续旅游目的地。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bəʊst/",
+      "us": "/boʊst/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "boasted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自夸；吹嘘；拥有（值得自豪的事物）",
+          "en": "to talk with too much pride about something you have or can do; to have something good that you are proud of"
+        },
+        "sentences": [
+          {
+            "en": "He boasted about his new car.",
+            "role": "basic",
+            "zh": "他吹嘘自己的新车。"
+          },
+          {
+            "en": "The small town boasts a beautiful old library that attracts visitors from all over the country.",
+            "role": "ext",
+            "zh": "这个小镇拥有一座漂亮的古老图书馆，吸引了全国各地的游客。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bəʊst/",
+      "us": "/boʊst/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boastful": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自吹自擂的；自夸的",
+          "en": "talking too proudly about one's own achievements or abilities"
+        },
+        "sentences": [
+          {
+            "en": "He is a boastful man who always talks about his success.",
+            "role": "basic",
+            "zh": "他是个爱自夸的人，总是谈论自己的成功。"
+          },
+          {
+            "en": "Her boastful remarks about winning every match made her teammates uncomfortable.",
+            "role": "ext",
+            "zh": "她关于每场比赛都获胜的自夸言论让队友们很不舒服。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊstfl/",
+      "us": "/ˈboʊstfl/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boasting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自夸；吹嘘",
+          "en": "the act of talking with too much pride about oneself or one's achievements"
+        },
+        "sentences": [
+          {
+            "en": "His constant boasting makes his friends uncomfortable.",
+            "role": "basic",
+            "zh": "他不停地自夸让朋友们很不舒服。"
+          },
+          {
+            "en": "The coach warned the players that boasting before the final match could make them careless.",
+            "role": "ext",
+            "zh": "教练警告球员们，在决赛前吹嘘可能会让他们掉以轻心。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊstɪŋ/",
+      "us": "/ˈboʊstɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boasts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自夸；拥有（某物）；以…为荣",
+          "en": "to talk with too much pride about something; to have something good or impressive"
+        },
+        "sentences": [
+          {
+            "en": "He often boasts about his new car.",
+            "role": "basic",
+            "zh": "他经常炫耀自己的新车。"
+          },
+          {
+            "en": "The small town boasts a beautiful lake and a famous old bridge.",
+            "role": "ext",
+            "zh": "这个小镇拥有一座美丽的湖和一座著名的古桥。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bəʊsts/",
+      "us": "/boʊsts/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boat": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小船；船",
+          "en": "a small vehicle that travels on water"
+        },
+        "sentences": [
+          {
+            "en": "The boat floats on the lake.",
+            "role": "basic",
+            "zh": "小船漂浮在湖面上。"
+          },
+          {
+            "en": "In remote coastal communities, travelling by boat remains essential for accessing schools and medical services.",
+            "role": "ext",
+            "zh": "在偏远的沿海社区，乘船出行仍是获得教育和医疗服务的重要方式。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bəʊt/",
+      "us": "/boʊt/"
+    },
+    "topic": "travel",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "boatbuilder": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "造船工；造船匠",
+          "en": "a person who builds or repairs boats"
+        },
+        "sentences": [
+          {
+            "en": "The boatbuilder works in a small workshop by the river.",
+            "role": "basic",
+            "zh": "这位造船工在河边的一间小作坊里工作。"
+          },
+          {
+            "en": "After years of training, she became a skilled boatbuilder who could repair both wooden and fiberglass hulls.",
+            "role": "ext",
+            "zh": "经过多年训练，她成了一名熟练的造船工，既能修理木船船体，也能修理玻璃钢船体。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊtˌbɪldə(r)/",
+      "us": "/ˈboʊtˌbɪldər/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boatbuilders": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "造船工人；造船厂（复数）",
+          "en": "people or companies that build boats"
+        },
+        "sentences": [
+          {
+            "en": "The boatbuilders work near the river.",
+            "role": "basic",
+            "zh": "造船工人在河边工作。"
+          },
+          {
+            "en": "Local boatbuilders have started using lighter materials to make the boats faster and safer.",
+            "role": "ext",
+            "zh": "当地造船厂已开始使用更轻的材料，使船只更快、更安全。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊtˌbɪldəz/",
+      "us": "/ˈboʊtˌbɪldərz/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boatbuilding": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "造船；造船业",
+          "en": "the activity or industry of building boats"
+        },
+        "sentences": [
+          {
+            "en": "Boatbuilding is an important local industry here.",
+            "role": "basic",
+            "zh": "造船业是这里重要的地方产业。"
+          },
+          {
+            "en": "The museum shows how traditional boatbuilding skills have been passed down through generations.",
+            "role": "ext",
+            "zh": "这座博物馆展示了传统造船技艺是如何代代相传的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊtˌbɪldɪŋ/",
+      "us": "/ˈboʊtˌbɪldɪŋ/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boateng": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "博阿滕（姓氏）",
+          "en": "Boateng, a surname"
+        },
+        "sentences": [
+          {
+            "en": "Boateng is a surname that is common in Ghana.",
+            "role": "basic",
+            "zh": "博阿滕是一个在加纳常见的姓氏。"
+          },
+          {
+            "en": "The footballer Jérôme Boateng has played for several major European clubs.",
+            "role": "ext",
+            "zh": "足球运动员热罗姆·博阿滕曾效力于多家欧洲主要俱乐部。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊtɛŋ/",
+      "us": "/ˈboʊtɛŋ/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boater": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "平顶硬草帽",
+          "en": "a stiff, flat-topped straw hat with a narrow brim"
+        },
+        "sentences": [
+          {
+            "en": "He wore a boater to the summer party.",
+            "role": "basic",
+            "zh": "他戴着一顶平顶硬草帽去参加夏日聚会。"
+          },
+          {
+            "en": "The old photograph shows a young man in a boater standing by the river.",
+            "role": "ext",
+            "zh": "那张老照片里，一个戴平顶硬草帽的年轻人站在河边。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "划船者；乘船者",
+          "en": "a person who rows or travels in a boat"
+        },
+        "sentences": [
+          {
+            "en": "The boater rowed slowly across the lake.",
+            "role": "basic",
+            "zh": "划船者慢慢地划过湖面。"
+          },
+          {
+            "en": "Local boaters were warned to stay off the river during the storm.",
+            "role": "ext",
+            "zh": "当地划船者被警告在暴风雨期间不要下河。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊtə(r)/",
+      "us": "/ˈboʊtər/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boaters": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "划船者；乘船的人",
+          "en": "people who row or travel in a boat"
+        },
+        "sentences": [
+          {
+            "en": "The boaters rowed slowly across the lake.",
+            "role": "basic",
+            "zh": "划船者慢慢地划过湖面。"
+          },
+          {
+            "en": "Local boaters were warned to stay off the river during the storm.",
+            "role": "ext",
+            "zh": "当地乘船者被警告在暴风雨期间不要进入河面。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "水手帽（复数）",
+          "en": "flat-topped straw hats with a ribbon, worn especially in summer"
+        },
+        "sentences": [
+          {
+            "en": "They wore boaters at the summer party.",
+            "role": "basic",
+            "zh": "他们在夏季聚会上戴着水手帽。"
+          },
+          {
+            "en": "In old photographs, the men often wear boaters and light summer suits.",
+            "role": "ext",
+            "zh": "在老照片里，男人们常常戴着水手帽，穿着浅色夏装。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊtəz/",
+      "us": "/ˈboʊtərz/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boathouse": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（建在水边的）船库，停船棚屋",
+          "en": "a building at the edge of a lake or river where boats are kept"
+        },
+        "sentences": [
+          {
+            "en": "The old boathouse stands by the lake.",
+            "role": "basic",
+            "zh": "那座旧船库坐落在湖边。"
+          },
+          {
+            "en": "After the storm, the family checked the boathouse to make sure their small boat was safe.",
+            "role": "ext",
+            "zh": "暴风雨过后，这家人检查了船库，以确保他们的小船安全。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊthaʊs/",
+      "us": "/ˈboʊthaʊs/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boathouses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "船库（boathouse 的复数形式），指停放或存放小船的建筑",
+          "en": "plural of boathouse: buildings where small boats are kept or stored"
+        },
+        "sentences": [
+          {
+            "en": "There are two boathouses by the lake.",
+            "role": "basic",
+            "zh": "湖边有两座船库。"
+          },
+          {
+            "en": "The old boathouses along the river have been repaired and are now used by local rowing clubs.",
+            "role": "ext",
+            "zh": "河边的旧船库已经修缮，现在供当地划船俱乐部使用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊthaʊsɪz/",
+      "us": "/ˈboʊthaʊsɪz/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "划船；乘船游玩（尤指作为休闲活动）",
+          "en": "the activity of using a small boat for pleasure"
+        },
+        "sentences": [
+          {
+            "en": "We went boating on the lake last weekend.",
+            "role": "basic",
+            "zh": "上周末我们去湖上划船了。"
+          },
+          {
+            "en": "Boating is a popular summer activity for families in this area.",
+            "role": "ext",
+            "zh": "划船是这个地区家庭中很受欢迎的夏季活动。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊtɪŋ/",
+      "us": "/ˈboʊtɪŋ/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "boatload": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一船的装载量；一船的人或物；（非正式）大量",
+          "en": "the amount of people or goods that a boat can carry; (informal) a large amount"
+        },
+        "sentences": [
+          {
+            "en": "The small boat carried a boatload of fresh fish to the market.",
+            "role": "basic",
+            "zh": "这条小船载着一船新鲜的鱼去了市场。"
+          },
+          {
+            "en": "After the storm, volunteers arrived with a boatload of supplies for the flooded village.",
+            "role": "ext",
+            "zh": "暴风雨过后，志愿者们带着大量物资来到被洪水淹没的村庄。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊtləʊd/",
+      "us": "/ˈboʊtloʊd/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boatloads": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大量，极多（boatload 的复数形式，常用于口语）",
+          "en": "a very large amount or number of something (plural of boatload, often used informally)"
+        },
+        "sentences": [
+          {
+            "en": "She brought boatloads of snacks to the party.",
+            "role": "basic",
+            "zh": "她带了很多零食去参加聚会。"
+          },
+          {
+            "en": "The new online course has attracted boatloads of students from all over the country.",
+            "role": "ext",
+            "zh": "这门新的在线课程吸引了来自全国各地的大量学生。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊtləʊdz/",
+      "us": "/ˈboʊtloʊdz/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boatman": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "船夫；摆渡人；出租船的人",
+          "en": "a person who operates or rents out a boat, especially for passengers"
+        },
+        "sentences": [
+          {
+            "en": "The boatman helped us get into the small boat.",
+            "role": "basic",
+            "zh": "船夫帮我们上了那条小船。"
+          },
+          {
+            "en": "As the fog thickened over the river, the boatman slowed down and listened carefully for other boats.",
+            "role": "ext",
+            "zh": "河上的雾越来越浓，船夫放慢速度，仔细听着其他船只的动静。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊtmən/",
+      "us": "/ˈboʊtmən/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boatmen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "船夫；船工（boatman 的复数）",
+          "en": "people who operate or work on a boat"
+        },
+        "sentences": [
+          {
+            "en": "The boatmen rowed the boat across the river.",
+            "role": "basic",
+            "zh": "船夫们划船过了河。"
+          },
+          {
+            "en": "Local boatmen know the river well and can avoid the dangerous rocks.",
+            "role": "ext",
+            "zh": "当地船夫很熟悉这条河，能够避开危险的礁石。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊtmən/",
+      "us": "/ˈboʊtmən/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boats": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小船；小艇（boat 的复数）",
+          "en": "small boats; plural of boat"
+        },
+        "sentences": [
+          {
+            "en": "There are many boats on the river.",
+            "role": "basic",
+            "zh": "河上有许多小船。"
+          },
+          {
+            "en": "The harbor was crowded with fishing boats returning before the storm.",
+            "role": "ext",
+            "zh": "暴风雨来临前，港口挤满了返航的渔船。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bəʊts/",
+      "us": "/boʊts/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boatyard": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "造船厂；修船厂；船坞",
+          "en": "a place where boats are built, repaired, or stored"
+        },
+        "sentences": [
+          {
+            "en": "The small boatyard is near the river.",
+            "role": "basic",
+            "zh": "那个小造船厂在河边。"
+          },
+          {
+            "en": "After the storm, several fishing boats were taken to the boatyard for repairs.",
+            "role": "ext",
+            "zh": "暴风雨过后，几艘渔船被送到修船厂修理。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊtjɑːd/",
+      "us": "/ˈboʊtjɑːrd/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boatyards": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "船厂；造船厂；修船厂（boatyard 的复数）",
+          "en": "places where boats are built, repaired, or stored"
+        },
+        "sentences": [
+          {
+            "en": "The small town has two boatyards near the river.",
+            "role": "basic",
+            "zh": "这个小镇在河边有两家船厂。"
+          },
+          {
+            "en": "Several boatyards along the coast are busy repairing fishing boats before the storm season.",
+            "role": "ext",
+            "zh": "沿海的几家船厂正忙着在风暴季到来前修理渔船。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊtjɑːdz/",
+      "us": "/ˈboʊtjɑːrdz/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

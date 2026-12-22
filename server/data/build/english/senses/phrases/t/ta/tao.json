@@ -1,0 +1,32 @@
+{
+  "taoist priest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "道士；道教神职人员",
+          "en": "a priest or religious practitioner in Taoism"
+        },
+        "sentences": [
+          {
+            "en": "The Taoist priest lives in a small temple on the mountain.",
+            "role": "basic",
+            "zh": "这位道士住在山上的一个小庙里。"
+          },
+          {
+            "en": "Visitors often ask the Taoist priest about the history of the temple and the meaning of its rituals.",
+            "role": "ext",
+            "zh": "游客常常向这位道士询问寺庙的历史以及仪式的含义。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtaʊɪst priːst/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

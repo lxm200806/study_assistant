@@ -1,0 +1,922 @@
+{
+  "poignancy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "辛酸；感人至深；令人动容的特质",
+          "en": "the quality of being deeply moving or emotionally touching, often with a sense of sadness"
+        },
+        "sentences": [
+          {
+            "en": "The poignancy of the old song made her cry.",
+            "role": "basic",
+            "zh": "那首老歌的辛酸感让她哭了。"
+          },
+          {
+            "en": "There is a quiet poignancy in the way he speaks about his childhood.",
+            "role": "ext",
+            "zh": "他谈起童年时的语气中透着一种淡淡的辛酸。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpɔɪnjənsi/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "poignant": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "令人痛心的；辛酸的；引起深切感伤的",
+          "en": "causing a strong feeling of sadness or emotion, often mixed with tenderness"
+        },
+        "sentences": [
+          {
+            "en": "The old photograph was a poignant reminder of her childhood.",
+            "role": "basic",
+            "zh": "那张旧照片令人感伤地勾起了她对童年的回忆。"
+          },
+          {
+            "en": "The film ends with a poignant scene in which the father silently says goodbye to his daughter.",
+            "role": "ext",
+            "zh": "影片以一个令人心酸的场景结尾：父亲默默地向女儿告别。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpɔɪnjənt/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "poignantly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "令人感伤地；动人地；深刻地",
+          "en": "in a way that causes a strong feeling of sadness or emotion"
+        },
+        "sentences": [
+          {
+            "en": "She spoke poignantly about her childhood home.",
+            "role": "basic",
+            "zh": "她动情地谈起自己童年的家。"
+          },
+          {
+            "en": "The old photographs poignantly remind us of how quickly time passes.",
+            "role": "ext",
+            "zh": "这些老照片令人感伤地提醒我们，时间过得多么快。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpɔɪnjəntli/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "poinsettia": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一品红，圣诞花（圣诞节期间常见的红色观赏植物）",
+          "en": "a plant with red leaves that is popular at Christmas"
+        },
+        "sentences": [
+          {
+            "en": "We put a poinsettia on the table at Christmas.",
+            "role": "basic",
+            "zh": "圣诞节时我们在桌上放了一盆一品红。"
+          },
+          {
+            "en": "The shop sells poinsettias in December, when many people buy them as gifts.",
+            "role": "ext",
+            "zh": "这家店在十二月出售一品红，那时很多人会买来当礼物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌpɔɪnˈsetiə/",
+      "us": "/pɔɪnˈsetiə/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "poinsettias": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一品红（复数形式；单数为 poinsettia，一种常用于节日装饰的植物）",
+          "en": "poinsettias: plural of poinsettia, a plant with red leaves often used for Christmas decoration"
+        },
+        "sentences": [
+          {
+            "en": "We put poinsettias on the table at Christmas.",
+            "role": "basic",
+            "zh": "圣诞节时我们把一品红放在桌子上。"
+          },
+          {
+            "en": "The shop sells poinsettias in red pots during the holiday season.",
+            "role": "ext",
+            "zh": "节日期间，这家店出售装在红色花盆里的一品红。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pɔɪnˈsetiəz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "point": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "指向；指",
+          "en": "to show something with your finger"
+        },
+        "sentences": [
+          {
+            "en": "Please point to the right picture.",
+            "role": "basic",
+            "zh": "请指向正确的图片。"
+          },
+          {
+            "en": "She pointed at the map to show us where the museum was.",
+            "role": "ext",
+            "zh": "她指着地图告诉我们博物馆在哪里。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pɔɪnt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "point-and-click": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "点击式的；即点即选的",
+          "en": "operated or done by pointing at and clicking on items on a screen"
+        },
+        "sentences": [
+          {
+            "en": "This point-and-click game is easy for children to play.",
+            "role": "basic",
+            "zh": "这个点击式游戏对孩子们来说很容易玩。"
+          },
+          {
+            "en": "The new point-and-click interface lets users open files without typing commands.",
+            "role": "ext",
+            "zh": "新的点击式界面让用户无需输入命令就能打开文件。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌpɔɪnt ən ˈklɪk/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "point-blank": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "直截了当的；断然的；近距离的",
+          "en": "direct and blunt; (of a shot) fired from very close range"
+        },
+        "sentences": [
+          {
+            "en": "She gave a point-blank refusal to help.",
+            "role": "basic",
+            "zh": "她断然拒绝帮忙。"
+          },
+          {
+            "en": "The soldier fired at point-blank range, leaving no chance of escape.",
+            "role": "ext",
+            "zh": "士兵在近距离射击，让人无处可逃。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "直截了当地；断然地；近距离地",
+          "en": "in a direct and blunt manner; from very close range"
+        },
+        "sentences": [
+          {
+            "en": "He told me point-blank that he would not come.",
+            "role": "basic",
+            "zh": "他直截了当地告诉我他不会来。"
+          },
+          {
+            "en": "When asked about the mistake, she answered point-blank without any excuse.",
+            "role": "ext",
+            "zh": "当被问及这个错误时，她直截了当地回答，没有任何借口。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌpɔɪnt ˈblæŋk/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pointed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "尖的；尖锐的；明显的",
+          "en": "having a sharp end; sharp or clearly directed"
+        },
+        "sentences": [
+          {
+            "en": "She wore a pointed hat.",
+            "role": "basic",
+            "zh": "她戴着一顶尖帽子。"
+          },
+          {
+            "en": "His pointed comments made everyone in the room uncomfortable.",
+            "role": "ext",
+            "zh": "他尖锐的评论让房间里的每个人都感到不自在。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpɔɪntɪd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pointedly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "明确地；有意地；带有强调意味地",
+          "en": "in a way that is clearly intended to be noticed or to make a point"
+        },
+        "sentences": [
+          {
+            "en": "She pointedly looked at her watch during the meeting.",
+            "role": "basic",
+            "zh": "开会时，她有意地看了看手表。"
+          },
+          {
+            "en": "When asked about the delay, the manager pointedly avoided mentioning the missing report.",
+            "role": "ext",
+            "zh": "被问及延误原因时，经理刻意避而不谈那份缺失的报告。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpɔɪntɪdli/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pointer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "指物棒；教鞭",
+          "en": "a thin stick used to point at things, especially on a board or map"
+        },
+        "sentences": [
+          {
+            "en": "The teacher used a pointer to show the city on the map.",
+            "role": "basic",
+            "zh": "老师用教鞭在地图上指出那座城市。"
+          },
+          {
+            "en": "During the lecture, she tapped the screen with a pointer to emphasize the key figures.",
+            "role": "ext",
+            "zh": "讲座期间，她用指物棒轻敲屏幕，以强调关键数据。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpɔɪntə(r)/",
+      "us": "/ˈpɔɪntər/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pointers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "提示；建议",
+          "en": "pieces of advice or useful information that help someone do something"
+        },
+        "sentences": [
+          {
+            "en": "The teacher gave us some useful pointers for the exam.",
+            "role": "basic",
+            "zh": "老师给了我们一些有用的考试提示。"
+          },
+          {
+            "en": "Before you start the project, ask your manager for a few pointers on how to present your ideas.",
+            "role": "ext",
+            "zh": "开始这个项目之前，向经理请教一些如何展示想法的建议。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpɔɪntəz/",
+      "us": "/ˈpɔɪntərz/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pointier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更尖的；更尖头的（pointy 的比较级）",
+          "en": "more pointed or sharp at the end; comparative of pointy"
+        },
+        "sentences": [
+          {
+            "en": "This pencil is pointier than that one.",
+            "role": "basic",
+            "zh": "这支铅笔比那支更尖。"
+          },
+          {
+            "en": "The new shoes have pointier toes than the old pair, so they look more formal.",
+            "role": "ext",
+            "zh": "新鞋的鞋头比旧鞋更尖，所以看起来更正式。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpɔɪntiə(r)/",
+      "us": "/ˈpɔɪntiər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pointiest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最尖的；最尖头的",
+          "en": "superlative of pointy; having the sharpest or most pointed end"
+        },
+        "sentences": [
+          {
+            "en": "This pencil is the pointiest one in the box.",
+            "role": "basic",
+            "zh": "这支铅笔是盒子里最尖的一支。"
+          },
+          {
+            "en": "Among all the tools on the table, the small knife had the pointiest tip, so she used it to open the package.",
+            "role": "ext",
+            "zh": "桌上的所有工具中，那把小刀的刀尖最尖，所以她用它来拆包裹。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpɔɪntiɪst/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pointing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "指；指向（point 的现在分词）",
+          "en": "the present participle of point; directing attention or indicating a direction"
+        },
+        "sentences": [
+          {
+            "en": "She is pointing at the map.",
+            "role": "basic",
+            "zh": "她正指着地图。"
+          },
+          {
+            "en": "The teacher kept pointing to the key words on the board while explaining the passage.",
+            "role": "ext",
+            "zh": "老师讲解课文时不断指向黑板上的关键词。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpɔɪntɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pointless": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无意义的；徒劳的",
+          "en": "Having no useful purpose or chance of achieving anything."
+        },
+        "sentences": [
+          {
+            "en": "It is pointless to water plants during heavy rain.",
+            "role": "basic",
+            "zh": "下大雨时给植物浇水是徒劳的。"
+          },
+          {
+            "en": "Some students consider examinations pointless when they test memorisation rather than practical understanding of a subject.",
+            "role": "ext",
+            "zh": "当考试考查的是记忆而非对学科的实际理解时，一些学生认为考试毫无意义。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpɔɪntləs/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "pointlessly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无意义地；无用地",
+          "en": "in a way that has no purpose or useful result"
+        },
+        "sentences": [
+          {
+            "en": "He argued pointlessly with his brother for an hour.",
+            "role": "basic",
+            "zh": "他和哥哥毫无意义地争论了一个小时。"
+          },
+          {
+            "en": "The committee spent the whole afternoon pointlessly debating a problem that had already been solved.",
+            "role": "ext",
+            "zh": "委员会花了一整个下午毫无意义地争论一个早已解决的问题。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpɔɪntlɪsli/",
+      "us": "/ˈpɔɪntləsli/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pointlessness": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无意义；徒劳无益",
+          "en": "the quality of having no purpose or meaning; the state of being useless or futile"
+        },
+        "sentences": [
+          {
+            "en": "He felt the pointlessness of arguing with her.",
+            "role": "basic",
+            "zh": "他觉得和她争论毫无意义。"
+          },
+          {
+            "en": "The pointlessness of the meeting became clear when no decisions were made.",
+            "role": "ext",
+            "zh": "当会议没有做出任何决定时，其毫无意义就显而易见了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpɔɪntləsnəs/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "points": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "分数；点；要点（point 的复数）",
+          "en": "plural of point; scores, dots, or main ideas"
+        },
+        "sentences": [
+          {
+            "en": "Our team scored ten points in the game.",
+            "role": "basic",
+            "zh": "我们队在比赛中得了十分。"
+          },
+          {
+            "en": "The teacher wrote the main points on the board so that everyone could review them before the exam.",
+            "role": "ext",
+            "zh": "老师把要点写在黑板上，以便大家在考试前复习。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pɔɪnts/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pointy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "尖的；有尖头的",
+          "en": "having a sharp, pointed end"
+        },
+        "sentences": [
+          {
+            "en": "The cat has pointy ears.",
+            "role": "basic",
+            "zh": "这只猫有尖尖的耳朵。"
+          },
+          {
+            "en": "She wore a pair of pointy shoes that made her feet look smaller.",
+            "role": "ext",
+            "zh": "她穿了一双尖头鞋，让她的脚看起来更小。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpɔɪnti/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "poise": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "镇定；沉着自信",
+          "en": "a calm and confident manner"
+        },
+        "sentences": [
+          {
+            "en": "She spoke with poise and clear confidence.",
+            "role": "basic",
+            "zh": "她说话时镇定自若，充满自信。"
+          },
+          {
+            "en": "Even under pressure, he maintained his poise and answered every question calmly.",
+            "role": "ext",
+            "zh": "即使在压力之下，他也保持镇定，冷静地回答了每一个问题。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pɔɪz/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "poised": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "镇定的；泰然自若的",
+          "en": "calm and confident, especially in a difficult situation"
+        },
+        "sentences": [
+          {
+            "en": "She looked poised and confident before the interview.",
+            "role": "basic",
+            "zh": "面试前她看起来镇定又自信。"
+          },
+          {
+            "en": "Despite the unexpected question, he remained poised and answered calmly.",
+            "role": "ext",
+            "zh": "尽管问题出乎意料，他仍保持镇定，从容作答。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "做好准备的；随时准备行动的",
+          "en": "ready to do something or about to do something"
+        },
+        "sentences": [
+          {
+            "en": "The team is poised to win the game.",
+            "role": "basic",
+            "zh": "这支队伍随时准备赢得比赛。"
+          },
+          {
+            "en": "With the new investment, the company is poised to expand into overseas markets.",
+            "role": "ext",
+            "zh": "有了新的投资，这家公司准备向海外市场扩张。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pɔɪzd/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "poison": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "毒物；毒药",
+          "en": "a substance that can harm or kill a living thing if taken in"
+        },
+        "sentences": [
+          {
+            "en": "Keep poison away from little children.",
+            "role": "basic",
+            "zh": "要把毒物放在小孩子够不到的地方。"
+          },
+          {
+            "en": "Toxic waste from poorly regulated factories can poison rivers, threatening wildlife and the health of nearby communities.",
+            "role": "ext",
+            "zh": "监管不力的工厂排出的有毒废物可能污染河流，威胁野生动物和附近居民的健康。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpɔɪzn/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "poisoned": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "中毒的；被毒害的；有毒的；投毒的",
+          "en": "affected by poison; containing poison; or deliberately given poison"
+        },
+        "sentences": [
+          {
+            "en": "The poisoned dog was taken to the vet.",
+            "role": "basic",
+            "zh": "那只中毒的狗被送到了兽医那里。"
+          },
+          {
+            "en": "Investigators found that the river had been poisoned by waste from the factory.",
+            "role": "ext",
+            "zh": "调查人员发现这条河已被工厂排出的废物污染毒害。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpɔɪzənd/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "poisoner": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "放毒者；投毒者；毒杀者",
+          "en": "a person who gives poison to someone, especially in order to kill them"
+        },
+        "sentences": [
+          {
+            "en": "The police caught the poisoner before he could hurt anyone else.",
+            "role": "basic",
+            "zh": "警方在投毒者伤害更多人之前抓住了他。"
+          },
+          {
+            "en": "In the novel, the poisoner hides the evidence in a place no one would ever think to search.",
+            "role": "ext",
+            "zh": "在这部小说中，投毒者把证据藏在一个没人会想到去搜查的地方。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpɔɪzənə(r)/",
+      "us": "/ˈpɔɪzənər/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "poisoners": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "投毒者；下毒者（poisoner 的复数）",
+          "en": "people who poison someone or something"
+        },
+        "sentences": [
+          {
+            "en": "The police caught the poisoners before they could hurt anyone else.",
+            "role": "basic",
+            "zh": "警方在投毒者伤害更多人之前抓住了他们。"
+          },
+          {
+            "en": "Historians believe the poisoners acted with the help of someone inside the royal kitchen.",
+            "role": "ext",
+            "zh": "历史学家认为，这些投毒者是在王室厨房内部人员的帮助下行动的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpɔɪzənəz/",
+      "us": "/ˈpɔɪzənərz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "poisoning": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "中毒；毒害",
+          "en": "the condition of being harmed or killed by poison"
+        },
+        "sentences": [
+          {
+            "en": "Food poisoning can make you very sick.",
+            "role": "basic",
+            "zh": "食物中毒会让你病得很重。"
+          },
+          {
+            "en": "The doctor said the patient was suffering from carbon monoxide poisoning.",
+            "role": "ext",
+            "zh": "医生说这位病人正在遭受一氧化碳中毒。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpɔɪzənɪŋ/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "poisonous": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有毒的",
+          "en": "Containing a substance that can cause illness or death."
+        },
+        "sentences": [
+          {
+            "en": "Some brightly colored berries are poisonous, so don't touch them.",
+            "role": "basic",
+            "zh": "有些颜色鲜艳的浆果有毒，所以不要碰。"
+          },
+          {
+            "en": "Factories must prevent poisonous substances from entering rivers that supply drinking water to nearby communities.",
+            "role": "ext",
+            "zh": "工厂必须防止有毒物质流入为周边社区提供饮用水的河流。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpɔɪzənəs/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "poisons": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "毒药；毒物（poison 的复数形式）",
+          "en": "substances that can harm or kill living things; plural of poison"
+        },
+        "sentences": [
+          {
+            "en": "Some poisons are found in wild plants.",
+            "role": "basic",
+            "zh": "有些毒物存在于野生植物中。"
+          },
+          {
+            "en": "The laboratory stores dangerous poisons in locked cabinets.",
+            "role": "ext",
+            "zh": "实验室把危险的毒物存放在上锁的柜子里。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpɔɪzənz/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

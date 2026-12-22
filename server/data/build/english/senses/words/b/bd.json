@@ -1,0 +1,32 @@
+{
+  "bds": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "北斗卫星导航系统",
+          "en": "BeiDou Navigation Satellite System, China's satellite navigation system"
+        },
+        "sentences": [
+          {
+            "en": "BDS is a satellite navigation system developed by China.",
+            "role": "basic",
+            "zh": "北斗卫星导航系统是中国研发的卫星导航系统。"
+          },
+          {
+            "en": "Many smartphones now support BDS, allowing users to locate their position more accurately.",
+            "role": "ext",
+            "zh": "如今许多智能手机支持北斗系统，使用户能够更准确地定位。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌbiː diː ˈes/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

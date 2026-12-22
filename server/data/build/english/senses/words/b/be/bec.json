@@ -1,0 +1,416 @@
+{
+  "becalmed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（船）因无风而停驶的；平静无风的",
+          "en": "(of a sailing ship) unable to move because there is no wind; calm and windless"
+        },
+        "sentences": [
+          {
+            "en": "The boat was becalmed for two days.",
+            "role": "basic",
+            "zh": "那条船因无风停了两天。"
+          },
+          {
+            "en": "After hours of becalmed seas, a light breeze finally filled the sails.",
+            "role": "ext",
+            "zh": "在数小时无风的海面之后，一阵微风终于吹满了船帆。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bɪˈkɑːmd/"
+    },
+    "topic": "travel",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "became": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（become 的过去式）变成；成为",
+          "en": "past tense of become: to change into or come to be"
+        },
+        "sentences": [
+          {
+            "en": "She became a teacher last year.",
+            "role": "basic",
+            "zh": "她去年成为了一名教师。"
+          },
+          {
+            "en": "After moving to the city, he became more confident and made many new friends.",
+            "role": "ext",
+            "zh": "搬到城市后，他变得更加自信，还交了许多新朋友。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bɪˈkeɪm/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "because": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "因为",
+          "en": "for the reason that"
+        },
+        "sentences": [
+          {
+            "en": "I stay inside because it rains.",
+            "role": "basic",
+            "zh": "我待在室内，因为下雨了。"
+          },
+          {
+            "en": "Many commuters choose public transport because it is cheaper and produces fewer emissions than driving alone.",
+            "role": "ext",
+            "zh": "许多通勤者选择公共交通，因为它比独自开车更省钱，排放也更少。"
+          }
+        ],
+        "pos": "conj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bɪˈkɒz/",
+      "us": "/bɪˈkɔːz/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "beck": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（常用于 at sb's beck and call）听凭某人调遣；随叫随到",
+          "en": "used in the phrase 'at sb's beck and call' to mean ready to obey someone's orders immediately"
+        },
+        "sentences": [
+          {
+            "en": "The young assistant is always at the manager's beck and call.",
+            "role": "basic",
+            "zh": "这位年轻助理总是随经理随叫随到。"
+          },
+          {
+            "en": "She felt exhausted because she had been at her boss's beck and call all week.",
+            "role": "ext",
+            "zh": "她感到筋疲力尽，因为整整一周她都听候老板调遣。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bek/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beckham": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "贝克汉姆（英国足球运动员大卫·贝克汉姆）",
+          "en": "Beckham, especially David Beckham, the famous English footballer"
+        },
+        "sentences": [
+          {
+            "en": "Beckham is a famous English footballer.",
+            "role": "basic",
+            "zh": "贝克汉姆是一位著名的英国足球运动员。"
+          },
+          {
+            "en": "Many young players admire Beckham for his free kicks and his dedication to the game.",
+            "role": "ext",
+            "zh": "许多年轻球员钦佩贝克汉姆的任意球技术和他对足球的投入。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbekəm/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beckon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "招手示意；示意某人靠近",
+          "en": "to signal to someone with your hand or head to come closer"
+        },
+        "sentences": [
+          {
+            "en": "She began to beckon him from the door.",
+            "role": "basic",
+            "zh": "她开始在门口招手示意他过来。"
+          },
+          {
+            "en": "The waiter beckoned us to a table by the window.",
+            "role": "ext",
+            "zh": "服务员招手示意我们到窗边的一张桌子。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbekən/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "beckoned": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（用手势或点头）示意，召唤；吸引",
+          "en": "to signal or call someone to come closer, especially with a hand movement or a nod; to attract"
+        },
+        "sentences": [
+          {
+            "en": "She beckoned me to come closer.",
+            "role": "basic",
+            "zh": "她示意我靠近一点。"
+          },
+          {
+            "en": "The waiter beckoned us toward a table by the window.",
+            "role": "ext",
+            "zh": "服务员示意我们到窗边的一张桌子去。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbekən/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beckoning": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "召唤的；吸引人的；招手的",
+          "en": "attracting or inviting someone; making someone want to come closer or do something"
+        },
+        "sentences": [
+          {
+            "en": "The beckoning light in the window made the traveler feel welcome.",
+            "role": "basic",
+            "zh": "窗里招引人的灯光让旅行者感到受欢迎。"
+          },
+          {
+            "en": "With its beckoning beaches and warm climate, the island attracts visitors all year round.",
+            "role": "ext",
+            "zh": "这座岛有迷人的海滩和温暖的气候，全年都吸引着游客。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbekənɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "beckons": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吸引（注意或兴趣）；招手示意",
+          "en": "to attract attention or interest; to signal to someone with a hand gesture"
+        },
+        "sentences": [
+          {
+            "en": "The sea beckons us to come and swim.",
+            "role": "basic",
+            "zh": "大海吸引我们去游泳。"
+          },
+          {
+            "en": "The quiet café on the corner beckons passers-by with the smell of fresh coffee.",
+            "role": "ext",
+            "zh": "街角那家安静的咖啡馆用新鲜咖啡的香味吸引着路人。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbekənz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "becky": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "贝基（女子名）",
+          "en": "a female given name"
+        },
+        "sentences": [
+          {
+            "en": "Becky is my new classmate.",
+            "role": "basic",
+            "zh": "贝基是我的新同学。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbeki/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "become": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "变成；成为",
+          "en": "to start to be something; to begin to have a particular quality or role"
+        },
+        "sentences": [
+          {
+            "en": "The kids become quiet in class.",
+            "role": "basic",
+            "zh": "孩子们在课堂上变得安静了。"
+          },
+          {
+            "en": "Public transport must become more reliable and affordable if cities want residents to drive less frequently.",
+            "role": "ext",
+            "zh": "如果城市希望居民减少开车，公共交通就必须变得更可靠、更实惠。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bɪˈkʌm/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "function",
+    "origin": "word-atlas"
+  },
+  "becomes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "变得；成为；变成",
+          "en": "to begin to be something; to change into a particular state"
+        },
+        "sentences": [
+          {
+            "en": "The weather becomes cold in winter.",
+            "role": "basic",
+            "zh": "冬天天气变冷。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bɪˈkʌmz/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "becoming": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "合适的；得体的；与…相称的",
+          "en": "suitable or attractive for a particular person or situation"
+        },
+        "sentences": [
+          {
+            "en": "That hat is very becoming on you.",
+            "role": "basic",
+            "zh": "那顶帽子你戴着很合适。"
+          },
+          {
+            "en": "Her calm and becoming manner made everyone feel at ease during the meeting.",
+            "role": "ext",
+            "zh": "她在会议上沉着得体的举止让每个人都感到自在。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bɪˈkʌmɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "becomingly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "得体地；相称地；合适地",
+          "en": "in a way that is suitable, attractive, or appropriate for the situation or person"
+        },
+        "sentences": [
+          {
+            "en": "She smiled becomingly at the guests.",
+            "role": "basic",
+            "zh": "她得体地向客人们微笑。"
+          },
+          {
+            "en": "The room was becomingly decorated for the small family celebration.",
+            "role": "ext",
+            "zh": "这个房间为小型家庭庆祝活动布置得十分得体。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bɪˈkʌmɪŋli/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

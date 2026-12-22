@@ -1,0 +1,32 @@
+{
+  "hake": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无须鳕；狗鳕",
+          "en": "a long, slender sea fish with soft white flesh, often eaten as food"
+        },
+        "sentences": [
+          {
+            "en": "We had hake for dinner last night.",
+            "role": "basic",
+            "zh": "我们昨晚晚餐吃了无须鳕。"
+          },
+          {
+            "en": "The restaurant serves grilled hake with lemon and vegetables.",
+            "role": "ext",
+            "zh": "这家餐厅供应配柠檬和蔬菜的烤无须鳕。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/heɪk/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

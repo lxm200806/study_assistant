@@ -1,0 +1,123 @@
+{
+  "pg": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "聚乙二醇（PEG，一种化学物质）",
+          "en": "polyethylene glycol, a chemical substance"
+        },
+        "sentences": [
+          {
+            "en": "PG is a chemical used in many products.",
+            "role": "basic",
+            "zh": "PG 是一种用于许多产品的化学物质。"
+          },
+          {
+            "en": "In the laboratory, the researchers added PG to the solution to improve its stability.",
+            "role": "ext",
+            "zh": "在实验室里，研究人员向溶液中加入 PG 以提高其稳定性。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌpiː ˈdʒiː/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pg-13": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "PG-13 级（美国电影分级，13 岁以下儿童不宜，可能含少量成人内容）",
+          "en": "a US film rating meaning that children under 13 should not watch without an adult; may contain some adult content"
+        },
+        "sentences": [
+          {
+            "en": "This movie is rated PG-13, so young children should not watch it alone.",
+            "role": "basic",
+            "zh": "这部电影是 PG-13 级，所以小孩子不应该独自观看。"
+          },
+          {
+            "en": "Because the film was given a PG-13 rating, the theater advised parents to decide whether it was suitable for their children.",
+            "role": "ext",
+            "zh": "由于这部电影被定为 PG-13 级，影院建议家长自行判断它是否适合孩子观看。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌpiː dʒiː θɜːˈtiːn/",
+      "us": "/ˌpiː dʒiː θɝːˈtiːn/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pgce": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "教育学研究生证书（英国教师资格相关课程证书）",
+          "en": "Postgraduate Certificate in Education, a UK qualification for people training to become teachers"
+        },
+        "sentences": [
+          {
+            "en": "She is taking a PGCE course this year.",
+            "role": "basic",
+            "zh": "她今年正在读教育学研究生证书课程。"
+          },
+          {
+            "en": "After completing her PGCE, she hopes to teach English at a secondary school.",
+            "role": "ext",
+            "zh": "完成教育学研究生证书课程后，她希望在一所中学教英语。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌpiː dʒiː siː ˈiː/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pgces": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "研究生教育证书（Postgraduate Certificate in Education）的复数形式",
+          "en": "plural of PGCE, a British qualification that allows graduates to become teachers"
+        },
+        "sentences": [
+          {
+            "en": "She has two PGCEs in different subjects.",
+            "role": "basic",
+            "zh": "她拥有两个不同学科的研究生教育证书。"
+          },
+          {
+            "en": "Many schools now prefer applicants who hold PGCEs and have some classroom experience.",
+            "role": "ext",
+            "zh": "如今许多学校更青睐持有研究生教育证书并有一定课堂经验的申请者。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌpiː dʒiː siː ˈiːz/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

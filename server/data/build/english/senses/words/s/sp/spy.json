@@ -1,0 +1,206 @@
+{
+  "spy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "暗中监视；侦察",
+          "en": "to watch someone or something secretly"
+        },
+        "sentences": [
+          {
+            "en": "They spy on the house from a car.",
+            "role": "basic",
+            "zh": "他们从一辆汽车里暗中监视那栋房子。"
+          },
+          {
+            "en": "Many users worry that connected devices could spy on their activities without permission.",
+            "role": "ext",
+            "zh": "许多用户担心联网设备可能未经允许就暗中监视他们的活动。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "间谍",
+          "en": "a person who secretly collects information about an enemy or another country"
+        },
+        "sentences": [
+          {
+            "en": "The spy was arrested for stealing secret documents.",
+            "role": "basic",
+            "zh": "那名间谍因窃取秘密文件而被逮捕。"
+          },
+          {
+            "en": "She was accused of being a spy for a foreign government.",
+            "role": "ext",
+            "zh": "她被指控为外国政府充当间谍。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/spaɪ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "spyglass": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小型望远镜；小望远镜",
+          "en": "a small telescope, especially one used by sailors or for looking at distant objects"
+        },
+        "sentences": [
+          {
+            "en": "The sailor looked through his spyglass at the ship on the sea.",
+            "role": "basic",
+            "zh": "水手透过他的小型望远镜看着海上的船。"
+          },
+          {
+            "en": "From the top of the hill, she used an old spyglass to watch the birds flying over the lake.",
+            "role": "ext",
+            "zh": "她从山顶上用一架旧的小型望远镜观察飞过湖面的鸟。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈspaɪɡlɑːs/",
+      "us": "/ˈspaɪɡlæs/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spying": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "窥探；间谍活动；侦察",
+          "en": "the activity of secretly watching or gathering information about someone or something"
+        },
+        "sentences": [
+          {
+            "en": "The police are investigating spying in the company.",
+            "role": "basic",
+            "zh": "警方正在调查这家公司里的间谍活动。"
+          },
+          {
+            "en": "He was accused of spying for a foreign government while working at the research center.",
+            "role": "ext",
+            "zh": "他被指控在研究中心工作期间为外国政府从事间谍活动。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈspaɪɪŋ/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spymaster": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "间谍组织的头目；间谍头子",
+          "en": "a person who directs or controls a spy organization or espionage activities"
+        },
+        "sentences": [
+          {
+            "en": "The spymaster gave secret orders to his agents.",
+            "role": "basic",
+            "zh": "这名间谍头目向他的特工下达了秘密命令。"
+          },
+          {
+            "en": "After years of working in the shadows, the spymaster was finally exposed by a former agent.",
+            "role": "ext",
+            "zh": "在暗处工作多年后，这名间谍头目最终被一名前特工揭发。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈspaɪmɑːstə(r)/",
+      "us": "/ˈspaɪmæstər/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spymasters": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "间谍头目；情报机构负责人（spymaster 的复数）",
+          "en": "people who direct or manage spies or intelligence operations"
+        },
+        "sentences": [
+          {
+            "en": "The novel is about two spymasters who work for different countries.",
+            "role": "basic",
+            "zh": "这部小说讲述了两个为不同国家工作的间谍头目。"
+          },
+          {
+            "en": "During the Cold War, experienced spymasters often relied on secret networks to gather information.",
+            "role": "ext",
+            "zh": "冷战期间，经验丰富的间谍头目常常依靠秘密网络收集情报。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈspaɪˌmɑːstəz/",
+      "us": "/ˈspaɪˌmæstərz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "spyware": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "间谍软件（秘密安装在电脑或手机上、窃取用户信息的软件）",
+          "en": "software that is secretly installed on a computer or phone to collect information about the user without their knowledge"
+        },
+        "sentences": [
+          {
+            "en": "Spyware can steal your passwords.",
+            "role": "basic",
+            "zh": "间谍软件可能会窃取你的密码。"
+          },
+          {
+            "en": "After he downloaded a free game from an unknown website, spyware began recording his browsing activity and sending it to a remote server.",
+            "role": "ext",
+            "zh": "他从一个不知名的网站下载了一款免费游戏后，间谍软件开始记录他的浏览活动并将其发送到远程服务器。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈspaɪweə/",
+      "us": "/ˈspaɪwer/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

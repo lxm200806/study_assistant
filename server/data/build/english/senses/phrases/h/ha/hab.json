@@ -1,0 +1,33 @@
+{
+  "habeas corpus": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "人身保护令（要求将被拘禁者带至法庭，以审查拘禁是否合法的令状）",
+          "en": "a legal order requiring a detained person to be brought before a court to decide whether the detention is lawful"
+        },
+        "sentences": [
+          {
+            "en": "The lawyer asked the court for a writ of habeas corpus.",
+            "role": "basic",
+            "zh": "律师向法院申请人身保护令。"
+          },
+          {
+            "en": "After weeks of detention without charge, his family sought habeas corpus to challenge the legality of his imprisonment.",
+            "role": "ext",
+            "zh": "在被无指控拘留数周后，他的家人寻求人身保护令，以质疑其监禁的合法性。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌheɪbiəs ˈkɔːpəs/",
+      "us": "/ˌheɪbiəs ˈkɔːrpəs/"
+    },
+    "topic": "government",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

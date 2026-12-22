@@ -1,0 +1,95 @@
+{
+  "pro-am": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "职业选手和业余选手混合赛",
+          "en": "a sports event in which professional and amateur players compete together"
+        },
+        "sentences": [
+          {
+            "en": "My uncle played in a pro-am golf tournament last weekend.",
+            "role": "basic",
+            "zh": "我叔叔上周末参加了一场职业业余混合高尔夫球赛。"
+          },
+          {
+            "en": "The charity pro-am attracted several famous professionals and many local amateurs.",
+            "role": "ext",
+            "zh": "这场慈善职业业余混合赛吸引了几位著名职业选手和许多当地业余选手。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈprəʊˌæm/",
+      "us": "/ˈproʊˌæm/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pro-ams": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "职业与业余选手混合参加的赛事（pro-am 的复数）",
+          "en": "events in which professional and amateur players compete together"
+        },
+        "sentences": [
+          {
+            "en": "The club holds pro-ams every summer.",
+            "role": "basic",
+            "zh": "这家俱乐部每年夏天都举办职业与业余选手混合赛。"
+          },
+          {
+            "en": "Many pro-ams raise money for local charities, giving amateurs a rare chance to play alongside professionals.",
+            "role": "ext",
+            "zh": "许多职业与业余选手混合赛为当地慈善机构筹款，也让业余选手有机会与职业选手同场竞技。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈprəʊˌæmz/",
+      "us": "/ˈproʊˌæmz/"
+    },
+    "topic": "sport",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "proactive": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "积极主动的；预先采取行动的",
+          "en": "acting in advance to deal with a problem or situation rather than reacting after it happens"
+        },
+        "sentences": [
+          {
+            "en": "She is proactive and always plans ahead.",
+            "role": "basic",
+            "zh": "她很积极主动，总是提前做计划。"
+          },
+          {
+            "en": "The company took a proactive approach to customer complaints by contacting buyers before problems became serious.",
+            "role": "ext",
+            "zh": "这家公司对客户投诉采取了积极主动的做法，在问题变得严重之前就联系买家。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌprəʊˈæktɪv/",
+      "us": "/ˌproʊˈæktɪv/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

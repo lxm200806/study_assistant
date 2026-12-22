@@ -1,0 +1,122 @@
+{
+  "kw": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "千瓦（电力单位，kilowatt 的缩写）",
+          "en": "kilowatt; a unit of power equal to 1,000 watts"
+        },
+        "sentences": [
+          {
+            "en": "The heater uses two kw of power.",
+            "role": "basic",
+            "zh": "这个加热器使用两千瓦的功率。"
+          },
+          {
+            "en": "The new solar system can produce about 5 kw of electricity on a sunny day.",
+            "role": "ext",
+            "zh": "这套新的太阳能系统在晴天大约能产生5千瓦的电。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌkeɪˈdʌbəljuː/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "kwacha": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "克瓦查（马拉维和赞比亚的货币单位）",
+          "en": "the basic unit of money in Malawi and Zambia"
+        },
+        "sentences": [
+          {
+            "en": "The bread costs 500 kwacha.",
+            "role": "basic",
+            "zh": "这个面包要500克瓦查。"
+          },
+          {
+            "en": "After changing his dollars at the bank, he counted the kwacha carefully before paying for the bus ticket.",
+            "role": "ext",
+            "zh": "在银行把美元兑换后，他仔细数了数克瓦查，然后才买公交车票。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkwɑːtʃə/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "kwanzaa": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "宽扎节（非洲裔美国人庆祝文化、家庭和社区的节日）",
+          "en": "a holiday celebrated by many African Americans from December 26 to January 1 to honor African culture, family, and community"
+        },
+        "sentences": [
+          {
+            "en": "My family celebrates Kwanzaa every December.",
+            "role": "basic",
+            "zh": "我家每年十二月都庆祝宽扎节。"
+          },
+          {
+            "en": "During Kwanzaa, people often light candles and share stories about their ancestors.",
+            "role": "ext",
+            "zh": "宽扎节期间，人们常常点燃蜡烛，并分享关于祖先的故事。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkwɑːnzə/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "kwh": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "千瓦时；度（电）",
+          "en": "kilowatt-hour, a unit of energy equal to one kilowatt used for one hour"
+        },
+        "sentences": [
+          {
+            "en": "This fridge uses about 300 kWh a year.",
+            "role": "basic",
+            "zh": "这台冰箱每年大约用电300千瓦时。"
+          },
+          {
+            "en": "The electricity bill shows that our household used 450 kWh last month, which is higher than usual.",
+            "role": "ext",
+            "zh": "电费单显示我们家上个月用了450千瓦时电，比平时高。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌkeɪ dʌbəljuː ˈeɪtʃ/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

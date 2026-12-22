@@ -1,0 +1,354 @@
+{
+  "haemoglobin": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "血红蛋白",
+          "en": "a red protein in blood that carries oxygen around the body"
+        },
+        "sentences": [
+          {
+            "en": "Haemoglobin gives blood its red colour.",
+            "role": "basic",
+            "zh": "血红蛋白使血液呈红色。"
+          },
+          {
+            "en": "Doctors may test a patient's haemoglobin level to check for anaemia.",
+            "role": "ext",
+            "zh": "医生可能会检测患者的血红蛋白水平以检查是否贫血。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌhiːməˈɡləʊbɪn/",
+      "us": "/ˌhiːməˈɡloʊbɪn/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "haemolytic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "溶血性的；溶血的",
+          "en": "causing or relating to the destruction of red blood cells"
+        },
+        "sentences": [
+          {
+            "en": "The doctor said the test showed a haemolytic reaction.",
+            "role": "basic",
+            "zh": "医生说这项检查显示出现了溶血反应。"
+          },
+          {
+            "en": "In severe cases, a haemolytic disorder can lead to anaemia and jaundice, so early diagnosis is important.",
+            "role": "ext",
+            "zh": "在严重情况下，溶血性疾病可能导致贫血和黄疸，因此早期诊断很重要。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/hiːməʊˈlɪtɪk/",
+      "us": "/hiːmoʊˈlɪtɪk/"
+    },
+    "topic": "health",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "haemophilia": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "血友病",
+          "en": "a rare inherited condition in which the blood does not clot properly, causing excessive bleeding"
+        },
+        "sentences": [
+          {
+            "en": "Haemophilia is a rare blood disorder.",
+            "role": "basic",
+            "zh": "血友病是一种罕见的血液疾病。"
+          },
+          {
+            "en": "People with haemophilia need special care to prevent serious bleeding after injuries.",
+            "role": "ext",
+            "zh": "血友病患者需要特别护理，以防止受伤后严重出血。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌhiːməˈfɪliə/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "haemophiliac": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "血友病患者",
+          "en": "a person who has haemophilia, a condition in which the blood does not clot normally"
+        },
+        "sentences": [
+          {
+            "en": "A haemophiliac needs to be careful when playing sports.",
+            "role": "basic",
+            "zh": "血友病患者运动时需要小心。"
+          },
+          {
+            "en": "Because he is a haemophiliac, even a small cut can require urgent medical attention.",
+            "role": "ext",
+            "zh": "因为他是血友病患者，即使一个小伤口也可能需要紧急医疗处理。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌhiːməʊˈfɪliæk/",
+      "us": "/ˌhiːmoʊˈfɪliæk/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "haemophiliacs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "血友病患者（复数）",
+          "en": "people who have haemophilia, a condition in which the blood does not clot normally"
+        },
+        "sentences": [
+          {
+            "en": "Haemophiliacs need special care when they get hurt.",
+            "role": "basic",
+            "zh": "血友病患者受伤时需要特别护理。"
+          },
+          {
+            "en": "The clinic provides regular treatment for haemophiliacs so that they can live more safely.",
+            "role": "ext",
+            "zh": "这家诊所为血友病患者提供定期治疗，使他们能够更安全地生活。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌhiːməˈfɪliæks/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "haemorrhage": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大出血；（人员或资源的）严重流失",
+          "en": "a serious loss of blood from the body; a serious loss of people or resources"
+        },
+        "sentences": [
+          {
+            "en": "The patient suffered a haemorrhage after the accident.",
+            "role": "basic",
+            "zh": "事故后，病人出现了大出血。"
+          },
+          {
+            "en": "The company is trying to stop the haemorrhage of skilled staff.",
+            "role": "ext",
+            "zh": "公司正设法阻止技术人员的严重流失。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "大出血；（使）严重流失",
+          "en": "to lose blood heavily; to lose people or resources seriously"
+        },
+        "sentences": [
+          {
+            "en": "He began to haemorrhage after the injury.",
+            "role": "basic",
+            "zh": "受伤后，他开始大出血。"
+          },
+          {
+            "en": "The project continued to haemorrhage money despite the new plan.",
+            "role": "ext",
+            "zh": "尽管有了新计划，这个项目仍在严重亏损。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhemərɪdʒ/"
+    },
+    "topic": "health",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "haemorrhaged": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指体内）大出血；大量流失（资金、人员等）",
+          "en": "to lose a large amount of blood, especially internally; to lose a large amount of money, people, etc. quickly"
+        },
+        "sentences": [
+          {
+            "en": "The patient haemorrhaged during the operation.",
+            "role": "basic",
+            "zh": "病人在手术过程中大出血。"
+          },
+          {
+            "en": "The company haemorrhaged money after the failed product launch.",
+            "role": "ext",
+            "zh": "产品发布失败后，公司资金大量流失。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhemərɪdʒ/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "haemorrhages": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "出血（尤指大量出血，常用于医学领域）",
+          "en": "a serious loss of blood, especially from a damaged blood vessel; the plural form of haemorrhage"
+        },
+        "sentences": [
+          {
+            "en": "The doctor said the patient had several haemorrhages.",
+            "role": "basic",
+            "zh": "医生说这位病人有几处出血。"
+          },
+          {
+            "en": "After the accident, the doctors worked quickly to stop the internal haemorrhages.",
+            "role": "ext",
+            "zh": "事故发生后，医生们迅速采取措施止住内出血。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhemərɪdʒɪz/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "haemorrhaging": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大出血；流血不止",
+          "en": "heavy or uncontrolled bleeding"
+        },
+        "sentences": [
+          {
+            "en": "The patient was suffering from haemorrhaging after the accident.",
+            "role": "basic",
+            "zh": "事故后，这名病人出现了大出血。"
+          },
+          {
+            "en": "Doctors worked quickly to stop the haemorrhaging and stabilize the injured man.",
+            "role": "ext",
+            "zh": "医生们迅速采取措施止血，并稳定伤者的状况。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhemərɪdʒɪŋ/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "haemorrhoid": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "痔；痔疮",
+          "en": "a swollen vein near the anus that can cause pain or bleeding"
+        },
+        "sentences": [
+          {
+            "en": "A haemorrhoid can be painful.",
+            "role": "basic",
+            "zh": "痔疮可能会很疼。"
+          },
+          {
+            "en": "The doctor said the haemorrhoid was not serious and advised him to eat more fibre.",
+            "role": "ext",
+            "zh": "医生说这个痔疮不严重，并建议他多吃纤维食物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhemərɔɪd/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "haemorrhoids": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "痔疮",
+          "en": "swollen veins around the anus that can cause pain or bleeding"
+        },
+        "sentences": [
+          {
+            "en": "Haemorrhoids can be painful and uncomfortable.",
+            "role": "basic",
+            "zh": "痔疮可能会疼痛并让人不舒服。"
+          },
+          {
+            "en": "The doctor advised him to eat more fibre and drink plenty of water to help prevent haemorrhoids.",
+            "role": "ext",
+            "zh": "医生建议他多吃纤维、多喝水，以帮助预防痔疮。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhemərɔɪdz/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

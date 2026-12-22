@@ -1,0 +1,154 @@
+{
+  "in question": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "讨论中的；被质疑的",
+          "en": "being discussed or considered; also, being doubted or questioned"
+        },
+        "sentences": [
+          {
+            "en": "The man in question is waiting outside.",
+            "role": "basic",
+            "zh": "所讨论的那个男人正在外面等着。"
+          },
+          {
+            "en": "The safety of the new bridge is now in question after the accident.",
+            "role": "ext",
+            "zh": "事故发生后，新桥的安全性现在受到了质疑。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn ˈkwestʃən/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inquire about": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "询问；打听（某事）",
+          "en": "to ask for information about something"
+        },
+        "sentences": [
+          {
+            "en": "I called the hotel to inquire about the room price.",
+            "role": "basic",
+            "zh": "我打电话给酒店询问房间价格。"
+          },
+          {
+            "en": "Several parents inquired about the new after-school program during the meeting.",
+            "role": "ext",
+            "zh": "会上有几位家长询问了新的课后项目。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈkwaɪər əˈbaʊt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inquire about sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "询问（某人的情况）；打听（某人）",
+          "en": "to ask for information about someone"
+        },
+        "sentences": [
+          {
+            "en": "I called the office to inquire about my new colleague.",
+            "role": "basic",
+            "zh": "我打电话到办公室打听我的新同事。"
+          },
+          {
+            "en": "When the manager arrived, several parents were waiting to inquire about the missing student.",
+            "role": "ext",
+            "zh": "经理到达时，几位家长正等着询问那名失踪学生的情况。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈkwaɪə əˈbaʊt ˈsʌmbədi/",
+      "us": "/ɪnˈkwaɪər əˈbaʊt ˈsʌmbədi/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inquire about sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "询问；打听（某事）",
+          "en": "to ask for information about something"
+        },
+        "sentences": [
+          {
+            "en": "I called the hotel to inquire about the room price.",
+            "role": "basic",
+            "zh": "我打电话给酒店询问房间价格。"
+          },
+          {
+            "en": "Before booking the trip, she inquired about the cancellation policy.",
+            "role": "ext",
+            "zh": "在预订旅行之前，她询问了取消政策。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈkwaɪə əˈbaʊt ˈsʌmθɪŋ/",
+      "us": "/ɪnˈkwaɪər əˈbaʊt ˈsʌmθɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inquire into": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "调查；探究",
+          "en": "to investigate or examine something carefully, especially officially"
+        },
+        "sentences": [
+          {
+            "en": "The police will inquire into the accident.",
+            "role": "basic",
+            "zh": "警方将调查这起事故。"
+          },
+          {
+            "en": "The committee was set up to inquire into how the funds had been used.",
+            "role": "ext",
+            "zh": "该委员会成立是为了调查这些资金是如何被使用的。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˌkwaɪər ˈɪntuː/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

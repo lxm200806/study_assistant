@@ -1,0 +1,149 @@
+{
+  "r&d": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "研究与开发；研发",
+          "en": "research and development"
+        },
+        "sentences": [
+          {
+            "en": "Our company spends a lot of money on R&D.",
+            "role": "basic",
+            "zh": "我们公司在研发上投入了很多资金。"
+          },
+          {
+            "en": "The new drug took years of R&D before it was approved for use.",
+            "role": "ext",
+            "zh": "这种新药经过多年研发才获准使用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɑːr ən ˈdiː/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rd": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "路（用于地址或地图中，通常缩写为Rd）",
+          "en": "road (used in addresses or on maps, usually written Rd)"
+        },
+        "sentences": [
+          {
+            "en": "She lives at 12 Park Rd.",
+            "role": "basic",
+            "zh": "她住在公园路12号。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɑːd/",
+      "us": "/ɑːrd/"
+    },
+    "topic": "city",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rd.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "路；道路（road 的缩写，常用于地址）",
+          "en": "abbreviation for road, used especially in addresses"
+        },
+        "sentences": [
+          {
+            "en": "She lives at 12 Oak Rd.",
+            "role": "basic",
+            "zh": "她住在橡树路12号。"
+          },
+          {
+            "en": "Please write your full address, including the street name and Rd.",
+            "role": "ext",
+            "zh": "请写下你的完整地址，包括街道名称和“路”的缩写。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rəʊd/",
+      "us": "/roʊd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rda": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "推荐膳食摄入量",
+          "en": "recommended dietary allowance; the amount of a nutrient recommended for daily intake"
+        },
+        "sentences": [
+          {
+            "en": "The RDA for vitamin C is easy to find on food labels.",
+            "role": "basic",
+            "zh": "维生素C的推荐膳食摄入量在食品标签上很容易找到。"
+          },
+          {
+            "en": "Nutritionists often compare a person's diet with the RDA to check whether key nutrients are lacking.",
+            "role": "ext",
+            "zh": "营养师常将一个人的饮食与推荐膳食摄入量进行比较，以检查是否缺乏关键营养素。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɑːr diː ˈeɪ/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rdas": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "推荐膳食摄入量（Recommended Dietary Allowances 的缩写）",
+          "en": "abbreviation for Recommended Dietary Allowances, the recommended daily amounts of nutrients for healthy people"
+        },
+        "sentences": [
+          {
+            "en": "The RDAs show how much of each nutrient most people need.",
+            "role": "basic",
+            "zh": "推荐膳食摄入量显示了大多数人需要多少每种营养素。"
+          },
+          {
+            "en": "Nutritionists often compare a diet with the RDAs to check whether it provides enough vitamins and minerals.",
+            "role": "ext",
+            "zh": "营养学家常将饮食与推荐膳食摄入量进行比较，以检查其是否提供足够的维生素和矿物质。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɑːr diː ˈeɪz/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "hay fever": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "枯草热，花粉热（一种对花粉过敏的疾病）",
+          "en": "an allergic condition caused by pollen, causing sneezing and itchy eyes"
+        },
+        "sentences": [
+          {
+            "en": "My sister gets hay fever every spring.",
+            "role": "basic",
+            "zh": "我姐姐每年春天都会得花粉热。"
+          },
+          {
+            "en": "Because his hay fever was so severe, he stayed indoors on windy days when the pollen count was high.",
+            "role": "ext",
+            "zh": "因为他的花粉热很严重，所以在花粉浓度高的刮风天他都待在室内。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈheɪ ˌfiːvə/",
+      "us": "/ˈheɪ ˌfiːvɚ/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hay wagon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "运干草的马车；干草车",
+          "en": "a wagon used for carrying hay, or an open wagon filled with hay for passengers to ride in"
+        },
+        "sentences": [
+          {
+            "en": "The farmer loaded the hay wagon before sunset.",
+            "role": "basic",
+            "zh": "农民在日落前把干草装上了干草车。"
+          },
+          {
+            "en": "During the autumn festival, visitors rode on a hay wagon through the fields.",
+            "role": "ext",
+            "zh": "秋季节庆期间，游客们乘坐干草车穿过田野。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/heɪ ˈwæɡən/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

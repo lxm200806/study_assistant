@@ -1,0 +1,3833 @@
+{
+  "ext.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "分机（号码）",
+          "en": "extension (telephone extension number)"
+        },
+        "sentences": [
+          {
+            "en": "Please call ext. 204.",
+            "role": "basic",
+            "zh": "请拨打分机 204。"
+          },
+          {
+            "en": "If you know the extension, dial ext. 315 after the main number.",
+            "role": "ext",
+            "zh": "如果你知道分机号，请先拨总机号码，再拨分机 315。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstenʃn/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extant": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "尚存的；现存的",
+          "en": "still existing; not lost or destroyed"
+        },
+        "sentences": [
+          {
+            "en": "Only a few copies of the book are still extant.",
+            "role": "basic",
+            "zh": "这本书现在只剩几本尚存。"
+          },
+          {
+            "en": "The museum displays several extant manuscripts from the medieval period.",
+            "role": "ext",
+            "zh": "博物馆展出了几份中世纪时期留存至今的手稿。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ekˈstænt/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extemporaneous": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "即兴的；即席的；事先未准备的",
+          "en": "spoken or done without preparation or planning"
+        },
+        "sentences": [
+          {
+            "en": "The teacher asked for an extemporaneous speech.",
+            "role": "basic",
+            "zh": "老师要求做一次即兴演讲。"
+          },
+          {
+            "en": "Her extemporaneous remarks at the meeting impressed everyone because they were both honest and well organized.",
+            "role": "ext",
+            "zh": "她在会上即兴发表的讲话既真诚又有条理，给所有人留下了深刻印象。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˌstempəˈreɪniəs/"
+    },
+    "topic": "education",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extemporize": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "即席演说；即兴表演",
+          "en": "to speak or perform without preparation"
+        },
+        "sentences": [
+          {
+            "en": "The teacher asked him to extemporize a short speech.",
+            "role": "basic",
+            "zh": "老师让他即兴作一段简短的演讲。"
+          },
+          {
+            "en": "When the guest speaker failed to arrive, the host had to extemporize for ten minutes to keep the audience engaged.",
+            "role": "ext",
+            "zh": "嘉宾演讲者未能到场时，主持人不得不即兴讲了十分钟，以保持观众的注意力。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˈstempəraɪz/",
+      "us": "/ɪkˈstempəˌraɪz/"
+    },
+    "topic": "arts",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extemporized": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "即兴创作；即兴表演；临时发挥",
+          "en": "to perform, speak, or create something without preparation"
+        },
+        "sentences": [
+          {
+            "en": "She extemporized a short speech at the party.",
+            "role": "basic",
+            "zh": "她在聚会上即兴作了一段简短的发言。"
+          },
+          {
+            "en": "When the pianist forgot the score, he extemporized a melody that fit the mood of the room.",
+            "role": "ext",
+            "zh": "钢琴家忘了乐谱时，即兴弹奏了一段契合现场气氛的旋律。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstempəraɪzd/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extemporizes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "即兴演讲；即席创作",
+          "en": "to speak or perform without preparation"
+        },
+        "sentences": [
+          {
+            "en": "She extemporizes a short speech at the meeting.",
+            "role": "basic",
+            "zh": "她在会上即兴作了一个简短的发言。"
+          },
+          {
+            "en": "When the pianist forgot the score, he extemporizes a melody that fit the mood of the room.",
+            "role": "ext",
+            "zh": "钢琴家忘了乐谱时，即兴弹奏了一段契合现场气氛的旋律。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstempəraɪzɪz/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extemporizing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "即兴表演；即兴创作；临场发挥",
+          "en": "to speak, perform, or create something without preparation"
+        },
+        "sentences": [
+          {
+            "en": "She is extemporizing a short speech for the class.",
+            "role": "basic",
+            "zh": "她正在为班级即兴准备一段简短的演讲。"
+          },
+          {
+            "en": "Instead of reading from his notes, the speaker began extemporizing about the importance of teamwork.",
+            "role": "ext",
+            "zh": "演讲者没有照本宣科，而是开始即兴谈论团队合作的重要性。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstempəraɪzɪŋ/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extend": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "延长；扩大",
+          "en": "To make something longer, larger, or wider in scope"
+        },
+        "sentences": [
+          {
+            "en": "We extended our holiday because the weather was so lovely.",
+            "role": "basic",
+            "zh": "天气实在太好了，我们便延长了假期。"
+          },
+          {
+            "en": "Governments should extend public transport networks to ensure that residents of outer suburbs can access employment opportunities.",
+            "role": "ext",
+            "zh": "政府应扩大公共交通网络，确保远郊居民能够获得就业机会。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstend/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "extendable": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "可延伸的；可延展的；可延长的",
+          "en": "able to be made longer or larger by adding or stretching something"
+        },
+        "sentences": [
+          {
+            "en": "This table is extendable, so it can be made longer for guests.",
+            "role": "basic",
+            "zh": "这张桌子是可延长的，所以可以加长来招待客人。"
+          },
+          {
+            "en": "The company chose an extendable contract so that the project could continue if necessary.",
+            "role": "ext",
+            "zh": "公司选择了一份可延期的合同，以便项目在必要时可以继续。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstendəbl/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extended": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "延长的；扩展的；延伸的；广大的",
+          "en": "made longer or larger; continuing for a longer period than usual"
+        },
+        "sentences": [
+          {
+            "en": "The school offers an extended lunch break on Fridays.",
+            "role": "basic",
+            "zh": "学校周五提供延长的午休时间。"
+          },
+          {
+            "en": "After an extended discussion, the committee finally reached a compromise.",
+            "role": "ext",
+            "zh": "经过长时间的讨论，委员会最终达成了妥协。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstendɪd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extending": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "延伸；延长；扩展（extend 的现在分词/动名词）",
+          "en": "the present participle or gerund of extend: making something longer, larger, or reaching further"
+        },
+        "sentences": [
+          {
+            "en": "The road is extending into the countryside.",
+            "role": "basic",
+            "zh": "这条路正向乡村延伸。"
+          },
+          {
+            "en": "The company is extending its opening hours to attract more customers.",
+            "role": "ext",
+            "zh": "这家公司正在延长营业时间以吸引更多顾客。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstendɪŋ/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extends": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "延伸；延长；扩大",
+          "en": "to make something longer or larger, or to reach a longer distance"
+        },
+        "sentences": [
+          {
+            "en": "The road extends to the river.",
+            "role": "basic",
+            "zh": "这条路一直延伸到河边。"
+          },
+          {
+            "en": "The company plans to extend its opening hours during the holiday.",
+            "role": "ext",
+            "zh": "这家公司计划在假期延长营业时间。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstend/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extension": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "扩建部分；附加部分",
+          "en": "a part added to a building or something that makes something larger"
+        },
+        "sentences": [
+          {
+            "en": "They built an extension on the old house.",
+            "role": "basic",
+            "zh": "他们在老房子上建了一个扩建部分。"
+          },
+          {
+            "en": "The company announced an extension of its research program.",
+            "role": "ext",
+            "zh": "公司宣布扩大其研究项目。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstenʃn/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "extensions": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "扩展；延伸；扩展名（extension 的复数）",
+          "en": "plural of extension: additions, enlargements, or file-name suffixes"
+        },
+        "sentences": [
+          {
+            "en": "The school added new extensions to the library.",
+            "role": "basic",
+            "zh": "学校给图书馆增加了新的扩建部分。"
+          },
+          {
+            "en": "Some file extensions, such as .docx and .pdf, tell you what kind of file it is.",
+            "role": "ext",
+            "zh": "有些文件扩展名，比如 .docx 和 .pdf，能告诉你文件是什么类型。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstenʃənz/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extensive": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "广泛的；大量的；广阔的",
+          "en": "covering a large area or range; very great in amount or degree"
+        },
+        "sentences": [
+          {
+            "en": "She has extensive knowledge of world history.",
+            "role": "basic",
+            "zh": "她对世界历史有广泛的了解。"
+          },
+          {
+            "en": "Extensive research is needed before governments introduce major changes to the national education system.",
+            "role": "ext",
+            "zh": "政府对国家教育制度进行重大改革之前，需要开展广泛研究。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstensɪv/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "extensively": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "广泛地；大量地",
+          "en": "in a way that covers a large area or includes a lot of detail"
+        },
+        "sentences": [
+          {
+            "en": "She has traveled extensively in Asia.",
+            "role": "basic",
+            "zh": "她曾在亚洲广泛旅行。"
+          },
+          {
+            "en": "The topic has been extensively researched over the past decade.",
+            "role": "ext",
+            "zh": "过去十年间，这个课题已被广泛研究。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstensɪvli/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "book:cet4"
+  },
+  "extent": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "程度；范围；广度",
+          "en": "the degree or range to which something is true, exists, or extends"
+        },
+        "sentences": [
+          {
+            "en": "We do not know the extent of the damage.",
+            "role": "basic",
+            "zh": "我们不知道损坏的程度。"
+          },
+          {
+            "en": "The extent to which public transport reduces pollution depends on passenger numbers and energy sources.",
+            "role": "ext",
+            "zh": "公共交通能在多大程度上减少污染，取决于乘客数量和能源来源。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstent/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "extenuate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "减轻（罪过、过错等）；为……找借口",
+          "en": "to make a fault or offense seem less serious; to excuse"
+        },
+        "sentences": [
+          {
+            "en": "The lawyer tried to extenuate the man's crime.",
+            "role": "basic",
+            "zh": "律师试图减轻那个人的罪行。"
+          },
+          {
+            "en": "Although the judge acknowledged the difficult circumstances, she said they could not fully extenuate his actions.",
+            "role": "ext",
+            "zh": "尽管法官承认当时处境艰难，但她表示这不能完全减轻他的行为责任。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪksˈtenjueɪt/",
+      "us": "/ɪkˈstenjuˌeɪt/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extenuating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "可减轻罪责的；情有可原的",
+          "en": "serving to make an offense or fault seem less serious"
+        },
+        "sentences": [
+          {
+            "en": "The judge considered the extenuating circumstances before making a decision.",
+            "role": "basic",
+            "zh": "法官在作出决定前考虑了可减轻罪责的情节。"
+          },
+          {
+            "en": "Although the mistake was serious, the manager took the extenuating factors into account and gave the employee another chance.",
+            "role": "ext",
+            "zh": "尽管这个错误很严重，经理还是考虑了情有可原的因素，给了这名员工一次机会。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˈstenjuːeɪtɪŋ/",
+      "us": "/ɪkˈstenjuˌeɪtɪŋ/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "exterior": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "外部；外表",
+          "en": "the outside part of something, especially a building"
+        },
+        "sentences": [
+          {
+            "en": "Paint the exterior walls this summer.",
+            "role": "basic",
+            "zh": "今年夏天把外墙粉刷一下。"
+          },
+          {
+            "en": "Improving a building's exterior can protect it from weather damage while preserving its historical character.",
+            "role": "ext",
+            "zh": "改善建筑外部可以保护它免受天气损害，同时保留其历史特色。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˈstɪəriə/",
+      "us": "/ɪkˈstɪriər/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "exteriors": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "外部；外表（exterior 的复数）",
+          "en": "the outer surfaces or outward appearances of things, especially buildings"
+        },
+        "sentences": [
+          {
+            "en": "The exteriors of the houses are painted white.",
+            "role": "basic",
+            "zh": "这些房子的外部被漆成了白色。"
+          },
+          {
+            "en": "Architects often consider how building exteriors affect the look of a street.",
+            "role": "ext",
+            "zh": "建筑师常常考虑建筑外部如何影响街道的外观。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˈstɪəriəz/",
+      "us": "/ɪkˈstɪriərz/"
+    },
+    "topic": "city",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extermina-tors": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "灭虫人员；灭虫公司（exterminator 的复数）",
+          "en": "people or companies whose job is to kill pests such as insects or rats"
+        },
+        "sentences": [
+          {
+            "en": "The exterminators came to our house to kill the ants.",
+            "role": "basic",
+            "zh": "灭虫人员来到我们家消灭蚂蚁。"
+          },
+          {
+            "en": "After finding termites in the wooden floor, the family hired professional exterminators to deal with the problem.",
+            "role": "ext",
+            "zh": "发现木地板里有白蚁后，这家人聘请了专业灭虫人员来处理问题。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˈstɜːmɪneɪtəz/",
+      "us": "/ɪkˈstɝːməneɪtɚz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "exterminate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "消灭；灭绝；根除",
+          "en": "to kill or destroy all of a group of people, animals, or things"
+        },
+        "sentences": [
+          {
+            "en": "The farmers used poison to exterminate the rats.",
+            "role": "basic",
+            "zh": "农民们用毒药消灭老鼠。"
+          },
+          {
+            "en": "The new law aims to exterminate illegal wildlife trade in the region.",
+            "role": "ext",
+            "zh": "这项新法律旨在根除该地区的非法野生动物贸易。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˈstɜːmɪneɪt/",
+      "us": "/ɪkˈstɜːrmɪneɪt/"
+    },
+    "topic": "environment",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "exterminated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "消灭；灭绝；根除（exterminate 的过去式和过去分词）",
+          "en": "past tense and past participle of exterminate; destroyed or removed completely, especially pests or a group of living things"
+        },
+        "sentences": [
+          {
+            "en": "The workers exterminated the rats in the old building.",
+            "role": "basic",
+            "zh": "工人们消灭了那栋旧楼里的老鼠。"
+          },
+          {
+            "en": "The disease was almost exterminated after a long public health campaign.",
+            "role": "ext",
+            "zh": "经过长期的公共卫生运动，这种疾病几乎被根除了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˈstɜːmɪneɪtɪd/",
+      "us": "/ɪkˈstɜːrmɪneɪtɪd/"
+    },
+    "topic": "environment",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "exterminates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "消灭，根除（害虫、疾病等）",
+          "en": "to kill or completely destroy a group of animals, insects, or pests"
+        },
+        "sentences": [
+          {
+            "en": "The farmer uses a spray to exterminate the insects on his crops.",
+            "role": "basic",
+            "zh": "这位农民用喷雾剂消灭庄稼上的昆虫。"
+          },
+          {
+            "en": "Health workers are trying to exterminate the disease in remote villages before it spreads further.",
+            "role": "ext",
+            "zh": "卫生工作者正努力在疾病进一步扩散前，将其从偏远村庄彻底消灭。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˈstɜːmɪneɪt/",
+      "us": "/ɪkˈstɜːrmɪneɪt/"
+    },
+    "topic": "environment",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "exterminating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "消灭；根除；彻底摧毁",
+          "en": "to destroy or get rid of something completely, especially pests or unwanted things"
+        },
+        "sentences": [
+          {
+            "en": "The workers are exterminating the rats in the old building.",
+            "role": "basic",
+            "zh": "工人们正在消灭那栋旧楼里的老鼠。"
+          },
+          {
+            "en": "Exterminating invasive species from the island has proved far more difficult than scientists expected.",
+            "role": "ext",
+            "zh": "事实证明，从岛上根除外来入侵物种比科学家预想的要困难得多。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˈstɜːmɪneɪtɪŋ/",
+      "us": "/ɪkˈstɝːmɪneɪtɪŋ/"
+    },
+    "topic": "environment",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extermination": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "灭绝；根除；消灭",
+          "en": "the act of killing or destroying all members of a group or species"
+        },
+        "sentences": [
+          {
+            "en": "The extermination of the rats took several weeks.",
+            "role": "basic",
+            "zh": "灭鼠工作花了好几周。"
+          },
+          {
+            "en": "The report describes the extermination of the island's native birds after the introduction of invasive species.",
+            "role": "ext",
+            "zh": "该报告描述了外来物种引入后岛上本土鸟类的灭绝。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˌstɜːmɪˈneɪʃn/",
+      "us": "/ɪkˌstɜːrmɪˈneɪʃn/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "exterminator": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "灭鼠人；以消灭有害动物为职业的人",
+          "en": "a person whose job is to kill harmful animals or insects, especially in buildings"
+        },
+        "sentences": [
+          {
+            "en": "We called an exterminator because there were rats in the kitchen.",
+            "role": "basic",
+            "zh": "因为厨房里有老鼠，我们叫了灭鼠人来处理。"
+          },
+          {
+            "en": "The exterminator inspected the whole building and found termites behind the walls.",
+            "role": "ext",
+            "zh": "灭虫人员检查了整栋楼，并在墙后发现白蚁。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˈstɜːmɪneɪtə/",
+      "us": "/ɪkˈstɜːrməneɪtər/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "external": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "外部的；外来的",
+          "en": "on or connected with the outside; coming from outside"
+        },
+        "sentences": [
+          {
+            "en": "The external wall of the house is white.",
+            "role": "basic",
+            "zh": "这所房子的外墙是白色的。"
+          },
+          {
+            "en": "Universities often rely on external funding to conduct research that cannot be supported by tuition fees alone.",
+            "role": "ext",
+            "zh": "大学经常依赖外部资金，开展仅靠学费无法支持的研究。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˈstɜːnəl/",
+      "us": "/ɪkˈstɜːrnəl/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "externalize": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "表露；公开表达（想法、情感等）",
+          "en": "to express thoughts or feelings openly, especially ones that are usually kept inside"
+        },
+        "sentences": [
+          {
+            "en": "She finds it hard to externalize her feelings.",
+            "role": "basic",
+            "zh": "她觉得很难把自己的感受表达出来。"
+          },
+          {
+            "en": "Some people externalize stress through anger, while others keep it bottled up.",
+            "role": "ext",
+            "zh": "有些人通过发怒来宣泄压力，而另一些人则把压力憋在心里。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˈstɜːnəlaɪz/",
+      "us": "/ɪkˈstɜːrnəlaɪz/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "externalized": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "外部化的；外化的",
+          "en": "expressed or represented in an outward or visible form"
+        },
+        "sentences": [
+          {
+            "en": "The externalized costs of pollution are often paid by the public.",
+            "role": "basic",
+            "zh": "污染的外部化成本往往由公众承担。"
+          },
+          {
+            "en": "In the report, the company's environmental impact was externalized as a separate section.",
+            "role": "ext",
+            "zh": "在报告中，该公司的环境影响被外化为一个单独的章节。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˈstɜːnəlaɪzd/",
+      "us": "/ɪkˈstɜːrnəlaɪzd/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "externalizes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使外部化；把（想法、情感等）表现出来",
+          "en": "to express an inner feeling or idea in an outward form; to make something external"
+        },
+        "sentences": [
+          {
+            "en": "She externalizes her anger by shouting.",
+            "role": "basic",
+            "zh": "她通过大喊把愤怒表现出来。"
+          },
+          {
+            "en": "The company externalizes some of its costs by hiring temporary workers.",
+            "role": "ext",
+            "zh": "这家公司通过雇用临时工把部分成本外部化。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˈstɜːnəlaɪz/",
+      "us": "/ɪkˈstɜːrnəlaɪz/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "externalizing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使外部化；将（问题、成本等）外部化",
+          "en": "to make something external, especially to shift costs, problems, or feelings outward"
+        },
+        "sentences": [
+          {
+            "en": "The company is externalizing some of its costs.",
+            "role": "basic",
+            "zh": "这家公司正在将部分成本外部化。"
+          },
+          {
+            "en": "By externalizing their worries, the students found it easier to talk about them in class.",
+            "role": "ext",
+            "zh": "通过把担忧表达出来，学生们发现更容易在课堂上谈论这些担忧。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˈstɜːnəlaɪzɪŋ/",
+      "us": "/ɪkˈstɜːrnəlaɪzɪŋ/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "externally": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "外部地；外表上；在外部",
+          "en": "on or from the outside; in appearance"
+        },
+        "sentences": [
+          {
+            "en": "The door is locked externally.",
+            "role": "basic",
+            "zh": "这扇门从外面锁上了。"
+          },
+          {
+            "en": "Externally, the building looks old, but inside it is modern.",
+            "role": "ext",
+            "zh": "从外表看，这栋楼很旧，但里面很现代。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˈstɜːnəli/",
+      "us": "/ɪkˈstɜːrnəli/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "externals": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "外表；外部特征；表面情况",
+          "en": "the outward or superficial features of something, rather than its inner qualities"
+        },
+        "sentences": [
+          {
+            "en": "Don't judge people by externals.",
+            "role": "basic",
+            "zh": "不要以貌取人。"
+          },
+          {
+            "en": "Although the house's externals looked old, the rooms inside were modern and comfortable.",
+            "role": "ext",
+            "zh": "虽然这栋房子的外观看起来很旧，但里面的房间却现代又舒适。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˈstɜːnlz/",
+      "us": "/ɪkˈstɜːrnlz/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extinct": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "灭绝的；绝种的",
+          "en": "no longer existing as a species or group"
+        },
+        "sentences": [
+          {
+            "en": "Dinosaurs have been extinct for millions of years.",
+            "role": "basic",
+            "zh": "恐龙已经灭绝数百万年了。"
+          },
+          {
+            "en": "Without stronger habitat protection, many endangered species could become extinct within the next few decades.",
+            "role": "ext",
+            "zh": "如果不加强栖息地保护，许多濒危物种可能在未来几十年内灭绝。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstɪŋkt/"
+    },
+    "topic": "environment",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "extinction": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "灭绝；消亡",
+          "en": "the complete disappearance of a species or type of thing"
+        },
+        "sentences": [
+          {
+            "en": "These rare birds face extinction if their forest disappears.",
+            "role": "basic",
+            "zh": "如果这片森林消失，这些珍稀鸟类就会面临灭绝。"
+          },
+          {
+            "en": "Protecting natural habitats is essential to preventing the extinction of species threatened by intensive farming and urban expansion.",
+            "role": "ext",
+            "zh": "保护自然栖息地对于防止受集约化农业和城市扩张威胁的物种灭绝至关重要。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstɪŋkʃən/"
+    },
+    "topic": "environment",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "extinguish": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "扑灭（火）；使熄灭",
+          "en": "to make a fire stop burning"
+        },
+        "sentences": [
+          {
+            "en": "Firefighters worked quickly to extinguish the forest fire.",
+            "role": "basic",
+            "zh": "消防员迅速行动扑灭了那场森林大火。"
+          },
+          {
+            "en": "Prolonged unemployment can extinguish young people's hopes of achieving financial independence and securing stable housing.",
+            "role": "ext",
+            "zh": "长期失业可能使年轻人实现经济独立和获得稳定住房的希望破灭。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstɪŋɡwɪʃ/"
+    },
+    "topic": "environment",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "extinguished": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "熄灭的；已扑灭的",
+          "en": "no longer burning or shining"
+        },
+        "sentences": [
+          {
+            "en": "The fire is extinguished now.",
+            "role": "basic",
+            "zh": "火现在已经熄灭了。"
+          },
+          {
+            "en": "After the storm, the extinguished streetlights left the road in darkness.",
+            "role": "ext",
+            "zh": "暴风雨过后，熄灭的路灯使道路陷入黑暗。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "熄灭；扑灭（extinguish 的过去式和过去分词）",
+          "en": "past tense and past participle of extinguish; put out a fire or light"
+        },
+        "sentences": [
+          {
+            "en": "They extinguished the fire quickly.",
+            "role": "basic",
+            "zh": "他们很快扑灭了火。"
+          },
+          {
+            "en": "The firefighters extinguished the flames before they could spread to nearby houses.",
+            "role": "ext",
+            "zh": "消防员在火焰蔓延到附近房屋之前将其扑灭。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstɪŋɡwɪʃt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extinguisher": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "灭火器",
+          "en": "A device used to put out a fire, especially a fire extinguisher."
+        },
+        "sentences": [
+          {
+            "en": "There is an extinguisher on the wall near the door.",
+            "role": "basic",
+            "zh": "门附近的墙上有一个灭火器。"
+          },
+          {
+            "en": "Before using the extinguisher, make sure everyone has left the building.",
+            "role": "ext",
+            "zh": "使用灭火器之前，要确保所有人都已离开大楼。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˈstɪŋɡwɪʃə(r)/",
+      "us": "/ɪkˈstɪŋɡwɪʃər/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extinguishers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "灭火器（extinguisher 的复数）",
+          "en": "devices used to put out fires"
+        },
+        "sentences": [
+          {
+            "en": "The building has two fire extinguishers on each floor.",
+            "role": "basic",
+            "zh": "这栋楼每层有两个灭火器。"
+          },
+          {
+            "en": "Before the inspection, staff checked that all extinguishers were in their proper places and ready for use.",
+            "role": "ext",
+            "zh": "检查前，工作人员确认所有灭火器都放在正确位置并处于可用状态。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˈstɪŋɡwɪʃəz/",
+      "us": "/ɪkˈstɪŋɡwɪʃərz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extinguishes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "熄灭；扑灭",
+          "en": "to put out a fire or light"
+        },
+        "sentences": [
+          {
+            "en": "The firefighter extinguishes the fire quickly.",
+            "role": "basic",
+            "zh": "消防员迅速扑灭了火。"
+          },
+          {
+            "en": "Please extinguish your cigarette before entering the building.",
+            "role": "ext",
+            "zh": "进入大楼前请熄灭香烟。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstɪŋɡwɪʃ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extinguishing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "熄灭（火、光等）；使消亡",
+          "en": "putting out a fire or light; causing something to end or disappear"
+        },
+        "sentences": [
+          {
+            "en": "The firefighters are extinguishing the fire.",
+            "role": "basic",
+            "zh": "消防员正在灭火。"
+          },
+          {
+            "en": "Extinguishing the last candle, she sat quietly in the dark.",
+            "role": "ext",
+            "zh": "熄灭最后一支蜡烛后，她静静地坐在黑暗中。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstɪŋɡwɪʃɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extirpate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "根除；彻底消灭",
+          "en": "to remove or destroy something completely, especially something harmful or unwanted"
+        },
+        "sentences": [
+          {
+            "en": "The government tried to extirpate the disease from the region.",
+            "role": "basic",
+            "zh": "政府试图从该地区根除这种疾病。"
+          },
+          {
+            "en": "Conservationists are working to extirpate invasive species that threaten native wildlife.",
+            "role": "ext",
+            "zh": "自然保护工作者正努力彻底清除威胁本地野生动物的入侵物种。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈekstɜːpeɪt/",
+      "us": "/ˈekstɜːrpeɪt/"
+    },
+    "topic": "environment",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extol": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "高度赞扬，颂扬",
+          "en": "to praise someone or something highly"
+        },
+        "sentences": [
+          {
+            "en": "Teachers extol the value of reading.",
+            "role": "basic",
+            "zh": "老师们高度赞扬阅读的价值。"
+          },
+          {
+            "en": "The article extols the virtues of a simple life.",
+            "role": "ext",
+            "zh": "这篇文章颂扬简朴生活的种种美德。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˈstəʊl/",
+      "us": "/ɪkˈstoʊl/"
+    },
+    "topic": "education",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "extolled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "赞扬，颂扬",
+          "en": "to praise someone or something very highly"
+        },
+        "sentences": [
+          {
+            "en": "The teacher extolled the student's hard work.",
+            "role": "basic",
+            "zh": "老师赞扬了这名学生的努力。"
+          },
+          {
+            "en": "In her speech, the mayor extolled the volunteers for their dedication to the community.",
+            "role": "ext",
+            "zh": "市长在讲话中赞扬了志愿者们对社区的奉献精神。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˈstəʊld/",
+      "us": "/ɪkˈstoʊld/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extolling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "赞美；颂扬",
+          "en": "to praise someone or something very highly"
+        },
+        "sentences": [
+          {
+            "en": "The teacher kept extolling the benefits of reading every day.",
+            "role": "basic",
+            "zh": "老师不断称赞每天阅读的好处。"
+          },
+          {
+            "en": "In his speech, the mayor was extolling the city's efforts to reduce traffic and improve public transport.",
+            "role": "ext",
+            "zh": "市长在讲话中赞扬了该市在减少交通拥堵和改善公共交通方面所做的努力。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˈstəʊlɪŋ/",
+      "us": "/ɪkˈstoʊlɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extols": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "极力赞扬；颂扬",
+          "en": "to praise someone or something very highly"
+        },
+        "sentences": [
+          {
+            "en": "The teacher extols the value of reading every day.",
+            "role": "basic",
+            "zh": "老师极力赞扬每天阅读的价值。"
+          },
+          {
+            "en": "In her speech, the mayor extolled the volunteers for their dedication to the community.",
+            "role": "ext",
+            "zh": "市长在讲话中颂扬了志愿者们对社区的奉献精神。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˈstəʊl/",
+      "us": "/ɪkˈstoʊl/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extort": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "勒索；敲诈",
+          "en": "to obtain money or something else from someone by force, threats, or unfair pressure"
+        },
+        "sentences": [
+          {
+            "en": "The criminals tried to extort money from the shop owner.",
+            "role": "basic",
+            "zh": "罪犯试图向店主勒索钱财。"
+          },
+          {
+            "en": "The gang was arrested after it extorted large sums from local businesses for years.",
+            "role": "ext",
+            "zh": "该团伙多年来向当地商家勒索大笔钱财，最终被逮捕。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˈstɔːt/",
+      "us": "/ɪkˈstɔːrt/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extorted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "敲诈；勒索；强取",
+          "en": "to obtain money or something else from someone by force, threats, or unfair pressure"
+        },
+        "sentences": [
+          {
+            "en": "The man extorted money from the shop owner.",
+            "role": "basic",
+            "zh": "那个男人向店主勒索钱财。"
+          },
+          {
+            "en": "The gang extorted protection money from local businesses for years before the police arrested them.",
+            "role": "ext",
+            "zh": "这个团伙多年来向当地商家勒索保护费，直到警方将他们逮捕。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˈstɔːtɪd/",
+      "us": "/ɪkˈstɔːrtɪd/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extorting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "敲诈；勒索（extort 的现在分词形式）",
+          "en": "the present participle of extort; obtaining money or something else from someone by force, threats, or unfair pressure"
+        },
+        "sentences": [
+          {
+            "en": "The man was arrested for extorting money from local shop owners.",
+            "role": "basic",
+            "zh": "那名男子因向当地店主勒索钱财而被逮捕。"
+          },
+          {
+            "en": "By extorting large sums from vulnerable businesses, the gang built a network of fear that lasted for years.",
+            "role": "ext",
+            "zh": "该团伙通过向弱势企业勒索大笔钱财，建立了一个持续多年的恐惧网络。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˈstɔːtɪŋ/",
+      "us": "/ɪkˈstɔːrtɪŋ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extortion": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "敲诈；勒索；敲诈罪",
+          "en": "the crime of obtaining money or property from someone by using threats or force"
+        },
+        "sentences": [
+          {
+            "en": "He was arrested for extortion after threatening a local shop owner.",
+            "role": "basic",
+            "zh": "他因威胁当地一名店主而被以敲诈罪逮捕。"
+          },
+          {
+            "en": "The gang was accused of extortion, forcing small businesses to pay them money every month.",
+            "role": "ext",
+            "zh": "该团伙被指控敲诈勒索，强迫小企业每月向他们交钱。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˈstɔːʃn/",
+      "us": "/ɪkˈstɔːrʃən/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extortionate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（价格等）过高的，离谱的",
+          "en": "much too high; unreasonably expensive"
+        },
+        "sentences": [
+          {
+            "en": "The hotel charged extortionate prices for breakfast.",
+            "role": "basic",
+            "zh": "这家酒店早餐收费高得离谱。"
+          },
+          {
+            "en": "Many tourists complain that taxi fares in the city are extortionate, especially late at night.",
+            "role": "ext",
+            "zh": "许多游客抱怨这座城市的出租车费高得离谱，尤其是在深夜。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˈstɔːʃənət/",
+      "us": "/ɪkˈstɔːrʃənət/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extortionist": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "敲诈者；勒索者",
+          "en": "a person who obtains money or property from someone by using threats or force"
+        },
+        "sentences": [
+          {
+            "en": "The police arrested the extortionist last night.",
+            "role": "basic",
+            "zh": "警方昨晚逮捕了那名敲诈者。"
+          },
+          {
+            "en": "The shop owner was too frightened to report the extortionist to the authorities.",
+            "role": "ext",
+            "zh": "店主吓得不敢向当局举报那个勒索者。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˈstɔːʃənɪst/",
+      "us": "/ɪkˈstɔːrʃənɪst/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extortionists": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "敲诈者；勒索者",
+          "en": "a person who obtains money or property from others by threats or force"
+        },
+        "sentences": [
+          {
+            "en": "The police arrested the extortionists who had threatened local shop owners.",
+            "role": "basic",
+            "zh": "警方逮捕了那些威胁当地店主的敲诈者。"
+          },
+          {
+            "en": "Investigators believe the extortionists targeted small businesses that were unlikely to report them to the authorities.",
+            "role": "ext",
+            "zh": "调查人员认为，这些敲诈者专门针对那些不太可能向当局举报他们的小企业。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˈstɔːʃənɪsts/",
+      "us": "/ɪkˈstɔːrʃənɪsts/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extorts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "敲诈；勒索；强索（extort 的第三人称单数形式）",
+          "en": "third-person singular of extort: to obtain money or something else from someone by force, threats, or unfair pressure"
+        },
+        "sentences": [
+          {
+            "en": "The man extorts money from small shop owners.",
+            "role": "basic",
+            "zh": "那个男人向小店主勒索钱财。"
+          },
+          {
+            "en": "The gang extorts protection money from local businesses and threatens anyone who refuses to pay.",
+            "role": "ext",
+            "zh": "这个团伙向当地商家勒索保护费，并威胁任何拒绝付钱的人。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˈstɔːts/",
+      "us": "/ɪkˈstɔːrts/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extra": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "额外的；多加的",
+          "en": "more than is usual, expected, or needed"
+        },
+        "sentences": [
+          {
+            "en": "I need an extra pencil for class.",
+            "role": "basic",
+            "zh": "我上课需要多一支铅笔。"
+          },
+          {
+            "en": "Schools should provide extra support for students who struggle to access learning materials at home.",
+            "role": "ext",
+            "zh": "学校应为在家难以获取学习资料的学生提供额外支持。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈekstrə/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "extra-": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（用于构成形容词或名词）表示“在…之外”，“超出”",
+          "en": "used to form adjectives or nouns meaning 'outside' or 'beyond'"
+        },
+        "sentences": [
+          {
+            "en": "The word 'extraordinary' begins with the prefix extra-.",
+            "role": "basic",
+            "zh": "单词 extraordinary 以 extra- 这个前缀开头。"
+          },
+          {
+            "en": "In science fiction, 'extraterrestrial' refers to something beyond Earth, with extra- meaning 'outside'.",
+            "role": "ext",
+            "zh": "在科幻作品中，extraterrestrial 指地球之外的事物，其中 extra- 表示“在…之外”。"
+          }
+        ],
+        "pos": "prefix"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈekstrə/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extra-curricular": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "课外的",
+          "en": "relating to activities outside the normal school curriculum"
+        },
+        "sentences": [
+          {
+            "en": "She joins extra-curricular activities after school.",
+            "role": "basic",
+            "zh": "她放学后参加课外活动。"
+          },
+          {
+            "en": "The school encourages students to take part in extra-curricular activities to develop their interests.",
+            "role": "ext",
+            "zh": "学校鼓励学生参加课外活动以培养兴趣。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈekstrə kəˈrɪkjʊlə/",
+      "us": "/ˈekstrə kəˈrɪkjələr/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extra-marital": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "婚外的",
+          "en": "involving a sexual relationship outside marriage"
+        },
+        "sentences": [
+          {
+            "en": "The novel is about an extra-marital affair.",
+            "role": "basic",
+            "zh": "这部小说讲的是一段婚外情。"
+          },
+          {
+            "en": "The scandal exposed his extra-marital relationship and damaged his public image.",
+            "role": "ext",
+            "zh": "这桩丑闻曝光了他的婚外情，并损害了他的公众形象。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌekstrəˈmærɪtl/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extra-mural": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（课程）校外的，面向非全日制学生的",
+          "en": "relating to courses or activities for people who are not full-time students at a school or university"
+        },
+        "sentences": [
+          {
+            "en": "She takes an extra-mural course in French at the local college.",
+            "role": "basic",
+            "zh": "她在当地学院上法语校外课程。"
+          },
+          {
+            "en": "The university offers extra-mural classes for adults who want to study part-time.",
+            "role": "ext",
+            "zh": "这所大学为想兼职学习的成年人开设校外课程。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌekstrəˈmjʊərəl/",
+      "us": "/ˌekstrəˈmjʊrəl/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extra-special": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "特别优秀的；格外特别的",
+          "en": "more special or better than usual; exceptionally special"
+        },
+        "sentences": [
+          {
+            "en": "This is an extra-special cake for your birthday.",
+            "role": "basic",
+            "zh": "这是为你生日准备的特别蛋糕。"
+          },
+          {
+            "en": "The restaurant made our anniversary dinner extra-special with a free dessert.",
+            "role": "ext",
+            "zh": "餐厅免费赠送了甜点，让我们的周年纪念晚餐格外特别。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌekstrə ˈspeʃəl/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extract": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "提取；提炼",
+          "en": "to obtain one substance from another"
+        },
+        "sentences": [
+          {
+            "en": "Factories extract oil from the tiny seeds.",
+            "role": "basic",
+            "zh": "工厂从这些微小的种子中提取油。"
+          },
+          {
+            "en": "Researchers extract useful information from large datasets to identify patterns in household energy consumption.",
+            "role": "ext",
+            "zh": "研究人员从大型数据集中提取有用信息，以识别家庭能源消耗的规律。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstrækt/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "extracted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "提取的；摘录的",
+          "en": "taken out or obtained from something, especially by a special process"
+        },
+        "sentences": [
+          {
+            "en": "The extracted juice is kept in a clean bottle.",
+            "role": "basic",
+            "zh": "提取出的果汁被保存在一个干净的瓶子里。"
+          },
+          {
+            "en": "The extracted data were carefully checked before the report was written.",
+            "role": "ext",
+            "zh": "在撰写报告之前，提取出的数据经过了仔细核对。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstræktɪd/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extracting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "提取；提炼；取出",
+          "en": "to remove or take something out, especially from a substance or place"
+        },
+        "sentences": [
+          {
+            "en": "She is extracting juice from the oranges.",
+            "role": "basic",
+            "zh": "她正在从橙子里榨汁。"
+          },
+          {
+            "en": "The scientists are extracting useful data from the old records.",
+            "role": "ext",
+            "zh": "科学家们正在从旧记录中提取有用的数据。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstræktɪŋ/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extraction": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "提取；开采；拔除",
+          "en": "The process of taking something out of something else."
+        },
+        "sentences": [
+          {
+            "en": "The dentist explained why a tooth extraction was necessary.",
+            "role": "basic",
+            "zh": "牙医解释了为什么必须拔牙。"
+          },
+          {
+            "en": "The extraction of minerals can damage local ecosystems unless strict environmental safeguards are enforced.",
+            "role": "ext",
+            "zh": "开采矿物可能破坏当地生态系统，除非实施严格的环境保护措施。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstrækʃən/"
+    },
+    "topic": "environment",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "extractions": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "提取；拔除；摘录（extraction 的复数）",
+          "en": "the act or process of removing or taking something out; extracts or excerpts"
+        },
+        "sentences": [
+          {
+            "en": "The dentist performed two extractions last week.",
+            "role": "basic",
+            "zh": "牙医上周拔了两颗牙。"
+          },
+          {
+            "en": "Repeated extractions of groundwater have lowered the water table in the region.",
+            "role": "ext",
+            "zh": "反复抽取地下水已经降低了该地区的地下水位。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstrækʃənz/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extractive": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "提取的；萃取的；开采的",
+          "en": "relating to or used for extracting substances from something"
+        },
+        "sentences": [
+          {
+            "en": "The factory uses an extractive process to get oil from seeds.",
+            "role": "basic",
+            "zh": "这家工厂使用提取工艺从种子中获取油。"
+          },
+          {
+            "en": "Extractive industries such as mining can have a major impact on local environments.",
+            "role": "ext",
+            "zh": "采矿等采掘业可能对当地环境产生重大影响。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstræktɪv/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extractor": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "排气扇；抽油烟机；榨汁机；提取器",
+          "en": "a device or machine that removes air, juice, or another substance from something"
+        },
+        "sentences": [
+          {
+            "en": "The kitchen extractor is very noisy.",
+            "role": "basic",
+            "zh": "厨房的排气扇很吵。"
+          },
+          {
+            "en": "A powerful extractor can remove smoke and cooking smells from the kitchen quickly.",
+            "role": "ext",
+            "zh": "功率强劲的抽油烟机能迅速排出厨房里的油烟和烹饪气味。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˈstræktə(r)/",
+      "us": "/ɪkˈstræktər/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extractors": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "提取器；抽吸装置",
+          "en": "a device or machine that removes or takes out something, such as liquid, air, or a substance"
+        },
+        "sentences": [
+          {
+            "en": "The kitchen has a small extractor above the stove.",
+            "role": "basic",
+            "zh": "厨房的炉灶上方有一个小型抽油烟装置。"
+          },
+          {
+            "en": "Workers checked the extractor to make sure it was removing dust safely.",
+            "role": "ext",
+            "zh": "工人们检查了抽吸装置，以确保它能安全地清除灰尘。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˈstræktə(r)/",
+      "us": "/ɪkˈstræktər/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extracts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "摘录；提取物（extract 的复数）",
+          "en": "short passages taken from a text, or substances obtained from something"
+        },
+        "sentences": [
+          {
+            "en": "The teacher read two extracts from the novel.",
+            "role": "basic",
+            "zh": "老师读了小说中的两段摘录。"
+          },
+          {
+            "en": "The report includes extracts from interviews with local residents.",
+            "role": "ext",
+            "zh": "这份报告收录了对当地居民采访的摘录。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "提取；摘录（extract 的第三人称单数）",
+          "en": "to remove or obtain something from a place or substance; to take a passage from a text"
+        },
+        "sentences": [
+          {
+            "en": "The machine extracts juice from oranges.",
+            "role": "basic",
+            "zh": "这台机器从橙子里榨取果汁。"
+          },
+          {
+            "en": "The software extracts key information from long documents.",
+            "role": "ext",
+            "zh": "这款软件从长文档中提取关键信息。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstrækts/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extracurricular": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "课外的；业余的",
+          "en": "outside the regular school curriculum; not part of the usual course of study"
+        },
+        "sentences": [
+          {
+            "en": "She takes part in extracurricular activities such as drama and basketball.",
+            "role": "basic",
+            "zh": "她参加戏剧和篮球等课外活动。"
+          },
+          {
+            "en": "Universities often consider extracurricular achievements as well as academic grades.",
+            "role": "ext",
+            "zh": "大学通常既看学业成绩，也看课外成就。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌekstrəkəˈrɪkjələ(r)/",
+      "us": "/ˌekstrəkəˈrɪkjələr/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "book:cet4"
+  },
+  "extracurriculum": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "课外的；业余的",
+          "en": "relating to activities outside the regular school curriculum"
+        },
+        "sentences": [
+          {
+            "en": "The school offers many extracurriculum activities.",
+            "role": "basic",
+            "zh": "这所学校提供许多课外活动。"
+          },
+          {
+            "en": "Students who join extracurriculum clubs often develop stronger teamwork skills.",
+            "role": "ext",
+            "zh": "参加课外社团的学生往往能培养更强的团队合作能力。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌekstrəkəˈrɪkjʊləm/",
+      "us": "/ˌekstrəkəˈrɪkjələm/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extradite": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "引渡（将某人从一国移交另一国受审或服刑）",
+          "en": "to officially send a person accused or convicted of a crime to another country for trial or punishment"
+        },
+        "sentences": [
+          {
+            "en": "They will extradite the suspect.",
+            "role": "basic",
+            "zh": "他们将引渡这名嫌疑人。"
+          },
+          {
+            "en": "The government refused to extradite him because he held political asylum.",
+            "role": "ext",
+            "zh": "政府拒绝引渡他，因为他拥有政治庇护。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/'ekstrədaɪt/",
+      "us": "/ˈekstrəˌdaɪt/"
+    },
+    "topic": "government",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "extradited": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "引渡（某人）",
+          "en": "to send a person accused of a crime back to another country or state for trial"
+        },
+        "sentences": [
+          {
+            "en": "The man was extradited to his home country.",
+            "role": "basic",
+            "zh": "那名男子被引渡回了他的祖国。"
+          },
+          {
+            "en": "After months of legal debate, the suspect was finally extradited to face trial.",
+            "role": "ext",
+            "zh": "经过数月的法律争论，嫌疑人最终被引渡受审。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstrædaɪtɪd/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extradites": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "引渡（罪犯）",
+          "en": "to send a person accused of a crime back to another country or state for trial"
+        },
+        "sentences": [
+          {
+            "en": "The country agreed to extradite the suspect.",
+            "role": "basic",
+            "zh": "该国同意引渡这名嫌疑人。"
+          },
+          {
+            "en": "After months of legal debate, the government finally decided to extradite him to face trial abroad.",
+            "role": "ext",
+            "zh": "经过数月的法律辩论，政府最终决定将他引渡到国外接受审判。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈekstrədaɪt/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extraditing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "引渡（某人）",
+          "en": "to send a person accused of a crime back to another country for trial"
+        },
+        "sentences": [
+          {
+            "en": "The country is extraditing the suspect to face trial.",
+            "role": "basic",
+            "zh": "该国正在引渡这名嫌疑人接受审判。"
+          },
+          {
+            "en": "After months of legal debate, the government finally agreed to start extraditing the fugitive.",
+            "role": "ext",
+            "zh": "经过数月的法律辩论，政府最终同意开始引渡这名逃犯。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈekstrədaɪtɪŋ/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extradition": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "引渡（将犯罪嫌疑人或罪犯从一国移交给另一国审判或处罚）",
+          "en": "the official process of sending a person accused or convicted of a crime from one country to another for trial or punishment"
+        },
+        "sentences": [
+          {
+            "en": "The two countries signed an extradition agreement last year.",
+            "role": "basic",
+            "zh": "这两个国家去年签署了一项引渡协议。"
+          },
+          {
+            "en": "The suspect is fighting extradition to the country where the crime took place.",
+            "role": "ext",
+            "zh": "这名嫌疑人正在抗辩被引渡到案发国。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌekstrəˈdɪʃn/",
+      "us": "/ˌekstrəˈdɪʃən/"
+    },
+    "topic": "government",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extraditions": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "引渡（将犯罪嫌疑人或罪犯移交另一国家或地区审判或服刑）",
+          "en": "the official process of sending a person accused or convicted of a crime back to another country or region for trial or punishment"
+        },
+        "sentences": [
+          {
+            "en": "The two countries signed an agreement on extradition.",
+            "role": "basic",
+            "zh": "两国签署了一项引渡协议。"
+          },
+          {
+            "en": "The suspect is fighting extradition to the country where the crime took place.",
+            "role": "ext",
+            "zh": "这名嫌疑人正在抗辩被引渡到案发国。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌekstrəˈdɪʃn/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extraneous": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无关的；不必要的",
+          "en": "not relevant or necessary to the main subject or purpose"
+        },
+        "sentences": [
+          {
+            "en": "Please remove extraneous details from your report.",
+            "role": "basic",
+            "zh": "请从你的报告中删去无关的细节。"
+          },
+          {
+            "en": "The editor cut several extraneous paragraphs that slowed down the article.",
+            "role": "ext",
+            "zh": "编辑删掉了几个拖慢文章节奏的多余段落。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstreɪniəs/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extraordinaire": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（用于名词后）杰出的；非凡的；特别的",
+          "en": "used after a noun to mean outstanding or remarkable in a particular role or quality"
+        },
+        "sentences": [
+          {
+            "en": "She is a chef extraordinaire.",
+            "role": "basic",
+            "zh": "她是一位杰出的厨师。"
+          },
+          {
+            "en": "The festival attracted visitors from across the country, thanks to its organizer extraordinaire.",
+            "role": "ext",
+            "zh": "多亏了那位非凡的组织者，这个节日吸引了来自全国各地的游客。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˌstrɔːdɪˈneə(r)/",
+      "us": "/ɪkˌstrɔːrdɪˈner/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extraordinarily": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "极其；非凡地；特别地",
+          "en": "in a very unusual or remarkable way; extremely"
+        },
+        "sentences": [
+          {
+            "en": "She answered extraordinarily during the interview.",
+            "role": "basic"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˈstrɔːdənərəli/",
+      "us": "/ɪkˈstrɔːrdənerəli/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "book:cet6"
+  },
+  "extraordinary": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "非凡的；特别的；令人惊奇的",
+          "en": "very unusual, special, or surprising"
+        },
+        "sentences": [
+          {
+            "en": "She has an extraordinary singing voice.",
+            "role": "basic",
+            "zh": "她有一副非凡的歌喉。"
+          },
+          {
+            "en": "Recent advances in medical technology demonstrate the extraordinary potential of cooperation between scientists and engineers.",
+            "role": "ext",
+            "zh": "医疗技术的最新进展展现了科学家与工程师合作的非凡潜力。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˈstrɔːdənəri/",
+      "us": "/ɪkˈstrɔːrdəneri/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "extrapolate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "推断；外推",
+          "en": "to estimate or conclude something by extending known information or trends"
+        },
+        "sentences": [
+          {
+            "en": "We can extrapolate the missing number from the pattern.",
+            "role": "basic",
+            "zh": "我们可以根据规律推断出缺失的数字。"
+          },
+          {
+            "en": "The researchers extrapolated future population growth from the past decade's data.",
+            "role": "ext",
+            "zh": "研究人员根据过去十年的数据外推了未来的人口增长。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstræpəleɪt/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extrapolated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "推断；外推（extrapolate 的过去式和过去分词）",
+          "en": "to estimate or infer something by extending known information or trends"
+        },
+        "sentences": [
+          {
+            "en": "The scientist extrapolated the future temperature from the data.",
+            "role": "basic",
+            "zh": "这位科学家根据数据推断了未来的温度。"
+          },
+          {
+            "en": "Based on the first three months of sales, the company extrapolated that annual revenue would rise by ten percent.",
+            "role": "ext",
+            "zh": "根据前三个月的销售情况，公司推断年收入将增长百分之十。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstræpəleɪtɪd/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extrapolates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "推断；外推（根据已知信息推测未知情况）",
+          "en": "to estimate or infer something unknown by extending known information or trends"
+        },
+        "sentences": [
+          {
+            "en": "The scientist extrapolates the future temperature from the data.",
+            "role": "basic",
+            "zh": "这位科学家根据数据推断未来的温度。"
+          },
+          {
+            "en": "Based on the first three months of sales, the manager extrapolates that the company will reach its annual target.",
+            "role": "ext",
+            "zh": "根据前三个月的销售情况，经理推断公司今年将达到年度目标。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstræpəleɪt/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extrapolating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "推断；外推；根据已知信息预测",
+          "en": "to estimate or predict something by extending known information or trends"
+        },
+        "sentences": [
+          {
+            "en": "Scientists are extrapolating the results to predict future climate change.",
+            "role": "basic",
+            "zh": "科学家们正在根据这些结果进行外推，以预测未来的气候变化。"
+          },
+          {
+            "en": "By extrapolating from the first three months of sales data, the company estimated its annual revenue.",
+            "role": "ext",
+            "zh": "通过根据前三个月的销售数据进行外推，公司估算了其年度收入。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstræpəleɪtɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extrapolation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "外推；推断；预测",
+          "en": "the act of estimating or concluding something by extending known information or trends"
+        },
+        "sentences": [
+          {
+            "en": "The extrapolation of the sales figures suggests that profits will rise next year.",
+            "role": "basic",
+            "zh": "对销售数据的外推表明明年利润将会上升。"
+          },
+          {
+            "en": "Any extrapolation from such a small sample should be treated with caution.",
+            "role": "ext",
+            "zh": "从如此小的样本中做出的任何推断都应谨慎对待。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˌstræpəˈleɪʃn/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extrapolations": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "外推；推断；预测",
+          "en": "the act or result of estimating something by extending known information or trends"
+        },
+        "sentences": [
+          {
+            "en": "The report includes several extrapolations about future sales.",
+            "role": "basic",
+            "zh": "这份报告包含了几项关于未来销售额的推断。"
+          },
+          {
+            "en": "Based on current trends, the researchers made cautious extrapolations about the city's population growth over the next decade.",
+            "role": "ext",
+            "zh": "基于当前趋势，研究人员对该市未来十年的人口增长做出了谨慎的推断。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˌstræpəˈleɪʃənz/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extras": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "额外的东西；附加物；额外费用",
+          "en": "additional things, items, or charges beyond what is usual or expected"
+        },
+        "sentences": [
+          {
+            "en": "The price includes breakfast, but drinks are extras.",
+            "role": "basic",
+            "zh": "价格包含早餐，但饮料是额外收费的。"
+          },
+          {
+            "en": "When we booked the trip, we didn't realize there would be so many extras, such as insurance and airport transfers.",
+            "role": "ext",
+            "zh": "我们预订旅行时没有意识到会有这么多额外项目，比如保险和机场接送。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈekstrəz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extraterrestrial": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "地球外的；地外的",
+          "en": "coming from or existing outside the Earth"
+        },
+        "sentences": [
+          {
+            "en": "Scientists are looking for extraterrestrial life.",
+            "role": "basic",
+            "zh": "科学家们正在寻找外星生命。"
+          },
+          {
+            "en": "The telescope was designed to detect signals from extraterrestrial sources.",
+            "role": "ext",
+            "zh": "这台望远镜旨在探测来自地球外来源的信号。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "外星生物；外星人",
+          "en": "a creature from outside the Earth"
+        },
+        "sentences": [
+          {
+            "en": "The movie is about an extraterrestrial who visits Earth.",
+            "role": "basic",
+            "zh": "这部电影讲述了一个访问地球的外星人。"
+          },
+          {
+            "en": "Some people believe that extraterrestrials have visited our planet.",
+            "role": "ext",
+            "zh": "有些人相信外星生物曾造访过我们的星球。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌekstrətəˈrestriəl/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extraterrestrials": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "外星人；地外生物",
+          "en": "beings from outside Earth"
+        },
+        "sentences": [
+          {
+            "en": "Some people believe that extraterrestrials visit Earth.",
+            "role": "basic",
+            "zh": "有些人相信外星人会造访地球。"
+          },
+          {
+            "en": "The science fiction film imagines a future in which extraterrestrials and humans work together.",
+            "role": "ext",
+            "zh": "这部科幻电影设想了一个外星人与人类共同合作的未来。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌekstrətəˈrestriəlz/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extrava-gances": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "奢侈行为；铺张浪费的事物（extravagance 的复数）",
+          "en": "things that are done or bought in an excessively costly or wasteful way; acts of extravagance"
+        },
+        "sentences": [
+          {
+            "en": "The hotel was full of extravagances, like gold taps and huge flower arrangements.",
+            "role": "basic",
+            "zh": "这家酒店处处奢华，比如金色的水龙头和巨大的花艺摆设。"
+          },
+          {
+            "en": "After losing his job, he had to give up the little extravagances he had once taken for granted, such as buying coffee out every morning.",
+            "role": "ext",
+            "zh": "失业后，他不得不放弃那些曾经习以为常的小奢侈，比如每天早上买咖啡。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstrævəɡənsɪz/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extravagance": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "奢侈；挥霍",
+          "en": "The habit of spending more money than is necessary or sensible."
+        },
+        "sentences": [
+          {
+            "en": "Buying fresh flowers every week is my only extravagance.",
+            "role": "basic",
+            "zh": "每周买鲜花是我唯一的奢侈享受。"
+          },
+          {
+            "en": "Public criticism of government extravagance often increases when essential services face severe budget cuts.",
+            "role": "ext",
+            "zh": "当基本公共服务面临大幅预算削减时，公众对政府铺张浪费的批评往往会增加。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstrævəɡəns/"
+    },
+    "topic": "daily",
+    "level": "C1",
+    "origin": "word-atlas"
+  },
+  "extravagant": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "奢侈的；挥霍的",
+          "en": "spending much more money than needed"
+        },
+        "sentences": [
+          {
+            "en": "She bought an extravagant gold watch.",
+            "role": "basic",
+            "zh": "她买了一块奢侈的金表。"
+          },
+          {
+            "en": "Extravagant spending on international events can divert public funds from essential healthcare and education services.",
+            "role": "ext",
+            "zh": "在国际活动上过度花费可能挤占基本医疗和教育服务所需的公共资金。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstrævəɡənt/"
+    },
+    "topic": "daily",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "extravagantly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "挥霍地；奢侈地；过分地",
+          "en": "in a way that involves spending much more money or using much more of something than is necessary"
+        },
+        "sentences": [
+          {
+            "en": "She spends extravagantly on clothes.",
+            "role": "basic",
+            "zh": "她在衣服上花钱大手大脚。"
+          },
+          {
+            "en": "The company extravagantly decorated its office for the holiday party.",
+            "role": "ext",
+            "zh": "公司为节日聚会把办公室装饰得极为奢华。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstrævəɡəntli/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extravaganza": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "盛大演出；盛大活动",
+          "en": "a large, exciting, and impressive show or event"
+        },
+        "sentences": [
+          {
+            "en": "The city held a music extravaganza in the park.",
+            "role": "basic",
+            "zh": "这座城市在公园里举办了一场盛大的音乐演出。"
+          },
+          {
+            "en": "The festival was a three-day extravaganza of music, dance, and fireworks.",
+            "role": "ext",
+            "zh": "这个节日是一场为期三天、集音乐、舞蹈和烟花于一体的盛大活动。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˌstrævəˈɡænzə/"
+    },
+    "topic": "arts",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extravaganzas": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "盛大而奢华的娱乐表演（或活动）",
+          "en": "a large, elaborate and spectacular entertainment or event"
+        },
+        "sentences": [
+          {
+            "en": "The school held a colorful extravaganza to celebrate its anniversary.",
+            "role": "basic",
+            "zh": "学校举办了一场色彩缤纷的盛大活动来庆祝校庆。"
+          },
+          {
+            "en": "The city's annual music extravaganza attracts thousands of visitors from around the world.",
+            "role": "ext",
+            "zh": "这座城市一年一度的音乐盛会吸引了来自世界各地的数千名游客。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˌstrævəˈɡænzə/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extreme": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "极端的；极度的；偏激的",
+          "en": "very great in degree, or far beyond what is usual"
+        },
+        "sentences": [
+          {
+            "en": "Extreme heat can be dangerous for young children and old people.",
+            "role": "basic",
+            "zh": "极端高温对幼儿和老人可能很危险。"
+          },
+          {
+            "en": "Extreme weather events can damage infrastructure and place considerable pressure on emergency services in vulnerable communities.",
+            "role": "ext",
+            "zh": "极端天气事件会破坏基础设施，并给脆弱社区的应急服务带来巨大压力。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstriːm/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "extremely": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "极其；非常",
+          "en": "very"
+        },
+        "sentences": [
+          {
+            "en": "The soup is extremely hot today.",
+            "role": "basic",
+            "zh": "汤烫极了，所以我等了一会儿。"
+          },
+          {
+            "en": "Access to reliable internet is extremely important for students who depend on online learning.",
+            "role": "ext",
+            "zh": "对于依赖在线学习的学生来说，能够使用可靠的网络极其重要。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstriːmli/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "extremes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "极端；极端情况（extreme 的复数）",
+          "en": "the most extreme points, conditions, or situations"
+        },
+        "sentences": [
+          {
+            "en": "The weather in this area has two extremes: very hot summers and very cold winters.",
+            "role": "basic",
+            "zh": "这个地区的天气有两个极端：夏天非常热，冬天非常冷。"
+          },
+          {
+            "en": "People often go to extremes when they are under great pressure, either working too much or doing nothing at all.",
+            "role": "ext",
+            "zh": "人们在压力很大时常常走极端，要么工作过度，要么什么都不做。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstriːmz/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extremis": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "处于极端危急状态的（尤指临终或无法治愈的重病状态）",
+          "en": "in an extremely serious or critical condition, especially near death or with an incurable illness"
+        },
+        "sentences": [
+          {
+            "en": "The patient was in extremis when the doctor arrived.",
+            "role": "basic",
+            "zh": "医生到达时，病人已处于极端危急状态。"
+          },
+          {
+            "en": "In extremis, the family agreed to try an experimental treatment.",
+            "role": "ext",
+            "zh": "在极端危急的情况下，这家人同意尝试一种实验性治疗。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstriːmɪs/"
+    },
+    "topic": "health",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extremism": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "极端主义",
+          "en": "the belief in or support for extreme political or religious ideas"
+        },
+        "sentences": [
+          {
+            "en": "The government is trying to stop extremism.",
+            "role": "basic",
+            "zh": "政府正努力制止极端主义。"
+          },
+          {
+            "en": "Schools can help young people understand the dangers of extremism.",
+            "role": "ext",
+            "zh": "学校可以帮助年轻人认识极端主义的危害。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstriːmɪzəm/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extremist": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "极端分子；极端主义者",
+          "en": "a person who holds extreme political or religious views"
+        },
+        "sentences": [
+          {
+            "en": "The police arrested an extremist who threatened the public.",
+            "role": "basic",
+            "zh": "警方逮捕了一名威胁公众的极端分子。"
+          },
+          {
+            "en": "Security forces are monitoring online groups where extremists share dangerous ideas.",
+            "role": "ext",
+            "zh": "安全部门正在监控极端分子分享危险观点的网络群组。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "极端主义的；过激的",
+          "en": "relating to or supporting extreme political or religious views"
+        },
+        "sentences": [
+          {
+            "en": "The government banned the extremist group.",
+            "role": "basic",
+            "zh": "政府取缔了那个极端主义组织。"
+          },
+          {
+            "en": "Teachers discussed how to help students recognize extremist propaganda online.",
+            "role": "ext",
+            "zh": "教师们讨论了如何帮助学生识别网络上的极端主义宣传。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstriːmɪst/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extremists": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "极端主义者；极端分子",
+          "en": "people who hold extreme political or religious views"
+        },
+        "sentences": [
+          {
+            "en": "The police are watching a small group of extremists.",
+            "role": "basic",
+            "zh": "警方正在监视一小群极端分子。"
+          },
+          {
+            "en": "Some extremists use social media to spread their ideas and attract new followers.",
+            "role": "ext",
+            "zh": "一些极端分子利用社交媒体传播他们的思想并吸引新的追随者。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstriːmɪsts/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extremities": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "四肢；手脚",
+          "en": "the parts of the body furthest from the center, especially the hands and feet"
+        },
+        "sentences": [
+          {
+            "en": "In cold weather, the extremities can get numb quickly.",
+            "role": "basic",
+            "zh": "天气寒冷时，四肢会很快变得麻木。"
+          },
+          {
+            "en": "The doctor checked the patient's extremities for signs of poor circulation.",
+            "role": "ext",
+            "zh": "医生检查了病人的四肢，看是否有血液循环不良的迹象。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "极端情况；极端",
+          "en": "extreme conditions or situations, especially the most severe ones"
+        },
+        "sentences": [
+          {
+            "en": "The team worked in the extremities of the desert.",
+            "role": "basic",
+            "zh": "这个团队在沙漠的极端环境中工作。"
+          },
+          {
+            "en": "Emergency services are trained to respond to the extremities of weather.",
+            "role": "ext",
+            "zh": "紧急服务部门受过训练，能够应对极端天气。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstremətiz/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extremity": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "末端；肢体末端；极端",
+          "en": "the furthest point or end of something; a limb of the body; an extreme degree or condition"
+        },
+        "sentences": [
+          {
+            "en": "The extremity of the rope was tied to a post.",
+            "role": "basic",
+            "zh": "绳子的末端被系在柱子上。"
+          },
+          {
+            "en": "In the extremity of the storm, the crew could barely see the shore.",
+            "role": "ext",
+            "zh": "在暴风雨最猛烈的时候，船员几乎看不见海岸。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstreməti/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extremophile": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "嗜极生物；极端微生物（能在高温、高盐、强酸等极端环境中生存的生物）",
+          "en": "an organism that lives and thrives in extreme environments such as high heat, high salt, or strong acid"
+        },
+        "sentences": [
+          {
+            "en": "An extremophile can live in very hot or very salty water.",
+            "role": "basic",
+            "zh": "嗜极生物能在非常热或非常咸的水中生存。"
+          },
+          {
+            "en": "Scientists discovered an extremophile in a deep-sea vent where temperatures exceed 100 degrees Celsius.",
+            "role": "ext",
+            "zh": "科学家在温度超过100摄氏度的深海热泉中发现了一种嗜极生物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˈstriːməfaɪl/",
+      "us": "/ɪkˈstriːmoʊfaɪl/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extricate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使摆脱；解救",
+          "en": "to free someone or something from a difficult situation or trap"
+        },
+        "sentences": [
+          {
+            "en": "They extricate the dog from the hole.",
+            "role": "basic"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈekstrɪkeɪt/"
+    },
+    "topic": "uncategorized",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "extricated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "解救；使摆脱（困境）",
+          "en": "to free someone or something from a difficult or dangerous situation"
+        },
+        "sentences": [
+          {
+            "en": "The firefighters extricated the driver from the damaged car.",
+            "role": "basic",
+            "zh": "消防员把司机从受损的汽车里救了出来。"
+          },
+          {
+            "en": "After months of careful negotiation, the company finally extricated itself from the legal dispute.",
+            "role": "ext",
+            "zh": "经过数月谨慎谈判，这家公司终于摆脱了那场法律纠纷。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈekstrɪkeɪt/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extricates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使摆脱困境；使解脱",
+          "en": "to free someone or something from a difficult or dangerous situation"
+        },
+        "sentences": [
+          {
+            "en": "The firefighters extricated the driver from the damaged car.",
+            "role": "basic",
+            "zh": "消防员把司机从受损的汽车里救了出来。"
+          },
+          {
+            "en": "She extricated herself from the awkward conversation by changing the subject.",
+            "role": "ext",
+            "zh": "她通过转移话题使自己摆脱了那场尴尬的谈话。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈekstrɪkeɪt/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extricating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "解救；使摆脱（困境）",
+          "en": "to free someone or something from a difficult situation or place"
+        },
+        "sentences": [
+          {
+            "en": "The firefighters worked quickly to extricate the driver from the damaged car.",
+            "role": "basic",
+            "zh": "消防员迅速行动，把司机从受损的汽车里救了出来。"
+          },
+          {
+            "en": "The company is trying to extricate itself from a serious financial crisis.",
+            "role": "ext",
+            "zh": "这家公司正试图摆脱一场严重的财务危机。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈekstrɪkeɪt/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extrinsic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "外在的；外部的；非固有的",
+          "en": "coming from or relating to the outside; not an essential part of something"
+        },
+        "sentences": [
+          {
+            "en": "The reward was extrinsic to the task itself.",
+            "role": "basic",
+            "zh": "这个奖励是任务本身之外的东西。"
+          },
+          {
+            "en": "Many students are motivated by extrinsic factors such as grades and praise rather than by genuine interest in the subject.",
+            "role": "ext",
+            "zh": "许多学生受到成绩和表扬等外在因素的激励，而不是出于对这门学科的真正兴趣。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/eksˈtrɪnzɪk/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extrovert": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "性格外向者；爱交际的人",
+          "en": "a person who is outgoing and enjoys being with other people"
+        },
+        "sentences": [
+          {
+            "en": "My cousin is an extrovert who loves meeting new people.",
+            "role": "basic",
+            "zh": "我的表亲是个外向的人，喜欢认识新朋友。"
+          },
+          {
+            "en": "As an extrovert, she often feels energized after a busy social event.",
+            "role": "ext",
+            "zh": "作为一个外向的人，她在一场忙碌的社交活动后常常觉得精力充沛。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "外向的；活泼友好的",
+          "en": "outgoing and friendly; enjoying the company of others"
+        },
+        "sentences": [
+          {
+            "en": "He has an extrovert personality and makes friends easily.",
+            "role": "basic",
+            "zh": "他性格外向，很容易交到朋友。"
+          },
+          {
+            "en": "Her extrovert nature made her a natural choice to welcome the guests.",
+            "role": "ext",
+            "zh": "她外向的性格使她成为迎接客人的当然人选。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈekstrəvɜːt/",
+      "us": "/ˈekstrəvɜːrt/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extroverted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "外向的；活泼友好的",
+          "en": "outgoing and friendly; enjoying being with other people"
+        },
+        "sentences": [
+          {
+            "en": "My sister is very extroverted and loves meeting new people.",
+            "role": "basic",
+            "zh": "我姐姐非常外向，喜欢认识新朋友。"
+          },
+          {
+            "en": "Although he seemed extroverted at the party, he actually prefers quiet evenings at home.",
+            "role": "ext",
+            "zh": "虽然他在聚会上显得很外向，但他其实更喜欢在家安静地度过夜晚。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈekstrəvɜːtɪd/",
+      "us": "/ˈekstrəˌvɜːrtɪd/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extroverts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "外向者；性格外向的人",
+          "en": "people who are outgoing and enjoy being with others"
+        },
+        "sentences": [
+          {
+            "en": "Extroverts often enjoy talking with new people.",
+            "role": "basic",
+            "zh": "外向者通常喜欢和陌生人交谈。"
+          },
+          {
+            "en": "At the party, the extroverts quickly started conversations with guests they had never met.",
+            "role": "ext",
+            "zh": "在聚会上，外向者很快就和从未见过的客人聊了起来。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈekstrəvɜːts/",
+      "us": "/ˈekstrəvɜːrts/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extrude": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "挤压出；挤压成；压制",
+          "en": "to force or push something out, especially through a small opening or by using pressure"
+        },
+        "sentences": [
+          {
+            "en": "The machine extrudes plastic into thin tubes.",
+            "role": "basic",
+            "zh": "这台机器把塑料挤压成细管。"
+          },
+          {
+            "en": "During the manufacturing process, molten metal is extruded through a die to form long, uniform bars.",
+            "role": "ext",
+            "zh": "在制造过程中，熔融金属被挤压通过模具，形成长而均匀的金属棒。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstruːd/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extruded": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "挤压成型的；挤出的",
+          "en": "shaped or forced out by pushing through a die or opening"
+        },
+        "sentences": [
+          {
+            "en": "The factory makes extruded plastic pipes.",
+            "role": "basic",
+            "zh": "这家工厂生产挤压成型的塑料管。"
+          },
+          {
+            "en": "The extruded aluminum frame is light but strong, so it is often used in window design.",
+            "role": "ext",
+            "zh": "这种挤压成型的铝框既轻又结实，因此常用于窗户设计。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstruːdɪd/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extrudes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "挤压出；挤出；使突出",
+          "en": "to force or push something out, especially through a small opening; to make something stick out"
+        },
+        "sentences": [
+          {
+            "en": "The machine extrudes plastic into thin tubes.",
+            "role": "basic",
+            "zh": "这台机器把塑料挤压成细管。"
+          },
+          {
+            "en": "Under high pressure, the molten metal is extruded through a small die to form long, uniform rods.",
+            "role": "ext",
+            "zh": "在高压下，熔融金属被挤压通过一个小模具，形成长而均匀的棒材。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstruːd/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extruding": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "挤压；挤出（使某物从孔口或模具中成形）",
+          "en": "to force or push something out through a small opening or die, often to shape it"
+        },
+        "sentences": [
+          {
+            "en": "The machine is extruding plastic through a small hole.",
+            "role": "basic",
+            "zh": "这台机器正把塑料从小孔中挤出来。"
+          },
+          {
+            "en": "By extruding heated metal through a die, the factory produces long, uniform pipes.",
+            "role": "ext",
+            "zh": "通过将加热的金属从模具中挤出，这家工厂生产出长而均匀的管材。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstruːdɪŋ/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extrusion": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "挤压；挤出；挤出物",
+          "en": "the act of forcing something out through a small opening, or something produced in this way"
+        },
+        "sentences": [
+          {
+            "en": "The extrusion of plastic through the machine forms a long tube.",
+            "role": "basic",
+            "zh": "塑料通过机器被挤出，形成一根长管。"
+          },
+          {
+            "en": "Engineers use extrusion to shape aluminum into precise profiles for window frames.",
+            "role": "ext",
+            "zh": "工程师利用挤压工艺将铝加工成用于窗框的精确型材。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪkˈstruːʒn/",
+      "us": "/ɪkˈstruːʒən/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "extrusions": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "挤压件；挤压成型物；突出物",
+          "en": "things formed by forcing material through a shaped opening, or things that stick out"
+        },
+        "sentences": [
+          {
+            "en": "The factory makes plastic extrusions for window frames.",
+            "role": "basic",
+            "zh": "这家工厂生产用于窗框的塑料挤压件。"
+          },
+          {
+            "en": "Engineers inspected the metal extrusions for cracks before assembly.",
+            "role": "ext",
+            "zh": "工程师在组装前检查了金属挤压件是否有裂纹。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪkˈstruːʒənz/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

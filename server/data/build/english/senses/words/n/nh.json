@@ -1,0 +1,32 @@
+{
+  "nhs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "英国国家医疗服务体系（National Health Service 的缩写）",
+          "en": "the National Health Service, the publicly funded healthcare system in the United Kingdom"
+        },
+        "sentences": [
+          {
+            "en": "The NHS provides free healthcare for many people in the UK.",
+            "role": "basic",
+            "zh": "英国国家医疗服务体系为英国的许多人提供免费医疗服务。"
+          },
+          {
+            "en": "Many patients rely on the NHS for routine check-ups and emergency care.",
+            "role": "ext",
+            "zh": "许多病人依靠英国国家医疗服务体系进行常规检查和急诊治疗。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌen eɪtʃ ˈes/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

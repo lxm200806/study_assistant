@@ -1,0 +1,64 @@
+{
+  "rp": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "请求报价；角色扮演",
+          "en": "request for quotation; role-play"
+        },
+        "sentences": [
+          {
+            "en": "Please send us an RP for the new equipment.",
+            "role": "basic",
+            "zh": "请把新设备的报价请求发给我们。"
+          },
+          {
+            "en": "The training session used RP to help employees practice customer conversations.",
+            "role": "ext",
+            "zh": "这次培训使用角色扮演来帮助员工练习客户对话。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɑː ˈpiː/",
+      "us": "/ˌɑːr ˈpiː/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rpm": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "每分钟转数；转/分",
+          "en": "revolutions per minute; a unit for measuring how many times something turns in one minute"
+        },
+        "sentences": [
+          {
+            "en": "The fan runs at 1,200 rpm.",
+            "role": "basic",
+            "zh": "这个风扇以每分钟1200转的速度运转。"
+          },
+          {
+            "en": "The engine's speed is shown in rpm on the dashboard.",
+            "role": "ext",
+            "zh": "发动机的转速以每分钟转数显示在仪表盘上。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɑː piː ˈem/",
+      "us": "/ˌɑːr piː ˈem/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

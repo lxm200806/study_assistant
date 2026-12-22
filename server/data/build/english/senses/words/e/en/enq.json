@@ -1,0 +1,147 @@
+{
+  "enquire": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "询问；打听",
+          "en": "To ask for information about something."
+        },
+        "sentences": [
+          {
+            "en": "I called the hotel to enquire whether they had any rooms available.",
+            "role": "basic",
+            "zh": "我打电话给酒店，询问是否有空房。"
+          },
+          {
+            "en": "Prospective students should enquire about financial support before deciding which university course best suits their needs.",
+            "role": "ext",
+            "zh": "有意申请的学生应先询问资助情况，再决定哪门大学课程最适合自己。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈkwaɪə/",
+      "us": "/ɪnˈkwaɪr/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "enquirer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "询问者；查询者",
+          "en": "a person who asks for information or makes an inquiry"
+        },
+        "sentences": [
+          {
+            "en": "The enquirer asked where the library was.",
+            "role": "basic",
+            "zh": "询问者问图书馆在哪里。"
+          },
+          {
+            "en": "Every enquirer received a written reply from the office within three days.",
+            "role": "ext",
+            "zh": "每位询问者都在三天内收到了办公室的书面回复。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈkwaɪərə(r)/",
+      "us": "/ɪnˈkwaɪərər/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "enquiring": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "爱探索的；好奇的",
+          "en": "interested in learning or asking about things"
+        },
+        "sentences": [
+          {
+            "en": "The enquiring child asked many questions about the stars.",
+            "role": "basic",
+            "zh": "那个好奇的孩子问了许多关于星星的问题。"
+          },
+          {
+            "en": "Her enquiring mind led her to study how the machine worked.",
+            "role": "ext",
+            "zh": "她爱探索的头脑促使她去研究这台机器是如何运作的。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "询问；打听",
+          "en": "to ask for information about something"
+        },
+        "sentences": [
+          {
+            "en": "She was enquiring about the train times.",
+            "role": "basic",
+            "zh": "她正在询问火车时刻。"
+          },
+          {
+            "en": "He was enquiring whether the museum was open on Mondays.",
+            "role": "ext",
+            "zh": "他在打听博物馆周一是否开放。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈkwaɪərɪŋ/",
+      "us": "/ɪnˈkwaɪrɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "enquiry": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "询问；调查",
+          "en": "A request for information; an official investigation."
+        },
+        "sentences": [
+          {
+            "en": "The receptionist answered my enquiry about the opening hours.",
+            "role": "basic",
+            "zh": "接待员回答了我关于营业时间的询问。"
+          },
+          {
+            "en": "A public enquiry into the transport project could help explain why construction costs rose so sharply.",
+            "role": "ext",
+            "zh": "对该交通项目开展公开调查，有助于解释建设成本为何大幅上涨。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈkwaɪəri/",
+      "us": "/ɪnˈkwaɪri/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  }
+}

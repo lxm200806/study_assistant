@@ -1,0 +1,63 @@
+{
+  "wt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重量；体重（weight 的书面缩写）",
+          "en": "written abbreviation for weight"
+        },
+        "sentences": [
+          {
+            "en": "The label says wt 500 g.",
+            "role": "basic",
+            "zh": "标签上写着重量 500 克。"
+          },
+          {
+            "en": "Please write your wt on the form before the health check.",
+            "role": "ext",
+            "zh": "请在体检前把体重写在表格上。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/weɪt/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "wto": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "世界贸易组织（World Trade Organization）；世界旅游组织（World Tourism Organization）",
+          "en": "abbreviation for World Trade Organization or World Tourism Organization"
+        },
+        "sentences": [
+          {
+            "en": "The WTO helps countries trade with each other.",
+            "role": "basic",
+            "zh": "世界贸易组织帮助各国相互贸易。"
+          },
+          {
+            "en": "The country joined the WTO after years of negotiations.",
+            "role": "ext",
+            "zh": "经过多年谈判，该国加入了世界贸易组织。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌdʌbljuː tiː ˈəʊ/",
+      "us": "/ˌdʌbljuː tiː ˈoʊ/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

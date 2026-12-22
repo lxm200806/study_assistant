@@ -1,0 +1,32 @@
+{
+  "vhf": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "甚高频（Very High Frequency）",
+          "en": "very high frequency; a range of radio frequencies used for radio and television communication"
+        },
+        "sentences": [
+          {
+            "en": "The radio uses VHF to send signals.",
+            "role": "basic",
+            "zh": "这台收音机使用甚高频发送信号。"
+          },
+          {
+            "en": "Ships often use VHF radios to communicate with the coast guard.",
+            "role": "ext",
+            "zh": "船只常用甚高频无线电与海岸警卫队通信。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌviː eɪtʃ ˈef/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

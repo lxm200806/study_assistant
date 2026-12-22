@@ -1,0 +1,141 @@
+{
+  "dike": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "堤坝；排水沟",
+          "en": "a long wall or bank built to prevent flooding, or a ditch for draining water"
+        },
+        "sentences": [
+          {
+            "en": "The dike protects the village from floods.",
+            "role": "basic",
+            "zh": "这道堤坝保护村庄免受洪水侵袭。"
+          },
+          {
+            "en": "After the heavy rain, workers checked the dike for cracks.",
+            "role": "ext",
+            "zh": "大雨过后，工人们检查堤坝是否有裂缝。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "筑堤防护；开沟排水",
+          "en": "to protect with a dike or drain with a ditch"
+        },
+        "sentences": [
+          {
+            "en": "They diked the field to keep the water out.",
+            "role": "basic",
+            "zh": "他们给田地筑堤挡水。"
+          },
+          {
+            "en": "The farmers diked the low land before the rainy season.",
+            "role": "ext",
+            "zh": "农民们在雨季前给低地筑堤。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/daɪk/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dikes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "堤坝（dike 的复数形式）",
+          "en": "plural of dike: embankments or walls built to hold back water"
+        },
+        "sentences": [
+          {
+            "en": "The dikes keep the river from flooding the town.",
+            "role": "basic",
+            "zh": "这些堤坝防止河水淹没城镇。"
+          },
+          {
+            "en": "After heavy rain, workers inspected the dikes along the coast to make sure they were still strong.",
+            "role": "ext",
+            "zh": "大雨过后，工人们检查了沿海的堤坝，以确保它们仍然坚固。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/daɪks/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "diktat": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指不合理但又必须服从的）勒令，强制命令，专制统治",
+          "en": "an order or set of rules imposed by an authority that people must obey, often considered unreasonable"
+        },
+        "sentences": [
+          {
+            "en": "The workers were angry about the new diktat from management.",
+            "role": "basic",
+            "zh": "工人们对管理层下达的新强制命令感到愤怒。"
+          },
+          {
+            "en": "Critics argued that the government's latest diktat on press freedom was an attack on democracy.",
+            "role": "ext",
+            "zh": "批评者认为，政府最近关于新闻自由的强制命令是对民主的攻击。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪktæt/"
+    },
+    "topic": "government",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "diktats": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "训令；指令；独裁的命令",
+          "en": "an order or decree imposed by a powerful authority, often without discussion"
+        },
+        "sentences": [
+          {
+            "en": "The workers refused to follow the manager's diktat.",
+            "role": "basic",
+            "zh": "工人们拒绝服从经理的训令。"
+          },
+          {
+            "en": "Critics argued that the new regulation was a diktat from the central government rather than a result of public consultation.",
+            "role": "ext",
+            "zh": "批评者认为，这项新规定是中央政府下达的训令，而不是公众协商的结果。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪktæt/"
+    },
+    "topic": "government",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

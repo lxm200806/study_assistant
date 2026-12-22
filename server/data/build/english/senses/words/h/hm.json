@@ -1,0 +1,132 @@
+{
+  "hm": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "嗯；唔（表示思考、犹豫或疑问）",
+          "en": "used to express thinking, hesitation, or doubt"
+        },
+        "sentences": [
+          {
+            "en": "Hm, I think this is the right way.",
+            "role": "basic",
+            "zh": "嗯，我觉得这条路是对的。"
+          }
+        ],
+        "pos": "int."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/hm/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hmm": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "唔，嗯，哼（表示怀疑、停顿或不赞同的轻哼声）",
+          "en": "used to express doubt, hesitation, or mild disagreement"
+        },
+        "sentences": [
+          {
+            "en": "Hmm, I'm not sure about that.",
+            "role": "basic",
+            "zh": "嗯，我对那件事不太确定。"
+          }
+        ],
+        "pos": "int."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/hm/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hms": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "皇家海军舰艇（Her Majesty's Ship）",
+          "en": "abbreviation for Her Majesty's Ship, used before the name of a ship in the British Royal Navy"
+        },
+        "sentences": [
+          {
+            "en": "HMS Victory is a famous British warship.",
+            "role": "basic",
+            "zh": "“胜利号”是一艘著名的英国军舰。"
+          },
+          {
+            "en": "The museum guide explained that HMS stands for Her Majesty's Ship and is used in the names of British naval vessels.",
+            "role": "ext",
+            "zh": "博物馆讲解员解释说，HMS 是 Her Majesty's Ship 的缩写，用于英国海军舰艇的名称中。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌeɪtʃ em ˈes/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "h‘m": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "他（宾格形式）",
+          "en": "the object form of 'he', used to refer to a male person"
+        },
+        "sentences": [
+          {
+            "en": "I saw him at the station.",
+            "role": "basic",
+            "zh": "我在车站看见他了。"
+          }
+        ],
+        "pos": "pron."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/hɪm/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "h’m": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "他（him 的非正式拼写）",
+          "en": "an informal spelling of 'him'"
+        },
+        "sentences": [
+          {
+            "en": "I saw h’m at the bus stop.",
+            "role": "basic",
+            "zh": "我在公交车站看见了他。"
+          }
+        ],
+        "pos": "pron."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/hɪm/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

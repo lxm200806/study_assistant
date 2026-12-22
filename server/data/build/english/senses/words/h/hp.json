@@ -1,0 +1,32 @@
+{
+  "hp": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "惠普（电脑及打印设备品牌）",
+          "en": "HP, a brand of computers and printers"
+        },
+        "sentences": [
+          {
+            "en": "My new laptop is an HP.",
+            "role": "basic",
+            "zh": "我的新笔记本电脑是惠普的。"
+          },
+          {
+            "en": "The office replaced its old printers with HP models to reduce maintenance costs.",
+            "role": "ext",
+            "zh": "办公室把旧打印机换成了惠普型号，以降低维护成本。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌeɪtʃ ˈpiː/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

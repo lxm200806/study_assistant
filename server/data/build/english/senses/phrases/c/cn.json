@@ -1,0 +1,33 @@
+{
+  "cn tower": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "加拿大国家电视塔（位于多伦多）",
+          "en": "a tall tower in Toronto, Canada, used for telecommunications and tourism"
+        },
+        "sentences": [
+          {
+            "en": "The CN Tower is one of the tallest buildings in the world.",
+            "role": "basic",
+            "zh": "加拿大国家电视塔是世界上最高的建筑之一。"
+          },
+          {
+            "en": "Visitors can enjoy a panoramic view of Toronto from the CN Tower.",
+            "role": "ext",
+            "zh": "游客可以从加拿大国家电视塔欣赏多伦多的全景。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌsiː ˈen ˈtaʊə/",
+      "us": "/ˌsiː ˈen ˈtaʊər/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "seed:jt-g6b"
+  }
+}

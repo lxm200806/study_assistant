@@ -1,0 +1,93 @@
+{
+  "wuhan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "武汉（中国湖北省省会城市）",
+          "en": "Wuhan, the capital city of Hubei Province in China"
+        },
+        "sentences": [
+          {
+            "en": "Wuhan is a major city in central China.",
+            "role": "basic",
+            "zh": "武汉是中国中部的一座重要城市。"
+          },
+          {
+            "en": "The Yangtze River flows through Wuhan, making it an important transportation hub.",
+            "role": "ext",
+            "zh": "长江流经武汉，使其成为重要的交通枢纽。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/wuːˈhæn/",
+      "us": "/wuːˈhɑːn/"
+    },
+    "topic": "city",
+    "level": "A2",
+    "origin": "seed:jt-g6b"
+  },
+  "wuss": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "胆小鬼；懦夫（非正式，含贬义）",
+          "en": "a person who is easily frightened or lacks courage; a coward (informal, disapproving)"
+        },
+        "sentences": [
+          {
+            "en": "Don't be such a wuss—just jump into the pool!",
+            "role": "basic",
+            "zh": "别这么胆小——跳进泳池吧！"
+          },
+          {
+            "en": "He called me a wuss for refusing to ride the roller coaster, but I simply don't enjoy heights.",
+            "role": "ext",
+            "zh": "他因为我拒绝坐过山车而叫我胆小鬼，但我只是不喜欢高处而已。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/wʊs/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "wusses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "胆小鬼；懦弱的人（wuss 的复数）",
+          "en": "people who are easily frightened or not brave; plural of wuss"
+        },
+        "sentences": [
+          {
+            "en": "Don't be such wusses—it's only a small spider.",
+            "role": "basic",
+            "zh": "别这么胆小——那只是一只小蜘蛛。"
+          },
+          {
+            "en": "The coach called them wusses for complaining about the cold weather.",
+            "role": "ext",
+            "zh": "教练说他们抱怨天气冷是胆小鬼。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/wʊs/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,927 @@
+{
+  "connect": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "连接；接通",
+          "en": "to join two things together"
+        },
+        "sentences": [
+          {
+            "en": "Connect the two wires together.",
+            "role": "basic",
+            "zh": "把这两根电线连接在一起。"
+          },
+          {
+            "en": "New rail services can connect rural communities with cities, improving access to education and employment.",
+            "role": "ext",
+            "zh": "新的铁路服务可以连接农村社区与城市，让人们更容易获得教育和就业机会。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kəˈnekt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "connected": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "相关的；有联系的；连接的",
+          "en": "having a link or relationship with something else; joined or linked"
+        },
+        "sentences": [
+          {
+            "en": "These two problems are closely connected.",
+            "role": "basic",
+            "zh": "这两个问题密切相关。"
+          },
+          {
+            "en": "The new train line is connected to the city's main station.",
+            "role": "ext",
+            "zh": "这条新铁路线与城市的主要车站相连。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "连接；接通（connect 的过去式和过去分词）",
+          "en": "past tense and past participle of connect; joined or linked"
+        },
+        "sentences": [
+          {
+            "en": "She connected the printer to her computer.",
+            "role": "basic",
+            "zh": "她把打印机连接到了电脑上。"
+          },
+          {
+            "en": "After the storm, workers connected the power lines again.",
+            "role": "ext",
+            "zh": "暴风雨过后，工人们重新接通了电线。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kəˈnektɪd/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "connectedness": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "联系感；关联性；连通性",
+          "en": "the state or quality of being connected or feeling connected to others or things"
+        },
+        "sentences": [
+          {
+            "en": "The group activities helped build a sense of connectedness among the students.",
+            "role": "basic",
+            "zh": "小组活动帮助学生们建立了一种联系感。"
+          },
+          {
+            "en": "Researchers found that a strong sense of connectedness to the community can improve people's well-being.",
+            "role": "ext",
+            "zh": "研究人员发现，对社区的强烈归属感和联系感可以改善人们的幸福感。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kəˈnektɪdnəs/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "connecting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "连接；把……连接起来（connect 的现在分词）",
+          "en": "joining or linking things together; present participle of connect"
+        },
+        "sentences": [
+          {
+            "en": "The bridge is connecting the two small towns.",
+            "role": "basic",
+            "zh": "这座桥正在连接这两个小镇。"
+          },
+          {
+            "en": "A new railway line connecting the airport to the city center will open next year.",
+            "role": "ext",
+            "zh": "一条连接机场和市中心的新铁路线将于明年开通。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kəˈnektɪŋ/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "connection": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "连接；联系；关系",
+          "en": "The act of connecting or the state of being connected; a relationship between things or people."
+        },
+        "sentences": [
+          {
+            "en": "During the storm, our internet connection was cut off.",
+            "role": "basic",
+            "zh": "暴风雨期间，我们的网络连接中断了。"
+          },
+          {
+            "en": "Researchers have found a strong connection between regular physical activity and improved mental health among young adults.",
+            "role": "ext",
+            "zh": "研究人员发现，经常进行体育活动与年轻成年人心理健康改善之间存在密切联系。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kəˈnekʃən/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "connections": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "社会关系；人际关系",
+          "en": "people you know who can help or support you, especially in work or business"
+        },
+        "sentences": [
+          {
+            "en": "Good connections can help you find a job.",
+            "role": "basic",
+            "zh": "良好的人际关系能帮你找到工作。"
+          },
+          {
+            "en": "She used her connections in the city to arrange a meeting with the manager.",
+            "role": "ext",
+            "zh": "她利用自己在城里的人脉安排了与经理的会面。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kəˈnekʃənz/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "connective": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "连接词（如 and、but、because 等，用于连接词、短语或句子）",
+          "en": "a word that joins words, phrases, or clauses, such as 'and', 'but', or 'because'"
+        },
+        "sentences": [
+          {
+            "en": "The word 'and' is a common connective.",
+            "role": "basic",
+            "zh": "单词 and 是一个常见的连接词。"
+          },
+          {
+            "en": "In academic writing, choosing the right connective can make the relationship between ideas clearer.",
+            "role": "ext",
+            "zh": "在学术写作中，选择合适的连接词能让观点之间的关系更清楚。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kəˈnektɪv/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "connectives": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "连接词（用于连接词、短语或句子的词，如 and、but、because）",
+          "en": "words that join words, phrases, or clauses, such as and, but, and because"
+        },
+        "sentences": [
+          {
+            "en": "Connectives like \"and\" and \"but\" help join ideas.",
+            "role": "basic",
+            "zh": "像“and”和“but”这样的连接词有助于把意思连接起来。"
+          },
+          {
+            "en": "Using connectives such as \"however\" and \"therefore\" can make an argument clearer and easier to follow.",
+            "role": "ext",
+            "zh": "使用“however”和“therefore”等连接词可以使论证更清晰、更易于理解。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kəˈnektɪvz/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "connectivity": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "连接性；连通性",
+          "en": "the state of being connected or able to connect"
+        },
+        "sentences": [
+          {
+            "en": "Good connectivity makes it easier to work from home.",
+            "role": "basic",
+            "zh": "良好的网络连接性使在家工作更容易。"
+          },
+          {
+            "en": "The new airport will improve connectivity between the two cities.",
+            "role": "ext",
+            "zh": "新机场将改善两座城市之间的连通性。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kəˌnekˈtɪvəti/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "book:cet4"
+  },
+  "connector": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "连接器；连接管；连接件",
+          "en": "a device or part that joins two things together"
+        },
+        "sentences": [
+          {
+            "en": "This cable has a small connector at each end.",
+            "role": "basic",
+            "zh": "这根电缆两端各有一个小连接器。"
+          },
+          {
+            "en": "The technician replaced the damaged connector so that the machine could run safely again.",
+            "role": "ext",
+            "zh": "技术人员更换了损坏的连接器，使机器能够再次安全运行。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəˈnektə(r)/",
+      "us": "/kəˈnektər/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "connectors": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "连接器；连接件",
+          "en": "a device or part that joins two things together"
+        },
+        "sentences": [
+          {
+            "en": "These connectors join the two cables.",
+            "role": "basic",
+            "zh": "这些连接器把两根电缆连接起来。"
+          },
+          {
+            "en": "Before installing the new system, the technician checked all the connectors for damage.",
+            "role": "ext",
+            "zh": "在安装新系统之前，技术员检查了所有连接器是否有损坏。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəˈnektəz/",
+      "us": "/kəˈnektərz/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "connects": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "连接；使连接；联系；接通（电话）；衔接",
+          "en": "to join or link two or more things; to make a connection between people or things; to connect a phone call"
+        },
+        "sentences": [
+          {
+            "en": "This bridge connects the two towns.",
+            "role": "basic",
+            "zh": "这座桥连接着两个城镇。"
+          },
+          {
+            "en": "The new subway line connects the airport with the city center, making travel much easier for visitors.",
+            "role": "ext",
+            "zh": "新地铁线路把机场和市中心连接起来，使游客出行方便多了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kəˈnekt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "conned": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "欺骗（某人），使某人上当",
+          "en": "to trick someone, especially to get money from them"
+        },
+        "sentences": [
+          {
+            "en": "He was conned by a man who said he could fix his car.",
+            "role": "basic",
+            "zh": "他被一个说能修车的人骗了。"
+          },
+          {
+            "en": "The elderly couple were conned out of their savings by a fake charity collector.",
+            "role": "ext",
+            "zh": "这对老年夫妇被一个假冒的慈善募捐者骗走了积蓄。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kɒnd/",
+      "us": "/kɑːnd/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "conner": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "康纳（人名或姓氏）",
+          "en": "a given name or surname (Conner)"
+        },
+        "sentences": [
+          {
+            "en": "Conner is my new classmate.",
+            "role": "basic",
+            "zh": "康纳是我的新同学。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkɒnə/",
+      "us": "/ˈkɑːnər/"
+    },
+    "topic": "uncategorized",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "connexion": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "连接；联系（connection 的英式拼写变体）",
+          "en": "a variant spelling of connection, meaning a link or relationship"
+        },
+        "sentences": [
+          {
+            "en": "The word 'connexion' is an old-fashioned British spelling of 'connection'.",
+            "role": "basic",
+            "zh": "“connexion”是“connection”的一种旧式英式拼写。"
+          },
+          {
+            "en": "In historical texts, 'connexion' often appears where modern English would use 'connection'.",
+            "role": "ext",
+            "zh": "在历史文本中，“connexion”常出现在现代英语会用“connection”的地方。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kəˈnekʃn/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "book:cet4"
+  },
+  "connie": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "康妮（女子名）",
+          "en": "a female given name"
+        },
+        "sentences": [
+          {
+            "en": "Connie is my new neighbor.",
+            "role": "basic",
+            "zh": "康妮是我的新邻居。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkɒni/",
+      "us": "/ˈkɑːni/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "conning": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "欺骗；哄骗（常指骗取钱财）",
+          "en": "cheating or tricking someone, especially to get money"
+        },
+        "sentences": [
+          {
+            "en": "He was conning an old woman out of her savings.",
+            "role": "basic",
+            "zh": "他正在骗一位老太太的积蓄。"
+          },
+          {
+            "en": "The salesman was conning customers with fake discounts, so the store finally fired him.",
+            "role": "ext",
+            "zh": "那个销售员用虚假折扣欺骗顾客，所以商店最终解雇了他。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkɒnɪŋ/",
+      "us": "/ˈkɑːnɪŋ/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "connivance": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "纵容；默许；共谋",
+          "en": "the act of allowing or encouraging wrongdoing by not stopping it or by secretly cooperating"
+        },
+        "sentences": [
+          {
+            "en": "The manager was accused of connivance in the theft.",
+            "role": "basic",
+            "zh": "经理被指控纵容这起盗窃。"
+          },
+          {
+            "en": "The report criticized the government's connivance in illegal logging.",
+            "role": "ext",
+            "zh": "报告批评政府纵容非法伐木。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kəˈnaɪvəns/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "connive": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "纵容；默许；共谋",
+          "en": "to allow or secretly cooperate in something wrong or illegal"
+        },
+        "sentences": [
+          {
+            "en": "The manager connived at the workers' cheating.",
+            "role": "basic",
+            "zh": "经理默许了工人们的作弊行为。"
+          },
+          {
+            "en": "Some officials were accused of conniving with the company to hide the pollution.",
+            "role": "ext",
+            "zh": "一些官员被指控与该公司共谋隐瞒污染问题。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kəˈnaɪv/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "connived": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "密谋；共谋；纵容",
+          "en": "to secretly cooperate in wrongdoing; to allow something wrong to happen"
+        },
+        "sentences": [
+          {
+            "en": "The two men connived to cheat the old woman.",
+            "role": "basic",
+            "zh": "这两个男人密谋欺骗那位老妇人。"
+          },
+          {
+            "en": "Some officials connived at the illegal trade for years.",
+            "role": "ext",
+            "zh": "一些官员多年来纵容这种非法交易。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kəˈnaɪv/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "connives": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "密谋；纵容；默许（常与 at 连用）",
+          "en": "to secretly plan something wrong or to allow wrongdoing by not stopping it"
+        },
+        "sentences": [
+          {
+            "en": "He connives with his friends to cheat in the game.",
+            "role": "basic",
+            "zh": "他和朋友们密谋在游戏中作弊。"
+          },
+          {
+            "en": "Some officials connive at illegal activities for personal gain.",
+            "role": "ext",
+            "zh": "一些官员为了个人利益纵容非法活动。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kəˈnaɪv/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "conniving": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "诡计多端的；狡诈的",
+          "en": "secretly planning something dishonest or harmful"
+        },
+        "sentences": [
+          {
+            "en": "He is a conniving man who always tries to trick others.",
+            "role": "basic",
+            "zh": "他是个诡计多端的人，总是想方设法欺骗别人。"
+          },
+          {
+            "en": "The conniving manager manipulated the team into covering up his mistakes.",
+            "role": "ext",
+            "zh": "那个狡诈的经理操纵团队替他掩盖错误。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kəˈnaɪvɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "connoisseur": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鉴识家；内行；鉴赏家",
+          "en": "a person who knows a lot about and can judge the quality of something, especially art, food, or wine"
+        },
+        "sentences": [
+          {
+            "en": "She is a connoisseur of Chinese tea.",
+            "role": "basic",
+            "zh": "她是一位中国茶鉴赏家。"
+          },
+          {
+            "en": "As a connoisseur of modern art, he can tell a genuine painting from a copy at a glance.",
+            "role": "ext",
+            "zh": "作为现代艺术鉴赏家，他一眼就能分辨出真迹和仿品。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌkɒnəˈsɜː(r)/",
+      "us": "/ˌkɑːnəˈsɜːr/"
+    },
+    "topic": "arts",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "connoisseurs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鉴赏家；行家（尤指对艺术、美食、酒等有鉴赏力的人）",
+          "en": "people who know a lot about and have refined taste in a particular subject, especially art, food, or wine"
+        },
+        "sentences": [
+          {
+            "en": "The museum invited several connoisseurs to judge the paintings.",
+            "role": "basic",
+            "zh": "博物馆邀请了几位鉴赏家来评判这些画作。"
+          },
+          {
+            "en": "Although the restaurant is small, it attracts connoisseurs from all over the country who appreciate its carefully prepared dishes.",
+            "role": "ext",
+            "zh": "尽管这家餐厅很小，却吸引了全国各地欣赏其精心烹制菜肴的行家。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌkɒnəˈsɜːz/",
+      "us": "/ˌkɑːnəˈsɜːrz/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "connotation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "(词或名字的)内涵意义，隐含意义，联想意义",
+          "en": "an idea or feeling that a word or name suggests in addition to its literal meaning"
+        },
+        "sentences": [
+          {
+            "en": "The word \"home\" has a warm connotation for many people.",
+            "role": "basic",
+            "zh": "“家”这个词对许多人来说带有温暖的联想意义。"
+          },
+          {
+            "en": "Because the term carries a negative connotation, the company avoided using it in its advertising.",
+            "role": "ext",
+            "zh": "由于这个词带有负面含义，公司在广告中避免使用它。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌkɒnəˈteɪʃn/",
+      "us": "/ˌkɑnəˈteɪʃn/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "connotations": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "含义，内涵（尤指言外之意）",
+          "en": "an idea or feeling that a word suggests in addition to its literal meaning"
+        },
+        "sentences": [
+          {
+            "en": "The word \"home\" has warm connotations for many people.",
+            "role": "basic",
+            "zh": "“家”这个词对许多人来说带有温暖的言外之意。"
+          },
+          {
+            "en": "In political speeches, the word \"reform\" often carries positive connotations, but its meaning depends on who is speaking.",
+            "role": "ext",
+            "zh": "在政治演讲中，“改革”一词常带有积极的言外之意，但其含义取决于说话者是谁。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌkɒnəˈteɪʃn/",
+      "us": "/ˌkɑːnəˈteɪʃn/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "connote": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "(词或名字)隐含，暗示，使人联想到",
+          "en": "to suggest or imply an additional meaning beyond the literal one"
+        },
+        "sentences": [
+          {
+            "en": "The word \"home\" often connotes warmth and safety.",
+            "role": "basic",
+            "zh": "“家”这个词常常隐含温暖和安全的意思。"
+          },
+          {
+            "en": "In many cultures, the color white connotes purity, but in some it is associated with mourning.",
+            "role": "ext",
+            "zh": "在许多文化中，白色隐含纯洁之意，但在一些文化中却与哀悼相关。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəˈnəʊt/",
+      "us": "/kəˈnoʊt/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "connoted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "暗示；隐含（connote 的过去式和过去分词）",
+          "en": "past tense and past participle of connote: to suggest or imply something in addition to its literal meaning"
+        },
+        "sentences": [
+          {
+            "en": "The word \"home\" connoted warmth and safety to her.",
+            "role": "basic",
+            "zh": "“家”这个词对她来说暗示着温暖和安全。"
+          },
+          {
+            "en": "In that context, his silence connoted agreement rather than indifference.",
+            "role": "ext",
+            "zh": "在那个语境下，他的沉默暗示的是同意，而不是漠不关心。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəˈnəʊtɪd/",
+      "us": "/kəˈnoʊtɪd/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "connotes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "暗示，隐含（某种含义）",
+          "en": "to suggest or imply a meaning in addition to the literal one"
+        },
+        "sentences": [
+          {
+            "en": "The word \"home\" often connotes warmth and safety.",
+            "role": "basic",
+            "zh": "“家”这个词常常暗示温暖和安全。"
+          },
+          {
+            "en": "In many cultures, the color white connotes purity, though its associations vary from place to place.",
+            "role": "ext",
+            "zh": "在许多文化中，白色暗示纯洁，不过它的联想意义因地而异。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəˈnəʊt/",
+      "us": "/kəˈnoʊt/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "connoting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "意味着，暗示（常指词语带有某种隐含意义）",
+          "en": "suggesting or implying an additional meaning beyond the literal one"
+        },
+        "sentences": [
+          {
+            "en": "The word \"home\" is connoting warmth and safety to many people.",
+            "role": "basic",
+            "zh": "“家”这个词对许多人来说意味着温暖和安全。"
+          },
+          {
+            "en": "By connoting a sense of tradition, the old building attracts many visitors.",
+            "role": "ext",
+            "zh": "这座老建筑暗示着一种传统感，因此吸引了许多游客。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəˈnəʊtɪŋ/",
+      "us": "/kəˈnoʊtɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

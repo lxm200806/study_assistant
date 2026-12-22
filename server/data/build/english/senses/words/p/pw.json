@@ -1,0 +1,32 @@
+{
+  "pw": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "密码（password 的缩写）",
+          "en": "short for password; a secret code used to log in or gain access"
+        },
+        "sentences": [
+          {
+            "en": "Please enter your pw to log in.",
+            "role": "basic",
+            "zh": "请输入你的密码登录。"
+          },
+          {
+            "en": "For security, never share your pw with anyone online.",
+            "role": "ext",
+            "zh": "为了安全，千万不要在网上把密码告诉任何人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌpiː ˈdʌbəljuː/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

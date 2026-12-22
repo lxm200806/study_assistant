@@ -1,0 +1,58 @@
+{
+  "suzhou": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "苏州（中国江苏省城市）",
+          "en": "a city in Jiangsu Province, China"
+        },
+        "sentences": [
+          {
+            "en": "Suzhou is famous for its beautiful gardens.",
+            "role": "basic",
+            "zh": "苏州以美丽的园林闻名。"
+          },
+          {
+            "en": "Many visitors take a train from Shanghai to Suzhou to see its canals and old streets.",
+            "role": "ext",
+            "zh": "许多游客从上海乘火车到苏州，参观那里的运河和老街。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌsuːˈdʒəʊ/",
+      "us": "/ˌsuːˈdʒoʊ/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "suzy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "苏西（女子名）",
+          "en": "a female given name"
+        },
+        "sentences": [
+          {
+            "en": "Suzy is my new classmate.",
+            "role": "basic",
+            "zh": "苏西是我的新同学。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsuːzi/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

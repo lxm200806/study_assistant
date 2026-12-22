@@ -1,0 +1,186 @@
+{
+  "foe": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "敌人；仇敌",
+          "en": "an enemy"
+        },
+        "sentences": [
+          {
+            "en": "The knight faced a strong foe.",
+            "role": "basic",
+            "zh": "那位骑士面对一个强大的敌人。"
+          },
+          {
+            "en": "In the debate, she treated every opponent as a political foe rather than a rival with valid ideas.",
+            "role": "ext",
+            "zh": "在辩论中，她把每个对手都当作政治仇敌，而不是持有合理观点的竞争者。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/fəʊ/",
+      "us": "/foʊ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "foes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "敌人；仇敌（foe 的复数）",
+          "en": "enemies; people who are hostile to someone"
+        },
+        "sentences": [
+          {
+            "en": "The soldiers fought bravely against their foes.",
+            "role": "basic",
+            "zh": "士兵们勇敢地与敌人作战。"
+          },
+          {
+            "en": "In the debate, he treated his opponents as foes rather than fellow citizens with different views.",
+            "role": "ext",
+            "zh": "在辩论中，他把对手当作敌人，而不是持有不同观点的同胞。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/fəʊz/",
+      "us": "/foʊz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "foetal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "胎儿的；与胎儿有关的",
+          "en": "relating to a fetus"
+        },
+        "sentences": [
+          {
+            "en": "The doctor checked the foetal heartbeat.",
+            "role": "basic",
+            "zh": "医生检查了胎儿的心跳。"
+          },
+          {
+            "en": "Foetal development is monitored closely during pregnancy.",
+            "role": "ext",
+            "zh": "怀孕期间会密切监测胎儿的发育情况。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfiːtl/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "foetid": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "恶臭的，难闻的",
+          "en": "having a strong, unpleasant smell"
+        },
+        "sentences": [
+          {
+            "en": "The foetid water in the old well smelled terrible.",
+            "role": "basic",
+            "zh": "那口旧井里的水恶臭难闻。"
+          },
+          {
+            "en": "After the flood, a foetid smell rose from the muddy streets and lingered for days.",
+            "role": "ext",
+            "zh": "洪水过后，泥泞的街道上散发出恶臭，持续了好几天。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfəʊtɪd/",
+      "us": "/ˈfoʊtɪd/"
+    },
+    "topic": "environment",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "foetus": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "胎儿",
+          "en": "an unborn baby, especially during the later stages of development"
+        },
+        "sentences": [
+          {
+            "en": "The doctor checked the foetus carefully.",
+            "role": "basic",
+            "zh": "医生仔细检查了胎儿。"
+          },
+          {
+            "en": "During the scan, the parents could see the foetus moving on the screen.",
+            "role": "ext",
+            "zh": "在扫描过程中，父母可以看到胎儿在屏幕上活动。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfiːtəs/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "foetuses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "胎儿（foetus 的复数形式，尤指人类）",
+          "en": "plural of foetus: unborn young of a human or animal, especially a human"
+        },
+        "sentences": [
+          {
+            "en": "The doctor examined the foetuses carefully.",
+            "role": "basic",
+            "zh": "医生仔细检查了这些胎儿。"
+          },
+          {
+            "en": "Scientists studied how the foetuses developed during the final weeks of pregnancy.",
+            "role": "ext",
+            "zh": "科学家研究了这些胎儿在怀孕最后几周是如何发育的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfiːtəsɪz/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

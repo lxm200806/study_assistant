@@ -1,0 +1,425 @@
+{
+  "bake": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "烘烤",
+          "en": "to cook food in a hot oven"
+        },
+        "sentences": [
+          {
+            "en": "We bake a cake with Mum.",
+            "role": "basic",
+            "zh": "我们和妈妈一起烤蛋糕。"
+          },
+          {
+            "en": "Schools can teach children to bake simple foods as part of practical lessons about nutrition and independence.",
+            "role": "ext",
+            "zh": "学校可以教孩子烘焙简单的食物，将其作为营养与独立生活实践课的一部分。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/beɪk/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "baked": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "烤熟的；烘烤的",
+          "en": "cooked by dry heat in an oven"
+        },
+        "sentences": [
+          {
+            "en": "We had baked potatoes for dinner.",
+            "role": "basic",
+            "zh": "我们晚餐吃了烤土豆。"
+          },
+          {
+            "en": "The bakery sells freshly baked bread every morning.",
+            "role": "ext",
+            "zh": "这家面包店每天早上出售新鲜出炉的面包。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "烘；烤（bake 的过去式和过去分词）",
+          "en": "past tense and past participle of bake; cooked by dry heat"
+        },
+        "sentences": [
+          {
+            "en": "She baked a cake for her son's birthday.",
+            "role": "basic",
+            "zh": "她为儿子的生日烤了一个蛋糕。"
+          },
+          {
+            "en": "They baked the fish with lemon and herbs.",
+            "role": "ext",
+            "zh": "他们用柠檬和香草烤了鱼。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/beɪkt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bakelite": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "酚醛树脂；电木",
+          "en": "a hard, heat-resistant plastic made from phenol and formaldehyde, used especially for electrical fittings and handles"
+        },
+        "sentences": [
+          {
+            "en": "The old radio has a brown bakelite case.",
+            "role": "basic",
+            "zh": "这台旧收音机有一个棕色的电木外壳。"
+          },
+          {
+            "en": "Because bakelite does not conduct electricity well, it was widely used for switches and sockets in the early twentieth century.",
+            "role": "ext",
+            "zh": "由于电木不易导电，它在二十世纪初被广泛用于开关和插座。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbeɪkəlaɪt/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "baker": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "面包师；烘焙师",
+          "en": "a person who bakes and sells bread and cakes"
+        },
+        "sentences": [
+          {
+            "en": "The baker makes fresh bread every morning.",
+            "role": "basic",
+            "zh": "这位面包师每天早上都做新鲜面包。"
+          },
+          {
+            "en": "She trained as a baker before opening her own shop.",
+            "role": "ext",
+            "zh": "她在开自己的店之前接受过面包师培训。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbeɪkə(r)/",
+      "us": "/ˈbeɪkər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "book:mse-pet"
+  },
+  "baker's": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "面包房；面包店",
+          "en": "a shop where bread and cakes are baked and sold"
+        },
+        "sentences": [
+          {
+            "en": "I bought a loaf of bread at the baker's.",
+            "role": "basic",
+            "zh": "我在面包店买了一条面包。"
+          },
+          {
+            "en": "The baker's on the corner opens early, so we often stop there for fresh rolls before work.",
+            "role": "ext",
+            "zh": "街角的面包店开门很早，所以我们上班前常去那里买新鲜面包卷。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbeɪkəz/",
+      "us": "/ˈbeɪkərz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bakeries": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "面包店（bakery 的复数）",
+          "en": "plural of bakery: shops where bread and cakes are baked and sold"
+        },
+        "sentences": [
+          {
+            "en": "There are two bakeries on my street.",
+            "role": "basic",
+            "zh": "我住的街上有两家面包店。"
+          },
+          {
+            "en": "Many small bakeries now sell coffee as well as fresh bread.",
+            "role": "ext",
+            "zh": "许多小面包店现在除了新鲜面包，也卖咖啡。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbeɪkəriz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bakers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "面包师（baker 的复数）",
+          "en": "people who bake bread and other baked goods, especially as a job"
+        },
+        "sentences": [
+          {
+            "en": "The bakers start work very early in the morning.",
+            "role": "basic",
+            "zh": "面包师们一大早就开始工作。"
+          },
+          {
+            "en": "Local bakers are working together to reduce food waste by donating unsold bread to charities.",
+            "role": "ext",
+            "zh": "当地面包师们正合作把未售出的面包捐给慈善机构，以减少食物浪费。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbeɪkəz/",
+      "us": "/ˈbeɪkərz/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bakery": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "面包店",
+          "en": "a shop that makes and sells cakes and bread"
+        },
+        "sentences": [
+          {
+            "en": "We bought bread at the bakery.",
+            "role": "basic",
+            "zh": "我们在面包店买了面包。"
+          },
+          {
+            "en": "Small businesses such as bakeries provide local employment and help maintain vibrant neighbourhood shopping areas.",
+            "role": "ext",
+            "zh": "面包店等小企业提供本地就业岗位，也有助于保持社区商业区的活力。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbeɪkəri/"
+    },
+    "topic": "city",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "bakes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "烘；烤",
+          "en": "to cook food in an oven using dry heat"
+        },
+        "sentences": [
+          {
+            "en": "My mother bakes bread every Sunday.",
+            "role": "basic",
+            "zh": "我妈妈每个星期天都烤面包。"
+          },
+          {
+            "en": "This small bakery bakes fresh rolls early every morning for its customers.",
+            "role": "ext",
+            "zh": "这家小面包店每天清晨都为顾客烤新鲜的面包卷。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/beɪks/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bakeware": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "烘烤用具（如烤盘、烤模等）",
+          "en": "containers and tools used for baking, such as baking pans and molds"
+        },
+        "sentences": [
+          {
+            "en": "She keeps her bakeware in the bottom cupboard.",
+            "role": "basic",
+            "zh": "她把烘烤用具放在最下面的橱柜里。"
+          },
+          {
+            "en": "Before making the cake, check that all your bakeware is clean and dry.",
+            "role": "ext",
+            "zh": "做蛋糕之前，检查一下所有烘烤用具是否干净、干燥。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbeɪkweə(r)/",
+      "us": "/ˈbeɪkwer/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "baking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "烘焙；烤制",
+          "en": "the activity or process of cooking food in an oven"
+        },
+        "sentences": [
+          {
+            "en": "Baking is my favorite hobby on weekends.",
+            "role": "basic",
+            "zh": "烘焙是我周末最喜欢的爱好。"
+          },
+          {
+            "en": "She learned baking from her grandmother and now makes bread for the whole family.",
+            "role": "ext",
+            "zh": "她跟祖母学会了烘焙，现在为全家人做面包。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "烘烤的；灼热的",
+          "en": "very hot, or cooked by baking"
+        },
+        "sentences": [
+          {
+            "en": "It is baking hot outside today.",
+            "role": "basic",
+            "zh": "今天外面热得像烤炉一样。"
+          },
+          {
+            "en": "We stayed indoors because the baking heat made it hard to walk in the afternoon.",
+            "role": "ext",
+            "zh": "我们待在室内，因为下午灼热的高温让人很难走路。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "烘；烤（bake 的现在分词/动名词）",
+          "en": "the present participle or gerund of bake: cooking food in an oven"
+        },
+        "sentences": [
+          {
+            "en": "My mother is baking a cake in the kitchen.",
+            "role": "basic",
+            "zh": "我妈妈正在厨房里烤蛋糕。"
+          },
+          {
+            "en": "While the bread was baking, the whole house smelled warm and sweet.",
+            "role": "ext",
+            "zh": "面包烘烤时，整栋房子都弥漫着温暖香甜的气味。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbeɪkɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "baklava": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "果仁蜜糖千层酥（中东、巴尔干等地的甜点）",
+          "en": "a sweet pastry made of layers of thin pastry filled with nuts and soaked in syrup or honey"
+        },
+        "sentences": [
+          {
+            "en": "My aunt made baklava for the party.",
+            "role": "basic",
+            "zh": "我姑姑为聚会做了果仁蜜糖千层酥。"
+          },
+          {
+            "en": "The bakery sells baklava filled with pistachios and walnuts, and it is especially popular during holidays.",
+            "role": "ext",
+            "zh": "这家面包店出售开心果和核桃馅的果仁蜜糖千层酥，在节日期间尤其受欢迎。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbɑːkləvɑː/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

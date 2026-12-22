@@ -1,0 +1,34 @@
+{
+  "coke": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "可乐（尤指可口可乐）",
+          "en": "a sweet brown carbonated drink, especially Coca-Cola"
+        },
+        "sentences": [
+          {
+            "en": "I drink Coke with lunch.",
+            "role": "basic",
+            "zh": "我午餐时喝可乐。"
+          },
+          {
+            "en": "Could you get me a can of coke from the fridge?",
+            "role": "ext",
+            "zh": "你能从冰箱里给我拿一罐可乐吗？"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəʊk/",
+      "us": "/koʊk/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  }
+}

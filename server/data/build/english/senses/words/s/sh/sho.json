@@ -1,0 +1,6659 @@
+{
+  "shoal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鱼群；浅水处",
+          "en": "a large group of fish swimming together; a shallow area in water"
+        },
+        "sentences": [
+          {
+            "en": "A shoal of small fish swam past the boat.",
+            "role": "basic",
+            "zh": "一群小鱼游过了船边。"
+          },
+          {
+            "en": "The captain slowed the boat because the water near the shore was full of shoals.",
+            "role": "ext",
+            "zh": "船长放慢了船速，因为岸边水域布满了浅滩。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "（鱼）成群游动；（使）变浅",
+          "en": "to swim together in a large group, especially of fish; to become or make shallow"
+        },
+        "sentences": [
+          {
+            "en": "The fish shoal near the rocks in summer.",
+            "role": "basic",
+            "zh": "夏天，鱼群在岩石附近成群游动。"
+          },
+          {
+            "en": "As the river shoals, boats must move more carefully.",
+            "role": "ext",
+            "zh": "随着河水变浅，船只必须更加小心地行驶。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ʃəʊl/",
+      "us": "/ʃoʊl/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoals": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "浅滩（shoal 的复数形式），尤指海中或河口处水浅的地方",
+          "en": "shallow areas in the sea or at the mouth of a river (plural of shoal)"
+        },
+        "sentences": [
+          {
+            "en": "The boat moved slowly through the shoals near the river mouth.",
+            "role": "basic",
+            "zh": "小船缓缓穿过河口附近的浅滩。"
+          },
+          {
+            "en": "Fishermen know these shoals well, so they avoid sailing through them at low tide.",
+            "role": "ext",
+            "zh": "渔民很熟悉这些浅滩，所以他们在退潮时避免从那里航行。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ʃəʊlz/",
+      "us": "/ʃoʊlz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shock": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使震惊；使震动",
+          "en": "to surprise or upset someone suddenly"
+        },
+        "sentences": [
+          {
+            "en": "The loud bang can shock the dog.",
+            "role": "basic",
+            "zh": "巨大的响声会使狗受到惊吓。"
+          },
+          {
+            "en": "Moving abroad can cause culture shock, particularly when everyday customs differ greatly from those at home.",
+            "role": "ext",
+            "zh": "移居国外可能带来文化冲击，尤其是当日常习俗与本国差异很大时。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ʃɒk/",
+      "us": "/ʃɑːk/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "shocked": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "震惊的；惊愕的",
+          "en": "Very surprised and upset by something unexpected."
+        },
+        "sentences": [
+          {
+            "en": "I was shocked to find water flooding the kitchen.",
+            "role": "basic",
+            "zh": "发现厨房里到处是水，我惊呆了。"
+          },
+          {
+            "en": "Residents were shocked by the sudden closure of the only hospital serving their rural community.",
+            "role": "ext",
+            "zh": "当地居民对唯一服务于他们乡村社区的医院突然关闭感到震惊。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ʃɒkt/",
+      "us": "/ʃɑːkt/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "shocker": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "令人震惊的人或事；耸人听闻的故事（或新闻）",
+          "en": "a person or thing that shocks people; a shocking story or piece of news"
+        },
+        "sentences": [
+          {
+            "en": "The ending of the film was a real shocker.",
+            "role": "basic",
+            "zh": "这部电影的结局真是令人震惊。"
+          },
+          {
+            "en": "The newspaper published a shocker about the mayor's secret meetings.",
+            "role": "ext",
+            "zh": "这家报纸刊登了一则关于市长秘密会面的耸人听闻的报道。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɒkə(r)/",
+      "us": "/ˈʃɑːkər/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shockers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "令人震惊的人或事（shocker 的复数）",
+          "en": "people or things that shock or surprise people"
+        },
+        "sentences": [
+          {
+            "en": "The two shockers in the news surprised everyone.",
+            "role": "basic",
+            "zh": "新闻里的两件惊人事件让所有人都很吃惊。"
+          },
+          {
+            "en": "The final results were full of shockers, with several favorites losing early.",
+            "role": "ext",
+            "zh": "最终结果充满意外，几位热门选手早早出局。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɒkəz/",
+      "us": "/ˈʃɑːkərz/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shocking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "令人震惊的；使人不快的",
+          "en": "causing shock or disgust; very surprising and upsetting"
+        },
+        "sentences": [
+          {
+            "en": "The news of the accident was shocking.",
+            "role": "basic",
+            "zh": "事故的消息令人震惊。"
+          },
+          {
+            "en": "It is shocking that so many children still live in poverty.",
+            "role": "ext",
+            "zh": "这么多儿童仍然生活在贫困中，令人震惊。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɒkɪŋ/",
+      "us": "/ˈʃɑːkɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "book:mse-pet"
+  },
+  "shockingly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "令人震惊地；惊人地",
+          "en": "in a way that causes surprise or shock; extremely"
+        },
+        "sentences": [
+          {
+            "en": "The news was shockingly bad.",
+            "role": "basic",
+            "zh": "这个消息糟糕得令人震惊。"
+          },
+          {
+            "en": "The report showed that the river was shockingly polluted.",
+            "role": "ext",
+            "zh": "报告显示这条河污染得令人震惊。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɒkɪŋli/",
+      "us": "/ˈʃɑːkɪŋli/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shocks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "震动；震惊；电击；冲击",
+          "en": "sudden violent movements, strong feelings of surprise, electric shocks, or impacts"
+        },
+        "sentences": [
+          {
+            "en": "The earthquake caused strong shocks across the city.",
+            "role": "basic",
+            "zh": "地震在整个城市引发了强烈的震动。"
+          },
+          {
+            "en": "The news of the factory closure sent shocks through the local community.",
+            "role": "ext",
+            "zh": "工厂关闭的消息在当地社区引起了震动。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ʃɒks/",
+      "us": "/ʃɑːks/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shod": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "穿着…鞋的；给…钉蹄铁的（shoe 的过去分词）",
+          "en": "wearing shoes of a specified kind; having horseshoes fitted (past participle of shoe)"
+        },
+        "sentences": [
+          {
+            "en": "The children were shod in bright rain boots.",
+            "role": "basic",
+            "zh": "孩子们穿着鲜艳的雨靴。"
+          },
+          {
+            "en": "The horses were shod before the long mountain ride.",
+            "role": "ext",
+            "zh": "在长途山地骑行前，这些马都钉了蹄铁。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ʃɒd/",
+      "us": "/ʃɑːd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoddier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更粗糙的；更劣质的",
+          "en": "comparative of shoddy: of poorer quality or workmanship"
+        },
+        "sentences": [
+          {
+            "en": "This bag is shoddier than the one I bought last year.",
+            "role": "basic",
+            "zh": "这个包比我去年买的那个更劣质。"
+          },
+          {
+            "en": "The second batch of shoes was shoddier, with loose stitching and thin soles.",
+            "role": "ext",
+            "zh": "第二批鞋更粗糙，缝线松散，鞋底也很薄。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɒdiə(r)/",
+      "us": "/ˈʃɑːdiər/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoddiest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最粗制滥造的；最劣质的",
+          "en": "superlative of shoddy: of the worst quality or workmanship"
+        },
+        "sentences": [
+          {
+            "en": "This is the shoddiest bag I have ever bought.",
+            "role": "basic",
+            "zh": "这是我买过的最劣质的包。"
+          },
+          {
+            "en": "After comparing all the samples, the inspector said this batch was the shoddiest work he had seen in years.",
+            "role": "ext",
+            "zh": "比较了所有样品后，检查员说这批货是他多年来见过的最粗制滥造的。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɒdiɪst/",
+      "us": "/ˈʃɑːdiɪst/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoddily": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "粗劣地；马虎地",
+          "en": "in a careless, poor-quality way"
+        },
+        "sentences": [
+          {
+            "en": "The shelf was shoddily made and broke after a week.",
+            "role": "basic",
+            "zh": "这个架子做得很粗劣，一周后就坏了。"
+          },
+          {
+            "en": "The report was shoddily researched, with several obvious errors.",
+            "role": "ext",
+            "zh": "这份报告研究得很马虎，有几处明显错误。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɒdɪli/",
+      "us": "/ˈʃɑːdɪli/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoddy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "劣质的；粗制滥造的",
+          "en": "badly made or of poor quality"
+        },
+        "sentences": [
+          {
+            "en": "The shoddy shoes fell apart.",
+            "role": "basic",
+            "zh": "那双劣质的鞋子散架了。"
+          },
+          {
+            "en": "Customers complained about the shoddy workmanship of the furniture.",
+            "role": "ext",
+            "zh": "顾客抱怨这件家具做工粗劣。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɒdi/",
+      "us": "/ˈʃɑːdi/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "shoe": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鞋",
+          "en": "a covering for the foot, usually made of leather or other material"
+        },
+        "sentences": [
+          {
+            "en": "This shoe is too small.",
+            "role": "basic",
+            "zh": "这只鞋太小了。"
+          },
+          {
+            "en": "Comfortable shoes are essential for workers who spend most of their working day standing.",
+            "role": "ext",
+            "zh": "对于工作时大部分时间都站着的员工来说，舒适的鞋子至关重要。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʃuː/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "shoe-box": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鞋盒",
+          "en": "a box for holding or storing shoes"
+        },
+        "sentences": [
+          {
+            "en": "I keep my old photos in a shoe-box.",
+            "role": "basic",
+            "zh": "我把旧照片放在一个鞋盒里。"
+          },
+          {
+            "en": "After moving house, she used an empty shoe-box to store small tools and cables.",
+            "role": "ext",
+            "zh": "搬家后，她用空鞋盒存放小工具和电线。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃuː bɒks/",
+      "us": "/ˈʃuː bɑːks/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoebox": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鞋盒；装鞋的盒子",
+          "en": "a box for holding shoes"
+        },
+        "sentences": [
+          {
+            "en": "I keep my old photos in a shoebox.",
+            "role": "basic",
+            "zh": "我把旧照片放在一个鞋盒里。"
+          },
+          {
+            "en": "She stored the letters in a shoebox under her bed.",
+            "role": "ext",
+            "zh": "她把那些信存放在床下的一个鞋盒里。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃuːbɒks/",
+      "us": "/ˈʃuːbɑːks/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "穿鞋的；穿着鞋的",
+          "en": "wearing shoes"
+        },
+        "sentences": [
+          {
+            "en": "The children were shoed and ready to go outside.",
+            "role": "basic",
+            "zh": "孩子们穿好了鞋，准备出门。"
+          },
+          {
+            "en": "Unlike the barefoot runners, the shoed athletes wore lightweight trainers for the long race.",
+            "role": "ext",
+            "zh": "与赤脚跑步者不同，穿鞋的运动员为长跑穿了轻便运动鞋。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʃuːd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoehorn": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鞋拔",
+          "en": "a curved tool used to help put on shoes"
+        },
+        "sentences": [
+          {
+            "en": "I use a shoehorn to put on my tight shoes.",
+            "role": "basic",
+            "zh": "我用鞋拔穿紧鞋子。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "把…硬塞进；强行安排",
+          "en": "to force something into a small space or into a schedule"
+        },
+        "sentences": [
+          {
+            "en": "He shoehorned his books into the small bag.",
+            "role": "basic",
+            "zh": "他把书硬塞进了那个小包里。"
+          },
+          {
+            "en": "The manager shoehorned an extra meeting into an already busy afternoon.",
+            "role": "ext",
+            "zh": "经理在已经排满的下午硬塞进了一场额外的会议。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃuːhɔːn/",
+      "us": "/ˈʃuːhɔːrn/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoehorned": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "强行塞入；硬挤入；勉强安排进",
+          "en": "to force something into a space or situation where it does not fit easily"
+        },
+        "sentences": [
+          {
+            "en": "He shoehorned his old bike into the small storage room.",
+            "role": "basic",
+            "zh": "他把旧自行车硬塞进了小储藏室。"
+          },
+          {
+            "en": "The editor shoehorned an extra paragraph into the already crowded page.",
+            "role": "ext",
+            "zh": "编辑把额外的一段硬塞进了已经排得很满的页面。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃuːhɔːnd/",
+      "us": "/ˈʃuːhɔːrnd/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoehorning": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "强行挤进；硬塞；生搬硬套",
+          "en": "the act of forcing something into a place or situation where it does not fit naturally"
+        },
+        "sentences": [
+          {
+            "en": "The shoehorning of too many people into one small room made everyone uncomfortable.",
+            "role": "basic",
+            "zh": "把太多人硬塞进一个小房间，让每个人都感到不舒服。"
+          },
+          {
+            "en": "Critics argued that the shoehorning of new regulations into the existing system would create more problems than it solved.",
+            "role": "ext",
+            "zh": "批评者认为，把新规定生搬硬套进现有体系会造成的问题比解决的还多。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃuːhɔːnɪŋ/",
+      "us": "/ˈʃuːhɔːrnɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoehorns": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鞋拔子",
+          "en": "a curved tool used to help put on shoes"
+        },
+        "sentences": [
+          {
+            "en": "I use a shoehorn to put on my tight shoes.",
+            "role": "basic",
+            "zh": "我用鞋拔子穿紧鞋。"
+          },
+          {
+            "en": "The hotel provided a shoehorn in the closet for guests.",
+            "role": "ext",
+            "zh": "酒店在衣柜里为客人准备了一个鞋拔子。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃuːhɔːn/",
+      "us": "/ˈʃuːhɔːrn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoeing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "给马钉蹄铁；装蹄铁",
+          "en": "the act or process of fitting horseshoes to a horse"
+        },
+        "sentences": [
+          {
+            "en": "Shoeing a horse takes skill and patience.",
+            "role": "basic",
+            "zh": "给马钉蹄铁需要技巧和耐心。"
+          },
+          {
+            "en": "The farrier checked the horse's hooves carefully before shoeing it.",
+            "role": "ext",
+            "zh": "蹄铁匠在给马装蹄铁前仔细检查了它的蹄子。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃuːɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoelace": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鞋带",
+          "en": "a thin cord used to tie a shoe"
+        },
+        "sentences": [
+          {
+            "en": "My shoelace is untied.",
+            "role": "basic",
+            "zh": "我的鞋带松了。"
+          },
+          {
+            "en": "He stopped to tie his shoelace before running across the street.",
+            "role": "ext",
+            "zh": "他在跑过马路前停下来系鞋带。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃuːleɪs/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoelaces": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鞋带（复数）",
+          "en": "the strings used to tie shoes"
+        },
+        "sentences": [
+          {
+            "en": "My shoelaces are untied.",
+            "role": "basic",
+            "zh": "我的鞋带松开了。"
+          },
+          {
+            "en": "He stopped to tie his shoelaces before running across the street.",
+            "role": "ext",
+            "zh": "他停下来系好鞋带，然后跑过马路。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃuːleɪsɪz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoemaker": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鞋匠；制鞋工人",
+          "en": "a person who makes or repairs shoes"
+        },
+        "sentences": [
+          {
+            "en": "The shoemaker repaired my old shoes.",
+            "role": "basic",
+            "zh": "鞋匠修好了我的旧鞋。"
+          },
+          {
+            "en": "In the small town, the shoemaker's shop has been passed down through three generations.",
+            "role": "ext",
+            "zh": "在这个小镇上，鞋匠的店铺已经传承了三代。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃuːmeɪkə(r)/",
+      "us": "/ˈʃuːmeɪkər/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoemakers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "制鞋匠；鞋匠（shoemaker 的复数）",
+          "en": "people who make shoes, especially as a job"
+        },
+        "sentences": [
+          {
+            "en": "The shoemakers in this town make shoes by hand.",
+            "role": "basic",
+            "zh": "这个镇上的鞋匠手工制作鞋子。"
+          },
+          {
+            "en": "Before the factory opened, local shoemakers repaired and made shoes for people in the village.",
+            "role": "ext",
+            "zh": "工厂开办之前，当地的鞋匠为村里的人修补和制作鞋子。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃuːmeɪkəz/",
+      "us": "/ˈʃuːmeɪkərz/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鞋（复数）",
+          "en": "footwear worn to protect and comfort the feet"
+        },
+        "sentences": [
+          {
+            "en": "I need to buy a new pair of shoes for school.",
+            "role": "basic",
+            "zh": "我需要为上学买一双新鞋。"
+          },
+          {
+            "en": "These running shoes are designed for long-distance training.",
+            "role": "ext",
+            "zh": "这些跑鞋是为长距离训练设计的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʃuːz/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "book:mse-ket"
+  },
+  "shoestring": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鞋带",
+          "en": "a thin cord used to tie a shoe"
+        },
+        "sentences": [
+          {
+            "en": "My shoestring is broken.",
+            "role": "basic",
+            "zh": "我的鞋带断了。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "小本经营的；资金极少的",
+          "en": "operated or done with very little money"
+        },
+        "sentences": [
+          {
+            "en": "They started the business on a shoestring and slowly built it into a successful company.",
+            "role": "ext",
+            "zh": "他们靠极少的资金创业，并慢慢把它发展成一家成功的公司。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃuːstrɪŋ/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoestrings": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鞋带（shoestring 的复数）",
+          "en": "thin cords used to tie shoes; plural of shoestring"
+        },
+        "sentences": [
+          {
+            "en": "My shoestrings are too long.",
+            "role": "basic",
+            "zh": "我的鞋带太长了。"
+          },
+          {
+            "en": "He replaced the worn shoestrings before the long hike.",
+            "role": "ext",
+            "zh": "长途徒步前，他换掉了磨损的鞋带。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃuːstrɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shogun": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（日本历史上的）幕府将军",
+          "en": "a military ruler of Japan during the shogunate period"
+        },
+        "sentences": [
+          {
+            "en": "The shogun ruled Japan for many years.",
+            "role": "basic",
+            "zh": "这位幕府将军统治日本多年。"
+          },
+          {
+            "en": "During the Edo period, the shogun held great political power while the emperor remained a symbolic figure.",
+            "role": "ext",
+            "zh": "在江户时代，幕府将军掌握很大的政治权力，而天皇则保持象征性地位。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊɡʌn/",
+      "us": "/ˈʃoʊɡʌn/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoguns": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "幕府将军",
+          "en": "a military ruler of Japan in the past"
+        },
+        "sentences": [
+          {
+            "en": "The shoguns ruled Japan for many years.",
+            "role": "basic",
+            "zh": "幕府将军统治日本多年。"
+          },
+          {
+            "en": "Historians often compare the power of shoguns with that of emperors.",
+            "role": "ext",
+            "zh": "历史学家常把幕府将军的权力与天皇的权力作比较。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊ.ɡʌn/",
+      "us": "/ˈʃoʊ.ɡʌn/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shonda": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "肖恩达（女子名）",
+          "en": "a female given name"
+        },
+        "sentences": [
+          {
+            "en": "Shonda is my new neighbor.",
+            "role": "basic",
+            "zh": "肖恩达是我的新邻居。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɒndə/",
+      "us": "/ˈʃɑːndə/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shone": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "照耀；发光（shine 的过去式）",
+          "en": "past tense of shine; gave out or reflected light"
+        },
+        "sentences": [
+          {
+            "en": "The sun shone brightly in the morning.",
+            "role": "basic",
+            "zh": "早晨阳光灿烂。"
+          },
+          {
+            "en": "Her eyes shone with excitement when she heard the news.",
+            "role": "ext",
+            "zh": "听到这个消息时，她的眼睛因兴奋而闪闪发光。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ʃɒn/",
+      "us": "/ʃoʊn/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoo": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "嘘走；赶走（动物或人）",
+          "en": "to make an animal or person go away by saying 'shoo' or waving"
+        },
+        "sentences": [
+          {
+            "en": "She shooed the cat away from the table.",
+            "role": "basic",
+            "zh": "她把猫从桌子旁赶走了。"
+          },
+          {
+            "en": "The farmer shooed the chickens back into the yard before the storm arrived.",
+            "role": "ext",
+            "zh": "暴风雨来临前，农夫把鸡赶回了院子里。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʃuː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoo-in": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "稳操胜券的人（或事）；十拿九稳的获胜者",
+          "en": "a person or thing that is almost certain to win or succeed"
+        },
+        "sentences": [
+          {
+            "en": "With her experience, she is a shoo-in for the job.",
+            "role": "basic",
+            "zh": "凭她的经验，她稳拿这份工作。"
+          },
+          {
+            "en": "After winning the first two rounds, the defending champion became a shoo-in for the final.",
+            "role": "ext",
+            "zh": "赢下前两轮后，卫冕冠军几乎稳进决赛。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃuː ɪn/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoo-ins": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "稳操胜券的人或事物；笃定当选者",
+          "en": "a person or thing that is certain to win or succeed"
+        },
+        "sentences": [
+          {
+            "en": "She is a shoo-in for the job.",
+            "role": "basic",
+            "zh": "她肯定能得到这份工作。"
+          },
+          {
+            "en": "After such a strong season, the team is a shoo-in for the championship.",
+            "role": "ext",
+            "zh": "经历了如此强劲的一个赛季后，这支球队稳拿冠军。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃuː ɪn/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shooed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "嘘（用“嘘”声或挥手等把动物或人赶走）；shooed 是 shoo 的过去式和过去分词",
+          "en": "to drive away an animal or person by saying 'shoo' or waving; shooed is the past tense and past participle of shoo"
+        },
+        "sentences": [
+          {
+            "en": "She shooed the cat away from the table.",
+            "role": "basic",
+            "zh": "她把猫从桌边赶走了。"
+          },
+          {
+            "en": "The farmer shooed the birds out of the field before planting the seeds.",
+            "role": "ext",
+            "zh": "农民在播种前把鸟赶出了田地。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʃuːd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shooing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用“嘘”声赶走（shoo 的现在分词/动名词）",
+          "en": "the present participle or gerund of shoo: driving someone or something away by saying 'shoo' or waving"
+        },
+        "sentences": [
+          {
+            "en": "She is shooing the cat away from the table.",
+            "role": "basic",
+            "zh": "她正用“嘘”声把猫从桌边赶走。"
+          },
+          {
+            "en": "After shooing the birds off the roof, he went back inside.",
+            "role": "ext",
+            "zh": "把鸟从屋顶赶走后，他回到了屋里。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃuːɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shook": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "摇动；颤抖（shake 的过去式）",
+          "en": "past tense of shake; moved or trembled quickly"
+        },
+        "sentences": [
+          {
+            "en": "She shook the bottle before opening it.",
+            "role": "basic",
+            "zh": "她打开瓶子前先摇了摇。"
+          },
+          {
+            "en": "The news shook the whole community, and people talked about it for days.",
+            "role": "ext",
+            "zh": "这个消息震动了整个社区，人们议论了好几天。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "可装配成木箱的部件；一捆",
+          "en": "a set of parts for making a wooden box; a bundle"
+        },
+        "sentences": [
+          {
+            "en": "The workers packed the shooks in the corner of the warehouse.",
+            "role": "basic",
+            "zh": "工人们把木箱部件堆放在仓库的角落里。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "受到严重打击的；心绪不宁的",
+          "en": "deeply upset or affected by something bad"
+        },
+        "sentences": [
+          {
+            "en": "He looked shook after the accident.",
+            "role": "basic",
+            "zh": "事故发生后，他看起来心神不宁。"
+          },
+          {
+            "en": "She was still shook by the sudden news and could not focus on her work.",
+            "role": "ext",
+            "zh": "她仍被这个突如其来的消息弄得心神不宁，无法专心工作。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʃʊk/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoos": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用“嘘”声或挥手赶走（人或动物）",
+          "en": "to make a person or animal go away by saying 'shoo' or waving your hands"
+        },
+        "sentences": [
+          {
+            "en": "She shoos the cat off the table.",
+            "role": "basic",
+            "zh": "她把猫从桌子上赶走。"
+          },
+          {
+            "en": "The farmer shoos the birds away from the young plants every morning.",
+            "role": "ext",
+            "zh": "农夫每天早上都把鸟从幼苗旁赶走。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʃuːz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shooshed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发出嘘声让人安静；用嘘声赶走",
+          "en": "to say 'shoo' to make someone or something go away or be quiet"
+        },
+        "sentences": [
+          {
+            "en": "The mother shooed the children out of the kitchen.",
+            "role": "basic",
+            "zh": "母亲把孩子们嘘出了厨房。"
+          },
+          {
+            "en": "She shooed the cat away from the dinner table.",
+            "role": "ext",
+            "zh": "她把猫从餐桌旁赶走了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʃuːd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoot": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "开枪；射击",
+          "en": "to fire a gun or other weapon"
+        },
+        "sentences": [
+          {
+            "en": "The police officer had to shoot the tire to stop the car.",
+            "role": "basic",
+            "zh": "警察不得不开枪打爆轮胎来让车停下。"
+          },
+          {
+            "en": "Film crews often shoot documentaries in remote locations to highlight the effects of climate change.",
+            "role": "ext",
+            "zh": "摄制组常在偏远地区拍摄纪录片，以突出气候变化的影响。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʃuːt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "shoot-em-up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "枪战游戏；射击游戏",
+          "en": "a video game in which the player shoots many enemies"
+        },
+        "sentences": [
+          {
+            "en": "My brother likes playing a shoot-em-up on his computer.",
+            "role": "basic",
+            "zh": "我弟弟喜欢在电脑上玩枪战游戏。"
+          },
+          {
+            "en": "The new shoot-em-up is popular among teenagers because of its fast action and simple controls.",
+            "role": "ext",
+            "zh": "这款新的射击游戏因其快节奏的动作和简单的操作而在青少年中很受欢迎。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃuːt əm ʌp/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoot-em-ups": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "射击游戏（通常指以射击敌人为主要玩法的电子游戏）",
+          "en": "video games in which the main activity is shooting enemies"
+        },
+        "sentences": [
+          {
+            "en": "My brother loves playing shoot-em-ups on his computer.",
+            "role": "basic",
+            "zh": "我弟弟喜欢在电脑上玩射击游戏。"
+          },
+          {
+            "en": "Although shoot-em-ups are often criticized for their violence, many players enjoy the fast-paced challenge they offer.",
+            "role": "ext",
+            "zh": "尽管射击游戏常因暴力内容受到批评，许多玩家仍喜欢它们带来的快节奏挑战。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃuːt əm ʌps/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoot-out": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "枪战；交火；（足球等运动的）点球大战，罚点球决胜负",
+          "en": "a fight in which people shoot guns at each other; a way of deciding the winner of a sports game by having players take turns shooting at the goal"
+        },
+        "sentences": [
+          {
+            "en": "The police were called after a shoot-out in the street.",
+            "role": "basic",
+            "zh": "街上发生枪战后，有人报了警。"
+          },
+          {
+            "en": "The final match ended in a shoot-out, and our team won.",
+            "role": "ext",
+            "zh": "决赛以点球大战结束，我们队赢了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃuːt.aʊt/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoot-outs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "点球决胜；加时赛决胜（体育比赛中平局后决定胜负的环节）",
+          "en": "a way of deciding a tied game by a series of shots or attempts"
+        },
+        "sentences": [
+          {
+            "en": "The game ended in a shoot-out, and our team won.",
+            "role": "basic",
+            "zh": "比赛进入了点球决胜，我们队赢了。"
+          },
+          {
+            "en": "After two hours of play, the final was decided by a shoot-out.",
+            "role": "ext",
+            "zh": "经过两个小时的比赛，决赛通过点球决胜分出了胜负。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "枪战；交火",
+          "en": "a fight in which people shoot guns at each other"
+        },
+        "sentences": [
+          {
+            "en": "The police reported a shoot-out in the city center.",
+            "role": "basic",
+            "zh": "警方报告市中心发生了一起枪战。"
+          },
+          {
+            "en": "Several people were injured in the shoot-out between rival groups.",
+            "role": "ext",
+            "zh": "在敌对团体之间的枪战中，有数人受伤。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃuːtˌaʊts/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shooter": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "射手；枪手",
+          "en": "a person who shoots, especially with a gun"
+        },
+        "sentences": [
+          {
+            "en": "The shooter aimed carefully at the target.",
+            "role": "basic",
+            "zh": "射手仔细瞄准了目标。"
+          },
+          {
+            "en": "Police are still looking for the shooter who fired at the crowd.",
+            "role": "ext",
+            "zh": "警方仍在寻找向人群开枪的枪手。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃuːtə(r)/",
+      "us": "/ˈʃuːtər/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shooters": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "射手；射击者；枪手（shooter 的复数）",
+          "en": "people who shoot, especially with a gun; also used in sports for players who shoot"
+        },
+        "sentences": [
+          {
+            "en": "The shooters practiced at the target range.",
+            "role": "basic",
+            "zh": "射手们在靶场练习射击。"
+          },
+          {
+            "en": "The police were looking for the shooters who fled the scene.",
+            "role": "ext",
+            "zh": "警方正在寻找从现场逃离的枪手。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃuːtəz/",
+      "us": "/ˈʃuːtərz/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shooting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "射击；射杀；投篮",
+          "en": "the act of firing a gun or other weapon, or the act of kicking or throwing a ball at a goal"
+        },
+        "sentences": [
+          {
+            "en": "The police are investigating a shooting in the city center.",
+            "role": "basic",
+            "zh": "警方正在调查市中心发生的一起枪击事件。"
+          },
+          {
+            "en": "His shooting was excellent in the second half of the match.",
+            "role": "ext",
+            "zh": "他在比赛下半场的投篮非常出色。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃuːtɪŋ/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "shootings": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "枪击事件（shooting 的复数形式）",
+          "en": "plural of shooting; incidents in which someone is shot with a gun"
+        },
+        "sentences": [
+          {
+            "en": "The news reported several shootings last night.",
+            "role": "basic",
+            "zh": "新闻报道了昨晚发生的几起枪击事件。"
+          },
+          {
+            "en": "The city has introduced stricter gun laws in response to a rise in shootings.",
+            "role": "ext",
+            "zh": "针对枪击事件增多的情况，该市出台了更严格的枪支法律。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃuːtɪŋz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shootout": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "点球大战；枪战",
+          "en": "a penalty shootout in sports, or a gunfight"
+        },
+        "sentences": [
+          {
+            "en": "The match ended in a shootout.",
+            "role": "basic",
+            "zh": "这场比赛以点球大战结束。"
+          },
+          {
+            "en": "After a tense shootout, the home team finally won the cup.",
+            "role": "ext",
+            "zh": "经过一场紧张的点球大战，主队最终赢得了奖杯。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃuːtaʊt/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoots": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "新芽，嫩枝（shoot 的复数）",
+          "en": "new growth on a plant, especially young stems or leaves"
+        },
+        "sentences": [
+          {
+            "en": "The plant has many green shoots in spring.",
+            "role": "basic",
+            "zh": "春天这株植物长出了许多绿色的新芽。"
+          },
+          {
+            "en": "After the rain, fresh shoots appeared along the garden path.",
+            "role": "ext",
+            "zh": "雨后，花园小径旁冒出了嫩芽。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʃuːts/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shop": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "商店，店铺",
+          "en": "a place where you can buy goods or services"
+        },
+        "sentences": [
+          {
+            "en": "We buy milk at the shop.",
+            "role": "basic",
+            "zh": "我们在商店买牛奶。"
+          },
+          {
+            "en": "Independent shops can strengthen local economies by creating jobs and keeping spending within the community.",
+            "role": "ext",
+            "zh": "独立商店可以通过创造就业并让消费留在社区内，促进地方经济。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ʃɒp/",
+      "us": "/ʃɑːp/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "shopaholic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "购物狂；购物成瘾的人",
+          "en": "a person who loves shopping so much that they buy things excessively or compulsively"
+        },
+        "sentences": [
+          {
+            "en": "My sister is a shopaholic who buys new clothes almost every week.",
+            "role": "basic",
+            "zh": "我姐姐是个购物狂，几乎每周都买新衣服。"
+          },
+          {
+            "en": "As a shopaholic, he often regrets buying things he does not really need.",
+            "role": "ext",
+            "zh": "作为一个购物狂，他经常后悔买了自己并不真正需要的东西。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "购物狂的；有购物成瘾倾向的",
+          "en": "relating to or characteristic of a person who shops excessively or compulsively"
+        },
+        "sentences": [
+          {
+            "en": "She has a shopaholic habit of buying something every time she goes out.",
+            "role": "basic",
+            "zh": "她有购物狂的习惯，每次出门都要买点东西。"
+          },
+          {
+            "en": "His shopaholic behavior worried his family because he spent most of his salary on clothes.",
+            "role": "ext",
+            "zh": "他的购物狂行为让家人担心，因为他把大部分工资都花在了衣服上。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌʃɒpəˈhɒlɪk/",
+      "us": "/ˌʃɑːpəˈhɑːlɪk/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shopaholics": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "购物狂（复数）",
+          "en": "people who are addicted to shopping"
+        },
+        "sentences": [
+          {
+            "en": "Shopaholics often buy things they do not need.",
+            "role": "basic",
+            "zh": "购物狂经常买他们不需要的东西。"
+          },
+          {
+            "en": "During the holiday sales, shopaholics may spend far more than they planned.",
+            "role": "ext",
+            "zh": "在节日促销期间，购物狂可能会花掉远超计划的钱。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌʃɒpəˈhɒlɪks/",
+      "us": "/ˌʃɑːpəˈhɑːlɪks/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shopfloor": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "生产场所；车间；一线工作场所",
+          "en": "the area in a factory or workplace where production work is done"
+        },
+        "sentences": [
+          {
+            "en": "The manager walked onto the shopfloor to talk to the workers.",
+            "role": "basic",
+            "zh": "经理走到车间里和工人们交谈。"
+          },
+          {
+            "en": "Safety training is required for everyone who works on the shopfloor.",
+            "role": "ext",
+            "zh": "每个在车间工作的人都必须接受安全培训。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɒpflɔː/",
+      "us": "/ˈʃɑːpflɔːr/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shopkeeper": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "店主；小商店老板",
+          "en": "a person who owns or manages a small shop"
+        },
+        "sentences": [
+          {
+            "en": "The shopkeeper greeted us with a smile.",
+            "role": "basic",
+            "zh": "店主微笑着迎接我们。"
+          },
+          {
+            "en": "As a shopkeeper, she knows most of her customers by name.",
+            "role": "ext",
+            "zh": "作为店主，她能叫出大多数顾客的名字。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɒpkiːpə(r)/",
+      "us": "/ˈʃɑːpkiːpər/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "shopkeepers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "店主；小商店经营者",
+          "en": "a person who owns or runs a small shop"
+        },
+        "sentences": [
+          {
+            "en": "The shopkeeper sells fresh bread every morning.",
+            "role": "basic",
+            "zh": "这位店主每天早上卖新鲜面包。"
+          },
+          {
+            "en": "Local shopkeepers are worried that the new supermarket will take away their customers.",
+            "role": "ext",
+            "zh": "当地的小店主担心新超市会抢走他们的顾客。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɒpkiːpə(r)/",
+      "us": "/ˈʃɑːpkiːpər/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoplift": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在商店行窃；偷窃商店商品",
+          "en": "to steal goods from a shop"
+        },
+        "sentences": [
+          {
+            "en": "He was caught trying to shoplift a bottle of wine.",
+            "role": "basic",
+            "zh": "他试图在商店偷一瓶葡萄酒时被抓住了。"
+          },
+          {
+            "en": "The store installed more cameras to stop people from shoplifting.",
+            "role": "ext",
+            "zh": "这家商店安装了更多摄像头，以防止人们入店行窃。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɒplɪft/",
+      "us": "/ˈʃɑːplɪft/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoplifted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "从商店偷窃（商品）",
+          "en": "stole goods from a shop"
+        },
+        "sentences": [
+          {
+            "en": "He shoplifted a bottle of wine from the supermarket.",
+            "role": "basic",
+            "zh": "他从超市偷了一瓶葡萄酒。"
+          },
+          {
+            "en": "The teenager was caught after she shoplifted several items from a local store.",
+            "role": "ext",
+            "zh": "那个少女从当地一家商店偷了几件商品后被抓。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɒpˌlɪftɪd/",
+      "us": "/ˈʃɑːpˌlɪftɪd/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoplifter": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "商店扒手；在商店里偷东西的人",
+          "en": "a person who steals goods from a shop"
+        },
+        "sentences": [
+          {
+            "en": "The shoplifter was caught by a security guard.",
+            "role": "basic",
+            "zh": "那个商店扒手被保安抓住了。"
+          },
+          {
+            "en": "Store cameras helped the police identify the shoplifter before he left the shopping centre.",
+            "role": "ext",
+            "zh": "商店的摄像头帮助警方在扒手离开购物中心前确认了他的身份。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɒplɪftə(r)/",
+      "us": "/ˈʃɑːplɪftər/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoplifters": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "商店扒手；在商店里偷东西的人",
+          "en": "people who steal goods from shops"
+        },
+        "sentences": [
+          {
+            "en": "The shoplifters were caught by the store manager.",
+            "role": "basic",
+            "zh": "那些商店扒手被商店经理抓住了。"
+          },
+          {
+            "en": "Security cameras helped the police identify the shoplifters who had been targeting small stores.",
+            "role": "ext",
+            "zh": "监控摄像头帮助警方识别出了那些一直针对小商店作案的商店扒手。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɒpˌlɪftəz/",
+      "us": "/ˈʃɑːpˌlɪftɚz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoplifting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "入店行窃；在商店里偷窃商品",
+          "en": "the crime of stealing goods from a shop"
+        },
+        "sentences": [
+          {
+            "en": "The store has cameras to stop shoplifting.",
+            "role": "basic",
+            "zh": "这家商店装有摄像头来防止入店行窃。"
+          },
+          {
+            "en": "Shoplifting costs retailers millions of dollars every year.",
+            "role": "ext",
+            "zh": "入店行窃每年给零售商造成数百万美元的损失。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɒplɪftɪŋ/",
+      "us": "/ˈʃɑːplɪftɪŋ/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoplifts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在商店里偷窃商品",
+          "en": "to steal goods from a shop"
+        },
+        "sentences": [
+          {
+            "en": "He shoplifts snacks from the supermarket.",
+            "role": "basic",
+            "zh": "他从超市偷零食。"
+          },
+          {
+            "en": "The store installed cameras because someone shoplifts there almost every week.",
+            "role": "ext",
+            "zh": "这家商店安装了摄像头，因为几乎每周都有人在那里偷东西。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɒplɪft/",
+      "us": "/ˈʃɑːplɪft/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shopped": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "购物（shop 的过去式和过去分词）",
+          "en": "past tense and past participle of shop; bought things in a store"
+        },
+        "sentences": [
+          {
+            "en": "We shopped for food at the supermarket yesterday.",
+            "role": "basic",
+            "zh": "我们昨天在超市买了食品。"
+          },
+          {
+            "en": "After they shopped around for a cheaper phone plan, they finally chose one that suited their budget.",
+            "role": "ext",
+            "zh": "他们货比三家寻找更便宜的手机套餐后，最终选择了一个符合预算的方案。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ʃɒpt/",
+      "us": "/ʃɑpt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shopper": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "购物者；顾客",
+          "en": "a person who is shopping or who shops regularly"
+        },
+        "sentences": [
+          {
+            "en": "The shopper bought some milk and bread.",
+            "role": "basic",
+            "zh": "这位购物者买了一些牛奶和面包。"
+          },
+          {
+            "en": "Online shoppers often compare prices before buying.",
+            "role": "ext",
+            "zh": "网上购物者常常在购买前比较价格。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɒpə(r)/",
+      "us": "/ˈʃɑːpər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "shoppers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "购物者（shopper 的复数）",
+          "en": "people who are shopping or who shop regularly"
+        },
+        "sentences": [
+          {
+            "en": "The shoppers are looking for cheap clothes.",
+            "role": "basic",
+            "zh": "这些购物者正在寻找便宜的衣服。"
+          },
+          {
+            "en": "On Saturday mornings, the market is crowded with shoppers comparing prices.",
+            "role": "ext",
+            "zh": "周六早上，市场里挤满了比较价格的购物者。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɒpəz/",
+      "us": "/ˈʃɑːpərz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shopping": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "购物，买东西",
+          "en": "the activity of going to shops and buying things"
+        },
+        "sentences": [
+          {
+            "en": "We usually go shopping on Saturday morning.",
+            "role": "basic",
+            "zh": "我们通常在星期六早上去购物。"
+          },
+          {
+            "en": "The growth of online shopping has changed consumer habits and increased demand for home delivery services.",
+            "role": "ext",
+            "zh": "网上购物的发展改变了消费者习惯，也增加了对送货上门服务的需求。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɒpɪŋ/",
+      "us": "/ˈʃɑːpɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "shops": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "商店（shop 的复数形式）",
+          "en": "places where people buy goods or services; the plural of shop"
+        },
+        "sentences": [
+          {
+            "en": "There are many shops on this street.",
+            "role": "basic",
+            "zh": "这条街上有许多商店。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ʃɒps/",
+      "us": "/ʃɑːps/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shopsoiled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在商店陈列久了而略显陈旧的；滞销的",
+          "en": "slightly dirty or damaged from being displayed in a shop for a long time"
+        },
+        "sentences": [
+          {
+            "en": "The shopsoiled book was sold at a lower price.",
+            "role": "basic",
+            "zh": "这本因陈列久了而略显陈旧的書以较低价格出售。"
+          },
+          {
+            "en": "Although the jacket was shopsoiled, it was still in good condition and much cheaper than the new ones.",
+            "role": "ext",
+            "zh": "尽管这件夹克因在店里陈列久了而略显陈旧，但状况仍然良好，而且比新的便宜得多。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɒpˌsɔɪld/",
+      "us": "/ˈʃɑːpˌsɔɪld/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shopworn": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在商店中陈列旧了的；陈旧的",
+          "en": "made to look old or no longer new because of being displayed in a shop; old-fashioned and no longer interesting"
+        },
+        "sentences": [
+          {
+            "en": "The shopworn book was still on the shelf.",
+            "role": "basic",
+            "zh": "那本在商店里陈列旧了的书还在书架上。"
+          },
+          {
+            "en": "After years of repetition, the joke felt shopworn and failed to make anyone laugh.",
+            "role": "ext",
+            "zh": "经过多年重复，这个笑话显得陈旧乏味，没能让任何人发笑。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɒpwɔːn/",
+      "us": "/ˈʃɑːpwɔːrn/"
+    },
+    "topic": "daily",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shore": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "岸；海岸；湖岸",
+          "en": "the land along the edge of the sea, a lake, or another large body of water"
+        },
+        "sentences": [
+          {
+            "en": "We walk on the shore of the lake.",
+            "role": "basic",
+            "zh": "我们在湖岸上散步。"
+          },
+          {
+            "en": "Construction near the shore should be carefully controlled to protect coastal habitats from permanent damage.",
+            "role": "ext",
+            "zh": "应严格管控岸边的建设活动，以保护沿海栖息地免受永久性破坏。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ʃɔː/",
+      "us": "/ʃɔːr/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "shored": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "支撑；用支柱撑住（shore 的过去式和过去分词）",
+          "en": "supported or held up with a shore or prop; past tense and past participle of shore"
+        },
+        "sentences": [
+          {
+            "en": "They shored up the old wall with wooden beams.",
+            "role": "basic",
+            "zh": "他们用木梁支撑住了那堵旧墙。"
+          },
+          {
+            "en": "The damaged roof was shored up before the storm arrived.",
+            "role": "ext",
+            "zh": "暴风雨来临前，受损的屋顶已被支撑加固。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ʃɔːd/",
+      "us": "/ʃɔːrd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoreline": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "海（或湖）滨线；海（或湖）岸线",
+          "en": "the line where a sea or lake meets the land"
+        },
+        "sentences": [
+          {
+            "en": "We walked along the shoreline and looked at the boats.",
+            "role": "basic",
+            "zh": "我们沿着海岸线散步，看着那些船。"
+          },
+          {
+            "en": "Heavy rain caused the shoreline to move closer to the houses.",
+            "role": "ext",
+            "zh": "大雨使海岸线向房屋靠近了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɔːlaɪn/",
+      "us": "/ˈʃɔːrlaɪn/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shorelines": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "海岸线（shoreline 的复数）",
+          "en": "the lines where land meets the sea or a lake; the edges of coasts"
+        },
+        "sentences": [
+          {
+            "en": "The shorelines of the lake are covered with small stones.",
+            "role": "basic",
+            "zh": "湖岸线上铺满了小石子。"
+          },
+          {
+            "en": "Rising sea levels are changing the shorelines of many coastal cities.",
+            "role": "ext",
+            "zh": "海平面上升正在改变许多沿海城市的海岸线。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃɔːrlaɪnz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shores": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "岸；滨（shore 的复数形式）",
+          "en": "the land along the edge of a sea, lake, or other large body of water; plural of shore"
+        },
+        "sentences": [
+          {
+            "en": "The boat moved slowly toward the shores of the lake.",
+            "role": "basic",
+            "zh": "小船慢慢驶向湖岸。"
+          },
+          {
+            "en": "Many tourists visit the shores of the island to watch the sunset.",
+            "role": "ext",
+            "zh": "许多游客来到这座岛的岸边看日落。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ʃɔːz/",
+      "us": "/ʃɔːrz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoring": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "支撑；支撑结构；临时支护",
+          "en": "the act of supporting something, or the supports used to hold something up temporarily"
+        },
+        "sentences": [
+          {
+            "en": "The workers put shoring under the old wall.",
+            "role": "basic",
+            "zh": "工人们在旧墙下面加了支撑。"
+          },
+          {
+            "en": "Engineers used steel shoring to keep the trench safe while they repaired the pipes.",
+            "role": "ext",
+            "zh": "工程师们用钢制支撑结构来确保沟槽安全，以便维修管道。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃɔːrɪŋ/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shorn": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "剪过毛的；剪短的",
+          "en": "having had the wool or hair cut off"
+        },
+        "sentences": [
+          {
+            "en": "The shorn sheep stood quietly in the field.",
+            "role": "basic",
+            "zh": "剪过毛的羊静静地站在田野里。"
+          },
+          {
+            "en": "After the storm, the trees looked shorn of their leaves.",
+            "role": "ext",
+            "zh": "暴风雨过后，树木看起来像被剥光了叶子。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "被剥夺的；失去……的",
+          "en": "deprived of something important"
+        },
+        "sentences": [
+          {
+            "en": "The town was shorn of its main source of income.",
+            "role": "ext",
+            "zh": "这个镇失去了主要收入来源。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ʃɔːn/",
+      "us": "/ʃɔːrn/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "short": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "矮的；短的",
+          "en": "not tall; small from top to bottom, or not long in distance or time"
+        },
+        "sentences": [
+          {
+            "en": "The little boy is short.",
+            "role": "basic",
+            "zh": "那个小男孩个子矮。"
+          },
+          {
+            "en": "Short training courses can help unemployed adults acquire practical skills without committing to several years of study.",
+            "role": "ext",
+            "zh": "短期培训课程能帮助失业成年人获得实用技能，而不必投入数年时间学习。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ʃɔːt/",
+      "us": "/ʃɔːrt/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "short-change": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "少找给…钱；欺骗；亏待；克扣",
+          "en": "to give someone less change than they should receive; to treat someone unfairly or give them less than they deserve"
+        },
+        "sentences": [
+          {
+            "en": "The shopkeeper short-changed me by two dollars.",
+            "role": "basic",
+            "zh": "店主少找了我两美元。"
+          },
+          {
+            "en": "If the company keeps short-changing its workers, many of them will leave.",
+            "role": "ext",
+            "zh": "如果公司继续亏待员工，很多人都会离开。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌʃɔːt ˈtʃeɪndʒ/",
+      "us": "/ˌʃɔːrt ˈtʃeɪndʒ/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "short-changed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被少找零钱的；受到不公平对待的",
+          "en": "given less change than is owed; treated unfairly"
+        },
+        "sentences": [
+          {
+            "en": "I think the shop assistant short-changed me by five yuan.",
+            "role": "basic",
+            "zh": "我觉得店员少找了我五块钱。"
+          },
+          {
+            "en": "After paying for the meal, she checked her change carefully because she suspected she had been short-changed.",
+            "role": "ext",
+            "zh": "付完饭钱后，她仔细检查了找零，因为她怀疑自己被少找了钱。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌʃɔːtˈtʃeɪndʒd/",
+      "us": "/ˌʃɔːrtˈtʃeɪndʒd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "short-changes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "少找零钱；欺骗；少给",
+          "en": "to give someone less change or less than they are owed; to cheat someone"
+        },
+        "sentences": [
+          {
+            "en": "The shopkeeper short-changes customers when he is busy.",
+            "role": "basic",
+            "zh": "店主忙的时候会少找顾客零钱。"
+          },
+          {
+            "en": "If a company short-changes its workers on overtime pay, it can face legal action.",
+            "role": "ext",
+            "zh": "如果公司在加班费上少给员工，可能会面临法律诉讼。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌʃɔːt ˈtʃeɪndʒɪz/",
+      "us": "/ˌʃɔːrt ˈtʃeɪndʒɪz/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "short-changing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "欺骗；短斤缺两；少找零钱",
+          "en": "the act of treating someone unfairly, especially by giving them less than they deserve or by not giving enough change"
+        },
+        "sentences": [
+          {
+            "en": "The shop was accused of short-changing customers.",
+            "role": "basic",
+            "zh": "这家商店被指控欺骗顾客。"
+          },
+          {
+            "en": "Short-changing workers by paying them less than the agreed wage is illegal.",
+            "role": "ext",
+            "zh": "少付工人低于约定工资的钱是违法的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌʃɔːt ˈtʃeɪndʒɪŋ/",
+      "us": "/ˌʃɔːrt ˈtʃeɪndʒɪŋ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "short-circuit": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（使）短路；回避，绕过（某一流程或程序）",
+          "en": "to cause an electrical short circuit; to bypass a normal process or procedure"
+        },
+        "sentences": [
+          {
+            "en": "Water can short-circuit the machine if it gets inside.",
+            "role": "basic",
+            "zh": "如果水进入机器内部，可能会导致短路。"
+          },
+          {
+            "en": "The manager tried to short-circuit the usual approval process to save time.",
+            "role": "ext",
+            "zh": "经理试图绕过通常的审批流程以节省时间。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌʃɔːt ˈsɜːkɪt/",
+      "us": "/ˌʃɔːrt ˈsɜːrkɪt/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "short-circuited": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使短路；发生短路",
+          "en": "to cause or experience a short circuit"
+        },
+        "sentences": [
+          {
+            "en": "The old wire short-circuited and the lights went out.",
+            "role": "basic",
+            "zh": "那根旧电线短路了，灯都灭了。"
+          },
+          {
+            "en": "Water got into the machine and short-circuited the control board.",
+            "role": "ext",
+            "zh": "水进入了机器，导致控制板短路。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌʃɔːt ˈsɜːkɪtɪd/",
+      "us": "/ˌʃɔːrt ˈsɜːrkɪtɪd/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "short-circuiting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "短路；短路操作",
+          "en": "the act or process of causing an electrical short circuit"
+        },
+        "sentences": [
+          {
+            "en": "Short-circuiting can damage the battery.",
+            "role": "basic",
+            "zh": "短路可能会损坏电池。"
+          },
+          {
+            "en": "The technician found that short-circuiting in the old wiring had caused the power failure.",
+            "role": "ext",
+            "zh": "技术员发现旧线路中的短路导致了停电。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌʃɔːtˈsɜːkɪtɪŋ/",
+      "us": "/ˌʃɔːrtˈsɜːrkɪtɪŋ/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "short-circuits": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "短路（short-circuit 的复数形式）",
+          "en": "plural of short-circuit: electrical faults in which current takes an unintended path"
+        },
+        "sentences": [
+          {
+            "en": "The old wires caused short-circuits in the house.",
+            "role": "basic",
+            "zh": "旧电线导致房子里发生了短路。"
+          },
+          {
+            "en": "Heavy rain can lead to short-circuits in outdoor electrical equipment.",
+            "role": "ext",
+            "zh": "大雨可能导致户外电气设备发生短路。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɔːtˌsɜːkɪts/",
+      "us": "/ˈʃɔːrtˌsɜːrkɪts/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "short-handed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "人手不足的",
+          "en": "having fewer workers than are needed"
+        },
+        "sentences": [
+          {
+            "en": "The restaurant was short-handed during the lunch rush.",
+            "role": "basic",
+            "zh": "午餐高峰期，这家餐厅人手不足。"
+          },
+          {
+            "en": "Because the hospital was short-handed, nurses had to work extra shifts.",
+            "role": "ext",
+            "zh": "由于医院人手不足，护士们不得不加班。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌʃɔːtˈhændɪd/",
+      "us": "/ˌʃɔːrtˈhændɪd/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "short-haul": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "短距离的；短程的",
+          "en": "relating to travel over a short distance"
+        },
+        "sentences": [
+          {
+            "en": "We took a short-haul flight to a nearby city.",
+            "role": "basic",
+            "zh": "我们乘坐短途航班去了附近的一座城市。"
+          },
+          {
+            "en": "The airline is adding more short-haul routes to meet growing demand from business travelers.",
+            "role": "ext",
+            "zh": "这家航空公司正在增加更多短途航线，以满足商务旅客日益增长的需求。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɔːt hɔːl/",
+      "us": "/ˈʃɔːrt hɔːl/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "short-listed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "入围的；初步审核通过的",
+          "en": "selected from a larger group as a candidate for final consideration"
+        },
+        "sentences": [
+          {
+            "en": "She was short-listed for the job.",
+            "role": "basic",
+            "zh": "她入围了这份工作的候选名单。"
+          },
+          {
+            "en": "Only five applicants were short-listed after the first round of interviews.",
+            "role": "ext",
+            "zh": "第一轮面试后，只有五名申请者进入了候选名单。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌʃɔːt ˈlɪstɪd/",
+      "us": "/ˌʃɔːrt ˈlɪstɪd/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "short-lived": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "短暂的；昙花一现的",
+          "en": "lasting for only a short time"
+        },
+        "sentences": [
+          {
+            "en": "The short-lived storm passed quickly.",
+            "role": "basic",
+            "zh": "这场短暂的暴风雨很快就过去了。"
+          },
+          {
+            "en": "Their short-lived partnership ended after only one project.",
+            "role": "ext",
+            "zh": "他们的合作仅持续了一个项目便结束了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌʃɔːtˈlɪvd/",
+      "us": "/ˌʃɔːrtˈlɪvd/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "short-range": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "短程的，近程的；（武器或导弹）短射程的",
+          "en": "designed to travel or operate over a short distance"
+        },
+        "sentences": [
+          {
+            "en": "The army used short-range missiles in the exercise.",
+            "role": "basic",
+            "zh": "军队在演习中使用了短程导弹。"
+          },
+          {
+            "en": "Short-range wireless technology makes it easy to connect devices within the same room.",
+            "role": "ext",
+            "zh": "短距离无线技术使同一房间内的设备连接变得很方便。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌʃɔːtˈreɪndʒ/",
+      "us": "/ˌʃɔːrtˈreɪndʒ/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "short-sighted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "近视的；目光短浅的",
+          "en": "unable to see distant objects clearly; lacking long-term judgment"
+        },
+        "sentences": [
+          {
+            "en": "My sister is short-sighted and wears glasses.",
+            "role": "basic",
+            "zh": "我妹妹近视，戴着眼镜。"
+          },
+          {
+            "en": "It would be short-sighted to cut the training budget just to save money this year.",
+            "role": "ext",
+            "zh": "为了今年省钱而削减培训预算，是目光短浅的做法。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌʃɔːt ˈsaɪtɪd/",
+      "us": "/ˌʃɔːrt ˈsaɪtɪd/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "short-sightedness": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "短视；近视（比喻缺乏远见）",
+          "en": "the quality of lacking long-term vision or foresight"
+        },
+        "sentences": [
+          {
+            "en": "His short-sightedness made him miss a good chance.",
+            "role": "basic",
+            "zh": "他的短视让他错过了一个好机会。"
+          },
+          {
+            "en": "The company's short-sightedness led to poor decisions about future investment.",
+            "role": "ext",
+            "zh": "这家公司的短视导致其在未来投资方面做出了糟糕的决定。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌʃɔːtˈsaɪtɪdnəs/",
+      "us": "/ˌʃɔːrtˈsaɪtɪdnəs/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "short-staffed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "人手短缺的；人员不足的",
+          "en": "having fewer workers than are needed"
+        },
+        "sentences": [
+          {
+            "en": "The restaurant is short-staffed today, so service may be slow.",
+            "role": "basic",
+            "zh": "这家餐厅今天人手不足，所以上菜可能会慢。"
+          },
+          {
+            "en": "Because the hospital was short-staffed during the holiday, nurses had to work extra shifts.",
+            "role": "ext",
+            "zh": "由于假期期间医院人手短缺，护士们不得不加班。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌʃɔːtˈstɑːft/",
+      "us": "/ˌʃɔːrtˈstæft/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "short-tempered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "易怒的；脾气暴躁的",
+          "en": "easily becoming angry; having a quick temper"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather is short-tempered, so please be patient with him.",
+            "role": "basic",
+            "zh": "我爷爷脾气暴躁，所以请对他耐心一点。"
+          },
+          {
+            "en": "The short-tempered manager often shouted at his staff over minor mistakes, which made the office atmosphere tense.",
+            "role": "ext",
+            "zh": "那位脾气暴躁的经理常因小错对员工大喊大叫，这让办公室气氛很紧张。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌʃɔːt ˈtempəd/",
+      "us": "/ˌʃɔːrt ˈtempərd/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "short-term": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "短期的",
+          "en": "lasting or having effects for only a limited time"
+        },
+        "sentences": [
+          {
+            "en": "This short-term job will cover my summer expenses.",
+            "role": "basic",
+            "zh": "这份短期工作能支付我暑假期间的开销。"
+          },
+          {
+            "en": "Short-term solutions may reduce immediate pressure but fail to address the underlying causes of unemployment.",
+            "role": "ext",
+            "zh": "短期措施或许能缓解眼前的压力，却无法解决失业的根本原因。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌʃɔːt ˈtɜːm/",
+      "us": "/ˌʃɔːrt ˈtɜːrm/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "word-atlas"
+  },
+  "short-termism": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "短视行为；只顾眼前利益",
+          "en": "the tendency to focus on immediate gains rather than long-term benefits"
+        },
+        "sentences": [
+          {
+            "en": "Short-termism can stop a company from growing.",
+            "role": "basic",
+            "zh": "短视行为可能会阻碍公司发展。"
+          },
+          {
+            "en": "Critics say short-termism in politics makes it hard to solve long-term problems like climate change.",
+            "role": "ext",
+            "zh": "批评者认为，政治上的短视行为使气候变化等长期问题难以解决。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌʃɔːtˈtɜːmɪzəm/",
+      "us": "/ˌʃɔːrtˈtɜːrmɪzəm/"
+    },
+    "topic": "economy",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "short-time": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "短时间的；临时的",
+          "en": "lasting for only a short period of time; temporary"
+        },
+        "sentences": [
+          {
+            "en": "He took a short-time job at a local shop.",
+            "role": "basic",
+            "zh": "他在当地一家商店做了一份短期工作。"
+          },
+          {
+            "en": "During the slow season, the factory put many workers on short-time work to reduce costs.",
+            "role": "ext",
+            "zh": "在淡季，工厂让许多工人做短时工作以降低成本。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌʃɔːt ˈtaɪm/",
+      "us": "/ˌʃɔːrt ˈtaɪm/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "short-wave": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "短波（无线电波）",
+          "en": "a radio wave with a wavelength between about 10 and 100 metres, used for long-distance radio communication"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather listens to short-wave radio at night.",
+            "role": "basic",
+            "zh": "我爷爷晚上听短波收音机。"
+          },
+          {
+            "en": "Because short-wave signals can travel long distances, they are still useful for communication in remote areas.",
+            "role": "ext",
+            "zh": "由于短波信号可以远距离传播，它们在偏远地区的通信中仍然很有用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌʃɔːtˈweɪv/",
+      "us": "/ˌʃɔːrtˈweɪv/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "short-weight": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "售货时缺斤少两",
+          "en": "To give a customer less weight of goods than paid for"
+        },
+        "sentences": [
+          {
+            "en": "The shopkeeper short-weighted my rice by using faulty scales.",
+            "role": "basic",
+            "zh": "店主使用有问题的秤，卖给我的米缺斤少两。"
+          },
+          {
+            "en": "Regular inspections of market scales can prevent traders from short-weighting customers and help maintain confidence in local commerce.",
+            "role": "ext",
+            "zh": "定期检查市场用秤可以防止商贩缺斤少两，并帮助维持消费者对当地商业的信任。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌʃɔːtˈweɪt/",
+      "us": "/ˌʃɔːrtˈweɪt/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "word-atlas"
+  },
+  "shortage": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "短缺；不足",
+          "en": "a situation in which there is not enough of something"
+        },
+        "sentences": [
+          {
+            "en": "A water shortage forced us to take shorter showers.",
+            "role": "basic",
+            "zh": "缺水迫使我们缩短淋浴时间。"
+          },
+          {
+            "en": "A shortage of affordable housing can force essential workers to live far from their workplaces.",
+            "role": "ext",
+            "zh": "可负担住房短缺可能迫使关键岗位的工作人员住在远离工作地点的地方。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɔːtɪdʒ/",
+      "us": "/ˈʃɔːrtɪdʒ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "shortages": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "短缺，不足（shortage 的复数）",
+          "en": "plural of shortage: situations in which there is not enough of something"
+        },
+        "sentences": [
+          {
+            "en": "There were food shortages in the city last winter.",
+            "role": "basic",
+            "zh": "去年冬天这座城市出现了食物短缺。"
+          },
+          {
+            "en": "The report warns that water shortages could become more serious in the coming years.",
+            "role": "ext",
+            "zh": "该报告警告说，未来几年水资源短缺可能会变得更加严重。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɔːtɪdʒɪz/",
+      "us": "/ˈʃɔːrtɪdʒɪz/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shortbread": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "黄油甜酥饼干",
+          "en": "a sweet, crumbly biscuit made with butter, sugar, and flour"
+        },
+        "sentences": [
+          {
+            "en": "My grandmother made shortbread for us.",
+            "role": "basic",
+            "zh": "我奶奶给我们做了黄油甜酥饼干。"
+          },
+          {
+            "en": "She served shortbread with tea while we talked about the trip.",
+            "role": "ext",
+            "zh": "我们聊旅行的时候，她端上黄油甜酥饼干配茶。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɔːtbred/",
+      "us": "/ˈʃɔːrtbred/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shortbreads": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "黄油酥饼（shortbread 的复数形式）",
+          "en": "buttery, crumbly biscuits, especially traditional Scottish ones"
+        },
+        "sentences": [
+          {
+            "en": "These shortbreads are sweet and buttery.",
+            "role": "basic",
+            "zh": "这些黄油酥饼又甜又香。"
+          },
+          {
+            "en": "She served shortbreads with tea when her friends arrived.",
+            "role": "ext",
+            "zh": "朋友们到来时，她端上了黄油酥饼和茶。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɔːtbredz/",
+      "us": "/ˈʃɔːrtbredz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shortcake": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "水果奶油酥饼；黄油甜酥饼干",
+          "en": "a sweet cake or biscuit made with butter and served with fruit and cream"
+        },
+        "sentences": [
+          {
+            "en": "We had strawberry shortcake for dessert.",
+            "role": "basic",
+            "zh": "我们甜点吃了草莓奶油酥饼。"
+          },
+          {
+            "en": "The bakery sells a light shortcake topped with fresh berries and whipped cream.",
+            "role": "ext",
+            "zh": "这家面包店出售一种上面铺有新鲜浆果和打发奶油的松软酥饼。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɔːtkeɪk/",
+      "us": "/ˈʃɔːrtkeɪk/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shortcoming": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "缺点，短处",
+          "en": "a fault or weakness in a person's character or in a system"
+        },
+        "sentences": [
+          {
+            "en": "Impatience is his only shortcoming.",
+            "role": "basic",
+            "zh": "缺乏耐心是他唯一的缺点。"
+          },
+          {
+            "en": "The report points out several shortcomings in the current education system.",
+            "role": "ext",
+            "zh": "这份报告指出了当前教育体系中的几个不足之处。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɔːtkʌmɪŋ/",
+      "us": "/ˈʃɔːrtkʌmɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "shortcomings": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "缺点，短处，不足之处",
+          "en": "faults or weaknesses in a person, system, or plan"
+        },
+        "sentences": [
+          {
+            "en": "Everyone has shortcomings, so we should learn from each other.",
+            "role": "basic",
+            "zh": "每个人都有缺点，所以我们应该互相学习。"
+          },
+          {
+            "en": "The report honestly points out the shortcomings of the current system and suggests practical ways to improve it.",
+            "role": "ext",
+            "zh": "这份报告坦率地指出了现行制度的不足之处，并提出了切实可行的改进办法。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɔːtkʌmɪŋz/",
+      "us": "/ˈʃɔːrtkʌmɪŋz/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shortcrust": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（面团）酥皮的，油酥的",
+          "en": "made with a crumbly pastry dough containing fat and flour"
+        },
+        "sentences": [
+          {
+            "en": "She made a shortcrust pastry for the pie.",
+            "role": "basic",
+            "zh": "她为这个派做了酥皮面团。"
+          },
+          {
+            "en": "The recipe calls for shortcrust pastry, which is easier to handle when chilled.",
+            "role": "ext",
+            "zh": "这个食谱需要酥皮面团，冷藏后更容易操作。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɔːtkrʌst/",
+      "us": "/ˈʃɔːrtkrʌst/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shortcut": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "捷径；近路",
+          "en": "a quicker or more direct way to a place or to achieve something"
+        },
+        "sentences": [
+          {
+            "en": "This path is a shortcut home.",
+            "role": "basic",
+            "zh": "这条小路是回家的近路。"
+          },
+          {
+            "en": "There are no shortcuts to success; you have to work hard.",
+            "role": "ext",
+            "zh": "成功没有捷径，你必须努力。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɔːtkʌt/",
+      "us": "/ˈʃɔːrtkʌt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "shortcuts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "捷径；快捷方式（shortcut 的复数）",
+          "en": "ways of getting somewhere or doing something more quickly; also, computer shortcuts"
+        },
+        "sentences": [
+          {
+            "en": "There are no shortcuts to learning a language.",
+            "role": "basic",
+            "zh": "学习语言没有捷径。"
+          },
+          {
+            "en": "The app offers several shortcuts that save users time when they are working.",
+            "role": "ext",
+            "zh": "这个应用提供几种快捷方式，能在用户工作时节省时间。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɔːtkʌts/",
+      "us": "/ˈʃɔːrtkʌts/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shorten": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "缩短；变短",
+          "en": "To make or become shorter in length or duration."
+        },
+        "sentences": [
+          {
+            "en": "Could you shorten these trousers before the wedding?",
+            "role": "basic",
+            "zh": "你能在婚礼前把这条裤子改短吗？"
+          },
+          {
+            "en": "Improved public transport could shorten commuting times and reduce dependence on private cars in cities.",
+            "role": "ext",
+            "zh": "改善公共交通可以缩短通勤时间，减少城市居民对私家车的依赖。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɔːtən/",
+      "us": "/ˈʃɔːrtən/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "shortened": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "缩短的；被缩短的",
+          "en": "made shorter or reduced in length or duration"
+        },
+        "sentences": [
+          {
+            "en": "The shortened version of the story is easier to read.",
+            "role": "basic",
+            "zh": "这个故事的缩短版更容易读。"
+          },
+          {
+            "en": "Because of the heavy rain, the outdoor concert was shortened by thirty minutes.",
+            "role": "ext",
+            "zh": "由于大雨，户外音乐会缩短了三十分钟。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɔːtnd/",
+      "us": "/ˈʃɔːrtnd/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shortening": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "缩短；缩水；缩写形式",
+          "en": "the act or result of making something shorter; a shortened form of a word"
+        },
+        "sentences": [
+          {
+            "en": "The shortening of the meeting saved everyone time.",
+            "role": "basic",
+            "zh": "会议时间的缩短为每个人节省了时间。"
+          },
+          {
+            "en": "The shortening of the word \"telephone\" to \"phone\" is common in everyday speech.",
+            "role": "ext",
+            "zh": "把“telephone”缩短为“phone”在日常口语中很常见。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɔːtnɪŋ/",
+      "us": "/ˈʃɔːrtnɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shortenings": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "缩写词，缩略词（shortening 的复数）",
+          "en": "shortened forms of words or phrases, especially those used in writing"
+        },
+        "sentences": [
+          {
+            "en": "In notes, people often use shortenings like \"info\" for \"information\".",
+            "role": "basic",
+            "zh": "做笔记时，人们常用“info”这样的缩写词来代替“information”。"
+          },
+          {
+            "en": "The editor asked us to avoid unclear shortenings in the final report.",
+            "role": "ext",
+            "zh": "编辑要求我们在最终报告中避免使用含义不清的缩写词。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɔːtnɪŋz/",
+      "us": "/ˈʃɔːrtnɪŋz/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shortens": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "缩短；使变短",
+          "en": "to make something shorter or become shorter"
+        },
+        "sentences": [
+          {
+            "en": "This new road shortens the trip to the airport.",
+            "role": "basic",
+            "zh": "这条新路缩短了去机场的路程。"
+          },
+          {
+            "en": "Regular exercise can shorten recovery time after an injury.",
+            "role": "ext",
+            "zh": "经常锻炼可以缩短受伤后的恢复时间。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɔːtənz/",
+      "us": "/ˈʃɔːrtənz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shorter": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更短的；较矮的（short 的比较级）",
+          "en": "comparative of short: having less length or height than another"
+        },
+        "sentences": [
+          {
+            "en": "This pencil is shorter than that one.",
+            "role": "basic",
+            "zh": "这支铅笔比那支短。"
+          },
+          {
+            "en": "The shorter route saves us about twenty minutes.",
+            "role": "ext",
+            "zh": "较短的路线为我们节省了大约二十分钟。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɔːtə/",
+      "us": "/ˈʃɔːrtər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g6b-legacy"
+  },
+  "shortest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最短的；最矮的（short 的最高级）",
+          "en": "superlative of short; having the least length or height"
+        },
+        "sentences": [
+          {
+            "en": "This is the shortest pencil in the box.",
+            "role": "basic",
+            "zh": "这是盒子里最短的铅笔。"
+          },
+          {
+            "en": "Taking the shortest route saved us nearly an hour on the drive home.",
+            "role": "ext",
+            "zh": "走最短的路线让我们开车回家时节省了将近一个小时。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɔːtɪst/",
+      "us": "/ˈʃɔːrtɪst/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shortfall": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不足；缺口；差额；亏空",
+          "en": "an amount by which something is less than what is needed or expected"
+        },
+        "sentences": [
+          {
+            "en": "The school has a shortfall of ten teachers this year.",
+            "role": "basic",
+            "zh": "这所学校今年缺少十名教师。"
+          },
+          {
+            "en": "Because of the unexpected costs, the project faced a serious shortfall in funding.",
+            "role": "ext",
+            "zh": "由于意外开支，这个项目面临严重的资金缺口。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɔːtfɔːl/",
+      "us": "/ˈʃɔːrtfɔːl/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shortfalls": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不足；短缺；缺口",
+          "en": "amounts by which something falls short of what is needed or expected"
+        },
+        "sentences": [
+          {
+            "en": "The report lists several shortfalls in the school budget.",
+            "role": "basic",
+            "zh": "这份报告列出了学校预算中的几处短缺。"
+          },
+          {
+            "en": "Despite recent improvements, serious shortfalls in staffing and equipment remain in many rural hospitals.",
+            "role": "ext",
+            "zh": "尽管近期有所改善，许多农村医院在人员和设备方面仍存在严重缺口。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɔːtfɔːlz/",
+      "us": "/ˈʃɔːrtfɔːlz/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shorthand": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "速记；速记法",
+          "en": "a fast writing system using symbols and abbreviations to record speech"
+        },
+        "sentences": [
+          {
+            "en": "She took notes in shorthand during the lecture.",
+            "role": "basic",
+            "zh": "她在讲座期间用速记做笔记。"
+          },
+          {
+            "en": "Learning shorthand can help journalists record interviews accurately and quickly.",
+            "role": "ext",
+            "zh": "学习速记可以帮助记者准确快速地记录采访内容。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɔːthænd/",
+      "us": "/ˈʃɔːrthænd/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "book:cet6"
+  },
+  "shortish": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "相当矮的；相当短的",
+          "en": "fairly short in length or height"
+        },
+        "sentences": [
+          {
+            "en": "She has shortish brown hair.",
+            "role": "basic",
+            "zh": "她留着相当短的棕色头发。"
+          },
+          {
+            "en": "The hotel is a shortish walk from the station, so we can easily go there on foot.",
+            "role": "ext",
+            "zh": "这家酒店离车站步行相当近，所以我们很容易走过去。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɔːtɪʃ/",
+      "us": "/ˈʃɔːrtɪʃ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shortlist": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最后候选人名单；最终候选名单",
+          "en": "a list of the people or things that have been chosen as the final candidates"
+        },
+        "sentences": [
+          {
+            "en": "She is on the shortlist for the job.",
+            "role": "basic",
+            "zh": "她在该职位的最终候选人名单上。"
+          },
+          {
+            "en": "After the first round of interviews, the company narrowed the shortlist to three candidates.",
+            "role": "ext",
+            "zh": "第一轮面试后，公司把最终候选人名单缩小到三人。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "把……列入最终候选人名单",
+          "en": "to put someone or something on a shortlist"
+        },
+        "sentences": [
+          {
+            "en": "They shortlisted five applicants for the position.",
+            "role": "basic",
+            "zh": "他们把五名申请人列入了该职位的最终候选人名单。"
+          },
+          {
+            "en": "The committee shortlisted two designs and asked the teams to present them again next week.",
+            "role": "ext",
+            "zh": "委员会把两个设计方案列入最终候选名单，并要求相关团队下周再次展示。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɔːtlɪst/",
+      "us": "/ˈʃɔːrtlɪst/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shortlisted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "列入候选名单的",
+          "en": "included on a shortlist of candidates"
+        },
+        "sentences": [
+          {
+            "en": "She was shortlisted for the job.",
+            "role": "basic",
+            "zh": "她被列入了这份工作的候选名单。"
+          },
+          {
+            "en": "Only five applicants were shortlisted after the first round of interviews.",
+            "role": "ext",
+            "zh": "第一轮面试后，只有五名申请者进入了候选名单。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɔːtˌlɪstɪd/",
+      "us": "/ˈʃɔːrtˌlɪstɪd/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shortlisting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "筛选名单；候选名单",
+          "en": "the act or result of selecting a short list of candidates from a larger group"
+        },
+        "sentences": [
+          {
+            "en": "The shortlisting for the job will take place next week.",
+            "role": "basic",
+            "zh": "这项工作的筛选名单将在下周确定。"
+          },
+          {
+            "en": "After careful shortlisting, the committee invited five applicants to interview.",
+            "role": "ext",
+            "zh": "经过仔细筛选，委员会邀请了五名申请人参加面试。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɔːtlɪstɪŋ/",
+      "us": "/ˈʃɔːrtlɪstɪŋ/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shortlists": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "入围名单；候选人短名单",
+          "en": "a list of candidates who have been selected from a larger group for final consideration"
+        },
+        "sentences": [
+          {
+            "en": "The company put five applicants on its shortlist.",
+            "role": "basic",
+            "zh": "公司把五名申请人列入了入围名单。"
+          },
+          {
+            "en": "After the first round of interviews, only three candidates remained on the shortlist for the manager's position.",
+            "role": "ext",
+            "zh": "第一轮面试后，只有三名候选人留在了经理职位的入围名单上。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɔːtlɪst/",
+      "us": "/ˈʃɔːrtlɪst/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shortly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不久，很快",
+          "en": "in a short time; soon"
+        },
+        "sentences": [
+          {
+            "en": "The train will arrive shortly after noon.",
+            "role": "basic",
+            "zh": "火车将在中午过后不久到达。"
+          },
+          {
+            "en": "Shortly after the new railway opened, local businesses reported a significant increase in customer visits.",
+            "role": "ext",
+            "zh": "新铁路开通后不久，当地商家就报告称到店顾客显著增加。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɔːtli/",
+      "us": "/ˈʃɔːrtli/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "shorts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "短裤",
+          "en": "short trousers that end above or at the knee, worn for sports or in warm weather"
+        },
+        "sentences": [
+          {
+            "en": "He wears shorts to play football.",
+            "role": "basic",
+            "zh": "他穿短裤踢足球。"
+          },
+          {
+            "en": "In hot weather, lightweight shorts can help people stay comfortable while taking part in outdoor exercise.",
+            "role": "ext",
+            "zh": "天气炎热时，轻薄的短裤能帮助人们在户外锻炼时保持舒适。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ʃɔːts/",
+      "us": "/ʃɔːrts/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "shortsighted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "近视的；缺乏远见的",
+          "en": "unable to see things clearly at a distance; not considering the long-term effects of actions"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather is shortsighted and needs glasses to read signs far away.",
+            "role": "basic",
+            "zh": "我爷爷近视，需要戴眼镜才能看清远处的标志。"
+          },
+          {
+            "en": "The company's shortsighted decision to cut training costs may hurt its long-term growth.",
+            "role": "ext",
+            "zh": "公司削减培训费用的短视决定可能会损害其长期发展。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌʃɔːtˈsaɪtɪd/",
+      "us": "/ˌʃɔːrtˈsaɪtɪd/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shortstop": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（棒球）游击手；游击手位置",
+          "en": "a baseball player who plays between second and third base, or this fielding position"
+        },
+        "sentences": [
+          {
+            "en": "The shortstop caught the ball and threw it to first base.",
+            "role": "basic",
+            "zh": "游击手接住球并把它传向一垒。"
+          },
+          {
+            "en": "Because the shortstop moved quickly to his left, he was able to stop the ball from reaching the outfield.",
+            "role": "ext",
+            "zh": "由于游击手迅速向左移动，他成功阻止了球飞向外野。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɔːtstɒp/",
+      "us": "/ˈʃɔːrtstɑːp/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shortstops": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "游击手（棒球运动中的防守位置或球员）",
+          "en": "a baseball fielder who plays between second and third base"
+        },
+        "sentences": [
+          {
+            "en": "The shortstop caught the ball and threw it to first base.",
+            "role": "basic",
+            "zh": "游击手接住球并把它传向一垒。"
+          },
+          {
+            "en": "After years of practice, she became the team's most reliable shortstop.",
+            "role": "ext",
+            "zh": "经过多年练习，她成了队里最可靠的游击手。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɔːtstɒp/",
+      "us": "/ˈʃɔːrtstɑːp/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shortwave": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "短波（无线电波）",
+          "en": "a radio wave with a wavelength between about 10 and 100 metres, used for long-distance radio communication"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather listens to shortwave radio at night.",
+            "role": "basic",
+            "zh": "我爷爷晚上听短波广播。"
+          },
+          {
+            "en": "Shortwave signals can travel long distances by reflecting off the ionosphere.",
+            "role": "ext",
+            "zh": "短波信号可以通过电离层反射传播到很远的地方。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "用短波广播发射",
+          "en": "to broadcast by shortwave radio"
+        },
+        "sentences": [
+          {
+            "en": "The station shortwaves news to remote islands.",
+            "role": "basic",
+            "zh": "该电台用短波向偏远岛屿播送新闻。"
+          },
+          {
+            "en": "During the storm, the local station shortwaved emergency warnings to fishing boats.",
+            "role": "ext",
+            "zh": "暴风雨期间，当地电台用短波向渔船播发紧急警报。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃɔːtˌweɪv/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoshone": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "肖肖尼人；肖肖尼语",
+          "en": "a member of a Native American people of the western United States, or their language"
+        },
+        "sentences": [
+          {
+            "en": "The Shoshone lived in the western part of North America.",
+            "role": "basic",
+            "zh": "肖肖尼人生活在北美洲西部。"
+          },
+          {
+            "en": "Historians study how the Shoshone adapted to the dry lands of the Great Basin.",
+            "role": "ext",
+            "zh": "历史学家研究肖肖尼人如何适应大盆地的干旱土地。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ʃəʊˈʃəʊni/",
+      "us": "/ʃoʊˈʃoʊni/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shot": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "射击；投篮；照片；尝试",
+          "en": "an act of firing a weapon or hitting a ball; a photograph; an attempt"
+        },
+        "sentences": [
+          {
+            "en": "He took a shot at the goal but missed.",
+            "role": "basic",
+            "zh": "他射门但没进。"
+          },
+          {
+            "en": "A carefully chosen shot can communicate the effects of environmental damage more powerfully than statistics.",
+            "role": "ext",
+            "zh": "一张精心挑选的照片，比统计数据更能有力地传达环境破坏的影响。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ʃɒt/",
+      "us": "/ʃɑːt/"
+    },
+    "topic": "uncategorized",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "shot-put": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "掷铅球（田径项目）",
+          "en": "a track-and-field event in which an athlete throws a heavy metal ball as far as possible"
+        },
+        "sentences": [
+          {
+            "en": "She won a medal in the shot-put at the school sports day.",
+            "role": "basic",
+            "zh": "她在学校运动会的掷铅球项目中赢得了一枚奖牌。"
+          },
+          {
+            "en": "After months of strength training, he improved his shot-put distance by nearly two metres.",
+            "role": "ext",
+            "zh": "经过几个月的力量训练，他的掷铅球距离提高了近两米。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɒt pʊt/",
+      "us": "/ˈʃɑːt pʊt/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shotgun": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "霰弹枪；猎枪",
+          "en": "a gun that fires many small pellets at once, used for hunting or sport"
+        },
+        "sentences": [
+          {
+            "en": "The farmer keeps a shotgun in the house.",
+            "role": "basic",
+            "zh": "这位农民在家里放着一把猎枪。"
+          },
+          {
+            "en": "The police found a shotgun hidden under the bed during the search.",
+            "role": "ext",
+            "zh": "警方在搜查中发现床下藏着一把霰弹枪。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɒtɡʌn/",
+      "us": "/ˈʃɑːtɡʌn/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shotguns": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "猎枪；霰弹枪（shotgun 的复数）",
+          "en": "a gun that fires many small pellets at once; plural of shotgun"
+        },
+        "sentences": [
+          {
+            "en": "The farmer keeps two shotguns in a locked cabinet.",
+            "role": "basic",
+            "zh": "这位农民把两支猎枪锁在柜子里。"
+          },
+          {
+            "en": "Police officers carrying shotguns stood at the entrance during the protest.",
+            "role": "ext",
+            "zh": "抗议期间，携带霰弹枪的警察站在入口处。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɒtɡʌn/",
+      "us": "/ˈʃɑːtɡʌn/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shots": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "射击；镜头；尝试；一小杯烈酒；注射（shot 的复数）",
+          "en": "plural of shot: acts of firing a gun; photographs or film scenes; attempts; small amounts of strong alcohol; injections"
+        },
+        "sentences": [
+          {
+            "en": "The police heard several shots in the distance.",
+            "role": "basic",
+            "zh": "警察听到远处有几声枪响。"
+          },
+          {
+            "en": "The director asked the crew to take a few more shots of the old bridge at sunset.",
+            "role": "ext",
+            "zh": "导演让摄制组在日落时再拍几张那座老桥的镜头。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ʃɒts/",
+      "us": "/ʃɑːts/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "should": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "应该",
+          "en": "used to say what is right, wise, or expected"
+        },
+        "sentences": [
+          {
+            "en": "You should wear a hat in the sun.",
+            "role": "basic",
+            "zh": "在太阳下你应该戴帽子。"
+          },
+          {
+            "en": "Governments should invest in affordable public transport to reduce congestion and improve urban air quality.",
+            "role": "ext",
+            "zh": "政府应该投资于价格实惠的公共交通，以缓解拥堵并改善城市空气质量。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʃʊd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "shoulder": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "肩，肩膀",
+          "en": "the part of the body between the neck and the upper arm"
+        },
+        "sentences": [
+          {
+            "en": "She carried a heavy bag on her shoulder.",
+            "role": "basic",
+            "zh": "她肩上背着一个沉重的包。"
+          },
+          {
+            "en": "He tapped me on the shoulder to get my attention.",
+            "role": "ext",
+            "zh": "他拍了拍我的肩膀以引起我的注意。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "承担，肩负（责任、负担等）",
+          "en": "to accept responsibility for something difficult"
+        },
+        "sentences": [
+          {
+            "en": "Governments and businesses must shoulder greater responsibility for reducing the environmental impact of industrial production.",
+            "role": "ext",
+            "zh": "政府和企业必须承担更大的责任，减少工业生产对环境的影响。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊldə(r)/",
+      "us": "/ˈʃoʊldər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "shoulder-bag": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "肩包；带肩带的包",
+          "en": "a bag with a long strap worn over the shoulder"
+        },
+        "sentences": [
+          {
+            "en": "She put her phone in her shoulder-bag.",
+            "role": "basic",
+            "zh": "她把手机放进了肩包里。"
+          },
+          {
+            "en": "He carried a small shoulder-bag on the crowded train.",
+            "role": "ext",
+            "zh": "他在拥挤的火车上背着一个小的肩包。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊldə bæɡ/",
+      "us": "/ˈʃoʊldər bæɡ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoulder-bags": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "肩包；单肩包（shoulder-bag 的复数形式）",
+          "en": "bags carried over one shoulder, especially with a long strap"
+        },
+        "sentences": [
+          {
+            "en": "She sells shoulder-bags in a small shop.",
+            "role": "basic",
+            "zh": "她在一家小店里卖单肩包。"
+          },
+          {
+            "en": "The students put their books in their shoulder-bags before leaving the library.",
+            "role": "ext",
+            "zh": "学生们离开图书馆前把书放进了单肩包。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊldə bæɡz/",
+      "us": "/ˈʃoʊldər bæɡz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoulder-high": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "齐肩高的；高及肩部的",
+          "en": "as high as a person's shoulder"
+        },
+        "sentences": [
+          {
+            "en": "The fence is shoulder-high.",
+            "role": "basic",
+            "zh": "这道篱笆齐肩高。"
+          },
+          {
+            "en": "The floodwater rose shoulder-high in the narrow street, forcing residents to move to the upper floors.",
+            "role": "ext",
+            "zh": "洪水在狭窄的街道上涨到齐肩高，迫使居民搬到楼上。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌʃəʊldə ˈhaɪ/",
+      "us": "/ˌʃoʊldɚ ˈhaɪ/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoulder-length": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "(头发)齐肩的，披肩的",
+          "en": "(of hair) reaching down to the shoulders"
+        },
+        "sentences": [
+          {
+            "en": "She has shoulder-length hair.",
+            "role": "basic",
+            "zh": "她留着齐肩发。"
+          },
+          {
+            "en": "After the haircut, his shoulder-length hair looked much neater.",
+            "role": "ext",
+            "zh": "剪完头发后，他那齐肩的头发看起来整洁多了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊldə leŋθ/",
+      "us": "/ˈʃoʊldɚ leŋθ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoulder-strap": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（裙子等衣服上的）肩带；（背包的）背带",
+          "en": "a strap that goes over the shoulder, used on a garment or a bag"
+        },
+        "sentences": [
+          {
+            "en": "One shoulder-strap on my dress is broken.",
+            "role": "basic",
+            "zh": "我裙子的一条肩带断了。"
+          },
+          {
+            "en": "She adjusted the shoulder-strap of her backpack before starting the long hike.",
+            "role": "ext",
+            "zh": "开始长途徒步前，她调整了背包的背带。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊldə stræp/",
+      "us": "/ˈʃoʊldər stræp/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shouldered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "承担，肩负（shoulder 的过去式/过去分词）",
+          "en": "past tense and past participle of shoulder; took on or bore (a responsibility, burden, etc.)"
+        },
+        "sentences": [
+          {
+            "en": "She shouldered the heavy bag and walked to the station.",
+            "role": "basic",
+            "zh": "她扛起沉重的包，走向车站。"
+          },
+          {
+            "en": "After his father retired, he shouldered the responsibility of running the family business.",
+            "role": "ext",
+            "zh": "父亲退休后，他肩负起经营家族企业的责任。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊldəd/",
+      "us": "/ˈʃoʊldərd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shouldering": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "承担；肩负（shoulder 的现在分词）",
+          "en": "taking on or bearing a responsibility, burden, or task"
+        },
+        "sentences": [
+          {
+            "en": "She is shouldering the cost of her brother's education.",
+            "role": "basic",
+            "zh": "她正在承担弟弟的教育费用。"
+          },
+          {
+            "en": "By shouldering most of the blame, the manager protected his team from criticism.",
+            "role": "ext",
+            "zh": "经理承担了大部分责任，从而保护团队免受批评。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊldərɪŋ/",
+      "us": "/ˈʃoʊldərɪŋ/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoulders": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "肩膀（shoulder 的复数）；肩部",
+          "en": "the two parts of the body where the arms join the upper body"
+        },
+        "sentences": [
+          {
+            "en": "My shoulders hurt after carrying the heavy bag.",
+            "role": "basic",
+            "zh": "背了那个重包之后，我的肩膀疼。"
+          },
+          {
+            "en": "She put her hands on his shoulders and told him to relax.",
+            "role": "ext",
+            "zh": "她把双手放在他的肩膀上，叫他放松。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊldərz/",
+      "us": "/ˈʃoʊldərz/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shouldn't": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不应该；“should not”的缩写",
+          "en": "short form of 'should not', used to say that something is not right or advisable"
+        },
+        "sentences": [
+          {
+            "en": "You shouldn't eat too much candy.",
+            "role": "basic",
+            "zh": "你不应该吃太多糖果。"
+          },
+          {
+            "en": "If you're tired, you shouldn't drive; it's safer to take a taxi.",
+            "role": "ext",
+            "zh": "如果你累了，就不应该开车；坐出租车更安全。"
+          }
+        ],
+        "pos": "modal v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃʊdnt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shouldnʼt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不应该；不该",
+          "en": "used to say that something is not right, advisable, or expected"
+        },
+        "sentences": [
+          {
+            "en": "You shouldn't eat so much sugar.",
+            "role": "basic",
+            "zh": "你不应该吃这么多糖。"
+          },
+          {
+            "en": "If you're tired, you shouldn't drive home alone.",
+            "role": "ext",
+            "zh": "如果你累了，就不应该独自开车回家。"
+          }
+        ],
+        "pos": "modal v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃʊdnt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shouldn’t": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不应该；不该",
+          "en": "short form of 'should not', used to say that something is not right or advisable"
+        },
+        "sentences": [
+          {
+            "en": "You shouldn’t eat too much candy.",
+            "role": "basic",
+            "zh": "你不应该吃太多糖果。"
+          },
+          {
+            "en": "If you feel tired, you shouldn’t drive home by yourself.",
+            "role": "ext",
+            "zh": "如果你觉得累，就不应该自己开车回家。"
+          }
+        ],
+        "pos": "modal v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃʊdnt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shouldʼve": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "本应该（should have 的缩写形式，表示过去应该做而未做）",
+          "en": "short form of 'should have', used to say that something was expected or advisable in the past but did not happen"
+        },
+        "sentences": [
+          {
+            "en": "I should've called you last night.",
+            "role": "basic",
+            "zh": "我昨晚本应该给你打电话的。"
+          },
+          {
+            "en": "You should've seen her face when she heard the news—she was absolutely thrilled.",
+            "role": "ext",
+            "zh": "你真该看看她听到这个消息时的表情——她高兴极了。"
+          }
+        ],
+        "pos": "modal v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃʊdɪv/",
+      "us": "/ˈʃʊdəv/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "should’ve": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "本应该（should have 的缩写，表示某事本应已经完成或发生）",
+          "en": "short form of 'should have', used to say that something ought to have been done or happened"
+        },
+        "sentences": [
+          {
+            "en": "You should’ve called me last night.",
+            "role": "basic",
+            "zh": "你昨晚本应该给我打电话的。"
+          },
+          {
+            "en": "I should’ve checked the weather before we left, because now we’re caught in the rain.",
+            "role": "ext",
+            "zh": "我们出发前我本应该查一下天气，因为现在我们被雨淋了。"
+          }
+        ],
+        "pos": "modal v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃʊdəv/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shout": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "喊叫；大声说",
+          "en": "to say something very loudly"
+        },
+        "sentences": [
+          {
+            "en": "Do not shout in the library.",
+            "role": "basic",
+            "zh": "不要在图书馆里大声喊叫。"
+          },
+          {
+            "en": "In noisy classrooms, teachers may need to shout, which can strain their voices over time.",
+            "role": "ext",
+            "zh": "在嘈杂的教室里，教师可能需要大声说话，长期如此会损伤嗓音。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʃaʊt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "shout-out": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "公开致意；点名表扬（尤指在节目、社交媒体等中向某人表达感谢或赞赏）",
+          "en": "a public expression of thanks or praise for someone, especially on a show or social media"
+        },
+        "sentences": [
+          {
+            "en": "The singer gave a shout-out to her fans at the end of the show.",
+            "role": "basic",
+            "zh": "演出结束时，这位歌手向粉丝们公开致意。"
+          },
+          {
+            "en": "He posted a shout-out to the volunteers who helped clean up the park.",
+            "role": "ext",
+            "zh": "他发帖点名表扬了帮助清理公园的志愿者们。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃaʊtˌaʊt/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shout-outs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "公开致谢；公开称赞（向某人或某组织表示感激或支持的公开提及）",
+          "en": "public expressions of thanks or praise for someone or something"
+        },
+        "sentences": [
+          {
+            "en": "The singer gave shout-outs to her fans at the end of the show.",
+            "role": "basic",
+            "zh": "演出结束时，这位歌手向粉丝们公开致谢。"
+          },
+          {
+            "en": "During the award ceremony, the director included shout-outs to the crew members who had worked behind the scenes.",
+            "role": "ext",
+            "zh": "在颁奖典礼上，导演公开感谢了那些在幕后工作的剧组人员。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃaʊt aʊt/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shouted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "喊叫；大声说",
+          "en": "to say something very loudly"
+        },
+        "sentences": [
+          {
+            "en": "She shouted my name from across the street.",
+            "role": "basic",
+            "zh": "她在街对面大声喊我的名字。"
+          },
+          {
+            "en": "The coach shouted instructions to the players over the noise of the crowd.",
+            "role": "ext",
+            "zh": "教练在人群的喧闹声中大声向球员们喊出指令。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʃaʊt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shouting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "呼喊；大叫；高声说",
+          "en": "the act of speaking or calling out very loudly"
+        },
+        "sentences": [
+          {
+            "en": "The shouting from the next room woke me up.",
+            "role": "basic",
+            "zh": "隔壁房间的喊叫声把我吵醒了。"
+          },
+          {
+            "en": "After hours of shouting, the protesters finally lowered their voices and began to negotiate.",
+            "role": "ext",
+            "zh": "喊了几个小时后，抗议者终于放低声音，开始谈判。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃaʊtɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shouts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "呼喊声；喊叫声",
+          "en": "loud cries or calls made by a person"
+        },
+        "sentences": [
+          {
+            "en": "The shouts from the playground woke the baby.",
+            "role": "basic",
+            "zh": "操场上的喊叫声把婴儿吵醒了。"
+          },
+          {
+            "en": "As the team scored, shouts of joy filled the stadium.",
+            "role": "ext",
+            "zh": "球队进球时，欢呼声充满了体育场。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "呼喊；大声说（shout 的第三人称单数形式）",
+          "en": "to say something very loudly; third-person singular form of shout"
+        },
+        "sentences": [
+          {
+            "en": "He shouts when he is angry.",
+            "role": "basic",
+            "zh": "他生气时会大喊。"
+          },
+          {
+            "en": "She always shouts my name from the other side of the street.",
+            "role": "ext",
+            "zh": "她总是从街对面大声喊我的名字。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʃaʊts/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shove": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "猛推；推搡",
+          "en": "to push someone or something roughly or carelessly"
+        },
+        "sentences": [
+          {
+            "en": "Do not shove people in line.",
+            "role": "basic",
+            "zh": "排队时不要推搡别人。"
+          },
+          {
+            "en": "Passengers may shove one another when overcrowded stations lack effective systems for managing queues during peak hours.",
+            "role": "ext",
+            "zh": "在高峰时段，拥挤的车站若缺乏有效的排队管理措施，乘客可能会互相推搡。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʃʌv/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "shoved": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "推，猛推（shove 的过去式和过去分词）",
+          "en": "past tense and past participle of shove: to push someone or something quickly and roughly"
+        },
+        "sentences": [
+          {
+            "en": "He shoved the box under the bed.",
+            "role": "basic",
+            "zh": "他把箱子推到床底下。"
+          },
+          {
+            "en": "The crowd shoved forward when the doors opened, and she nearly lost her balance.",
+            "role": "ext",
+            "zh": "门一开，人群就向前挤，她差点失去平衡。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʃʌvd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shovel": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "铲子；铁锹",
+          "en": "a tool with a wide blade for digging or moving soil, snow, etc."
+        },
+        "sentences": [
+          {
+            "en": "Dad uses a shovel in the garden.",
+            "role": "basic",
+            "zh": "爸爸在花园里用铲子。"
+          },
+          {
+            "en": "Community volunteers shovelled soil into raised beds to create a garden on unused urban land.",
+            "role": "ext",
+            "zh": "社区志愿者把土铲进高架种植床，在闲置的城市土地上建起花园。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃʌvl/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "shoveled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "铲；用铲子铲（shovel 的过去式和过去分词）",
+          "en": "to move or lift something with a shovel; past tense and past participle of shovel"
+        },
+        "sentences": [
+          {
+            "en": "He shoveled the snow off the path.",
+            "role": "basic",
+            "zh": "他把小路上的雪铲掉了。"
+          },
+          {
+            "en": "After the storm, the neighbors shoveled the driveway together so everyone could get to work.",
+            "role": "ext",
+            "zh": "暴风雪过后，邻居们一起铲清了车道，好让大家都能去上班。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃʌvəld/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shovelled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "铲（雪、土等）；用铲子铲去",
+          "en": "past tense and past participle of shovel; to move snow, soil, etc. with a shovel"
+        },
+        "sentences": [
+          {
+            "en": "He shovelled the snow off the path.",
+            "role": "basic",
+            "zh": "他把小路旁的雪铲掉了。"
+          },
+          {
+            "en": "After the storm, the neighbours shovelled the snow from the driveway so everyone could get to work.",
+            "role": "ext",
+            "zh": "暴风雪过后，邻居们把车道上的雪铲开，好让大家都能去上班。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃʌvld/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shovelling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "铲；用铲子铲（shovel 的现在分词/动名词）",
+          "en": "the present participle or gerund of shovel; using a shovel to move something"
+        },
+        "sentences": [
+          {
+            "en": "He is shovelling snow in front of the house.",
+            "role": "basic",
+            "zh": "他正在房子前面铲雪。"
+          },
+          {
+            "en": "After the storm, the workers spent the morning shovelling sand into bags to protect the entrance.",
+            "role": "ext",
+            "zh": "暴风雨过后，工人们花了一上午把沙子铲进袋子里，以保护入口。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃʌvəlɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shovels": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "铲子（shovel 的复数形式）",
+          "en": "plural of shovel: tools with a broad blade used for digging or moving loose material"
+        },
+        "sentences": [
+          {
+            "en": "The workers put their shovels by the wall.",
+            "role": "basic",
+            "zh": "工人们把铲子放在墙边。"
+          },
+          {
+            "en": "After the storm, the neighbors used shovels to clear the snow from the sidewalk.",
+            "role": "ext",
+            "zh": "暴风雪过后，邻居们用铲子清理人行道上的积雪。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃʌvəlz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoves": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "推，猛推（shove 的第三人称单数形式）",
+          "en": "third-person singular of shove: to push someone or something forcefully"
+        },
+        "sentences": [
+          {
+            "en": "He shoves the box under the bed.",
+            "role": "basic",
+            "zh": "他把箱子推到床底下。"
+          },
+          {
+            "en": "When the bus is crowded, someone always shoves past me to get off first.",
+            "role": "ext",
+            "zh": "公交车拥挤时，总有人为了先下车而从我身边猛挤过去。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʃʌvz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shoving": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "推挤；猛推（shove 的现在分词/动名词）",
+          "en": "pushing someone or something roughly or forcefully"
+        },
+        "sentences": [
+          {
+            "en": "The boy kept shoving his little brother.",
+            "role": "basic",
+            "zh": "那个男孩不停地推他的弟弟。"
+          },
+          {
+            "en": "People were shoving each other to get onto the crowded bus.",
+            "role": "ext",
+            "zh": "人们互相推挤着要上那辆拥挤的公交车。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃʌvɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "show": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "展示；给…看",
+          "en": "to let someone see something"
+        },
+        "sentences": [
+          {
+            "en": "Please show me your new book.",
+            "role": "basic",
+            "zh": "请教我怎么折这只纸鸟。"
+          },
+          {
+            "en": "Recent studies show that access to green spaces can improve mental wellbeing in urban populations.",
+            "role": "ext",
+            "zh": "近期研究表明，能够使用绿地有助于改善城市居民的心理健康。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ʃəʊ/",
+      "us": "/ʃoʊ/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "show-off": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "爱卖弄的人；爱炫耀的人",
+          "en": "a person who tries to impress others by showing off"
+        },
+        "sentences": [
+          {
+            "en": "Tom is a show-off who always talks about his new things.",
+            "role": "basic",
+            "zh": "汤姆是个爱炫耀的人，总是谈论自己的新东西。"
+          },
+          {
+            "en": "Nobody likes a show-off, so try to be modest when you win.",
+            "role": "ext",
+            "zh": "没人喜欢爱卖弄的人，所以赢了的时候尽量谦虚一点。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊ ɒf/",
+      "us": "/ˈʃoʊ ɔːf/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "show-offs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "爱炫耀的人；卖弄者",
+          "en": "people who try to impress others by showing off"
+        },
+        "sentences": [
+          {
+            "en": "The show-offs in our class always talk loudly about their new phones.",
+            "role": "basic",
+            "zh": "我们班那些爱炫耀的人总是大声谈论他们的新手机。"
+          },
+          {
+            "en": "At the party, a few show-offs kept bragging about their expensive holidays, which made the other guests uncomfortable.",
+            "role": "ext",
+            "zh": "在聚会上，几个爱炫耀的人不停吹嘘他们昂贵的假期，这让其他客人很不自在。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊˌɒfs/",
+      "us": "/ˈʃoʊˌɔːfs/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "show-stopping": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "极其精彩的；令人惊叹的；轰动全场的",
+          "en": "extremely impressive and exciting, especially enough to make an audience stop and applaud"
+        },
+        "sentences": [
+          {
+            "en": "The singer gave a show-stopping performance at the concert.",
+            "role": "basic",
+            "zh": "这位歌手在音乐会上带来了一场极其精彩的表演。"
+          },
+          {
+            "en": "Her show-stopping dress drew everyone's attention at the awards ceremony.",
+            "role": "ext",
+            "zh": "她在颁奖典礼上那件惊艳全场的礼服吸引了所有人的注意。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊˌstɒpɪŋ/",
+      "us": "/ˈʃoʊˌstɑːpɪŋ/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "showbiz": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "演艺界；娱乐业（show business 的简称）",
+          "en": "the entertainment industry, especially film, television, and popular music"
+        },
+        "sentences": [
+          {
+            "en": "She has worked in showbiz for many years.",
+            "role": "basic",
+            "zh": "她在演艺界工作了很多年。"
+          },
+          {
+            "en": "Many young people dream of a career in showbiz, but only a few succeed.",
+            "role": "ext",
+            "zh": "许多年轻人梦想进入演艺界，但只有少数人能成功。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊbɪz/",
+      "us": "/ˈʃoʊbɪz/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "showcase": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "玻璃陈列柜；展示优点的场合（或机会）",
+          "en": "a glass case for displaying goods; an event or opportunity for displaying something's best qualities"
+        },
+        "sentences": [
+          {
+            "en": "The museum put the old coins in a glass showcase.",
+            "role": "basic",
+            "zh": "博物馆把旧硬币放进了玻璃陈列柜里。"
+          },
+          {
+            "en": "The annual fair is a showcase for local artists and their work.",
+            "role": "ext",
+            "zh": "一年一度的集市是当地艺术家及其作品的展示平台。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "展示…的优点；展示",
+          "en": "to display something, especially to show its best qualities"
+        },
+        "sentences": [
+          {
+            "en": "The shop showcases new phones near the entrance.",
+            "role": "basic",
+            "zh": "这家商店在入口附近展示新手机。"
+          },
+          {
+            "en": "The festival showcases the region's traditional music and dance.",
+            "role": "ext",
+            "zh": "这个节日展示了该地区的传统音乐和舞蹈。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊkeɪs/",
+      "us": "/ˈʃoʊkeɪs/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "showcased": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "展示，陈列；突出展示",
+          "en": "to display or present something prominently, especially to attract attention"
+        },
+        "sentences": [
+          {
+            "en": "The museum showcased ancient pottery from the region.",
+            "role": "basic",
+            "zh": "博物馆展示了该地区的古代陶器。"
+          },
+          {
+            "en": "The annual festival showcased local musicians and gave young artists a chance to perform for a wider audience.",
+            "role": "ext",
+            "zh": "一年一度的节日展示了当地音乐人的才华，也让年轻艺术家有机会为更广泛的观众演出。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊkeɪst/",
+      "us": "/ˈʃoʊkeɪst/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "showcases": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "展示，陈列",
+          "en": "to display or present something for people to see"
+        },
+        "sentences": [
+          {
+            "en": "The museum showcases old paintings.",
+            "role": "basic",
+            "zh": "这家博物馆展示古老的画作。"
+          },
+          {
+            "en": "The new website showcases the work of local artists.",
+            "role": "ext",
+            "zh": "这个新网站展示了当地艺术家的作品。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊkeɪs/",
+      "us": "/ˈʃoʊkeɪs/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "showcasing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "展示，陈列；突出显示",
+          "en": "presenting or displaying something prominently"
+        },
+        "sentences": [
+          {
+            "en": "The museum is showcasing local artists this month.",
+            "role": "basic",
+            "zh": "这家博物馆本月正在展示当地艺术家的作品。"
+          },
+          {
+            "en": "By showcasing student projects online, the school hopes to attract more applicants.",
+            "role": "ext",
+            "zh": "通过在网上展示学生项目，学校希望吸引更多申请者。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊkeɪsɪŋ/",
+      "us": "/ˈʃoʊkeɪsɪŋ/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "showdown": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（解决长期争端的）最后决战，决出胜负的较量",
+          "en": "a decisive confrontation that settles a long-standing dispute or competition"
+        },
+        "sentences": [
+          {
+            "en": "The two teams will meet in a showdown on Sunday.",
+            "role": "basic",
+            "zh": "两支球队将在周日进行一场决出胜负的较量。"
+          },
+          {
+            "en": "After months of negotiations, the union and the company are heading for a final showdown over pay.",
+            "role": "ext",
+            "zh": "经过数月谈判，工会和公司即将就薪酬问题展开最后摊牌。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊdaʊn/",
+      "us": "/ˈʃoʊdaʊn/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "showdowns": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对决；摊牌；激烈对抗（showdown 的复数）",
+          "en": "decisive confrontations or contests between opposing sides"
+        },
+        "sentences": [
+          {
+            "en": "The two teams have had several showdowns this season.",
+            "role": "basic",
+            "zh": "这两支球队本赛季已经有过几次对决。"
+          },
+          {
+            "en": "The negotiations turned into a series of tense showdowns between the union and management.",
+            "role": "ext",
+            "zh": "谈判演变成工会与管理层之间一连串紧张的摊牌。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊdaʊnz/",
+      "us": "/ˈʃoʊdaʊnz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "showed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "显示；表现（show 的过去式）",
+          "en": "past tense of show; displayed or demonstrated"
+        },
+        "sentences": [
+          {
+            "en": "She showed me her new phone.",
+            "role": "basic",
+            "zh": "她给我看了她的新手机。"
+          },
+          {
+            "en": "The survey showed that most students prefer studying in the library.",
+            "role": "ext",
+            "zh": "这项调查显示，大多数学生更喜欢在图书馆学习。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ʃəʊd/",
+      "us": "/ʃoʊd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shower": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "淋浴；淋浴设备",
+          "en": "a wash under a spray of water, or the device that sprays the water"
+        },
+        "sentences": [
+          {
+            "en": "I take a shower in the morning.",
+            "role": "basic",
+            "zh": "我早上洗淋浴。"
+          },
+          {
+            "en": "Taking shorter showers is a simple way for households to reduce both water consumption and energy use.",
+            "role": "ext",
+            "zh": "缩短淋浴时间是家庭减少用水和能源消耗的一种简单方法。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃaʊə/",
+      "us": "/ˈʃaʊər/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "showered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "淋浴；冲澡（shower 的过去式和过去分词）",
+          "en": "past tense and past participle of shower; washed oneself under a shower"
+        },
+        "sentences": [
+          {
+            "en": "He showered quickly before breakfast.",
+            "role": "basic",
+            "zh": "他早饭前快速冲了个澡。"
+          },
+          {
+            "en": "After the long run, she showered and changed into clean clothes.",
+            "role": "ext",
+            "zh": "长跑之后，她冲了个澡，换上了干净衣服。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "被大量给予的；受到大量……的",
+          "en": "given a large amount of something"
+        },
+        "sentences": [
+          {
+            "en": "The singer was showered with flowers after the show.",
+            "role": "basic",
+            "zh": "演出结束后，这位歌手收到了大量鲜花。"
+          },
+          {
+            "en": "The new project was showered with praise from local residents.",
+            "role": "ext",
+            "zh": "这个新项目受到了当地居民的大量赞扬。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃaʊəd/",
+      "us": "/ˈʃaʊərd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "showering": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "淋浴；下阵雨（shower 的现在分词）",
+          "en": "the present participle of shower; taking a shower or raining in short bursts"
+        },
+        "sentences": [
+          {
+            "en": "She is showering after her run.",
+            "role": "basic",
+            "zh": "她跑步后正在淋浴。"
+          },
+          {
+            "en": "After showering, he felt much more awake and ready for the day.",
+            "role": "ext",
+            "zh": "淋浴之后，他感觉清醒多了，准备好迎接新的一天。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃaʊərɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "showers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阵雨（shower 的复数）",
+          "en": "short periods of rain, often light and brief"
+        },
+        "sentences": [
+          {
+            "en": "There were a few showers this morning, but it is sunny now.",
+            "role": "basic",
+            "zh": "今天早上下了几场阵雨，但现在阳光明媚。"
+          },
+          {
+            "en": "The weather report says to expect scattered showers throughout the afternoon, so you might want to take an umbrella.",
+            "role": "ext",
+            "zh": "天气预报说下午会有零星阵雨，所以你最好带把伞。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃaʊəz/",
+      "us": "/ˈʃaʊərz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "showery": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阵雨的；多阵雨的",
+          "en": "having frequent short periods of rain"
+        },
+        "sentences": [
+          {
+            "en": "It was a showery day, so we took umbrellas.",
+            "role": "basic",
+            "zh": "那天多阵雨，所以我们带了伞。"
+          },
+          {
+            "en": "The forecast says the weather will stay showery through the weekend, with sunny spells between the showers.",
+            "role": "ext",
+            "zh": "天气预报说周末天气仍多阵雨，阵雨之间会有短暂晴天。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃaʊəri/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "showgirl": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "歌舞女演员",
+          "en": "a female performer who sings and dances in a show, especially in a theatre or cabaret"
+        },
+        "sentences": [
+          {
+            "en": "The showgirl wore a bright costume on stage.",
+            "role": "basic",
+            "zh": "那位歌舞女演员在舞台上穿着鲜艳的服装。"
+          },
+          {
+            "en": "After years of dancing in small clubs, she finally became a well-known showgirl in the city's biggest theatre.",
+            "role": "ext",
+            "zh": "在小俱乐部跳了多年舞之后，她终于成为这座城市最大剧院里知名的歌舞女演员。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊɡɜːl/",
+      "us": "/ˈʃoʊɡɜːrl/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "showgirls": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "歌舞女郎（尤指在舞台或娱乐场所表演歌舞的女性）",
+          "en": "a woman who performs song-and-dance routines on stage, especially in a show or entertainment venue"
+        },
+        "sentences": [
+          {
+            "en": "The showgirls wore bright costumes on stage.",
+            "role": "basic",
+            "zh": "歌舞女郎们穿着鲜艳的服装在舞台上表演。"
+          },
+          {
+            "en": "The theater hired several showgirls for its new musical production.",
+            "role": "ext",
+            "zh": "这家剧院为新的音乐剧聘请了几位歌舞女郎。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊɡɜːlz/",
+      "us": "/ˈʃoʊɡɜːrlz/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "showground": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "展览场地；表演场地",
+          "en": "an outdoor area used for exhibitions, shows, or public events"
+        },
+        "sentences": [
+          {
+            "en": "The showground is near the train station.",
+            "role": "basic",
+            "zh": "展览场地在火车站附近。"
+          },
+          {
+            "en": "Thousands of visitors came to the showground to watch the agricultural fair.",
+            "role": "ext",
+            "zh": "成千上万的游客来到展览场地观看农业博览会。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊɡraʊnd/",
+      "us": "/ˈʃoʊɡraʊnd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "showgrounds": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指举行赛马、农业展览或大型活动的）场地",
+          "en": "an area of land used for public events such as agricultural shows, fairs, or horse racing"
+        },
+        "sentences": [
+          {
+            "en": "The showgrounds are near the town center.",
+            "role": "basic",
+            "zh": "展览场地在市中心附近。"
+          },
+          {
+            "en": "Thousands of visitors came to the showgrounds for the annual agricultural fair.",
+            "role": "ext",
+            "zh": "成千上万的游客来到展览场地参加一年一度的农业博览会。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊɡraʊndz/",
+      "us": "/ˈʃoʊɡraʊndz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "showier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更炫耀的；更华丽的；更花哨的",
+          "en": "more showy; more ostentatious or flashy"
+        },
+        "sentences": [
+          {
+            "en": "Her new dress is showier than the one she wore last week.",
+            "role": "basic",
+            "zh": "她的新裙子比上周穿的那条更花哨。"
+          },
+          {
+            "en": "The second design is showier, but the first one is more practical for everyday use.",
+            "role": "ext",
+            "zh": "第二个设计更华丽，但第一个在日常使用中更实用。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊ.i.ər/",
+      "us": "/ˈʃoʊ.i.ɚ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "showiest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最炫耀的；最花哨的；最引人注目的",
+          "en": "superlative of showy; most ostentatious or brightly attractive"
+        },
+        "sentences": [
+          {
+            "en": "That is the showiest hat in the shop.",
+            "role": "basic",
+            "zh": "那是店里最花哨的帽子。"
+          },
+          {
+            "en": "Among all the cars at the exhibition, the red sports car was the showiest.",
+            "role": "ext",
+            "zh": "在展览的所有汽车中，那辆红色跑车最引人注目。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊiɪst/",
+      "us": "/ˈʃoʊiɪst/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "showing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "展示；放映；表现",
+          "en": "an act of showing something, such as a film or exhibition; a performance or display"
+        },
+        "sentences": [
+          {
+            "en": "The museum is showing old photographs this week.",
+            "role": "basic",
+            "zh": "这家博物馆本周正在展出老照片。"
+          },
+          {
+            "en": "Her showing in the final race was much stronger than expected.",
+            "role": "ext",
+            "zh": "她在决赛中的表现比预期强得多。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊɪŋ/",
+      "us": "/ˈʃoʊɪŋ/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "showings": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "放映；演出；显示；表现",
+          "en": "performances or screenings of a film, play, etc.; displays or demonstrations of something"
+        },
+        "sentences": [
+          {
+            "en": "The film has three showings today.",
+            "role": "basic",
+            "zh": "这部电影今天放映三场。"
+          },
+          {
+            "en": "The theater added extra showings because the play was so popular.",
+            "role": "ext",
+            "zh": "由于这部戏非常受欢迎，剧院增加了演出场次。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊɪŋz/",
+      "us": "/ˈʃoʊɪŋz/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "showman": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "表演者；善于吸引观众的人",
+          "en": "a person who performs in shows or is good at entertaining an audience"
+        },
+        "sentences": [
+          {
+            "en": "The showman made the children laugh.",
+            "role": "basic",
+            "zh": "这位表演者逗得孩子们哈哈大笑。"
+          },
+          {
+            "en": "As a skilled showman, he knew how to keep the audience interested throughout the performance.",
+            "role": "ext",
+            "zh": "作为一名技艺娴熟的表演者，他知道如何在整场演出中让观众保持兴趣。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊmən/",
+      "us": "/ˈʃoʊmən/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "showmanship": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "表演技巧；吸引观众的本领",
+          "en": "the skill of entertaining or attracting an audience, especially by making a performance lively and impressive"
+        },
+        "sentences": [
+          {
+            "en": "The magician's showmanship kept the audience excited throughout the show.",
+            "role": "basic",
+            "zh": "那位魔术师的表演技巧让观众整场演出都兴奋不已。"
+          },
+          {
+            "en": "Her showmanship on stage made even a simple song feel like a grand performance.",
+            "role": "ext",
+            "zh": "她在舞台上的表演魅力让一首简单的歌也像一场盛大的演出。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊmənʃɪp/",
+      "us": "/ˈʃoʊmənʃɪp/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "book:cet4"
+  },
+  "showmen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "表演者；演艺人员（showman 的复数）",
+          "en": "people who perform in shows, especially those who are skilled at entertaining an audience"
+        },
+        "sentences": [
+          {
+            "en": "The showmen entertained the crowd with music and magic.",
+            "role": "basic",
+            "zh": "这些表演者用音乐和魔术娱乐观众。"
+          },
+          {
+            "en": "Experienced showmen know how to keep an audience engaged throughout the performance.",
+            "role": "ext",
+            "zh": "经验丰富的表演者知道如何在整场演出中让观众保持投入。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊmənz/",
+      "us": "/ˈʃoʊmənz/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shown": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "显示；展示；表明（show 的过去分词）",
+          "en": "past participle of show; displayed, presented, or made clear"
+        },
+        "sentences": [
+          {
+            "en": "The results are shown in the table.",
+            "role": "basic",
+            "zh": "结果在表格中显示。"
+          },
+          {
+            "en": "The survey has shown that many young people prefer to work from home.",
+            "role": "ext",
+            "zh": "这项调查表明，许多年轻人更喜欢在家工作。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ʃəʊn/",
+      "us": "/ʃoʊn/"
+    },
+    "topic": "uncategorized",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "showpiece": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指令人惊叹的）样品，典范；展示品",
+          "en": "an impressive example of something, especially one shown to represent a group or place"
+        },
+        "sentences": [
+          {
+            "en": "The new bridge is the showpiece of the city.",
+            "role": "basic",
+            "zh": "这座新桥是这座城市的展示性建筑。"
+          },
+          {
+            "en": "The museum's showpiece is a gold crown from the 12th century.",
+            "role": "ext",
+            "zh": "这家博物馆的镇馆之宝是一顶12世纪的金冠。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊpiːs/",
+      "us": "/ˈʃoʊpiːs/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "showpieces": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "展品；精品；代表作",
+          "en": "an impressive or attractive item displayed as an example of the best of a collection, place, or group"
+        },
+        "sentences": [
+          {
+            "en": "The museum's new showpiece is a gold crown.",
+            "role": "basic",
+            "zh": "博物馆的新展品是一顶金冠。"
+          },
+          {
+            "en": "The bridge is the showpiece of the city's new waterfront project.",
+            "role": "ext",
+            "zh": "这座桥是该市新滨水项目的代表作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊpiːs/",
+      "us": "/ˈʃoʊpiːs/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "showroom": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "商品陈列室；展厅",
+          "en": "A room where goods are displayed for customers to examine."
+        },
+        "sentences": [
+          {
+            "en": "We tried several comfortable sofas in the furniture showroom.",
+            "role": "basic",
+            "zh": "我们在家具展厅试坐了几张舒适的沙发。"
+          },
+          {
+            "en": "A physical showroom allows customers to assess product quality before making purchases through online platforms.",
+            "role": "ext",
+            "zh": "实体展厅让顾客在通过网络平台购买之前评估产品质量。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊruːm/",
+      "us": "/ˈʃoʊruːm/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "word-atlas"
+  },
+  "showrooms": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "陈列室；展示厅",
+          "en": "a room or building where goods are displayed for people to look at"
+        },
+        "sentences": [
+          {
+            "en": "The car showroom is near the station.",
+            "role": "basic",
+            "zh": "汽车展示厅在车站附近。"
+          },
+          {
+            "en": "We visited several showrooms before choosing a new sofa.",
+            "role": "ext",
+            "zh": "我们在挑选新沙发之前参观了好几家展示厅。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊruːm/",
+      "us": "/ˈʃoʊruːm/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "shows": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "显示；表明；出示；给……看",
+          "en": "to make something visible or clear; to prove or explain something; to let someone see something"
+        },
+        "sentences": [
+          {
+            "en": "The clock shows the time.",
+            "role": "basic",
+            "zh": "这个钟显示时间。"
+          },
+          {
+            "en": "The survey shows that many students prefer studying in the library.",
+            "role": "ext",
+            "zh": "这项调查表明，许多学生更喜欢在图书馆学习。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "节目；演出",
+          "en": "a television or radio program, or a performance"
+        },
+        "sentences": [
+          {
+            "en": "This TV show is very funny.",
+            "role": "basic",
+            "zh": "这个电视节目很有趣。"
+          },
+          {
+            "en": "The talent show attracted a large audience last night.",
+            "role": "ext",
+            "zh": "昨晚的才艺表演吸引了大批观众。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ʃəʊz/",
+      "us": "/ʃoʊz/"
+    },
+    "topic": "media",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "showstopper": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（演出中）最精彩的节目；压轴好戏；令人赞叹的事物",
+          "en": "a performance or thing that is extremely impressive and attracts great attention"
+        },
+        "sentences": [
+          {
+            "en": "The final dance was the showstopper of the evening.",
+            "role": "basic",
+            "zh": "最后的舞蹈是当晚最精彩的节目。"
+          },
+          {
+            "en": "Her wedding dress was a real showstopper, and everyone stopped to admire it.",
+            "role": "ext",
+            "zh": "她的婚纱真是惊艳全场，所有人都停下来欣赏。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "（使工作或计划无法继续的）大难题；严重障碍",
+          "en": "a serious problem that prevents a plan or project from continuing"
+        },
+        "sentences": [
+          {
+            "en": "The lack of funding is a showstopper for the project.",
+            "role": "basic",
+            "zh": "资金不足是这个项目无法推进的大难题。"
+          },
+          {
+            "en": "The engineers identified a showstopper early in testing, so they redesigned the system before launch.",
+            "role": "ext",
+            "zh": "工程师们在测试早期就发现了一个严重障碍，因此在发布前重新设计了系统。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊˌstɒpər/",
+      "us": "/ˈʃoʊˌstɑːpər/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "showstoppers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "压轴节目；极为出色的表演者",
+          "en": "performances or performers that are so impressive that they attract great attention and often end a show"
+        },
+        "sentences": [
+          {
+            "en": "The dancers were the showstoppers of the evening.",
+            "role": "basic",
+            "zh": "这些舞者是当晚最抢眼的表演者。"
+          },
+          {
+            "en": "Although the concert had several strong acts, the young pianist and the final choir were the real showstoppers.",
+            "role": "ext",
+            "zh": "尽管音乐会上有几个精彩的节目，但那位年轻钢琴家和最后的合唱团才是真正压轴的亮点。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊˌstɒpəz/",
+      "us": "/ˈʃoʊˌstɑːpərz/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "showtime": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "演出时间；节目播出时间",
+          "en": "the time when a show or performance begins or is broadcast"
+        },
+        "sentences": [
+          {
+            "en": "Showtime is at seven o'clock tonight.",
+            "role": "basic",
+            "zh": "今晚的演出时间是七点。"
+          },
+          {
+            "en": "The audience grew quiet as showtime approached.",
+            "role": "ext",
+            "zh": "随着演出时间临近，观众安静了下来。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊtaɪm/",
+      "us": "/ˈʃoʊtaɪm/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "showy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "显眼的；艳丽的；花哨的",
+          "en": "attracting attention because of being bright, colorful, or flashy"
+        },
+        "sentences": [
+          {
+            "en": "She wore a showy red dress to the party.",
+            "role": "basic",
+            "zh": "她穿了一条艳丽的红裙子去参加聚会。"
+          },
+          {
+            "en": "The restaurant's showy decorations made it look expensive, but the food was quite ordinary.",
+            "role": "ext",
+            "zh": "这家餐厅花哨的装饰让它看起来很高档，但食物却很普通。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊi/",
+      "us": "/ˈʃoʊi/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "b&b": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "民宿；提供住宿和早餐的旅馆",
+          "en": "a small place to stay that provides a room and breakfast"
+        },
+        "sentences": [
+          {
+            "en": "We stayed at a small B&B near the beach.",
+            "role": "basic",
+            "zh": "我们住在海滩附近的一家小民宿。"
+          },
+          {
+            "en": "The B&B was fully booked during the holiday, so we had to find another place to stay.",
+            "role": "ext",
+            "zh": "假期期间那家民宿已经订满，所以我们只好另找住处。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌbiː ənd ˈbiː/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "b&bs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "民宿；家庭旅馆；提供住宿和早餐的旅馆（B&B 的复数）",
+          "en": "bed-and-breakfast establishments; small places to stay that provide a room and breakfast"
+        },
+        "sentences": [
+          {
+            "en": "There are several B&Bs near the beach.",
+            "role": "basic",
+            "zh": "海滩附近有几家民宿。"
+          },
+          {
+            "en": "We stayed at two family-run B&Bs during our trip through the countryside.",
+            "role": "ext",
+            "zh": "我们在乡间旅行期间住了两家家庭经营的民宿。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌbiː ən ˈbiːz/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "b2b": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "企业对企业（的）；B2B（的）",
+          "en": "business-to-business; involving trade between companies rather than between a company and individual customers"
+        },
+        "sentences": [
+          {
+            "en": "This is a B2B website for companies.",
+            "role": "basic",
+            "zh": "这是一个面向企业的B2B网站。"
+          },
+          {
+            "en": "The company sells B2B software to small businesses.",
+            "role": "ext",
+            "zh": "这家公司向小企业销售B2B软件。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌbiːtəˈbiː/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "字母 B（小写 b）",
+          "en": "the second letter of the English alphabet, written as B or b"
+        },
+        "sentences": [
+          {
+            "en": "The letter b is the second letter of the alphabet.",
+            "role": "basic",
+            "zh": "字母 b 是字母表中的第二个字母。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː/"
+    },
+    "topic": "education",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bbc": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "英国广播公司（British Broadcasting Corporation 的缩写）",
+          "en": "abbreviation for British Broadcasting Corporation, the UK's public broadcaster"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather listens to the BBC every morning.",
+            "role": "basic",
+            "zh": "我爷爷每天早上都听英国广播公司。"
+          },
+          {
+            "en": "The BBC reported that the new museum will open next month.",
+            "role": "ext",
+            "zh": "英国广播公司报道说，新博物馆将于下个月开放。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌbiː biː ˈsiː/"
+    },
+    "topic": "media",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bbq": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "烧烤；户外烧烤（barbecue 的缩写）",
+          "en": "an outdoor meal or social event where food is cooked over a fire or grill; short for barbecue"
+        },
+        "sentences": [
+          {
+            "en": "We had a BBQ in the garden on Saturday.",
+            "role": "basic",
+            "zh": "我们周六在花园里吃了烧烤。"
+          },
+          {
+            "en": "The neighbors invited us to a BBQ to celebrate the end of summer.",
+            "role": "ext",
+            "zh": "邻居邀请我们参加烧烤聚会，庆祝夏天结束。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌbiː biː ˈkjuː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

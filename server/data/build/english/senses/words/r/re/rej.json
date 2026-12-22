@@ -1,0 +1,914 @@
+{
+  "reject": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拒绝；否决",
+          "en": "to refuse to accept, approve, or use something"
+        },
+        "sentences": [
+          {
+            "en": "They reject the plan as too costly.",
+            "role": "basic",
+            "zh": "他们认为这个计划成本太高而予以否决。"
+          },
+          {
+            "en": "Local authorities may reject construction proposals if developers cannot demonstrate that nearby wildlife habitats will be protected.",
+            "role": "ext",
+            "zh": "如果开发商无法证明附近的野生动物栖息地会得到保护，地方政府可能会否决建设方案。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈdʒekt/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "rejected": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被拒绝的；被驳回的",
+          "en": "not accepted or approved"
+        },
+        "sentences": [
+          {
+            "en": "Her application was rejected.",
+            "role": "basic",
+            "zh": "她的申请被拒绝了。"
+          },
+          {
+            "en": "The committee rejected the proposal because it was too expensive.",
+            "role": "ext",
+            "zh": "委员会驳回了这项提议，因为它太贵了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈdʒektɪd/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rejecting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拒绝；驳回；不接受",
+          "en": "to refuse to accept, agree to, or believe something"
+        },
+        "sentences": [
+          {
+            "en": "She is rejecting the job offer.",
+            "role": "basic",
+            "zh": "她正在拒绝这份工作录用通知。"
+          },
+          {
+            "en": "The committee is rejecting the proposal because it lacks enough evidence.",
+            "role": "ext",
+            "zh": "委员会正在驳回这项提案，因为它缺乏足够的证据。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈdʒekt/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rejection": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拒绝；否决；退回；拒收",
+          "en": "The act of refusing to accept, approve, or consider someone or something."
+        },
+        "sentences": [
+          {
+            "en": "After another rejection, she revised her job application.",
+            "role": "basic",
+            "zh": "再次遭到拒绝后，她修改了自己的求职申请。"
+          },
+          {
+            "en": "Repeated rejection in the labour market can damage young people's confidence and discourage further job applications.",
+            "role": "ext",
+            "zh": "在劳动力市场上屡遭拒绝，可能损害年轻人的信心，使他们不愿继续求职。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈdʒekʃən/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "rejections": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拒绝；驳回（rejection 的复数）",
+          "en": "the plural of rejection: acts of refusing or dismissing something or someone"
+        },
+        "sentences": [
+          {
+            "en": "She received several rejections before finding a job.",
+            "role": "basic",
+            "zh": "她在找到工作之前收到了几次拒绝。"
+          },
+          {
+            "en": "After a series of rejections from publishers, the young writer finally found someone who believed in her novel.",
+            "role": "ext",
+            "zh": "在接连被出版商拒绝之后，这位年轻作家终于找到了一个相信她小说的人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈdʒekʃənz/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rejects": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拒绝；不接受（reject的第三人称单数形式）",
+          "en": "third-person singular of reject: refuses to accept, approve, or believe something"
+        },
+        "sentences": [
+          {
+            "en": "She rejects the offer because the pay is too low.",
+            "role": "basic",
+            "zh": "她拒绝了这个工作机会，因为薪水太低。"
+          },
+          {
+            "en": "The committee rejects applications that do not meet the basic requirements.",
+            "role": "ext",
+            "zh": "委员会会拒绝不符合基本要求的申请。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "次品；被拒收的东西（reject的复数形式）",
+          "en": "things that are not accepted because they are damaged or not good enough"
+        },
+        "sentences": [
+          {
+            "en": "The factory sells rejects at a lower price.",
+            "role": "basic",
+            "zh": "这家工厂以较低价格出售次品。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈdʒekts/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rejig": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重新安排；重新组织；调整",
+          "en": "to change the way something is organized or arranged"
+        },
+        "sentences": [
+          {
+            "en": "We need to rejig the meeting schedule.",
+            "role": "basic",
+            "zh": "我们需要重新安排会议日程。"
+          },
+          {
+            "en": "After the budget cuts, the manager had to rejig the whole project plan to keep it on track.",
+            "role": "ext",
+            "zh": "预算削减后，经理不得不重新调整整个项目计划，以确保项目按计划推进。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌriːˈdʒɪɡ/",
+      "us": "/riˈdʒɪɡ/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rejigged": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重新调整，重新编排",
+          "en": "to change or arrange something again, especially in order to improve it"
+        },
+        "sentences": [
+          {
+            "en": "The manager rejigged the schedule so everyone could attend the meeting.",
+            "role": "basic",
+            "zh": "经理重新调整了日程，好让每个人都能参加会议。"
+          },
+          {
+            "en": "After the feedback, the team rejigged the plan to focus on the most urgent tasks.",
+            "role": "ext",
+            "zh": "收到反馈后，团队重新调整了计划，把重点放在最紧急的任务上。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈdʒɪɡ/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rejigger": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重新安排；重新组织；调整",
+          "en": "to rearrange or reorganize something, often in a quick or informal way"
+        },
+        "sentences": [
+          {
+            "en": "We need to rejigger the schedule so everyone can attend.",
+            "role": "basic",
+            "zh": "我们需要重新调整日程，好让每个人都能参加。"
+          },
+          {
+            "en": "After the merger, the company had to rejigger its management structure to avoid overlapping responsibilities.",
+            "role": "ext",
+            "zh": "合并之后，公司不得不重新调整管理架构，以避免职责重叠。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌriːˈdʒɪɡə(r)/",
+      "us": "/ˌriːˈdʒɪɡɚ/"
+    },
+    "topic": "work",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rejiggered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重新调整（尤指对计划、安排或方法进行调整）",
+          "en": "to change or rearrange something, especially a plan, arrangement, or method"
+        },
+        "sentences": [
+          {
+            "en": "The manager rejiggered the schedule so everyone could attend the meeting.",
+            "role": "basic",
+            "zh": "经理重新调整了日程，好让每个人都能参加会议。"
+          },
+          {
+            "en": "After the budget was cut, the team rejiggered its plans to focus on the most urgent tasks.",
+            "role": "ext",
+            "zh": "预算削减后，团队重新调整了计划，把重点放在最紧迫的任务上。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈdʒɪɡəd/",
+      "us": "/rɪˈdʒɪɡərd/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rejiggering": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重新安排；重新调整（尤指计划、方法或结构）",
+          "en": "the act of rearranging or adjusting something, especially a plan, method, or structure"
+        },
+        "sentences": [
+          {
+            "en": "The rejiggering of the schedule took only a few minutes.",
+            "role": "basic",
+            "zh": "重新调整日程只花了几分钟。"
+          },
+          {
+            "en": "After the merger, the rejiggering of the company's management structure caused some confusion among staff.",
+            "role": "ext",
+            "zh": "合并之后，公司管理结构的重新调整在员工中造成了一些困惑。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈdʒɪɡərɪŋ/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rejiggers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重新调整；重新组织；重新安排",
+          "en": "to rearrange or reorganize something, often to make it work better"
+        },
+        "sentences": [
+          {
+            "en": "She rejiggers the schedule every Friday.",
+            "role": "basic",
+            "zh": "她每周五都会重新调整日程安排。"
+          },
+          {
+            "en": "The manager rejiggered the team's workflow to reduce delays.",
+            "role": "ext",
+            "zh": "经理重新调整了团队的工作流程，以减少延误。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌriːˈdʒɪɡə(r)/",
+      "us": "/ˌriːˈdʒɪɡər/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rejigging": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重新安排；重新调整",
+          "en": "to arrange or organize something again, often in a different way"
+        },
+        "sentences": [
+          {
+            "en": "She is rejigging the schedule so everyone can attend.",
+            "role": "basic",
+            "zh": "她正在重新安排日程，好让每个人都能参加。"
+          },
+          {
+            "en": "After the merger, the company spent months rejigging its management structure to improve efficiency.",
+            "role": "ext",
+            "zh": "合并之后，公司花了几个月重新调整管理架构以提高效率。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈdʒɪɡɪŋ/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rejigs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重新安排；重新组织；调整",
+          "en": "to arrange or organize something again, often in a different way"
+        },
+        "sentences": [
+          {
+            "en": "She rejigs her schedule every Monday.",
+            "role": "basic",
+            "zh": "她每周一都会重新安排自己的日程。"
+          },
+          {
+            "en": "The manager rejigs the team's tasks to meet the new deadline.",
+            "role": "ext",
+            "zh": "经理重新调整团队的任务，以赶上新的截止日期。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈdʒɪɡ/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rejoice": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "欣喜；欢庆",
+          "en": "To feel or show great happiness about something."
+        },
+        "sentences": [
+          {
+            "en": "We rejoiced when our missing cat finally came home.",
+            "role": "basic",
+            "zh": "失踪的猫终于回家了，我们欣喜不已。"
+          },
+          {
+            "en": "Residents rejoiced at the reopening of their local library, which provides valuable educational resources.",
+            "role": "ext",
+            "zh": "当地居民为图书馆重新开放而欢欣鼓舞，因为它提供了宝贵的教育资源。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈdʒɔɪs/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "rejoiced": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "感到非常高兴；欢欣鼓舞（rejoice 的过去式和过去分词）",
+          "en": "felt or expressed great joy; past tense and past participle of rejoice"
+        },
+        "sentences": [
+          {
+            "en": "She rejoiced when she heard the good news.",
+            "role": "basic",
+            "zh": "她听到这个好消息时非常高兴。"
+          },
+          {
+            "en": "The whole village rejoiced at the return of the missing child.",
+            "role": "ext",
+            "zh": "失踪的孩子回来后，全村人都欢欣鼓舞。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈdʒɔɪst/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rejoices": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指因某事）感到高兴，欢欣",
+          "en": "to feel or show great happiness, especially because of something"
+        },
+        "sentences": [
+          {
+            "en": "She rejoices when her friends visit her.",
+            "role": "basic",
+            "zh": "朋友们来看她时，她很高兴。"
+          },
+          {
+            "en": "The whole village rejoiced at the news that the missing child had been found safe.",
+            "role": "ext",
+            "zh": "得知失踪的孩子已安全找到，全村人都欢欣鼓舞。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈdʒɔɪs/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rejoicing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "欢喜，欢庆",
+          "en": "great happiness or celebration"
+        },
+        "sentences": [
+          {
+            "en": "There was great rejoicing when the team won.",
+            "role": "basic",
+            "zh": "球队获胜时，大家非常欢喜。"
+          },
+          {
+            "en": "The whole village joined in the rejoicing after the harvest.",
+            "role": "ext",
+            "zh": "收获之后，全村人都加入了欢庆。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈdʒɔɪsɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rejoin": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重新加入；再次参加",
+          "en": "to join a group, organization, or activity again"
+        },
+        "sentences": [
+          {
+            "en": "She left the team last year, but she wants to rejoin it now.",
+            "role": "basic",
+            "zh": "她去年离开了球队，但现在想重新加入。"
+          },
+          {
+            "en": "After recovering from his injury, the player rejoined the club for the new season.",
+            "role": "ext",
+            "zh": "伤愈之后，这名球员在新赛季重新加入了俱乐部。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "使重新结合；重新连接",
+          "en": "to join two things together again"
+        },
+        "sentences": [
+          {
+            "en": "The worker rejoined the broken pipe carefully.",
+            "role": "basic",
+            "zh": "工人小心地把断裂的管子重新接好。"
+          },
+          {
+            "en": "The two pieces of metal were rejoined with a strong weld.",
+            "role": "ext",
+            "zh": "这两块金属用牢固的焊接重新连接在一起。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈdʒɔɪn/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rejoinder": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（机智的）应答；（尖锐的）反驳",
+          "en": "a quick or clever reply, especially one that answers a criticism"
+        },
+        "sentences": [
+          {
+            "en": "Her sharp rejoinder made everyone in the room laugh.",
+            "role": "basic",
+            "zh": "她机智的反驳让房间里的每个人都笑了。"
+          },
+          {
+            "en": "When the journalist challenged his claim, the minister offered a calm but firm rejoinder.",
+            "role": "ext",
+            "zh": "当记者质疑他的说法时，部长给出了冷静而坚定的回应。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈdʒɔɪndə(r)/",
+      "us": "/rɪˈdʒɔɪndɚ/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rejoinders": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "反驳的话；答辩词",
+          "en": "a reply, especially a sharp or clever answer to a remark or argument"
+        },
+        "sentences": [
+          {
+            "en": "His quick rejoinders made everyone laugh.",
+            "role": "basic",
+            "zh": "他机敏的反驳让大家都笑了。"
+          },
+          {
+            "en": "During the debate, her calm rejoinders exposed the weaknesses in his argument.",
+            "role": "ext",
+            "zh": "在辩论中，她冷静的反驳揭示了他论点中的漏洞。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈdʒɔɪndəz/",
+      "us": "/rɪˈdʒɔɪndərz/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rejoined": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重新加入；再次参加；重新会合",
+          "en": "to join again or return to a group, activity, or place"
+        },
+        "sentences": [
+          {
+            "en": "After lunch, she rejoined her friends in the park.",
+            "role": "basic",
+            "zh": "午饭后，她重新回到公园里的朋友们身边。"
+          },
+          {
+            "en": "He left the company for a year but rejoined the team as a project manager.",
+            "role": "ext",
+            "zh": "他离开公司一年后，以项目经理的身份重新加入了团队。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈdʒɔɪn/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rejoining": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重新加入；重新参加",
+          "en": "joining again"
+        },
+        "sentences": [
+          {
+            "en": "She is rejoining the team next week.",
+            "role": "basic",
+            "zh": "她下周将重新加入这个团队。"
+          },
+          {
+            "en": "After a year abroad, he is rejoining his old company as a project manager.",
+            "role": "ext",
+            "zh": "在国外待了一年后，他正重新加入原来的公司，担任项目经理。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈdʒɔɪnɪŋ/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rejoins": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重新加入；重新结合",
+          "en": "to join again; to become part of a group or thing again"
+        },
+        "sentences": [
+          {
+            "en": "She rejoins the team next week.",
+            "role": "basic",
+            "zh": "她下周重新加入团队。"
+          },
+          {
+            "en": "After a short break, the manager rejoins the meeting and explains the new plan.",
+            "role": "ext",
+            "zh": "短暂休息后，经理重新加入会议并解释新计划。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈdʒɔɪnz/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rejuvenate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使恢复活力；使年轻；使（组织、制度等）恢复生机",
+          "en": "to make someone or something feel or look young and full of energy again; to make an organization or system effective again"
+        },
+        "sentences": [
+          {
+            "en": "A short holiday can rejuvenate you.",
+            "role": "basic",
+            "zh": "短暂的假期能让你恢复活力。"
+          },
+          {
+            "en": "The city hopes to rejuvenate its old industrial area by attracting new businesses.",
+            "role": "ext",
+            "zh": "该市希望通过吸引新企业来振兴其老工业区。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈdʒuːvəneɪt/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rejuvenated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "恢复活力的；重新焕发生机的",
+          "en": "having regained energy, vitality, or a youthful appearance"
+        },
+        "sentences": [
+          {
+            "en": "After a good night's sleep, she felt rejuvenated.",
+            "role": "basic",
+            "zh": "睡了一夜好觉后，她感到恢复了活力。"
+          },
+          {
+            "en": "The old town looks rejuvenated after the recent renovation project.",
+            "role": "ext",
+            "zh": "经过最近的改造工程，这座老城看起来重新焕发了生机。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈdʒuːvəneɪtɪd/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rejuvenates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使恢复活力；使返老还童",
+          "en": "to make someone or something feel or look young and full of energy again"
+        },
+        "sentences": [
+          {
+            "en": "A short walk in the fresh air rejuvenates me.",
+            "role": "basic",
+            "zh": "在新鲜空气中散一会儿步让我恢复活力。"
+          },
+          {
+            "en": "The new manager's fresh ideas rejuvenated the tired team.",
+            "role": "ext",
+            "zh": "新经理的新想法让疲惫的团队重新焕发了活力。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈdʒuːvəneɪt/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rejuvenating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使人恢复活力的；令人精神焕发的",
+          "en": "making someone feel young, fresh, and full of energy again"
+        },
+        "sentences": [
+          {
+            "en": "A short walk in the morning air is very rejuvenating.",
+            "role": "basic",
+            "zh": "清晨在户外散一会儿步非常提神。"
+          },
+          {
+            "en": "After months of stress, she found the quiet mountain holiday deeply rejuvenating.",
+            "role": "ext",
+            "zh": "经历了几个月的压力后，她觉得这次安静的山间假期让她彻底恢复了活力。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈdʒuːvəneɪtɪŋ/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rejuvenation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "返老还童；恢复活力；复兴",
+          "en": "the process of making someone or something feel or look young and fresh again, or of making something active and successful again"
+        },
+        "sentences": [
+          {
+            "en": "The spa is famous for its rejuvenation treatments.",
+            "role": "basic",
+            "zh": "这家水疗中心以其恢复活力的护理而闻名。"
+          },
+          {
+            "en": "The city's rejuvenation has attracted many young people and new businesses.",
+            "role": "ext",
+            "zh": "这座城市的复兴吸引了许多年轻人和新企业。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˌdʒuːvəˈneɪʃn/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

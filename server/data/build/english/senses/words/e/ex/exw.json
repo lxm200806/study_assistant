@@ -1,0 +1,32 @@
+{
+  "exw": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "工厂交货价（国际贸易术语，指卖方在指定地点将货物交给买方处置时的价格）",
+          "en": "Ex Works; an international trade term meaning the seller makes the goods available at a named place, usually the seller's factory, and the buyer bears the costs and risks from there."
+        },
+        "sentences": [
+          {
+            "en": "The price is quoted EXW, so the buyer pays for shipping.",
+            "role": "basic",
+            "zh": "这个价格是工厂交货价，所以运费由买方支付。"
+          },
+          {
+            "en": "Under EXW terms, the buyer is responsible for loading the goods and arranging export clearance.",
+            "role": "ext",
+            "zh": "按照工厂交货价条款，买方负责装货并办理出口清关手续。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌiː eks ˈdʌbəljuː/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

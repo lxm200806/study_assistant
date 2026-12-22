@@ -1,0 +1,194 @@
+{
+  "say": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "说；讲",
+          "en": "to speak words out loud"
+        },
+        "sentences": [
+          {
+            "en": "Please say your name loudly.",
+            "role": "basic",
+            "zh": "请大声说出你的名字。"
+          },
+          {
+            "en": "Residents should have a say in planning decisions that directly affect their neighbourhoods and daily lives.",
+            "role": "ext",
+            "zh": "居民应当对直接影响其社区和日常生活的规划决策拥有发言权。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "发言权；意见",
+          "en": "the right or opportunity to express an opinion"
+        },
+        "sentences": [
+          {
+            "en": "Residents should have a say in planning decisions that directly affect their neighbourhoods and daily lives.",
+            "role": "ext",
+            "zh": "居民应当对直接影响其社区和日常生活的规划决策拥有发言权。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/seɪ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "say-so": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "命令；许可；准许",
+          "en": "permission or authority to do something; a command"
+        },
+        "sentences": [
+          {
+            "en": "You can't go out without your mother's say-so.",
+            "role": "basic",
+            "zh": "没有你妈妈的许可，你不能出去。"
+          },
+          {
+            "en": "The project cannot proceed without the manager's say-so.",
+            "role": "ext",
+            "zh": "没有经理的批准，这个项目无法继续进行。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈseɪ səʊ/",
+      "us": "/ˈseɪ soʊ/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "saying": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "谚语；格言",
+          "en": "a short well-known sentence that gives advice or expresses a general truth"
+        },
+        "sentences": [
+          {
+            "en": "This old saying is true.",
+            "role": "basic",
+            "zh": "这句古老的谚语是对的。"
+          },
+          {
+            "en": "There is a saying that actions speak louder than words.",
+            "role": "ext",
+            "zh": "有句谚语说，行动胜于言辞。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseɪɪŋ/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "sayings": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "谚语；俗话；格言（saying 的复数）",
+          "en": "short, well-known expressions that give advice or state a general truth"
+        },
+        "sentences": [
+          {
+            "en": "My grandmother often uses old sayings to teach us about life.",
+            "role": "basic",
+            "zh": "我奶奶经常用古老的谚语教我们生活道理。"
+          },
+          {
+            "en": "Many English sayings, such as “practice makes perfect,” are easy to remember because they are short and vivid.",
+            "role": "ext",
+            "zh": "许多英语谚语，比如“熟能生巧”，因为简短生动而容易记住。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseɪɪŋz/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sayonara": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（日语）再见；告别",
+          "en": "a Japanese word meaning goodbye, used especially as a farewell"
+        },
+        "sentences": [
+          {
+            "en": "She waved and said sayonara to her friends.",
+            "role": "basic",
+            "zh": "她挥挥手，向朋友们说了声“再见”。"
+          },
+          {
+            "en": "After the final meeting, the team said sayonara and promised to stay in touch.",
+            "role": "ext",
+            "zh": "最后一次会议结束后，团队道了别，并承诺保持联系。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsaɪəˈnɑːrə/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "says": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "说；讲（say 的第三人称单数形式）",
+          "en": "third-person singular present of say; to speak or express something in words"
+        },
+        "sentences": [
+          {
+            "en": "She says hello to everyone every morning.",
+            "role": "basic",
+            "zh": "她每天早上都向大家问好。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sez/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

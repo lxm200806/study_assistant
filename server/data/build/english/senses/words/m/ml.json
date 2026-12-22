@@ -1,0 +1,92 @@
+{
+  "ml": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "毫升（容量单位）",
+          "en": "millilitre; a unit of volume equal to one thousandth of a litre"
+        },
+        "sentences": [
+          {
+            "en": "Add 50 ml of water to the cup.",
+            "role": "basic",
+            "zh": "往杯子里加50毫升水。"
+          },
+          {
+            "en": "The label says each dose is 5 ml, so read the instructions carefully before taking it.",
+            "role": "ext",
+            "zh": "标签上写着每次剂量为5毫升，所以服用前要仔细阅读说明。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌemˈel/"
+    },
+    "topic": "science",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mla": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "MLA 格式（美国现代语言协会制定的学术写作与引用格式）",
+          "en": "the citation and formatting style of the Modern Language Association, used especially in the humanities"
+        },
+        "sentences": [
+          {
+            "en": "Please use MLA style for your paper.",
+            "role": "basic",
+            "zh": "请在你的论文中使用 MLA 格式。"
+          },
+          {
+            "en": "The professor asked us to format the bibliography in MLA style, including the author's full name and the page range.",
+            "role": "ext",
+            "zh": "教授要求我们按 MLA 格式编排参考文献，包括作者全名和页码范围。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌem el ˈeɪ/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mlas": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "立法议会议员（Member of the Legislative Assembly 的复数缩写）",
+          "en": "plural abbreviation for Members of the Legislative Assembly, elected members of a regional or state legislature"
+        },
+        "sentences": [
+          {
+            "en": "The MLAs met in the city to discuss the new law.",
+            "role": "basic",
+            "zh": "议员们在城里开会讨论这项新法律。"
+          },
+          {
+            "en": "Several MLAs criticized the plan during the debate in the assembly.",
+            "role": "ext",
+            "zh": "几位议员在议会辩论中批评了这项计划。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌem el ˈeɪz/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

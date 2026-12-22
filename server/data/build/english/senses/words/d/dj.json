@@ -1,0 +1,93 @@
+{
+  "dj": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "唱片骑师；DJ（在派对、俱乐部或电台播放音乐的人）",
+          "en": "a person who plays recorded music for an audience, e.g. at a party, club, or on the radio"
+        },
+        "sentences": [
+          {
+            "en": "The DJ played our favorite songs at the party.",
+            "role": "basic",
+            "zh": "DJ 在派对上播放了我们最喜欢的歌曲。"
+          },
+          {
+            "en": "She works as a DJ at a local radio station.",
+            "role": "ext",
+            "zh": "她在当地一家电台担任 DJ。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/diːˈdʒeɪ/",
+      "us": "/diˈdʒeɪ/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "book:mse-pet"
+  },
+  "djembe": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "金贝鼓；非洲鼓（一种西非杯形手鼓）",
+          "en": "a West African goblet-shaped hand drum"
+        },
+        "sentences": [
+          {
+            "en": "She plays the djembe in a music class.",
+            "role": "basic",
+            "zh": "她在音乐课上打金贝鼓。"
+          },
+          {
+            "en": "The djembe's loud, warm sound carried across the whole village square.",
+            "role": "ext",
+            "zh": "金贝鼓响亮而温暖的声音传遍了整个村庄广场。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdʒembeɪ/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "djs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "唱片骑师（DJ 的复数形式），指在娱乐场所播放音乐、控制音效并带动现场气氛的专业人士",
+          "en": "plural of DJ; disc jockeys, people who play recorded music and control sound at events or clubs"
+        },
+        "sentences": [
+          {
+            "en": "The DJs played music at the party.",
+            "role": "basic",
+            "zh": "唱片骑师们在聚会上播放音乐。"
+          },
+          {
+            "en": "Two local DJs will perform at the club tonight.",
+            "role": "ext",
+            "zh": "两位本地唱片骑师今晚将在俱乐部演出。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdiːˌeɪz/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

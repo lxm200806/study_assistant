@@ -1,0 +1,81 @@
+{
+  "maori": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "毛利人；毛利语",
+          "en": "a member of the indigenous Polynesian people of New Zealand; the language of this people"
+        },
+        "sentences": [
+          {
+            "en": "The Maori are the indigenous people of New Zealand.",
+            "role": "basic",
+            "zh": "毛利人是新西兰的原住民。"
+          },
+          {
+            "en": "Many Maori families in New Zealand are working to keep their language and traditions alive.",
+            "role": "ext",
+            "zh": "新西兰许多毛利家庭正努力让自己的语言和传统延续下去。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "毛利人的；毛利语的",
+          "en": "relating to the Maori people or their language"
+        },
+        "sentences": [
+          {
+            "en": "She is learning a Maori song at school.",
+            "role": "basic",
+            "zh": "她正在学校学一首毛利语歌曲。"
+          },
+          {
+            "en": "The museum displays Maori art and explains the history behind it.",
+            "role": "ext",
+            "zh": "这家博物馆展出毛利艺术，并讲解其背后的历史。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmaʊri/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maoris": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "毛利人（新西兰的土著居民，复数）",
+          "en": "the plural of Maori; the indigenous people of New Zealand"
+        },
+        "sentences": [
+          {
+            "en": "The Maoris are the indigenous people of New Zealand.",
+            "role": "basic",
+            "zh": "毛利人是新西兰的土著居民。"
+          },
+          {
+            "en": "Many Maoris have worked to keep their language and traditions alive in modern New Zealand.",
+            "role": "ext",
+            "zh": "许多毛利人一直努力在现代新西兰传承他们的语言和传统。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmaʊriz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

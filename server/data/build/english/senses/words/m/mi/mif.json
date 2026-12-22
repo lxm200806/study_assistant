@@ -1,0 +1,81 @@
+{
+  "miff": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使恼怒；使不快",
+          "en": "to make someone slightly annoyed or offended"
+        },
+        "sentences": [
+          {
+            "en": "His rude comment miffed her.",
+            "role": "basic",
+            "zh": "他粗鲁的评论让她很不快。"
+          },
+          {
+            "en": "I was miffed that nobody told me about the change in the schedule.",
+            "role": "ext",
+            "zh": "没人告诉我日程有变，这让我有点恼火。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "轻微恼怒；不快",
+          "en": "a slight feeling of annoyance or offense"
+        },
+        "sentences": [
+          {
+            "en": "She left in a miff after the argument.",
+            "role": "basic",
+            "zh": "争吵后她带着一肚子不快离开了。"
+          },
+          {
+            "en": "There was a brief miff between the two friends, but they soon made up.",
+            "role": "ext",
+            "zh": "两个朋友之间有过短暂的不快，但很快就和好了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/mɪf/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "miffed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "生气的，不高兴的",
+          "en": "slightly annoyed or offended"
+        },
+        "sentences": [
+          {
+            "en": "She was miffed because nobody invited her to the party.",
+            "role": "basic",
+            "zh": "她因为没人邀请她参加聚会而有点不高兴。"
+          },
+          {
+            "en": "He looked miffed when his suggestion was ignored at the meeting, though he said nothing.",
+            "role": "ext",
+            "zh": "会上他的建议被忽视时，他看起来有点恼火，不过什么也没说。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/mɪft/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "t.p.n.d.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "偷窃、提货不着险（保险术语）",
+          "en": "a marine insurance clause covering loss by theft and non-delivery of goods"
+        },
+        "sentences": [
+          {
+            "en": "The policy includes T.P.N.D. cover for the shipped goods.",
+            "role": "basic",
+            "zh": "这份保单包含所运货物的偷窃、提货不着险。"
+          },
+          {
+            "en": "Because the cargo was valuable, the importer asked the insurer to add T.P.N.D. to the contract.",
+            "role": "ext",
+            "zh": "由于货物价值较高，进口商要求保险公司在合同中增加偷窃、提货不着险。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌtiː piː en ˈdiː/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

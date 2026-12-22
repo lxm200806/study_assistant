@@ -1,0 +1,32 @@
+{
+  "ct scan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "CT 扫描；计算机断层扫描",
+          "en": "a medical scan that uses X-rays and a computer to make detailed images of the inside of the body"
+        },
+        "sentences": [
+          {
+            "en": "The doctor ordered a CT scan to check his head.",
+            "role": "basic",
+            "zh": "医生安排他做一次 CT 扫描来检查头部。"
+          },
+          {
+            "en": "After the accident, she had a CT scan at the hospital to make sure there were no internal injuries.",
+            "role": "ext",
+            "zh": "事故发生后，她在医院做了 CT 扫描，以确保没有内伤。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsiːˈtiː skæn/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

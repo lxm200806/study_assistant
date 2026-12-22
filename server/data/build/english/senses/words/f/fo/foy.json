@@ -1,0 +1,114 @@
+{
+  "foyer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "门厅；大厅；休息室",
+          "en": "an entrance hall or lobby, especially in a public building or hotel"
+        },
+        "sentences": [
+          {
+            "en": "We waited in the foyer before the concert began.",
+            "role": "basic",
+            "zh": "音乐会开始前，我们在门厅等候。"
+          },
+          {
+            "en": "The hotel foyer was crowded with guests checking in and asking for directions.",
+            "role": "ext",
+            "zh": "酒店大厅里挤满了办理入住和问路的客人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɔɪeɪ/",
+      "us": "/ˈfɔɪər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "foyers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "门厅；前厅（建筑物入口处的大厅）",
+          "en": "an entrance hall in a building, especially a hotel, theatre, or public building"
+        },
+        "sentences": [
+          {
+            "en": "We waited in the foyer for our friends.",
+            "role": "basic",
+            "zh": "我们在门厅里等朋友。"
+          },
+          {
+            "en": "The hotel foyer was crowded with guests checking in.",
+            "role": "ext",
+            "zh": "酒店门厅里挤满了办理入住的客人。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "（剧院等的）休息厅",
+          "en": "a large room in a theatre or cinema where people gather before a performance or during an interval"
+        },
+        "sentences": [
+          {
+            "en": "People were talking in the theatre foyer.",
+            "role": "basic",
+            "zh": "人们在剧院休息厅里交谈。"
+          },
+          {
+            "en": "During the interval, the foyer was full of people buying drinks.",
+            "role": "ext",
+            "zh": "中场休息时，休息厅里满是买饮料的人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɔɪeɪ/",
+      "us": "/ˈfɔɪər/"
+    },
+    "topic": "city",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "foyot's": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "福约餐厅（巴黎一家著名餐厅）",
+          "en": "Foyot's, a famous restaurant in Paris"
+        },
+        "sentences": [
+          {
+            "en": "Foyot's is a famous restaurant in Paris.",
+            "role": "basic",
+            "zh": "福约餐厅是巴黎一家著名的餐厅。"
+          },
+          {
+            "en": "During his stay in Paris, the writer often dined at Foyot's with his friends.",
+            "role": "ext",
+            "zh": "在巴黎逗留期间，这位作家经常和朋友们在福约餐厅用餐。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɔɪ.ɒts/",
+      "us": "/ˈfoʊ.ɑːts/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

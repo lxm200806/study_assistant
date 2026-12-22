@@ -1,0 +1,201 @@
+{
+  "had": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有；拥有（have 的过去式和过去分词）",
+          "en": "past tense and past participle of have, meaning to possess or own"
+        },
+        "sentences": [
+          {
+            "en": "She had a new bike last year.",
+            "role": "basic",
+            "zh": "她去年有一辆新自行车。"
+          },
+          {
+            "en": "By the time we arrived, they had already finished dinner.",
+            "role": "ext",
+            "zh": "我们到达时，他们已经吃完晚饭了。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "经历；进行；吃或喝（have 的过去式和过去分词）",
+          "en": "past tense and past participle of have, used for experiences, meals, or activities"
+        },
+        "sentences": [
+          {
+            "en": "We had a great time at the party.",
+            "role": "basic",
+            "zh": "我们在聚会上玩得很开心。"
+          },
+          {
+            "en": "He had a quick breakfast before the meeting.",
+            "role": "ext",
+            "zh": "开会前他匆匆吃了早饭。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/hæd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g6b-legacy"
+  },
+  "haddock": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "黑线鳕（产于北大西洋海域的一种食用鱼）",
+          "en": "a fish from the North Atlantic that is eaten as food"
+        },
+        "sentences": [
+          {
+            "en": "We had fried haddock for dinner.",
+            "role": "basic",
+            "zh": "我们晚餐吃了炸黑线鳕。"
+          },
+          {
+            "en": "The restaurant serves fresh haddock with potatoes and vegetables.",
+            "role": "ext",
+            "zh": "这家餐厅供应新鲜黑线鳕，配土豆和蔬菜。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhædək/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "haddocks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "黑线鳕（产于北大西洋的食用鱼）；haddocks 为其复数形式",
+          "en": "a fish from the North Atlantic that is eaten as food; haddocks is its plural form"
+        },
+        "sentences": [
+          {
+            "en": "We saw several haddocks at the fish market.",
+            "role": "basic",
+            "zh": "我们在鱼市场看到了几条黑线鳕。"
+          },
+          {
+            "en": "The restaurant serves fresh haddocks caught off the coast of Scotland.",
+            "role": "ext",
+            "zh": "这家餐厅供应在苏格兰沿海捕获的新鲜黑线鳕。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhædəks/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hades": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "哈迪斯（希腊神话中的冥王）；冥界",
+          "en": "Hades, the god of the underworld in Greek mythology; also the underworld itself"
+        },
+        "sentences": [
+          {
+            "en": "In Greek myths, Hades rules the world of the dead.",
+            "role": "basic",
+            "zh": "在希腊神话中，哈迪斯统治着亡灵的世界。"
+          },
+          {
+            "en": "The story describes how the hero traveled to Hades to ask for help.",
+            "role": "ext",
+            "zh": "这个故事讲述了英雄如何前往冥界寻求帮助。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈheɪdiːz/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hadnt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "had not 的缩写形式，表示过去未完成或未发生的动作",
+          "en": "short form of 'had not', used to say that something had not happened or been done before a past time"
+        },
+        "sentences": [
+          {
+            "en": "I hadn't seen him before that day.",
+            "role": "basic",
+            "zh": "在那天之前，我没有见过他。"
+          },
+          {
+            "en": "She hadn't finished her homework when her friends arrived.",
+            "role": "ext",
+            "zh": "朋友们到达时，她还没有完成作业。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhædnt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hadn’t": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "had not 的缩约形式，用于过去完成时或 had 作实义动词时的否定",
+          "en": "short form of 'had not', used in the past perfect or as the negative of 'had'"
+        },
+        "sentences": [
+          {
+            "en": "I hadn’t seen him before that day.",
+            "role": "basic",
+            "zh": "在那天之前，我没有见过他。"
+          },
+          {
+            "en": "She hadn’t finished her homework when her friends arrived.",
+            "role": "ext",
+            "zh": "朋友们到的时候，她还没有做完作业。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhædnt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

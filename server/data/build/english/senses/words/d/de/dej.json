@@ -1,0 +1,142 @@
+{
+  "deject": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使情绪低落；使沮丧",
+          "en": "to make someone feel sad or discouraged"
+        },
+        "sentences": [
+          {
+            "en": "The bad news dejected everyone in the room.",
+            "role": "basic",
+            "zh": "这个坏消息让房间里的每个人都情绪低落。"
+          },
+          {
+            "en": "She was dejected by the repeated failures, but she did not give up.",
+            "role": "ext",
+            "zh": "反复的失败让她很沮丧，但她没有放弃。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "沮丧的；情绪低落的",
+          "en": "sad and feeling without hope"
+        },
+        "sentences": [
+          {
+            "en": "He looked dejected after losing the game.",
+            "role": "basic",
+            "zh": "输掉比赛后，他看起来很沮丧。"
+          },
+          {
+            "en": "The dejected students sat quietly after hearing the disappointing results.",
+            "role": "ext",
+            "zh": "听到令人失望的结果后，沮丧的学生们安静地坐着。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪˈdʒekt/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dejected": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "沮丧的；情绪低落的",
+          "en": "feeling sad and without hope or confidence"
+        },
+        "sentences": [
+          {
+            "en": "She looked dejected after losing the game.",
+            "role": "basic",
+            "zh": "输掉比赛后，她看起来很沮丧。"
+          },
+          {
+            "en": "He felt dejected when his application was rejected, but he soon decided to try again.",
+            "role": "ext",
+            "zh": "申请被拒后他感到很沮丧，但很快就决定再试一次。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪˈdʒektɪd/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dejectedly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "沮丧地；消沉地；失望地",
+          "en": "in a sad and disappointed way"
+        },
+        "sentences": [
+          {
+            "en": "She walked home dejectedly after losing the game.",
+            "role": "basic",
+            "zh": "输掉比赛后，她沮丧地走回家。"
+          },
+          {
+            "en": "He stared dejectedly at the rejection letter, wondering what to do next.",
+            "role": "ext",
+            "zh": "他沮丧地盯着那封拒绝信，不知道接下来该怎么办。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪˈdʒektɪdli/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dejection": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "沮丧；失意；泄气",
+          "en": "a feeling of sadness and low spirits, often after a disappointment or failure"
+        },
+        "sentences": [
+          {
+            "en": "After losing the game, he sat alone in dejection.",
+            "role": "basic",
+            "zh": "输掉比赛后，他独自坐着，十分沮丧。"
+          },
+          {
+            "en": "Her face showed deep dejection when she heard that the project had been canceled.",
+            "role": "ext",
+            "zh": "听说项目被取消时，她脸上流露出深深的失意。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪˈdʒekʃn/",
+      "us": "/dɪˈdʒekʃən/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

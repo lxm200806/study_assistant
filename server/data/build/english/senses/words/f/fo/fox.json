@@ -1,0 +1,498 @@
+{
+  "fox": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "狐狸",
+          "en": "a wild animal with a long tail and pointed ears"
+        },
+        "sentences": [
+          {
+            "en": "A fox runs in the forest.",
+            "role": "basic",
+            "zh": "一只狐狸在森林里奔跑。"
+          },
+          {
+            "en": "The red fox can adapt to urban environments where food is readily available from human activity.",
+            "role": "ext",
+            "zh": "赤狐能够适应城市环境，因为人类活动使食物很容易获取。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/fɒks/",
+      "us": "/fɑːks/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "fox-hunting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "猎狐（骑马带猎犬追猎狐狸的活动）",
+          "en": "the activity of hunting foxes with dogs, usually on horseback"
+        },
+        "sentences": [
+          {
+            "en": "Fox-hunting is a traditional activity in some parts of Britain.",
+            "role": "basic",
+            "zh": "在英国一些地区，猎狐是一项传统活动。"
+          },
+          {
+            "en": "The debate over fox-hunting has divided rural communities for many years.",
+            "role": "ext",
+            "zh": "多年来，关于猎狐的争论使农村社区产生了分歧。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɒks ˌhʌntɪŋ/",
+      "us": "/ˈfɑːks ˌhʌntɪŋ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "foxed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "困惑的；难解的",
+          "en": "confused or puzzled; difficult to understand"
+        },
+        "sentences": [
+          {
+            "en": "I was completely foxed by the last question on the test.",
+            "role": "basic",
+            "zh": "考试的最后一道题把我完全难住了。"
+          },
+          {
+            "en": "The old map was so foxed that we could hardly make out the names of the villages.",
+            "role": "ext",
+            "zh": "那张旧地图已经模糊难辨，我们几乎认不出村庄的名字。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/fɒkst/",
+      "us": "/fɑːkst/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "foxes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "狐狸（fox 的复数）",
+          "en": "plural of fox; wild animals with pointed ears and a long bushy tail"
+        },
+        "sentences": [
+          {
+            "en": "Two foxes were walking near the river.",
+            "role": "basic",
+            "zh": "两只狐狸正在河边走。"
+          },
+          {
+            "en": "In many stories, foxes are described as clever animals that can trick others.",
+            "role": "ext",
+            "zh": "在许多故事里，狐狸被描述成能捉弄别人的聪明动物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɒksɪz/",
+      "us": "/ˈfɑːksɪz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "foxglove": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "毛地黄（高大植物，开粉色或白色铃形花）",
+          "en": "a tall plant with pink or white bell-shaped flowers"
+        },
+        "sentences": [
+          {
+            "en": "The foxglove in our garden is very tall.",
+            "role": "basic",
+            "zh": "我们花园里的毛地黄很高。"
+          },
+          {
+            "en": "Foxgloves often grow along woodland paths, where their bell-shaped flowers stand out in early summer.",
+            "role": "ext",
+            "zh": "毛地黄常生长在林间小路旁，初夏时它们铃形的花朵格外显眼。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɒksɡlʌv/",
+      "us": "/ˈfɑːksɡlʌv/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "foxgloves": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "毛地黄（一种开钟形花的植物，通常指其复数形式）",
+          "en": "tall plants with bell-shaped flowers, usually purple or pink, often grown in gardens"
+        },
+        "sentences": [
+          {
+            "en": "The foxgloves in our garden are purple.",
+            "role": "basic",
+            "zh": "我们花园里的毛地黄是紫色的。"
+          },
+          {
+            "en": "Foxgloves can be poisonous if eaten, so keep children and pets away from them.",
+            "role": "ext",
+            "zh": "毛地黄如果被误食可能有毒，所以要让儿童和宠物远离它们。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɒkslʌvz/",
+      "us": "/ˈfɑːkslʌvz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "foxhole": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "散兵坑；单人掩体",
+          "en": "a small hole dug in the ground for one or two soldiers to shelter and shoot from"
+        },
+        "sentences": [
+          {
+            "en": "The soldier hid in a foxhole.",
+            "role": "basic",
+            "zh": "那名士兵躲在一个散兵坑里。"
+          },
+          {
+            "en": "During the attack, the soldiers stayed in their foxholes until it was safe to move.",
+            "role": "ext",
+            "zh": "进攻期间，士兵们一直待在散兵坑里，直到可以安全行动。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɒkshəʊl/",
+      "us": "/ˈfɑːkshoʊl/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "foxholes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "散兵坑；单人掩体",
+          "en": "a small hole dug in the ground for one or two soldiers to shelter in and shoot from"
+        },
+        "sentences": [
+          {
+            "en": "The soldiers dug a foxhole behind the wall.",
+            "role": "basic",
+            "zh": "士兵们在墙后挖了一个散兵坑。"
+          },
+          {
+            "en": "During the attack, he stayed in his foxhole until the shooting stopped.",
+            "role": "ext",
+            "zh": "袭击期间，他一直待在散兵坑里，直到枪声停止。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɒkshəʊl/",
+      "us": "/ˈfɑːkshoʊl/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "foxhound": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "猎狐犬",
+          "en": "a breed of dog trained to hunt foxes"
+        },
+        "sentences": [
+          {
+            "en": "The foxhound ran across the field.",
+            "role": "basic",
+            "zh": "那只猎狐犬跑过了田野。"
+          },
+          {
+            "en": "Foxhounds are known for their strong sense of smell and endurance.",
+            "role": "ext",
+            "zh": "猎狐犬以嗅觉灵敏和耐力强而闻名。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɒkshaʊnd/",
+      "us": "/ˈfɑkshaʊnd/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "foxhounds": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "猎狐犬（foxhound 的复数）",
+          "en": "dogs bred and trained to hunt foxes"
+        },
+        "sentences": [
+          {
+            "en": "The foxhounds ran across the field.",
+            "role": "basic",
+            "zh": "猎狐犬跑过了田野。"
+          },
+          {
+            "en": "Before the hunt began, the foxhounds waited quietly near the gate.",
+            "role": "ext",
+            "zh": "狩猎开始前，猎狐犬安静地在门边等候。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɒkshaʊndz/",
+      "us": "/ˈfɑːkshaʊndz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "foxier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更狡猾的；更机敏的",
+          "en": "more cunning or clever than someone or something else"
+        },
+        "sentences": [
+          {
+            "en": "The second plan was foxier than the first one.",
+            "role": "basic",
+            "zh": "第二个计划比第一个更狡猾。"
+          },
+          {
+            "en": "He became foxier after years of negotiating with difficult clients.",
+            "role": "ext",
+            "zh": "在与难缠的客户谈判多年后，他变得更机敏了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɒksiə(r)/",
+      "us": "/ˈfɑːksiər/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "foxiest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最狡猾的；最机灵的",
+          "en": "most cunning or clever; superlative of fox"
+        },
+        "sentences": [
+          {
+            "en": "Of all the animals in the story, the foxiest one was the old fox.",
+            "role": "basic",
+            "zh": "故事里所有动物中，最狡猾的是那只老狐狸。"
+          },
+          {
+            "en": "Among the candidates, she was the foxiest negotiator and always found a way to get what she wanted.",
+            "role": "ext",
+            "zh": "在候选人中，她是最机灵的谈判者，总能找到办法得到自己想要的东西。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɒksiɪst/",
+      "us": "/ˈfɑːksiɪst/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "foxing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（纸张、书籍等的）霉斑；黄斑",
+          "en": "brownish spots or stains on paper or books, often caused by damp or age"
+        },
+        "sentences": [
+          {
+            "en": "The old book has foxing on its pages.",
+            "role": "basic",
+            "zh": "这本旧书的书页上有霉斑。"
+          },
+          {
+            "en": "Foxing often appears on paper that has been kept in a damp place for a long time.",
+            "role": "ext",
+            "zh": "纸张如果长期放在潮湿的地方，常常会出现霉斑。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfɒksɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "foxtrot": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "狐步舞",
+          "en": "a ballroom dance with slow and quick steps"
+        },
+        "sentences": [
+          {
+            "en": "They learned the foxtrot at the dance class.",
+            "role": "basic",
+            "zh": "他们在舞蹈课上学习了狐步舞。"
+          },
+          {
+            "en": "The couple performed a graceful foxtrot at the competition.",
+            "role": "ext",
+            "zh": "这对舞伴在比赛中表演了一段优雅的狐步舞。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɒkstrɒt/",
+      "us": "/ˈfɑkstrɑt/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "foxtrots": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "狐步舞（复数形式）",
+          "en": "a ballroom dance with smooth, gliding steps; the plural form of foxtrot"
+        },
+        "sentences": [
+          {
+            "en": "They learned two foxtrots for the dance class.",
+            "role": "basic",
+            "zh": "他们为舞蹈课学了两支狐步舞。"
+          },
+          {
+            "en": "At the wedding, the couple performed several foxtrots before the guests joined in.",
+            "role": "ext",
+            "zh": "婚礼上，这对新人在宾客加入之前跳了几支狐步舞。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɒkstrɒts/",
+      "us": "/ˈfɑːkstrɑːts/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "foxy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "妖艳的；性感的",
+          "en": "sexually attractive in a clever or alluring way"
+        },
+        "sentences": [
+          {
+            "en": "She wore a foxy red dress to the party.",
+            "role": "basic",
+            "zh": "她穿了一条性感的红色连衣裙去参加聚会。"
+          },
+          {
+            "en": "The singer is known for her foxy style and confident stage presence.",
+            "role": "ext",
+            "zh": "这位歌手以性感迷人的风格和自信的舞台表现而闻名。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɒksi/",
+      "us": "/ˈfɑːksi/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

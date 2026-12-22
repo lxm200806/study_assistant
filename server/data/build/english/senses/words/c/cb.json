@@ -1,0 +1,92 @@
+{
+  "cb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "民用波段（尤指司机使用的民用电台频道）",
+          "en": "citizens' band radio, a radio system used especially by drivers"
+        },
+        "sentences": [
+          {
+            "en": "The truck driver talked to other drivers on the CB.",
+            "role": "basic",
+            "zh": "那位卡车司机用民用波段电台和其他司机通话。"
+          },
+          {
+            "en": "When the storm blocked the main road, he used his CB to warn nearby drivers.",
+            "role": "ext",
+            "zh": "暴风雨堵住主干道时，他用民用波段电台提醒附近的司机。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsiː ˈbiː/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cba": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "成本效益分析（Cost-Benefit Analysis 的缩写）",
+          "en": "abbreviation for Cost-Benefit Analysis, a method of comparing the costs and benefits of a project or decision"
+        },
+        "sentences": [
+          {
+            "en": "The report uses CBA to compare the costs and benefits of the new road.",
+            "role": "basic",
+            "zh": "这份报告使用成本效益分析来比较新道路的成本和收益。"
+          },
+          {
+            "en": "Before approving the project, the committee asked for a detailed CBA to see whether the long-term benefits would justify the investment.",
+            "role": "ext",
+            "zh": "在批准该项目之前，委员会要求提供详细的成本效益分析，以判断长期收益是否足以证明这项投资是合理的。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsiː biː ˈeɪ/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cbd": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "中央商务区",
+          "en": "central business district"
+        },
+        "sentences": [
+          {
+            "en": "The CBD is full of offices and shops.",
+            "role": "basic",
+            "zh": "中央商务区里到处都是办公室和商店。"
+          },
+          {
+            "en": "Many companies choose to locate their headquarters in the CBD because it offers good transport links.",
+            "role": "ext",
+            "zh": "许多公司选择把总部设在中央商务区，因为那里交通便利。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsiː biː ˈdiː/"
+    },
+    "topic": "city",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

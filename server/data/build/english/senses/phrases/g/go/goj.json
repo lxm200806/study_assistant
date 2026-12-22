@@ -1,0 +1,64 @@
+{
+  "go jogging": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "去慢跑",
+          "en": "to go for a run at a slow, steady pace"
+        },
+        "sentences": [
+          {
+            "en": "I go jogging every morning.",
+            "role": "basic",
+            "zh": "我每天早上都去慢跑。"
+          },
+          {
+            "en": "She likes to go jogging in the park after work to relax.",
+            "role": "ext",
+            "zh": "她喜欢下班后去公园慢跑来放松。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ ˈdʒɒɡɪŋ/",
+      "us": "/ɡoʊ ˈdʒɑːɡɪŋ/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "goji berry": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "枸杞",
+          "en": "a small red berry from a plant native to Asia, often dried and used in food or traditional medicine"
+        },
+        "sentences": [
+          {
+            "en": "My mother puts goji berries in my tea.",
+            "role": "basic",
+            "zh": "我妈妈在我的茶里放枸杞。"
+          },
+          {
+            "en": "Dried goji berries are often added to porridge or soup to give a slightly sweet taste.",
+            "role": "ext",
+            "zh": "干枸杞常被加进粥或汤里，带来一点甜味。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɡəʊdʒi ˈberi/",
+      "us": "/ˈɡoʊdʒi ˈberi/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

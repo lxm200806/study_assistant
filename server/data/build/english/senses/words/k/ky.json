@@ -1,0 +1,144 @@
+{
+  "kyat": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "缅元（缅甸货币单位）",
+          "en": "the basic unit of money in Myanmar"
+        },
+        "sentences": [
+          {
+            "en": "The price is 5,000 kyat.",
+            "role": "basic",
+            "zh": "价格是5000缅元。"
+          },
+          {
+            "en": "When she arrived in Yangon, she exchanged some dollars for kyat at the airport.",
+            "role": "ext",
+            "zh": "她到达仰光时，在机场把一些美元兑换成了缅元。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kiˈɑːt/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "kyle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "凯尔（男子名）",
+          "en": "a male given name"
+        },
+        "sentences": [
+          {
+            "en": "Kyle is my new classmate.",
+            "role": "basic",
+            "zh": "凯尔是我的新同学。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kaɪl/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "kylie": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "凯莉（女子名）",
+          "en": "a female given name"
+        },
+        "sentences": [
+          {
+            "en": "Kylie is my new classmate.",
+            "role": "basic",
+            "zh": "凯莉是我的新同学。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkaɪli/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "kyoto": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "京都（日本城市名）",
+          "en": "a city in Japan, known for its historic temples and traditional culture"
+        },
+        "sentences": [
+          {
+            "en": "Kyoto is a famous city in Japan.",
+            "role": "basic",
+            "zh": "京都是日本的一座著名城市。"
+          },
+          {
+            "en": "Many visitors go to Kyoto to see its old temples and gardens.",
+            "role": "ext",
+            "zh": "许多游客去京都参观古老的寺庙和庭园。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kiˈəʊtəʊ/",
+      "us": "/kiˈoʊtoʊ/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "kyrgyzstan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吉尔吉斯斯坦",
+          "en": "a country in Central Asia"
+        },
+        "sentences": [
+          {
+            "en": "Kyrgyzstan is a country in Central Asia.",
+            "role": "basic",
+            "zh": "吉尔吉斯斯坦是中亚的一个国家。"
+          },
+          {
+            "en": "Kyrgyzstan is known for its mountains, and many visitors go there to hike.",
+            "role": "ext",
+            "zh": "吉尔吉斯斯坦以山地闻名，许多游客去那里徒步。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌkɜːɡɪˈstɑːn/",
+      "us": "/ˌkɜːrɡɪˈstæn/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "unusable": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不能用的；无法使用的",
+          "en": "not able to be used"
+        },
+        "sentences": [
+          {
+            "en": "This old phone is unusable because the screen is broken.",
+            "role": "basic",
+            "zh": "这部旧手机不能用了，因为屏幕坏了。"
+          },
+          {
+            "en": "After the heavy rain, the road was so muddy that it became unusable for trucks.",
+            "role": "ext",
+            "zh": "大雨过后，这条路泥泞不堪，卡车无法通行。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʌnˈjuːzəbl/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "unused": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "未使用过的；没在使用的",
+          "en": "not used or not being used"
+        },
+        "sentences": [
+          {
+            "en": "This unused notebook is still in the drawer.",
+            "role": "basic",
+            "zh": "这本未使用过的笔记本还在抽屉里。"
+          },
+          {
+            "en": "The unused room at the end of the hall has been locked for years.",
+            "role": "ext",
+            "zh": "走廊尽头那间没在使用的房间已经锁了好几年。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌʌnˈjuːzd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "unusual": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不平常的，少有的；异常的",
+          "en": "not common or ordinary; different from what is usual"
+        },
+        "sentences": [
+          {
+            "en": "It is unusual for him to be late.",
+            "role": "basic",
+            "zh": "他迟到是不寻常的。"
+          },
+          {
+            "en": "Scientists are investigating unusual weather patterns that may be linked to rising global temperatures.",
+            "role": "ext",
+            "zh": "科学家正在研究可能与全球气温上升有关的异常天气模式。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ʌnˈjuːʒʊəl/",
+      "us": "/ʌnˈjuːʒuːəl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "unusually": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不寻常地；异常地；非常地",
+          "en": "in an unusual way; more than is normal or expected"
+        },
+        "sentences": [
+          {
+            "en": "The weather is unusually warm today.",
+            "role": "basic",
+            "zh": "今天天气异常暖和。"
+          },
+          {
+            "en": "She was unusually quiet during the meeting, which made her colleagues wonder if something was wrong.",
+            "role": "ext",
+            "zh": "她在会上异常安静，这让同事们怀疑是不是出了什么事。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʌnˈjuːʒuəli/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "unutterable": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "难以言表的；说不出的",
+          "en": "too great or extreme to be expressed in words"
+        },
+        "sentences": [
+          {
+            "en": "She felt unutterable sadness after hearing the news.",
+            "role": "basic",
+            "zh": "听到这个消息后，她感到难以言表的悲伤。"
+          },
+          {
+            "en": "The old man spoke of the unutterable loneliness he had endured during the long winter.",
+            "role": "ext",
+            "zh": "老人讲述了他在漫长冬季里所忍受的难以言表的孤独。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʌnˈʌtərəb(ə)l/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "unutterably": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "难以言表地；无法形容地",
+          "en": "in a way that is too extreme or intense to be expressed in words"
+        },
+        "sentences": [
+          {
+            "en": "She was unutterably sad after hearing the news.",
+            "role": "basic",
+            "zh": "听到这个消息后，她悲伤得难以言表。"
+          },
+          {
+            "en": "The old man spoke unutterably softly, as if afraid of waking the sleeping child.",
+            "role": "ext",
+            "zh": "老人说话的声音轻得难以形容，仿佛生怕吵醒睡着的孩子。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʌnˈʌtərəbli/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

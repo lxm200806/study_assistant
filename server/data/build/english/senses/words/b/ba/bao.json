@@ -1,0 +1,32 @@
+{
+  "baozi": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "包子（一种蒸制的带馅面食）",
+          "en": "a steamed bun with filling, a common Chinese food"
+        },
+        "sentences": [
+          {
+            "en": "I ate two baozi for breakfast.",
+            "role": "basic",
+            "zh": "我早餐吃了两个包子。"
+          },
+          {
+            "en": "The baozi at that small shop are so popular that people often line up outside in the morning.",
+            "role": "ext",
+            "zh": "那家小店的包子很受欢迎，早上人们常常在门外排队。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbaʊziː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

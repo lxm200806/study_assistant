@@ -1,0 +1,32 @@
+{
+  "kcal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "千卡，大卡（食物的热量单位）",
+          "en": "a unit of energy equal to 1,000 calories, used especially for measuring the energy in food"
+        },
+        "sentences": [
+          {
+            "en": "This apple has about 50 kcal.",
+            "role": "basic",
+            "zh": "这个苹果大约有50千卡热量。"
+          },
+          {
+            "en": "The label shows how many kcal are in each serving.",
+            "role": "ext",
+            "zh": "标签上标明了每份含有多少千卡。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌkeɪ siː ˈel/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

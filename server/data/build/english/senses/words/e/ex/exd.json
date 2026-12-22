@@ -1,0 +1,32 @@
+{
+  "ex-directory": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（电话号码）未列入电话簿的；不公开的",
+          "en": "not listed in a telephone directory; having an unlisted telephone number"
+        },
+        "sentences": [
+          {
+            "en": "She has an ex-directory phone number.",
+            "role": "basic",
+            "zh": "她的电话号码未列入电话簿。"
+          },
+          {
+            "en": "Because he is ex-directory, callers cannot find his number in the public directory.",
+            "role": "ext",
+            "zh": "由于他的号码未列入电话簿，来电者无法在公共电话簿中找到他的号码。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌeks dəˈrektəri/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

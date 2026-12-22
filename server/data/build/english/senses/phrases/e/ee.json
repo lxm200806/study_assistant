@@ -1,0 +1,57 @@
+{
+  "e, e": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "字母E或e，英文字母表的第五个字母",
+          "en": "the fifth letter of the English alphabet, written E or e"
+        },
+        "sentences": [
+          {
+            "en": "The word “egg” starts with the letter E.",
+            "role": "basic",
+            "zh": "单词“egg”以字母E开头。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/iː/"
+    },
+    "topic": "education",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "e.e. cummings": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "E.E. 卡明斯（美国诗人）",
+          "en": "E. E. Cummings, an American poet known for his experimental use of capitalization and punctuation"
+        },
+        "sentences": [
+          {
+            "en": "E. E. Cummings is a famous American poet.",
+            "role": "basic",
+            "zh": "E. E. 卡明斯是一位著名的美国诗人。"
+          },
+          {
+            "en": "In class, we discussed how E. E. Cummings often wrote his name in lowercase.",
+            "role": "ext",
+            "zh": "在课堂上，我们讨论了 E. E. 卡明斯为什么经常用小写字母写自己的名字。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌiː iː ˈkʌmɪŋz/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

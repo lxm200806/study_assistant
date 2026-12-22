@@ -1,0 +1,62 @@
+{
+  "std": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "标准差；标准偏差（standard deviation 的缩写，统计学用语）",
+          "en": "abbreviation for standard deviation, a statistical measure of how spread out values are"
+        },
+        "sentences": [
+          {
+            "en": "The teacher wrote the std of the test scores on the board.",
+            "role": "basic",
+            "zh": "老师在黑板上写下了考试成绩的标准差。"
+          },
+          {
+            "en": "A larger std means the data points are more spread out from the average.",
+            "role": "ext",
+            "zh": "标准差越大，意味着数据点偏离平均值的程度越大。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌes tiː ˈdiː/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "stds": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "性传播疾病（Sexually Transmitted Diseases 的缩写）",
+          "en": "abbreviation for sexually transmitted diseases"
+        },
+        "sentences": [
+          {
+            "en": "STDs can be prevented in many ways.",
+            "role": "basic",
+            "zh": "性传播疾病可以通过多种方式预防。"
+          },
+          {
+            "en": "Doctors encourage young people to learn about STDs so they can make safer choices.",
+            "role": "ext",
+            "zh": "医生鼓励年轻人了解性传播疾病，以便做出更安全的选择。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌes tiː ˈdiːz/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

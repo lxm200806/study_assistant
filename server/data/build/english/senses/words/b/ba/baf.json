@@ -1,0 +1,153 @@
+{
+  "baffle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使困惑",
+          "en": "to confuse someone completely"
+        },
+        "sentences": [
+          {
+            "en": "The last question will baffle the class.",
+            "role": "basic",
+            "zh": "最后一道题会把全班难住。"
+          },
+          {
+            "en": "Unexpected changes in animal migration continue to baffle scientists despite improvements in tracking technology and data collection.",
+            "role": "ext",
+            "zh": "尽管追踪技术和数据收集有所改进，动物迁徙中出乎意料的变化仍让科学家困惑。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbæfl/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "baffled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "困惑的，难住的",
+          "en": "confused or unable to understand something"
+        },
+        "sentences": [
+          {
+            "en": "I was baffled by the question.",
+            "role": "basic",
+            "zh": "这个问题把我难住了。"
+          },
+          {
+            "en": "The scientists were baffled by the sudden change in the results.",
+            "role": "ext",
+            "zh": "科学家们对结果的突然变化感到困惑不解。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbæfld/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bafflement": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "困惑；不解",
+          "en": "the feeling of being confused or unable to understand something"
+        },
+        "sentences": [
+          {
+            "en": "She looked at the map in bafflement.",
+            "role": "basic",
+            "zh": "她困惑地看着地图。"
+          },
+          {
+            "en": "His sudden change of plan caused considerable bafflement among the team.",
+            "role": "ext",
+            "zh": "他突然改变计划，让团队感到相当困惑。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbæflmənt/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "baffles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使困惑，难住",
+          "en": "to confuse or puzzle someone completely"
+        },
+        "sentences": [
+          {
+            "en": "The question baffles me.",
+            "role": "basic",
+            "zh": "这个问题把我难住了。"
+          },
+          {
+            "en": "The sudden change in the company's policy baffles many employees.",
+            "role": "ext",
+            "zh": "公司政策的突然变化让许多员工感到困惑。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbæfl/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "baffling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "令人困惑的，难解的",
+          "en": "difficult to understand or explain; confusing"
+        },
+        "sentences": [
+          {
+            "en": "The instructions were baffling, so I asked for help.",
+            "role": "basic",
+            "zh": "这些说明令人困惑，所以我请求帮助。"
+          },
+          {
+            "en": "The sudden drop in sales was baffling to the whole team.",
+            "role": "ext",
+            "zh": "销售额突然下降让整个团队都感到困惑。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbæflɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

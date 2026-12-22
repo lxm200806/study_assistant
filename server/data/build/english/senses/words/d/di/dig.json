@@ -1,0 +1,1405 @@
+{
+  "dig": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "挖，掘",
+          "en": "to break up and move soil, sand, etc., especially to make a hole"
+        },
+        "sentences": [
+          {
+            "en": "The dog and I dig in the sand.",
+            "role": "basic",
+            "zh": "我和狗在沙子里挖。"
+          },
+          {
+            "en": "Researchers dig into historical records to understand how earlier societies responded to periods of rapid environmental change.",
+            "role": "ext",
+            "zh": "研究人员深入查阅历史记录，以了解过去的社会如何应对环境迅速变化的时期。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪɡ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "digest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "消化",
+          "en": "Break down food inside the body so it can be used."
+        },
+        "sentences": [
+          {
+            "en": "My stomach finds it hard to digest rich, oily meals.",
+            "role": "basic",
+            "zh": "我的胃很难消化油腻丰盛的饭菜。"
+          },
+          {
+            "en": "Students need sufficient time to digest complex information before applying it to unfamiliar problems.",
+            "role": "ext",
+            "zh": "学生需要充足的时间理解复杂信息，然后才能将其用于解决陌生的问题。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/daɪˈdʒest/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "digested": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "消化的；经消化处理的",
+          "en": "having been broken down by digestion"
+        },
+        "sentences": [
+          {
+            "en": "The digested food moves into the small intestine.",
+            "role": "basic",
+            "zh": "消化后的食物进入小肠。"
+          },
+          {
+            "en": "Doctors studied how quickly the digested meal left the stomach.",
+            "role": "ext",
+            "zh": "医生研究了这顿饭消化后多快离开胃部。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "消化（digest 的过去式和过去分词）；理解并吸收（信息等）",
+          "en": "past tense and past participle of digest; to have broken down food or absorbed information"
+        },
+        "sentences": [
+          {
+            "en": "She digested the report before the meeting.",
+            "role": "basic",
+            "zh": "她在会前仔细理解了这份报告。"
+          },
+          {
+            "en": "After he had digested the new rules, he explained them clearly to the team.",
+            "role": "ext",
+            "zh": "他理解新规定后，向团队清楚地解释了这些规定。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪˈdʒestɪd/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "digester": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "消化器；沼气池",
+          "en": "a device or tank in which organic matter is broken down, especially one used to produce biogas"
+        },
+        "sentences": [
+          {
+            "en": "The farm uses a digester to turn waste into gas.",
+            "role": "basic",
+            "zh": "这个农场用沼气池把废弃物转化为气体。"
+          },
+          {
+            "en": "After the digester was repaired, the plant produced more biogas than before.",
+            "role": "ext",
+            "zh": "沼气池修好后，这家工厂产生的沼气比以前更多了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/daɪˈdʒestə/",
+      "us": "/daɪˈdʒestər/"
+    },
+    "topic": "environment",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "digestibility": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "可消化性；消化率",
+          "en": "the quality of being easy to digest, or the degree to which food can be digested"
+        },
+        "sentences": [
+          {
+            "en": "The digestibility of this food is very good.",
+            "role": "basic",
+            "zh": "这种食物的可消化性很好。"
+          },
+          {
+            "en": "Cooking can improve the digestibility of some vegetables.",
+            "role": "ext",
+            "zh": "烹饪可以提高某些蔬菜的消化率。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪˌdʒestəˈbɪləti/",
+      "us": "/daɪˌdʒestəˈbɪləti/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "digestible": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（食物）易消化的；（信息或想法）易理解的",
+          "en": "easy to digest, especially of food; easy to understand"
+        },
+        "sentences": [
+          {
+            "en": "Rice is easy to digest and is a digestible food for children.",
+            "role": "basic",
+            "zh": "米饭容易消化，是适合儿童食用的易消化食物。"
+          },
+          {
+            "en": "The report presents complex data in a digestible way so that readers can understand it quickly.",
+            "role": "ext",
+            "zh": "这份报告以易于理解的方式呈现复杂数据，让读者能快速理解。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/daɪˈdʒestəbl/",
+      "us": "/daɪˈdʒestəbəl/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "digesting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "消化（食物）；理解并吸收（信息）",
+          "en": "breaking down food in the body, or understanding and absorbing information"
+        },
+        "sentences": [
+          {
+            "en": "My stomach is still digesting lunch.",
+            "role": "basic",
+            "zh": "我的胃还在消化午饭。"
+          },
+          {
+            "en": "After digesting the report, she summarized its main points for the team.",
+            "role": "ext",
+            "zh": "在消化理解这份报告后，她为团队总结了要点。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/daɪˈdʒestɪŋ/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "digestion": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "消化",
+          "en": "the process by which the body breaks down food into substances it can use"
+        },
+        "sentences": [
+          {
+            "en": "Slow digestion can make you tired.",
+            "role": "basic",
+            "zh": "消化缓慢会让你感到疲倦。"
+          },
+          {
+            "en": "A balanced diet supports healthy digestion and provides the nutrients needed for growth and daily activity.",
+            "role": "ext",
+            "zh": "均衡饮食有助于健康消化，并提供生长和日常活动所需的营养。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/daɪˈdʒestʃən/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "digestions": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "消化；消化过程",
+          "en": "the process by which food is broken down in the body"
+        },
+        "sentences": [
+          {
+            "en": "Good digestion helps you feel comfortable after a meal.",
+            "role": "basic",
+            "zh": "良好的消化能让你饭后感觉舒服。"
+          },
+          {
+            "en": "Eating slowly can improve digestion and reduce discomfort.",
+            "role": "ext",
+            "zh": "细嚼慢咽可以改善消化并减少不适。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/daɪˈdʒestʃən/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "digestive": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "消化的；助消化的",
+          "en": "relating to or helping digestion"
+        },
+        "sentences": [
+          {
+            "en": "The digestive system breaks down food.",
+            "role": "basic",
+            "zh": "消化系统分解食物。"
+          },
+          {
+            "en": "Eating slowly can improve your digestive health.",
+            "role": "ext",
+            "zh": "细嚼慢咽有助于改善消化健康。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "助消化的食物（或药物）；<英>（全麦）消化饼干",
+          "en": "a food or medicine that helps digestion; (BrE) a wholemeal biscuit"
+        },
+        "sentences": [
+          {
+            "en": "He ate a digestive with his tea.",
+            "role": "basic",
+            "zh": "他喝茶时吃了一块消化饼干。"
+          },
+          {
+            "en": "The doctor suggested a digestive to ease the discomfort after meals.",
+            "role": "ext",
+            "zh": "医生建议服用助消化药来缓解饭后不适。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/daɪˈdʒestɪv/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "digestives": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "消化饼干（digestive biscuit 的复数简称）",
+          "en": "digestive biscuits; sweet biscuits made with wholemeal flour"
+        },
+        "sentences": [
+          {
+            "en": "I bought a packet of digestives at the supermarket.",
+            "role": "basic",
+            "zh": "我在超市买了一包消化饼干。"
+          },
+          {
+            "en": "She likes to have a cup of tea with two digestives in the afternoon.",
+            "role": "ext",
+            "zh": "她下午喜欢一边喝茶一边吃两块消化饼干。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdaɪdʒestɪvz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "digests": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "摘要；文摘；消息汇编",
+          "en": "a short written summary of information, news, or a longer text"
+        },
+        "sentences": [
+          {
+            "en": "I read a digest of the news every morning.",
+            "role": "basic",
+            "zh": "我每天早上读一份新闻摘要。"
+          },
+          {
+            "en": "The magazine publishes a monthly digest of recent scientific research.",
+            "role": "ext",
+            "zh": "这本杂志每月刊登近期科学研究的摘要。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdaɪdʒest/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "digger": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "挖掘机；挖掘器",
+          "en": "a machine or tool used for digging"
+        },
+        "sentences": [
+          {
+            "en": "The digger is working near the road.",
+            "role": "basic",
+            "zh": "挖掘机正在路边作业。"
+          },
+          {
+            "en": "A large digger was brought in to clear the site before construction began.",
+            "role": "ext",
+            "zh": "施工开始前，一台大型挖掘机被调来清理场地。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈdɪɡə(r)/",
+      "us": "/ˈdɪɡɚ/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "diggers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "挖掘者；矿工",
+          "en": "a person who digs, especially a miner"
+        },
+        "sentences": [
+          {
+            "en": "The diggers worked hard in the field.",
+            "role": "basic",
+            "zh": "挖掘者在田里辛勤工作。"
+          },
+          {
+            "en": "The diggers found old coins while they were digging near the river.",
+            "role": "ext",
+            "zh": "挖掘者在河边挖掘时发现了一些旧硬币。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈdɪɡəz/",
+      "us": "/ˈdɪɡərz/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "digging": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "挖掘；挖土",
+          "en": "the act or activity of making a hole or turning over soil"
+        },
+        "sentences": [
+          {
+            "en": "The digging in the garden took all morning.",
+            "role": "basic",
+            "zh": "花园里的挖掘工作花了一整个上午。"
+          },
+          {
+            "en": "After hours of digging, the workers finally reached the old water pipe.",
+            "role": "ext",
+            "zh": "经过几个小时的挖掘，工人们终于挖到了旧水管。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪɡɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "digicam": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "数码相机（digital camera 的非正式说法）",
+          "en": "an informal word for a digital camera"
+        },
+        "sentences": [
+          {
+            "en": "He bought a small digicam for his trip.",
+            "role": "basic",
+            "zh": "他为旅行买了一台小型数码相机。"
+          },
+          {
+            "en": "Although smartphones are common now, some photographers still carry a compact digicam for quick snapshots.",
+            "role": "ext",
+            "zh": "尽管现在智能手机很普遍，一些摄影师仍会带一台便携数码相机来快速拍照。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪɡɪkæm/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "digicams": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "数码相机（digital camera 的简称，digicams 为其复数形式）",
+          "en": "digital cameras; the plural of digicam, a short form of digital camera"
+        },
+        "sentences": [
+          {
+            "en": "Many tourists still carry digicams when they travel.",
+            "role": "basic",
+            "zh": "许多游客旅行时仍然带着数码相机。"
+          },
+          {
+            "en": "Although smartphones are common, some photographers prefer digicams for their simple controls and dedicated lenses.",
+            "role": "ext",
+            "zh": "尽管智能手机很普遍，一些摄影师仍偏爱数码相机，因为它们操作简单且配有专用镜头。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪdʒɪˌkæmz/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "digigent": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "勤奋的；勤勉的",
+          "en": "showing care and effort in your work or duties"
+        },
+        "sentences": [
+          {
+            "en": "She is a diligent student.",
+            "role": "basic",
+            "zh": "她是一个勤奋的学生。"
+          },
+          {
+            "en": "Diligent workers check their results carefully before they finish.",
+            "role": "ext",
+            "zh": "勤勉的员工在完成工作前会仔细检查结果。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪlɪdʒənt/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "digit": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "从0到9的任一数字；数位",
+          "en": "any of the numbers from 0 to 9; a single numeral in a number"
+        },
+        "sentences": [
+          {
+            "en": "The number 305 has three digits.",
+            "role": "basic",
+            "zh": "数字305有三个数位。"
+          },
+          {
+            "en": "Please enter your four-digit password carefully.",
+            "role": "ext",
+            "zh": "请仔细输入你的四位密码。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪdʒɪt/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "digital": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "数字的；数码的",
+          "en": "using or relating to computer technology, especially for storing or sending information as numbers"
+        },
+        "sentences": [
+          {
+            "en": "She took a digital photo today.",
+            "role": "basic",
+            "zh": "她今天拍了一张数码照片。"
+          },
+          {
+            "en": "Improving digital skills can help older adults access public services and maintain contact with distant relatives.",
+            "role": "ext",
+            "zh": "提高数字技能可以帮助老年人使用公共服务，并与远方亲属保持联系。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪdʒɪtl/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "digitalisation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "数字化；数字化的过程",
+          "en": "the process of converting information, services, or systems into digital form"
+        },
+        "sentences": [
+          {
+            "en": "Digitalisation has changed the way we work.",
+            "role": "basic",
+            "zh": "数字化改变了我们的工作方式。"
+          },
+          {
+            "en": "The company's digitalisation programme aims to make all its records accessible online.",
+            "role": "ext",
+            "zh": "该公司的数字化计划旨在让所有记录都能在线查阅。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌdɪdʒɪtəlaɪˈzeɪʃn/",
+      "us": "/ˌdɪdʒɪtələˈzeɪʃn/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "digitalize": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使（信息、资料等）数字化；将……转为数字形式",
+          "en": "to convert information or records into digital form"
+        },
+        "sentences": [
+          {
+            "en": "The library plans to digitalize its old newspapers.",
+            "role": "basic",
+            "zh": "这家图书馆计划把旧报纸数字化。"
+          },
+          {
+            "en": "Many companies are digitalizing their paper records to make them easier to search and share.",
+            "role": "ext",
+            "zh": "许多公司正在把纸质记录数字化，以便更容易检索和共享。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪdʒɪtəlaɪz/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "digitalized": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "数字化的；已数字化的",
+          "en": "converted into or represented in digital form"
+        },
+        "sentences": [
+          {
+            "en": "The library has a digitalized collection of old newspapers.",
+            "role": "basic",
+            "zh": "这家图书馆有一套旧报纸的数字化馆藏。"
+          },
+          {
+            "en": "After the records were digitalized, staff could search them much more quickly.",
+            "role": "ext",
+            "zh": "记录数字化之后，工作人员查找起来快多了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪdʒɪtəlaɪzd/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "digitally": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "数字化地；以数字方式",
+          "en": "in a digital way; using digital technology"
+        },
+        "sentences": [
+          {
+            "en": "The library stores its old newspapers digitally.",
+            "role": "basic",
+            "zh": "这家图书馆以数字方式保存旧报纸。"
+          },
+          {
+            "en": "Many students now submit their homework digitally instead of on paper.",
+            "role": "ext",
+            "zh": "现在许多学生以数字方式提交作业，而不是交纸质版。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪdʒɪtəli/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "digitise": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使数字化；把……转成数字形式",
+          "en": "to convert information or materials into a digital form"
+        },
+        "sentences": [
+          {
+            "en": "The library plans to digitise its old newspapers.",
+            "role": "basic",
+            "zh": "这家图书馆计划把旧报纸数字化。"
+          },
+          {
+            "en": "Many companies are digitising their paper records to make them easier to search and share.",
+            "role": "ext",
+            "zh": "许多公司正在把纸质记录数字化，以便更容易检索和共享。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪdʒɪtaɪz/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "digitization": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "数字化",
+          "en": "the process of converting information or materials into digital form"
+        },
+        "sentences": [
+          {
+            "en": "The digitization of old photos helps us keep memories safe.",
+            "role": "basic",
+            "zh": "老照片的数字化帮助我们安全地保存回忆。"
+          },
+          {
+            "en": "The digitization of library records has made research much faster and more convenient.",
+            "role": "ext",
+            "zh": "图书馆记录的数字化使研究变得更快、更方便。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌdɪdʒɪtaɪˈzeɪʃən/",
+      "us": "/ˌdɪdʒɪtəˈzeɪʃən/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "digitize": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使数字化；将（资料）转为数字形式",
+          "en": "to convert information or materials into digital form"
+        },
+        "sentences": [
+          {
+            "en": "The library plans to digitize its old newspapers.",
+            "role": "basic",
+            "zh": "这家图书馆计划把旧报纸数字化。"
+          },
+          {
+            "en": "Many companies digitize paper records to make them easier to search and share.",
+            "role": "ext",
+            "zh": "许多公司把纸质记录数字化，以便更容易检索和共享。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪdʒɪtaɪz/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "digitized": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "数字化的；已数字化的",
+          "en": "converted into a digital form"
+        },
+        "sentences": [
+          {
+            "en": "The library has a digitized collection of old newspapers.",
+            "role": "basic",
+            "zh": "这家图书馆有一批数字化的旧报纸馆藏。"
+          },
+          {
+            "en": "After the archive was digitized, researchers could access the documents from anywhere.",
+            "role": "ext",
+            "zh": "档案数字化之后，研究人员可以从任何地方查阅这些文件。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪdʒɪtaɪzd/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "digitizes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使数字化；将……转为数字形式",
+          "en": "to convert information or images into a digital form"
+        },
+        "sentences": [
+          {
+            "en": "The library digitizes old newspapers so people can read them online.",
+            "role": "basic",
+            "zh": "图书馆把旧报纸数字化，让人们可以在网上阅读。"
+          },
+          {
+            "en": "Before the company digitizes its paper records, it must check them for errors.",
+            "role": "ext",
+            "zh": "公司在把纸质记录数字化之前，必须先检查其中是否有错误。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪdʒɪtaɪz/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "digitizing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使数字化；将……转为数字形式",
+          "en": "converting something into a digital form"
+        },
+        "sentences": [
+          {
+            "en": "The library is digitizing old newspapers.",
+            "role": "basic",
+            "zh": "图书馆正在把旧报纸数字化。"
+          },
+          {
+            "en": "By digitizing its paper records, the company made them easier to search and share.",
+            "role": "ext",
+            "zh": "通过将纸质记录数字化，这家公司让这些记录更容易检索和共享。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪdʒɪtaɪzɪŋ/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "digits": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "数字；数位（digit 的复数）",
+          "en": "the plural of digit; written numbers or numerical symbols, especially the individual numbers from 0 to 9"
+        },
+        "sentences": [
+          {
+            "en": "Please enter your four digits on the keypad.",
+            "role": "basic",
+            "zh": "请在键盘上输入你的四位数字。"
+          },
+          {
+            "en": "The password must contain at least eight digits and one letter.",
+            "role": "ext",
+            "zh": "密码必须至少包含八位数字和一个字母。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪdʒɪts/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dignified": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "庄重的；有尊严的",
+          "en": "showing or deserving respect; calm and serious in a way that earns respect"
+        },
+        "sentences": [
+          {
+            "en": "The old man looked dignified in his dark suit.",
+            "role": "basic",
+            "zh": "那位老人穿着深色西装，看起来很庄重。"
+          },
+          {
+            "en": "Despite the criticism, she remained dignified and answered every question calmly.",
+            "role": "ext",
+            "zh": "尽管受到批评，她仍然保持尊严，冷静地回答了每一个问题。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪɡnɪfaɪd/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dignifies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使显得庄严；使显得有尊严",
+          "en": "to make something seem more serious, important, or worthy of respect"
+        },
+        "sentences": [
+          {
+            "en": "The old ceremony dignifies the whole event.",
+            "role": "basic",
+            "zh": "这个古老的仪式使整个活动显得更加庄重。"
+          },
+          {
+            "en": "A well-chosen frame dignifies the photograph and draws attention to its subject.",
+            "role": "ext",
+            "zh": "精心挑选的画框使这张照片显得更有尊严，也更吸引人注意它的主体。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪɡnɪfaɪ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dignify": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使有尊严；使显得高贵；抬举",
+          "en": "to make someone or something seem worthy or important"
+        },
+        "sentences": [
+          {
+            "en": "Do not dignify that rude joke with a response.",
+            "role": "basic",
+            "zh": "不要回应那个粗鲁的笑话，以免抬举了它。"
+          },
+          {
+            "en": "The ceremony was meant to dignify the victims' struggle.",
+            "role": "ext",
+            "zh": "这个仪式旨在让受害者的抗争显得有尊严。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪɡnɪfaɪ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "dignifying": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使有尊严的；使显得高贵的",
+          "en": "making someone or something seem more dignified or worthy of respect"
+        },
+        "sentences": [
+          {
+            "en": "The simple ceremony was a dignifying moment for the whole family.",
+            "role": "basic",
+            "zh": "这个简单的仪式让全家人感到很有尊严。"
+          },
+          {
+            "en": "For many older workers, being trusted with a difficult task is a dignifying experience rather than a burden.",
+            "role": "ext",
+            "zh": "对许多年长员工来说，被委以一项困难的任务是一种让人感到受尊重的经历，而不是负担。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪɡnɪfaɪɪŋ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dignitaries": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "要人；显要人物（dignitary 的复数）",
+          "en": "important people, especially officials or leaders, who are treated with respect"
+        },
+        "sentences": [
+          {
+            "en": "Several dignitaries attended the opening ceremony.",
+            "role": "basic",
+            "zh": "几位要人出席了开幕式。"
+          },
+          {
+            "en": "The mayor welcomed the visiting dignitaries and introduced them to local business leaders.",
+            "role": "ext",
+            "zh": "市长欢迎来访的显要人物，并将他们介绍给当地商界领袖。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈdɪɡnɪtəriz/",
+      "us": "/ˈdɪɡnɪteriz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dignitary": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（政府或教会的）高官，显要，要员",
+          "en": "a person who holds a high official or religious position"
+        },
+        "sentences": [
+          {
+            "en": "A foreign dignitary visited the city yesterday.",
+            "role": "basic",
+            "zh": "一位外国要员昨天访问了这座城市。"
+          },
+          {
+            "en": "The ceremony was attended by several dignitaries from neighboring countries.",
+            "role": "ext",
+            "zh": "来自邻国的几位要员出席了仪式。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈdɪgnɪtəri/",
+      "us": "/ˈdɪgnɪteri/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dignity": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "尊严；庄重",
+          "en": "the quality of being worthy of respect, or calm and serious behavior that earns respect"
+        },
+        "sentences": [
+          {
+            "en": "She spoke with quiet dignity in court.",
+            "role": "basic",
+            "zh": "护士拉上帘子，维护了他的尊严。"
+          },
+          {
+            "en": "Care services should preserve the dignity of older people by respecting their privacy and personal choices.",
+            "role": "ext",
+            "zh": "护理服务应尊重老年人的隐私和个人选择，维护他们的尊严。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪɡnəti/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "digress": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "离题；偏离主题",
+          "en": "to move away from the main subject in speech or writing"
+        },
+        "sentences": [
+          {
+            "en": "Please don't digress from the main topic.",
+            "role": "basic",
+            "zh": "请不要偏离主题。"
+          },
+          {
+            "en": "The speaker digressed briefly to share a personal story before returning to his main point.",
+            "role": "ext",
+            "zh": "演讲者短暂离题讲了一个个人故事，然后回到主要观点。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/daɪˈɡres/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "digressed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "离题；偏离主题",
+          "en": "to move away from the main subject when speaking or writing"
+        },
+        "sentences": [
+          {
+            "en": "The speaker digressed for a moment and then returned to the main topic.",
+            "role": "basic",
+            "zh": "演讲者短暂离题后，又回到了主要话题。"
+          },
+          {
+            "en": "Although the lecturer digressed into a personal story, she quickly brought the discussion back to the research question.",
+            "role": "ext",
+            "zh": "尽管讲师离题讲了一个个人故事，但她很快又把讨论带回了研究问题。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/daɪˈɡres/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "digresses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "离题；偏离主题",
+          "en": "to move away from the main subject when speaking or writing"
+        },
+        "sentences": [
+          {
+            "en": "He often digresses when he tells a story.",
+            "role": "basic",
+            "zh": "他讲故事时经常离题。"
+          },
+          {
+            "en": "The professor digresses from the main topic whenever a student asks about his own research.",
+            "role": "ext",
+            "zh": "每当学生问到他自己的研究时，教授就会偏离主题。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/daɪˈɡresɪz/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "digressing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "离题；偏离主题（digress 的现在分词/动名词）",
+          "en": "straying away from the main subject in speech or writing; the present participle or gerund of digress"
+        },
+        "sentences": [
+          {
+            "en": "He kept digressing from the main point during the meeting.",
+            "role": "basic",
+            "zh": "他在会议中不断偏离要点。"
+          },
+          {
+            "en": "Although the lecturer was digressing into personal stories, the audience still found the talk engaging.",
+            "role": "ext",
+            "zh": "尽管演讲者偏离主题讲起了个人经历，听众仍然觉得这场讲座很吸引人。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/daɪˈɡresɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "digression": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "离题；枝节话",
+          "en": "a departure from the main subject in speech or writing"
+        },
+        "sentences": [
+          {
+            "en": "The teacher's digression made the class laugh.",
+            "role": "basic",
+            "zh": "老师离题的话让全班笑了起来。"
+          },
+          {
+            "en": "After a brief digression into local history, the speaker returned to the main topic.",
+            "role": "ext",
+            "zh": "简短地岔开话题谈了几句当地历史后，演讲者又回到了主题。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/daɪˈɡreʃn/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "digressions": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "离题话，题外话（digression 的复数）",
+          "en": "remarks or passages that move away from the main subject"
+        },
+        "sentences": [
+          {
+            "en": "His speech was full of digressions, so it was hard to follow.",
+            "role": "basic",
+            "zh": "他的演讲充满了离题话，所以很难跟上。"
+          },
+          {
+            "en": "Although the lecture contained several digressions into personal anecdotes, the professor eventually returned to the central argument.",
+            "role": "ext",
+            "zh": "尽管讲座中几次岔开去讲个人轶事，教授最终还是回到了核心论点。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/daɪˈɡreʃənz/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "digs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "住处；住所（尤指租住的房间）",
+          "en": "a place where someone lives, especially rented rooms"
+        },
+        "sentences": [
+          {
+            "en": "He found cheap digs near the station.",
+            "role": "basic",
+            "zh": "他在车站附近找到了便宜的住处。"
+          },
+          {
+            "en": "After moving to the city, she spent months looking for decent digs before starting her new job.",
+            "role": "ext",
+            "zh": "搬到这座城市后，她在开始新工作前花了好几个月寻找像样的住处。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪɡz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

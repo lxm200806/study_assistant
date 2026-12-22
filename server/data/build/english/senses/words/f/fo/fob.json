@@ -1,0 +1,176 @@
+{
+  "f.o.b": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "离岸价格；船上交货价（=free on board）",
+          "en": "free on board; a trade term meaning the seller delivers goods on board a ship at the named port, and the buyer pays the costs from that point"
+        },
+        "sentences": [
+          {
+            "en": "The price is quoted f.o.b. Shanghai.",
+            "role": "basic",
+            "zh": "这个价格是按上海离岸价报的。"
+          },
+          {
+            "en": "Under the f.o.b. contract, the seller bears the costs until the goods are loaded on board at the port of shipment.",
+            "role": "ext",
+            "zh": "在离岸价合同下，卖方承担货物在装运港装上船之前的费用。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌef əʊ ˈbiː/",
+      "us": "/ˌef oʊ ˈbiː/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fob": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "钥匙挂件；电子钥匙",
+          "en": "A small object attached to keys, sometimes controlling electronic locks."
+        },
+        "sentences": [
+          {
+            "en": "I pressed the fob to unlock the car.",
+            "role": "basic",
+            "zh": "我按了电子钥匙，打开了车锁。"
+          },
+          {
+            "en": "Housing providers increasingly issue residents an electronic fob to control access to shared buildings.",
+            "role": "ext",
+            "zh": "住房提供方越来越多地向住户发放电子钥匙，以管理共有楼宇的出入。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/fɒb/",
+      "us": "/fɑːb/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "word-atlas"
+  },
+  "fobbed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "搪塞；敷衍（fob 的过去式和过去分词，常与 off 连用）",
+          "en": "past tense and past participle of fob: to put someone off with an excuse or false promise"
+        },
+        "sentences": [
+          {
+            "en": "The shop fobbed me off with a promise to call back.",
+            "role": "basic",
+            "zh": "商店用回电的承诺把我搪塞过去了。"
+          },
+          {
+            "en": "When I asked about the refund, the manager fobbed me off with vague excuses and never followed up.",
+            "role": "ext",
+            "zh": "当我询问退款时，经理用含糊的借口敷衍我，之后再也没有跟进。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/fɒbd/",
+      "us": "/fɑːbd/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fobbing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "欺骗；哄骗；把……推给（某人）",
+          "en": "deceiving or tricking someone, or passing something unwanted on to someone else"
+        },
+        "sentences": [
+          {
+            "en": "He is fobbing me off with excuses.",
+            "role": "basic",
+            "zh": "他在用借口敷衍我。"
+          },
+          {
+            "en": "The company was accused of fobbing customers off with vague promises.",
+            "role": "ext",
+            "zh": "这家公司被指责用含糊的承诺敷衍顾客。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɒbɪŋ/",
+      "us": "/ˈfɑːbɪŋ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fobs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "钥匙扣；表链（fob 的复数）",
+          "en": "small objects attached to a key ring or chain, used for holding keys or a watch"
+        },
+        "sentences": [
+          {
+            "en": "She keeps her keys on a bright red fob.",
+            "role": "basic",
+            "zh": "她把钥匙挂在一个鲜红色的钥匙扣上。"
+          },
+          {
+            "en": "The hotel gives guests electronic key fobs instead of plastic cards.",
+            "role": "ext",
+            "zh": "这家酒店给客人发放电子钥匙扣，而不是塑料房卡。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "哄骗；搪塞（fob 的第三人称单数）",
+          "en": "to trick or put someone off with excuses"
+        },
+        "sentences": [
+          {
+            "en": "He always fobs me off when I ask for help.",
+            "role": "basic",
+            "zh": "我每次请他帮忙，他总是敷衍我。"
+          },
+          {
+            "en": "The company fobs customers off with vague answers instead of solving the problem.",
+            "role": "ext",
+            "zh": "这家公司用含糊的回答搪塞顾客，而不是解决问题。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/fɒbz/",
+      "us": "/fɑːbz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

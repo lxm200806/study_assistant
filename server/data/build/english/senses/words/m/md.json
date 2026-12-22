@@ -1,0 +1,111 @@
+{
+  "m.d": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "医学博士（Doctor of Medicine）",
+          "en": "abbreviation for Doctor of Medicine, a medical degree"
+        },
+        "sentences": [
+          {
+            "en": "She is an M.D. at a local hospital.",
+            "role": "basic",
+            "zh": "她是当地一家医院的医学博士。"
+          },
+          {
+            "en": "After earning his M.D., he began working as a family doctor in a small town.",
+            "role": "ext",
+            "zh": "获得医学博士学位后，他开始在一个小镇当家庭医生。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌem ˈdiː/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "md": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "医学博士（Doctor of Medicine）",
+          "en": "Doctor of Medicine"
+        },
+        "sentences": [
+          {
+            "en": "She is an MD at a local hospital.",
+            "role": "basic",
+            "zh": "她是当地一家医院的医学博士。"
+          },
+          {
+            "en": "After years of study, he finally became an MD.",
+            "role": "ext",
+            "zh": "经过多年学习，他终于成为了一名医学博士。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "迷你光碟（mini disk）；总经理（managing director）",
+          "en": "mini disk; managing director"
+        },
+        "sentences": [
+          {
+            "en": "He is the MD of a small company.",
+            "role": "basic",
+            "zh": "他是一家小公司的总经理。"
+          },
+          {
+            "en": "The MD will meet the new staff tomorrow.",
+            "role": "ext",
+            "zh": "总经理明天将会见新员工。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌem ˈdiː/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mds": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "骨髓增生异常综合征；医学博士（复数）",
+          "en": "myelodysplastic syndromes; doctors of medicine (plural)"
+        },
+        "sentences": [
+          {
+            "en": "MDS is a group of blood disorders.",
+            "role": "basic",
+            "zh": "MDS 是一组血液疾病。"
+          },
+          {
+            "en": "The doctor explained that MDS can affect how the body makes blood cells.",
+            "role": "ext",
+            "zh": "医生解释说，MDS 会影响身体生成血细胞的方式。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌem diː ˈes/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

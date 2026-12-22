@@ -1,0 +1,63 @@
+{
+  "ha": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "哈！（表示惊异、得意、满意或笑声）",
+          "en": "Used to express surprise, triumph, satisfaction, or laughter."
+        },
+        "sentences": [
+          {
+            "en": "Ha! I knew you would come.",
+            "role": "basic",
+            "zh": "哈！我就知道你会来。"
+          },
+          {
+            "en": "Ha, that was a clever trick!",
+            "role": "ext",
+            "zh": "哈，那真是个聪明的把戏！"
+          }
+        ],
+        "pos": "interj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/hɑː/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "ha.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "公顷（hectare 的缩写）",
+          "en": "abbreviation for hectare"
+        },
+        "sentences": [
+          {
+            "en": "The farm covers 20 ha.",
+            "role": "basic",
+            "zh": "这个农场占地20公顷。"
+          },
+          {
+            "en": "The new park will cover about 15 ha and include a lake and a playground.",
+            "role": "ext",
+            "zh": "新公园将占地约15公顷，并包括一个湖和一个游乐场。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhekteə(r)/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

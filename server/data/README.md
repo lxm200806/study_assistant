@@ -9,6 +9,8 @@ server/data/
       books/               # 自动生成的运行时词书（按类型/版本分目录 + manifest，禁止手改）
       passages/            # 内置文章；*.local.json 是本地教材叠加（gitignore，不进镜像）
       senses/              # 运行时英文词典子集（cidian:build 生成，随镜像发布）
+      phonics/             # 运行时自然拼读（音素与字母组合，cidian:build 生成）
+      syllables/           # 运行时音节覆盖（由 build/english/syllables TSV 生成）
       heteronyms.json      # 强异义项注册表（由 build 同步）
       proper-nouns.json    # 专有名词展示/类别注册表（由 build 同步）
     chinese/
@@ -18,7 +20,8 @@ server/data/
   build/                   # 构建输入；提交，不进 Docker 镜像
     english/
       books/               # 英文词书唯一维护源：按类型分类，K12 按版本分目录
-      senses/              # 英文全局词典完整源分片（人工/脚本维护，不进镜像）
+      senses/              # 英文词典完整源：words/ phrases/ 按拼写前缀分片，另有 letters/ + phonics/（人工维护）
+      syllables/           # words/ phrases/ 两类音节 TSV（每行 词条<TAB>拆分<TAB>音标）
       heteronyms.json      # 强异义项注册表维护源
       proper-nouns.json    # 专有名词注册表维护源
       zhiyuwords.sqlite    # 本地参考库（gitignore，仅供 sqlite:* 审计/导入）

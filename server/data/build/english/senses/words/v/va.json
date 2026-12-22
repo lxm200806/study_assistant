@@ -1,0 +1,6264 @@
+{
+  "vac": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（大学的）假期，寒暑假",
+          "en": "a vacation, especially a university vacation"
+        },
+        "sentences": [
+          {
+            "en": "The students are looking forward to the summer vac.",
+            "role": "basic",
+            "zh": "学生们正期待着暑假。"
+          },
+          {
+            "en": "During the winter vac, she plans to visit her grandparents in the countryside.",
+            "role": "ext",
+            "zh": "寒假期间，她打算去乡下看望祖父母。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "真空吸尘器（vacuum cleaner 的简称）",
+          "en": "a vacuum cleaner"
+        },
+        "sentences": [
+          {
+            "en": "Please use the vac to clean the carpet.",
+            "role": "basic",
+            "zh": "请用吸尘器清洁地毯。"
+          },
+          {
+            "en": "The old vac stopped working, so we had to buy a new one.",
+            "role": "ext",
+            "zh": "那台旧吸尘器坏了，所以我们只好买一台新的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/væk/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vacancies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "空缺，空位（vacancy 的复数）",
+          "en": "plural of vacancy; available positions or empty places"
+        },
+        "sentences": [
+          {
+            "en": "There are two vacancies in the shop.",
+            "role": "basic",
+            "zh": "这家商店有两个职位空缺。"
+          },
+          {
+            "en": "The hotel has no vacancies this weekend, so we need to book another place.",
+            "role": "ext",
+            "zh": "这家酒店本周末没有空房，所以我们需要另订一家。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈveɪkənsiz/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vacancy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "空缺；空职；空房",
+          "en": "a job or room that is available or not filled"
+        },
+        "sentences": [
+          {
+            "en": "The hotel has one vacancy.",
+            "role": "basic",
+            "zh": "这家酒店有一个空房。"
+          },
+          {
+            "en": "Despite rising unemployment, many employers report difficulty filling vacancies that require advanced technical skills.",
+            "role": "ext",
+            "zh": "尽管失业率上升，许多雇主仍表示难以填补需要高级技术技能的职位空缺。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈveɪkənsi/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "vacant": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "空着的；未被使用的",
+          "en": "empty and not being used"
+        },
+        "sentences": [
+          {
+            "en": "There is a vacant seat by the door.",
+            "role": "basic",
+            "zh": "门边有一个空座位。"
+          },
+          {
+            "en": "The apartment has been vacant since the last tenant moved out.",
+            "role": "ext",
+            "zh": "自从上一个租客搬走后，这套公寓就一直空着。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈveɪkənt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "vacantly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "茫然地，空虚地",
+          "en": "in a way that shows no interest, thought, or expression"
+        },
+        "sentences": [
+          {
+            "en": "She looked at me vacantly and said nothing.",
+            "role": "basic",
+            "zh": "她茫然地看着我，什么也没说。"
+          },
+          {
+            "en": "He stared vacantly out of the window, lost in his own thoughts.",
+            "role": "ext",
+            "zh": "他茫然地望着窗外，沉浸在自己的思绪中。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈveɪkəntli/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vacate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "腾出（空间）；辞去（职位）",
+          "en": "to leave a place or position so that it is empty or available for someone else"
+        },
+        "sentences": [
+          {
+            "en": "We must vacate the room before noon.",
+            "role": "basic",
+            "zh": "我们必须在中午前腾出这个房间。"
+          },
+          {
+            "en": "The company asked the manager to vacate his position after the investigation.",
+            "role": "ext",
+            "zh": "调查结束后，公司要求这位经理辞去职位。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/vəˈkeɪt/",
+      "us": "/ˈveɪkeɪt/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vacated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "腾空的；空出的",
+          "en": "left empty or no longer occupied"
+        },
+        "sentences": [
+          {
+            "en": "The vacated room was cleaned before the new guest arrived.",
+            "role": "basic",
+            "zh": "新客人到来之前，那间空出的房间被打扫干净了。"
+          },
+          {
+            "en": "After the company moved to a new building, the vacated office was quickly rented out.",
+            "role": "ext",
+            "zh": "公司搬到新大楼后，腾空的办公室很快就被租出去了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/veɪˈkeɪtɪd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vacates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "腾出；空出；搬出；辞去（职位）",
+          "en": "to leave a place, position, or seat so that it becomes empty or available"
+        },
+        "sentences": [
+          {
+            "en": "The family vacates the apartment at the end of the month.",
+            "role": "basic",
+            "zh": "这家人将在月底搬出这套公寓。"
+          },
+          {
+            "en": "When the manager vacates his post, the company will advertise the position.",
+            "role": "ext",
+            "zh": "经理离任后，公司将会发布该职位的招聘信息。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/vəˈkeɪt/",
+      "us": "/ˈveɪkeɪt/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vacating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "搬离；空出（vacate 的现在分词/动名词）",
+          "en": "leaving a place, position, or job so that it becomes empty or available"
+        },
+        "sentences": [
+          {
+            "en": "They are vacating the apartment at the end of the month.",
+            "role": "basic",
+            "zh": "他们将在月底搬离这套公寓。"
+          },
+          {
+            "en": "Before vacating the office, the manager made sure all files were stored safely.",
+            "role": "ext",
+            "zh": "在空出办公室之前，经理确保所有文件都已安全存放。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/vəˈkeɪtɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vacation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "假期；休假",
+          "en": "a period of time spent away from work or school for rest or travel"
+        },
+        "sentences": [
+          {
+            "en": "Our vacation is at Grandma's house.",
+            "role": "basic",
+            "zh": "我们的假期是在奶奶家度过的。"
+          },
+          {
+            "en": "Taking a regular vacation may improve employees' mental health and help them return to work with greater motivation.",
+            "role": "ext",
+            "zh": "定期休假可能改善员工的心理健康，并让他们回到工作岗位时更有动力。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/vəˈkeɪʃn/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "vacationed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "度假（vacation 的过去式和过去分词）",
+          "en": "past tense and past participle of vacation; spent a holiday away from home"
+        },
+        "sentences": [
+          {
+            "en": "They vacationed in Hainan last winter.",
+            "role": "basic",
+            "zh": "他们去年冬天在海南度假。"
+          },
+          {
+            "en": "After saving for two years, the couple vacationed in Italy and visited several small coastal towns.",
+            "role": "ext",
+            "zh": "攒了两年钱后，这对夫妇去意大利度假，游览了几个海滨小镇。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/vəˈkeɪʃnd/",
+      "us": "/veɪˈkeɪʃnd/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vacationer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（在某地）度假的人，度假者",
+          "en": "a person who is spending a vacation, especially away from home"
+        },
+        "sentences": [
+          {
+            "en": "The beach was full of vacationers enjoying the sun.",
+            "role": "basic",
+            "zh": "海滩上满是享受阳光的度假者。"
+          },
+          {
+            "en": "Local shops often raise their prices when vacationers arrive in summer.",
+            "role": "ext",
+            "zh": "夏季度假者到来时，当地商店常常会提高价格。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/vəˈkeɪʃnə(r)/",
+      "us": "/vəˈkeɪʃnər/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vacationers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "度假者（复数）",
+          "en": "people who are on vacation"
+        },
+        "sentences": [
+          {
+            "en": "The beach was full of vacationers.",
+            "role": "basic",
+            "zh": "海滩上挤满了度假者。"
+          },
+          {
+            "en": "Local shops often raise prices when vacationers arrive in summer.",
+            "role": "ext",
+            "zh": "夏天度假者到来时，当地商店常常会涨价。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/vəˈkeɪʃənə(r)z/",
+      "us": "/vəˈkeɪʃənərz/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vacationing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "度假；在度假",
+          "en": "spending time away from home or work on holiday"
+        },
+        "sentences": [
+          {
+            "en": "They are vacationing by the sea this week.",
+            "role": "basic",
+            "zh": "他们这周在海边度假。"
+          },
+          {
+            "en": "After months of hard work, she is vacationing in a quiet mountain town to rest and recharge.",
+            "role": "ext",
+            "zh": "辛苦工作几个月后，她正在一个安静的山城度假，休息并恢复精力。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/vəˈkeɪʃnɪŋ/",
+      "us": "/veɪˈkeɪʃənɪŋ/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vacations": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "假期（vacation 的复数形式）",
+          "en": "periods of time spent away from work or school, especially for rest or travel"
+        },
+        "sentences": [
+          {
+            "en": "We take two vacations every year.",
+            "role": "basic",
+            "zh": "我们每年度两次假。"
+          },
+          {
+            "en": "Many families plan their summer vacations months in advance to get cheaper flights and hotels.",
+            "role": "ext",
+            "zh": "许多家庭会提前几个月规划暑假，以便订到更便宜的机票和酒店。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/vəˈkeɪʃnz/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vaccinate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "给……接种疫苗",
+          "en": "To give a vaccine that helps protect against a disease."
+        },
+        "sentences": [
+          {
+            "en": "The vet will vaccinate our puppy during today's appointment.",
+            "role": "basic",
+            "zh": "兽医会在今天的就诊中给我们的小狗接种疫苗。"
+          },
+          {
+            "en": "Public health programmes aim to vaccinate vulnerable populations and reduce the spread of infectious diseases.",
+            "role": "ext",
+            "zh": "公共卫生项目旨在为易感人群接种疫苗，并减少传染病的传播。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvæksɪneɪt/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "vaccinated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "已接种疫苗的",
+          "en": "having received a vaccine"
+        },
+        "sentences": [
+          {
+            "en": "She is vaccinated against the flu.",
+            "role": "basic",
+            "zh": "她已经接种了流感疫苗。"
+          },
+          {
+            "en": "Most of the staff are fully vaccinated, so the clinic can operate safely.",
+            "role": "ext",
+            "zh": "大多数员工都已完全接种疫苗，因此诊所可以安全运营。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvæksɪneɪtɪd/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vaccinates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "给……接种疫苗",
+          "en": "to give someone a vaccine to protect them from a disease"
+        },
+        "sentences": [
+          {
+            "en": "The nurse vaccinates the children every autumn.",
+            "role": "basic",
+            "zh": "护士每年秋天给孩子们接种疫苗。"
+          },
+          {
+            "en": "Before the trip, the clinic vaccinates travelers against several common diseases.",
+            "role": "ext",
+            "zh": "旅行前，诊所会为旅行者接种疫苗以预防几种常见疾病。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvæksɪneɪt/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vaccinating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "给……接种疫苗；进行预防接种（vaccinate 的现在分词/动名词）",
+          "en": "giving someone a vaccine to protect them from a disease; the present participle or gerund of vaccinate"
+        },
+        "sentences": [
+          {
+            "en": "The nurse is vaccinating the children this morning.",
+            "role": "basic",
+            "zh": "护士今天上午正在给孩子们接种疫苗。"
+          },
+          {
+            "en": "Vaccinating older people first can reduce the pressure on hospitals during a serious outbreak.",
+            "role": "ext",
+            "zh": "在严重疫情暴发期间，优先为老年人接种疫苗可以减轻医院的压力。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvæksɪneɪtɪŋ/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vaccination": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "疫苗接种",
+          "en": "the act of giving a vaccine to protect someone against disease"
+        },
+        "sentences": [
+          {
+            "en": "The nurse asked me to relax before my vaccination.",
+            "role": "basic",
+            "zh": "接种疫苗前，护士让我放松。"
+          },
+          {
+            "en": "Accessible vaccination programmes help prevent infectious diseases and reduce pressure on public healthcare services.",
+            "role": "ext",
+            "zh": "便捷可及的疫苗接种计划有助于预防传染病，并减轻公共医疗服务的压力。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌvæksɪˈneɪʃən/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "word-atlas"
+  },
+  "vaccinations": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "疫苗接种；接种疫苗（vaccination 的复数）",
+          "en": "the act of giving a vaccine to protect someone against a disease; instances of this"
+        },
+        "sentences": [
+          {
+            "en": "The clinic offers free vaccinations for children.",
+            "role": "basic",
+            "zh": "这家诊所为儿童提供免费疫苗接种。"
+          },
+          {
+            "en": "Before traveling abroad, she checked which vaccinations she needed.",
+            "role": "ext",
+            "zh": "出国旅行前，她查清了自己需要接种哪些疫苗。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌvæksɪˈneɪʃnz/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vaccine": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "疫苗",
+          "en": "a substance that is put into the body to protect it from a disease"
+        },
+        "sentences": [
+          {
+            "en": "The child received a vaccine at the clinic.",
+            "role": "basic",
+            "zh": "孩子在诊所接种了疫苗。"
+          },
+          {
+            "en": "Ensuring fair access to vaccines is essential for protecting vulnerable populations and reducing the spread of infectious diseases.",
+            "role": "ext",
+            "zh": "确保公平获得疫苗，对保护易受感染人群和减少传染病传播至关重要。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈvæksiːn/",
+      "us": "/vækˈsiːn/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "vaccines": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "疫苗（复数）",
+          "en": "substances used to protect people or animals from diseases"
+        },
+        "sentences": [
+          {
+            "en": "The doctor says vaccines can protect children from serious diseases.",
+            "role": "basic",
+            "zh": "医生说疫苗可以保护儿童免受严重疾病的侵害。"
+          },
+          {
+            "en": "Because new vaccines take years to develop and test, public health officials must plan carefully before a large outbreak occurs.",
+            "role": "ext",
+            "zh": "由于新疫苗需要数年时间研发和测试，公共卫生官员必须在大规模疫情暴发前仔细规划。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈvæksiːnz/",
+      "us": "/vækˈsiːnz/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vacillate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "犹豫不决；摇摆不定",
+          "en": "to keep changing one's mind or be unable to decide between choices"
+        },
+        "sentences": [
+          {
+            "en": "She vacillated between the two dresses for ten minutes.",
+            "role": "basic",
+            "zh": "她在两条连衣裙之间犹豫了十分钟。"
+          },
+          {
+            "en": "The committee vacillated for weeks before finally approving the new policy.",
+            "role": "ext",
+            "zh": "委员会犹豫了好几周，最后才批准了新政策。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈvæsɪleɪt/",
+      "us": "/ˈvæsəleɪt/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vacillated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "犹豫不决；动摇",
+          "en": "to keep changing your opinion or decision; to be unable to decide"
+        },
+        "sentences": [
+          {
+            "en": "She vacillated between the two jobs for weeks.",
+            "role": "basic",
+            "zh": "她在两份工作之间犹豫了好几周。"
+          },
+          {
+            "en": "The committee vacillated for months before finally approving the plan.",
+            "role": "ext",
+            "zh": "委员会犹豫了好几个月，最后才批准了这项计划。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈvæsɪleɪt/",
+      "us": "/ˈvæsəleɪt/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vacillates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "犹豫不决；动摇；摇摆不定",
+          "en": "to keep changing your opinion or decision; to be unable to decide"
+        },
+        "sentences": [
+          {
+            "en": "She vacillates between buying the red dress and the blue one.",
+            "role": "basic",
+            "zh": "她在买红裙子和蓝裙子之间犹豫不决。"
+          },
+          {
+            "en": "The committee still vacillates over whether to approve the new plan.",
+            "role": "ext",
+            "zh": "委员会仍在是否批准新计划的问题上摇摆不定。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈvæsɪleɪt/",
+      "us": "/ˈvæsəleɪt/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vacillating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "犹豫不决的，踌躇不定的",
+          "en": "unable to decide or choose between different options; wavering"
+        },
+        "sentences": [
+          {
+            "en": "He was vacillating about whether to accept the job offer.",
+            "role": "basic",
+            "zh": "他对是否接受这份工作犹豫不决。"
+          },
+          {
+            "en": "The committee's vacillating response to the proposal frustrated everyone who had worked on it.",
+            "role": "ext",
+            "zh": "委员会对这项提案犹豫不决的回应让所有参与其中的人都感到沮丧。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈvæsɪleɪtɪŋ/",
+      "us": "/ˈvæsəleɪtɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vacillation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "动摇，犹豫不决",
+          "en": "the state of being unable to decide or keep changing one's mind"
+        },
+        "sentences": [
+          {
+            "en": "His vacillation made it hard for the team to move forward.",
+            "role": "basic",
+            "zh": "他的犹豫不决让团队很难继续推进。"
+          },
+          {
+            "en": "After weeks of vacillation over the job offer, she finally accepted it.",
+            "role": "ext",
+            "zh": "在是否接受这份工作的问题上犹豫了几周后，她终于接受了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌvæsəˈleɪʃn/",
+      "us": "/ˌvæsəˈleɪʃən/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vacillations": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "犹豫不决，踌躇，动摇（vacillation 的复数形式）",
+          "en": "repeated changes of mind or wavering between choices"
+        },
+        "sentences": [
+          {
+            "en": "His vacillations made it hard for the team to make a decision.",
+            "role": "basic",
+            "zh": "他的犹豫不决让团队很难做出决定。"
+          },
+          {
+            "en": "After weeks of vacillations over the job offer, she finally accepted it.",
+            "role": "ext",
+            "zh": "在对这份工作邀约犹豫了几周之后，她最终接受了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌvæsɪˈleɪʃənz/",
+      "us": "/ˌvæsəˈleɪʃənz/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vacs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "假期（vacation 的非正式复数形式）",
+          "en": "informal plural of vacation; holidays"
+        },
+        "sentences": [
+          {
+            "en": "We have two short vacs this year.",
+            "role": "basic",
+            "zh": "我们今年有两个短假期。"
+          },
+          {
+            "en": "Many students use their summer vacs to travel or work part-time.",
+            "role": "ext",
+            "zh": "许多学生利用暑假旅行或做兼职。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/væks/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vacuity": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（思想或内容的）空洞，贫乏；空虚",
+          "en": "the state of being empty of meaning, thought, or substance"
+        },
+        "sentences": [
+          {
+            "en": "The speech was full of vacuity and said nothing useful.",
+            "role": "basic",
+            "zh": "那篇演讲空洞无物，没有说出任何有用的内容。"
+          },
+          {
+            "en": "Critics complained about the vacuity of the film, which had impressive visuals but no real story.",
+            "role": "ext",
+            "zh": "评论家抱怨这部电影内容空洞，画面虽令人印象深刻，却没有真正的故事。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/vəˈkjuːəti/",
+      "us": "/væˈkjuːəti/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vacuous": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "空洞的；无意义的；茫然的",
+          "en": "lacking meaning, substance, or serious thought; showing no intelligence or expression"
+        },
+        "sentences": [
+          {
+            "en": "His speech was vacuous and said nothing useful.",
+            "role": "basic",
+            "zh": "他的演讲空洞无物，没有说出任何有用的内容。"
+          },
+          {
+            "en": "The interview was full of vacuous remarks that revealed nothing about the candidate's actual plans.",
+            "role": "ext",
+            "zh": "这次采访充满了空洞的言论，完全没有透露候选人的实际计划。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvækjuəs/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vacuum": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "真空；空白",
+          "en": "a space with no matter or air; a gap or emptiness"
+        },
+        "sentences": [
+          {
+            "en": "Sound cannot travel through a vacuum because it needs a medium such as air or water.",
+            "role": "basic",
+            "zh": "声音无法在真空中传播，因为它需要空气或水等介质。"
+          },
+          {
+            "en": "The withdrawal of troops left a power vacuum in the region.",
+            "role": "ext",
+            "zh": "军队撤离后，该地区出现了权力真空。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "吸尘器",
+          "en": "a machine that sucks dirt from the floor"
+        },
+        "sentences": [
+          {
+            "en": "Mum uses the vacuum on the floor.",
+            "role": "basic",
+            "zh": "妈妈用吸尘器清扫地板。"
+          },
+          {
+            "en": "I need to empty the vacuum after cleaning the living room.",
+            "role": "ext",
+            "zh": "打扫完客厅后，我需要清理吸尘器。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvækjuːm/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "vacuum-packed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（食品）真空包装的，真空密封的",
+          "en": "packed and sealed in a container with the air removed, especially to keep food fresh"
+        },
+        "sentences": [
+          {
+            "en": "I bought a vacuum-packed steak for dinner.",
+            "role": "basic",
+            "zh": "我买了一块真空包装的牛排当晚餐。"
+          },
+          {
+            "en": "Vacuum-packed foods usually stay fresh much longer than fresh ones.",
+            "role": "ext",
+            "zh": "真空包装的食品通常比新鲜食品保存得久得多。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌvækjuːm ˈpækt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vacuumed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用吸尘器清扫（vacuum 的过去式和过去分词）",
+          "en": "cleaned with a vacuum cleaner; past tense and past participle of vacuum"
+        },
+        "sentences": [
+          {
+            "en": "She vacuumed the living room this morning.",
+            "role": "basic",
+            "zh": "她今天早上用吸尘器清扫了客厅。"
+          },
+          {
+            "en": "After the party, we vacuumed the carpet to remove the crumbs and dust.",
+            "role": "ext",
+            "zh": "聚会结束后，我们用吸尘器清扫了地毯，清除了碎屑和灰尘。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvækjuːmd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vacuuming": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吸尘；用真空吸尘器打扫",
+          "en": "the act of cleaning with a vacuum cleaner"
+        },
+        "sentences": [
+          {
+            "en": "Vacuuming the living room takes about ten minutes.",
+            "role": "basic",
+            "zh": "给客厅吸尘大约需要十分钟。"
+          },
+          {
+            "en": "She does the vacuuming every Saturday morning before the guests arrive.",
+            "role": "ext",
+            "zh": "她每周六早上在客人到来之前吸尘。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "吸尘；用真空吸尘器打扫（vacuum 的现在分词）",
+          "en": "cleaning something with a vacuum cleaner; present participle of vacuum"
+        },
+        "sentences": [
+          {
+            "en": "My brother is vacuuming the carpet.",
+            "role": "basic",
+            "zh": "我哥哥正在给地毯吸尘。"
+          },
+          {
+            "en": "While I was vacuuming under the sofa, I found a lost earring.",
+            "role": "ext",
+            "zh": "我在沙发下面吸尘时，找到了一只丢失的耳环。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvækjuːmɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vacuums": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吸尘器（vacuum 的复数形式）",
+          "en": "plural of vacuum; machines that clean floors by sucking up dirt"
+        },
+        "sentences": [
+          {
+            "en": "The shop sells two kinds of vacuums.",
+            "role": "basic",
+            "zh": "这家店卖两种吸尘器。"
+          },
+          {
+            "en": "Many modern vacuums are light enough to carry up the stairs.",
+            "role": "ext",
+            "zh": "许多现代吸尘器轻得可以搬上楼。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "用吸尘器清扫（vacuum 的第三人称单数形式）",
+          "en": "third-person singular of vacuum; cleans with a vacuum cleaner"
+        },
+        "sentences": [
+          {
+            "en": "She vacuums the living room every Saturday.",
+            "role": "basic",
+            "zh": "她每周六用吸尘器清扫客厅。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvækjuːmz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vagabond": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "流浪汉；漂泊者；无业游民",
+          "en": "a person who wanders from place to place without a fixed home or job"
+        },
+        "sentences": [
+          {
+            "en": "The old man lived like a vagabond, moving from town to town.",
+            "role": "basic",
+            "zh": "那位老人像个流浪汉一样生活，从一个城镇漂泊到另一个城镇。"
+          },
+          {
+            "en": "After losing his job, he felt like a vagabond with no place to call home.",
+            "role": "ext",
+            "zh": "失业后，他觉得自己像个无家可归的漂泊者。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈvæɡəbɒnd/",
+      "us": "/ˈvæɡəbɑːnd/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vagabonds": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "流浪者；浪迹天涯的人",
+          "en": "people who wander from place to place without a fixed home or job"
+        },
+        "sentences": [
+          {
+            "en": "The old man told us stories about vagabonds who traveled from town to town.",
+            "role": "basic",
+            "zh": "那位老人给我们讲了流浪者从一个城镇走到另一个城镇的故事。"
+          },
+          {
+            "en": "In the novel, a group of vagabonds drift through the countryside, living on whatever they can find.",
+            "role": "ext",
+            "zh": "在这部小说中，一群流浪者漂泊乡间，靠能找到的任何东西维持生活。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈvæɡəbɒndz/",
+      "us": "/ˈvæɡəbɑːndz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vagaries": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "变化无常；反复无常；奇想；古怪行为",
+          "en": "unexpected and unpredictable changes or strange, unusual actions"
+        },
+        "sentences": [
+          {
+            "en": "The vagaries of the weather made it hard to plan the picnic.",
+            "role": "basic",
+            "zh": "天气变化无常，很难安排野餐。"
+          },
+          {
+            "en": "Investors must be prepared for the vagaries of the stock market.",
+            "role": "ext",
+            "zh": "投资者必须为股市的反复无常做好准备。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/vəˈɡeəriz/",
+      "us": "/vəˈɡeriz/"
+    },
+    "topic": "uncategorized",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vagary": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "奇想；反复无常的变化",
+          "en": "an unexpected or unpredictable change or idea"
+        },
+        "sentences": [
+          {
+            "en": "The vagary of the weather made our picnic difficult.",
+            "role": "basic",
+            "zh": "天气的反复无常让我们的野餐变得困难。"
+          },
+          {
+            "en": "Investors must prepare for the vagaries of the market rather than expect steady growth.",
+            "role": "ext",
+            "zh": "投资者必须为市场的反复无常做好准备，而不是期待稳定增长。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈveɪɡəri/"
+    },
+    "topic": "uncategorized",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vagina": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阴道",
+          "en": "the muscular tube in females that connects the uterus to the outside of the body"
+        },
+        "sentences": [
+          {
+            "en": "The vagina is part of the female reproductive system.",
+            "role": "basic",
+            "zh": "阴道是女性生殖系统的一部分。"
+          },
+          {
+            "en": "During the health class, the teacher explained how the vagina and other reproductive organs work together.",
+            "role": "ext",
+            "zh": "在健康课上，老师讲解了阴道和其他生殖器官如何协同工作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/vəˈdʒaɪnə/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vaginal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阴道的",
+          "en": "relating to the vagina"
+        },
+        "sentences": [
+          {
+            "en": "The doctor explained the vaginal examination to the patient.",
+            "role": "basic",
+            "zh": "医生向病人解释了阴道检查。"
+          },
+          {
+            "en": "Vaginal infections can cause discomfort and should be discussed with a doctor.",
+            "role": "ext",
+            "zh": "阴道感染可能引起不适，应该与医生讨论。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/vəˈdʒaɪnəl/",
+      "us": "/ˈvædʒənəl/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vaginas": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阴道（vagina 的复数形式）",
+          "en": "the plural of vagina; the muscular tube in the female body"
+        },
+        "sentences": [
+          {
+            "en": "The textbook has a simple diagram of vaginas.",
+            "role": "basic",
+            "zh": "这本教科书有一幅简单的阴道示意图。"
+          },
+          {
+            "en": "In the health class, the teacher explained how vaginas and other reproductive organs work.",
+            "role": "ext",
+            "zh": "在健康课上，老师讲解了阴道和其他生殖器官如何运作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/vəˈdʒaɪnəz/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vagrancy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "流浪；无固定住所的漂泊状态（常指违法或受法律管制的流浪行为）",
+          "en": "the state or offense of wandering without a fixed home or means of support"
+        },
+        "sentences": [
+          {
+            "en": "The old law punished vagrancy with a fine.",
+            "role": "basic",
+            "zh": "那条旧法律规定，流浪可处以罚款。"
+          },
+          {
+            "en": "In many cities, vagrancy laws have been criticized for targeting homeless people rather than addressing the causes of poverty.",
+            "role": "ext",
+            "zh": "在许多城市，流浪法因针对无家可归者而非解决贫困根源而受到批评。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈveɪɡrənsi/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vagrant": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "流浪汉；漂泊者",
+          "en": "a person who has no home or steady job and moves from place to place"
+        },
+        "sentences": [
+          {
+            "en": "The police found a vagrant sleeping in the park.",
+            "role": "basic",
+            "zh": "警察发现一个流浪汉睡在公园里。"
+          },
+          {
+            "en": "The city opened a shelter to help vagrants find food and a place to stay.",
+            "role": "ext",
+            "zh": "该市开设了一家收容所，帮助流浪者找到食物和住处。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "流浪的；漂泊的",
+          "en": "living without a home or steady job and moving from place to place"
+        },
+        "sentences": [
+          {
+            "en": "A vagrant man was sitting by the road.",
+            "role": "basic",
+            "zh": "一个流浪男子坐在路边。"
+          },
+          {
+            "en": "The report described the vagrant lifestyle of workers who followed seasonal jobs.",
+            "role": "ext",
+            "zh": "这份报告描述了那些跟随季节性工作四处漂泊的工人的生活方式。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈveɪɡrənt/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vagrants": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "流浪者；漂泊无定的人",
+          "en": "people who have no fixed home and move from place to place"
+        },
+        "sentences": [
+          {
+            "en": "The city has many vagrants who sleep in parks.",
+            "role": "basic",
+            "zh": "这座城市有许多睡在公园里的流浪者。"
+          },
+          {
+            "en": "Local charities provide meals and shelter for vagrants during the cold winter months.",
+            "role": "ext",
+            "zh": "当地慈善机构在寒冷的冬季为流浪者提供餐食和住所。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈveɪɡrənts/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vague": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "含糊的，不明确的",
+          "en": "not clear or precise"
+        },
+        "sentences": [
+          {
+            "en": "His answer was too vague to be useful.",
+            "role": "basic",
+            "zh": "他的回答太含糊，没什么用。"
+          },
+          {
+            "en": "Vague environmental targets make it difficult for citizens to assess whether government policies are achieving meaningful progress.",
+            "role": "ext",
+            "zh": "含糊的环境目标让公民难以判断政府政策是否取得了实质性进展。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/veɪɡ/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "vaguely": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "模糊地；含糊地；隐约地",
+          "en": "in a way that is not clear or exact"
+        },
+        "sentences": [
+          {
+            "en": "I vaguely remember meeting her before.",
+            "role": "basic",
+            "zh": "我隐约记得以前见过她。"
+          },
+          {
+            "en": "He vaguely explained why he was late, but nobody understood the real reason.",
+            "role": "ext",
+            "zh": "他含糊地解释了迟到的原因，但没人明白真正的原因。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈveɪɡli/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vagueness": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "模糊；含糊；不明确",
+          "en": "the quality of being unclear or not exact"
+        },
+        "sentences": [
+          {
+            "en": "The vagueness of his answer made me confused.",
+            "role": "basic",
+            "zh": "他回答的含糊让我感到困惑。"
+          },
+          {
+            "en": "The vagueness of the instructions caused several students to misunderstand the task.",
+            "role": "ext",
+            "zh": "说明的不明确导致几名学生误解了任务。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈveɪɡnəs/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vaguer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更模糊的，更不明确的",
+          "en": "more unclear or less definite; comparative of vague"
+        },
+        "sentences": [
+          {
+            "en": "His answer was vaguer than mine.",
+            "role": "basic",
+            "zh": "他的回答比我的更模糊。"
+          },
+          {
+            "en": "As the fog grew thicker, the outline of the building became even vaguer.",
+            "role": "ext",
+            "zh": "随着雾越来越浓，那栋建筑的轮廓变得更加模糊了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈveɪɡə(r)/",
+      "us": "/ˈveɪɡər/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vaguest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最模糊的；最不明确的",
+          "en": "most unclear or least definite"
+        },
+        "sentences": [
+          {
+            "en": "That was the vaguest answer I have ever heard.",
+            "role": "basic",
+            "zh": "那是我听过的最模糊的回答。"
+          },
+          {
+            "en": "Even after the meeting, the manager gave only the vaguest idea of what the new plan would involve.",
+            "role": "ext",
+            "zh": "即使会议结束后，经理对新计划会涉及什么也只给出了最模糊的概念。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈveɪɡɪst/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vain": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自负的；虚荣的",
+          "en": "having too high an opinion of oneself; overly proud of one's appearance or abilities"
+        },
+        "sentences": [
+          {
+            "en": "The vain actor looked at himself in the mirror all day.",
+            "role": "basic",
+            "zh": "那个自负的演员整天对着镜子看自己。"
+          },
+          {
+            "en": "She was vain about her looks and spent hours on her hair.",
+            "role": "ext",
+            "zh": "她对自己的外貌很虚荣，花好几个小时打理头发。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "徒劳的；白费的",
+          "en": "unsuccessful; producing no result"
+        },
+        "sentences": [
+          {
+            "en": "We tried to fix the umbrella, but our efforts were in vain.",
+            "role": "basic",
+            "zh": "我们试着修伞，却白费了力气。"
+          },
+          {
+            "en": "Without affordable public transport, campaigns to reduce private car use may prove to be vain efforts.",
+            "role": "ext",
+            "zh": "如果没有价格可负担的公共交通，减少私家车使用的宣传活动可能只是徒劳。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/veɪn/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "vainer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更自负的；更虚荣的（vain 的比较级）",
+          "en": "more vain; more conceited or too proud of one's appearance or abilities"
+        },
+        "sentences": [
+          {
+            "en": "Tom is vainer than his brother.",
+            "role": "basic",
+            "zh": "汤姆比他哥哥更自负。"
+          },
+          {
+            "en": "After winning the award, she became even vainer and talked about herself all the time.",
+            "role": "ext",
+            "zh": "获奖之后，她变得更加虚荣，总是谈论自己。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈveɪnə(r)/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vainest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最虚荣的；最自负的",
+          "en": "most vain; most excessively proud of one's appearance or abilities"
+        },
+        "sentences": [
+          {
+            "en": "She is the vainest person in our class.",
+            "role": "basic",
+            "zh": "她是我们班最虚荣的人。"
+          },
+          {
+            "en": "Among all the contestants, he seemed the vainest, constantly checking his reflection in the mirror.",
+            "role": "ext",
+            "zh": "在所有参赛者中，他似乎是最虚荣的，不停地照镜子。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈveɪnɪst/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vainglorious": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "非常自负的；自命不凡的；虚荣心强的",
+          "en": "excessively proud and boastful, especially about one's own achievements"
+        },
+        "sentences": [
+          {
+            "en": "He is a vainglorious man who talks only about his own success.",
+            "role": "basic",
+            "zh": "他是个非常自负的人，只谈论自己的成功。"
+          },
+          {
+            "en": "The vainglorious general claimed that the victory was entirely his own doing, ignoring the efforts of his soldiers.",
+            "role": "ext",
+            "zh": "那位自命不凡的将军声称胜利完全是他个人的功劳，无视士兵们的努力。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌveɪnˈɡlɔːriəs/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vainly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "徒劳地；白费力气地",
+          "en": "Without achieving the desired result despite effort"
+        },
+        "sentences": [
+          {
+            "en": "I searched vainly for my keys under the sofa.",
+            "role": "basic",
+            "zh": "我在沙发下面找钥匙，却一无所获。"
+          },
+          {
+            "en": "Residents have vainly requested better bus services for years, leaving many dependent on private cars.",
+            "role": "ext",
+            "zh": "居民多年来要求改善公交服务，却始终未果，致使许多人仍然依赖私家车。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈveɪnli/",
+      "us": "/ˈvenlɪ/"
+    },
+    "topic": "daily",
+    "level": "C1",
+    "origin": "word-atlas"
+  },
+  "valance": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（床沿或窗顶的）短帷幔，装饰挂布",
+          "en": "a short decorative piece of cloth hanging from the edge of a bed or above a window"
+        },
+        "sentences": [
+          {
+            "en": "She put a white valance on the bed.",
+            "role": "basic",
+            "zh": "她在床上装了一条白色短帷幔。"
+          },
+          {
+            "en": "The old valance above the window was faded and needed replacing.",
+            "role": "ext",
+            "zh": "窗户上方那条旧短帷幔已经褪色，需要更换。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvæləns/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "valances": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "帷幔；窗帘上方的短帘",
+          "en": "a short decorative piece of cloth hanging across the top of a window or bed"
+        },
+        "sentences": [
+          {
+            "en": "The valance above the window is blue.",
+            "role": "basic",
+            "zh": "窗户上方的帷幔是蓝色的。"
+          },
+          {
+            "en": "She chose a cream valance to match the curtains in the bedroom.",
+            "role": "ext",
+            "zh": "她选了一条奶油色帷幔来搭配卧室的窗帘。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvæləns/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vale": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "谷；山谷",
+          "en": "a valley"
+        },
+        "sentences": [
+          {
+            "en": "The small village lies in a quiet vale.",
+            "role": "basic",
+            "zh": "这个小村庄坐落在一个安静的山谷里。"
+          },
+          {
+            "en": "Mist settled over the vale as the sun began to rise.",
+            "role": "ext",
+            "zh": "太阳升起时，薄雾笼罩着山谷。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "再见；再会",
+          "en": "farewell; goodbye"
+        },
+        "sentences": [
+          {
+            "en": "Vale, my friend—I hope to see you again soon.",
+            "role": "basic",
+            "zh": "再见了，朋友——希望很快能再见到你。"
+          },
+          {
+            "en": "He raised his hand and said, “Vale,” before boarding the train.",
+            "role": "ext",
+            "zh": "他举起手说了声“再会”，然后登上了火车。"
+          }
+        ],
+        "pos": "int."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/veɪl/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "valedic-torians": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "毕业典礼上致告别词的学生代表（通常为成绩最优者）",
+          "en": "a student, usually the one with the highest grades, who gives the farewell speech at a graduation ceremony"
+        },
+        "sentences": [
+          {
+            "en": "She was the valedictorian of her high school class.",
+            "role": "basic",
+            "zh": "她是高中毕业班的致告别词学生代表。"
+          },
+          {
+            "en": "As valedictorian, he delivered a speech that moved many parents to tears.",
+            "role": "ext",
+            "zh": "作为致告别词的学生代表，他发表了一篇让许多家长感动落泪的演讲。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌvælɪdɪkˈtɔːriən/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "valediction": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "告别辞；告别演说",
+          "en": "a formal farewell speech or statement, especially at a graduation ceremony"
+        },
+        "sentences": [
+          {
+            "en": "The principal gave a short valediction at the end of the ceremony.",
+            "role": "basic",
+            "zh": "校长在典礼结束时作了简短的告别致辞。"
+          },
+          {
+            "en": "Her valediction moved many graduates to tears as she recalled their shared years at school.",
+            "role": "ext",
+            "zh": "她回顾大家在校共度的岁月时，她的告别演说让许多毕业生感动落泪。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌvælɪˈdɪkʃ(ə)n/",
+      "us": "/ˌvæləˈdɪkʃən/"
+    },
+    "topic": "education",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "valedictorian": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（中学或大学毕业典礼上）致告别词的优秀毕业生",
+          "en": "a student, usually the one with the highest grades, who gives the farewell speech at a graduation ceremony"
+        },
+        "sentences": [
+          {
+            "en": "She was the valedictorian of her high school class.",
+            "role": "basic",
+            "zh": "她是她高中班级的致告别词优秀毕业生。"
+          },
+          {
+            "en": "As valedictorian, he delivered a speech that moved many parents to tears.",
+            "role": "ext",
+            "zh": "作为致告别词的优秀毕业生，他发表了一篇让许多家长感动落泪的演讲。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌvælɪdɪkˈtɔːriən/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "valedictories": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "告别演说；告别辞（valedictory 的复数）",
+          "en": "plural of valedictory: farewell speeches or addresses, especially at a graduation ceremony"
+        },
+        "sentences": [
+          {
+            "en": "The students listened to the valedictories at the graduation ceremony.",
+            "role": "basic",
+            "zh": "学生们在毕业典礼上听了告别演说。"
+          },
+          {
+            "en": "After the valedictories, the graduates threw their caps into the air and celebrated together.",
+            "role": "ext",
+            "zh": "告别演说结束后，毕业生们把帽子抛向空中，一起庆祝。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌvælɪˈdɪktəriz/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "valedictory": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "告别的；告别性质的",
+          "en": "relating to saying goodbye, especially at the end of a school year or career"
+        },
+        "sentences": [
+          {
+            "en": "She gave a valedictory speech at the end of the school year.",
+            "role": "basic",
+            "zh": "她在学年结束时发表了一篇告别演说。"
+          },
+          {
+            "en": "The retiring professor's valedictory lecture drew a large audience of former students.",
+            "role": "ext",
+            "zh": "这位退休教授的告别讲座吸引了大批昔日学生前来聆听。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "告别演说（尤指优秀毕业生在毕业典礼上所作的演说）",
+          "en": "a farewell speech, especially one given by a top student at a graduation ceremony"
+        },
+        "sentences": [
+          {
+            "en": "The valedictory was short but moving.",
+            "role": "basic",
+            "zh": "那篇告别演说简短却感人。"
+          },
+          {
+            "en": "In her valedictory, the graduate thanked her teachers and encouraged her classmates to stay curious.",
+            "role": "ext",
+            "zh": "在告别演说中，这位毕业生感谢了老师，并鼓励同学们保持好奇心。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌvælɪˈdɪktəri/"
+    },
+    "topic": "education",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "valentine": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "情人；情人节贺卡（或礼物）",
+          "en": "a person you love or a card or gift sent to someone on Valentine's Day"
+        },
+        "sentences": [
+          {
+            "en": "She gave her valentine a small box of chocolates.",
+            "role": "basic",
+            "zh": "她送给自己的情人一小盒巧克力。"
+          },
+          {
+            "en": "Every February, the shop sells cards for people who want to send a valentine to someone special.",
+            "role": "ext",
+            "zh": "每年二月，这家店都会出售贺卡，供人们送给特别的人作为情人节贺卡。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvæləntaɪn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "valentines": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "情人节贺卡；情人节礼物；情人（复数）",
+          "en": "Valentine cards, gifts, or sweethearts (plural of valentine)."
+        },
+        "sentences": [
+          {
+            "en": "The children made valentines for their classmates.",
+            "role": "basic",
+            "zh": "孩子们为同学们制作了情人节贺卡。"
+          },
+          {
+            "en": "She kept all the valentines she had received over the years in a small box.",
+            "role": "ext",
+            "zh": "她把多年来收到的情人节贺卡都保存在一个小盒子里。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvælənˌtaɪnz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vales": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "谷地，山谷（vale 的复数形式）",
+          "en": "valleys, especially in literary or poetic use"
+        },
+        "sentences": [
+          {
+            "en": "The small village lies between two green vales.",
+            "role": "basic",
+            "zh": "这个小村庄位于两片绿色的谷地之间。"
+          },
+          {
+            "en": "From the hilltop, we could see a series of quiet vales stretching toward the sea.",
+            "role": "ext",
+            "zh": "从山顶上，我们可以看到一连串宁静的谷地向海边延伸。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/veɪlz/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "valet": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（男子的）贴身男仆；男仆",
+          "en": "a male servant who takes care of a man's clothes and personal needs"
+        },
+        "sentences": [
+          {
+            "en": "The rich man's valet helped him get dressed every morning.",
+            "role": "basic",
+            "zh": "那个富人的贴身男仆每天早上帮他穿衣。"
+          },
+          {
+            "en": "In the old film, the valet quietly arranged his master's clothes before the guests arrived.",
+            "role": "ext",
+            "zh": "在那部老电影里，男仆在客人到来前悄悄整理好了主人的衣服。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "代客泊车员",
+          "en": "a person employed to park cars for guests, especially at a hotel or restaurant"
+        },
+        "sentences": [
+          {
+            "en": "The valet parked our car outside the hotel.",
+            "role": "basic",
+            "zh": "代客泊车员把我们的车停在了酒店外面。"
+          },
+          {
+            "en": "We handed the keys to the valet and went straight into the restaurant.",
+            "role": "ext",
+            "zh": "我们把钥匙交给代客泊车员，然后直接走进了餐厅。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "为……提供代客泊车服务",
+          "en": "to park a customer's car as a valet"
+        },
+        "sentences": [
+          {
+            "en": "The hotel valets cars for guests every evening.",
+            "role": "basic",
+            "zh": "这家酒店每天晚上为客人提供代客泊车服务。"
+          },
+          {
+            "en": "The restaurant valets cars on busy nights so that customers do not have to look for parking.",
+            "role": "ext",
+            "zh": "这家餐厅在繁忙的夜晚提供代客泊车服务，这样顾客就不必自己找停车位了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈvæleɪ/",
+      "us": "/væˈleɪ/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "valeted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "由代客泊车员停放的；代客泊车服务的",
+          "en": "parked or handled by a valet; relating to valet parking service"
+        },
+        "sentences": [
+          {
+            "en": "The car was valeted at the hotel entrance.",
+            "role": "basic",
+            "zh": "这辆车在酒店入口由代客泊车员停放。"
+          },
+          {
+            "en": "Guests who arrive by car can have their vehicles valeted while they check in.",
+            "role": "ext",
+            "zh": "开车前来的客人可以在办理入住时让代客泊车员停放车辆。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/vəˈleɪtɪd/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "valeting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "汽车清洗服务；洗车打蜡",
+          "en": "the service of cleaning and polishing a car, especially professionally"
+        },
+        "sentences": [
+          {
+            "en": "The garage offers valeting for all kinds of cars.",
+            "role": "basic",
+            "zh": "这家汽车修理店为各种汽车提供清洗服务。"
+          },
+          {
+            "en": "After the long winter, he booked a full valeting to remove the salt and dirt from his car.",
+            "role": "ext",
+            "zh": "漫长的冬天过后，他预约了一次全面洗车服务，以清除车上的盐渍和污垢。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvælɪtɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "valets": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "男仆；侍者（尤指酒店中负责停车、搬运行李的服务员）",
+          "en": "a male servant, especially a hotel employee who parks cars and carries luggage"
+        },
+        "sentences": [
+          {
+            "en": "The hotel valets helped us park our car.",
+            "role": "basic",
+            "zh": "酒店的侍者帮我们停了车。"
+          },
+          {
+            "en": "Several valets were waiting at the entrance to take guests' luggage.",
+            "role": "ext",
+            "zh": "几名侍者正在入口处等候，为客人搬运行李。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈvæleɪz/",
+      "us": "/væˈleɪz/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "valiant": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "勇敢的，英勇的",
+          "en": "very brave, especially in a difficult or dangerous situation"
+        },
+        "sentences": [
+          {
+            "en": "The valiant soldier saved others.",
+            "role": "basic",
+            "zh": "那位英勇的士兵救了其他人。"
+          },
+          {
+            "en": "Despite the overwhelming odds, the valiant firefighters continued to battle the blaze.",
+            "role": "ext",
+            "zh": "尽管困难重重，英勇的消防员们仍继续与大火搏斗。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvæliənt/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "valiantly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "英勇地；勇敢地",
+          "en": "in a brave and determined way"
+        },
+        "sentences": [
+          {
+            "en": "The firefighters valiantly fought the fire.",
+            "role": "basic",
+            "zh": "消防员们英勇地与大火搏斗。"
+          },
+          {
+            "en": "Despite being outnumbered, the small team valiantly defended the village until help arrived.",
+            "role": "ext",
+            "zh": "尽管寡不敌众，这支小队伍仍英勇地保卫村庄，直到援军到来。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈvæliəntli/",
+      "us": "/ˈvæljəntli/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "valid": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有效的；具有法律或官方效力的",
+          "en": "legally or officially acceptable"
+        },
+        "sentences": [
+          {
+            "en": "Your ticket is still valid today.",
+            "role": "basic",
+            "zh": "你的票今天仍然有效。"
+          },
+          {
+            "en": "Although online learning offers flexibility, students have valid concerns about limited interaction with their teachers.",
+            "role": "ext",
+            "zh": "虽然在线学习灵活方便，但学生对师生互动不足的担忧是合理的。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈvælɪd/",
+      "us": "/ˈvæləd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "validate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "证实；验证",
+          "en": "to prove or confirm that something is true or valid"
+        },
+        "sentences": [
+          {
+            "en": "The test will validate the idea.",
+            "role": "basic",
+            "zh": "这项测试将验证这个想法。"
+          },
+          {
+            "en": "Further research is needed to validate these findings.",
+            "role": "ext",
+            "zh": "需要进一步研究来证实这些发现。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvælɪdeɪt/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "validated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "经验证的；被确认有效的",
+          "en": "proved or confirmed to be true, correct, or acceptable"
+        },
+        "sentences": [
+          {
+            "en": "The teacher said my answer was validated by the test results.",
+            "role": "basic",
+            "zh": "老师说我的答案得到了测试结果的验证。"
+          },
+          {
+            "en": "Once the new method was validated by several independent studies, it was adopted by the company.",
+            "role": "ext",
+            "zh": "这种新方法经多项独立研究验证后，被公司采用了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvælɪdeɪtɪd/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "validates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "验证，证实（信息、身份等的正确性或有效性）",
+          "en": "to prove or confirm that something is true, correct, or valid"
+        },
+        "sentences": [
+          {
+            "en": "The system validates your email address before you can sign up.",
+            "role": "basic",
+            "zh": "系统会在你注册前验证你的电子邮箱地址。"
+          },
+          {
+            "en": "The new study validates earlier findings that regular exercise improves sleep quality.",
+            "role": "ext",
+            "zh": "这项新研究证实了早先的发现：经常锻炼能改善睡眠质量。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvælɪdeɪt/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "validating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "验证；确认……有效",
+          "en": "proving or confirming that something is true, correct, or acceptable"
+        },
+        "sentences": [
+          {
+            "en": "The teacher is validating the students' answers.",
+            "role": "basic",
+            "zh": "老师正在验证学生们的答案。"
+          },
+          {
+            "en": "The company is validating the new system before it goes live.",
+            "role": "ext",
+            "zh": "公司正在新系统上线前对其进行验证。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvælɪdeɪtɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "validation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "证实；验证；确认",
+          "en": "the act of proving or confirming that something is true or valid"
+        },
+        "sentences": [
+          {
+            "en": "The validation of the theory required more experiments.",
+            "role": "basic",
+            "zh": "该理论的验证需要更多实验。"
+          },
+          {
+            "en": "Independent validation of the results is essential before publication.",
+            "role": "ext",
+            "zh": "在发表之前，对结果进行独立验证是至关重要的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌvælɪˈdeɪʃn/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "book:cet6"
+  },
+  "validations": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "验证；校验；确认",
+          "en": "the act of checking or proving that something is true, correct, or acceptable"
+        },
+        "sentences": [
+          {
+            "en": "The system runs validations before saving the data.",
+            "role": "basic",
+            "zh": "系统在保存数据前会进行验证。"
+          },
+          {
+            "en": "Regular validations help ensure that the results remain accurate over time.",
+            "role": "ext",
+            "zh": "定期校验有助于确保结果长期保持准确。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌvælɪˈdeɪʃənz/",
+      "us": "/ˌvæləˈdeɪʃənz/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "validity": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有效性；正确性；合理性",
+          "en": "the quality of being based on truth or reason, or of being officially acceptable"
+        },
+        "sentences": [
+          {
+            "en": "The validity of the test results has been questioned.",
+            "role": "basic",
+            "zh": "这些测试结果的有效性受到了质疑。"
+          },
+          {
+            "en": "Researchers must establish the validity of their methods before drawing conclusions.",
+            "role": "ext",
+            "zh": "研究人员在得出结论之前必须确立其方法的有效性。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/vəˈlɪdəti/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "book:cet6"
+  },
+  "valium": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "安定（一种镇静剂，地西泮的商品名）",
+          "en": "a brand name for diazepam, a drug used to treat anxiety and muscle tension"
+        },
+        "sentences": [
+          {
+            "en": "The doctor prescribed Valium to help her relax.",
+            "role": "basic",
+            "zh": "医生开了安定来帮助她放松。"
+          },
+          {
+            "en": "Because Valium can be addictive, patients are usually advised to take it only for a short time.",
+            "role": "ext",
+            "zh": "由于安定可能成瘾，通常建议患者只短期服用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvæliəm/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "valley": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "山谷；谷地",
+          "en": "low land between hills or mountains"
+        },
+        "sentences": [
+          {
+            "en": "A river runs through the valley.",
+            "role": "basic",
+            "zh": "一条河流穿过山谷。"
+          },
+          {
+            "en": "Farming communities in the valley depend on seasonal rainfall to maintain their crops and support local livelihoods.",
+            "role": "ext",
+            "zh": "河谷中的农业社区依靠季节性降雨维持作物生长，保障当地居民的生计。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvæli/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "valleys": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "山谷；谷地（valley 的复数形式）",
+          "en": "plural of valley: low areas of land between hills or mountains"
+        },
+        "sentences": [
+          {
+            "en": "The small village lies between two green valleys.",
+            "role": "basic",
+            "zh": "这个小村庄位于两个绿色的山谷之间。"
+          },
+          {
+            "en": "Heavy rain caused rivers to rise quickly in the valleys below the mountains.",
+            "role": "ext",
+            "zh": "大雨导致山下的山谷中河水迅速上涨。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvæliz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "valor": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "英勇；勇气（尤指面对危险时）",
+          "en": "great courage in the face of danger"
+        },
+        "sentences": [
+          {
+            "en": "The medal honors his valor.",
+            "role": "basic",
+            "zh": "这枚奖章表彰他的英勇。"
+          },
+          {
+            "en": "Her valor in saving the drowning child was praised by the whole community.",
+            "role": "ext",
+            "zh": "她勇救溺水儿童的英勇行为受到了整个社区的赞扬。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈvælə/",
+      "us": "/ˈvælər/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "valorize": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "规定（或维持）价格；使增值；提升…的价值",
+          "en": "to set or maintain the price of something; to increase or enhance the value of something"
+        },
+        "sentences": [
+          {
+            "en": "The government decided to valorize the price of rice.",
+            "role": "basic",
+            "zh": "政府决定规定大米的价格。"
+          },
+          {
+            "en": "The company hopes to valorize its old brand by telling its history to younger customers.",
+            "role": "ext",
+            "zh": "公司希望通过向年轻顾客讲述历史来提升其老品牌的价值。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvæləraɪz/"
+    },
+    "topic": "economy",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "valorous": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "勇敢的；勇武的；刚勇的",
+          "en": "showing great courage in the face of danger"
+        },
+        "sentences": [
+          {
+            "en": "The valorous soldier protected his village.",
+            "role": "basic",
+            "zh": "那位勇敢的士兵保护了他的村庄。"
+          },
+          {
+            "en": "Her valorous decision to speak out inspired many young people.",
+            "role": "ext",
+            "zh": "她勇敢发声的决定激励了许多年轻人。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvælərəs/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "valour": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "英勇；勇猛",
+          "en": "great courage, especially in battle or in a dangerous situation"
+        },
+        "sentences": [
+          {
+            "en": "The soldier was praised for his valour.",
+            "role": "basic",
+            "zh": "这名士兵因英勇而受到赞扬。"
+          },
+          {
+            "en": "Her valour in rescuing the trapped child earned her a public award.",
+            "role": "ext",
+            "zh": "她救出被困儿童的英勇行为为她赢得了公众奖项。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈvælə(r)/",
+      "us": "/ˈvælər/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "valuable": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "值钱的，贵重的；宝贵的，有价值的",
+          "en": "Worth a lot of money, or very useful or important."
+        },
+        "sentences": [
+          {
+            "en": "This old watch is very valuable.",
+            "role": "basic",
+            "zh": "这块旧手表非常值钱。"
+          },
+          {
+            "en": "Work placements provide valuable experience that helps students develop practical skills before entering full-time employment.",
+            "role": "ext",
+            "zh": "实习提供宝贵经验，帮助学生在正式就业前培养实践技能。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvæljuəbl/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "valuables": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "贵重物品；值钱的东西",
+          "en": "things that are worth a lot of money, such as jewellery or important documents"
+        },
+        "sentences": [
+          {
+            "en": "Please keep your valuables in the hotel safe.",
+            "role": "basic",
+            "zh": "请把贵重物品放在酒店的保险箱里。"
+          },
+          {
+            "en": "Before leaving the house, she locked all her valuables in a drawer.",
+            "role": "ext",
+            "zh": "出门前，她把所有贵重物品都锁进了抽屉里。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvæljuəblz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "valuation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "评估；估价；评价",
+          "en": "the act of estimating the value or worth of something"
+        },
+        "sentences": [
+          {
+            "en": "The valuation of the house took several days.",
+            "role": "basic",
+            "zh": "这栋房子的估价花了好几天。"
+          },
+          {
+            "en": "Before the sale, the company asked an expert to provide a valuation of its assets.",
+            "role": "ext",
+            "zh": "出售前，公司请专家对其资产进行评估。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌvæljuˈeɪʃ(ə)n/",
+      "us": "/ˌvæljuˈeɪʃən/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "valuations": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "估价；估值；评价（valuation 的复数）",
+          "en": "plural of valuation: estimates of the value or worth of something"
+        },
+        "sentences": [
+          {
+            "en": "The bank checked the valuations of the houses.",
+            "role": "basic",
+            "zh": "银行核对了这些房子的估价。"
+          },
+          {
+            "en": "Different experts gave very different valuations of the old painting.",
+            "role": "ext",
+            "zh": "不同专家对这幅古画给出了差别很大的估值。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌvæljuˈeɪʃənz/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "value": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "价值；价格",
+          "en": "the amount of money that something is worth, or the importance or usefulness of something"
+        },
+        "sentences": [
+          {
+            "en": "The value of the ring is high.",
+            "role": "basic",
+            "zh": "这枚戒指价值很高。"
+          },
+          {
+            "en": "Governments should recognise the value of public parks in improving physical health and strengthening community relationships.",
+            "role": "ext",
+            "zh": "政府应认识到公共公园在改善身体健康和加强社区联系方面的价值。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvæljuː/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "value-added": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "增加值；增值",
+          "en": "the amount by which the value of a product or service increases at a particular stage of production"
+        },
+        "sentences": [
+          {
+            "en": "The company reported a rise in value-added this year.",
+            "role": "basic",
+            "zh": "公司报告今年的增加值有所上升。"
+          },
+          {
+            "en": "Economists use value-added to measure how much each stage of production contributes to the final price.",
+            "role": "ext",
+            "zh": "经济学家用增加值来衡量生产各阶段对最终价格的贡献。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "增值的；附加值的",
+          "en": "describing a product or service that has extra value added to it, often through processing or special features"
+        },
+        "sentences": [
+          {
+            "en": "They sell value-added products such as packaged coffee.",
+            "role": "basic",
+            "zh": "他们销售包装咖啡等增值产品。"
+          },
+          {
+            "en": "The government encourages farmers to move into value-added agriculture to increase their income.",
+            "role": "ext",
+            "zh": "政府鼓励农民发展增值农业以增加收入。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌvæljuː ˈædɪd/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "valued": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "受重视的；宝贵的",
+          "en": "considered important or valuable"
+        },
+        "sentences": [
+          {
+            "en": "She is a valued member of our team.",
+            "role": "basic",
+            "zh": "她是我们团队中受重视的一员。"
+          },
+          {
+            "en": "The museum displays several valued pieces from the local community.",
+            "role": "ext",
+            "zh": "博物馆展出了几件来自当地社区的珍贵藏品。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "重视；珍视（value 的过去式和过去分词）",
+          "en": "past tense and past participle of value; to consider something important"
+        },
+        "sentences": [
+          {
+            "en": "He valued his old friend's advice.",
+            "role": "basic",
+            "zh": "他很重视老朋友的忠告。"
+          },
+          {
+            "en": "The company valued honesty more than experience when hiring new staff.",
+            "role": "ext",
+            "zh": "公司在招聘新员工时更看重诚实，而不是经验。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvæljuːd/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "valueless": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无价值的；不值钱的",
+          "en": "having no value or worth"
+        },
+        "sentences": [
+          {
+            "en": "The old ticket is valueless now.",
+            "role": "basic",
+            "zh": "这张旧票现在没有价值了。"
+          },
+          {
+            "en": "Without the right signature, the contract is valueless.",
+            "role": "ext",
+            "zh": "没有正确的签名，这份合同就没有价值。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvæljuːləs/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "valuer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "评估师；估价员；鉴定人",
+          "en": "a person whose job is to estimate the value of property, goods, etc."
+        },
+        "sentences": [
+          {
+            "en": "The valuer said the house was worth about $300,000.",
+            "role": "basic",
+            "zh": "估价员说这栋房子大约值30万美元。"
+          },
+          {
+            "en": "Before the bank agreed to the loan, an independent valuer inspected the property and confirmed its market value.",
+            "role": "ext",
+            "zh": "在银行同意贷款之前，一位独立估价师检查了该房产并确认了其市场价值。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈvæljuə(r)/",
+      "us": "/ˈvæljuər/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "valuers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "估价人；评估者（valuer 的复数）",
+          "en": "people whose job is to estimate the value of property or other items"
+        },
+        "sentences": [
+          {
+            "en": "The valuers looked at the house and said it was worth $300,000.",
+            "role": "basic",
+            "zh": "估价人看了这栋房子，说它值30万美元。"
+          },
+          {
+            "en": "Before the bank agreed to the loan, independent valuers were asked to assess the property.",
+            "role": "ext",
+            "zh": "在银行同意贷款之前，独立的估价人被请来评估这处房产。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈvæljuəz/",
+      "us": "/ˈvæljuərz/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "values": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "价值观；价值观念",
+          "en": "principles or beliefs that guide how people behave and make decisions"
+        },
+        "sentences": [
+          {
+            "en": "Honesty and kindness are important values in our family.",
+            "role": "basic",
+            "zh": "诚实和善良是我们家重要的价值观。"
+          },
+          {
+            "en": "Moving to a new country made her think carefully about the values she had grown up with.",
+            "role": "ext",
+            "zh": "搬到另一个国家让她认真思考自己从小形成的价值观。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvæljuːz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "valuing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重视；估价（value 的现在分词）",
+          "en": "the present participle of value; considering something important or estimating its worth"
+        },
+        "sentences": [
+          {
+            "en": "She is valuing honesty in her friends.",
+            "role": "basic",
+            "zh": "她很看重朋友的诚实。"
+          },
+          {
+            "en": "The company is valuing the old building before deciding whether to sell it.",
+            "role": "ext",
+            "zh": "公司在决定是否出售这栋旧楼之前正在对它进行估价。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvæljuɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "valve": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阀门；瓣膜",
+          "en": "a device that controls the flow of liquid or gas through a pipe, or a similar structure in the body"
+        },
+        "sentences": [
+          {
+            "en": "Turn the valve to stop the water.",
+            "role": "basic",
+            "zh": "转动这个阀门来关掉水。"
+          },
+          {
+            "en": "Replacing damaged heart valves can improve patients' quality of life and reduce the risk of serious complications.",
+            "role": "ext",
+            "zh": "更换受损的心脏瓣膜可以改善患者的生活质量，并降低严重并发症的风险。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/vælv/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "valves": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阀门；瓣膜（valve 的复数）",
+          "en": "plural of valve: devices that control the flow of liquid or gas, or structures in the heart and blood vessels that control blood flow"
+        },
+        "sentences": [
+          {
+            "en": "The plumber checked the valves under the sink.",
+            "role": "basic",
+            "zh": "水管工检查了水槽下面的阀门。"
+          },
+          {
+            "en": "Doctors use ultrasound to examine the heart valves and see whether they open and close properly.",
+            "role": "ext",
+            "zh": "医生用超声波检查心脏瓣膜，观察它们是否能正常开合。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/vælvz/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vamp": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "妖妇；利用色相勾引男人的女人",
+          "en": "a woman who uses her sexual attractiveness to manipulate or exploit men"
+        },
+        "sentences": [
+          {
+            "en": "In the old film, the main character is a clever vamp.",
+            "role": "basic",
+            "zh": "在那部老电影里，主角是一个聪明的妖妇。"
+          },
+          {
+            "en": "The novel portrays her as a vamp who uses charm to get what she wants.",
+            "role": "ext",
+            "zh": "这部小说把她描绘成一个利用魅力达到目的的妖妇。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/væmp/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vampire": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吸血鬼",
+          "en": "a creature in legends that drinks the blood of living people"
+        },
+        "sentences": [
+          {
+            "en": "The story is about a hungry vampire.",
+            "role": "basic",
+            "zh": "这个故事讲的是一个饥饿的吸血鬼。"
+          },
+          {
+            "en": "In the novel, the vampire wanders the streets at night, searching for victims.",
+            "role": "ext",
+            "zh": "在这部小说中，吸血鬼夜晚在街上游荡，寻找受害者。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈvæmpaɪə(r)/",
+      "us": "/ˈvæmpaɪər/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "vampires": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吸血鬼（复数）",
+          "en": "plural of vampire; imaginary creatures that drink people's blood"
+        },
+        "sentences": [
+          {
+            "en": "The story is about vampires.",
+            "role": "basic",
+            "zh": "这个故事讲的是吸血鬼。"
+          },
+          {
+            "en": "In many old legends, vampires are said to sleep during the day and come out at night.",
+            "role": "ext",
+            "zh": "在许多古老传说中，吸血鬼据说白天睡觉，夜晚出来。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈvæmpaɪəz/",
+      "us": "/ˈvæmpaɪərz/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vamps": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指旧时舞台剧中的）妖女，放荡的女人",
+          "en": "a woman who uses her charm to seduce or manipulate men, especially in old stage plays or films"
+        },
+        "sentences": [
+          {
+            "en": "The old play features a clever vamp who tricks the rich man.",
+            "role": "basic",
+            "zh": "这部老戏剧中有一个聪明的妖女，她骗了那个有钱人。"
+          },
+          {
+            "en": "In the silent film, the actress played a vamp who lured the hero away from his family.",
+            "role": "ext",
+            "zh": "在这部无声电影中，那位女演员扮演一个勾引男主角离开家庭的妖女。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/væmps/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "van": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "厢式货车；小型客货车",
+          "en": "a box-shaped vehicle used for carrying goods or people"
+        },
+        "sentences": [
+          {
+            "en": "The van stops at our house.",
+            "role": "basic",
+            "zh": "那辆厢式货车停在我们家门前。"
+          },
+          {
+            "en": "Replacing diesel delivery vans with electric vehicles could help reduce air pollution in densely populated cities.",
+            "role": "ext",
+            "zh": "用电动车替换柴油送货车，有助于减少人口密集城市的空气污染。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/væn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "vanadium": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "钒（一种化学元素）",
+          "en": "a chemical element, a hard silver-grey metal used in alloys"
+        },
+        "sentences": [
+          {
+            "en": "Vanadium is a metal element.",
+            "role": "basic",
+            "zh": "钒是一种金属元素。"
+          },
+          {
+            "en": "Steelmakers add small amounts of vanadium to make stronger alloys for tools and machinery.",
+            "role": "ext",
+            "zh": "钢铁制造商加入少量钒，以制造用于工具和机械的更坚固合金。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/vəˈneɪdiəm/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vancouver": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "温哥华（加拿大城市）",
+          "en": "a major city and port in western Canada"
+        },
+        "sentences": [
+          {
+            "en": "Vancouver is a city in Canada.",
+            "role": "basic",
+            "zh": "温哥华是加拿大的一座城市。"
+          },
+          {
+            "en": "Many visitors enjoy the mountains and the sea in Vancouver.",
+            "role": "ext",
+            "zh": "许多游客喜欢温哥华的群山和大海。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/vænˈkuːvə(r)/",
+      "us": "/vænˈkuːvər/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vandal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "破坏公物者",
+          "en": "a person who damages property for no reason"
+        },
+        "sentences": [
+          {
+            "en": "A vandal broke the school windows.",
+            "role": "basic",
+            "zh": "一个破坏公物的人打破了学校的窗户。"
+          },
+          {
+            "en": "The council installed cameras to deter vandals in the park.",
+            "role": "ext",
+            "zh": "委员会安装了摄像头以阻止公园里的破坏公物者。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈvændl/",
+      "us": "/'vændl/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "vandalise": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "故意破坏；肆意捣毁",
+          "en": "to deliberately damage or destroy public or private property"
+        },
+        "sentences": [
+          {
+            "en": "Someone vandalised the bus stop last night.",
+            "role": "basic",
+            "zh": "昨晚有人故意破坏了公交车站。"
+          },
+          {
+            "en": "The school is offering a reward for information about the people who vandalised the new playground.",
+            "role": "ext",
+            "zh": "学校正在悬赏征集有关破坏新操场者的信息。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvændəlaɪz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vandalism": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指对公共财产的）故意破坏，捣毁",
+          "en": "the deliberate destruction or damage of public or private property"
+        },
+        "sentences": [
+          {
+            "en": "The school is trying to stop vandalism in the playground.",
+            "role": "basic",
+            "zh": "学校正设法制止操场上的故意破坏行为。"
+          },
+          {
+            "en": "The council installed brighter streetlights to reduce vandalism in the park after dark.",
+            "role": "ext",
+            "zh": "市政委员会安装了更亮的路灯，以减少天黑后公园里的故意破坏行为。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvændəlɪzəm/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vandalize": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "故意破坏；肆意捣毁",
+          "en": "to deliberately damage or destroy public or private property"
+        },
+        "sentences": [
+          {
+            "en": "Someone vandalized the bus stop last night.",
+            "role": "basic",
+            "zh": "昨晚有人故意破坏了公交车站。"
+          },
+          {
+            "en": "The school is offering a reward for information about who vandalized the new mural.",
+            "role": "ext",
+            "zh": "学校正悬赏征集有关谁破坏了新壁画的信息。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈvændəlaɪz/",
+      "us": "/ˈvændlˌaɪz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vandalized": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "故意破坏（公共或他人财物）；毁坏",
+          "en": "deliberately damaged or destroyed public or someone else's property"
+        },
+        "sentences": [
+          {
+            "en": "Someone vandalized the bus stop last night.",
+            "role": "basic",
+            "zh": "昨晚有人故意破坏了公交车站。"
+          },
+          {
+            "en": "The school wall was vandalized with spray paint over the weekend.",
+            "role": "ext",
+            "zh": "周末期间，学校的墙被人用喷漆故意涂毁了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvændəlaɪzd/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vandalizes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "故意破坏（公共设施、艺术品等）；恶意毁损",
+          "en": "to deliberately damage or destroy public property, art, or other things"
+        },
+        "sentences": [
+          {
+            "en": "Someone vandalizes the bus stop every weekend.",
+            "role": "basic",
+            "zh": "每个周末都有人破坏公交车站。"
+          },
+          {
+            "en": "The city is installing cameras because a group of teenagers repeatedly vandalizes the park at night.",
+            "role": "ext",
+            "zh": "市政府正在安装摄像头，因为一群青少年夜间反复破坏公园。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvændəlaɪzɪz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vandalizing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "故意破坏（公共财物、艺术品、古迹等）",
+          "en": "to deliberately damage public property, art, or buildings"
+        },
+        "sentences": [
+          {
+            "en": "Someone was vandalizing the bus stop last night.",
+            "role": "basic",
+            "zh": "昨晚有人故意破坏公交车站。"
+          },
+          {
+            "en": "The city is installing cameras to stop people from vandalizing historic buildings.",
+            "role": "ext",
+            "zh": "该市正在安装摄像头，以阻止人们破坏历史建筑。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvændəlaɪz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vandals": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "故意破坏公物者；破坏者",
+          "en": "people who deliberately damage public or private property"
+        },
+        "sentences": [
+          {
+            "en": "The vandals broke the windows of the old school.",
+            "role": "basic",
+            "zh": "那些破坏者打破了旧学校的窗户。"
+          },
+          {
+            "en": "Police are looking for the vandals who sprayed paint over the station walls last night.",
+            "role": "ext",
+            "zh": "警方正在寻找昨晚在车站墙上喷漆的破坏者。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvændlz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vane": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（靠风力或水力驱动机器的）翼，叶片，轮叶",
+          "en": "a flat blade or part that is turned by wind or water to drive a machine"
+        },
+        "sentences": [
+          {
+            "en": "The wind turned the vane on the old mill.",
+            "role": "basic",
+            "zh": "风吹动了旧磨坊上的叶片。"
+          },
+          {
+            "en": "Engineers inspected each vane of the waterwheel to make sure it was not damaged.",
+            "role": "ext",
+            "zh": "工程师检查了水车的每一片轮叶，以确保它没有损坏。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/veɪn/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vanes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "叶片（尤指风扇、涡轮机等的叶片）",
+          "en": "flat or curved blades, especially those of a fan, turbine, or similar machine"
+        },
+        "sentences": [
+          {
+            "en": "The fan has five metal vanes.",
+            "role": "basic",
+            "zh": "这个风扇有五片金属叶片。"
+          },
+          {
+            "en": "Engineers examined the turbine vanes for signs of wear after the long test.",
+            "role": "ext",
+            "zh": "长时间测试后，工程师检查了涡轮叶片是否有磨损迹象。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/veɪnz/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vanessa": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "瓦内萨（女子名）",
+          "en": "a female given name"
+        },
+        "sentences": [
+          {
+            "en": "Vanessa is my new classmate.",
+            "role": "basic",
+            "zh": "瓦内萨是我的新同学。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/vəˈnesə/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vanguard": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "先锋；前卫；前锋",
+          "en": "the group of people or things that are at the forefront of a movement or development"
+        },
+        "sentences": [
+          {
+            "en": "The company is in the vanguard of green technology.",
+            "role": "basic",
+            "zh": "这家公司处于绿色技术的前沿。"
+          },
+          {
+            "en": "As a young scientist, she joined the vanguard of researchers working on climate change.",
+            "role": "ext",
+            "zh": "作为一名年轻科学家，她加入了研究气候变化的科研先锋队伍。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈvænɡɑːd/",
+      "us": "/ˈvænɡɑːrd/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vanilla": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "香草；香草精（一种从香草兰种子中提取的甜味香料）",
+          "en": "a sweet flavoring obtained from the seeds of a tropical orchid plant"
+        },
+        "sentences": [
+          {
+            "en": "I like vanilla ice cream best.",
+            "role": "basic",
+            "zh": "我最喜欢香草冰淇淋。"
+          },
+          {
+            "en": "Demand for natural vanilla can provide valuable income for farmers, but unstable prices create financial risks.",
+            "role": "ext",
+            "zh": "对天然香草的需求能为农民带来可观收入，但价格不稳定会造成财务风险。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/vəˈnɪlə/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "vanish": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "消失；突然不见",
+          "en": "to disappear suddenly, especially in a way that is surprising or cannot be explained"
+        },
+        "sentences": [
+          {
+            "en": "The rabbit seemed to vanish from the hat.",
+            "role": "basic",
+            "zh": "那只兔子似乎从帽子里消失了。"
+          },
+          {
+            "en": "The sun vanished behind the clouds, and the sky turned grey.",
+            "role": "ext",
+            "zh": "太阳消失在云层后面，天空变得灰暗。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvænɪʃ/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "vanished": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "消失了的；不见了的",
+          "en": "no longer visible or present; gone"
+        },
+        "sentences": [
+          {
+            "en": "The old house is gone; it has vanished from the street.",
+            "role": "basic",
+            "zh": "那座老房子不见了，它已从这条街上消失。"
+          },
+          {
+            "en": "By the time we arrived, the crowd had vanished into the evening mist.",
+            "role": "ext",
+            "zh": "我们到达时，人群已经消失在傍晚的薄雾中。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "消失；突然不见（vanish 的过去式和过去分词）",
+          "en": "past tense and past participle of vanish; disappeared suddenly"
+        },
+        "sentences": [
+          {
+            "en": "The bird vanished behind the tree.",
+            "role": "basic",
+            "zh": "那只鸟消失在树后。"
+          },
+          {
+            "en": "The keys had vanished from the table, so we searched the whole room.",
+            "role": "ext",
+            "zh": "钥匙从桌上消失了，所以我们搜遍了整个房间。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvænɪʃt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vanishes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "消失；突然不见；不复存在",
+          "en": "to disappear suddenly or completely"
+        },
+        "sentences": [
+          {
+            "en": "The sun vanishes behind the clouds.",
+            "role": "basic",
+            "zh": "太阳消失在云层后面。"
+          },
+          {
+            "en": "By the time we arrived, the crowd had vanished from the square.",
+            "role": "ext",
+            "zh": "我们到达时，人群已经从广场上消失了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvænɪʃɪz/"
+    },
+    "topic": "uncategorized",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vanities": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "虚荣心；浮华；空虚（vanity 的复数）",
+          "en": "plural of vanity: excessive pride in oneself or one's appearance; things that are showy but of little value; emptiness"
+        },
+        "sentences": [
+          {
+            "en": "She never talks about her vanities.",
+            "role": "basic",
+            "zh": "她从不谈论自己的虚荣心。"
+          },
+          {
+            "en": "The old diary reveals the writer's small vanities and fears.",
+            "role": "ext",
+            "zh": "这本旧日记揭示了作者小小的虚荣心和恐惧。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvænətiz/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vanity": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "虚荣；自负",
+          "en": "too much pride in your own appearance, abilities, or achievements"
+        },
+        "sentences": [
+          {
+            "en": "Her vanity made her buy more clothes.",
+            "role": "basic",
+            "zh": "她的虚荣心让她买了更多衣服。"
+          },
+          {
+            "en": "He was criticized for his vanity and constant need for attention.",
+            "role": "ext",
+            "zh": "他因虚荣和总想引人注意而受到批评。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvænəti/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "vanquish": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "彻底击败；征服",
+          "en": "to defeat an opponent completely"
+        },
+        "sentences": [
+          {
+            "en": "Our chess club finally vanquished its strongest rival yesterday.",
+            "role": "basic",
+            "zh": "我们的国际象棋俱乐部昨天终于彻底击败了最强的对手。"
+          },
+          {
+            "en": "Public health campaigns cannot vanquish widespread misinformation without sustained cooperation between educators, researchers, and local communities.",
+            "role": "ext",
+            "zh": "没有教育工作者、研究人员和当地社区的持续合作，公共卫生宣传就无法战胜广泛传播的错误信息。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvæŋkwɪʃ/"
+    },
+    "topic": "society",
+    "level": "C2",
+    "origin": "word-atlas"
+  },
+  "vanquished": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被打败的；被征服的",
+          "en": "defeated or conquered"
+        },
+        "sentences": [
+          {
+            "en": "The vanquished army left the city.",
+            "role": "basic",
+            "zh": "被打败的军队离开了这座城市。"
+          },
+          {
+            "en": "After the final battle, the vanquished soldiers were allowed to return home.",
+            "role": "ext",
+            "zh": "最后一场战斗结束后，战败的士兵被允许回家。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvæŋkwɪʃt/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vanquishes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "战胜；征服；克服",
+          "en": "to defeat someone or something completely, or to overcome a difficulty"
+        },
+        "sentences": [
+          {
+            "en": "The hero vanquishes the dragon in the story.",
+            "role": "basic",
+            "zh": "故事里的英雄战胜了那条龙。"
+          },
+          {
+            "en": "With careful planning, the team vanquishes its biggest rival in the final match.",
+            "role": "ext",
+            "zh": "凭借周密的计划，这支队伍在决赛中击败了最大的对手。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvæŋkwɪʃ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vanquishing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "征服；击败；战胜",
+          "en": "defeating or overcoming someone or something completely"
+        },
+        "sentences": [
+          {
+            "en": "The army succeeded in vanquishing its enemy.",
+            "role": "basic",
+            "zh": "军队成功击败了敌人。"
+          },
+          {
+            "en": "After years of struggle, she finally felt capable of vanquishing her fear of public speaking.",
+            "role": "ext",
+            "zh": "经过多年的努力，她终于觉得自己能够战胜公开演讲的恐惧。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvæŋkwɪʃɪŋ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vans": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "厢式货车；面包车（van 的复数）",
+          "en": "plural of van: covered vehicles used for carrying goods or people"
+        },
+        "sentences": [
+          {
+            "en": "Two white vans are parked outside the shop.",
+            "role": "basic",
+            "zh": "两辆白色厢式货车停在商店外面。"
+          },
+          {
+            "en": "The company uses small vans to deliver packages to nearby towns.",
+            "role": "ext",
+            "zh": "这家公司用小厢式货车向附近城镇运送包裹。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/vænz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vantage": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "优势；有利条件",
+          "en": "an advantage or a position that gives someone a better chance of success"
+        },
+        "sentences": [
+          {
+            "en": "The hill gives us a good vantage point.",
+            "role": "basic",
+            "zh": "这座小山给我们提供了一个很好的有利位置。"
+          },
+          {
+            "en": "From that vantage point, the whole valley was visible.",
+            "role": "ext",
+            "zh": "从那个有利位置，整个山谷都看得见。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈvɑːntɪdʒ/",
+      "us": "/ˈvæntɪdʒ/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vapid": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乏味的；无趣的；缺乏生气的",
+          "en": "dull and lacking interest or liveliness"
+        },
+        "sentences": [
+          {
+            "en": "The speech was vapid and boring.",
+            "role": "basic",
+            "zh": "那场演讲乏味又无聊。"
+          },
+          {
+            "en": "After hours of vapid conversation, everyone was eager to leave the party.",
+            "role": "ext",
+            "zh": "经过几个小时乏味的交谈，大家都急着离开聚会。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvæpɪd/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vapor": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蒸气；水汽",
+          "en": "a gas that escapes from a liquid or solid"
+        },
+        "sentences": [
+          {
+            "en": "Hot vapor rose from the boiling water.",
+            "role": "basic",
+            "zh": "热蒸气从沸水中升起。"
+          },
+          {
+            "en": "The cold air caused the vapor to condense into tiny droplets.",
+            "role": "ext",
+            "zh": "冷空气使水汽凝结成微小的水滴。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈveɪpə/",
+      "us": "/ˈveɪpər/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "vaporize": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（使）蒸发；（使）汽化",
+          "en": "to change into vapor, or to cause something to change into vapor"
+        },
+        "sentences": [
+          {
+            "en": "Water vaporizes when it is heated.",
+            "role": "basic",
+            "zh": "水受热时会蒸发。"
+          },
+          {
+            "en": "The intense heat vaporized the liquid almost instantly.",
+            "role": "ext",
+            "zh": "高温几乎瞬间使液体汽化了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈveɪpəraɪz/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vaporized": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "汽化；蒸发（vaporize 的过去式/过去分词）",
+          "en": "changed from a liquid or solid into vapor; the past tense and past participle of vaporize"
+        },
+        "sentences": [
+          {
+            "en": "The water vaporized quickly in the hot pan.",
+            "role": "basic",
+            "zh": "水在热锅里很快汽化了。"
+          },
+          {
+            "en": "When the liquid was heated to a high temperature, it vaporized and filled the room with steam.",
+            "role": "ext",
+            "zh": "当液体被加热到高温时，它汽化了，房间里充满了蒸汽。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈveɪpəraɪzd/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vaporizes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使汽化；蒸发",
+          "en": "to change or cause something to change into vapor"
+        },
+        "sentences": [
+          {
+            "en": "Heat vaporizes the water in the pot.",
+            "role": "basic",
+            "zh": "热量使锅里的水蒸发。"
+          },
+          {
+            "en": "When the liquid reaches its boiling point, it vaporizes quickly and fills the room with steam.",
+            "role": "ext",
+            "zh": "当液体达到沸点时，它会迅速汽化，使房间里充满蒸汽。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈveɪpəraɪzɪz/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vaporizing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "汽化；蒸发（vaporize 的现在分词）",
+          "en": "the present participle of vaporize; turning a liquid into vapor"
+        },
+        "sentences": [
+          {
+            "en": "The water is vaporizing in the hot pan.",
+            "role": "basic",
+            "zh": "水正在热锅里汽化。"
+          },
+          {
+            "en": "By vaporizing the liquid at a controlled temperature, the device produces a fine mist for the treatment.",
+            "role": "ext",
+            "zh": "通过控制温度使液体汽化，该装置产生细雾用于治疗。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈveɪpəraɪzɪŋ/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vapour": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蒸气；水汽",
+          "en": "A gas formed when a liquid or solid changes state, especially water vapor."
+        },
+        "sentences": [
+          {
+            "en": "Water vapour condensed into droplets on the cold window.",
+            "role": "basic",
+            "zh": "水蒸气在冰冷的窗户上凝结成了水滴。"
+          },
+          {
+            "en": "As global temperatures rise, the atmosphere can hold more water vapour, which further strengthens the greenhouse effect.",
+            "role": "ext",
+            "zh": "随着全球气温上升，大气能容纳更多水蒸气，从而进一步增强温室效应。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈveɪpə/",
+      "us": "/ˈveɪpər/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "vapours": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蒸气；水汽；轻烟",
+          "en": "visible mist or steam in the air"
+        },
+        "sentences": [
+          {
+            "en": "White vapours rose from the hot water.",
+            "role": "basic",
+            "zh": "白色水汽从热水中升起。"
+          },
+          {
+            "en": "Thick vapours from the factory covered the nearby fields.",
+            "role": "ext",
+            "zh": "工厂排出的浓重烟气笼罩了附近的田野。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈveɪpəz/",
+      "us": "/ˈveɪpərz/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vaqueros": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（美国西班牙语地区）牛仔；牧牛人（vaquero 的复数）",
+          "en": "cowboys or cattle herders, especially in Spanish-speaking areas of the United States; plural of vaquero"
+        },
+        "sentences": [
+          {
+            "en": "The vaqueros rode across the dry fields.",
+            "role": "basic",
+            "zh": "牛仔们骑马穿过干燥的田野。"
+          },
+          {
+            "en": "In the old photographs, the vaqueros are wearing wide hats and leather boots.",
+            "role": "ext",
+            "zh": "在那些老照片里，牛仔们戴着宽边帽，穿着皮靴。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/væˈkeərəʊz/",
+      "us": "/væˈkeroʊz/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "variability": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "可变性；变异性；变化性",
+          "en": "the quality of being likely to change or vary"
+        },
+        "sentences": [
+          {
+            "en": "The variability of the weather makes planning difficult.",
+            "role": "basic",
+            "zh": "天气的多变性使计划变得困难。"
+          },
+          {
+            "en": "Scientists studied the variability in rainfall across the region to understand long-term climate patterns.",
+            "role": "ext",
+            "zh": "科学家研究了该地区降雨量的变化性，以了解长期的气候模式。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌveəriəˈbɪləti/",
+      "us": "/ˌveriəˈbɪləti/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "variable": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "多变的；可变的",
+          "en": "Likely or able to change rather than remain the same."
+        },
+        "sentences": [
+          {
+            "en": "The weather here is too variable for outdoor plans.",
+            "role": "basic",
+            "zh": "这里天气太多变，不好安排户外活动。"
+          },
+          {
+            "en": "Researchers must control other variables when investigating how class size affects students' progress in primary education.",
+            "role": "ext",
+            "zh": "研究班级规模如何影响小学生的学习进步时，研究人员必须控制其他变量。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "变量；可变因素",
+          "en": "A factor or quantity that can change or be changed, especially in an experiment or mathematical context."
+        },
+        "sentences": [
+          {
+            "en": "Temperature is an important variable in this experiment.",
+            "role": "basic",
+            "zh": "温度是这个实验中的一个重要变量。"
+          },
+          {
+            "en": "Economists often struggle to isolate a single variable when explaining changes in consumer behavior.",
+            "role": "ext",
+            "zh": "经济学家在解释消费者行为变化时，往往难以单独分离出某一个变量。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈveəriəb(ə)l/",
+      "us": "/ˈveriəb(ə)l/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "variables": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "变量；可变因素",
+          "en": "factors or quantities that can change or vary"
+        },
+        "sentences": [
+          {
+            "en": "The experiment has two variables: temperature and time.",
+            "role": "basic",
+            "zh": "这个实验有两个变量：温度和时间。"
+          },
+          {
+            "en": "Researchers must control all the variables to ensure the results are reliable.",
+            "role": "ext",
+            "zh": "研究人员必须控制所有变量，以确保结果可靠。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈveəriəblz/",
+      "us": "/ˈveriəblz/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "variance": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "差异；不一致",
+          "en": "A difference or disagreement between things."
+        },
+        "sentences": [
+          {
+            "en": "His cheerful smile was at variance with his complaints.",
+            "role": "basic",
+            "zh": "他愉快的笑容与他的抱怨很不相称。"
+          },
+          {
+            "en": "The proposed housing policy is at variance with the government's commitment to protecting green spaces.",
+            "role": "ext",
+            "zh": "拟议的住房政策与政府保护绿地的承诺相矛盾。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈveəriəns/",
+      "us": "/ˈveriəns/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "variances": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "方差（复数）；差异，变化",
+          "en": "plural of variance: statistical measures of how spread out data are; differences or variations"
+        },
+        "sentences": [
+          {
+            "en": "The teacher compared the variances of the two test scores.",
+            "role": "basic",
+            "zh": "老师比较了两次考试成绩的方差。"
+          },
+          {
+            "en": "Small variances in temperature can affect the results of the experiment.",
+            "role": "ext",
+            "zh": "温度的微小变化可能会影响实验结果。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈveəriənsɪz/",
+      "us": "/ˈveriənsɪz/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "variant": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "变体；变种",
+          "en": "A form that differs slightly from other related forms."
+        },
+        "sentences": [
+          {
+            "en": "This local variant of the soup includes fresh beans.",
+            "role": "basic",
+            "zh": "这种汤的本地做法加入了新鲜豆子。"
+          },
+          {
+            "en": "A genetic variant may affect how individuals respond to certain medicines, making personalised treatment increasingly important.",
+            "role": "ext",
+            "zh": "某种基因变异可能影响个体对特定药物的反应，因此个性化治疗日益重要。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈveəriənt/",
+      "us": "/ˈveriənt/"
+    },
+    "topic": "uncategorized",
+    "level": "C1",
+    "origin": "word-atlas"
+  },
+  "variants": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "变体；不同形式；变种（variant 的复数）",
+          "en": "different forms or versions of something"
+        },
+        "sentences": [
+          {
+            "en": "The word has two common variants in British English.",
+            "role": "basic",
+            "zh": "这个词在英式英语中有两种常见变体。"
+          },
+          {
+            "en": "Researchers compared several genetic variants to understand why the disease affects some people more severely.",
+            "role": "ext",
+            "zh": "研究人员比较了几种基因变体，以了解为什么这种疾病对某些人的影响更严重。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈveəriənts/",
+      "us": "/ˈveriənts/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "variation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "差异；变化",
+          "en": "a difference or change in something"
+        },
+        "sentences": [
+          {
+            "en": "There is little variation in the test scores.",
+            "role": "basic",
+            "zh": "考试成绩几乎没有差异。"
+          },
+          {
+            "en": "Seasonal variation in rainfall can significantly affect agricultural productivity, particularly in regions with limited irrigation infrastructure.",
+            "role": "ext",
+            "zh": "降雨量的季节性变化会显著影响农业生产力，尤其是在灌溉设施有限的地区。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌveəriˈeɪʃn/",
+      "us": "/ˌveriˈeɪʃn/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "variations": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "变化；变体；变种；不同形式（variation 的复数）",
+          "en": "different forms or versions of something; changes in amount, level, or condition"
+        },
+        "sentences": [
+          {
+            "en": "The shirt comes in several variations, including blue and green.",
+            "role": "basic",
+            "zh": "这件衬衫有几种不同款式，包括蓝色和绿色。"
+          },
+          {
+            "en": "Small variations in temperature can affect how quickly the seeds grow.",
+            "role": "ext",
+            "zh": "温度的细微变化会影响种子生长的速度。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌveəriˈeɪʃənz/",
+      "us": "/ˌveriˈeɪʃənz/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "varied": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "各种各样的；多种多样的；不相同的",
+          "en": "including many different types or kinds; not all the same"
+        },
+        "sentences": [
+          {
+            "en": "The shop sells a varied selection of fruit.",
+            "role": "basic",
+            "zh": "这家店出售各种各样的水果。"
+          },
+          {
+            "en": "Her work is varied, so she never gets bored.",
+            "role": "ext",
+            "zh": "她的工作内容多种多样，所以她从不觉得无聊。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈveərid/",
+      "us": "/ˈverid/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "variegate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使多样化；使呈现不同颜色（或斑纹）",
+          "en": "to make something varied, especially by adding different colors or patterns"
+        },
+        "sentences": [
+          {
+            "en": "The gardener variegated the leaves with yellow and green.",
+            "role": "basic",
+            "zh": "园丁用黄色和绿色使叶子呈现斑驳的色彩。"
+          },
+          {
+            "en": "The designer variegated the fabric with small blue and white patterns to make it look more lively.",
+            "role": "ext",
+            "zh": "设计师用蓝白小图案使布料多样化，让它看起来更有生气。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈveəriɡeɪt/",
+      "us": "/ˈveriɡeɪt/"
+    },
+    "topic": "arts",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "variegated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "斑驳的；杂色的；多样化的",
+          "en": "having different colours or patches; varied in appearance or character"
+        },
+        "sentences": [
+          {
+            "en": "The garden has variegated leaves in green and yellow.",
+            "role": "basic",
+            "zh": "花园里有绿黄相间的斑叶。"
+          },
+          {
+            "en": "Her variegated career includes teaching, journalism and design.",
+            "role": "ext",
+            "zh": "她多样化的职业经历包括教学、新闻和设计。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈveəriɡeɪtɪd/",
+      "us": "/ˈveriɡeɪtɪd/"
+    },
+    "topic": "nature",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "varies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "变化；不同；有差异",
+          "en": "to change or be different from one case to another"
+        },
+        "sentences": [
+          {
+            "en": "The price varies from shop to shop.",
+            "role": "basic",
+            "zh": "价格因商店而异。"
+          },
+          {
+            "en": "The amount of homework varies depending on the teacher.",
+            "role": "ext",
+            "zh": "作业量因老师不同而有所变化。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈveəriz/",
+      "us": "/ˈveriz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "varieties": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "种类；品种（variety 的复数）",
+          "en": "different kinds or types of something; plural of variety"
+        },
+        "sentences": [
+          {
+            "en": "The shop sells many varieties of tea.",
+            "role": "basic",
+            "zh": "这家商店出售许多种类的茶。"
+          },
+          {
+            "en": "Farmers are experimenting with new varieties of rice that can survive dry weather.",
+            "role": "ext",
+            "zh": "农民们正在试验能够耐旱的水稻新品种。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/vəˈraɪətiz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "variety": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "多样化；种类；品种",
+          "en": "a number of different types of things or people; the quality of being diverse"
+        },
+        "sentences": [
+          {
+            "en": "The market has a variety of fruit.",
+            "role": "basic",
+            "zh": "这个市场有各种各样的水果。"
+          },
+          {
+            "en": "Schools should offer a wide variety of activities to support students with different interests.",
+            "role": "ext",
+            "zh": "学校应提供丰富多样的活动，以支持兴趣各异的学生。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/vəˈraɪəti/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "various": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "各种各样的",
+          "en": "of many kinds"
+        },
+        "sentences": [
+          {
+            "en": "The shop sells various kinds of fruit.",
+            "role": "basic",
+            "zh": "这家商店出售各种水果。"
+          },
+          {
+            "en": "Schools should offer various activities to help students discover their interests and develop practical skills.",
+            "role": "ext",
+            "zh": "学校应提供各种活动，帮助学生发现兴趣并培养实用技能。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈveəriəs/",
+      "us": "/ˈveriəs/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "variously": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "以不同方式；各种各样地",
+          "en": "in different ways or under different names"
+        },
+        "sentences": [
+          {
+            "en": "The word is variously spelled in old books.",
+            "role": "basic",
+            "zh": "这个词在旧书中有不同的拼写方式。"
+          },
+          {
+            "en": "The festival is variously described as a celebration of music, food, and local culture.",
+            "role": "ext",
+            "zh": "这个节日被不同地描述为音乐、美食和地方文化的庆典。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈveəriəsli/",
+      "us": "/ˈveriəsli/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "varnish": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "清漆；漆面",
+          "en": "a clear liquid that is painted on wood to protect it and make it shiny"
+        },
+        "sentences": [
+          {
+            "en": "The table has a shiny coat of varnish.",
+            "role": "basic",
+            "zh": "这张桌子涂了一层光亮的清漆。"
+          },
+          {
+            "en": "After years of use, the varnish on the wooden floor had begun to wear away.",
+            "role": "ext",
+            "zh": "用了多年之后，木地板上的清漆开始磨损。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "给…涂清漆",
+          "en": "to put varnish on something, especially wood"
+        },
+        "sentences": [
+          {
+            "en": "He varnished the old chair.",
+            "role": "basic",
+            "zh": "他给那把旧椅子涂了清漆。"
+          },
+          {
+            "en": "Before varnishing the shelves, make sure the wood is completely dry and clean.",
+            "role": "ext",
+            "zh": "给架子涂清漆之前，要确保木材完全干燥且干净。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈvɑːnɪʃ/",
+      "us": "/ˈvɑːrnɪʃ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "varnished": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "涂了清漆的；上过漆的",
+          "en": "covered with a layer of varnish; having a glossy protective finish"
+        },
+        "sentences": [
+          {
+            "en": "The table has a varnished top.",
+            "role": "basic",
+            "zh": "这张桌子的桌面涂了清漆。"
+          },
+          {
+            "en": "The old wooden floor was freshly varnished and shone in the sunlight.",
+            "role": "ext",
+            "zh": "旧木地板刚刷过清漆，在阳光下闪闪发亮。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈvɑːnɪʃt/",
+      "us": "/ˈvɑːrnɪʃt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "varnishes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "清漆；罩光漆（varnish 的复数）",
+          "en": "transparent protective coatings used on wood or other surfaces"
+        },
+        "sentences": [
+          {
+            "en": "The shop sells several varnishes for wooden furniture.",
+            "role": "basic",
+            "zh": "这家店出售几种用于木制家具的清漆。"
+          },
+          {
+            "en": "Different varnishes dry at different speeds, so the painter tested each one on a small board first.",
+            "role": "ext",
+            "zh": "不同的清漆干燥速度不同，所以油漆工先在一块小木板上逐一测试。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈvɑːnɪʃɪz/",
+      "us": "/ˈvɑːrnɪʃɪz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "varnishing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "给……上清漆；涂清漆",
+          "en": "to put varnish on a surface, especially wood, to protect it or make it shiny"
+        },
+        "sentences": [
+          {
+            "en": "He is varnishing the wooden table.",
+            "role": "basic",
+            "zh": "他正在给木桌上清漆。"
+          },
+          {
+            "en": "After sanding the old cabinet, she spent the afternoon varnishing it to bring out the grain.",
+            "role": "ext",
+            "zh": "把旧柜子打磨好后，她花了一下午给它上清漆，让木纹显现出来。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "上清漆；涂清漆（的过程）",
+          "en": "the act or process of applying varnish to a surface"
+        },
+        "sentences": [
+          {
+            "en": "Varnishing the floor takes time to dry.",
+            "role": "basic",
+            "zh": "给地板上清漆需要时间晾干。"
+          },
+          {
+            "en": "The varnishing of the new doors must wait until the weather is dry.",
+            "role": "ext",
+            "zh": "新门上清漆必须等到天气干燥时才能进行。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈvɑːnɪʃɪŋ/",
+      "us": "/ˈvɑːrnɪʃɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "varsities": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大学（varsity 的复数，常指大学体育代表队）",
+          "en": "plural of varsity; universities, especially their sports teams"
+        },
+        "sentences": [
+          {
+            "en": "The varsities in our city often compete in sports.",
+            "role": "basic",
+            "zh": "我们城市的大学经常在体育方面竞争。"
+          },
+          {
+            "en": "Several varsities sent their best athletes to the national tournament.",
+            "role": "ext",
+            "zh": "几所大学派出了最优秀的运动员参加全国锦标赛。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈvɑːsətiz/",
+      "us": "/ˈvɑːrsətiz/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "varsity": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大学；（尤指大学的）校队",
+          "en": "a university, especially in names; a university sports team"
+        },
+        "sentences": [
+          {
+            "en": "She plays on the varsity basketball team.",
+            "role": "basic",
+            "zh": "她效力于校篮球队。"
+          },
+          {
+            "en": "After two years on the junior team, he finally made the varsity.",
+            "role": "ext",
+            "zh": "在青年队待了两年后，他终于进入了校队。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "大学代表队的",
+          "en": "relating to a university's main sports team"
+        },
+        "sentences": [
+          {
+            "en": "He is a varsity player.",
+            "role": "basic",
+            "zh": "他是校队队员。"
+          },
+          {
+            "en": "The varsity match will be held on Saturday afternoon.",
+            "role": "ext",
+            "zh": "校队比赛将于周六下午举行。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈvɑːsəti/",
+      "us": "/ˈvɑːrsəti/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vary": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "变化；不同",
+          "en": "to be different or to become different"
+        },
+        "sentences": [
+          {
+            "en": "Prices vary from shop to shop.",
+            "role": "basic",
+            "zh": "价格因商店而异。"
+          },
+          {
+            "en": "Access to affordable housing can vary considerably between regions, affecting where young professionals choose to live.",
+            "role": "ext",
+            "zh": "各地区获得可负担住房的机会可能差别很大，从而影响年轻职场人士的居住选择。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈveəri/",
+      "us": "/ˈveri/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "varying": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不同的；各不相同的；变化的",
+          "en": "different from one another; changing"
+        },
+        "sentences": [
+          {
+            "en": "The students have varying levels of English.",
+            "role": "basic",
+            "zh": "这些学生的英语水平各不相同。"
+          },
+          {
+            "en": "Prices vary from shop to shop, so customers with varying budgets should compare before buying.",
+            "role": "ext",
+            "zh": "各家商店价格不同，因此预算各异的顾客在购买前应该比较一下。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "改变；变化（vary 的现在分词）",
+          "en": "changing or differing (present participle of vary)"
+        },
+        "sentences": [
+          {
+            "en": "The weather is varying a lot this week.",
+            "role": "basic",
+            "zh": "这周天气变化很大。"
+          },
+          {
+            "en": "The company is varying its prices according to demand, which makes planning difficult for customers.",
+            "role": "ext",
+            "zh": "这家公司正根据需求调整价格，这让顾客很难做计划。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈveəriɪŋ/",
+      "us": "/ˈveriɪŋ/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vascular": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "血管的；(动物)脉管的；(植物)维管的",
+          "en": "relating to blood vessels or the vessels that carry fluids in animals or plants"
+        },
+        "sentences": [
+          {
+            "en": "The doctor studies vascular disease.",
+            "role": "basic",
+            "zh": "这位医生研究血管疾病。"
+          },
+          {
+            "en": "Regular exercise can help keep your vascular system healthy as you age.",
+            "role": "ext",
+            "zh": "随着年龄增长，规律运动有助于保持血管系统健康。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈvæskjələ(r)/",
+      "us": "/ˈvæskjəlɚ/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vase": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "花瓶",
+          "en": "a container, often decorative, used for holding flowers"
+        },
+        "sentences": [
+          {
+            "en": "Put the flowers in the vase.",
+            "role": "basic",
+            "zh": "把花插进花瓶里。"
+          },
+          {
+            "en": "Traditional pottery, including decorative vases, can provide valuable insights into the artistic practices of past societies.",
+            "role": "ext",
+            "zh": "包括装饰花瓶在内的传统陶器，可以为了解过去社会的艺术实践提供宝贵线索。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/vɑːz/",
+      "us": "/veɪs/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "vasectomies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "输精管结扎术（男性绝育手术）的复数形式",
+          "en": "the plural of vasectomy; surgical procedures that cut or block the tubes carrying sperm"
+        },
+        "sentences": [
+          {
+            "en": "Vasectomies are common operations for men who do not want more children.",
+            "role": "basic",
+            "zh": "输精管结扎术是那些不想再要孩子的男性常做的手术。"
+          },
+          {
+            "en": "Although vasectomies are usually safe, doctors still explain the possible risks to patients.",
+            "role": "ext",
+            "zh": "尽管输精管结扎术通常很安全，医生仍会向患者说明可能的风险。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/vəˈsektəmiz/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vasectomy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "输精管切除术",
+          "en": "a medical operation that makes a man unable to father children by cutting or blocking the tubes that carry sperm"
+        },
+        "sentences": [
+          {
+            "en": "A vasectomy is a common operation for men who do not want more children.",
+            "role": "basic",
+            "zh": "输精管切除术是许多不想再要孩子的男性常做的手术。"
+          },
+          {
+            "en": "Before deciding on a vasectomy, the couple discussed the procedure carefully with their doctor.",
+            "role": "ext",
+            "zh": "在决定做输精管切除术之前，这对夫妇与医生仔细讨论了这一手术。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/vəˈsektəmi/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vaseline": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "凡士林；矿脂",
+          "en": "a thick, soft, oily substance made from petroleum, used to protect and soften skin"
+        },
+        "sentences": [
+          {
+            "en": "She put some Vaseline on her dry lips.",
+            "role": "basic",
+            "zh": "她在干燥的嘴唇上涂了一些凡士林。"
+          },
+          {
+            "en": "The nurse applied Vaseline to the patient's cracked hands to keep the skin moist.",
+            "role": "ext",
+            "zh": "护士给病人干裂的手涂了凡士林，以保持皮肤湿润。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvæsəliːn/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vases": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "花瓶（vase 的复数）",
+          "en": "plural of vase: containers, usually made of glass or pottery, used for holding flowers"
+        },
+        "sentences": [
+          {
+            "en": "There are two vases on the table.",
+            "role": "basic",
+            "zh": "桌子上有两个花瓶。"
+          },
+          {
+            "en": "She put the fresh flowers in one of the vases by the window.",
+            "role": "ext",
+            "zh": "她把鲜花插在窗边的一个花瓶里。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈvɑːzɪz/",
+      "us": "/ˈveɪsɪz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vassal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（封建社会的）封臣；附属国",
+          "en": "a person or state that owes loyalty and service to a more powerful lord or ruler"
+        },
+        "sentences": [
+          {
+            "en": "The vassal promised to serve his lord.",
+            "role": "basic",
+            "zh": "这位封臣承诺效忠他的领主。"
+          },
+          {
+            "en": "In medieval Europe, a vassal often received land in exchange for military service.",
+            "role": "ext",
+            "zh": "在中世纪欧洲，封臣常以服兵役为条件获得土地。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvæsl/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vassals": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "封臣；附庸",
+          "en": "a person who held land from a lord in return for loyalty and service"
+        },
+        "sentences": [
+          {
+            "en": "The king gave land to his vassals.",
+            "role": "basic",
+            "zh": "国王把土地赐给了他的封臣。"
+          },
+          {
+            "en": "In medieval Europe, vassals often fought for their lords in exchange for protection.",
+            "role": "ext",
+            "zh": "在中世纪欧洲，封臣常为领主作战以换取保护。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvæsəl/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vast": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "广阔的；巨大的；大量的",
+          "en": "extremely large in area, size, amount, or degree"
+        },
+        "sentences": [
+          {
+            "en": "The desert is a vast empty land.",
+            "role": "basic",
+            "zh": "沙漠是一片广阔的空旷之地。"
+          },
+          {
+            "en": "Digital libraries give students access to vast amounts of information, although evaluating its reliability remains essential.",
+            "role": "ext",
+            "zh": "数字图书馆让学生能够获取海量信息，但评估信息的可靠性仍然至关重要。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/vɑːst/",
+      "us": "/væst/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "vaster": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更广阔的；更巨大的（vast 的比较级）",
+          "en": "comparative of vast: larger or more extensive in area, size, or scale"
+        },
+        "sentences": [
+          {
+            "en": "The desert is vaster than the forest.",
+            "role": "basic",
+            "zh": "这片沙漠比那片森林更广阔。"
+          },
+          {
+            "en": "From the top of the hill, the view was even vaster than we had expected.",
+            "role": "ext",
+            "zh": "从山顶望去，景色比我们预想的还要辽阔。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈvɑːstə(r)/",
+      "us": "/ˈvæstər/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vastest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最广阔的；最大的",
+          "en": "superlative of vast; largest or most extensive in area, size, or scope"
+        },
+        "sentences": [
+          {
+            "en": "This is the vastest desert in the country.",
+            "role": "basic",
+            "zh": "这是这个国家最广阔的沙漠。"
+          },
+          {
+            "en": "Among all the regions we studied, the northern plain was the vastest, stretching for hundreds of kilometers without a single town.",
+            "role": "ext",
+            "zh": "在我们研究过的所有地区中，北部平原最为广阔，绵延数百公里却不见一座城镇。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈvɑːstɪst/",
+      "us": "/ˈvæstɪst/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vastly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "很大程度上；极大地",
+          "en": "to a very great degree; greatly"
+        },
+        "sentences": [
+          {
+            "en": "The new phone is vastly better than my old one.",
+            "role": "basic",
+            "zh": "这部新手机比我的旧手机好得多。"
+          },
+          {
+            "en": "The two cities are vastly different in size and culture.",
+            "role": "ext",
+            "zh": "这两座城市在规模和文华上差异极大。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈvɑːstli/",
+      "us": "/ˈvæstli/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vastness": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "巨大；广阔；浩瀚",
+          "en": "the quality of being extremely large in size, area, or extent"
+        },
+        "sentences": [
+          {
+            "en": "The vastness of the desert amazed the travelers.",
+            "role": "basic",
+            "zh": "沙漠的广阔令旅行者惊叹。"
+          },
+          {
+            "en": "Standing on the cliff, she was struck by the vastness of the ocean stretching to the horizon.",
+            "role": "ext",
+            "zh": "站在悬崖上，她被一直延伸到地平线的浩瀚海洋深深震撼。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈvɑːstnəs/",
+      "us": "/ˈvæstnəs/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vat": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大桶；大缸",
+          "en": "a large container, especially one used for holding liquids"
+        },
+        "sentences": [
+          {
+            "en": "The workers poured the liquid into a large vat.",
+            "role": "basic",
+            "zh": "工人们把液体倒进一个大桶里。"
+          },
+          {
+            "en": "The factory stores the dye in a steel vat before it is used.",
+            "role": "ext",
+            "zh": "工厂在使用染料前把它储存在一个钢制大桶里。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "把……放入大桶中处理",
+          "en": "to put or treat something in a vat"
+        },
+        "sentences": [
+          {
+            "en": "They vat the liquid to keep it cool.",
+            "role": "basic",
+            "zh": "他们把液体放入大桶中以保持冷却。"
+          },
+          {
+            "en": "The workers vat the mixture before it is bottled.",
+            "role": "ext",
+            "zh": "工人们在装瓶前把混合物放入大桶中处理。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/væt/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vatican": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "梵蒂冈；教廷",
+          "en": "the Vatican; the government of the Roman Catholic Church"
+        },
+        "sentences": [
+          {
+            "en": "The Vatican is a small state in Rome.",
+            "role": "basic",
+            "zh": "梵蒂冈是罗马的一个小国。"
+          },
+          {
+            "en": "The Vatican issued a statement about the meeting.",
+            "role": "ext",
+            "zh": "梵蒂冈就这次会晤发表了一份声明。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvætɪkən/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vatman": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "英国税务海关总署负责征收增值税的官员（非正式）",
+          "en": "an official of the UK tax authority responsible for collecting VAT (informal)"
+        },
+        "sentences": [
+          {
+            "en": "The vatman visited the small shop to check its records.",
+            "role": "basic",
+            "zh": "那位增值税税务官员来到这家小店检查记录。"
+          },
+          {
+            "en": "After the audit, the company had to explain several missing invoices to the vatman.",
+            "role": "ext",
+            "zh": "审计之后，公司不得不向增值税税务官员解释几张缺失的发票。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvætmən/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vats": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大桶；大容器（vat 的复数）",
+          "en": "large containers, especially ones used for holding liquids"
+        },
+        "sentences": [
+          {
+            "en": "The factory has several large vats for storing water.",
+            "role": "basic",
+            "zh": "这家工厂有几个储存水的大桶。"
+          },
+          {
+            "en": "Workers cleaned the metal vats before pouring in the liquid.",
+            "role": "ext",
+            "zh": "工人们在倒入液体之前清洗了金属大桶。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/væts/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vaudeville": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "歌舞杂耍表演；综艺节目（尤流行于20世纪初）",
+          "en": "a type of entertainment popular in the early 20th century, consisting of a series of short variety acts such as songs, dances, and comedy"
+        },
+        "sentences": [
+          {
+            "en": "Vaudeville was a popular form of entertainment in the early twentieth century.",
+            "role": "basic",
+            "zh": "歌舞杂耍表演是20世纪初一种流行的娱乐形式。"
+          },
+          {
+            "en": "Many famous comedians began their careers in vaudeville before moving to film and television.",
+            "role": "ext",
+            "zh": "许多著名喜剧演员在进入电影和电视行业之前，都是从歌舞杂耍表演开始职业生涯的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvɔːdəvɪl/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vault": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拱顶；金库，保险库",
+          "en": "a room with a curved ceiling, especially a secure room for storing valuables"
+        },
+        "sentences": [
+          {
+            "en": "Gold was kept in the bank vault.",
+            "role": "basic",
+            "zh": "黄金存放在银行金库里。"
+          },
+          {
+            "en": "The museum's vault protects rare manuscripts from theft and fire.",
+            "role": "ext",
+            "zh": "博物馆的保险库保护着珍贵手稿免遭盗窃和火灾。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/vɔːlt/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "vaulted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有拱顶的，有穹顶的",
+          "en": "having a vault or arched roof"
+        },
+        "sentences": [
+          {
+            "en": "The old church has a vaulted ceiling.",
+            "role": "basic",
+            "zh": "这座古老的教堂有拱形天花板。"
+          },
+          {
+            "en": "Visitors looked up at the vaulted hall, impressed by its high stone arches.",
+            "role": "ext",
+            "zh": "参观者抬头望着这座有拱顶的大厅，对其高耸的石拱印象深刻。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvɔːltɪd/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vaulting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "跳马（体操项目）",
+          "en": "a gymnastics event in which a person jumps over a vaulting horse or vaulting table"
+        },
+        "sentences": [
+          {
+            "en": "She won a gold medal in vaulting at the school sports meet.",
+            "role": "basic",
+            "zh": "她在学校运动会的跳马项目中赢得了一枚金牌。"
+          },
+          {
+            "en": "The coach said that vaulting requires both speed and strong arms.",
+            "role": "ext",
+            "zh": "教练说跳马既需要速度，也需要强壮的手臂。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvɔːltɪŋ/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vaultings": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拱顶结构；拱顶部分（vaulting 的复数）",
+          "en": "vaulted structures or vaulted parts of a building"
+        },
+        "sentences": [
+          {
+            "en": "The old church has beautiful vaultings above the main hall.",
+            "role": "basic",
+            "zh": "这座老教堂的主厅上方有漂亮的拱顶结构。"
+          },
+          {
+            "en": "Visitors often look up at the stone vaultings, which were built centuries ago.",
+            "role": "ext",
+            "zh": "游客常常抬头看那些几个世纪前建造的石制拱顶结构。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvɔːltɪŋz/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vaults": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "金库；保险库；地下室；拱顶室；档案室",
+          "en": "a secure room or compartment for storing valuables, or an underground room with an arched roof"
+        },
+        "sentences": [
+          {
+            "en": "The bank keeps its money in a vault.",
+            "role": "basic",
+            "zh": "银行把钱存放在金库里。"
+          },
+          {
+            "en": "The old church has a stone vault beneath the floor.",
+            "role": "ext",
+            "zh": "这座老教堂的地板下有一个石砌拱顶室。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/vɔːlt/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vaunt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吹嘘；自夸",
+          "en": "to boast about something, especially one's achievements or qualities"
+        },
+        "sentences": [
+          {
+            "en": "He likes to vaunt his success.",
+            "role": "basic",
+            "zh": "他喜欢吹嘘自己的成功。"
+          },
+          {
+            "en": "The company vaunted its new product as the best on the market.",
+            "role": "ext",
+            "zh": "这家公司吹嘘其新产品是市场上最好的。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "吹嘘；自夸",
+          "en": "a boastful statement or act of boasting"
+        },
+        "sentences": [
+          {
+            "en": "His vaunt about winning the prize annoyed everyone.",
+            "role": "basic",
+            "zh": "他吹嘘自己获奖，惹恼了所有人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/vɔːnt/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "vaunted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吹嘘的；夸耀的；被大肆吹捧的",
+          "en": "praised or advertised too much, often without good reason"
+        },
+        "sentences": [
+          {
+            "en": "The vaunted new phone is not as fast as people say.",
+            "role": "basic",
+            "zh": "这款被大肆吹捧的新手机并不像人们说的那么快。"
+          },
+          {
+            "en": "Despite its vaunted safety record, the company still faces serious criticism from local residents.",
+            "role": "ext",
+            "zh": "尽管该公司拥有被大肆吹捧的安全记录，它仍面临当地居民的严厉批评。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈvɔːntɪd/"
+    },
+    "topic": "media",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

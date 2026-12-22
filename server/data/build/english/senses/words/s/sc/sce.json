@@ -1,0 +1,645 @@
+{
+  "scenario": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "设想；可能发生的情况",
+          "en": "a possible situation or sequence of events"
+        },
+        "sentences": [
+          {
+            "en": "In the worst scenario, we will have to cancel the trip.",
+            "role": "basic",
+            "zh": "在最坏的情况下，我们将不得不取消这次旅行。"
+          },
+          {
+            "en": "The report outlines several scenarios for how the city might develop over the next decade.",
+            "role": "ext",
+            "zh": "这份报告概述了该城市未来十年可能发展的几种设想。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/səˈnɑːriəʊ/",
+      "us": "/səˈnærioʊ/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "scenarios": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "情景；方案；设想的情况（scenario 的复数）",
+          "en": "possible situations or plans that could happen in the future"
+        },
+        "sentences": [
+          {
+            "en": "The teacher asked us to think of two different scenarios for the story.",
+            "role": "basic",
+            "zh": "老师让我们为这个故事设想两种不同的情景。"
+          },
+          {
+            "en": "Before making a decision, the team discussed several possible scenarios and their consequences.",
+            "role": "ext",
+            "zh": "在做出决定之前，团队讨论了几种可能的情景及其后果。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/səˈnɑːriəʊz/",
+      "us": "/səˈnɑːrioʊz/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "scene": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "场景；现场；场面",
+          "en": "a place where something happens, or a part of a play, film, or book"
+        },
+        "sentences": [
+          {
+            "en": "The accident scene is on the road.",
+            "role": "basic",
+            "zh": "事故现场在马路上。"
+          },
+          {
+            "en": "The film's opening scene highlights the challenges faced by families living in crowded urban neighbourhoods.",
+            "role": "ext",
+            "zh": "影片的开场片段突出了居住在拥挤城市社区的家庭面临的挑战。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/siːn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "scenery": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "风景；景色",
+          "en": "the appearance of a place; the landscape"
+        },
+        "sentences": [
+          {
+            "en": "The mountain scenery is beautiful in autumn.",
+            "role": "basic",
+            "zh": "秋天的山间风景很美。"
+          },
+          {
+            "en": "Protecting natural scenery can attract responsible tourism while preserving valuable habitats for local wildlife.",
+            "role": "ext",
+            "zh": "保护自然风景可以吸引负责任的旅游活动，同时为当地野生动物保留宝贵的栖息地。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsiːnəri/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "scenes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "场景；景色；镜头；戏剧情节（scene 的复数）",
+          "en": "plural of scene: places or settings; views; parts of a play or film; situations"
+        },
+        "sentences": [
+          {
+            "en": "The film has many beautiful scenes.",
+            "role": "basic",
+            "zh": "这部电影有许多美丽的场景。"
+          },
+          {
+            "en": "The police asked witnesses to describe the scenes they had seen.",
+            "role": "ext",
+            "zh": "警方请目击者描述他们看到的场景。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsiːnz/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "scenic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "风景优美的；景色宜人的",
+          "en": "having beautiful natural scenery"
+        },
+        "sentences": [
+          {
+            "en": "We took a scenic route along the river.",
+            "role": "basic",
+            "zh": "我们沿着河边走了一条风景优美的路线。"
+          },
+          {
+            "en": "The train ride through the mountains was especially scenic in autumn.",
+            "role": "ext",
+            "zh": "秋天乘火车穿过山区时，沿途景色格外优美。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "舞台布景的；戏剧的",
+          "en": "relating to stage scenery or theatrical scenery"
+        },
+        "sentences": [
+          {
+            "en": "The scenic design for the play was simple but effective.",
+            "role": "basic",
+            "zh": "这部戏的舞台布景设计简单但效果很好。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsiːnɪk/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "scenically": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "从风景角度；在景色方面",
+          "en": "in terms of scenery; with regard to the landscape"
+        },
+        "sentences": [
+          {
+            "en": "The village is scenically beautiful.",
+            "role": "basic",
+            "zh": "这个村庄风景优美。"
+          },
+          {
+            "en": "The route is scenically varied, passing through forests, lakes and hills.",
+            "role": "ext",
+            "zh": "这条路线沿途景色多变，穿过森林、湖泊和山丘。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsiːnɪkli/"
+    },
+    "topic": "travel",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "scent": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "气味；香味",
+          "en": "a pleasant or distinct smell"
+        },
+        "sentences": [
+          {
+            "en": "The flowers had a sweet scent.",
+            "role": "basic",
+            "zh": "这些花有一种甜甜的香味。"
+          },
+          {
+            "en": "The scent of flowers can attract pollinators, helping many plant species reproduce and maintain healthy ecosystems.",
+            "role": "ext",
+            "zh": "花香可以吸引传粉动物，帮助许多植物繁殖，并维持健康的生态系统。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sent/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "scented": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有香味的；芬芳的",
+          "en": "having a pleasant smell; perfumed"
+        },
+        "sentences": [
+          {
+            "en": "She bought a scented candle for her bedroom.",
+            "role": "basic",
+            "zh": "她为卧室买了一支有香味的蜡烛。"
+          },
+          {
+            "en": "The scented soap left a fresh smell on my hands.",
+            "role": "ext",
+            "zh": "这块香皂在我手上留下了清新的气味。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "嗅出；使带有香味（scent 的过去式和过去分词）",
+          "en": "past tense and past participle of scent: to smell or detect; to give a pleasant smell to"
+        },
+        "sentences": [
+          {
+            "en": "The dog scented the food from across the room.",
+            "role": "basic",
+            "zh": "那只狗从房间另一头嗅到了食物的气味。"
+          },
+          {
+            "en": "The air was scented with flowers after the rain.",
+            "role": "ext",
+            "zh": "雨后空气中弥漫着花香。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsentɪd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "scenting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "嗅出；闻到；使带有气味",
+          "en": "present participle of scent: to smell or detect something by smell; to give something a smell"
+        },
+        "sentences": [
+          {
+            "en": "The dog is scenting the air for a familiar smell.",
+            "role": "basic",
+            "zh": "那只狗正在嗅空气，寻找熟悉的气味。"
+          },
+          {
+            "en": "Scenting danger, the deer stopped and listened carefully before running into the trees.",
+            "role": "ext",
+            "zh": "察觉到危险后，那只鹿停下来仔细听了听，然后跑进了树林。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sent/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "scents": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "香气；香味（scent 的复数）",
+          "en": "pleasant smells, especially from flowers, food, or perfume"
+        },
+        "sentences": [
+          {
+            "en": "The garden is full of sweet scents.",
+            "role": "basic",
+            "zh": "花园里充满了甜美的香气。"
+          },
+          {
+            "en": "As we walked through the market, the scents of fresh bread and spices filled the air.",
+            "role": "ext",
+            "zh": "我们走过市场时，新鲜面包和香料的香味弥漫在空气中。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sents/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "scepter": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "(象征王权的)节杖，权杖",
+          "en": "a decorated rod carried by a king or queen as a symbol of royal power"
+        },
+        "sentences": [
+          {
+            "en": "The king held a golden scepter in his hand.",
+            "role": "basic",
+            "zh": "国王手里握着一根金色的权杖。"
+          },
+          {
+            "en": "In the painting, the queen raises her scepter as a sign of authority.",
+            "role": "ext",
+            "zh": "在这幅画中，女王举起权杖，作为权威的象征。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈseptə/",
+      "us": "/ˈseptɚ/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "scepters": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "权杖（scepter 的复数形式）",
+          "en": "plural of scepter: ornamental rods carried as symbols of royal or official authority"
+        },
+        "sentences": [
+          {
+            "en": "The king and queen held golden scepters in the ceremony.",
+            "role": "basic",
+            "zh": "国王和王后在仪式上手持金色权杖。"
+          },
+          {
+            "en": "In the museum, several ancient scepters are displayed behind glass, showing how rulers once signaled their power.",
+            "role": "ext",
+            "zh": "博物馆里，几根古代权杖陈列在玻璃后面，展示了统治者过去如何彰显权力。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈseptəz/",
+      "us": "/ˈseptərz/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sceptic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "怀疑论者；持怀疑态度的人",
+          "en": "a person who doubts that something is true or useful"
+        },
+        "sentences": [
+          {
+            "en": "He is a sceptic about the new plan.",
+            "role": "basic",
+            "zh": "他对这个新计划持怀疑态度。"
+          },
+          {
+            "en": "As a lifelong sceptic, she refused to accept the claim without solid evidence.",
+            "role": "ext",
+            "zh": "作为一个终身持怀疑态度的人，她拒绝在没有确凿证据的情况下接受这一说法。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈskeptɪk/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sceptical": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "怀疑的；持怀疑态度的",
+          "en": "Doubtful that a claim or idea is true or useful."
+        },
+        "sentences": [
+          {
+            "en": "I was sceptical about the cream's claim of instant results.",
+            "role": "basic",
+            "zh": "我对这款面霜宣称的即时效果持怀疑态度。"
+          },
+          {
+            "en": "Many consumers remain sceptical about environmental claims made by companies that provide little evidence of sustainable practices.",
+            "role": "ext",
+            "zh": "许多消费者仍对企业的环保宣传持怀疑态度，因为这些企业几乎未提供可持续实践的证据。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈskeptɪkəl/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "sceptically": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "怀疑地；持怀疑态度地",
+          "en": "in a way that shows doubt or disbelief"
+        },
+        "sentences": [
+          {
+            "en": "She looked at the old map sceptically.",
+            "role": "basic",
+            "zh": "她怀疑地看着那张旧地图。"
+          },
+          {
+            "en": "The manager listened sceptically to the new plan, asking several difficult questions before agreeing to test it.",
+            "role": "ext",
+            "zh": "经理怀疑地听着这个新计划，在同意试行之前提出了几个棘手的问题。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈskeptɪkli/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "scepticism": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "怀疑态度；怀疑主义",
+          "en": "an attitude of doubt about whether something is true or useful"
+        },
+        "sentences": [
+          {
+            "en": "She showed some scepticism about the new plan.",
+            "role": "basic",
+            "zh": "她对这个新计划表现出一些怀疑。"
+          },
+          {
+            "en": "His scepticism about online reviews grew after he found several fake ones.",
+            "role": "ext",
+            "zh": "发现几条虚假评论后，他对网上评论的怀疑加深了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈskeptɪsɪzəm/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sceptics": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "怀疑论者；持怀疑态度的人（sceptic 的复数）",
+          "en": "people who doubt or question claims, beliefs, or ideas"
+        },
+        "sentences": [
+          {
+            "en": "The sceptics did not believe the new plan would work.",
+            "role": "basic",
+            "zh": "怀疑论者不相信这个新计划会奏效。"
+          },
+          {
+            "en": "Although many sceptics doubted the research at first, the results eventually convinced them.",
+            "role": "ext",
+            "zh": "尽管许多怀疑论者起初质疑这项研究，但结果最终说服了他们。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈskeptɪks/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sceptre": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "(象征王权的)节杖，权杖",
+          "en": "a decorated rod carried by a king or queen as a symbol of royal power"
+        },
+        "sentences": [
+          {
+            "en": "The king held a golden sceptre in his hand.",
+            "role": "basic",
+            "zh": "国王手里握着一根金色的权杖。"
+          },
+          {
+            "en": "In the painting, the queen raises her sceptre as a sign of authority.",
+            "role": "ext",
+            "zh": "在这幅画中，女王举起权杖，作为权威的象征。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈseptə(r)/",
+      "us": "/ˈseptɚ/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sceptres": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "权杖（sceptre 的复数形式，尤指君主或高级官员所持的象征权力的杖）",
+          "en": "plural of sceptre: ornamental rods carried by monarchs or high officials as symbols of authority"
+        },
+        "sentences": [
+          {
+            "en": "The museum displays two golden sceptres in a glass case.",
+            "role": "basic",
+            "zh": "博物馆在一个玻璃柜里展示着两根金色的权杖。"
+          },
+          {
+            "en": "In the old ceremony, the king and queen held their sceptres while the crowd cheered.",
+            "role": "ext",
+            "zh": "在古老的仪式上，国王和王后手持权杖，人群欢呼起来。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈseptəz/",
+      "us": "/ˈseptərz/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

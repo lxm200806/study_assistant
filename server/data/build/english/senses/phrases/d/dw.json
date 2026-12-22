@@ -1,0 +1,156 @@
+{
+  "dwarf mallow": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "园叶锦葵（一种低矮的锦葵属植物）",
+          "en": "a low-growing plant of the mallow family, with small pale flowers"
+        },
+        "sentences": [
+          {
+            "en": "Dwarf mallow grows close to the ground.",
+            "role": "basic",
+            "zh": "园叶锦葵贴近地面生长。"
+          },
+          {
+            "en": "The gardener planted dwarf mallow along the edge of the path to attract bees.",
+            "role": "ext",
+            "zh": "园丁沿小路边缘种了园叶锦葵，以吸引蜜蜂。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌdwɔːf ˈmæləʊ/",
+      "us": "/ˌdwɔːrf ˈmæloʊ/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dwarf planet": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "矮行星",
+          "en": "a round celestial body that orbits the sun but is too small to clear its orbit of other objects"
+        },
+        "sentences": [
+          {
+            "en": "Pluto is a dwarf planet.",
+            "role": "basic",
+            "zh": "冥王星是一颗矮行星。"
+          },
+          {
+            "en": "Scientists classify a dwarf planet by its size and its orbit around the sun.",
+            "role": "ext",
+            "zh": "科学家根据矮行星的大小及其绕太阳运行的轨道来对其进行分类。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dwɔːf ˈplænɪt/",
+      "us": "/dwɔːrf ˈplænɪt/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dwell on something": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "纠结于某事；反复琢磨某事",
+          "en": "to keep thinking or talking about something for a long time, especially something unpleasant"
+        },
+        "sentences": [
+          {
+            "en": "Don't dwell on your mistakes.",
+            "role": "basic",
+            "zh": "不要纠结于你的错误。"
+          },
+          {
+            "en": "She tends to dwell on small problems instead of moving forward.",
+            "role": "ext",
+            "zh": "她往往纠结于小问题，而不是继续向前。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dwel ɒn ˈsʌmθɪŋ/",
+      "us": "/dwel ɑn ˈsʌmθɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dwelling in the fuchun mountains": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《富春山居图》（元代画家黄公望的山水画）",
+          "en": "a famous Chinese landscape painting by Huang Gongwang of the Yuan Dynasty"
+        },
+        "sentences": [
+          {
+            "en": "Dwelling in the Fuchun Mountains is a famous Chinese painting.",
+            "role": "basic",
+            "zh": "《富春山居图》是一幅著名的中国画。"
+          },
+          {
+            "en": "The museum displayed a reproduction of Dwelling in the Fuchun Mountains to help visitors understand traditional Chinese landscape painting.",
+            "role": "ext",
+            "zh": "博物馆展出了《富春山居图》的复制品，帮助参观者了解中国传统山水画。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈdwelɪŋ ɪn ðə ˈfuːtʃʊn ˈmaʊntɪnz/",
+      "us": "/ˈdwelɪŋ ɪn ðə ˈfuːtʃʊn ˈmaʊntnz/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dwelling places": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "居住地；住所",
+          "en": "places where people live"
+        },
+        "sentences": [
+          {
+            "en": "The map shows several dwelling places near the river.",
+            "role": "basic",
+            "zh": "这张地图显示了河边的几个居住地。"
+          },
+          {
+            "en": "Historians studied the ancient dwelling places to learn how early communities were organized.",
+            "role": "ext",
+            "zh": "历史学家研究了这些古代居住地，以了解早期社区是如何组织的。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdwelɪŋ ˈpleɪsɪz/"
+    },
+    "topic": "city",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

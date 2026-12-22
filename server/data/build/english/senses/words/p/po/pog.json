@@ -1,0 +1,64 @@
+{
+  "pogrom": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（因种族或宗教原因而进行的）集体迫害，大屠杀",
+          "en": "an organized, often violent attack on a particular group, especially because of their race or religion"
+        },
+        "sentences": [
+          {
+            "en": "The museum has a section about a pogrom in the town's history.",
+            "role": "basic",
+            "zh": "博物馆有一个展区介绍该镇历史上的一次集体迫害。"
+          },
+          {
+            "en": "Historians warn that economic hardship and propaganda can create conditions in which a pogrom becomes possible.",
+            "role": "ext",
+            "zh": "历史学家警告说，经济困难和宣传可能造成集体迫害得以发生的条件。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpɒɡrəm/",
+      "us": "/ˈpoʊɡrəm/"
+    },
+    "topic": "history",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pogroms": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大屠杀；集体迫害（尤指针对犹太人的暴力迫害）",
+          "en": "violent attacks on a particular group of people, especially Jews"
+        },
+        "sentences": [
+          {
+            "en": "The museum teaches visitors about the pogroms in Eastern Europe.",
+            "role": "basic",
+            "zh": "这家博物馆向参观者介绍东欧发生的集体迫害事件。"
+          },
+          {
+            "en": "Historians have documented how the pogroms destroyed entire communities and forced many families to flee.",
+            "role": "ext",
+            "zh": "历史学家记录了这些集体迫害如何摧毁整个社区，并迫使许多家庭逃离。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpɒɡrəm/",
+      "us": "/ˈpoʊɡrəm/"
+    },
+    "topic": "history",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

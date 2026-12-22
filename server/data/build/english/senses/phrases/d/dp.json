@@ -1,0 +1,62 @@
+{
+  "d phil": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "哲学博士（Doctor of Philosophy，尤指牛津大学等使用的缩写）",
+          "en": "Doctor of Philosophy, especially as used at Oxford and some other universities"
+        },
+        "sentences": [
+          {
+            "en": "She is studying for a DPhil at Oxford.",
+            "role": "basic",
+            "zh": "她正在牛津大学攻读哲学博士学位。"
+          },
+          {
+            "en": "After completing his DPhil, he joined a research institute to work on climate policy.",
+            "role": "ext",
+            "zh": "完成哲学博士学业后，他加入了一家研究机构，从事气候政策研究。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdiː ˈfɪl/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "d phils": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "哲学博士学位（D.Phil. 的复数形式）",
+          "en": "the plural of D.Phil., a Doctor of Philosophy degree"
+        },
+        "sentences": [
+          {
+            "en": "She has two D.Phils from different universities.",
+            "role": "basic",
+            "zh": "她拥有两所不同大学的哲学博士学位。"
+          },
+          {
+            "en": "The department now offers D.Phils in both history and philosophy.",
+            "role": "ext",
+            "zh": "该系现在提供历史学和哲学两个方向的哲学博士学位。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdiː ˈfɪlz/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

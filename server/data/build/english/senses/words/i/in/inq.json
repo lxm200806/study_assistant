@@ -1,0 +1,586 @@
+{
+  "inquest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "死因调查；调查，查究",
+          "en": "an official inquiry into the cause of a death, or a detailed investigation into the cause of a failure"
+        },
+        "sentences": [
+          {
+            "en": "The police held an inquest into the man's death.",
+            "role": "basic",
+            "zh": "警方对这名男子的死亡进行了死因调查。"
+          },
+          {
+            "en": "After the accident, the company ordered an inquest into its safety procedures.",
+            "role": "ext",
+            "zh": "事故发生后，公司下令对其安全程序进行调查。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɪŋkwest/",
+      "us": "/ˈɪnˌkwest/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inquests": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "死因调查；官方调查（inquest 的复数形式）",
+          "en": "official investigations, especially into the cause of a death"
+        },
+        "sentences": [
+          {
+            "en": "The police opened inquests into the two deaths.",
+            "role": "basic",
+            "zh": "警方对这两起死亡事件展开了调查。"
+          },
+          {
+            "en": "Several inquests were held after the accident to establish how the workers had died.",
+            "role": "ext",
+            "zh": "事故发生后举行了多场死因调查，以查明工人们的死亡原因。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈkwests/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inquire": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "询问；打听",
+          "en": "to ask for information about something"
+        },
+        "sentences": [
+          {
+            "en": "I will inquire about the train times today.",
+            "role": "basic",
+            "zh": "我今天会去询问火车时刻。"
+          },
+          {
+            "en": "She inquired whether the flight had been delayed.",
+            "role": "ext",
+            "zh": "她询问航班是否延误了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈkwaɪə/",
+      "us": "/ɪnˈkwaɪr/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "inquired": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "询问；打听",
+          "en": "to ask for information about something"
+        },
+        "sentences": [
+          {
+            "en": "She inquired about the train times.",
+            "role": "basic",
+            "zh": "她询问了火车时刻。"
+          },
+          {
+            "en": "The reporter inquired whether the company had received any complaints.",
+            "role": "ext",
+            "zh": "记者询问该公司是否收到过任何投诉。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈkwaɪə(r)/",
+      "us": "/ɪnˈkwaɪr/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inquirer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "询问者；查询者；（用于报刊名称）问讯报",
+          "en": "a person who asks for information; also used in the names of some newspapers"
+        },
+        "sentences": [
+          {
+            "en": "The inquirer asked the librarian where the history books were.",
+            "role": "basic",
+            "zh": "询问者问图书管理员历史书在哪里。"
+          },
+          {
+            "en": "Every inquirer at the front desk received a clear answer from the staff.",
+            "role": "ext",
+            "zh": "前台每一位询问者都得到了工作人员明确的答复。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈkwaɪərə(r)/",
+      "us": "/ɪnˈkwaɪrər/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inquirers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "询问者；探究者",
+          "en": "a person who asks questions or seeks information"
+        },
+        "sentences": [
+          {
+            "en": "The inquirers asked the guide many questions about the museum.",
+            "role": "basic",
+            "zh": "询问者向导游问了许多关于博物馆的问题。"
+          },
+          {
+            "en": "As curious inquirers, the students compared several sources before writing their report.",
+            "role": "ext",
+            "zh": "作为好奇的探究者，学生们在写报告前比较了多个资料来源。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈkwaɪərəz/",
+      "us": "/ɪnˈkwaɪərərz/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inquires": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "询问；打听",
+          "en": "to ask for information"
+        },
+        "sentences": [
+          {
+            "en": "She inquires about the train times.",
+            "role": "basic",
+            "zh": "她询问火车时刻。"
+          },
+          {
+            "en": "The reporter inquired whether the company had received any complaints.",
+            "role": "ext",
+            "zh": "记者询问该公司是否收到过投诉。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈkwaɪə(r)/",
+      "us": "/ɪnˈkwaɪər/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inquiries": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "询问；查询（inquiry 的复数形式）",
+          "en": "questions or requests for information; the plural of inquiry"
+        },
+        "sentences": [
+          {
+            "en": "We received many inquiries about the new course.",
+            "role": "basic",
+            "zh": "我们收到了许多关于新课程的询问。"
+          },
+          {
+            "en": "The hotel staff answered all our inquiries politely and quickly.",
+            "role": "ext",
+            "zh": "酒店工作人员礼貌而迅速地回答了我们所有的询问。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈkwaɪəriz/",
+      "us": "/ɪnˈkwaɪriz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inquiring": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "好问的；爱探究的；探询的",
+          "en": "showing a strong desire to know or learn something; asking questions"
+        },
+        "sentences": [
+          {
+            "en": "She gave me an inquiring look.",
+            "role": "basic",
+            "zh": "她用探询的目光看了我一眼。"
+          },
+          {
+            "en": "The teacher encouraged an inquiring attitude among her students.",
+            "role": "ext",
+            "zh": "老师鼓励学生们养成爱探究的态度。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈkwaɪərɪŋ/",
+      "us": "/ɪnˈkwaɪrɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inquiringly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "好奇地；询问地",
+          "en": "in a way that shows curiosity or a wish to ask about something"
+        },
+        "sentences": [
+          {
+            "en": "She looked at me inquiringly.",
+            "role": "basic",
+            "zh": "她好奇地看着我。"
+          },
+          {
+            "en": "The visitor glanced inquiringly at the closed door, as if waiting for someone to explain.",
+            "role": "ext",
+            "zh": "来访者询问地瞥了一眼关着的门，似乎在等有人解释。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈkwaɪərɪŋli/",
+      "us": "/ɪnˈkwaɪrɪŋli/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inquiry": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "询问，打听；调查，探究",
+          "en": "the act of asking for information, or an official process of investigating facts"
+        },
+        "sentences": [
+          {
+            "en": "Students study the word inquiry in this book.",
+            "role": "basic",
+            "zh": "我询问了丢失包裹的情况，很快就收到了回复。"
+          },
+          {
+            "en": "An independent inquiry into river pollution revealed serious weaknesses in the current system of environmental monitoring.",
+            "role": "ext",
+            "zh": "一项针对河流污染的独立调查揭示了现行环境监测体系的严重缺陷。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈkwaɪəri/",
+      "us": "/ɪnˈkwaɪri/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "inquisition": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指罗马天主教会的）宗教法庭；严密调查，审讯",
+          "en": "a church court, especially the Roman Catholic Inquisition, or a harsh and thorough investigation"
+        },
+        "sentences": [
+          {
+            "en": "The inquisition questioned many people about their beliefs.",
+            "role": "basic",
+            "zh": "宗教法庭就许多人的信仰对他们进行了审问。"
+          },
+          {
+            "en": "The committee's inquisition into the missing funds lasted several months.",
+            "role": "ext",
+            "zh": "委员会对失踪资金的严密调查持续了好几个月。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɪnkwɪˈzɪʃən/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inquisitions": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "调查；审问；探究",
+          "en": "a formal investigation or questioning, especially one that is thorough or severe"
+        },
+        "sentences": [
+          {
+            "en": "The school began an inquisition into the missing exam papers.",
+            "role": "basic",
+            "zh": "学校开始调查丢失的试卷。"
+          },
+          {
+            "en": "Her inquisition into the company's accounts revealed several serious errors.",
+            "role": "ext",
+            "zh": "她对公司账目的深入调查发现了几个严重错误。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɪnkwɪˈzɪʃn/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inquisitive": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "好奇的；好问的；爱打听的",
+          "en": "eager to learn or ask questions; often too interested in other people's private matters"
+        },
+        "sentences": [
+          {
+            "en": "The inquisitive child asked many questions about the stars.",
+            "role": "basic",
+            "zh": "那个好奇的孩子问了许多关于星星的问题。"
+          },
+          {
+            "en": "Her inquisitive nature led her to investigate the problem more deeply than anyone else.",
+            "role": "ext",
+            "zh": "她好问的天性促使她比任何人都更深入地调查这个问题。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈkwɪzətɪv/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inquisitively": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "好奇地；好问地",
+          "en": "in a way that shows a strong desire to know or ask about something"
+        },
+        "sentences": [
+          {
+            "en": "The child looked inquisitively at the new toy.",
+            "role": "basic",
+            "zh": "那个孩子好奇地看着新玩具。"
+          },
+          {
+            "en": "She tilted her head inquisitively, waiting for him to explain the strange noise.",
+            "role": "ext",
+            "zh": "她好奇地歪着头，等他解释那奇怪的声音。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈkwɪzətɪvli/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inquisitiveness": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "好奇心；好问的倾向",
+          "en": "the quality of being eager to learn or ask questions"
+        },
+        "sentences": [
+          {
+            "en": "Her inquisitiveness made her ask many questions.",
+            "role": "basic",
+            "zh": "她的好奇心使她问了许多问题。"
+          },
+          {
+            "en": "The teacher encouraged the students' inquisitiveness by welcoming their questions and helping them explore new ideas.",
+            "role": "ext",
+            "zh": "老师欢迎学生提问并帮助他们探索新想法，以此鼓励他们的好奇心。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈkwɪzətɪvnəs/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inquisitor": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "审讯人；调查人；严厉的提问者",
+          "en": "a person who asks many questions in a strict or official way, especially to find out information or punish people"
+        },
+        "sentences": [
+          {
+            "en": "The inquisitor asked the man many questions.",
+            "role": "basic",
+            "zh": "审讯人问了那个男人很多问题。"
+          },
+          {
+            "en": "During the meeting, the manager acted like an inquisitor, pressing every employee for details.",
+            "role": "ext",
+            "zh": "会议上，经理像个严厉的审讯者一样，追问每位员工细节。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈkwɪzɪtə(r)/",
+      "us": "/ɪnˈkwɪzɪtɚ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inquisitorial": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "审判(官)似的；寻根究底的；爱查问的",
+          "en": "relating to or characteristic of an inquisitor; tending to ask many probing questions"
+        },
+        "sentences": [
+          {
+            "en": "The teacher's inquisitorial questions made the students nervous.",
+            "role": "basic",
+            "zh": "老师那种审问式的问题让学生们很紧张。"
+          },
+          {
+            "en": "Her inquisitorial tone during the meeting made everyone reluctant to share their ideas.",
+            "role": "ext",
+            "zh": "她在会议上那种盘问式的语气让每个人都不愿分享自己的想法。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˌkwɪzəˈtɔːriəl/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inquisitors": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "审问者；调查员（inquisitor 的复数）",
+          "en": "people who ask many questions, especially in an official or harsh way; investigators"
+        },
+        "sentences": [
+          {
+            "en": "The inquisitors asked the man many questions.",
+            "role": "basic",
+            "zh": "审问者问了那个男人很多问题。"
+          },
+          {
+            "en": "The inquisitors questioned the witnesses for hours before writing their report.",
+            "role": "ext",
+            "zh": "调查员们盘问了证人几个小时，然后才撰写报告。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪnˈkwɪzɪtəz/",
+      "us": "/ɪnˈkwɪzɪtərz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

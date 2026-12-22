@@ -1,0 +1,32 @@
+{
+  "dc": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "直流电",
+          "en": "direct current; electric current that flows in one direction"
+        },
+        "sentences": [
+          {
+            "en": "This small radio uses DC power.",
+            "role": "basic",
+            "zh": "这台小收音机使用直流电。"
+          },
+          {
+            "en": "The engineer checked whether the device was receiving DC from the battery.",
+            "role": "ext",
+            "zh": "工程师检查了该设备是否正在从电池获得直流电。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdiː ˈsiː/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,536 @@
+{
+  "um": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（表示迟疑或说话中停顿）嗯",
+          "en": "used to show hesitation or a pause in speech"
+        },
+        "sentences": [
+          {
+            "en": "Um, I think the book is on the table.",
+            "role": "basic",
+            "zh": "嗯，我想那本书在桌子上。"
+          },
+          {
+            "en": "Um, could you say that again? I didn't quite catch it.",
+            "role": "ext",
+            "zh": "嗯，你能再说一遍吗？我没太听清。"
+          }
+        ],
+        "pos": "int."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʌm/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "umami": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鲜味；鲜味物质带来的味道",
+          "en": "a savory taste found in foods such as tomatoes, mushrooms, and soy sauce"
+        },
+        "sentences": [
+          {
+            "en": "Mushrooms have a strong umami taste.",
+            "role": "basic",
+            "zh": "蘑菇有很浓的鲜味。"
+          },
+          {
+            "en": "Many cooks add soy sauce to dishes to bring out the umami.",
+            "role": "ext",
+            "zh": "许多厨师会在菜里加酱油，以带出鲜味。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/uːˈmɑːmi/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "umber": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "红棕色；赭色",
+          "en": "a dark reddish-brown color"
+        },
+        "sentences": [
+          {
+            "en": "The old chair is painted umber.",
+            "role": "basic",
+            "zh": "那把旧椅子被漆成了赭色。"
+          },
+          {
+            "en": "The artist mixed umber with white to create a softer shade for the shadows.",
+            "role": "ext",
+            "zh": "画家把赭色和白色混合，调出更柔和的阴影色调。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʌmbə(r)/",
+      "us": "/ˈʌmbɚ/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "umbrage": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不快；愤慨",
+          "en": "a feeling of annoyance or offense, especially at being treated unfairly"
+        },
+        "sentences": [
+          {
+            "en": "She took umbrage at his rude remark.",
+            "role": "basic",
+            "zh": "她对他粗鲁的话感到不快。"
+          },
+          {
+            "en": "Although the criticism was meant to be helpful, he took umbrage and refused to listen.",
+            "role": "ext",
+            "zh": "尽管批评本意是善意的，他还是感到愤慨，拒绝听取。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʌmbrɪdʒ/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "umbrella": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "雨伞",
+          "en": "a cover you hold to stay dry in rain"
+        },
+        "sentences": [
+          {
+            "en": "Take an umbrella if it rains.",
+            "role": "basic",
+            "zh": "如果下雨就带把伞。"
+          },
+          {
+            "en": "An umbrella organisation can help small charities coordinate their activities and share resources more effectively.",
+            "role": "ext",
+            "zh": "一个联合组织可以帮助小型慈善机构协调活动，更有效地共享资源。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʌmˈbrelə/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "umbrella-shaped": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "伞形的；形状像伞的",
+          "en": "shaped like an umbrella"
+        },
+        "sentences": [
+          {
+            "en": "The mushroom has an umbrella-shaped cap.",
+            "role": "basic",
+            "zh": "这种蘑菇有一个伞形的菌盖。"
+          },
+          {
+            "en": "The architect designed an umbrella-shaped roof that keeps the whole plaza dry in the rain.",
+            "role": "ext",
+            "zh": "建筑师设计了一个伞形屋顶，使整个广场在雨中保持干燥。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʌmˈbrelə ʃeɪpt/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "umbrellas": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "雨伞（umbrella 的复数）",
+          "en": "plural of umbrella; devices with a folding canopy used to protect against rain or sun"
+        },
+        "sentences": [
+          {
+            "en": "We need two umbrellas because it is raining.",
+            "role": "basic",
+            "zh": "因为下雨，我们需要两把雨伞。"
+          },
+          {
+            "en": "The hotel provides umbrellas for guests during the rainy season.",
+            "role": "ext",
+            "zh": "酒店在雨季为客人提供雨伞。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʌmˈbreləz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "umlaut": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（德语等语言中加于元音之上的）变音符，曲音符号",
+          "en": "a mark with two dots placed over a vowel, especially in German, to show a change in pronunciation"
+        },
+        "sentences": [
+          {
+            "en": "The word \"über\" has an umlaut over the letter u.",
+            "role": "basic",
+            "zh": "单词“über”在字母 u 上有一个变音符。"
+          },
+          {
+            "en": "When typing German words, learners often forget to add the umlaut, which can change the meaning of a word.",
+            "role": "ext",
+            "zh": "输入德语单词时，学习者常常忘记加变音符，而这可能会改变单词的意思。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʊmlaʊt/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "umlauts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "变音符号（尤指德语元音上的两点，如 ä、ö、ü）",
+          "en": "the two dots placed over a vowel, especially in German, as in ä, ö, and ü"
+        },
+        "sentences": [
+          {
+            "en": "The word \"über\" has umlauts over the letter u.",
+            "role": "basic",
+            "zh": "单词“über”在字母 u 上有变音符号。"
+          },
+          {
+            "en": "When typing German names, make sure the umlauts are included so the spelling remains correct.",
+            "role": "ext",
+            "zh": "输入德语姓名时，要确保包含变音符号，以保证拼写正确。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʊmlaʊts/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "umm": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "嗯（口语中表示迟疑、思考或停顿）",
+          "en": "used in speech to show hesitation, thinking, or a pause"
+        },
+        "sentences": [
+          {
+            "en": "Umm, I think the key is on the table.",
+            "role": "basic",
+            "zh": "嗯，我想钥匙在桌子上。"
+          },
+          {
+            "en": "Umm, let me check the schedule before I answer.",
+            "role": "ext",
+            "zh": "嗯，让我先查一下日程再回答。"
+          }
+        ],
+        "pos": "int."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʌm/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ump": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（美，非正式）裁判员（umpire 的简称）",
+          "en": "an informal short form of umpire, a person who makes decisions in a sports game"
+        },
+        "sentences": [
+          {
+            "en": "The ump called the ball out.",
+            "role": "basic",
+            "zh": "裁判判这个球出界。"
+          },
+          {
+            "en": "The players argued with the ump for several minutes before the game continued.",
+            "role": "ext",
+            "zh": "球员们和裁判争论了几分钟，比赛才继续进行。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʌmp/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "umpire": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "裁判员；仲裁人",
+          "en": "a person who makes sure players follow the rules in a game, especially baseball or tennis"
+        },
+        "sentences": [
+          {
+            "en": "The umpire called the ball out.",
+            "role": "basic",
+            "zh": "裁判员判定这个球出界。"
+          },
+          {
+            "en": "The umpire made a controversial decision in the final inning, and both teams argued with him.",
+            "role": "ext",
+            "zh": "裁判在最后一局做出了有争议的判罚，双方队员都和他争论起来。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "当裁判；作仲裁",
+          "en": "to act as an umpire in a game or dispute"
+        },
+        "sentences": [
+          {
+            "en": "My uncle will umpire the match tomorrow.",
+            "role": "basic",
+            "zh": "我叔叔明天将为这场比赛当裁判。"
+          },
+          {
+            "en": "She has umpired at international tennis tournaments for more than ten years.",
+            "role": "ext",
+            "zh": "她已经在国际网球锦标赛中担任裁判十多年了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʌmpaɪə(r)/",
+      "us": "/ˈʌmpaɪər/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "umpired": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "担任裁判；裁决",
+          "en": "to act as an umpire in a game or match"
+        },
+        "sentences": [
+          {
+            "en": "He umpired the tennis match yesterday.",
+            "role": "basic",
+            "zh": "他昨天为那场网球比赛担任裁判。"
+          },
+          {
+            "en": "She has umpired several international baseball games and is known for making fair decisions under pressure.",
+            "role": "ext",
+            "zh": "她曾为多场国际棒球比赛担任裁判，并以在压力下做出公正裁决而闻名。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʌmpaɪə/",
+      "us": "/ˈʌmpaɪər/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "umpires": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "裁判员（尤指棒球或板球比赛中的裁判员）",
+          "en": "an official who makes sure players follow the rules in sports such as baseball or cricket"
+        },
+        "sentences": [
+          {
+            "en": "The umpire called the player out.",
+            "role": "basic",
+            "zh": "裁判判这名球员出局。"
+          },
+          {
+            "en": "The umpires discussed the close call before making a final decision.",
+            "role": "ext",
+            "zh": "裁判们在做出最终决定前讨论了这个有争议的判罚。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʌmpaɪə/",
+      "us": "/ˈʌmpaɪər/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "umpiring": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "裁判工作；担任裁判",
+          "en": "the activity or job of acting as an umpire in a sports game"
+        },
+        "sentences": [
+          {
+            "en": "Umpiring a baseball game takes a lot of concentration.",
+            "role": "basic",
+            "zh": "为棒球比赛担任裁判需要高度集中注意力。"
+          },
+          {
+            "en": "After years of umpiring local matches, she was invited to officiate at a national tournament.",
+            "role": "ext",
+            "zh": "在多年为地方比赛担任裁判之后，她受邀在全国锦标赛上执裁。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʌmpaɪərɪŋ/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "umpteen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无数的；大量的；许许多多的",
+          "en": "very many; a large number of"
+        },
+        "sentences": [
+          {
+            "en": "She has umpteen pairs of shoes.",
+            "role": "basic",
+            "zh": "她有许许多多的鞋子。"
+          },
+          {
+            "en": "We've been to umpteen meetings this week, but none of them solved the problem.",
+            "role": "ext",
+            "zh": "我们这周开了无数次会议，但没有一次解决了问题。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌʌmpˈtiːn/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "umpteenth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "第无数次的；又一次的（用于强调某事已发生很多次）",
+          "en": "used to emphasize that something has happened many times before and is happening again"
+        },
+        "sentences": [
+          {
+            "en": "This is the umpteenth time I have lost my keys.",
+            "role": "basic",
+            "zh": "这是我第无数次丢钥匙了。"
+          },
+          {
+            "en": "For the umpteenth time, please turn off the lights when you leave the room.",
+            "role": "ext",
+            "zh": "我已经说过无数次了，离开房间时请关灯。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌʌmpˈtiːnθ/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

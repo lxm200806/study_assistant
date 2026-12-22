@@ -1,0 +1,117 @@
+{
+  "d-day": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（重要行动的）开始日，启动日；特指诺曼底登陆日",
+          "en": "the day on which an important action or event is planned to begin; especially the Allied invasion of Normandy in 1944"
+        },
+        "sentences": [
+          {
+            "en": "D-Day was the day the Allied forces landed in Normandy.",
+            "role": "basic",
+            "zh": "D-Day 是盟军登陆诺曼底的那一天。"
+          },
+          {
+            "en": "The committee set D-Day for the launch of the new policy, and every department had to prepare before that date.",
+            "role": "ext",
+            "zh": "委员会确定了新政策的启动日，各部门都必须在那一天之前做好准备。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdiː deɪ/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dd": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "字母D的小写形式",
+          "en": "the lowercase form of the letter D"
+        },
+        "sentences": [
+          {
+            "en": "The word \"dog\" begins with the letter d.",
+            "role": "basic",
+            "zh": "单词“dog”以字母 d 开头。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdiː/"
+    },
+    "topic": "education",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dds": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "牙科外科医生（Doctor of Dental Surgery 的缩写）",
+          "en": "abbreviation for Doctor of Dental Surgery, a professional degree for dentists"
+        },
+        "sentences": [
+          {
+            "en": "She has a DDS and works at a dental clinic.",
+            "role": "basic",
+            "zh": "她拥有牙科外科医生学位，在一家牙科诊所工作。"
+          },
+          {
+            "en": "After earning his DDS, he opened a small practice in his hometown.",
+            "role": "ext",
+            "zh": "取得牙科外科医生学位后，他在家乡开了一家小型诊所。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdiː diː ˈes/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ddt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "滴滴涕（一种曾广泛使用的杀虫剂，现多被禁用）",
+          "en": "a chemical insecticide formerly widely used but now mostly banned"
+        },
+        "sentences": [
+          {
+            "en": "DDT was once used to kill insects on farms.",
+            "role": "basic",
+            "zh": "滴滴涕曾被用于杀死农场里的昆虫。"
+          },
+          {
+            "en": "Because DDT can harm wildlife, many countries have banned its use.",
+            "role": "ext",
+            "zh": "由于滴滴涕可能危害野生动物，许多国家已禁止使用它。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdiː diː ˈtiː/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

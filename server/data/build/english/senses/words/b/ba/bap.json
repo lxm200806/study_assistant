@@ -1,0 +1,382 @@
+{
+  "bap": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（英国某些地区指）松软扁平的圆面包卷",
+          "en": "a soft, flat bread roll, especially in some parts of the UK"
+        },
+        "sentences": [
+          {
+            "en": "I bought a warm bap for breakfast.",
+            "role": "basic",
+            "zh": "我买了一个热乎乎的圆面包卷当早餐。"
+          },
+          {
+            "en": "The bakery sells fresh baps every morning, and they are often used for sandwiches.",
+            "role": "ext",
+            "zh": "这家面包店每天早上都卖新鲜的圆面包卷，人们常用它来做三明治。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bæp/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "baps": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（英式）软面包卷（bap 的复数）",
+          "en": "soft bread rolls, especially British ones"
+        },
+        "sentences": [
+          {
+            "en": "We bought some baps for lunch.",
+            "role": "basic",
+            "zh": "我们买了些软面包卷当午饭。"
+          },
+          {
+            "en": "The café serves warm baps filled with cheese and tomato.",
+            "role": "ext",
+            "zh": "这家咖啡馆供应夹着奶酪和番茄的热软面包卷。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bæps/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "baptise": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "给…施行洗礼（或浸礼）",
+          "en": "to perform baptism on someone, especially as a Christian ceremony"
+        },
+        "sentences": [
+          {
+            "en": "The priest will baptise the baby on Sunday.",
+            "role": "basic",
+            "zh": "牧师将在星期天给这个婴儿施行洗礼。"
+          },
+          {
+            "en": "Before the ceremony, the family gathered in the church to watch the minister baptise their youngest child.",
+            "role": "ext",
+            "zh": "仪式开始前，这家人聚集在教堂里，观看牧师给他们最小的孩子施行洗礼。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bæpˈtaɪz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "baptism": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（基督教的）洗礼，浸礼",
+          "en": "a Christian ceremony in which a person is named and welcomed into the church, often with water"
+        },
+        "sentences": [
+          {
+            "en": "Her baptism took place in a small church.",
+            "role": "basic",
+            "zh": "她的洗礼在一座小教堂里举行。"
+          },
+          {
+            "en": "The family gathered to celebrate the baby's baptism with a simple ceremony and a meal.",
+            "role": "ext",
+            "zh": "全家人聚在一起，以简单的仪式和一顿饭来庆祝婴儿的洗礼。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbæptɪzəm/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "baptismal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "洗礼的；浸礼的",
+          "en": "relating to baptism or the ceremony of baptism"
+        },
+        "sentences": [
+          {
+            "en": "The baptismal ceremony was held in a small church.",
+            "role": "basic",
+            "zh": "洗礼仪式在一座小教堂里举行。"
+          },
+          {
+            "en": "The old baptismal font, carved from stone, still stands near the entrance of the church.",
+            "role": "ext",
+            "zh": "那座由石头雕刻而成的古老洗礼池仍立在教堂入口附近。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bæpˈtɪzməl/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "baptisms": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "洗礼；浸礼",
+          "en": "a Christian ceremony in which a person is named and welcomed into the church, usually with water"
+        },
+        "sentences": [
+          {
+            "en": "Her baptism took place in a small church last Sunday.",
+            "role": "basic",
+            "zh": "她的洗礼上周日在一座小教堂举行。"
+          },
+          {
+            "en": "The church records show that several baptisms were held there in the same month.",
+            "role": "ext",
+            "zh": "教堂的记录显示，同一个月里在那里举行了好几场洗礼。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbæptɪzəm/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "baptist": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "浸礼会教友",
+          "en": "a member of a Christian group that practices baptism by immersing the whole body in water"
+        },
+        "sentences": [
+          {
+            "en": "My neighbor is a Baptist and goes to church every Sunday.",
+            "role": "basic",
+            "zh": "我的邻居是浸礼会教友，每个星期天都去教堂。"
+          },
+          {
+            "en": "The Baptist church in our town organizes a food drive every winter.",
+            "role": "ext",
+            "zh": "我们镇上的浸礼会教堂每年冬天都会组织食物募捐活动。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "浸礼会的；浸礼会教友的",
+          "en": "relating to Baptists or the Baptist Church"
+        },
+        "sentences": [
+          {
+            "en": "She attends a Baptist church near her home.",
+            "role": "basic",
+            "zh": "她去家附近的一所浸礼会教堂。"
+          },
+          {
+            "en": "The Baptist minister spoke about the importance of helping people in need.",
+            "role": "ext",
+            "zh": "这位浸礼会牧师谈到了帮助有需要的人的重要性。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbæptɪst/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "baptists": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "浸信会教徒（baptist 的复数）",
+          "en": "members of a Protestant Christian group that believes in baptizing adults by immersion"
+        },
+        "sentences": [
+          {
+            "en": "The Baptists meet at the church every Sunday.",
+            "role": "basic",
+            "zh": "浸信会教徒每周日都在教堂聚会。"
+          },
+          {
+            "en": "Many Baptists in the town support the local food bank and volunteer there each week.",
+            "role": "ext",
+            "zh": "镇上的许多浸信会教徒支持当地的食品银行，每周都在那里做志愿者。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbæptɪst/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "baptize": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "给…施行洗礼（或浸礼）",
+          "en": "to perform the Christian ceremony of baptism on someone"
+        },
+        "sentences": [
+          {
+            "en": "The priest will baptize the baby on Sunday.",
+            "role": "basic",
+            "zh": "牧师将在星期天给这个婴儿施行洗礼。"
+          },
+          {
+            "en": "She was baptized in a small church in her hometown.",
+            "role": "ext",
+            "zh": "她在家乡的一座小教堂里接受了洗礼。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bæpˈtaɪz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "baptized": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "受洗的；接受洗礼的",
+          "en": "having received baptism; having been baptized"
+        },
+        "sentences": [
+          {
+            "en": "She was baptized when she was a baby.",
+            "role": "basic",
+            "zh": "她婴儿时期接受了洗礼。"
+          },
+          {
+            "en": "The newly baptized members gathered with their families after the ceremony.",
+            "role": "ext",
+            "zh": "仪式结束后，新受洗的成员和家人们聚在一起。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbæptɪzd/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "baptizes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "给……施洗礼；为……举行洗礼仪式",
+          "en": "to perform a baptism on someone, especially as a Christian religious ceremony"
+        },
+        "sentences": [
+          {
+            "en": "The priest baptizes the baby in the church.",
+            "role": "basic",
+            "zh": "牧师在教堂里给这个婴儿施洗礼。"
+          },
+          {
+            "en": "In many Christian communities, a minister baptizes new believers after they have completed a period of preparation.",
+            "role": "ext",
+            "zh": "在许多基督教社区中，新信徒完成一段准备期后，牧师会为他们施洗礼。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bæpˈtaɪz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "baptizing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "给……施洗礼；使受洗礼",
+          "en": "to perform baptism on someone, especially by immersing them in water or sprinkling water on them"
+        },
+        "sentences": [
+          {
+            "en": "The priest is baptizing the baby in the church.",
+            "role": "basic",
+            "zh": "牧师正在教堂里给这个婴儿施洗礼。"
+          },
+          {
+            "en": "Before baptizing the new members, the minister explained the meaning of the ceremony.",
+            "role": "ext",
+            "zh": "在给新成员施洗礼之前，牧师解释了这一仪式的意义。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbæptɪzaɪŋ/",
+      "us": "/ˈbæptɪzɪŋ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

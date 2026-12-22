@@ -1,0 +1,756 @@
+{
+  "dilapidate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（使）荒废；（使部分）损毁",
+          "en": "to cause a building or structure to fall into ruin or become partly destroyed"
+        },
+        "sentences": [
+          {
+            "en": "Years of neglect dilapidated the old house.",
+            "role": "basic",
+            "zh": "多年的疏于照管使这栋老房子破败不堪。"
+          },
+          {
+            "en": "The abandoned factory was dilapidated by decades of neglect and bad weather.",
+            "role": "ext",
+            "zh": "这座废弃工厂因数十年的疏于管理和恶劣天气而破败不堪。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪˈlæpɪdeɪt/"
+    },
+    "topic": "city",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dilapidated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "残破的；年久失修的",
+          "en": "in a very bad condition because of age or lack of care"
+        },
+        "sentences": [
+          {
+            "en": "The old house looks dilapidated.",
+            "role": "basic",
+            "zh": "那栋老房子看起来年久失修。"
+          },
+          {
+            "en": "After years of neglect, the factory became dilapidated and unsafe.",
+            "role": "ext",
+            "zh": "多年无人照管后，这座工厂变得残破不堪且不安全。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪˈlæpɪdeɪtɪd/"
+    },
+    "topic": "city",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dilate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（使）扩大；（使）膨胀",
+          "en": "to become or make something wider or larger, especially an opening or tube"
+        },
+        "sentences": [
+          {
+            "en": "The doctor asked me to dilate my eyes with special drops.",
+            "role": "basic",
+            "zh": "医生让我用特殊的眼药水使瞳孔扩大。"
+          },
+          {
+            "en": "Blood vessels dilate in hot weather, which helps the body lose heat.",
+            "role": "ext",
+            "zh": "天气炎热时血管会扩张，这有助于身体散热。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/daɪˈleɪt/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dilated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "扩张的，扩大的",
+          "en": "made wider or larger than usual, especially an opening or pupil"
+        },
+        "sentences": [
+          {
+            "en": "The doctor looked at her dilated pupils.",
+            "role": "basic",
+            "zh": "医生看了看她放大的瞳孔。"
+          },
+          {
+            "en": "In dim light, the pupils become dilated so that more light can enter the eye.",
+            "role": "ext",
+            "zh": "在昏暗的光线下，瞳孔会扩大，以便更多光线进入眼睛。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/daɪˈleɪtɪd/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dilates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（使）扩张；（使）放大",
+          "en": "to become wider or larger, or to make something wider or larger"
+        },
+        "sentences": [
+          {
+            "en": "The pupils dilate in the dark.",
+            "role": "basic",
+            "zh": "瞳孔在黑暗中会放大。"
+          },
+          {
+            "en": "Exercise causes the blood vessels to dilate, which helps more blood reach the muscles.",
+            "role": "ext",
+            "zh": "运动会使血管扩张，从而帮助更多血液流向肌肉。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/daɪˈleɪt/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dilating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（使）扩张；（使）扩大",
+          "en": "to become wider or larger, or to make something wider or larger"
+        },
+        "sentences": [
+          {
+            "en": "The doctor is dilating the patient's pupils.",
+            "role": "basic",
+            "zh": "医生正在扩大病人的瞳孔。"
+          },
+          {
+            "en": "Cold weather can cause blood vessels to dilate, which helps keep the body warm.",
+            "role": "ext",
+            "zh": "寒冷天气会使血管扩张，这有助于保持身体温暖。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/daɪˈleɪtɪŋ/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dilatory": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拖拉的；拖沓的；拖延的",
+          "en": "slow to act or causing delay; tending to procrastinate"
+        },
+        "sentences": [
+          {
+            "en": "His dilatory response made the whole team wait.",
+            "role": "basic",
+            "zh": "他拖拖拉拉的回复让整个团队都在等。"
+          },
+          {
+            "en": "The manager's dilatory approach to decision-making frustrated the staff and delayed the project.",
+            "role": "ext",
+            "zh": "经理在决策上拖沓的做法让员工感到沮丧，也延误了项目。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈdɪlətəri/",
+      "us": "/ˈdɪlətɔːri/"
+    },
+    "topic": "work",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dildo": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "人造阴茎；仿真阳具",
+          "en": "an object shaped like a penis, used for sexual pleasure"
+        },
+        "sentences": [
+          {
+            "en": "The shop sells dildos and other adult products.",
+            "role": "basic",
+            "zh": "这家店出售仿真阳具和其他成人用品。"
+          },
+          {
+            "en": "Because the topic is sensitive, the article discusses dildos in a careful and respectful way.",
+            "role": "ext",
+            "zh": "由于话题敏感，这篇文章以谨慎且尊重的方式讨论仿真阳具。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈdɪldəʊ/",
+      "us": "/ˈdɪldoʊ/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dildos": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "假阴茎；阴茎仿真器（成人用品）",
+          "en": "a device shaped like a penis, used for sexual stimulation"
+        },
+        "sentences": [
+          {
+            "en": "The shop sells dildos and other adult products.",
+            "role": "basic",
+            "zh": "这家店出售假阴茎和其他成人用品。"
+          },
+          {
+            "en": "Because the website sells dildos, it requires users to confirm that they are adults.",
+            "role": "ext",
+            "zh": "由于该网站销售假阴茎，它要求用户确认自己已成年。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈdɪldəʊ/",
+      "us": "/ˈdɪldoʊ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dilemma": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "两难境地；进退两难",
+          "en": "a situation in which you must make a difficult choice between two or more options"
+        },
+        "sentences": [
+          {
+            "en": "Choosing a school put him in a dilemma.",
+            "role": "basic",
+            "zh": "选择学校让他陷入了两难境地。"
+          },
+          {
+            "en": "She faced the dilemma of whether to accept the job offer or stay close to her family.",
+            "role": "ext",
+            "zh": "她面临两难选择：是接受这份工作，还是留在家人身边。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪˈlemə/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "dilemmas": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "困境；进退两难的局面；难题",
+          "en": "a difficult situation in which you must choose between two or more options, often with no clearly good choice"
+        },
+        "sentences": [
+          {
+            "en": "She faced a dilemma: stay at home or go to work.",
+            "role": "basic",
+            "zh": "她面临一个两难选择：待在家里还是去上班。"
+          },
+          {
+            "en": "The manager was in a dilemma about whether to cut costs or keep all the staff.",
+            "role": "ext",
+            "zh": "经理陷入两难：是削减成本，还是保留所有员工。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪˈleməz/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dilettante": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指艺术方面的）半吊子，浅薄涉猎者",
+          "en": "a person who takes part in an activity, especially art, for pleasure without serious study or skill"
+        },
+        "sentences": [
+          {
+            "en": "He is a dilettante who paints for fun but has never studied art.",
+            "role": "basic",
+            "zh": "他是个半吊子画家，画画只是为了消遣，从未学过艺术。"
+          },
+          {
+            "en": "Critics dismissed the exhibition as the work of a dilettante rather than a serious artist.",
+            "role": "ext",
+            "zh": "评论家们认为这场展览不过是一个浅薄涉猎者的作品，而非严肃艺术家的创作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌdɪləˈtænti/",
+      "us": "/ˌdɪləˈtɑːnti/"
+    },
+    "topic": "arts",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dilettantes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "业余爱好者；浅尝辄止的人（dilettante 的复数）",
+          "en": "people who take part in an activity for pleasure rather than as professionals, often without serious commitment"
+        },
+        "sentences": [
+          {
+            "en": "The club welcomes dilettantes who just want to enjoy painting.",
+            "role": "basic",
+            "zh": "这个俱乐部欢迎只想享受绘画乐趣的业余爱好者。"
+          },
+          {
+            "en": "Critics dismissed the exhibition as the work of dilettantes rather than serious artists.",
+            "role": "ext",
+            "zh": "评论家们认为这场展览只是浅尝辄止者的作品，而非严肃艺术家的创作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌdɪlɪˈtænteɪz/",
+      "us": "/ˌdɪləˈtɑːntiz/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dilettanti": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指艺术或学术方面的）业余爱好者；半吊子",
+          "en": "people who take part in an art or subject for pleasure rather than as professionals, often without serious commitment"
+        },
+        "sentences": [
+          {
+            "en": "The gallery was full of dilettanti who admired the paintings but knew little about art.",
+            "role": "basic",
+            "zh": "画廊里满是些业余爱好者，他们欣赏画作，却对艺术知之甚少。"
+          },
+          {
+            "en": "Some critics dismissed the exhibition as the work of dilettanti, arguing that true artists would never rely so heavily on fashionable tricks.",
+            "role": "ext",
+            "zh": "一些评论家把这场展览斥为半吊子之作，认为真正的艺术家绝不会如此依赖时髦的花招。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdɪləˈtænti/"
+    },
+    "topic": "arts",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "diligence": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "勤奋；勤勉",
+          "en": "careful and persistent effort in one's work or duties"
+        },
+        "sentences": [
+          {
+            "en": "Her diligence helped her pass the exam.",
+            "role": "basic",
+            "zh": "她的勤奋帮助她通过了考试。"
+          },
+          {
+            "en": "Success often comes from diligence rather than luck.",
+            "role": "ext",
+            "zh": "成功往往来自勤奋而非运气。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪlɪdʒəns/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "book:cet6"
+  },
+  "diligent": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "勤奋的；勤勉的",
+          "en": "working hard in a careful and persistent way"
+        },
+        "sentences": [
+          {
+            "en": "A diligent student reviews notes each night.",
+            "role": "basic",
+            "zh": "一个勤奋的学生每晚都会复习笔记。"
+          },
+          {
+            "en": "Diligent research helps students develop stronger arguments and avoid relying on inaccurate information in academic essays.",
+            "role": "ext",
+            "zh": "认真细致的研究有助于学生提出更有力的论点，避免在学术文章中依赖不准确的信息。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪlɪdʒənt/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "diligently": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "勤奋地；勤勉地",
+          "en": "in a careful and hard-working way"
+        },
+        "sentences": [
+          {
+            "en": "She studies diligently every evening.",
+            "role": "basic",
+            "zh": "她每天晚上都勤奋学习。"
+          },
+          {
+            "en": "The team worked diligently to finish the project before the deadline.",
+            "role": "ext",
+            "zh": "团队勤勉工作，争取在截止日期前完成项目。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈdɪlɪdʒəntli/",
+      "us": "/ˈdɪlədʒəntli/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dill": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "莳萝（一种用于调味的香草）",
+          "en": "a herb with feathery leaves and seeds used to flavor food"
+        },
+        "sentences": [
+          {
+            "en": "I added some dill to the soup.",
+            "role": "basic",
+            "zh": "我在汤里加了一些莳萝。"
+          },
+          {
+            "en": "The chef sprinkled fresh dill over the salmon before serving it.",
+            "role": "ext",
+            "zh": "厨师在上菜前把新鲜莳萝撒在三文鱼上。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dillon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "狄龙（常见英文姓氏，也可作男子名）",
+          "en": "Dillon, a common English surname, also used as a male given name"
+        },
+        "sentences": [
+          {
+            "en": "Mr. Dillon is our new neighbor.",
+            "role": "basic",
+            "zh": "狄龙先生是我们的新邻居。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪlən/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dilute": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "稀释；使（液体）变淡",
+          "en": "to make a liquid weaker by adding water or another solvent"
+        },
+        "sentences": [
+          {
+            "en": "Please dilute the juice with cold water.",
+            "role": "basic",
+            "zh": "请用冷水稀释果汁。"
+          },
+          {
+            "en": "Excessive commercial involvement may dilute the educational value of programmes designed for young television viewers.",
+            "role": "ext",
+            "zh": "过多的商业介入可能削弱面向青少年观众的电视节目的教育价值。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/daɪˈluːt/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "diluted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "稀释的；冲淡的",
+          "en": "made weaker by adding water or another liquid"
+        },
+        "sentences": [
+          {
+            "en": "The juice is too strong, so I drink it diluted with water.",
+            "role": "basic",
+            "zh": "这果汁太浓了，所以我兑水喝。"
+          },
+          {
+            "en": "The medicine should be taken diluted, not straight from the bottle.",
+            "role": "ext",
+            "zh": "这种药应该稀释后服用，不要直接从瓶里喝。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/daɪˈluːtɪd/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dilutes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "稀释；冲淡",
+          "en": "to make a liquid weaker by adding water or another liquid"
+        },
+        "sentences": [
+          {
+            "en": "She dilutes the juice with water.",
+            "role": "basic",
+            "zh": "她用水稀释果汁。"
+          },
+          {
+            "en": "Adding too much water dilutes the medicine and makes it less effective.",
+            "role": "ext",
+            "zh": "加太多水会稀释药物，使其效果变差。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/daɪˈluːt/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "diluting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "稀释；冲淡",
+          "en": "making a liquid weaker by adding water or another liquid"
+        },
+        "sentences": [
+          {
+            "en": "She is diluting the juice with water.",
+            "role": "basic",
+            "zh": "她正在用水稀释果汁。"
+          },
+          {
+            "en": "By diluting the paint too much, he made the color much lighter than he wanted.",
+            "role": "ext",
+            "zh": "他把颜料稀释得太过，结果颜色比他想要的浅了很多。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/daɪˈluːtɪŋ/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dilution": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "稀释；冲淡",
+          "en": "the process of making a liquid weaker by adding water or another liquid"
+        },
+        "sentences": [
+          {
+            "en": "The dilution of the juice with water made it less sweet.",
+            "role": "basic",
+            "zh": "用水稀释果汁后，它没那么甜了。"
+          },
+          {
+            "en": "Scientists measured the dilution of the chemical solution before using it in the experiment.",
+            "role": "ext",
+            "zh": "科学家在实验中使用这种化学溶液前测量了它的稀释程度。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/daɪˈluːʃn/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dilutions": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "稀释；稀释液（dilution 的复数）",
+          "en": "the process of making a liquid weaker by adding water or another liquid; weakened liquids"
+        },
+        "sentences": [
+          {
+            "en": "The scientist made several dilutions of the sample.",
+            "role": "basic",
+            "zh": "科学家对样本进行了几次稀释。"
+          },
+          {
+            "en": "Different dilutions of the medicine were tested to find the safest dose.",
+            "role": "ext",
+            "zh": "测试了药物的不同稀释液，以确定最安全的剂量。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪˈluːʃənz/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

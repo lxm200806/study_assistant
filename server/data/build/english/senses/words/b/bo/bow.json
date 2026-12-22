@@ -1,0 +1,819 @@
+{
+  "bow": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蝴蝶结；弓",
+          "en": "a knot with two loops, used as a decoration or for tying something"
+        },
+        "sentences": [
+          {
+            "en": "She ties a bow on the gift.",
+            "role": "basic",
+            "zh": "她在礼盒上系了一个整齐的蝴蝶结。"
+          },
+          {
+            "en": "In some cultures, people bow when greeting others, while elsewhere a handshake is more common.",
+            "role": "ext",
+            "zh": "在一些文化中，人们见面时会鞠躬，而在其他地方，握手更常见。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "鞠躬；弯腰",
+          "en": "to bend your body forward from the waist, especially to show respect"
+        },
+        "sentences": [],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bəʊ/",
+      "us": "/boʊ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "bow-wow": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "狗叫声；汪汪声",
+          "en": "the sound a dog makes; a dog's bark"
+        },
+        "sentences": [
+          {
+            "en": "The little dog made a loud bow-wow.",
+            "role": "basic",
+            "zh": "那只小狗大声汪汪叫。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "（模仿狗叫）汪汪",
+          "en": "used to imitate the sound of a dog barking"
+        },
+        "sentences": [
+          {
+            "en": "\"Bow-wow!\" said the boy, pretending to be a dog.",
+            "role": "basic",
+            "zh": "“汪汪！”男孩说，假装自己是一只狗。"
+          }
+        ],
+        "pos": "int."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbaʊ waʊ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bowdlerize": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "删改（书、电影等中的不当内容）",
+          "en": "to remove or alter parts of a book, film, etc. that are considered offensive or unsuitable"
+        },
+        "sentences": [
+          {
+            "en": "The publisher decided to bowdlerize the novel before releasing it to young readers.",
+            "role": "basic",
+            "zh": "出版商决定在向年轻读者发行这部小说之前删改其中的内容。"
+          },
+          {
+            "en": "Critics argued that the film had been bowdlerized so heavily that it no longer reflected the director's original vision.",
+            "role": "ext",
+            "zh": "批评者认为这部电影被删改得过于严重，已不再体现导演最初的构想。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbaʊdləraɪz/"
+    },
+    "topic": "media",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bowdlerized": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "删改过的（尤指删去文学作品中被认为不雅的内容）",
+          "en": "having offensive or unsuitable parts removed, especially from a literary work"
+        },
+        "sentences": [
+          {
+            "en": "The school library only had a bowdlerized version of the novel.",
+            "role": "basic",
+            "zh": "学校图书馆只有这本小说的删改版。"
+          },
+          {
+            "en": "Critics argued that the bowdlerized edition stripped the play of its original humor and social criticism.",
+            "role": "ext",
+            "zh": "批评者认为，这个删改版去掉了这部戏剧原有的幽默和社会批判。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊdləraɪzd/",
+      "us": "/ˈboʊdləraɪzd/"
+    },
+    "topic": "arts",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bowdlerizes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "删改（文学作品中的淫秽或不敬之处）",
+          "en": "to remove or alter parts of a book or other text that are considered offensive or improper"
+        },
+        "sentences": [
+          {
+            "en": "The editor bowdlerizes old novels before publishing them for children.",
+            "role": "basic",
+            "zh": "编辑在把旧小说出版给儿童阅读之前会删改其中的内容。"
+          },
+          {
+            "en": "Some critics argue that the publisher bowdlerizes classic literature and thereby weakens its original power.",
+            "role": "ext",
+            "zh": "一些批评者认为，出版商删改经典文学作品，从而削弱了其原有的力量。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbaʊdləraɪz/"
+    },
+    "topic": "arts",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bowdlerizing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "删改（文学作品等）以去除被认为不雅或不合适的内容",
+          "en": "removing parts of a book or other text that are considered offensive or unsuitable"
+        },
+        "sentences": [
+          {
+            "en": "The editor is bowdlerizing the old novel for young readers.",
+            "role": "basic",
+            "zh": "编辑正在为年轻读者删改这部旧小说。"
+          },
+          {
+            "en": "By bowdlerizing the play, the school removed the scenes that parents might find objectionable.",
+            "role": "ext",
+            "zh": "学校通过删改这部戏剧，去掉了家长可能认为不妥的场景。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊdləraɪzɪŋ/",
+      "us": "/ˈboʊdləraɪzɪŋ/"
+    },
+    "topic": "arts",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bowed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "弯曲的；低垂的；弓形的",
+          "en": "curved or bent downward"
+        },
+        "sentences": [
+          {
+            "en": "The old man walked with a bowed back.",
+            "role": "basic",
+            "zh": "那位老人弯着背走路。"
+          },
+          {
+            "en": "After the heavy snow, the bowed branches almost touched the ground.",
+            "role": "ext",
+            "zh": "大雪过后，低垂的树枝几乎碰到了地面。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "鞠躬；弯腰；使弯曲（bow 的过去式和过去分词）",
+          "en": "past tense and past participle of bow: bent the head or body forward, or made something curved"
+        },
+        "sentences": [
+          {
+            "en": "She bowed to the audience at the end of the show.",
+            "role": "basic",
+            "zh": "演出结束时，她向观众鞠躬。"
+          },
+          {
+            "en": "He bowed his head and said nothing when he heard the news.",
+            "role": "ext",
+            "zh": "听到这个消息时，他低下头，什么也没说。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bəʊd/",
+      "us": "/boʊd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bowel": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "肠（尤指大肠）",
+          "en": "the long tube in the body through which food passes after it leaves the stomach, especially the large intestine"
+        },
+        "sentences": [
+          {
+            "en": "The doctor said the pain was in his bowel.",
+            "role": "basic",
+            "zh": "医生说他的疼痛在肠道。"
+          },
+          {
+            "en": "A diet rich in fiber can help keep your bowels healthy.",
+            "role": "ext",
+            "zh": "富含纤维的饮食有助于保持肠道健康。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbaʊəl/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "book:cet6"
+  },
+  "bowels": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "肠；肠道",
+          "en": "the intestines; the long tubes in the body through which food passes"
+        },
+        "sentences": [
+          {
+            "en": "The doctor said his bowels were healthy.",
+            "role": "basic",
+            "zh": "医生说他的肠道很健康。"
+          },
+          {
+            "en": "Eating more fiber can help keep your bowels working properly.",
+            "role": "ext",
+            "zh": "多吃纤维有助于保持肠道正常运作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbaʊəlz/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bower": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "凉亭；树荫下的休憩处",
+          "en": "a shady shelter or resting place, especially in a garden or wood"
+        },
+        "sentences": [
+          {
+            "en": "We sat in the bower and listened to the birds.",
+            "role": "basic",
+            "zh": "我们坐在凉亭里听鸟叫。"
+          },
+          {
+            "en": "The old garden bower, covered with climbing roses, offered a cool escape from the summer heat.",
+            "role": "ext",
+            "zh": "那座爬满攀援玫瑰的旧花园凉亭，为躲避夏日酷热提供了一个凉爽的去处。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbaʊə(r)/",
+      "us": "/ˈbaʊɚ/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bowers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "凉亭；树荫处；闺房（bower 的复数）",
+          "en": "plural of bower: shaded shelters or leafy retreats, especially in a garden; also private rooms"
+        },
+        "sentences": [
+          {
+            "en": "The garden has two small bowers covered with roses.",
+            "role": "basic",
+            "zh": "花园里有两个覆满玫瑰的小凉亭。"
+          },
+          {
+            "en": "Visitors rested in the cool bowers while the afternoon sun grew stronger.",
+            "role": "ext",
+            "zh": "午后阳光渐强时，游客们在凉爽的树荫处休息。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "鲍尔斯（姓氏）",
+          "en": "Bowers, a surname"
+        },
+        "sentences": [
+          {
+            "en": "Mr. Bowers teaches history at our school.",
+            "role": "basic",
+            "zh": "鲍尔斯先生在我们学校教历史。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbaʊəz/",
+      "us": "/ˈbaʊərz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bowing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鞠躬；弯腰行礼",
+          "en": "the act of bending the head or upper body forward as a sign of respect or greeting"
+        },
+        "sentences": [
+          {
+            "en": "The bowing at the end of the show was very polite.",
+            "role": "basic",
+            "zh": "演出结束时的鞠躬非常有礼貌。"
+          },
+          {
+            "en": "In some cultures, bowing is a common way to show respect when meeting someone.",
+            "role": "ext",
+            "zh": "在一些文化中，鞠躬是见面时表达尊重的常见方式。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊɪŋ/",
+      "us": "/ˈboʊɪŋ/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bowl": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "碗",
+          "en": "a round deep dish for food"
+        },
+        "sentences": [
+          {
+            "en": "I put soup in the bowl.",
+            "role": "basic",
+            "zh": "我把汤盛在碗里。"
+          },
+          {
+            "en": "Serving meals in smaller bowls may help people control portions and reduce unnecessary food waste.",
+            "role": "ext",
+            "zh": "用较小的碗盛饭可能有助于人们控制食量，减少不必要的食物浪费。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bəʊl/",
+      "us": "/boʊl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "bowled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "投球（bowl 的过去式/过去分词）",
+          "en": "past tense and past participle of bowl; threw a ball in a game such as cricket or bowling"
+        },
+        "sentences": [
+          {
+            "en": "He bowled the ball to his friend.",
+            "role": "basic",
+            "zh": "他把球投给了他的朋友。"
+          },
+          {
+            "en": "She bowled a perfect strike in the final round of the tournament.",
+            "role": "ext",
+            "zh": "她在锦标赛的最后一轮投出了一个完美的全中。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bəʊld/",
+      "us": "/boʊld/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bowler": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（板球）投球手；圆顶高帽",
+          "en": "a cricket player who bowls the ball; a hard, rounded hat with a narrow brim"
+        },
+        "sentences": [
+          {
+            "en": "The bowler threw the ball very fast.",
+            "role": "basic",
+            "zh": "投球手把球投得非常快。"
+          },
+          {
+            "en": "He wore a black bowler hat to the formal event.",
+            "role": "ext",
+            "zh": "他戴着一顶黑色圆顶高帽去参加正式活动。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊlə(r)/",
+      "us": "/ˈboʊlər/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bowlers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "保龄球手；滚木球者（bowler 的复数）",
+          "en": "people who play bowls or bowling; plural of bowler"
+        },
+        "sentences": [
+          {
+            "en": "The bowlers are practicing at the club today.",
+            "role": "basic",
+            "zh": "保龄球手们今天在俱乐部练习。"
+          },
+          {
+            "en": "Several experienced bowlers joined the tournament and competed for the final prize.",
+            "role": "ext",
+            "zh": "几位经验丰富的保龄球手参加了锦标赛，争夺最终奖项。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊləz/",
+      "us": "/ˈboʊlərz/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bowlful": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一碗之量；一满碗",
+          "en": "the amount that a bowl can hold"
+        },
+        "sentences": [
+          {
+            "en": "She ate a bowlful of rice for lunch.",
+            "role": "basic",
+            "zh": "她午饭吃了一碗米饭。"
+          },
+          {
+            "en": "The recipe calls for a bowlful of fresh strawberries, washed and sliced.",
+            "role": "ext",
+            "zh": "这个食谱需要一满碗新鲜草莓，洗净并切片。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊlfʊl/",
+      "us": "/ˈboʊlfʊl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bowlfuls": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "满碗的量（bowlful 的复数）",
+          "en": "the amount that a bowl can hold; plural of bowlful"
+        },
+        "sentences": [
+          {
+            "en": "She ate two bowlfuls of rice.",
+            "role": "basic",
+            "zh": "她吃了两碗米饭。"
+          },
+          {
+            "en": "The recipe calls for three bowlfuls of flour and a little salt.",
+            "role": "ext",
+            "zh": "这个食谱需要三碗面粉和少许盐。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊlfʊlz/",
+      "us": "/ˈboʊlfʊlz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bowling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "保龄球",
+          "en": "a game of rolling a ball to knock down pins"
+        },
+        "sentences": [
+          {
+            "en": "We go bowling on Saturday.",
+            "role": "basic",
+            "zh": "我们星期六去打保龄球。"
+          },
+          {
+            "en": "Leisure centres offering activities such as bowling can encourage social interaction among people of different ages.",
+            "role": "ext",
+            "zh": "提供保龄球等活动的休闲中心能够促进不同年龄人群之间的社交互动。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊlɪŋ/",
+      "us": "/ˈboʊlɪŋ/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "bowls": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "碗（复数）",
+          "en": "plural of bowl; deep, round containers used for food or liquids"
+        },
+        "sentences": [
+          {
+            "en": "There are three bowls on the table.",
+            "role": "basic",
+            "zh": "桌上有三个碗。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bəʊlz/",
+      "us": "/boʊlz/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bowman": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "弓箭手",
+          "en": "a person who shoots with a bow and arrows"
+        },
+        "sentences": [
+          {
+            "en": "The bowman shot an arrow at the target.",
+            "role": "basic",
+            "zh": "弓箭手向靶子射了一箭。"
+          },
+          {
+            "en": "In the old story, a skilled bowman defended the village from the hill.",
+            "role": "ext",
+            "zh": "在那个古老的故事里，一名技艺娴熟的弓箭手从山上保卫村庄。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊmən/",
+      "us": "/ˈboʊmən/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bows": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "弓（bow 的复数）",
+          "en": "plural of bow; curved weapons or curved parts used for shooting arrows or tying things"
+        },
+        "sentences": [
+          {
+            "en": "The children made two bows from thin branches.",
+            "role": "basic",
+            "zh": "孩子们用细树枝做了两把弓。"
+          },
+          {
+            "en": "In the museum, several old bows were displayed beside arrows and leather quivers.",
+            "role": "ext",
+            "zh": "博物馆里，几把旧弓与箭和皮箭袋一起展出。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baʊz/"
+    },
+    "topic": "history",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bowsprit": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "船首斜桅",
+          "en": "a long pole that sticks out from the front of a sailing ship"
+        },
+        "sentences": [
+          {
+            "en": "The bowsprit points forward from the front of the ship.",
+            "role": "basic",
+            "zh": "船首斜桅从船头向前伸出。"
+          },
+          {
+            "en": "The sailors tightened the ropes attached to the bowsprit before the storm arrived.",
+            "role": "ext",
+            "zh": "暴风雨来临前，水手们拉紧了系在船首斜桅上的绳索。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊsprɪt/",
+      "us": "/ˈboʊsprɪt/"
+    },
+    "topic": "travel",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bowstring": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "弓弦",
+          "en": "the string of a bow, used to shoot arrows"
+        },
+        "sentences": [
+          {
+            "en": "He pulled the bowstring back and aimed at the target.",
+            "role": "basic",
+            "zh": "他拉紧弓弦，瞄准靶子。"
+          },
+          {
+            "en": "Before the archery lesson, the coach checked every bowstring for wear and replaced the one that looked frayed.",
+            "role": "ext",
+            "zh": "射箭课前，教练检查了每根弓弦的磨损情况，并更换了那根看起来已经起毛的弓弦。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊstrɪŋ/",
+      "us": "/ˈboʊstrɪŋ/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bowtie": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蝴蝶结领带",
+          "en": "a narrow piece of cloth tied in a bow and worn around the neck, especially with formal clothes"
+        },
+        "sentences": [
+          {
+            "en": "He wore a black bowtie to the party.",
+            "role": "basic",
+            "zh": "他戴着一条黑色蝴蝶结领带去参加聚会。"
+          },
+          {
+            "en": "Before the interview, she checked her bowtie in the mirror and straightened her jacket.",
+            "role": "ext",
+            "zh": "面试前，她对着镜子检查了蝴蝶结领带，并整理好外套。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊtaɪ/",
+      "us": "/ˈboʊtaɪ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

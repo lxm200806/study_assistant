@@ -1,0 +1,355 @@
+{
+  "box": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "盒子；箱子",
+          "en": "a container with four sides and usually a lid"
+        },
+        "sentences": [
+          {
+            "en": "She put the books in a box.",
+            "role": "basic",
+            "zh": "她把书放进一个盒子里。"
+          },
+          {
+            "en": "Retailers can reduce packaging waste by choosing a box that closely matches the size of each product.",
+            "role": "ext",
+            "zh": "零售商可以选择与每件商品大小相近的箱子，以减少包装浪费。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "把…装箱；把…装入盒中",
+          "en": "to put something into a box"
+        },
+        "sentences": [
+          {
+            "en": "Please box these toys before we move.",
+            "role": "basic",
+            "zh": "我们搬家前请把这些玩具装箱。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bɒks/",
+      "us": "/bɑːks/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "boxcar": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（铁路上的）棚车，货车车厢",
+          "en": "a railway car with a roof and sliding doors, used for carrying goods"
+        },
+        "sentences": [
+          {
+            "en": "A long boxcar stood on the track.",
+            "role": "basic",
+            "zh": "一节长长的棚车停在铁轨上。"
+          },
+          {
+            "en": "The workers loaded the boxcar with sacks of grain before the train left.",
+            "role": "ext",
+            "zh": "火车出发前，工人们把一袋袋粮食装进了棚车。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒkskɑː(r)/",
+      "us": "/ˈbɑːkskɑːr/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boxcars": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "棚车（复数）；有盖货车车厢",
+          "en": "covered railway freight cars, especially in the plural"
+        },
+        "sentences": [
+          {
+            "en": "The train has ten boxcars.",
+            "role": "basic",
+            "zh": "这列火车有十节棚车。"
+          },
+          {
+            "en": "Workers loaded the boxcars with grain before the train left the station.",
+            "role": "ext",
+            "zh": "火车离站前，工人们把谷物装进了棚车。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒkskɑːz/",
+      "us": "/ˈbɑːkskɑːrz/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boxed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被装箱的；盒装的",
+          "en": "packed or sold in a box"
+        },
+        "sentences": [
+          {
+            "en": "The boxed tea is easy to carry.",
+            "role": "basic",
+            "zh": "盒装茶叶便于携带。"
+          },
+          {
+            "en": "The shop sells boxed chocolates as gifts.",
+            "role": "ext",
+            "zh": "这家店出售盒装巧克力作为礼物。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒkst/",
+      "us": "/ˈbɑːkst/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boxer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拳击手",
+          "en": "someone who participates in the sport of boxing"
+        },
+        "sentences": [
+          {
+            "en": "The boxer trained in the gym.",
+            "role": "basic",
+            "zh": "这位拳击手在健身房训练。"
+          },
+          {
+            "en": "A professional boxer needs disciplined training and adequate recovery time to maintain both performance and long-term health.",
+            "role": "ext",
+            "zh": "职业拳击运动员需要有规律的训练和充分的恢复时间，以保持竞技状态和长期健康。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒksə/",
+      "us": "/ˈbɑːksər/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "boxers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拳击手（boxer 的复数）",
+          "en": "people who fight as a sport, wearing gloves"
+        },
+        "sentences": [
+          {
+            "en": "The two boxers shook hands before the fight.",
+            "role": "basic",
+            "zh": "两名拳击手在比赛前握了手。"
+          },
+          {
+            "en": "The young boxers trained hard every morning to improve their speed and strength.",
+            "role": "ext",
+            "zh": "这些年轻拳击手每天早上刻苦训练，以提高速度和力量。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒksəz/",
+      "us": "/ˈbɑːksərz/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boxes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "箱子，盒子（box 的复数）",
+          "en": "plural of box; containers, usually with flat sides, used for storing or carrying things"
+        },
+        "sentences": [
+          {
+            "en": "There are three boxes on the table.",
+            "role": "basic",
+            "zh": "桌子上有三个盒子。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒksɪz/",
+      "us": "/ˈbɑːksɪz/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boxing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拳击（运动）",
+          "en": "a sport in which two people fight each other with padded gloves"
+        },
+        "sentences": [
+          {
+            "en": "He learns boxing at the gym.",
+            "role": "basic",
+            "zh": "他在健身房学习拳击。"
+          },
+          {
+            "en": "Boxing requires speed, strength, and quick decision-making.",
+            "role": "ext",
+            "zh": "拳击需要速度、力量和快速决策能力。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒksɪŋ/",
+      "us": "/ˈbɑːksɪŋ/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "boxoffice": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "票房；售票处",
+          "en": "the place where tickets are sold, or the total amount of money earned by a film or show"
+        },
+        "sentences": [
+          {
+            "en": "The box office is next to the main entrance.",
+            "role": "basic",
+            "zh": "售票处就在正门旁边。"
+          },
+          {
+            "en": "The film broke box office records in its first week.",
+            "role": "ext",
+            "zh": "这部电影上映第一周就打破了票房纪录。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒks ˌɒfɪs/",
+      "us": "/ˈbɑːks ˌɔːfɪs/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boxwood": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "黄杨木；黄杨木料",
+          "en": "the hard, pale wood of the boxwood tree, or the tree itself"
+        },
+        "sentences": [
+          {
+            "en": "This small box is made of boxwood.",
+            "role": "basic",
+            "zh": "这个小盒子是用黄杨木做的。"
+          },
+          {
+            "en": "The craftsman carved the fine details into a piece of boxwood.",
+            "role": "ext",
+            "zh": "工匠在一块黄杨木上雕刻出精细的细节。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒkswʊd/",
+      "us": "/ˈbɑkswʊd/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boxy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "方形的；四四方方的",
+          "en": "shaped like a box; having a square, angular form"
+        },
+        "sentences": [
+          {
+            "en": "The old car has a boxy shape.",
+            "role": "basic",
+            "zh": "那辆旧车外形四四方方的。"
+          },
+          {
+            "en": "The new apartment building looks boxy and lacks any decorative details.",
+            "role": "ext",
+            "zh": "这栋新公寓楼看起来方方正正的，没有任何装饰细节。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒksi/",
+      "us": "/ˈbɑksi/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

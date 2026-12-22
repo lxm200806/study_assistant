@@ -1,0 +1,64 @@
+{
+  "tv": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电视（television 的缩写）",
+          "en": "abbreviation for television; a television set or television broadcasting"
+        },
+        "sentences": [
+          {
+            "en": "We watched the news on TV.",
+            "role": "basic",
+            "zh": "我们在电视上看了新闻。"
+          },
+          {
+            "en": "The interview will be shown on TV tonight.",
+            "role": "ext",
+            "zh": "这次采访今晚将在电视上播出。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtiːˈviː/",
+      "us": "/ˌtiːˈviː/"
+    },
+    "topic": "media",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "tvs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电视机（复数）",
+          "en": "plural of TV; television sets"
+        },
+        "sentences": [
+          {
+            "en": "The shop sells TVs and radios.",
+            "role": "basic",
+            "zh": "这家店卖电视机和收音机。"
+          },
+          {
+            "en": "Many families now have smart TVs that can connect to the internet.",
+            "role": "ext",
+            "zh": "现在许多家庭都有可以连接互联网的智能电视。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌtiː ˈviːz/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

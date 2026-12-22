@@ -1,0 +1,95 @@
+{
+  "caesar": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "凯撒（古罗马政治家、军事将领，罗马帝国的奠基者）",
+          "en": "Caesar (a Roman general and statesman, and a founder of the Roman Empire)"
+        },
+        "sentences": [
+          {
+            "en": "Caesar was a famous Roman leader.",
+            "role": "basic",
+            "zh": "凯撒是一位著名的罗马领袖。"
+          },
+          {
+            "en": "Historians often study Caesar's rise to power to understand how the Roman Republic changed.",
+            "role": "ext",
+            "zh": "历史学家常常研究凯撒的崛起，以理解罗马共和国是如何发生变化的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsiːzə/",
+      "us": "/ˈsiːzər/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "caesarean": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "剖宫产术；剖腹产手术",
+          "en": "a surgical operation in which a baby is delivered through a cut in the mother's abdomen"
+        },
+        "sentences": [
+          {
+            "en": "She had a caesarean because the baby was in a difficult position.",
+            "role": "basic",
+            "zh": "因为胎儿位置不好，她做了剖宫产。"
+          },
+          {
+            "en": "The doctor explained that a caesarean might be safer for both the mother and the baby in this case.",
+            "role": "ext",
+            "zh": "医生解释说，在这种情况下，剖宫产对母亲和婴儿可能都更安全。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɪˈzeəriən/",
+      "us": "/sɪˈzeriən/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "caesareans": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "剖腹产（手术）",
+          "en": "surgical operations in which a baby is delivered through a cut in the mother's abdomen"
+        },
+        "sentences": [
+          {
+            "en": "Caesareans are sometimes necessary to save the mother and baby.",
+            "role": "basic",
+            "zh": "有时为了挽救母亲和婴儿，剖腹产是必要的。"
+          },
+          {
+            "en": "The hospital reported that the number of caesareans had risen sharply over the past decade.",
+            "role": "ext",
+            "zh": "该医院报告称，过去十年间剖腹产的数量大幅上升。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsiːzəriənz/",
+      "us": "/ˈsɪzəriənz/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

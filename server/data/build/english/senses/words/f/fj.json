@@ -1,0 +1,64 @@
+{
+  "fjord": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "(尤指挪威海岸边的)峡湾",
+          "en": "a long, narrow sea inlet between steep cliffs, especially in Norway"
+        },
+        "sentences": [
+          {
+            "en": "The fjord is very deep and narrow.",
+            "role": "basic",
+            "zh": "这个峡湾又深又窄。"
+          },
+          {
+            "en": "We took a boat through the fjord and watched the cliffs rise on both sides.",
+            "role": "ext",
+            "zh": "我们乘船穿过峡湾，看着两侧的悬崖高耸而起。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/fjɔːd/",
+      "us": "/fjɔːrd/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fjords": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "峡湾（复数；尤指挪威等地的狭长海湾）",
+          "en": "long, narrow sea inlets between steep cliffs, especially in Norway"
+        },
+        "sentences": [
+          {
+            "en": "Norway is famous for its beautiful fjords.",
+            "role": "basic",
+            "zh": "挪威以其美丽的峡湾而闻名。"
+          },
+          {
+            "en": "The cruise ship sailed slowly through the deep fjords, giving passengers a close view of the steep cliffs.",
+            "role": "ext",
+            "zh": "游轮缓缓驶过深邃的峡湾，让乘客近距离欣赏陡峭的悬崖。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɔːdz/",
+      "us": "/ˈfɔːrdz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

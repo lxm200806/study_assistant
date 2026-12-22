@@ -1,0 +1,7201 @@
+{
+  "fuchsia": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "倒挂金钟；紫红色",
+          "en": "a plant with hanging bell-shaped flowers, or a bright purplish-red color"
+        },
+        "sentences": [
+          {
+            "en": "She planted a fuchsia by the front door.",
+            "role": "basic",
+            "zh": "她在前门旁种了一株倒挂金钟。"
+          },
+          {
+            "en": "The garden was full of fuchsias in bright pink and purple.",
+            "role": "ext",
+            "zh": "花园里开满了亮粉色和紫色的倒挂金钟。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfjuːʃə/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fuchsias": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "倒挂金钟（花）；灯笼海棠",
+          "en": "a plant with hanging, bell-shaped flowers, often pink, purple, or red"
+        },
+        "sentences": [
+          {
+            "en": "The garden is full of fuchsias.",
+            "role": "basic",
+            "zh": "花园里开满了倒挂金钟。"
+          },
+          {
+            "en": "She hung a basket of fuchsias by the front door, and their purple and pink flowers brightened the whole entrance.",
+            "role": "ext",
+            "zh": "她在家门口挂了一篮倒挂金钟，紫粉色的花朵让整个入口都亮丽起来。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfjuːʃəz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fuck": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（粗俗）性交；操；滚开；搞砸",
+          "en": "(vulgar) to have sex with; to ruin or mess up; used in imperative to tell someone to go away"
+        },
+        "sentences": [
+          {
+            "en": "He told the rude driver to fuck off.",
+            "role": "basic",
+            "zh": "他叫那个无礼的司机滚开。"
+          },
+          {
+            "en": "The technician managed to fuck up the whole system by deleting the wrong file.",
+            "role": "ext",
+            "zh": "那个技术员删错了文件，把整个系统都搞砸了。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "（粗俗）性交；性伴侣；蹩脚货；没用的东西",
+          "en": "(vulgar) an act of sexual intercourse; a sexual partner; a worthless or contemptible person or thing"
+        },
+        "sentences": [
+          {
+            "en": "That old car is a total fuck.",
+            "role": "basic",
+            "zh": "那辆旧车真是个破玩意儿。"
+          },
+          {
+            "en": "He called his broken laptop a useless fuck and threw it in the bin.",
+            "role": "ext",
+            "zh": "他骂那台坏掉的笔记本电脑是个没用的破烂，然后把它扔进了垃圾桶。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "（粗俗）滚；他妈的（表示愤怒、惊讶等）",
+          "en": "(vulgar) used to express anger, surprise, or frustration; go away"
+        },
+        "sentences": [
+          {
+            "en": "Fuck! I forgot my keys again.",
+            "role": "basic",
+            "zh": "他妈的！我又忘带钥匙了。"
+          },
+          {
+            "en": "Fuck, I can't believe I missed the last train home.",
+            "role": "ext",
+            "zh": "该死，我真不敢相信我错过了回家的末班车。"
+          }
+        ],
+        "pos": "int."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/fʌk/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fucked": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（粗俗）搞砸了的；完蛋了的；糟透了的",
+          "en": "(vulgar) ruined, in serious trouble, or in a very bad state"
+        },
+        "sentences": [
+          {
+            "en": "The plan is completely fucked now.",
+            "role": "basic",
+            "zh": "这个计划现在彻底完蛋了。"
+          },
+          {
+            "en": "After the server crashed during the launch, the whole team knew the schedule was fucked.",
+            "role": "ext",
+            "zh": "发布期间服务器崩溃后，整个团队都知道进度安排彻底泡汤了。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "（粗俗）fuck 的过去式和过去分词；搞砸；性交",
+          "en": "(vulgar) past tense and past participle of fuck; to ruin or have sex with"
+        },
+        "sentences": [
+          {
+            "en": "He fucked up the whole project.",
+            "role": "basic",
+            "zh": "他把整个项目搞砸了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/fʌkt/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fucker": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "混蛋；蠢货（粗俗冒犯语，慎用）",
+          "en": "a very offensive swear word used to insult someone"
+        },
+        "sentences": [
+          {
+            "en": "That fucker just took my parking space.",
+            "role": "basic",
+            "zh": "那个混蛋刚抢了我的停车位。"
+          },
+          {
+            "en": "He called the driver a fucker after the near miss, but later apologized.",
+            "role": "ext",
+            "zh": "差点撞车后，他骂那个司机是混蛋，但后来道了歉。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʌkə(r)/",
+      "us": "/ˈfʌkɚ/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fuckers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "混蛋们；讨厌鬼们（粗俗用语，表示强烈的不满或蔑视）",
+          "en": "a vulgar plural term used to express strong anger or contempt toward people"
+        },
+        "sentences": [
+          {
+            "en": "Those fuckers broke my window.",
+            "role": "basic",
+            "zh": "那些混蛋把我的窗户打破了。"
+          },
+          {
+            "en": "He shouted at the fuckers who had blocked the road and made him late for work.",
+            "role": "ext",
+            "zh": "他冲着那些堵住道路、害他上班迟到的混蛋大喊。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʌkəz/",
+      "us": "/ˈfʌkərz/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fucking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（粗俗）他妈的；该死的；操的",
+          "en": "vulgar slang used to emphasize anger, annoyance, or intensity"
+        },
+        "sentences": [
+          {
+            "en": "That fucking noise is driving me crazy.",
+            "role": "basic",
+            "zh": "那该死的噪音快把我逼疯了。"
+          },
+          {
+            "en": "He was so fucking tired after the night shift that he fell asleep on the bus.",
+            "role": "ext",
+            "zh": "夜班之后他累得要命，在公交车上睡着了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌkɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fucks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "粗话，表示愤怒、不满或轻蔑（通常被视为不礼貌或冒犯性）",
+          "en": "vulgar slang used to express anger, annoyance, or contempt; often offensive"
+        },
+        "sentences": [
+          {
+            "en": "He shouted \"fucks\" when he dropped his phone.",
+            "role": "basic",
+            "zh": "他手机掉地上时骂了一声“fucks”。"
+          },
+          {
+            "en": "The coach was furious and muttered \"fucks\" under his breath after the referee's decision.",
+            "role": "ext",
+            "zh": "裁判判罚后，教练非常愤怒，低声骂了句“fucks”。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/fʌks/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fuddled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指因饮酒而）头脑不清的，醉醺醺的",
+          "en": "confused and unable to think clearly, especially because of drinking alcohol"
+        },
+        "sentences": [
+          {
+            "en": "He was too fuddled to answer the question.",
+            "role": "basic",
+            "zh": "他头脑太不清醒，回答不了这个问题。"
+          },
+          {
+            "en": "After a long night of drinking, he felt fuddled and could not remember where he had left his keys.",
+            "role": "ext",
+            "zh": "喝了一整晚酒后，他头脑昏沉，记不起把钥匙放在哪里了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌdld/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fuddy-duddies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "老古板；守旧的人",
+          "en": "a person who is old-fashioned and dislikes new ideas or ways of doing things"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather is a bit of a fuddy-duddy about clothes.",
+            "role": "basic",
+            "zh": "我爷爷在穿着方面有点老古板。"
+          },
+          {
+            "en": "Some young people see him as a fuddy-duddy because he refuses to use social media.",
+            "role": "ext",
+            "zh": "一些年轻人觉得他是个老古板，因为他拒绝使用社交媒体。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌdiˌdʌdi/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fuddy-duddy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "老古板；老古董（指思想保守、不愿接受新事物的人）",
+          "en": "a person who is old-fashioned and dislikes new ideas or ways of doing things"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather is a bit of a fuddy-duddy, but he is very kind.",
+            "role": "basic",
+            "zh": "我爷爷有点老古板，但他很和善。"
+          },
+          {
+            "en": "Some young people dismiss anyone who prefers paper books as a fuddy-duddy, but I think old habits can be useful.",
+            "role": "ext",
+            "zh": "有些年轻人把任何偏爱纸质书的人都看作老古董，但我认为旧习惯也可能有用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʌdi dʌdi/",
+      "us": "/ˈfʌdiˌdʌdi/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fudge": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乳脂软糖",
+          "en": "a soft sweet made from sugar, butter, and milk"
+        },
+        "sentences": [
+          {
+            "en": "She packed fudge for the long trip.",
+            "role": "basic",
+            "zh": "她为长途旅行打包了乳脂软糖。"
+          },
+          {
+            "en": "The homemade fudge was rich and creamy.",
+            "role": "ext",
+            "zh": "自制的乳脂软糖浓郁顺滑。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/fʌdʒ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "fudged": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "篡改的；捏造的；含糊其辞的",
+          "en": "altered or invented in a dishonest or unclear way"
+        },
+        "sentences": [
+          {
+            "en": "The fudged figures made the report hard to trust.",
+            "role": "basic",
+            "zh": "被篡改的数据让这份报告难以令人信任。"
+          },
+          {
+            "en": "After the manager was caught using fudged sales numbers, the company promised to review its reporting process.",
+            "role": "ext",
+            "zh": "经理被发现使用捏造的销售数据后，公司承诺审查其报告流程。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌdʒd/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fudges": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（非正式）含糊其词；敷衍；回避（问题）",
+          "en": "to avoid giving a clear or direct answer; to be vague or evasive"
+        },
+        "sentences": [
+          {
+            "en": "He always fudges when you ask him about his plans.",
+            "role": "basic",
+            "zh": "你一问他的计划，他总是含糊其词。"
+          },
+          {
+            "en": "The manager fudges the figures whenever the board asks for exact numbers.",
+            "role": "ext",
+            "zh": "每当董事会要求确切数字时，经理就对数据含糊其词。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌdʒɪz/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fudging": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "含糊其辞；敷衍；篡改（数据等）",
+          "en": "the act of avoiding a clear answer or changing facts or figures in a dishonest way"
+        },
+        "sentences": [
+          {
+            "en": "The report was criticized for fudging the numbers.",
+            "role": "basic",
+            "zh": "这份报告因篡改数据而受到批评。"
+          },
+          {
+            "en": "Stop fudging the issue and tell us what really happened.",
+            "role": "ext",
+            "zh": "别再含糊其辞了，告诉我们到底发生了什么。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌdʒɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fuel": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "燃料",
+          "en": "a substance that is burned to produce heat or power"
+        },
+        "sentences": [
+          {
+            "en": "The bus needs fuel for the long trip.",
+            "role": "basic",
+            "zh": "这辆公交车长途行驶需要燃料。"
+          },
+          {
+            "en": "Growing demand for private cars may fuel air pollution unless governments promote cleaner alternatives.",
+            "role": "ext",
+            "zh": "除非政府推广更清洁的替代出行方式，否则私家车需求的增长可能加剧空气污染。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfjuːəl/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "fuelled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "给…加燃料；为…提供燃料；激起，助长（情绪、争论等）",
+          "en": "past tense and past participle of fuel: to supply with fuel; to make a feeling, argument, etc. stronger"
+        },
+        "sentences": [
+          {
+            "en": "The truck was fuelled before the long trip.",
+            "role": "basic",
+            "zh": "卡车在长途旅行前加满了燃料。"
+          },
+          {
+            "en": "The rising cost of living has fuelled public anger.",
+            "role": "ext",
+            "zh": "生活成本上升激起了公众的愤怒。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfjuːld/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fuelling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "给……加油；为……提供燃料（fuel 的现在分词形式）",
+          "en": "the present participle of fuel; supplying something with fuel"
+        },
+        "sentences": [
+          {
+            "en": "The truck is fuelling at the station.",
+            "role": "basic",
+            "zh": "卡车正在加油站加油。"
+          },
+          {
+            "en": "Rising demand for electricity is fuelling investment in renewable energy.",
+            "role": "ext",
+            "zh": "电力需求的增长正在推动对可再生能源的投资。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfjuːəlɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fuels": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "燃料（fuel 的复数）",
+          "en": "substances such as coal, gas, or oil that are burned to produce heat or power"
+        },
+        "sentences": [
+          {
+            "en": "Cars need fuels like petrol or diesel to run.",
+            "role": "basic",
+            "zh": "汽车需要汽油或柴油等燃料才能行驶。"
+          },
+          {
+            "en": "Many countries are trying to reduce their dependence on fossil fuels.",
+            "role": "ext",
+            "zh": "许多国家正努力减少对化石燃料的依赖。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfjuːəlz/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fug": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "污浊空气；闷滞空气",
+          "en": "stale, stuffy air in a room"
+        },
+        "sentences": [
+          {
+            "en": "The fug in the room made me feel sleepy.",
+            "role": "basic",
+            "zh": "房间里的闷浊空气让我感到困倦。"
+          },
+          {
+            "en": "After the meeting, the fug in the small office was so thick that we opened all the windows.",
+            "role": "ext",
+            "zh": "会议结束后，小办公室里的闷浊空气浓得我们只好把所有窗户都打开了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/fʌɡ/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fugitive": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "逃犯；逃亡者",
+          "en": "a person who is running away, especially from the police or the law"
+        },
+        "sentences": [
+          {
+            "en": "Police caught the fugitive at last.",
+            "role": "basic",
+            "zh": "警方最终抓住了那名逃犯。"
+          },
+          {
+            "en": "The fugitive crossed the border before dawn to avoid arrest.",
+            "role": "ext",
+            "zh": "那名逃犯在黎明前越过边境以逃避逮捕。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfjuːdʒətɪv/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "fugitives": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "逃亡者；逃犯",
+          "en": "a person who is running away, especially from the police or the law"
+        },
+        "sentences": [
+          {
+            "en": "The police are looking for two fugitives.",
+            "role": "basic",
+            "zh": "警方正在寻找两名逃犯。"
+          },
+          {
+            "en": "The fugitives hid in a small village for several weeks before they were caught.",
+            "role": "ext",
+            "zh": "这些逃犯在一个小村庄里躲藏了几周，之后才被抓获。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfjuːdʒɪtɪv/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fugue": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "赋格曲",
+          "en": "a piece of music in which a main theme is repeated by different voices"
+        },
+        "sentences": [
+          {
+            "en": "The pianist played a short fugue for the class.",
+            "role": "basic",
+            "zh": "钢琴家为全班演奏了一首简短的赋格曲。"
+          },
+          {
+            "en": "In the final movement, the composer builds a complex fugue from a simple melody.",
+            "role": "ext",
+            "zh": "在最后一个乐章中，作曲家以一个简单的旋律构建出复杂的赋格曲。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/fjuːɡ/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fugues": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "赋格曲（一种复调音乐形式）",
+          "en": "a piece of music in which a theme is repeated and developed by different voices"
+        },
+        "sentences": [
+          {
+            "en": "The pianist played a short fugue by Bach.",
+            "role": "basic",
+            "zh": "这位钢琴家演奏了一首巴赫的短赋格曲。"
+          },
+          {
+            "en": "In the final movement, the composer weaves several themes into a complex fugue.",
+            "role": "ext",
+            "zh": "在最后一个乐章中，作曲家将几个主题交织成一首复杂的赋格曲。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/fjuːɡ/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fulcrum": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "支点；支柱",
+          "en": "a point on which a lever turns or rests; a central point that supports something"
+        },
+        "sentences": [
+          {
+            "en": "The fulcrum is the point where the lever turns.",
+            "role": "basic",
+            "zh": "支点是杠杆转动的点。"
+          },
+          {
+            "en": "In this experiment, the ruler rests on a small fulcrum in the middle.",
+            "role": "ext",
+            "zh": "在这个实验中，尺子放在中间的一个小支点上。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʊlkrəm/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fulfil": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "履行；完成",
+          "en": "to do what a duty, promise, or agreement requires"
+        },
+        "sentences": [
+          {
+            "en": "She fulfilled her promise and repaired my bicycle.",
+            "role": "basic",
+            "zh": "她履行了承诺，修好了我的自行车。"
+          },
+          {
+            "en": "Public libraries fulfil an important social role by providing free access to information and learning resources.",
+            "role": "ext",
+            "zh": "公共图书馆通过免费提供信息和学习资源，发挥着重要的社会作用。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/fʊlˈfɪl/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "fulfill": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "实现；履行；满足",
+          "en": "to achieve or carry out something desired, promised, or required; to satisfy a need or condition"
+        },
+        "sentences": [
+          {
+            "en": "She worked hard to fulfill her dream.",
+            "role": "basic",
+            "zh": "她努力工作以实现自己的梦想。"
+          },
+          {
+            "en": "The company must fulfill its legal obligations to protect customer data.",
+            "role": "ext",
+            "zh": "公司必须履行保护客户数据的法律义务。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/fʊlˈfɪl/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "fulfilled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "感到满足的；有成就感的；实现的",
+          "en": "happy and satisfied because you feel you are doing something useful or have achieved something"
+        },
+        "sentences": [
+          {
+            "en": "She feels fulfilled in her new job.",
+            "role": "basic",
+            "zh": "她在新工作中感到很有成就感。"
+          },
+          {
+            "en": "After years of volunteering, he felt more fulfilled than he had ever expected.",
+            "role": "ext",
+            "zh": "多年志愿服务之后，他感到的满足感超出了自己的预期。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/fʊlˈfɪld/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fulfilling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "让人感觉有意义的；令人满足的",
+          "en": "making you feel happy and satisfied because you are doing something useful or important"
+        },
+        "sentences": [
+          {
+            "en": "Teaching children is a fulfilling job.",
+            "role": "basic",
+            "zh": "教孩子是一份让人感到满足的工作。"
+          },
+          {
+            "en": "After years of volunteering, she found the work deeply fulfilling.",
+            "role": "ext",
+            "zh": "做了多年志愿服务后，她觉得这份工作非常有意义。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "履行；实现（fulfill 的现在分词形式）",
+          "en": "the present participle of fulfill; carrying out or achieving something"
+        },
+        "sentences": [
+          {
+            "en": "She is fulfilling her promise to help her neighbor.",
+            "role": "basic",
+            "zh": "她正在履行帮助邻居的承诺。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/fʊlˈfɪlɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fulfillment": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "满足感；成就感",
+          "en": "A feeling of satisfaction from doing something meaningful"
+        },
+        "sentences": [
+          {
+            "en": "She finds fulfillment in teaching children to swim.",
+            "role": "basic",
+            "zh": "教孩子游泳让她获得满足感。"
+          },
+          {
+            "en": "For many employees, personal fulfillment matters as much as financial security when choosing a career.",
+            "role": "ext",
+            "zh": "对许多员工来说，择业时个人满足感与经济保障同样重要。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/fʊlˈfɪlmənt/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "word-atlas"
+  },
+  "fulfills": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "满足（需求、期望等）；实现（诺言、义务等）",
+          "en": "to satisfy a need or expectation; to carry out a promise or duty"
+        },
+        "sentences": [
+          {
+            "en": "This job fulfills her dream of helping others.",
+            "role": "basic",
+            "zh": "这份工作实现了她帮助他人的梦想。"
+          },
+          {
+            "en": "The new library fulfills the community's long-standing need for a quiet study space.",
+            "role": "ext",
+            "zh": "新图书馆满足了社区长期以来对安静学习空间的需求。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/fʊlˈfɪlz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fulfilment": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "实现；履行；满足感",
+          "en": "the act of achieving or completing something; a feeling of satisfaction from doing so"
+        },
+        "sentences": [
+          {
+            "en": "She found great fulfilment in her work.",
+            "role": "basic",
+            "zh": "她在工作中获得了很大的满足感。"
+          },
+          {
+            "en": "The fulfilment of the project depended on careful planning and cooperation.",
+            "role": "ext",
+            "zh": "这个项目的完成取决于周密的计划和合作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/fʊlˈfɪlmənt/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fulfils": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "满足；实现；完成",
+          "en": "to satisfy a need or wish, or to achieve or complete something"
+        },
+        "sentences": [
+          {
+            "en": "She fulfils her promise to help her friend.",
+            "role": "basic",
+            "zh": "她履行了帮助朋友的承诺。"
+          },
+          {
+            "en": "The new library fulfils the community's need for a quiet study space.",
+            "role": "ext",
+            "zh": "新图书馆满足了社区对安静学习空间的需求。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/fʊlˈfɪlz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "full": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "满的；充满的",
+          "en": "holding as much as possible; containing a lot"
+        },
+        "sentences": [
+          {
+            "en": "The bottle is full of water.",
+            "role": "basic",
+            "zh": "瓶子里装满了水。"
+          },
+          {
+            "en": "Governments should publish the full results of environmental studies so that citizens can make informed decisions.",
+            "role": "ext",
+            "zh": "政府应公布环境研究的完整结果，以便公民作出知情决策。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/fʊl/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "full-back": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（足球或橄榄球中的）边后卫；防守后卫",
+          "en": "a defensive player in football or rugby who plays near the side of the field or at the back"
+        },
+        "sentences": [
+          {
+            "en": "The full-back stopped the ball near the corner.",
+            "role": "basic",
+            "zh": "边后卫在角球区附近把球拦住了。"
+          },
+          {
+            "en": "After the injury, the team moved their regular full-back to the bench and brought on a younger player.",
+            "role": "ext",
+            "zh": "受伤之后，球队把常规边后卫换到替补席，并派上了一名更年轻的球员。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʊl bæk/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "full-backs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "边后卫（足球中负责边路防守并参与进攻的球员）",
+          "en": "defenders in football who play on the left or right side and help both in defense and attack"
+        },
+        "sentences": [
+          {
+            "en": "The full-backs stayed close to the wingers.",
+            "role": "basic",
+            "zh": "边后卫紧跟着边锋。"
+          },
+          {
+            "en": "Our full-backs pushed forward whenever the team won the ball.",
+            "role": "ext",
+            "zh": "每当球队抢到球，我们的边后卫就向前压上。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʊl bæks/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "full-blooded": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "全力以赴的；热情洋溢的；十足的",
+          "en": "showing great energy, enthusiasm, or commitment; complete and wholehearted"
+        },
+        "sentences": [
+          {
+            "en": "She gave a full-blooded performance that excited the whole audience.",
+            "role": "basic",
+            "zh": "她奉献了一场热情洋溢的演出，让全场观众都很兴奋。"
+          },
+          {
+            "en": "The team made a full-blooded effort to win the final match, even after falling behind early.",
+            "role": "ext",
+            "zh": "即使早早落后，这支球队仍全力以赴争取赢得决赛。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌfʊl ˈblʌdɪd/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "full-blown": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "全面的；完全的；充分发展的",
+          "en": "complete and fully developed; not partial"
+        },
+        "sentences": [
+          {
+            "en": "The doctor said he had a full-blown cold.",
+            "role": "basic",
+            "zh": "医生说他已经得了重感冒。"
+          },
+          {
+            "en": "What began as a small disagreement soon became a full-blown argument.",
+            "role": "ext",
+            "zh": "起初只是小分歧，很快就演变成了一场大争吵。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌfʊl ˈbləʊn/",
+      "us": "/ˌfʊl ˈbloʊn/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "full-bodied": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（酒、咖啡等）醇厚的；浓烈的",
+          "en": "having a rich, strong flavor and a heavy body, especially of wine or coffee"
+        },
+        "sentences": [
+          {
+            "en": "This red wine is full-bodied and goes well with beef.",
+            "role": "basic",
+            "zh": "这款红葡萄酒口感醇厚，很适合搭配牛肉。"
+          },
+          {
+            "en": "The coffee was so full-bodied that a small cup was enough to wake me up.",
+            "role": "ext",
+            "zh": "这咖啡味道非常浓郁，一小杯就足以让我清醒过来。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌfʊl ˈbɒdid/",
+      "us": "/ˌfʊl ˈbɑːdid/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "full-body": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "全身的；涉及全身的",
+          "en": "involving or affecting the whole body"
+        },
+        "sentences": [
+          {
+            "en": "She does a full-body workout every morning.",
+            "role": "basic",
+            "zh": "她每天早上做一次全身锻炼。"
+          },
+          {
+            "en": "The doctor recommended a full-body check-up after the accident.",
+            "role": "ext",
+            "zh": "事故发生后，医生建议做一次全身检查。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌfʊl ˈbɒdi/",
+      "us": "/ˌfʊl ˈbɑːdi/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "full-flavoured": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "味浓的；味道醇厚的",
+          "en": "having a strong, rich, and pleasant taste"
+        },
+        "sentences": [
+          {
+            "en": "This soup is full-flavoured and very tasty.",
+            "role": "basic",
+            "zh": "这汤味道浓郁，非常好喝。"
+          },
+          {
+            "en": "The restaurant is known for its full-flavoured sauces made with fresh herbs.",
+            "role": "ext",
+            "zh": "这家餐厅以用新鲜香草制作的浓郁酱汁而闻名。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌfʊl ˈfleɪvəd/",
+      "us": "/ˌfʊl ˈfleɪvərd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "full-fledged": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "完全成熟的；充分发展的；正式的",
+          "en": "fully developed or established; complete"
+        },
+        "sentences": [
+          {
+            "en": "She is now a full-fledged doctor.",
+            "role": "basic",
+            "zh": "她现在是一名正式的医生。"
+          },
+          {
+            "en": "After years of training, he became a full-fledged member of the research team.",
+            "role": "ext",
+            "zh": "经过多年训练，他成为了研究团队的正式成员。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌfʊl ˈfledʒd/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "full-frontal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "正面全裸的；（批评、攻击等）正面的，直接的，毫不掩饰的",
+          "en": "showing the front of the naked body; (of criticism, attack, etc.) direct and open, without trying to hide anything"
+        },
+        "sentences": [
+          {
+            "en": "The film includes a full-frontal nude scene.",
+            "role": "basic",
+            "zh": "这部电影包含一个正面全裸的镜头。"
+          },
+          {
+            "en": "The newspaper launched a full-frontal attack on the government's new policy.",
+            "role": "ext",
+            "zh": "这家报纸对政府的新政策发起了正面猛烈的抨击。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌfʊl ˈfrʌntl/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "full-grown": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "完全长大的；成年的",
+          "en": "having reached full size or maturity"
+        },
+        "sentences": [
+          {
+            "en": "The puppy is now full-grown.",
+            "role": "basic",
+            "zh": "这只小狗现在已经完全长大了。"
+          },
+          {
+            "en": "A full-grown elephant can weigh several tons.",
+            "role": "ext",
+            "zh": "一头成年大象可以重达数吨。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌfʊl ˈɡrəʊn/",
+      "us": "/ˌfʊl ˈɡroʊn/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "full-length": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "全身的；及地的；全长（的）",
+          "en": "showing or covering the whole body; reaching the floor; of the full length"
+        },
+        "sentences": [
+          {
+            "en": "She bought a full-length mirror for her bedroom.",
+            "role": "basic",
+            "zh": "她为卧室买了一面全身镜。"
+          },
+          {
+            "en": "The museum is showing a full-length documentary about the city's history.",
+            "role": "ext",
+            "zh": "博物馆正在放映一部关于这座城市历史的长篇纪录片。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌfʊl ˈleŋθ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "full-on": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "完全的；彻底的；十足的；具有全部特征的",
+          "en": "complete and intense; having all the typical features of something"
+        },
+        "sentences": [
+          {
+            "en": "The party was a full-on celebration with music and dancing.",
+            "role": "basic",
+            "zh": "那场派对是一场有音乐和舞蹈的十足庆典。"
+          },
+          {
+            "en": "After weeks of preparation, the team faced a full-on challenge during the final match.",
+            "role": "ext",
+            "zh": "经过数周准备，这支队伍在决赛中面临了十足的挑战。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌfʊl ˈɒn/",
+      "us": "/ˌfʊl ˈɑːn/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "full-page": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "全页的；占满整页的",
+          "en": "occupying or covering an entire page"
+        },
+        "sentences": [
+          {
+            "en": "The magazine printed a full-page photo of the mountain.",
+            "role": "basic",
+            "zh": "杂志印了一张占满整页的山景照片。"
+          },
+          {
+            "en": "The company bought a full-page advertisement in the local newspaper to announce its new store.",
+            "role": "ext",
+            "zh": "这家公司买下当地报纸的整版广告，宣布新店开业。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌfʊl ˈpeɪdʒ/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "full-scale": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "全面的；大规模的；全尺寸的",
+          "en": "complete and involving the full size or extent of something"
+        },
+        "sentences": [
+          {
+            "en": "The school started a full-scale safety check.",
+            "role": "basic",
+            "zh": "学校开始了一次全面的安全检查。"
+          },
+          {
+            "en": "After the storm, the city launched a full-scale effort to repair damaged roads and restore power.",
+            "role": "ext",
+            "zh": "暴风雨过后，该市展开了大规模行动，修复受损道路并恢复供电。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌfʊl ˈskeɪl/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "full-size": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "全尺寸的；与原物一样大小的",
+          "en": "of the same size as the original thing; full-sized"
+        },
+        "sentences": [
+          {
+            "en": "The museum has a full-size model of a dinosaur.",
+            "role": "basic",
+            "zh": "博物馆里有一个全尺寸的恐龙模型。"
+          },
+          {
+            "en": "Unlike the toy version, the full-size car is too large to fit in our garage.",
+            "role": "ext",
+            "zh": "与玩具版不同，这辆全尺寸汽车太大，放不进我们的车库。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌfʊlˈsaɪz/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "full-strength": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "全浓度的；未稀释的；全强度的",
+          "en": "containing the original or maximum amount of a substance; not diluted or weakened"
+        },
+        "sentences": [
+          {
+            "en": "This is full-strength orange juice, so you may want to add water.",
+            "role": "basic",
+            "zh": "这是全浓度橙汁，所以你可能需要加水。"
+          },
+          {
+            "en": "The cleaner should be used full-strength on stubborn stains, but diluted for everyday cleaning.",
+            "role": "ext",
+            "zh": "这种清洁剂用于顽固污渍时应使用全浓度，但日常清洁时应稀释。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌfʊlˈstreŋθ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "full-throated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "高声的；大声的；全力支持的",
+          "en": "loud and forceful; expressed with great enthusiasm or support"
+        },
+        "sentences": [
+          {
+            "en": "The crowd gave a full-throated cheer.",
+            "role": "basic",
+            "zh": "人群发出了响亮的欢呼声。"
+          },
+          {
+            "en": "The mayor offered full-throated support for the new library plan.",
+            "role": "ext",
+            "zh": "市长对新图书馆计划表示了全力支持。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌfʊlˈθrəʊtɪd/",
+      "us": "/ˌfʊlˈθroʊtɪd/"
+    },
+    "topic": "media",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "full-time": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "全职的；全日制的",
+          "en": "involving all the usual working or studying hours"
+        },
+        "sentences": [
+          {
+            "en": "My sister starts her first full-time job next week.",
+            "role": "basic",
+            "zh": "我姐姐下周开始做她的第一份全职工作。"
+          },
+          {
+            "en": "Affordable childcare enables more parents to return to full-time employment without placing excessive pressure on family finances.",
+            "role": "ext",
+            "zh": "负担得起的托育服务使更多家长能够重返全职工作，同时不会给家庭经济带来过大压力。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌfʊl ˈtaɪm/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "full-timer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "全职工作者；专职员工",
+          "en": "a person who works full-time"
+        },
+        "sentences": [
+          {
+            "en": "She is a full-timer at the local library.",
+            "role": "basic",
+            "zh": "她是当地图书馆的全职员工。"
+          },
+          {
+            "en": "As a full-timer, he receives paid holiday and health insurance.",
+            "role": "ext",
+            "zh": "作为全职员工，他享有带薪假期和医疗保险。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌfʊl ˈtaɪmə/",
+      "us": "/ˌfʊl ˈtaɪmɚ/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "full-timers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "全职人员；全职工作者",
+          "en": "people who work full time"
+        },
+        "sentences": [
+          {
+            "en": "The company has more full-timers than part-timers.",
+            "role": "basic",
+            "zh": "这家公司的全职人员比兼职人员多。"
+          },
+          {
+            "en": "After the new policy was introduced, full-timers were offered more flexible working hours.",
+            "role": "ext",
+            "zh": "新政策出台后，全职人员获得了更灵活的工作时间。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌfʊl ˈtaɪməz/",
+      "us": "/ˌfʊl ˈtaɪmərz/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fuller": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更满的；更丰满的（full 的比较级）",
+          "en": "more full; having more in it or being rounder in shape"
+        },
+        "sentences": [
+          {
+            "en": "This glass is fuller than that one.",
+            "role": "basic",
+            "zh": "这个杯子比那个杯子更满。"
+          },
+          {
+            "en": "After the rain, the river was fuller than usual.",
+            "role": "ext",
+            "zh": "下雨后，河水比平时更满。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "缩绒工；漂洗工（旧时整理羊毛或布料的人）",
+          "en": "a person whose job was to clean and thicken cloth, especially wool"
+        },
+        "sentences": [
+          {
+            "en": "The fuller worked with wool and water.",
+            "role": "basic",
+            "zh": "这位缩绒工用羊毛和水工作。"
+          },
+          {
+            "en": "In the old town, a fuller cleaned and thickened cloth by hand.",
+            "role": "ext",
+            "zh": "在古镇里，一位缩绒工手工清洗并加厚布料。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʊlə/",
+      "us": "/ˈfʊlər/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fullest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最满的；最充分的（full 的最高级）",
+          "en": "superlative of full; most full or most complete"
+        },
+        "sentences": [
+          {
+            "en": "This is the fullest glass on the table.",
+            "role": "basic",
+            "zh": "这是桌上最满的一杯。"
+          },
+          {
+            "en": "She wants to make the fullest use of her time in college.",
+            "role": "ext",
+            "zh": "她想充分利用大学时光。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʊlɪst/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fullness": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "饱满；满盈；充满",
+          "en": "the state of being full or complete"
+        },
+        "sentences": [
+          {
+            "en": "The fullness of the moon made the night very bright.",
+            "role": "basic",
+            "zh": "满月使夜晚非常明亮。"
+          },
+          {
+            "en": "She enjoyed the fullness of the summer garden, with flowers everywhere.",
+            "role": "ext",
+            "zh": "她享受着夏日花园的丰盈，到处是花。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʊlnəs/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fulltime": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "全职的；全日制的",
+          "en": "working or studying for the whole of the normal working week"
+        },
+        "sentences": [
+          {
+            "en": "She has a full-time job at a bank.",
+            "role": "basic",
+            "zh": "她在银行有一份全职工作。"
+          },
+          {
+            "en": "After graduating, he decided to look for full-time work instead of taking another part-time job.",
+            "role": "ext",
+            "zh": "毕业后，他决定找一份全职工作，而不是再打一份兼职。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌfʊl ˈtaɪm/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fully": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "充分地，完全地",
+          "en": "Completely or to the greatest possible extent."
+        },
+        "sentences": [
+          {
+            "en": "Make sure your phone is fully charged before you go out.",
+            "role": "basic",
+            "zh": "出门前确保手机已经充满电。"
+          },
+          {
+            "en": "Students benefit most from online learning when they fully understand how to use the available digital tools.",
+            "role": "ext",
+            "zh": "学生充分了解如何使用现有数字工具时，才能最大程度地从在线学习中受益。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʊli/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "fulminate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "强烈谴责；严词抨击",
+          "en": "to criticize someone or something very strongly and angrily"
+        },
+        "sentences": [
+          {
+            "en": "The coach fulminated against the referee's decision.",
+            "role": "basic",
+            "zh": "教练强烈谴责裁判的判罚。"
+          },
+          {
+            "en": "In his speech, the mayor fulminated against the city's growing inequality.",
+            "role": "ext",
+            "zh": "市长在演讲中严词抨击该市日益加剧的不平等现象。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "雷酸盐；烈性炸药",
+          "en": "a salt or explosive compound containing fulminate"
+        },
+        "sentences": [
+          {
+            "en": "Mercury fulminate is a sensitive explosive.",
+            "role": "basic",
+            "zh": "雷酸汞是一种敏感的炸药。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʊlmɪneɪt/",
+      "us": "/ˈfʊlməneɪt/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fulminated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "猛烈抨击；怒斥",
+          "en": "to criticize someone or something very angrily and forcefully"
+        },
+        "sentences": [
+          {
+            "en": "The coach fulminated against the referee's decision.",
+            "role": "basic",
+            "zh": "教练猛烈抨击裁判的判罚。"
+          },
+          {
+            "en": "In his speech, the mayor fulminated against the city's rising crime rate.",
+            "role": "ext",
+            "zh": "市长在演讲中猛烈抨击该市不断上升的犯罪率。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌlmɪneɪt/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fulminates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "猛烈爆发；迅速爆炸；严厉谴责",
+          "en": "to explode violently or suddenly; to criticize someone or something very strongly"
+        },
+        "sentences": [
+          {
+            "en": "The old cannon fulminates with a loud bang.",
+            "role": "basic",
+            "zh": "那门旧大炮轰然一声猛烈爆炸。"
+          },
+          {
+            "en": "The editor fulminates against the new policy in today's newspaper.",
+            "role": "ext",
+            "zh": "编辑在今天的报纸上严厉抨击这项新政策。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌlmɪneɪt/"
+    },
+    "topic": "uncategorized",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fulminating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "猛烈的；爆炸性的；愤怒的",
+          "en": "exploding or violently angry; very forceful"
+        },
+        "sentences": [
+          {
+            "en": "The fulminating storm frightened the children.",
+            "role": "basic",
+            "zh": "猛烈的暴风雨吓坏了孩子们。"
+          },
+          {
+            "en": "His fulminating speech against the new policy surprised even his supporters.",
+            "role": "ext",
+            "zh": "他针对新政策的愤怒演说甚至让他的支持者都感到惊讶。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌlmɪneɪtɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fulmination": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "怒斥；猛烈抨击",
+          "en": "a strong and angry verbal attack or condemnation"
+        },
+        "sentences": [
+          {
+            "en": "His fulmination against the new rules surprised everyone.",
+            "role": "basic",
+            "zh": "他对新规定的怒斥让所有人都很吃惊。"
+          },
+          {
+            "en": "The minister's fulmination against the press dominated the evening news.",
+            "role": "ext",
+            "zh": "部长对媒体的猛烈抨击成了晚间新闻的头条。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌfʌlmɪˈneɪʃn/",
+      "us": "/ˌfʌlməˈneɪʃən/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fulminations": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "猛烈抨击；严厉谴责（fulmination 的复数形式）",
+          "en": "angry and forceful criticisms or denunciations"
+        },
+        "sentences": [
+          {
+            "en": "The newspaper published his fulminations against the new tax.",
+            "role": "basic",
+            "zh": "报纸刊登了他对新税法的猛烈抨击。"
+          },
+          {
+            "en": "Despite the minister's fulminations in parliament, the bill passed with a large majority.",
+            "role": "ext",
+            "zh": "尽管部长在议会中发表了严厉谴责，该法案仍以绝对多数获得通过。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌfʌlmɪˈneɪʃnz/",
+      "us": "/ˌfʌlməˈneɪʃnz/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fulsome": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（赞扬、道歉、感激等）虚伪的，夸张的，过度的",
+          "en": "excessive or insincere, especially in praise, apology, or thanks"
+        },
+        "sentences": [
+          {
+            "en": "His fulsome praise made everyone feel uncomfortable.",
+            "role": "basic",
+            "zh": "他过度的赞扬让每个人都感到不舒服。"
+          },
+          {
+            "en": "The manager's fulsome apology sounded rehearsed rather than sincere.",
+            "role": "ext",
+            "zh": "经理那番夸张的道歉听起来像是事先排练过的，而不是发自内心。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʊlsəm/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fulsomely": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "过分地；虚情假意地",
+          "en": "in an excessive or insincere way, especially when praising someone"
+        },
+        "sentences": [
+          {
+            "en": "He praised her fulsomely after the meeting.",
+            "role": "basic",
+            "zh": "会后他过分地称赞了她。"
+          },
+          {
+            "en": "The manager thanked the team fulsomely, though his words sounded rehearsed.",
+            "role": "ext",
+            "zh": "经理对团队大加感谢，但他的话听起来像是事先排练过的。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʊlsəmli/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fumble": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "摸索；笨拙地处理",
+          "en": "to handle something in a clumsy or awkward way"
+        },
+        "sentences": [
+          {
+            "en": "He began to fumble with the heavy keys.",
+            "role": "basic",
+            "zh": "他开始笨拙地摆弄那串沉重的钥匙。"
+          },
+          {
+            "en": "Users often fumble with unfamiliar controls, highlighting the importance of intuitive design in public transport systems.",
+            "role": "ext",
+            "zh": "使用者操作不熟悉的控制装置时常常手忙脚乱，这凸显了公共交通系统中直观设计的重要性。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌmbl/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "fumbled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（因笨拙或紧张而）笨手笨脚地做；弄乱；搞糟",
+          "en": "to handle something clumsily or nervously, often making mistakes"
+        },
+        "sentences": [
+          {
+            "en": "He fumbled with the keys and dropped them.",
+            "role": "basic",
+            "zh": "他笨手笨脚地摆弄钥匙，结果把它们弄掉了。"
+          },
+          {
+            "en": "She fumbled for the right words during the interview.",
+            "role": "ext",
+            "zh": "面试时她紧张地搜寻合适的措辞。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌmbəld/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fumbles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "笨拙地处理；摸索；失误；笨拙地传球",
+          "en": "to handle something clumsily; to move or search awkwardly; to make a mistake, especially in sports"
+        },
+        "sentences": [
+          {
+            "en": "He fumbles with the keys when he is nervous.",
+            "role": "basic",
+            "zh": "他紧张时拿钥匙会笨手笨脚。"
+          },
+          {
+            "en": "The goalkeeper fumbles the ball and lets the other team score.",
+            "role": "ext",
+            "zh": "守门员笨拙地接球失误，让对方球队得分。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌmblz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fumbling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "笨拙的；摸索的；笨手笨脚的",
+          "en": "moving or acting awkwardly, especially while trying to find or do something"
+        },
+        "sentences": [
+          {
+            "en": "His fumbling hands could not open the small box.",
+            "role": "basic",
+            "zh": "他笨拙的双手打不开那个小盒子。"
+          },
+          {
+            "en": "After a few fumbling attempts, she finally found the right key and unlocked the door.",
+            "role": "ext",
+            "zh": "笨拙地试了几次之后，她终于找到正确的钥匙并打开了门。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌmblɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fume": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "十分恼怒；生闷气",
+          "en": "To feel or express strong anger."
+        },
+        "sentences": [
+          {
+            "en": "He fumed when muddy shoes stained his clean carpet.",
+            "role": "basic",
+            "zh": "泥鞋弄脏了他干净的地毯，他气坏了。"
+          },
+          {
+            "en": "She fumed silently as the meeting dragged on without any decision.",
+            "role": "ext",
+            "zh": "会议拖了很久却没有任何决定，她默默地生着闷气。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "烟；气；汽（常指有害或难闻的气体）",
+          "en": "Smoke, gas, or vapor, especially when harmful or unpleasant."
+        },
+        "sentences": [
+          {
+            "en": "The fumes from the paint made the room smell terrible.",
+            "role": "basic",
+            "zh": "油漆散发的气味让房间很难闻。"
+          },
+          {
+            "en": "Exposure to exhaust fumes can worsen respiratory conditions, particularly among children living near busy roads.",
+            "role": "ext",
+            "zh": "接触汽车尾气可能加重呼吸系统疾病，尤其会影响住在繁忙道路附近的儿童。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/fjuːm/"
+    },
+    "topic": "environment",
+    "level": "B2",
+    "origin": "word-atlas"
+  },
+  "fumed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发怒；冒烟",
+          "en": "to be very angry; to give off smoke or gas"
+        },
+        "sentences": [
+          {
+            "en": "She fumed when she saw the broken window.",
+            "role": "basic",
+            "zh": "她看到破窗户时非常生气。"
+          },
+          {
+            "en": "He fumed silently during the meeting but said nothing.",
+            "role": "ext",
+            "zh": "他在会上暗自生气，但什么也没说。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfjuːmd/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fumes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（有害或难闻的）烟气，烟雾",
+          "en": "smoke or gas, especially when harmful or unpleasant"
+        },
+        "sentences": [
+          {
+            "en": "The fumes from the paint made the room smell bad.",
+            "role": "basic",
+            "zh": "油漆散发出的烟气让房间很难闻。"
+          },
+          {
+            "en": "Workers must wear masks because the fumes from the factory can harm their lungs.",
+            "role": "ext",
+            "zh": "工人们必须戴口罩，因为工厂排出的烟气会损害他们的肺。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/fjuːmz/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fumigate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（为除菌、杀虫等用化学药剂）烟熏，熏蒸",
+          "en": "to use chemicals in the form of smoke or gas to kill insects or germs in a place"
+        },
+        "sentences": [
+          {
+            "en": "They fumigated the old house to kill the insects.",
+            "role": "basic",
+            "zh": "他们熏蒸了那栋老房子以杀死昆虫。"
+          },
+          {
+            "en": "Before the grain was stored, the warehouse was fumigated to prevent pest damage.",
+            "role": "ext",
+            "zh": "粮食入库前，仓库经过熏蒸处理以防止虫害。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfjuːmɪɡeɪt/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fumigated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "经过烟熏消毒的；用烟熏法处理过的",
+          "en": "treated with smoke or chemicals to kill insects or germs"
+        },
+        "sentences": [
+          {
+            "en": "The room was fumigated before the new family moved in.",
+            "role": "basic",
+            "zh": "这间房在新家庭搬进来之前进行了烟熏消毒。"
+          },
+          {
+            "en": "After the warehouse was fumigated, workers waited two days before returning to inspect the goods.",
+            "role": "ext",
+            "zh": "仓库烟熏消毒后，工人们等了两天才回来检查货物。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfjuːmɪɡeɪtɪd/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fumigates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "熏蒸；用烟熏消毒",
+          "en": "to disinfect or kill pests in a place by using smoke or chemical fumes"
+        },
+        "sentences": [
+          {
+            "en": "The farmer fumigates the barn to kill insects.",
+            "role": "basic",
+            "zh": "农民对谷仓进行熏蒸以消灭昆虫。"
+          },
+          {
+            "en": "Before the shipment leaves the port, a specialist fumigates the containers to prevent pests from spreading.",
+            "role": "ext",
+            "zh": "在货物离开港口之前，专业人员会对集装箱进行熏蒸，以防止害虫传播。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfjuːmɪɡeɪt/"
+    },
+    "topic": "environment",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fumigating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "熏蒸（用化学气体消毒或杀虫）",
+          "en": "treating a place or material with chemical gas to kill pests or germs"
+        },
+        "sentences": [
+          {
+            "en": "The workers are fumigating the old house to kill insects.",
+            "role": "basic",
+            "zh": "工人们正在对这座老房子进行熏蒸以杀灭昆虫。"
+          },
+          {
+            "en": "Before storing the grain, they spent two days fumigating the warehouse to prevent pest damage.",
+            "role": "ext",
+            "zh": "在储存粮食之前，他们花了两天时间对仓库进行熏蒸，以防止虫害。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfjuːmɪɡeɪtɪŋ/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fumigation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "烟熏消毒；熏蒸消毒",
+          "en": "the use of chemicals in gas or smoke form to kill pests or germs, especially in buildings, soil, or stored goods"
+        },
+        "sentences": [
+          {
+            "en": "Fumigation is needed before the old warehouse can be used again.",
+            "role": "basic",
+            "zh": "这座旧仓库重新使用前需要进行烟熏消毒。"
+          },
+          {
+            "en": "The company delayed the shipment because the fumigation of the containers had not been completed.",
+            "role": "ext",
+            "zh": "由于集装箱的熏蒸消毒尚未完成，公司推迟了发货。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌfjuːmɪˈɡeɪʃn/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fuming": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "非常愤怒的；气呼呼的",
+          "en": "extremely angry"
+        },
+        "sentences": [
+          {
+            "en": "Dad was fuming when he saw the broken window.",
+            "role": "basic",
+            "zh": "爸爸看到破了的窗户时非常生气。"
+          },
+          {
+            "en": "She was still fuming about the unfair decision long after the meeting ended.",
+            "role": "ext",
+            "zh": "会议结束很久之后，她仍然对那个不公平的决定怒气冲冲。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfjuːmɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fun": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乐趣；快乐",
+          "en": "enjoyment or pleasure"
+        },
+        "sentences": [
+          {
+            "en": "Playing ball is great fun.",
+            "role": "basic",
+            "zh": "打球很有乐趣。"
+          },
+          {
+            "en": "Making physical activity fun can encourage children to exercise regularly and develop healthier habits throughout their lives.",
+            "role": "ext",
+            "zh": "让体育活动充满乐趣，可以鼓励儿童经常锻炼，并养成终身受益的健康习惯。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/fʌn/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "function": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "功能；作用",
+          "en": "the purpose or use of something; the way in which it works"
+        },
+        "sentences": [
+          {
+            "en": "The function of a clock is to tell time.",
+            "role": "basic",
+            "zh": "钟表的功能是报时。"
+          },
+          {
+            "en": "Urban parks serve an important function by providing space for exercise, relaxation, and social interaction.",
+            "role": "ext",
+            "zh": "城市公园提供运动、休闲和社交的空间，发挥着重要作用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌŋkʃn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "functional": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "实用的；功能性的",
+          "en": "designed to be practical and useful rather than attractive"
+        },
+        "sentences": [
+          {
+            "en": "The kitchen is small but functional, with plenty of storage.",
+            "role": "basic",
+            "zh": "这个厨房虽小却很实用，有充足的储物空间。"
+          },
+          {
+            "en": "Public housing should provide functional living spaces that meet the daily needs of diverse households.",
+            "role": "ext",
+            "zh": "公共住房应提供实用的居住空间，满足不同家庭的日常需求。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌŋkʃənəl/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "word-atlas"
+  },
+  "functionalism": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "功能主义（尤指建筑和家具设计中强调实用功能而非装饰的理念）",
+          "en": "a design principle that emphasizes practical function rather than decoration, especially in architecture and furniture"
+        },
+        "sentences": [
+          {
+            "en": "Functionalism is an important idea in modern architecture.",
+            "role": "basic",
+            "zh": "功能主义是现代建筑中的一个重要理念。"
+          },
+          {
+            "en": "The museum's new wing reflects functionalism, with simple forms and no unnecessary decoration.",
+            "role": "ext",
+            "zh": "博物馆的新翼体现了功能主义，造型简洁，没有多余的装饰。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʌŋkʃənəlɪzəm/",
+      "us": "/ˈfʌŋkʃənəˌlɪzəm/"
+    },
+    "topic": "arts",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "functionalist": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "功能主义者（尤指社会学中主张从功能角度解释社会现象的人）",
+          "en": "a person who supports functionalism, especially in sociology"
+        },
+        "sentences": [
+          {
+            "en": "The teacher is a functionalist who studies how schools help society.",
+            "role": "basic",
+            "zh": "这位老师是一位功能主义者，研究学校如何帮助社会。"
+          },
+          {
+            "en": "As a functionalist, she argues that each social institution has a role in keeping society stable.",
+            "role": "ext",
+            "zh": "作为一名功能主义者，她认为每个社会制度都在维持社会稳定方面发挥作用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌŋkʃənəlɪst/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "functionalists": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "功能主义者（复数）",
+          "en": "people who support or study functionalism, especially in sociology or anthropology"
+        },
+        "sentences": [
+          {
+            "en": "The functionalists believe that each part of society has a purpose.",
+            "role": "basic",
+            "zh": "功能主义者认为社会的每个部分都有其作用。"
+          },
+          {
+            "en": "In the lecture, the professor compared how functionalists and conflict theorists explain social stability.",
+            "role": "ext",
+            "zh": "在讲座中，教授比较了功能主义者和冲突理论家如何解释社会稳定。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌŋkʃənəlɪsts/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "functionality": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "功能；功能性",
+          "en": "the range of functions that a product, system, or device can perform"
+        },
+        "sentences": [
+          {
+            "en": "This phone has good functionality for the price.",
+            "role": "basic",
+            "zh": "这款手机在这个价位上功能不错。"
+          },
+          {
+            "en": "The new software update improves the app's functionality and makes it easier to use.",
+            "role": "ext",
+            "zh": "新的软件更新提升了这款应用的功能性，也让它更易使用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌfʌŋkʃəˈnæləti/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "functionally": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "功能上；机能上；职能上",
+          "en": "in terms of function; in a way that relates to how something works or operates"
+        },
+        "sentences": [
+          {
+            "en": "The two chairs look different, but they are functionally the same.",
+            "role": "basic",
+            "zh": "这两把椅子看起来不同，但功能上是一样的。"
+          },
+          {
+            "en": "Although the old and new systems are functionally similar, the new one is much easier to maintain.",
+            "role": "ext",
+            "zh": "尽管新旧系统在功能上相似，但新系统维护起来容易得多。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌŋkʃənəli/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "functionaries": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "官员；行政人员（functionary 的复数）",
+          "en": "officials, especially those working in a government or political organization"
+        },
+        "sentences": [
+          {
+            "en": "The functionaries checked the documents at the gate.",
+            "role": "basic",
+            "zh": "官员们在门口检查了文件。"
+          },
+          {
+            "en": "Several local functionaries attended the meeting to discuss the new policy.",
+            "role": "ext",
+            "zh": "几位地方官员参加了会议，讨论这项新政策。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʌŋkʃənəriz/",
+      "us": "/ˈfʌŋkʃəneriz/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "functionary": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "(尤指为政府或政党服务的)行政人员，官员",
+          "en": "an official, especially one who works for a government or political party"
+        },
+        "sentences": [
+          {
+            "en": "The functionary checked our papers at the gate.",
+            "role": "basic",
+            "zh": "那名官员在门口检查了我们的证件。"
+          },
+          {
+            "en": "A local functionary was asked to explain the new policy to the residents.",
+            "role": "ext",
+            "zh": "一名地方官员被要求向居民解释这项新政策。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʌŋkʃənəri/",
+      "us": "/ˈfʌŋkʃəneri/"
+    },
+    "topic": "government",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "functioned": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "起作用；运转；发挥功能（function 的过去式和过去分词）",
+          "en": "past tense and past participle of function; worked or operated as intended"
+        },
+        "sentences": [
+          {
+            "en": "The old machine functioned well after the repair.",
+            "role": "basic",
+            "zh": "修理后，这台旧机器运转良好。"
+          },
+          {
+            "en": "Although the team had fewer members, it functioned smoothly because everyone knew their tasks.",
+            "role": "ext",
+            "zh": "尽管团队人数较少，但由于每个人都清楚自己的任务，团队运转得很顺利。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌŋkʃənd/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "functioning": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "运行中的；起作用的；正常的",
+          "en": "working or operating normally"
+        },
+        "sentences": [
+          {
+            "en": "The old machine is still functioning well.",
+            "role": "basic",
+            "zh": "这台旧机器仍然运转良好。"
+          },
+          {
+            "en": "After the repair, the heating system is functioning normally again.",
+            "role": "ext",
+            "zh": "修理之后，供暖系统又恢复正常运行了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌŋkʃənɪŋ/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "functions": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "功能；作用；函数（function 的复数）",
+          "en": "the purposes or roles of things; mathematical functions (plural of function)"
+        },
+        "sentences": [
+          {
+            "en": "The functions of the heart are to pump blood and keep us alive.",
+            "role": "basic",
+            "zh": "心脏的功能是泵血并维持我们的生命。"
+          },
+          {
+            "en": "In this software, the main functions include editing text, saving files, and sharing documents.",
+            "role": "ext",
+            "zh": "在这个软件中，主要功能包括编辑文本、保存文件和共享文档。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌŋkʃənz/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fund": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "基金；专款",
+          "en": "an amount of money collected or provided for a specific purpose"
+        },
+        "sentences": [
+          {
+            "en": "The school fund helps poor students.",
+            "role": "basic",
+            "zh": "学校基金帮助贫困学生。"
+          },
+          {
+            "en": "The charity set up a fund to support families affected by the flood.",
+            "role": "ext",
+            "zh": "该慈善机构设立了一项基金，用于帮助受洪水影响的家庭。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "资助；为……提供资金",
+          "en": "to provide money for a project or organization"
+        },
+        "sentences": [
+          {
+            "en": "The government will fund the new hospital.",
+            "role": "basic",
+            "zh": "政府将为新医院提供资金。"
+          },
+          {
+            "en": "Governments should fund research into renewable energy to reduce dependence on fossil fuels and improve energy security.",
+            "role": "ext",
+            "zh": "政府应资助可再生能源研究，以减少对化石燃料的依赖并提高能源安全。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/fʌnd/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "fund-raising": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "筹款；募捐活动",
+          "en": "The activity of collecting money for an organization or cause."
+        },
+        "sentences": [
+          {
+            "en": "Our fund-raising dinner helped buy books for the library.",
+            "role": "basic",
+            "zh": "我们的筹款晚宴为图书馆购书提供了帮助。"
+          },
+          {
+            "en": "Community fund-raising can support local services, but essential healthcare should not depend entirely on charitable donations.",
+            "role": "ext",
+            "zh": "社区筹款可以支持当地公共服务，但基本医疗不应完全依赖慈善捐赠。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌndˌreɪzɪŋ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "word-atlas"
+  },
+  "fundamental": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "基本的；根本的",
+          "en": "forming the most important part of something"
+        },
+        "sentences": [
+          {
+            "en": "Reading is a fundamental skill for every child.",
+            "role": "basic",
+            "zh": "阅读是每个孩子的一项基本技能。"
+          },
+          {
+            "en": "Access to clean drinking water is a fundamental requirement for improving public health in disadvantaged communities.",
+            "role": "ext",
+            "zh": "获得清洁饮用水是改善弱势社区公共卫生的基本条件。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌfʌndəˈmentəl/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "fundamentalism": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "原教旨主义；基要主义",
+          "en": "a strict belief in the basic rules of a religion or ideology"
+        },
+        "sentences": [
+          {
+            "en": "Fundamentalism is a strong belief in the basic rules of a religion.",
+            "role": "basic",
+            "zh": "原教旨主义是对宗教基本教义的坚定信仰。"
+          },
+          {
+            "en": "The rise of religious fundamentalism has become a major topic in political debates.",
+            "role": "ext",
+            "zh": "宗教原教旨主义的兴起已成为政治辩论中的一个重要话题。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌfʌndəˈmentəlɪzəm/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fundamentalist": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "原教旨主义者",
+          "en": "a person who believes in the strict, literal interpretation of religious texts"
+        },
+        "sentences": [
+          {
+            "en": "He is a fundamentalist who follows his religion very strictly.",
+            "role": "basic",
+            "zh": "他是一名原教旨主义者，非常严格地遵循自己的宗教。"
+          },
+          {
+            "en": "The debate between fundamentalists and more liberal believers has continued for decades.",
+            "role": "ext",
+            "zh": "原教旨主义者与更开明的信徒之间的争论已经持续了几十年。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌfʌndəˈmentəlɪst/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fundamentalists": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "原教旨主义者",
+          "en": "people who believe in the literal truth of a religion's holy texts and strictly follow its original teachings"
+        },
+        "sentences": [
+          {
+            "en": "The fundamentalists follow their holy book very strictly.",
+            "role": "basic",
+            "zh": "这些原教旨主义者非常严格地遵循他们的圣书。"
+          },
+          {
+            "en": "Some fundamentalists reject modern scientific theories because they conflict with their literal reading of scripture.",
+            "role": "ext",
+            "zh": "一些原教旨主义者拒绝现代科学理论，因为这些理论与他们对经文的字面解读相冲突。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌfʌndəˈmentəlɪsts/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fundamentally": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "根本上；从根本上",
+          "en": "in a basic and important way; at the most basic level"
+        },
+        "sentences": [
+          {
+            "en": "The two ideas are fundamentally different.",
+            "role": "basic",
+            "zh": "这两种想法根本不同。"
+          },
+          {
+            "en": "Education is fundamentally about helping people learn how to think.",
+            "role": "ext",
+            "zh": "教育从根本上说是帮助人们学会如何思考。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌfʌndəˈmentəli/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "book:cet4"
+  },
+  "fundamentals": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "基本原则；基本原理；基础",
+          "en": "the basic principles or most important parts of a subject or activity"
+        },
+        "sentences": [
+          {
+            "en": "The course teaches the fundamentals of English grammar.",
+            "role": "basic",
+            "zh": "这门课程教授英语语法的基础知识。"
+          },
+          {
+            "en": "Before investing, you should understand the fundamentals of how the stock market works.",
+            "role": "ext",
+            "zh": "投资之前，你应该了解股票市场运作的基本原理。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌfʌndəˈmentəlz/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "funded": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有资金支持的；获得资助的",
+          "en": "provided with money or financial support"
+        },
+        "sentences": [
+          {
+            "en": "The project is fully funded by the city.",
+            "role": "basic",
+            "zh": "这个项目由市政府全额资助。"
+          },
+          {
+            "en": "The research team is well funded, so it can afford modern equipment and long-term experiments.",
+            "role": "ext",
+            "zh": "这个研究团队资金充足，因此能够购置现代化设备并开展长期实验。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌndɪd/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "funding": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "资金；拨款",
+          "en": "money provided for a particular purpose, especially by a government or organization"
+        },
+        "sentences": [
+          {
+            "en": "The school needs more funding for new books.",
+            "role": "basic",
+            "zh": "学校需要更多资金来购买新书。"
+          },
+          {
+            "en": "The city council approved additional funding for public transport after residents complained about crowded buses.",
+            "role": "ext",
+            "zh": "在居民抱怨公交车拥挤之后，市议会批准了用于公共交通的额外资金。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌndɪŋ/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fundraiser": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "筹款活动；募捐会；筹款人",
+          "en": "an event or person that raises money for a charity or organization"
+        },
+        "sentences": [
+          {
+            "en": "The school held a fundraiser to buy new books.",
+            "role": "basic",
+            "zh": "学校举办了一场筹款活动来购买新书。"
+          },
+          {
+            "en": "As a local fundraiser, she has helped many families in need.",
+            "role": "ext",
+            "zh": "作为一名当地的筹款人，她帮助过许多有需要的家庭。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʌndˌreɪzə/",
+      "us": "/ˈfʌndˌreɪzər/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fundraisers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "筹款人；募捐活动",
+          "en": "a person or event that raises money for a cause"
+        },
+        "sentences": [
+          {
+            "en": "The school fundraisers sold cookies to buy new books.",
+            "role": "basic",
+            "zh": "学校的筹款活动卖饼干来买新书。"
+          },
+          {
+            "en": "Local fundraisers organized a charity concert to support families affected by the flood.",
+            "role": "ext",
+            "zh": "当地的筹款人组织了一场慈善音乐会，以帮助受洪水影响的家庭。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʌndreɪzəz/",
+      "us": "/ˈfʌndreɪzərz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fundraising": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "筹款；资金筹集",
+          "en": "the activity of collecting money for a particular purpose, especially for a charity or organization"
+        },
+        "sentences": [
+          {
+            "en": "The school held a fundraising event to buy new books.",
+            "role": "basic",
+            "zh": "学校举办了一场筹款活动来购买新书。"
+          },
+          {
+            "en": "Effective fundraising requires a clear plan and strong support from local businesses.",
+            "role": "ext",
+            "zh": "有效的筹款需要清晰的计划以及当地企业的有力支持。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "筹款的；募款的",
+          "en": "relating to or used for collecting money for a particular purpose"
+        },
+        "sentences": [
+          {
+            "en": "She joined the fundraising team at her company.",
+            "role": "basic",
+            "zh": "她加入了公司的筹款团队。"
+          },
+          {
+            "en": "The charity launched a fundraising campaign to support families affected by the flood.",
+            "role": "ext",
+            "zh": "该慈善机构发起了一项筹款活动，以帮助受洪水影响的家庭。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌndreɪzɪŋ/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "funds": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "资金；款项",
+          "en": "money available for a particular purpose"
+        },
+        "sentences": [
+          {
+            "en": "The school needs more funds to buy new books.",
+            "role": "basic",
+            "zh": "学校需要更多资金来购买新书。"
+          },
+          {
+            "en": "The charity raised funds to help families affected by the flood.",
+            "role": "ext",
+            "zh": "这家慈善机构筹集资金，帮助受洪水影响的家庭。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/fʌndz/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "funeral": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "葬礼",
+          "en": "a ceremony for a dead person"
+        },
+        "sentences": [
+          {
+            "en": "Many friends came to the funeral.",
+            "role": "basic",
+            "zh": "许多朋友参加了葬礼。"
+          },
+          {
+            "en": "Funeral traditions vary across cultures, but they often provide families with emotional support during bereavement.",
+            "role": "ext",
+            "zh": "不同文化的葬礼传统各异，但它们往往能在亲人离世时为家属提供情感支持。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfjuːnərəl/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "funerals": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "葬礼（funeral 的复数形式）",
+          "en": "plural of funeral; ceremonies held for a dead person"
+        },
+        "sentences": [
+          {
+            "en": "There were two funerals in the village last week.",
+            "role": "basic",
+            "zh": "上周村里有两场葬礼。"
+          },
+          {
+            "en": "Because of the heavy snow, several funerals had to be postponed until the roads were clear.",
+            "role": "ext",
+            "zh": "由于大雪，几场葬礼不得不推迟到道路畅通后再举行。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfjuːnərəlz/"
+    },
+    "topic": "society",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "funerary": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "葬礼的；丧葬的",
+          "en": "relating to a funeral or burial"
+        },
+        "sentences": [
+          {
+            "en": "The museum has a small funerary mask.",
+            "role": "basic",
+            "zh": "博物馆里有一张小小的丧葬面具。"
+          },
+          {
+            "en": "Archaeologists found funerary objects in the ancient tomb.",
+            "role": "ext",
+            "zh": "考古学家在这座古墓中发现了随葬品。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfjuːnərəri/",
+      "us": "/ˈfjuːnereri/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "funereal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "适于葬礼的；似丧葬的；悲哀而庄严的",
+          "en": "suitable for or suggesting a funeral; very sad and solemn"
+        },
+        "sentences": [
+          {
+            "en": "The room had a funereal atmosphere.",
+            "role": "basic",
+            "zh": "这个房间有一种葬礼般的肃穆气氛。"
+          },
+          {
+            "en": "After the bad news, a funereal silence fell over the whole office.",
+            "role": "ext",
+            "zh": "听到坏消息后，整个办公室陷入一片葬礼般的沉寂。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/fjuˈnɪəriəl/",
+      "us": "/fjuˈnɪriəl/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "funfair": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "游乐场；游艺集市",
+          "en": "an outdoor event with rides, games, and stalls for entertainment"
+        },
+        "sentences": [
+          {
+            "en": "We went to the funfair on Saturday.",
+            "role": "basic",
+            "zh": "我们星期六去了游乐场。"
+          },
+          {
+            "en": "The funfair was crowded, but the children still enjoyed the rides and games.",
+            "role": "ext",
+            "zh": "游乐场很拥挤，但孩子们仍然很喜欢那里的游乐设施和游戏。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʌnfeə(r)/",
+      "us": "/ˈfʌnfer/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "funfairs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "游乐场；游艺集市（funfair 的复数形式）",
+          "en": "places or events with rides, games and stalls for entertainment, especially in Britain"
+        },
+        "sentences": [
+          {
+            "en": "The children love going to funfairs in summer.",
+            "role": "basic",
+            "zh": "孩子们喜欢在夏天去游乐场。"
+          },
+          {
+            "en": "Many small towns still hold funfairs every year, attracting families from the surrounding villages.",
+            "role": "ext",
+            "zh": "许多小镇每年仍会举办游艺集市，吸引周边村庄的家庭前来。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʌnfeəz/",
+      "us": "/ˈfʌnferz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fungal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "真菌的；真菌引起的",
+          "en": "of or caused by fungi"
+        },
+        "sentences": [
+          {
+            "en": "The doctor said it was a fungal infection.",
+            "role": "basic",
+            "zh": "医生说这是真菌感染。"
+          },
+          {
+            "en": "Warm, damp conditions can encourage fungal growth on stored grain.",
+            "role": "ext",
+            "zh": "温暖潮湿的环境会促使储存的谷物滋生真菌。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌŋɡəl/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fungi": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "真菌（fungus 的复数）",
+          "en": "the plural of fungus; organisms such as mushrooms and molds"
+        },
+        "sentences": [
+          {
+            "en": "Fungi can grow in damp places.",
+            "role": "basic",
+            "zh": "真菌可以在潮湿的地方生长。"
+          },
+          {
+            "en": "Scientists are studying how fungi help plants absorb nutrients from the soil.",
+            "role": "ext",
+            "zh": "科学家正在研究真菌如何帮助植物从土壤中吸收养分。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌŋɡaɪ/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fungible": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "可互换的；可替代的（尤指同类物品可相互替换）",
+          "en": "able to be exchanged or replaced by another of the same kind"
+        },
+        "sentences": [
+          {
+            "en": "Money is fungible, so one dollar is the same as any other dollar.",
+            "role": "basic",
+            "zh": "货币是可互换的，所以一美元和任何另一美元都是一样的。"
+          },
+          {
+            "en": "In many financial markets, commodities such as oil are treated as fungible, meaning buyers do not care which specific barrel they receive.",
+            "role": "ext",
+            "zh": "在许多金融市场中，石油等大宗商品被视为可互换的，这意味着买家并不关心自己收到的是哪一桶。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʌndʒɪbl/",
+      "us": "/ˈfʌndʒəbəl/"
+    },
+    "topic": "economy",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fungicide": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "杀真菌剂；杀菌剂",
+          "en": "a chemical substance used to kill or control fungi"
+        },
+        "sentences": [
+          {
+            "en": "The farmer sprayed a fungicide on the crops.",
+            "role": "basic",
+            "zh": "农民在庄稼上喷洒了杀真菌剂。"
+          },
+          {
+            "en": "Because the damp weather encouraged mold, the gardener applied a fungicide to protect the young plants.",
+            "role": "ext",
+            "zh": "由于潮湿的天气容易滋生霉菌，园丁施用了杀真菌剂来保护幼苗。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌŋɡɪsaɪd/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fungicides": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "杀菌剂；杀真菌剂",
+          "en": "chemical substances used to kill or control fungi"
+        },
+        "sentences": [
+          {
+            "en": "Farmers use fungicides to protect crops from disease.",
+            "role": "basic",
+            "zh": "农民使用杀菌剂来保护作物免受病害。"
+          },
+          {
+            "en": "Because the fungus had spread quickly, the growers applied fungicides to the affected fields before the rainy season began.",
+            "role": "ext",
+            "zh": "由于真菌扩散得很快，种植者在雨季开始前对受影响的田地施用了杀菌剂。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʌŋɡɪsaɪdz/",
+      "us": "/ˈfʌŋɡəsaɪdz/"
+    },
+    "topic": "environment",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fungus": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "真菌",
+          "en": "a living thing such as a mushroom, mold, or yeast that feeds on organic matter and is not a plant or animal"
+        },
+        "sentences": [
+          {
+            "en": "A fungus grows on the old wood.",
+            "role": "basic",
+            "zh": "一种真菌生长在旧木头上。"
+          },
+          {
+            "en": "Some types of fungus help maintain healthy forests by breaking down dead wood and recycling nutrients.",
+            "role": "ext",
+            "zh": "某些真菌通过分解枯木、循环利用养分，帮助维持森林健康。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌŋɡəs/"
+    },
+    "topic": "nature",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "funicular": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "缆索铁路；缆车",
+          "en": "a railway on a steep slope in which cars are pulled by a cable"
+        },
+        "sentences": [
+          {
+            "en": "We took the funicular up the hill.",
+            "role": "basic",
+            "zh": "我们乘缆索铁路上山。"
+          },
+          {
+            "en": "Because the old town sits on a steep hillside, visitors often use the funicular to reach the castle without climbing the long staircase.",
+            "role": "ext",
+            "zh": "由于老城建在陡峭的山坡上，游客常常乘坐缆索铁路前往城堡，而不用爬那段长长的台阶。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/fjuːˈnɪkjələ(r)/",
+      "us": "/fjuːˈnɪkjələr/"
+    },
+    "topic": "travel",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "funk": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "惊恐；恐惧",
+          "en": "a state of great fear or panic"
+        },
+        "sentences": [
+          {
+            "en": "He was in a funk before the exam.",
+            "role": "basic",
+            "zh": "考试前他惊恐不安。"
+          },
+          {
+            "en": "The sudden noise threw her into a funk.",
+            "role": "ext",
+            "zh": "突然的响声使她陷入惊恐。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/fʌŋk/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "funked": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（因害怕而）退缩，逃避；使带有放克风格",
+          "en": "past tense and past participle of funk: to shrink back or avoid something out of fear; to give something a funk style"
+        },
+        "sentences": [
+          {
+            "en": "He funked the difficult question and said nothing.",
+            "role": "basic",
+            "zh": "他因害怕那个难题而退缩，什么也没说。"
+          },
+          {
+            "en": "The band funked up the old song with a strong bass line.",
+            "role": "ext",
+            "zh": "乐队用强劲的低音线把这首老歌改编成了放克风格。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/fʌŋkt/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "funkier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更时髦的；更有放克风格的；更怪异的",
+          "en": "more fashionable, funky in style, or more unusual and strange"
+        },
+        "sentences": [
+          {
+            "en": "This jacket is funkier than the one I bought last year.",
+            "role": "basic",
+            "zh": "这件夹克比我去年买的那件更时髦。"
+          },
+          {
+            "en": "The band's new album sounds funkier than their earlier records, with stronger bass lines and a livelier rhythm.",
+            "role": "ext",
+            "zh": "这支乐队的新专辑比他们早期的唱片更有放克风格，贝斯线更强，节奏也更活泼。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʌŋkiə(r)/",
+      "us": "/ˈfʌŋkiər/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "funkiest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最时髦的；最有放克风格的；最奇特的",
+          "en": "most fashionable, funky, or unusual"
+        },
+        "sentences": [
+          {
+            "en": "That is the funkiest hat in the shop.",
+            "role": "basic",
+            "zh": "那是店里最时髦的帽子。"
+          },
+          {
+            "en": "The band played its funkiest song at the end of the concert.",
+            "role": "ext",
+            "zh": "乐队在音乐会结尾演奏了他们最有放克风格的一首歌。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌŋkiɪst/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "funking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "跳放克舞；演奏放克音乐（funk 的现在分词）",
+          "en": "dancing to funk music or playing funk music; present participle of funk"
+        },
+        "sentences": [
+          {
+            "en": "They are funking on the stage.",
+            "role": "basic",
+            "zh": "他们正在舞台上跳放克舞。"
+          },
+          {
+            "en": "The band kept funking for an hour, and the crowd never stopped moving.",
+            "role": "ext",
+            "zh": "乐队持续演奏放克音乐一个小时，人群一直在舞动。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌŋkɪŋ/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "funks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "放克音乐（funk 的复数形式）",
+          "en": "a type of dance music with a strong rhythm and bass, or instances of this music"
+        },
+        "sentences": [
+          {
+            "en": "The band played old funks all night.",
+            "role": "basic",
+            "zh": "乐队整晚都在演奏老派放克音乐。"
+          },
+          {
+            "en": "His playlist mixes classic funks with modern pop songs.",
+            "role": "ext",
+            "zh": "他的播放列表把经典放克音乐和现代流行歌曲混在一起。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "恐惧；沮丧（funk 的复数形式）",
+          "en": "states of fear or depression"
+        },
+        "sentences": [
+          {
+            "en": "He gets into funks when he is tired.",
+            "role": "basic",
+            "zh": "他累的时候会变得沮丧。"
+          },
+          {
+            "en": "After several funks, she finally asked for help.",
+            "role": "ext",
+            "zh": "经历了几次情绪低落后，她终于开口求助了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/fʌŋks/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "funky": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "放克风格的；（音乐）乡土爵士乐风格的；不寻常的；与众不同的",
+          "en": "relating to funk music; unusual or unconventional in style"
+        },
+        "sentences": [
+          {
+            "en": "The band played a funky song at the party.",
+            "role": "basic",
+            "zh": "乐队在聚会上演奏了一首放克风格的歌。"
+          },
+          {
+            "en": "She wore a funky jacket that made her stand out in the crowd.",
+            "role": "ext",
+            "zh": "她穿了一件与众不同的夹克，在人群中很显眼。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌŋki/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "funnel": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "漏斗",
+          "en": "a tube with a wide top and narrow bottom used for pouring liquids into a small opening"
+        },
+        "sentences": [
+          {
+            "en": "Pour the oil through this funnel slowly.",
+            "role": "basic",
+            "zh": "用这个漏斗慢慢把油倒进去。"
+          },
+          {
+            "en": "Well-designed drainage systems funnel rainwater into storage tanks, reducing the risk of urban flooding.",
+            "role": "ext",
+            "zh": "设计合理的排水系统将雨水引入储水罐，降低城市内涝风险。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "使（资金、资源等）集中；使经过狭窄通道",
+          "en": "to direct or channel something through a narrow space or into a central point"
+        },
+        "sentences": [
+          {
+            "en": "The company funnels most of its profits into research and development.",
+            "role": "basic",
+            "zh": "该公司将大部分利润投入研发。"
+          },
+          {
+            "en": "The narrow streets funnel traffic into the city center, causing congestion during rush hour.",
+            "role": "ext",
+            "zh": "狭窄的街道将车流引入市中心，导致高峰时段拥堵。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌnl/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "funnelled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使通过漏斗；使集中（或汇入）；引导（信息、资金等）进入",
+          "en": "to pass or channel something through a funnel or a narrow route; to direct or concentrate something into a particular place or purpose"
+        },
+        "sentences": [
+          {
+            "en": "She funnelled the oil into a small bottle.",
+            "role": "basic",
+            "zh": "她把油通过漏斗倒进了一个小瓶子里。"
+          },
+          {
+            "en": "The company funnelled most of its profits into research and development.",
+            "role": "ext",
+            "zh": "这家公司把大部分利润投入到了研发中。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌnld/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "funnelling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使通过漏斗；使集中；筛选",
+          "en": "to pass or channel something through a funnel; to concentrate or filter something"
+        },
+        "sentences": [
+          {
+            "en": "The company is funnelling more money into research.",
+            "role": "basic",
+            "zh": "这家公司正在把更多资金投入研究。"
+          },
+          {
+            "en": "By funnelling applicants through a short online test, the school can quickly identify those who need extra support.",
+            "role": "ext",
+            "zh": "通过让申请者先参加一个简短的在线测试，学校可以迅速找出需要额外支持的人。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌnəlɪŋ/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "funnels": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "漏斗（复数）；渠道；输送管",
+          "en": "plural of funnel: tubes or channels used for pouring or directing things"
+        },
+        "sentences": [
+          {
+            "en": "The lab has two funnels for pouring liquids.",
+            "role": "basic",
+            "zh": "实验室里有两个用来倒液体的漏斗。"
+          },
+          {
+            "en": "Online ads act as funnels that guide customers to the company's website.",
+            "role": "ext",
+            "zh": "网络广告充当渠道，引导顾客进入公司网站。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌnəlz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "funnier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更有趣的；更好笑的",
+          "en": "more amusing or causing more laughter than something else"
+        },
+        "sentences": [
+          {
+            "en": "This joke is funnier than the last one.",
+            "role": "basic",
+            "zh": "这个笑话比上一个更好笑。"
+          },
+          {
+            "en": "The second video was much funnier because the actors kept making mistakes.",
+            "role": "ext",
+            "zh": "第二个视频好笑得多，因为演员们不断出错。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʌniə(r)/",
+      "us": "/ˈfʌniər/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "funnies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（报纸上的）连环漫画版；滑稽有趣的事物（funny 的复数）",
+          "en": "the comic strips in a newspaper; amusing or funny things (plural of funny)"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather always reads the funnies first.",
+            "role": "basic",
+            "zh": "我爷爷总是先看报纸上的连环漫画。"
+          },
+          {
+            "en": "The Sunday paper's funnies are still a favorite with readers of all ages.",
+            "role": "ext",
+            "zh": "周日报纸的连环漫画版仍然深受各年龄段读者的喜爱。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌniz/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "funniest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最有趣的；最好笑的",
+          "en": "superlative of funny; the most amusing or humorous"
+        },
+        "sentences": [
+          {
+            "en": "That was the funniest joke I heard today.",
+            "role": "basic",
+            "zh": "那是我今天听到的最有趣的笑话。"
+          },
+          {
+            "en": "Of all the videos we watched, the one with the dancing dog was the funniest.",
+            "role": "ext",
+            "zh": "在我们看过的所有视频中，那只跳舞的狗的视频最好笑。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌniɪst/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "funnily": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "说来也巧；奇怪的是",
+          "en": "used to say that something is strange or surprising"
+        },
+        "sentences": [
+          {
+            "en": "Funnily enough, I saw him at the station this morning.",
+            "role": "basic",
+            "zh": "说来也巧，我今天早上在车站看见他了。"
+          },
+          {
+            "en": "Funnily enough, the more carefully she planned the trip, the more things seemed to go wrong.",
+            "role": "ext",
+            "zh": "说来也怪，她越是仔细计划这次旅行，似乎就越容易出岔子。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌnəli/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "funny": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "好笑的；滑稽的",
+          "en": "making you laugh; amusing"
+        },
+        "sentences": [
+          {
+            "en": "The clown tells a funny story.",
+            "role": "basic",
+            "zh": "那个小丑讲了一个好笑的故事。"
+          },
+          {
+            "en": "Teachers sometimes use funny examples to make difficult concepts more memorable and encourage students to participate.",
+            "role": "ext",
+            "zh": "教师有时会用有趣的例子，让复杂概念更容易记住，并鼓励学生参与。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌni/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "funnyman": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（男）喜剧演员，滑稽演员",
+          "en": "a man who is funny, especially a professional comedian"
+        },
+        "sentences": [
+          {
+            "en": "The funnyman made everyone laugh.",
+            "role": "basic",
+            "zh": "那个滑稽演员把大家都逗笑了。"
+          },
+          {
+            "en": "As a professional funnyman, he knows how to turn an awkward moment into a joke.",
+            "role": "ext",
+            "zh": "作为一名职业喜剧演员，他知道如何把尴尬的时刻变成笑话。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʌnimæn/",
+      "us": "/ˈfʌniˌmæn/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "funnymen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "滑稽演员（funnyman 的复数形式）",
+          "en": "plural of funnyman: comic performers or funny men"
+        },
+        "sentences": [
+          {
+            "en": "The funnymen made the children laugh.",
+            "role": "basic",
+            "zh": "这些滑稽演员逗得孩子们哈哈大笑。"
+          },
+          {
+            "en": "Two famous funnymen hosted the charity show and kept the audience entertained all evening.",
+            "role": "ext",
+            "zh": "两位著名的滑稽演员主持了这场慈善演出，整晚都让观众笑声不断。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌnimənz/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fur": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（动物的）毛皮",
+          "en": "the soft thick hair that covers the bodies of some animals"
+        },
+        "sentences": [
+          {
+            "en": "The cat has thick warm fur.",
+            "role": "basic",
+            "zh": "这只猫有厚实温暖的毛。"
+          },
+          {
+            "en": "Thick fur helps many mammals survive in cold climates by trapping a layer of warm air.",
+            "role": "ext",
+            "zh": "浓密的毛通过留住一层暖空气，帮助许多哺乳动物在寒冷气候中生存。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/fɜː/",
+      "us": "/fɝː/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "furious": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "狂怒的；极其愤怒的",
+          "en": "extremely angry"
+        },
+        "sentences": [
+          {
+            "en": "Dad was furious about the broken vase.",
+            "role": "basic",
+            "zh": "爸爸因为花瓶被打碎而勃然大怒。"
+          },
+          {
+            "en": "Residents were furious about the sudden closure of a public park without any community consultation.",
+            "role": "ext",
+            "zh": "一座公园未经任何社区协商就突然关闭，居民对此十分愤怒。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfjʊəriəs/",
+      "us": "/ˈfjʊriəs/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "furiously": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "狂怒地；猛烈地",
+          "en": "in a very angry way; with great force or energy"
+        },
+        "sentences": [
+          {
+            "en": "He shut the door furiously.",
+            "role": "basic",
+            "zh": "他怒气冲冲地关上了门。"
+          },
+          {
+            "en": "The wind blew furiously all night, knocking down several trees.",
+            "role": "ext",
+            "zh": "风整夜猛烈地刮着，吹倒了好几棵树。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfjʊəriəsli/",
+      "us": "/ˈfjʊriəsli/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "furl": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "收拢（伞等）；卷起，收卷（帆、旗等）",
+          "en": "to roll or fold something up, especially a sail, flag, or umbrella"
+        },
+        "sentences": [
+          {
+            "en": "The sailor furled the sail before the storm.",
+            "role": "basic",
+            "zh": "暴风雨来临前，水手收起了帆。"
+          },
+          {
+            "en": "After the ceremony, the crew carefully furled the flag and stored it away.",
+            "role": "ext",
+            "zh": "仪式结束后，船员小心地卷起旗帜并收好。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/fɜːl/",
+      "us": "/fɜːrl/"
+    },
+    "topic": "travel",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "furled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "收拢的；卷起的（帆、旗、伞等）",
+          "en": "rolled or gathered up, especially of a sail, flag, or umbrella"
+        },
+        "sentences": [
+          {
+            "en": "The flag was furled after the ceremony.",
+            "role": "basic",
+            "zh": "仪式结束后，旗帜被收拢起来。"
+          },
+          {
+            "en": "With the sails furled, the boat drifted slowly toward the harbor.",
+            "role": "ext",
+            "zh": "帆收拢后，小船缓缓漂向港口。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɜːld/",
+      "us": "/ˈfɜːrld/"
+    },
+    "topic": "travel",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "furling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "卷起；收拢（帆、旗等）",
+          "en": "to roll or gather up a sail, flag, etc."
+        },
+        "sentences": [
+          {
+            "en": "The sailors are furling the sail.",
+            "role": "basic",
+            "zh": "水手们正在卷起船帆。"
+          },
+          {
+            "en": "After the storm passed, they spent the morning furling the wet sails and checking the ropes.",
+            "role": "ext",
+            "zh": "暴风雨过后，他们花了一上午卷起湿帆并检查绳索。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɜːlɪŋ/",
+      "us": "/ˈfɜːrlɪŋ/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "furlong": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "弗隆（长度单位，等于 220 码，约 201.2 米）",
+          "en": "a unit of length equal to 220 yards (about 201.2 metres), used especially in horse racing"
+        },
+        "sentences": [
+          {
+            "en": "The horse ran the last furlong very fast.",
+            "role": "basic",
+            "zh": "那匹马跑完最后一弗隆时非常快。"
+          },
+          {
+            "en": "In horse racing, the final furlong often decides the winner.",
+            "role": "ext",
+            "zh": "在赛马中，最后一弗隆往往决定胜负。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɜːlɒŋ/",
+      "us": "/ˈfɜːrlɔːŋ/"
+    },
+    "topic": "sport",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "furlongs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "弗隆（长度单位，等于八分之一英里，约201米）；furlong 的复数形式",
+          "en": "a unit of length equal to one eighth of a mile, about 201 metres; plural of furlong"
+        },
+        "sentences": [
+          {
+            "en": "The race is five furlongs long.",
+            "role": "basic",
+            "zh": "这场比赛长五弗隆。"
+          },
+          {
+            "en": "The old map marked the distance between the two villages in furlongs rather than miles.",
+            "role": "ext",
+            "zh": "那张旧地图用弗隆而不是英里标出了两个村庄之间的距离。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɜːlɒŋ/",
+      "us": "/ˈfɝːlɑːŋ/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "furlough": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（因工作量不足等原因的）暂时休假，无薪休假；（军人的）休假",
+          "en": "a period of leave from work, especially temporary unpaid leave, or leave granted to a member of the armed forces"
+        },
+        "sentences": [
+          {
+            "en": "Many workers were put on furlough during the crisis.",
+            "role": "basic",
+            "zh": "危机期间，许多工人被迫无薪休假。"
+          },
+          {
+            "en": "The company announced that furloughs would continue until demand recovered.",
+            "role": "ext",
+            "zh": "公司宣布，无薪休假将持续到需求恢复为止。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "使（员工）暂时休假；使暂时下岗",
+          "en": "to put an employee on temporary leave, especially unpaid leave"
+        },
+        "sentences": [
+          {
+            "en": "The factory furloughed half of its staff last month.",
+            "role": "basic",
+            "zh": "这家工厂上个月让一半员工暂时休假。"
+          },
+          {
+            "en": "Rather than laying off workers, the airline furloughed them and promised to bring them back when travel resumed.",
+            "role": "ext",
+            "zh": "这家航空公司没有解雇员工，而是让他们暂时休假，并承诺在旅行恢复后让他们返岗。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɜːləʊ/",
+      "us": "/ˈfɜːrloʊ/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "furloughed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指因经济原因）被暂时解雇的；被停薪留职的",
+          "en": "temporarily sent away from work, especially because of economic reasons"
+        },
+        "sentences": [
+          {
+            "en": "Many workers were furloughed during the crisis.",
+            "role": "basic",
+            "zh": "危机期间，许多工人被暂时解雇了。"
+          },
+          {
+            "en": "The furloughed staff were told to stay at home until business improved.",
+            "role": "ext",
+            "zh": "被停薪留职的员工被告知待在家里，直到生意好转。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɜːlaʊd/",
+      "us": "/ˈfɜːrlaʊd/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "furloughing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指因经济原因）让……暂时休假，临时解雇",
+          "en": "to give an employee a temporary leave of absence, especially because of economic reasons"
+        },
+        "sentences": [
+          {
+            "en": "The company is furloughing some workers because of the economic downturn.",
+            "role": "basic",
+            "zh": "由于经济下滑，公司正在让一些员工暂时休假。"
+          },
+          {
+            "en": "By furloughing staff instead of laying them off, the factory hoped to keep its skilled workers until demand recovered.",
+            "role": "ext",
+            "zh": "通过让员工暂时休假而不是解雇他们，这家工厂希望留住熟练工人，直到需求恢复。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɜːləʊɪŋ/",
+      "us": "/ˈfɜːrloʊɪŋ/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "furloughs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指因预算或经营原因）暂时休假，停职",
+          "en": "a period of time when an employee is told not to work, especially because of budget or business reasons"
+        },
+        "sentences": [
+          {
+            "en": "Many workers were put on furloughs during the crisis.",
+            "role": "basic",
+            "zh": "危机期间，许多工人被安排暂时休假。"
+          },
+          {
+            "en": "The company announced unpaid furloughs for staff in several departments.",
+            "role": "ext",
+            "zh": "公司宣布对几个部门的员工实行无薪暂时休假。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "让……暂时休假，使停职",
+          "en": "to tell an employee to stop working for a period of time, especially because of budget or business reasons"
+        },
+        "sentences": [
+          {
+            "en": "The factory furloughs workers when orders are low.",
+            "role": "basic",
+            "zh": "订单少的时候，工厂会让工人暂时休假。"
+          },
+          {
+            "en": "The airline furloughed hundreds of employees after travel demand fell sharply.",
+            "role": "ext",
+            "zh": "旅行需求急剧下降后，这家航空公司让数百名员工暂时休假。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɜːləʊz/",
+      "us": "/ˈfɜːrloʊz/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "furls": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "卷起，收拢（帆、旗、伞等）",
+          "en": "to roll up and fasten a sail, flag, umbrella, etc."
+        },
+        "sentences": [
+          {
+            "en": "The sailor furls the sail before the storm.",
+            "role": "basic",
+            "zh": "暴风雨来临前，水手把帆卷起来。"
+          },
+          {
+            "en": "As the wind died down, the crew furls the flag and prepares to dock.",
+            "role": "ext",
+            "zh": "风渐渐停了，船员们收起旗帜，准备靠岸。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/fɜːlz/",
+      "us": "/fɜːrlz/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "furnace": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "熔炉；暖气炉",
+          "en": "a closed container or device in which strong heat is produced, used for melting metal or heating a building"
+        },
+        "sentences": [
+          {
+            "en": "Steel is made in a furnace.",
+            "role": "basic",
+            "zh": "钢是在熔炉中炼成的。"
+          },
+          {
+            "en": "Replacing an inefficient furnace can reduce household energy consumption and lower heating costs during winter.",
+            "role": "ext",
+            "zh": "更换低效的暖气炉可以减少家庭能源消耗，并降低冬季取暖费用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɜːnɪs/",
+      "us": "/ˈfɝːnɪs/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "furnaces": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "炉子；熔炉（furnace 的复数形式）",
+          "en": "plural of furnace: enclosed structures or devices used for heating or melting materials"
+        },
+        "sentences": [
+          {
+            "en": "The factory has three large furnaces.",
+            "role": "basic",
+            "zh": "这家工厂有三座大熔炉。"
+          },
+          {
+            "en": "Workers check the furnaces every morning to make sure they are working safely.",
+            "role": "ext",
+            "zh": "工人们每天早上检查熔炉，以确保它们安全运行。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɜːnɪsɪz/",
+      "us": "/ˈfɝːnɪsɪz/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "furnish": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "为（房屋）配备家具；布置家具",
+          "en": "to put furniture in a room or building"
+        },
+        "sentences": [
+          {
+            "en": "They furnished the new flat with simple chairs and a table.",
+            "role": "basic",
+            "zh": "他们用简单的椅子和一张桌子布置了新公寓。"
+          },
+          {
+            "en": "The apartment is fully furnished, so you only need to bring your personal belongings.",
+            "role": "ext",
+            "zh": "这套公寓家具齐全，所以你只需带上个人物品。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "提供（信息、证据等）",
+          "en": "to provide someone with information, evidence, etc."
+        },
+        "sentences": [
+          {
+            "en": "Please furnish the police with any information you have about the incident.",
+            "role": "basic",
+            "zh": "请向警方提供你所掌握的任何关于该事件的信息。"
+          },
+          {
+            "en": "Applicants must furnish the university with evidence of their qualifications before their applications can be assessed.",
+            "role": "ext",
+            "zh": "申请人必须向大学提供资格证明，学校才能评估其申请。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɜːnɪʃ/",
+      "us": "/ˈfɜːrnɪʃ/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "furnished": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "配备了家具的",
+          "en": "having furniture, especially in a room or house that is rented"
+        },
+        "sentences": [
+          {
+            "en": "They rented a furnished apartment near the station.",
+            "role": "basic",
+            "zh": "他们在车站附近租了一套带家具的公寓。"
+          },
+          {
+            "en": "The room was fully furnished with a bed, a desk, and a wardrobe.",
+            "role": "ext",
+            "zh": "这个房间家具齐全，有一张床、一张书桌和一个衣柜。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɜːnɪʃt/",
+      "us": "/ˈfɜːrnɪʃt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "furnishes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "提供；装备；布置",
+          "en": "to provide or supply something; to put furniture in a room"
+        },
+        "sentences": [
+          {
+            "en": "The hotel furnishes every room with a desk and a lamp.",
+            "role": "basic",
+            "zh": "这家酒店为每个房间配备一张书桌和一盏灯。"
+          },
+          {
+            "en": "The school furnishes students with free textbooks at the beginning of each term.",
+            "role": "ext",
+            "zh": "学校在每学期初为学生免费提供课本。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɜːnɪʃ/",
+      "us": "/ˈfɜːrnɪʃ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "furnishing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "家具；室内陈设；设备",
+          "en": "furniture and other items used to equip a room or house"
+        },
+        "sentences": [
+          {
+            "en": "The apartment comes with basic furnishings.",
+            "role": "basic",
+            "zh": "这套公寓配有基本家具。"
+          },
+          {
+            "en": "They spent the weekend choosing furnishings for their new home.",
+            "role": "ext",
+            "zh": "他们周末都在为新家挑选家具和陈设。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "布置家具；配备（furnish 的现在分词/动名词）",
+          "en": "the present participle or gerund of furnish: supplying or equipping with furniture or other needed items"
+        },
+        "sentences": [
+          {
+            "en": "She is furnishing her first apartment.",
+            "role": "basic",
+            "zh": "她正在为自己的第一套公寓布置家具。"
+          },
+          {
+            "en": "Furnishing the office took longer than expected because the chairs were delayed.",
+            "role": "ext",
+            "zh": "由于椅子延迟到货，给办公室配备家具比预期花了更长时间。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɜːnɪʃɪŋ/",
+      "us": "/ˈfɜːrnɪʃɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "furnishings": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "家具陈设；室内陈设",
+          "en": "furniture and other items that make a room suitable for living or working"
+        },
+        "sentences": [
+          {
+            "en": "The apartment comes with basic furnishings such as a bed and a table.",
+            "role": "basic",
+            "zh": "这套公寓配有床和桌子等基本家具陈设。"
+          },
+          {
+            "en": "Before the guests arrived, the hotel staff checked that all the furnishings in the room were clean and in good condition.",
+            "role": "ext",
+            "zh": "客人到达之前，酒店工作人员检查了房间里所有陈设是否干净、完好。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɜːnɪʃɪŋz/",
+      "us": "/ˈfɜːrnɪʃɪŋz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "furniture": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "家具",
+          "en": "movable items such as tables, chairs, and beds used to make a room suitable for living or working"
+        },
+        "sentences": [
+          {
+            "en": "New furniture fills the small room.",
+            "role": "basic",
+            "zh": "新家具摆满了这个小房间。"
+          },
+          {
+            "en": "Buying second-hand furniture can lower household expenses while reducing demand for raw materials and limiting waste.",
+            "role": "ext",
+            "zh": "购买二手家具既能降低家庭开支，也能减少原材料需求和废弃物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɜːnɪtʃə/",
+      "us": "/ˈfɜːrnɪtʃər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "furor": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "公愤；骚动；轰动",
+          "en": "A strong public reaction of anger or excitement."
+        },
+        "sentences": [
+          {
+            "en": "The sudden closure of the playground caused a furor.",
+            "role": "basic",
+            "zh": "游乐场突然关闭，引起了强烈不满。"
+          },
+          {
+            "en": "The proposed increase in university fees sparked a furor among students and their families.",
+            "role": "ext",
+            "zh": "拟议中的大学学费上涨引发了学生及其家庭的强烈不满。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfjʊərɔː/",
+      "us": "/ˈfjʊrɔːr/"
+    },
+    "topic": "society",
+    "level": "C2",
+    "origin": "word-atlas"
+  },
+  "furore": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（公众的）狂怒；骚动；轩然大波",
+          "en": "a sudden, intense public anger or excitement about something"
+        },
+        "sentences": [
+          {
+            "en": "The new law caused a furore among local residents.",
+            "role": "basic",
+            "zh": "这项新法律在当地居民中引起了轩然大波。"
+          },
+          {
+            "en": "Her controversial remarks sparked a media furore that lasted for weeks.",
+            "role": "ext",
+            "zh": "她颇具争议的言论引发了一场持续数周的媒体风波。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/fjʊˈrɔːri/",
+      "us": "/ˈfjʊrɔːr/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "furred": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有毛皮的；长满毛发的",
+          "en": "covered with fur or hair"
+        },
+        "sentences": [
+          {
+            "en": "The furred animal slept in the cold.",
+            "role": "basic",
+            "zh": "那只长满毛的动物在寒冷中睡着了。"
+          },
+          {
+            "en": "The furred coat kept the dog warm during the long winter walk.",
+            "role": "ext",
+            "zh": "那身长满毛的皮毛让狗在漫长的冬季散步中保持温暖。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/fɜːd/",
+      "us": "/fɜːrd/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "furrier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "毛皮加工者；毛皮商",
+          "en": "a person who prepares or sells fur and fur clothing"
+        },
+        "sentences": [
+          {
+            "en": "The furrier made a warm coat for the winter.",
+            "role": "basic",
+            "zh": "这位毛皮商做了一件保暖的冬衣。"
+          },
+          {
+            "en": "After learning the trade from his father, the young furrier opened a small shop near the market.",
+            "role": "ext",
+            "zh": "从父亲那里学会这门手艺后，这位年轻的毛皮商在市场附近开了一家小店。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʌriə(r)/",
+      "us": "/ˈfɜːriər/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "furriers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "毛皮商；皮货商",
+          "en": "a person who sells or makes fur clothing"
+        },
+        "sentences": [
+          {
+            "en": "The furrier sells warm coats in winter.",
+            "role": "basic",
+            "zh": "这位毛皮商在冬天出售保暖外套。"
+          },
+          {
+            "en": "The furrier carefully checked the quality of the fur before making the coat.",
+            "role": "ext",
+            "zh": "这位毛皮商在制作外套前仔细检查了毛皮的质量。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʌriə(r)/",
+      "us": "/ˈfɜːriər/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "furring": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "衬条；衬板；垫高材料（建筑中用于找平、留缝或固定面层的木条/金属条等）；毛皮衬里；毛边",
+          "en": "strips or boards used to level, space, or support a surface in building; also fur lining or a furry edge"
+        },
+        "sentences": [
+          {
+            "en": "The workers nailed furring strips to the wall before putting up the panels.",
+            "role": "basic",
+            "zh": "工人们在安装面板前先把衬条钉在墙上。"
+          },
+          {
+            "en": "Properly spaced furring creates a gap that helps keep moisture away from the finished wall.",
+            "role": "ext",
+            "zh": "间距合适的衬条会形成空隙，有助于防止湿气接触饰面墙。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfɜːrɪŋ/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "furrow": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "犁沟；沟槽",
+          "en": "a long narrow cut or groove in the earth, especially one made by a plough"
+        },
+        "sentences": [
+          {
+            "en": "The plough left a deep furrow.",
+            "role": "basic",
+            "zh": "犁在地里留下了一道深深的犁沟。"
+          },
+          {
+            "en": "Planting along furrows that follow the contours of hills can help farmers reduce soil erosion.",
+            "role": "ext",
+            "zh": "沿着顺应山坡等高线的犁沟种植，有助于农民减少土壤侵蚀。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʌrəʊ/",
+      "us": "/ˈfɜːroʊ/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "furrowed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "眉头紧锁的；起皱纹的；有沟纹的",
+          "en": "having deep lines or wrinkles, especially on the forehead; marked with grooves"
+        },
+        "sentences": [
+          {
+            "en": "He looked at the letter with a furrowed brow.",
+            "role": "basic",
+            "zh": "他眉头紧锁地看着那封信。"
+          },
+          {
+            "en": "The old farmer's furrowed face showed years of hard work in the sun.",
+            "role": "ext",
+            "zh": "那位老农布满皱纹的脸显示出多年在阳光下辛勤劳作的痕迹。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʌrəʊd/",
+      "us": "/ˈfɜːroʊd/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "furrowing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使起皱纹；犁出沟；皱眉",
+          "en": "present participle of furrow: making deep lines or wrinkles in something; ploughing a furrow"
+        },
+        "sentences": [
+          {
+            "en": "She was furrowing her brow as she read the difficult letter.",
+            "role": "basic",
+            "zh": "她读那封难懂的信时皱起了眉头。"
+          },
+          {
+            "en": "The farmer was furrowing the field before planting the seeds.",
+            "role": "ext",
+            "zh": "农民在播种前正在田里犁沟。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʌrəʊɪŋ/",
+      "us": "/ˈfɜːroʊɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "furrows": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "犁沟；皱纹（furrow 的复数）",
+          "en": "long narrow cuts in the ground made by a plough, or deep lines on a surface such as skin"
+        },
+        "sentences": [
+          {
+            "en": "The farmer walked along the furrows in the field.",
+            "role": "basic",
+            "zh": "农夫沿着田里的犁沟走。"
+          },
+          {
+            "en": "Deep furrows appeared on his forehead as he read the difficult letter.",
+            "role": "ext",
+            "zh": "他读那封难懂的信时，额头上出现了深深的皱纹。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʌrəʊz/",
+      "us": "/ˈfɜːroʊz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "furry": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "毛茸茸的；覆盖着软毛的",
+          "en": "covered with soft hair or fur"
+        },
+        "sentences": [
+          {
+            "en": "The kitten is furry.",
+            "role": "basic",
+            "zh": "这只小猫毛茸茸的。"
+          },
+          {
+            "en": "Many furry mammals depend on dense coats to maintain body temperature in extremely cold environments.",
+            "role": "ext",
+            "zh": "许多毛茸茸的哺乳动物依靠浓密的皮毛，在极寒环境中维持体温。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfɜːri/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "furs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "皮草；毛皮衣物（fur 的复数）",
+          "en": "animal fur, especially when used to make clothing; fur garments"
+        },
+        "sentences": [
+          {
+            "en": "She wears furs in winter.",
+            "role": "basic",
+            "zh": "她冬天穿皮草。"
+          },
+          {
+            "en": "Many people now refuse to buy furs because they care about animal welfare.",
+            "role": "ext",
+            "zh": "如今许多人因为关心动物福利而拒绝购买皮草。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/fɜːz/",
+      "us": "/fɝːz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "further": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更远；进一步",
+          "en": "at a greater distance; to a greater extent"
+        },
+        "sentences": [
+          {
+            "en": "The shop is further down the road.",
+            "role": "basic",
+            "zh": "商店在路的那一头更远处。"
+          },
+          {
+            "en": "Further research is needed to understand how urban green spaces affect residents' mental health.",
+            "role": "ext",
+            "zh": "还需要进一步研究，才能了解城市绿地如何影响居民的心理健康。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɜːðə/",
+      "us": "/ˈfɜːrðər/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "furtherance": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "促进；推进；增进",
+          "en": "the act of helping something to develop or succeed"
+        },
+        "sentences": [
+          {
+            "en": "The new rules are for the furtherance of public safety.",
+            "role": "basic",
+            "zh": "这些新规定是为了促进公共安全。"
+          },
+          {
+            "en": "The committee was set up for the furtherance of scientific research in the region.",
+            "role": "ext",
+            "zh": "该委员会的设立是为了推进该地区的科学研究。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɜːðərəns/",
+      "us": "/ˈfɜːrðərəns/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "furthered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "促进；推动；增进",
+          "en": "to help something develop or succeed"
+        },
+        "sentences": [
+          {
+            "en": "The new library furthered the children's love of reading.",
+            "role": "basic",
+            "zh": "新图书馆促进了孩子们对阅读的热爱。"
+          },
+          {
+            "en": "Her research furthered our understanding of how sleep affects memory.",
+            "role": "ext",
+            "zh": "她的研究增进了我们对睡眠如何影响记忆的理解。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɜːðə/",
+      "us": "/ˈfɜːrðər/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "furthering": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "促进；推动；助长（further 的现在分词/动名词形式）",
+          "en": "the present participle or gerund of 'further', meaning to help something develop or succeed"
+        },
+        "sentences": [
+          {
+            "en": "She is furthering her education by taking evening classes.",
+            "role": "basic",
+            "zh": "她通过上夜校来继续深造。"
+          },
+          {
+            "en": "The new policy is aimed at furthering cooperation between local schools and businesses.",
+            "role": "ext",
+            "zh": "这项新政策旨在促进当地学校与企业之间的合作。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɜːðərɪŋ/",
+      "us": "/ˈfɜːrðərɪŋ/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "furthermore": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "此外；而且",
+          "en": "in addition; also"
+        },
+        "sentences": [
+          {
+            "en": "The room is small; furthermore, it is dark.",
+            "role": "basic",
+            "zh": "这个房间很小，而且很暗。"
+          },
+          {
+            "en": "Public transport reduces traffic congestion; furthermore, it can make cities more accessible to residents without cars.",
+            "role": "ext",
+            "zh": "公共交通能缓解交通拥堵，此外还能让没有汽车的居民更方便地在城市中出行。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌfɜːðəˈmɔː/",
+      "us": "/ˌfɜːrðərˈmɔːr/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "furthermost": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最远的；最边远的",
+          "en": "most distant; farthest away"
+        },
+        "sentences": [
+          {
+            "en": "The furthermost house on the street belongs to my uncle.",
+            "role": "basic",
+            "zh": "这条街上最远的那栋房子是我叔叔的。"
+          },
+          {
+            "en": "Scientists placed a small camera at the furthermost point of the cave to record the bats.",
+            "role": "ext",
+            "zh": "科学家在洞穴最远的地方放了一台小相机来记录蝙蝠。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɜːðəməʊst/",
+      "us": "/ˈfɜːrðərmoʊst/"
+    },
+    "topic": "travel",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "furthers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "促进；增进；推动（further 的第三人称单数形式）",
+          "en": "third-person singular of further: to help something develop or succeed"
+        },
+        "sentences": [
+          {
+            "en": "The new policy furthers the development of local schools.",
+            "role": "basic",
+            "zh": "这项新政策促进了当地学校的发展。"
+          },
+          {
+            "en": "The research furthers our understanding of how young children learn languages.",
+            "role": "ext",
+            "zh": "这项研究增进了我们对幼儿如何学习语言的理解。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɜːðərz/",
+      "us": "/ˈfɜːrðərz/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "furthest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最远的（far 的最高级）",
+          "en": "superlative of far: most distant"
+        },
+        "sentences": [
+          {
+            "en": "Students study the word furthest in this book.",
+            "role": "basic"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "最远地；最大程度地",
+          "en": "to the greatest distance or extent"
+        },
+        "sentences": [],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɜːðɪst/",
+      "us": "/ˈfɜːrðɪst/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "book:mse-pet"
+  },
+  "furtive": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鬼鬼祟祟的；偷偷摸摸的",
+          "en": "done or behaving secretly, especially to avoid being noticed"
+        },
+        "sentences": [
+          {
+            "en": "He gave a furtive glance.",
+            "role": "basic",
+            "zh": "他偷偷瞥了一眼。"
+          },
+          {
+            "en": "She made a furtive attempt to hide the letter under the papers.",
+            "role": "ext",
+            "zh": "她鬼鬼祟祟地试图把信藏到文件下面。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɜːtɪv/",
+      "us": "/ˈfɝːtɪv/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "furtively": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "偷偷地；鬼祟地；诡秘地",
+          "en": "in a secretive or stealthy way, especially to avoid being noticed"
+        },
+        "sentences": [
+          {
+            "en": "He looked around furtively before opening the letter.",
+            "role": "basic",
+            "zh": "他打开信之前偷偷地环顾四周。"
+          },
+          {
+            "en": "She furtively slipped the note into his pocket while everyone was watching the screen.",
+            "role": "ext",
+            "zh": "大家都在看屏幕时，她偷偷地把纸条塞进了他的口袋。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɜːtɪvli/",
+      "us": "/ˈfɜːrtɪvli/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fury": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "狂怒；暴怒",
+          "en": "very strong anger"
+        },
+        "sentences": [
+          {
+            "en": "He shouted in fury at the news.",
+            "role": "basic",
+            "zh": "听到这个消息，他愤怒地大喊。"
+          },
+          {
+            "en": "The sudden closure of the local hospital provoked fury among residents who depended on its services.",
+            "role": "ext",
+            "zh": "当地医院突然关闭，激起了依赖其服务的居民的强烈愤怒。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfjʊəri/",
+      "us": "/ˈfjʊri/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "fuse": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "保险丝",
+          "en": "a device that stops electricity when a current becomes too strong"
+        },
+        "sentences": [
+          {
+            "en": "The fuse broke during the storm.",
+            "role": "basic",
+            "zh": "暴风雨中保险丝断了。"
+          },
+          {
+            "en": "Modern design often fuses traditional craftsmanship with digital technology to create more sustainable consumer products.",
+            "role": "ext",
+            "zh": "现代设计常将传统工艺与数字技术融合，以创造更可持续的消费品。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "融合；熔合",
+          "en": "to join or become joined together to form a single thing"
+        },
+        "sentences": [
+          {
+            "en": "Modern design often fuses traditional craftsmanship with digital technology to create more sustainable consumer products.",
+            "role": "ext",
+            "zh": "现代设计常将传统工艺与数字技术融合，以创造更可持续的消费品。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/fjuːz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "fused": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "熔合的；融合的",
+          "en": "joined together by melting or blending"
+        },
+        "sentences": [
+          {
+            "en": "The two pieces of metal are fused together.",
+            "role": "basic",
+            "zh": "这两块金属熔合在一起了。"
+          },
+          {
+            "en": "The artist created a fused glass sculpture by heating the pieces in a kiln.",
+            "role": "ext",
+            "zh": "这位艺术家通过在窑中加热玻璃片，创作了一件熔合玻璃雕塑。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/fjuːzd/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fusees": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "信号火；信号弹（fusee 的复数形式）",
+          "en": "plural of fusee: a flare or signal fire used for signaling or illumination"
+        },
+        "sentences": [
+          {
+            "en": "The sailors lit fusees to signal for help.",
+            "role": "basic",
+            "zh": "水手们点燃信号火求救。"
+          },
+          {
+            "en": "During the storm, the crew used fusees to guide the rescue boats toward the shore.",
+            "role": "ext",
+            "zh": "暴风雨中，船员们用信号火引导救援船靠岸。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/fjuːˈziːz/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fuselage": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（飞机、导弹、火箭等的）机身；弹体",
+          "en": "the main body of an aircraft, missile, or rocket, to which the wings and tail are attached"
+        },
+        "sentences": [
+          {
+            "en": "The fuselage of the plane was painted white.",
+            "role": "basic",
+            "zh": "这架飞机的机身被漆成了白色。"
+          },
+          {
+            "en": "Engineers inspected the fuselage for cracks after the hard landing.",
+            "role": "ext",
+            "zh": "硬着陆后，工程师检查了机身是否有裂纹。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfjuːzəlɑːʒ/",
+      "us": "/ˈfjuːsəlɑːʒ/"
+    },
+    "topic": "travel",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fuselages": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "机身（复数）",
+          "en": "the main bodies of aircraft, excluding wings and tail"
+        },
+        "sentences": [
+          {
+            "en": "The museum displays several old fuselages from early airplanes.",
+            "role": "basic",
+            "zh": "博物馆展出了几架早期飞机的旧机身。"
+          },
+          {
+            "en": "Engineers inspected the fuselages for cracks before the aircraft were cleared for flight.",
+            "role": "ext",
+            "zh": "工程师在飞机获准飞行前检查了机身是否有裂纹。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfjuːzəlɑːʒɪz/",
+      "us": "/ˈfjuːsəlɑːʒɪz/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fuses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "保险丝（复数）；引信（复数）",
+          "en": "plural of fuse: safety devices that melt to break an electrical circuit, or devices that ignite an explosive"
+        },
+        "sentences": [
+          {
+            "en": "The old radio has two fuses inside.",
+            "role": "basic",
+            "zh": "这台旧收音机里面有两个保险丝。"
+          },
+          {
+            "en": "When the power went out, we checked the fuses in the fuse box and found that one had blown.",
+            "role": "ext",
+            "zh": "停电时，我们检查了保险丝盒里的保险丝，发现有一个烧断了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfjuːzɪz/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fusillade": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（枪炮等的）齐射，连发；一连串（批评、提问等）",
+          "en": "a rapid, continuous firing of guns; a rapid series of many things such as questions or criticism"
+        },
+        "sentences": [
+          {
+            "en": "The soldiers heard a fusillade of gunfire in the distance.",
+            "role": "basic",
+            "zh": "士兵们听到远处传来一阵密集的枪声。"
+          },
+          {
+            "en": "After the announcement, the reporter faced a fusillade of questions from the crowd.",
+            "role": "ext",
+            "zh": "声明发布后，记者面对人群一连串的提问。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌfjuːzəˈleɪd/",
+      "us": "/ˌfjuːsəˈleɪd/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fusing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "熔合；结合（fuse 的现在分词）",
+          "en": "joining or combining two or more things into one, especially by melting or blending"
+        },
+        "sentences": [
+          {
+            "en": "The artist is fusing glass and metal to make a sculpture.",
+            "role": "basic",
+            "zh": "这位艺术家正在把玻璃和金属熔合起来制作雕塑。"
+          },
+          {
+            "en": "By fusing traditional techniques with modern design, the company created a product that appeals to younger customers.",
+            "role": "ext",
+            "zh": "通过将传统工艺与现代设计相结合，这家公司打造出一款吸引年轻顾客的产品。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfjuːzɪŋ/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fusion": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "融合；结合",
+          "en": "the joining of different things into a single whole"
+        },
+        "sentences": [
+          {
+            "en": "Her cooking is a fusion of different regional styles.",
+            "role": "basic",
+            "zh": "她的烹饪融合了不同地区的风格。"
+          },
+          {
+            "en": "Scientists are investigating nuclear fusion as a potential source of abundant energy with low carbon emissions.",
+            "role": "ext",
+            "zh": "科学家正在研究核聚变，将其视为一种潜在的、供应充足且碳排放低的能源。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfjuːʒən/"
+    },
+    "topic": "science",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "fusions": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "融合；结合体",
+          "en": "the process or result of joining two or more things into one"
+        },
+        "sentences": [
+          {
+            "en": "The dish is a fusion of Chinese and French cooking.",
+            "role": "basic",
+            "zh": "这道菜是中国烹饪和法国烹饪的融合。"
+          },
+          {
+            "en": "Their music is a fusion of jazz and electronic sounds.",
+            "role": "ext",
+            "zh": "他们的音乐融合了爵士乐和电子音乐。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfjuːʒn/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fuss": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大惊小怪；无谓的忙乱",
+          "en": "unnecessary worry or excitement about something unimportant"
+        },
+        "sentences": [
+          {
+            "en": "Please do not make a fuss.",
+            "role": "basic",
+            "zh": "请不要大惊小怪。"
+          },
+          {
+            "en": "Some parents fuss over minor mistakes, which may discourage children from trying unfamiliar activities.",
+            "role": "ext",
+            "zh": "有些家长对小错误过分操心，这可能使孩子不敢尝试陌生的活动。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/fʌs/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "fussed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "烦恼的；生气的；小题大做的",
+          "en": "annoyed, worried, or making too much of something"
+        },
+        "sentences": [
+          {
+            "en": "She was fussed about the small mistake.",
+            "role": "basic",
+            "zh": "她为那个小错误而烦恼。"
+          },
+          {
+            "en": "Don't get so fussed over a late reply; it isn't a big deal.",
+            "role": "ext",
+            "zh": "别因为回复晚了就这么小题大做，这没什么大不了的。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/fʌst/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fusses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大惊小怪；忙乱；过分关心",
+          "en": "unnecessary excitement, worry, or activity about something"
+        },
+        "sentences": [
+          {
+            "en": "There were many fusses about the small mistake.",
+            "role": "basic",
+            "zh": "这个小错误引起了很多大惊小怪。"
+          },
+          {
+            "en": "Despite all the fusses over the schedule, the meeting started on time.",
+            "role": "ext",
+            "zh": "尽管大家对日程安排大惊小怪，会议还是准时开始了。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "大惊小怪；过分关心；忙乱",
+          "en": "to worry or be excited about small things, or to show too much care"
+        },
+        "sentences": [
+          {
+            "en": "She fusses over her little brother every morning.",
+            "role": "basic",
+            "zh": "她每天早上都为弟弟忙前忙后。"
+          },
+          {
+            "en": "He always fusses about tiny details instead of finishing the main task.",
+            "role": "ext",
+            "zh": "他总是为细枝末节大惊小怪，而不是完成主要任务。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌsɪz/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fussier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更挑剔的；更爱挑剔的",
+          "en": "more particular or harder to please; comparative of fussy"
+        },
+        "sentences": [
+          {
+            "en": "My little brother is fussier about food than I am.",
+            "role": "basic",
+            "zh": "我弟弟在吃的东西上比我更挑剔。"
+          },
+          {
+            "en": "As the hotel got more expensive, the guests became fussier about the service.",
+            "role": "ext",
+            "zh": "随着酒店价格越来越高，客人对服务也变得更挑剔了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʌsiə(r)/",
+      "us": "/ˈfʌsiər/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fussiest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最挑剔的；最难伺候的；最讲究的",
+          "en": "superlative of fussy: most difficult to please or most particular about small details"
+        },
+        "sentences": [
+          {
+            "en": "My little brother is the fussiest eater in our family.",
+            "role": "basic",
+            "zh": "我弟弟是我们家最挑食的人。"
+          },
+          {
+            "en": "Of all the guests, she was the fussiest about the room temperature and asked the staff to adjust it three times.",
+            "role": "ext",
+            "zh": "在所有客人中，她对房间温度最挑剔，让工作人员调了三次。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌsiɪst/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fussily": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "繁琐地；过分讲究地；小题大做地",
+          "en": "in a way that shows too much attention to small details or unnecessary worry"
+        },
+        "sentences": [
+          {
+            "en": "She fussily checked every button on her coat.",
+            "role": "basic",
+            "zh": "她过分仔细地检查了外套上的每一颗纽扣。"
+          },
+          {
+            "en": "The manager fussily rearranged the papers on his desk before the meeting began.",
+            "role": "ext",
+            "zh": "会议开始前，经理过分讲究地把桌上的文件重新摆放了一遍。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌsɪli/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fussiness": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "挑剔；大惊小怪；过分讲究",
+          "en": "the quality of being fussy, especially being too concerned about small details"
+        },
+        "sentences": [
+          {
+            "en": "Her fussiness about food makes meals difficult.",
+            "role": "basic",
+            "zh": "她对食物很挑剔，这让吃饭变得很麻烦。"
+          },
+          {
+            "en": "The manager's fussiness over small details slowed down the whole project.",
+            "role": "ext",
+            "zh": "经理对小细节的过分挑剔拖慢了整个项目。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌzinəs/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fussing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大惊小怪；过分操心；唠叨",
+          "en": "unnecessary worry, excitement, or attention to small things"
+        },
+        "sentences": [
+          {
+            "en": "Stop fussing and sit down.",
+            "role": "basic",
+            "zh": "别大惊小怪了，坐下吧。"
+          },
+          {
+            "en": "Her constant fussing over the guests made everyone feel a little uncomfortable.",
+            "role": "ext",
+            "zh": "她对客人不停地过分操心，让大家都感到有点不自在。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌsɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fussy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "爱挑剔的；难伺候的",
+          "en": "difficult to please; showing too much concern about small details"
+        },
+        "sentences": [
+          {
+            "en": "She is very fussy about her food.",
+            "role": "basic",
+            "zh": "她对食物非常挑剔。"
+          },
+          {
+            "en": "The hotel staff were attentive without being fussy.",
+            "role": "ext",
+            "zh": "酒店员工服务周到而不显得过分殷勤。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌsi/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "book:cet4"
+  },
+  "fustian": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "浮夸的；华而不实的；廉价的",
+          "en": "pompous or pretentious in style; cheap and showy"
+        },
+        "sentences": [
+          {
+            "en": "The speech was full of fustian language.",
+            "role": "basic",
+            "zh": "这篇演讲充满了浮夸的辞藻。"
+          },
+          {
+            "en": "Critics dismissed the novel as fustian and lacking real substance.",
+            "role": "ext",
+            "zh": "评论家们认为这部小说华而不实，缺乏真正的内容。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "浮夸的言辞；粗棉布",
+          "en": "pompous or pretentious language; a thick cotton cloth"
+        },
+        "sentences": [
+          {
+            "en": "He spoke in fustian, using big words to impress the audience.",
+            "role": "basic",
+            "zh": "他说话浮夸，用大词来打动听众。"
+          },
+          {
+            "en": "The old coat was made of fustian, a heavy cotton fabric.",
+            "role": "ext",
+            "zh": "那件旧外套是用粗棉布做的，一种厚重的棉织物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʌstiən/",
+      "us": "/ˈfʌstʃən/"
+    },
+    "topic": "arts",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fustier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更有霉味的；更陈腐的（fusty 的比较级）",
+          "en": "comparative of fusty: more stale-smelling or old-fashioned"
+        },
+        "sentences": [
+          {
+            "en": "This old book smells fustier than the one on the shelf.",
+            "role": "basic",
+            "zh": "这本旧书比书架上的那本霉味更重。"
+          },
+          {
+            "en": "After years in the damp basement, the curtains became fustier and harder to air out.",
+            "role": "ext",
+            "zh": "在潮湿的地下室放了几年后，这些窗帘的霉味更重，也更难晾散。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌstiə(r)/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fustiest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（非正式）最陈旧、最陈腐的；有霉味的",
+          "en": "most old-fashioned, stale, or musty"
+        },
+        "sentences": [
+          {
+            "en": "This is the fustiest room in the old house.",
+            "role": "basic",
+            "zh": "这是老房子里最陈旧、最有霉味的房间。"
+          },
+          {
+            "en": "Of all the clubs in town, that one has the fustiest rules and the least welcoming atmosphere.",
+            "role": "ext",
+            "zh": "在城里所有俱乐部中，那家的规矩最陈腐，氛围也最不友好。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌstiɪst/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fusty": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发霉味的；陈腐的",
+          "en": "smelling stale or damp, or old-fashioned and no longer fresh"
+        },
+        "sentences": [
+          {
+            "en": "The old room smelled fusty.",
+            "role": "basic",
+            "zh": "那个旧房间有一股霉味。"
+          },
+          {
+            "en": "The fusty curtains had not been washed for years.",
+            "role": "ext",
+            "zh": "那些发霉的窗帘已经好几年没洗了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌsti/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "futile": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "徒劳的；无效的",
+          "en": "having no chance of success; useless"
+        },
+        "sentences": [
+          {
+            "en": "It is futile to argue with him.",
+            "role": "basic",
+            "zh": "和他争论是徒劳的。"
+          },
+          {
+            "en": "All their efforts to save the company proved futile.",
+            "role": "ext",
+            "zh": "他们挽救公司的所有努力都被证明是徒劳的。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfjuːtaɪl/",
+      "us": "/ˈfjuːt(ə)l/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "futility": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无益；无用；徒劳；白费",
+          "en": "the quality of being useless or having no chance of success"
+        },
+        "sentences": [
+          {
+            "en": "He soon realized the futility of arguing with her.",
+            "role": "basic",
+            "zh": "他很快意识到和她争论是徒劳的。"
+          },
+          {
+            "en": "The report highlights the futility of spending more money on a project that has already failed.",
+            "role": "ext",
+            "zh": "这份报告强调了在一个已经失败的项目上继续花钱是徒劳的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/fjuːˈtɪləti/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "futon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "日式床垫；可折叠成沙发的床垫",
+          "en": "a Japanese-style mattress that can be folded and used as a sofa"
+        },
+        "sentences": [
+          {
+            "en": "We sleep on a futon on the floor.",
+            "role": "basic",
+            "zh": "我们睡在地板上的日式床垫上。"
+          },
+          {
+            "en": "During the day, the futon folds up to make a small sofa for guests.",
+            "role": "ext",
+            "zh": "白天，这张日式床垫可以折叠起来，变成一张供客人坐的小沙发。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfuːtɒn/",
+      "us": "/ˈfuːtɑːn/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "futons": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "日式床垫；铺在地上的床垫",
+          "en": "a thick mattress that can be used on the floor or as a bed"
+        },
+        "sentences": [
+          {
+            "en": "We sleep on a futon when we visit my grandparents.",
+            "role": "basic",
+            "zh": "我们去看望祖父母时睡在日式床垫上。"
+          },
+          {
+            "en": "The small apartment has a futon that folds up during the day to save space.",
+            "role": "ext",
+            "zh": "这间小公寓有一张日式床垫，白天可以折起来以节省空间。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfuːtɒn/",
+      "us": "/ˈfuːtɑːn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "futsal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "室内五人制足球",
+          "en": "a form of football played indoors by two teams of five players each"
+        },
+        "sentences": [
+          {
+            "en": "We play futsal in the school gym every Friday.",
+            "role": "basic",
+            "zh": "我们每周五在学校体育馆踢室内五人制足球。"
+          },
+          {
+            "en": "Because the court is small, futsal requires quick passing and close control.",
+            "role": "ext",
+            "zh": "由于场地较小，室内五人制足球需要快速传球和细腻的控球。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʊtsæl/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "future": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "将来；未来",
+          "en": "the time that will come after the present"
+        },
+        "sentences": [
+          {
+            "en": "I will be a doctor in the future.",
+            "role": "basic",
+            "zh": "将来我会成为一名医生。"
+          },
+          {
+            "en": "Governments should invest in renewable energy to protect the environment for future generations worldwide.",
+            "role": "ext",
+            "zh": "各国政府应投资可再生能源，为世界各地的子孙后代保护环境。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfjuːtʃə/",
+      "us": "/ˈfjuːtʃər/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "futures": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "期货；期货合约",
+          "en": "Contracts to buy or sell assets at a fixed price for delivery later."
+        },
+        "sentences": [
+          {
+            "en": "My cousin trades wheat futures from her home office.",
+            "role": "basic",
+            "zh": "我表姐在家中的办公室交易小麦期货。"
+          },
+          {
+            "en": "Farmers can use futures to protect themselves against falling crop prices, although these contracts also involve financial risks.",
+            "role": "ext",
+            "zh": "农民可以利用期货防范农作物价格下跌，但这些合约也涉及金融风险。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfjuːtʃəz/",
+      "us": "/ˈfjuːtʃərz/"
+    },
+    "topic": "economy",
+    "level": "C1",
+    "origin": "word-atlas"
+  },
+  "futurism": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "未来主义（20世纪早期强调速度、技术和现代生活的艺术与文学运动）",
+          "en": "an early 20th-century art and literary movement that celebrated speed, technology, and modern life"
+        },
+        "sentences": [
+          {
+            "en": "Futurism began in Italy in the early twentieth century.",
+            "role": "basic",
+            "zh": "未来主义于20世纪初在意大利兴起。"
+          },
+          {
+            "en": "The exhibition shows how Futurism influenced painting, poetry, and architecture.",
+            "role": "ext",
+            "zh": "这场展览展示了未来主义如何影响绘画、诗歌和建筑。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfjuːtʃərɪzəm/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "futurist": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "未来学家；未来主义者；未来派艺术家（或作家）",
+          "en": "a person who studies or predicts future trends, or an artist or writer belonging to the Futurist movement"
+        },
+        "sentences": [
+          {
+            "en": "The futurist gave a talk about life in the year 2050.",
+            "role": "basic",
+            "zh": "这位未来学家做了一场关于2050年生活的演讲。"
+          },
+          {
+            "en": "As a futurist, she examines how new technologies might reshape education and work.",
+            "role": "ext",
+            "zh": "作为一名未来学家，她研究新技术可能如何重塑教育和职场。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfjuːtʃərɪst/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "futuristic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "未来派的；极具未来感的；科幻的",
+          "en": "relating to the future, especially in a highly modern or science-fiction style"
+        },
+        "sentences": [
+          {
+            "en": "The new train looks very futuristic.",
+            "role": "basic",
+            "zh": "这列新火车看起来很有未来感。"
+          },
+          {
+            "en": "The museum's futuristic design attracts many visitors who are interested in technology.",
+            "role": "ext",
+            "zh": "这座博物馆的未来主义设计吸引了许多对科技感兴趣的游客。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌfjuːtʃəˈrɪstɪk/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "futurists": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "未来主义者；未来学家（复数）",
+          "en": "people who study or predict future trends, or members of a movement that emphasizes the future"
+        },
+        "sentences": [
+          {
+            "en": "The futurists talked about life in the year 2100.",
+            "role": "basic",
+            "zh": "这些未来主义者谈论了2100年的生活。"
+          },
+          {
+            "en": "At the conference, futurists discussed how artificial intelligence might change education and work.",
+            "role": "ext",
+            "zh": "在会议上，未来主义者讨论了人工智能可能如何改变教育和就业。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfjuːtʃərɪsts/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "futurological": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "未来学的；与未来学有关的",
+          "en": "relating to futurology, the study of possible future developments"
+        },
+        "sentences": [
+          {
+            "en": "The article takes a futurological look at how cities may change.",
+            "role": "basic",
+            "zh": "这篇文章从未来学的角度探讨城市可能如何变化。"
+          },
+          {
+            "en": "Her futurological analysis of artificial intelligence was praised for its careful use of evidence.",
+            "role": "ext",
+            "zh": "她对人工智能的未来学分析因审慎使用证据而受到称赞。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌfjuːtʃəˈrɒlədʒɪkəl/",
+      "us": "/ˌfjuːtʃəˈrɑːlədʒɪkəl/"
+    },
+    "topic": "science",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "futurologist": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "未来学家（研究未来社会、科技和人们生活方式的专家）",
+          "en": "an expert who studies possible future trends in society, technology, and ways of living"
+        },
+        "sentences": [
+          {
+            "en": "The futurologist spoke about how we might live in the future.",
+            "role": "basic",
+            "zh": "这位未来学家谈到了我们未来可能如何生活。"
+          },
+          {
+            "en": "As a futurologist, she warns that rapid technological change could widen the gap between rich and poor.",
+            "role": "ext",
+            "zh": "作为一名未来学家，她警告说，技术的快速变化可能会扩大贫富差距。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌfjuːtʃəˈrɒlədʒɪst/",
+      "us": "/ˌfjuːtʃəˈrɑːlədʒɪst/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "futurologists": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "未来学家",
+          "en": "a person who studies possible future trends and developments"
+        },
+        "sentences": [
+          {
+            "en": "A futurologist tries to predict how people will live in the future.",
+            "role": "basic",
+            "zh": "未来学家试图预测人们未来将如何生活。"
+          },
+          {
+            "en": "Some futurologists believe that artificial intelligence will change almost every industry within the next twenty years.",
+            "role": "ext",
+            "zh": "一些未来学家认为，人工智能将在未来二十年内改变几乎每一个行业。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌfjuːtʃəˈrɒlədʒɪst/",
+      "us": "/ˌfjuːtʃəˈrɑːlədʒɪst/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "futurology": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "未来学",
+          "en": "the study of possible future developments in society and technology"
+        },
+        "sentences": [
+          {
+            "en": "Futurology is the study of possible future trends.",
+            "role": "basic",
+            "zh": "未来学是研究未来可能趋势的学科。"
+          },
+          {
+            "en": "In her futurology course, she learned how experts use data to predict long-term social change.",
+            "role": "ext",
+            "zh": "在她的未来学课程中，她学习了专家如何利用数据预测长期社会变化。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌfjuːtʃəˈrɒlədʒi/",
+      "us": "/ˌfjuːtʃəˈrɑːlədʒi/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "futuroscope": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "观测未来公园（法国主题公园名）",
+          "en": "Futuroscope, a theme park in France"
+        },
+        "sentences": [
+          {
+            "en": "Futuroscope is a theme park in France.",
+            "role": "basic",
+            "zh": "观测未来公园是法国的一座主题公园。"
+          },
+          {
+            "en": "During our trip to France, we spent a whole day at Futuroscope exploring its futuristic attractions.",
+            "role": "ext",
+            "zh": "在法国旅行期间，我们在观测未来公园待了一整天，体验了那里的未来主题游乐设施。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌfjuːˈtʃʊərəskəʊp/",
+      "us": "/ˌfjuːˈtʃʊərəskoʊp/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fuzz": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "绒毛；细软毛",
+          "en": "short soft thin hairs or fibers on a surface"
+        },
+        "sentences": [
+          {
+            "en": "The peach has a light fuzz on it.",
+            "role": "basic",
+            "zh": "桃子上有一层细细的绒毛。"
+          },
+          {
+            "en": "She brushed the fuzz off her sweater before leaving.",
+            "role": "ext",
+            "zh": "她出门前刷掉了毛衣上的绒毛。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/fʌz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "fuzzier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更模糊的；更毛茸茸的",
+          "en": "more blurred or less clear; more covered with soft, fine hair"
+        },
+        "sentences": [
+          {
+            "en": "This photo is fuzzier than the one on your phone.",
+            "role": "basic",
+            "zh": "这张照片比你手机上的那张更模糊。"
+          },
+          {
+            "en": "As the fog grew thicker, the distant hills became even fuzzier and harder to recognize.",
+            "role": "ext",
+            "zh": "随着雾越来越浓，远处的山丘变得更加模糊，也更难辨认了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfʌziə(r)/",
+      "us": "/ˈfʌziər/"
+    },
+    "topic": "uncategorized",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fuzziest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最模糊的；最不清楚的",
+          "en": "most unclear or least sharply defined"
+        },
+        "sentences": [
+          {
+            "en": "This is the fuzziest photo in the album.",
+            "role": "basic",
+            "zh": "这是相册里最模糊的一张照片。"
+          },
+          {
+            "en": "Of all the definitions we discussed, this one is the fuzziest and needs more examples.",
+            "role": "ext",
+            "zh": "在我们讨论过的所有定义中，这个定义最模糊，需要更多例子来说明。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌziɪst/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "fuzzy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "毛茸茸的；模糊的",
+          "en": "covered with soft short hairs; not clear or sharp"
+        },
+        "sentences": [
+          {
+            "en": "The little dog has a fuzzy tail.",
+            "role": "basic",
+            "zh": "这只小狗有一条毛茸茸的尾巴。"
+          },
+          {
+            "en": "The photo was too fuzzy to see the sign clearly.",
+            "role": "ext",
+            "zh": "这张照片太模糊了，看不清那个标牌。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈfʌzi/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

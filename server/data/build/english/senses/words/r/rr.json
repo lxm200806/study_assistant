@@ -1,0 +1,58 @@
+{
+  "r&r": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "休息与娱乐；（军人的）休养调整期",
+          "en": "rest and recreation; a period of rest and relaxation, especially for military personnel"
+        },
+        "sentences": [
+          {
+            "en": "The soldiers were given a week of R&R after the long mission.",
+            "role": "basic",
+            "zh": "任务结束后，士兵们获得了一周的休养调整期。"
+          },
+          {
+            "en": "After months of intense training, the team finally had some R&R before the next deployment.",
+            "role": "ext",
+            "zh": "经过数月高强度训练，团队在下一次部署前终于有了一些休息与娱乐时间。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɑːr ən ˈɑːr/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rr": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "字母Rr（英语字母表的第18个字母）",
+          "en": "the 18th letter of the English alphabet"
+        },
+        "sentences": [
+          {
+            "en": "The letter R is the eighteenth letter of the alphabet.",
+            "role": "basic",
+            "zh": "字母R是字母表中的第18个字母。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɑː/",
+      "us": "/ɑːr/"
+    },
+    "topic": "education",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

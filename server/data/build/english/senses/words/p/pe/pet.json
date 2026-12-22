@@ -1,0 +1,1573 @@
+{
+  "pet": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "宠物",
+          "en": "an animal kept at home for companionship or pleasure"
+        },
+        "sentences": [
+          {
+            "en": "My pet cat sleeps on the sofa.",
+            "role": "basic",
+            "zh": "我的宠物猫睡在沙发上。"
+          },
+          {
+            "en": "Caring for a pet can help children develop responsibility and learn to recognise the needs of others.",
+            "role": "ext",
+            "zh": "照顾宠物能帮助儿童培养责任感，并学会察觉他人的需求。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpet/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "petal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "花瓣",
+          "en": "one of the colored or white parts of a flower"
+        },
+        "sentences": [
+          {
+            "en": "A pink petal fell from the rose.",
+            "role": "basic",
+            "zh": "一片粉色的花瓣从玫瑰上落下。"
+          },
+          {
+            "en": "The child picked up each fallen petal and put it in a small box.",
+            "role": "ext",
+            "zh": "那个孩子捡起每一片落下的花瓣，放进一个小盒子里。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpetl/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "petals": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "花瓣",
+          "en": "one of the colored parts of a flower"
+        },
+        "sentences": [
+          {
+            "en": "The flower has five pink petals.",
+            "role": "basic",
+            "zh": "这朵花有五片粉色的花瓣。"
+          },
+          {
+            "en": "A few petals fell from the rose and lay on the table.",
+            "role": "ext",
+            "zh": "几片花瓣从玫瑰上落下，躺在桌子上。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpetl/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "petard": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "炸药包；爆破筒（旧时用于炸开城门等）",
+          "en": "a small explosive device formerly used to blow open gates or walls"
+        },
+        "sentences": [
+          {
+            "en": "The old story says a petard was used to break down the castle gate.",
+            "role": "basic",
+            "zh": "这个古老的故事说，人们用炸药包炸开了城堡的大门。"
+          },
+          {
+            "en": "In the play, the soldier is hoisted with his own petard when his plan to trick the enemy backfires.",
+            "role": "ext",
+            "zh": "在这部戏剧中，士兵想捉弄敌人，结果计划失败，反而害了自己。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/pəˈtɑːd/",
+      "us": "/pəˈtɑːrd/"
+    },
+    "topic": "history",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "petards": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "爆竹；旧式手榴弹（petard 的复数）",
+          "en": "small explosive devices, especially old-fashioned bombs used to break down doors or walls"
+        },
+        "sentences": [
+          {
+            "en": "The old castle display included several petards.",
+            "role": "basic",
+            "zh": "那座古堡的展览包括几个旧式手榴弹。"
+          },
+          {
+            "en": "In the historical reenactment, soldiers used petards to blow open the gate.",
+            "role": "ext",
+            "zh": "在历史重演活动中，士兵们用旧式手榴弹炸开了城门。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpetɑːdz/",
+      "us": "/pəˈtɑːrdz/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pete": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "皮特（男子名，Peter 的昵称）",
+          "en": "a male given name, a short form of Peter"
+        },
+        "sentences": [
+          {
+            "en": "Pete is my new neighbor.",
+            "role": "basic",
+            "zh": "皮特是我的新邻居。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/piːt/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "peter": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "逐渐结束；逐渐消亡",
+          "en": "to gradually become weaker and then stop or disappear"
+        },
+        "sentences": [
+          {
+            "en": "The music slowly petered out.",
+            "role": "basic",
+            "zh": "音乐声渐渐消失了。"
+          },
+          {
+            "en": "After a few hours, the storm petered out and the sky cleared.",
+            "role": "ext",
+            "zh": "几个小时后，暴风雨渐渐停了，天空也放晴了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpiːtə(r)/",
+      "us": "/ˈpiːtər/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "petered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "逐渐减弱；逐渐消失；耗尽（peter 的过去式/过去分词，常用于 peter out）",
+          "en": "past tense and past participle of peter, usually used in 'peter out' to mean to gradually become weaker or come to an end"
+        },
+        "sentences": [
+          {
+            "en": "The music petered out and the room became quiet.",
+            "role": "basic",
+            "zh": "音乐逐渐消失，房间里安静了下来。"
+          },
+          {
+            "en": "After a promising start, the discussion petered out without any clear decision.",
+            "role": "ext",
+            "zh": "讨论一开始颇有希望，但最后逐渐冷场，没有作出任何明确决定。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpiːtəd/",
+      "us": "/ˈpiːtərd/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "petering": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "逐渐减弱；逐渐消失；逐渐枯竭",
+          "en": "gradually becoming weaker, smaller, or less active and then stopping"
+        },
+        "sentences": [
+          {
+            "en": "The music was petering out as the party ended.",
+            "role": "basic",
+            "zh": "聚会结束时，音乐声渐渐弱了下去。"
+          },
+          {
+            "en": "After several hours, the storm was petering out and the sky began to clear.",
+            "role": "ext",
+            "zh": "几个小时后，暴风雨逐渐减弱，天空开始放晴。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpiːtərɪŋ/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "peters": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "逐渐减少；逐渐消失（peter 的第三人称单数形式，常用于 peter out）",
+          "en": "third-person singular of peter: to gradually decrease or come to an end, especially in peter out"
+        },
+        "sentences": [
+          {
+            "en": "The music peters out at the end of the song.",
+            "role": "basic",
+            "zh": "歌曲结尾时，音乐逐渐消失。"
+          },
+          {
+            "en": "After a promising start, the discussion peters out without any clear decision.",
+            "role": "ext",
+            "zh": "讨论一开始颇有希望，但最后逐渐冷场，没有作出明确决定。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpiːtəz/",
+      "us": "/ˈpiːtərz/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "peterson": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "彼得森（姓氏）",
+          "en": "a surname"
+        },
+        "sentences": [
+          {
+            "en": "Mr. Peterson is our new neighbor.",
+            "role": "basic",
+            "zh": "彼得森先生是我们的新邻居。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpiːtərsən/"
+    },
+    "topic": "uncategorized",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "petite": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "娇小的；小个子的",
+          "en": "describing a woman who is short and has a small build"
+        },
+        "sentences": [
+          {
+            "en": "My sister is petite and often needs shorter trousers.",
+            "role": "basic",
+            "zh": "我姐姐身材娇小，经常需要裤腿较短的裤子。"
+          },
+          {
+            "en": "Clothing retailers can serve a wider range of customers by offering petite sizes alongside their standard collections.",
+            "role": "ext",
+            "zh": "服装零售商可以在标准系列之外提供小个子尺码，以满足更多顾客的需求。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/pəˈti:t/",
+      "us": "/pəˈtit/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "word-atlas"
+  },
+  "petition": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "请愿；请愿书",
+          "en": "a written request signed by many people"
+        },
+        "sentences": [
+          {
+            "en": "They signed a petition to save the playground.",
+            "role": "basic",
+            "zh": "他们签署请愿书，希望保住这座游乐场。"
+          },
+          {
+            "en": "Residents submitted a petition asking the council to improve public transport in areas outside the city centre.",
+            "role": "ext",
+            "zh": "居民提交了请愿书，要求市政委员会改善市中心以外地区的公共交通。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pəˈtɪʃn/"
+    },
+    "topic": "government",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "petitioned": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "请愿；正式请求（petition 的过去式和过去分词）",
+          "en": "past tense and past participle of petition; formally requested or appealed to, especially in writing"
+        },
+        "sentences": [
+          {
+            "en": "The students petitioned the school for a longer lunch break.",
+            "role": "basic",
+            "zh": "学生们向学校请愿，要求延长午休时间。"
+          },
+          {
+            "en": "Residents petitioned the city council to repair the damaged road near their homes.",
+            "role": "ext",
+            "zh": "居民们向市议会请愿，要求修复他们家附近损坏的道路。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pəˈtɪʃənd/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "petitioner": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "请愿人；上诉人",
+          "en": "a person who formally asks a court or authority to do something, especially by making a petition"
+        },
+        "sentences": [
+          {
+            "en": "The petitioner asked the court for help.",
+            "role": "basic",
+            "zh": "请愿人请求法院提供帮助。"
+          },
+          {
+            "en": "The petitioner argued that the decision was unfair and asked the court to review it.",
+            "role": "ext",
+            "zh": "上诉人认为该决定不公平，并请求法院对其进行审查。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/pəˈtɪʃənə(r)/",
+      "us": "/pəˈtɪʃənər/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "petitioners": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "请愿者；上诉人（petitioner 的复数）",
+          "en": "people who formally ask an authority or court for something; people who appeal to a court"
+        },
+        "sentences": [
+          {
+            "en": "The petitioners waited outside the office.",
+            "role": "basic",
+            "zh": "请愿者在办公室外等候。"
+          },
+          {
+            "en": "The court heard the petitioners' arguments before making a decision.",
+            "role": "ext",
+            "zh": "法院在作出裁决前听取了上诉人的论点。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/pəˈtɪʃənəz/",
+      "us": "/pəˈtɪʃənərz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "petitioning": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "请愿；向……呈递请愿书；申请（尤指法律或权利上的）",
+          "en": "the act of formally asking an authority or court for something, especially by presenting a petition"
+        },
+        "sentences": [
+          {
+            "en": "The residents are petitioning the city for a new park.",
+            "role": "basic",
+            "zh": "居民们正在向市政府请愿，要求建一座新公园。"
+          },
+          {
+            "en": "After months of petitioning the court, the family finally won the right to stay in their home.",
+            "role": "ext",
+            "zh": "经过数月向法院申请，这家人终于赢得了继续住在自己家里的权利。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/pɪˈtɪʃənɪŋ/",
+      "us": "/pəˈtɪʃənɪŋ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "petitions": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "请愿书；请愿；诉状",
+          "en": "a formal written request signed by many people, or a formal legal request"
+        },
+        "sentences": [
+          {
+            "en": "The students signed a petition to save the old library.",
+            "role": "basic",
+            "zh": "学生们签署了一份请愿书，要求保留旧图书馆。"
+          },
+          {
+            "en": "Residents presented a petition to the city council asking for better street lighting.",
+            "role": "ext",
+            "zh": "居民向市议会提交了一份请愿书，要求改善街道照明。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "请愿；正式请求",
+          "en": "to make a formal request to an authority, often by signing a document"
+        },
+        "sentences": [
+          {
+            "en": "They petitioned the government for cleaner air.",
+            "role": "basic",
+            "zh": "他们向政府请愿，要求更清洁的空气。"
+          },
+          {
+            "en": "Local farmers petitioned the council to stop the new road project.",
+            "role": "ext",
+            "zh": "当地农民向议会请愿，要求停止新的道路工程。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pəˈtɪʃn/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "petra": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "佩特拉（约旦古城遗址）",
+          "en": "Petra, an ancient city in Jordan famous for its rock-cut architecture"
+        },
+        "sentences": [
+          {
+            "en": "Petra is an ancient city in Jordan.",
+            "role": "basic",
+            "zh": "佩特拉是约旦的一座古城。"
+          },
+          {
+            "en": "Many tourists visit Petra to see its buildings carved into the rock.",
+            "role": "ext",
+            "zh": "许多游客前往佩特拉，参观那些凿在岩石中的建筑。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpiːtrə/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "petrel": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "海燕（一种海鸟）",
+          "en": "a seabird that flies over the ocean, often far from land"
+        },
+        "sentences": [
+          {
+            "en": "A petrel flew low over the water.",
+            "role": "basic",
+            "zh": "一只海燕贴着水面低飞。"
+          },
+          {
+            "en": "The sailors watched a petrel follow the ship for miles.",
+            "role": "ext",
+            "zh": "水手们看着一只海燕跟着船飞了好几英里。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpetrəl/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "petrels": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "海燕（一种海鸟）",
+          "en": "seabirds with long wings that fly over the sea"
+        },
+        "sentences": [
+          {
+            "en": "Petrels fly over the sea.",
+            "role": "basic",
+            "zh": "海燕在海面上飞翔。"
+          },
+          {
+            "en": "During the storm, the petrels stayed close to the water and avoided the strong winds.",
+            "role": "ext",
+            "zh": "暴风雨期间，海燕贴近水面飞行，避开强风。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpetrəlz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "petrifaction": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "石化（作用）；石化物，化石；吓呆",
+          "en": "the process of turning into stone or a fossil; a petrified object; a state of being so frightened that one cannot move"
+        },
+        "sentences": [
+          {
+            "en": "Petrifaction can turn wood into stone over many years.",
+            "role": "basic",
+            "zh": "石化作用可以在许多年里把木头变成石头。"
+          },
+          {
+            "en": "The museum displayed a piece of petrified wood, showing how petrifaction preserves ancient plant structures.",
+            "role": "ext",
+            "zh": "博物馆展出了一块石化木，展示了石化作用如何保存古代植物的结构。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌpetrɪˈfækʃn/",
+      "us": "/ˌpetrəˈfækʃn/"
+    },
+    "topic": "nature",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "petrified": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吓呆的；吓得动弹不得的",
+          "en": "extremely frightened and unable to move"
+        },
+        "sentences": [
+          {
+            "en": "She was petrified when she heard the strange noise.",
+            "role": "basic",
+            "zh": "她听到那奇怪的声音时吓呆了。"
+          },
+          {
+            "en": "He stood petrified at the door, unable to say a word.",
+            "role": "ext",
+            "zh": "他吓得僵在门口，一句话也说不出来。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "石化的",
+          "en": "turned into stone over a long period of time"
+        },
+        "sentences": [
+          {
+            "en": "The museum has a petrified tree from millions of years ago.",
+            "role": "basic",
+            "zh": "博物馆里有一棵数百万年前形成的石化树。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpetrɪfaɪd/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "petrifies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使石化；使惊呆",
+          "en": "to turn into stone; to make someone extremely frightened"
+        },
+        "sentences": [
+          {
+            "en": "The thought of speaking in public petrifies her.",
+            "role": "basic",
+            "zh": "一想到要在公众面前讲话，她就吓呆了。"
+          },
+          {
+            "en": "The sudden loud noise petrified the small child.",
+            "role": "ext",
+            "zh": "突然的巨响把那个小孩吓呆了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpetrɪfaɪ/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "petrify": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使吓呆；使惊恐",
+          "en": "to make someone extremely frightened, so that they cannot move or think"
+        },
+        "sentences": [
+          {
+            "en": "Loud noises petrify the little dog.",
+            "role": "basic",
+            "zh": "巨大的响声把小狗吓呆了。"
+          },
+          {
+            "en": "She was petrified by the thought of speaking in public.",
+            "role": "ext",
+            "zh": "一想到要当众讲话，她就吓呆了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpetrɪfaɪ/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "petrifying": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "令人恐惧的；使人吓呆的",
+          "en": "extremely frightening or shocking"
+        },
+        "sentences": [
+          {
+            "en": "The loud scream was petrifying.",
+            "role": "basic",
+            "zh": "那声尖叫非常吓人。"
+          },
+          {
+            "en": "Walking alone through the dark forest was a petrifying experience for the young hiker.",
+            "role": "ext",
+            "zh": "独自穿过黑暗的森林对这位年轻徒步者来说是一次令人恐惧的经历。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpetrɪfaɪɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "petrochemical": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "石油化学制品；石油化工产品",
+          "en": "a chemical product made from petroleum or natural gas"
+        },
+        "sentences": [
+          {
+            "en": "The factory produces petrochemicals for making plastics.",
+            "role": "basic",
+            "zh": "这家工厂生产用于制造塑料的石油化工产品。"
+          },
+          {
+            "en": "Many everyday products, from bottles to paints, depend on petrochemicals.",
+            "role": "ext",
+            "zh": "从瓶子到油漆，许多日常用品都依赖石油化工产品。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "石化的；石油化工的",
+          "en": "relating to chemicals made from petroleum or natural gas"
+        },
+        "sentences": [
+          {
+            "en": "The petrochemical industry is important to the local economy.",
+            "role": "basic",
+            "zh": "石油化工产业对当地经济很重要。"
+          },
+          {
+            "en": "The government is reviewing safety rules for petrochemical plants near the coast.",
+            "role": "ext",
+            "zh": "政府正在审查沿海石油化工厂的安全规定。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌpetrəʊˈkemɪk(ə)l/",
+      "us": "/ˌpetroʊˈkemɪk(ə)l/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "petrochemicals": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "石油化工品；石油化学产品",
+          "en": "chemical products made from petroleum or natural gas"
+        },
+        "sentences": [
+          {
+            "en": "Many everyday plastics are made from petrochemicals.",
+            "role": "basic",
+            "zh": "许多日常塑料制品都是由石油化工品制成的。"
+          },
+          {
+            "en": "The factory produces petrochemicals used in paints, fertilizers, and synthetic fibers.",
+            "role": "ext",
+            "zh": "这家工厂生产用于油漆、化肥和合成纤维的石油化工品。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌpetrəʊˈkemɪkəlz/",
+      "us": "/ˌpetroʊˈkemɪkəlz/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "petrodollars": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "石油美元（石油出口国获得的美元收入）",
+          "en": "US dollars earned by oil-exporting countries from selling oil"
+        },
+        "sentences": [
+          {
+            "en": "The country used its petrodollars to build new roads and schools.",
+            "role": "basic",
+            "zh": "这个国家用石油美元修建了新的道路和学校。"
+          },
+          {
+            "en": "Economists are studying how petrodollars flow into global financial markets.",
+            "role": "ext",
+            "zh": "经济学家正在研究石油美元如何流入全球金融市场。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpetrəʊdɒləz/",
+      "us": "/ˈpetroʊdɑːlərz/"
+    },
+    "topic": "economy",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "petroglyphs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "岩画；岩石上的古代刻画（petroglyph 的复数形式）",
+          "en": "pictures or symbols carved into rock, especially by ancient people"
+        },
+        "sentences": [
+          {
+            "en": "The petroglyphs on the rock are very old.",
+            "role": "basic",
+            "zh": "岩石上的岩画非常古老。"
+          },
+          {
+            "en": "Visitors are asked not to touch the petroglyphs because the carvings are easily damaged.",
+            "role": "ext",
+            "zh": "游客被要求不要触摸岩画，因为这些刻画很容易受损。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpetrəɡlɪfs/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "petrol": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "汽油",
+          "en": "a liquid fuel used in cars and other engines"
+        },
+        "sentences": [
+          {
+            "en": "We stopped to fill up with petrol before driving into the mountains.",
+            "role": "basic",
+            "zh": "开车进山前，我们停车加了汽油。"
+          },
+          {
+            "en": "Higher petrol prices may encourage commuters to use public transport rather than drive to work.",
+            "role": "ext",
+            "zh": "汽油价格上涨可能促使通勤者乘坐公共交通，而不是开车上班。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpetrəl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "petroleum": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "石油",
+          "en": "a dark oil found underground, used to make fuels and chemicals"
+        },
+        "sentences": [
+          {
+            "en": "Cars need fuel made from petroleum.",
+            "role": "basic",
+            "zh": "汽车需要由石油制成的燃料。"
+          },
+          {
+            "en": "The country's economy depends heavily on petroleum exports.",
+            "role": "ext",
+            "zh": "该国的经济严重依赖石油出口。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/pəˈtrəʊliəm/",
+      "us": "/pəˈtroʊliəm/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "pets": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "宠物（pet 的复数）",
+          "en": "animals kept for companionship or pleasure"
+        },
+        "sentences": [
+          {
+            "en": "Many children like to keep pets at home.",
+            "role": "basic",
+            "zh": "许多孩子喜欢在家里养宠物。"
+          },
+          {
+            "en": "Before adopting pets, families should consider the time and money they will need.",
+            "role": "ext",
+            "zh": "收养宠物之前，家庭应该考虑它们所需的时间和金钱。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pets/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "petshop": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "宠物商店",
+          "en": "a shop that sells pets and supplies for pets"
+        },
+        "sentences": [
+          {
+            "en": "We bought a fish at the pet shop.",
+            "role": "basic",
+            "zh": "我们在宠物商店买了一条鱼。"
+          },
+          {
+            "en": "The pet shop on the corner sells food, toys, and cages for small animals.",
+            "role": "ext",
+            "zh": "街角的宠物商店出售小动物的食物、玩具和笼子。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpet ʃɒp/",
+      "us": "/ˈpet ʃɑːp/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "petted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "抚摸（pet 的过去式和过去分词）",
+          "en": "past tense and past participle of pet; touched or stroked gently"
+        },
+        "sentences": [
+          {
+            "en": "She petted the cat gently.",
+            "role": "basic",
+            "zh": "她轻轻地抚摸了那只猫。"
+          },
+          {
+            "en": "The children petted the friendly dog at the farm and learned how to treat animals kindly.",
+            "role": "ext",
+            "zh": "孩子们在农场抚摸了那只友好的狗，并学会了如何善待动物。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpetɪd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "petticoat": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "衬裙",
+          "en": "a skirt worn under a dress or skirt, often for warmth or to give it shape"
+        },
+        "sentences": [
+          {
+            "en": "She wore a white petticoat under her dress.",
+            "role": "basic",
+            "zh": "她在连衣裙里面穿了一条白色衬裙。"
+          },
+          {
+            "en": "The old-fashioned dress had a lace petticoat that showed slightly at the hem.",
+            "role": "ext",
+            "zh": "那件老式连衣裙配有一条蕾丝衬裙，裙摆处微微露出。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpetɪkəʊt/",
+      "us": "/ˈpetɪkoʊt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "petticoats": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "衬裙（复数）",
+          "en": "underskirts worn under a dress or skirt, especially in the past"
+        },
+        "sentences": [
+          {
+            "en": "The old dress had several white petticoats under it.",
+            "role": "basic",
+            "zh": "那条旧裙子下面有几层白色衬裙。"
+          },
+          {
+            "en": "In the museum, the guide explained how women once wore petticoats to keep warm and give their skirts a fuller shape.",
+            "role": "ext",
+            "zh": "在博物馆里，导游讲解了过去女性如何穿衬裙保暖，并让裙子显得更蓬松。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpetɪkəʊt/",
+      "us": "/ˈpetɪkoʊt/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pettier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更琐碎的；更小气的（petty 的比较级）",
+          "en": "more petty; more trivial or small-minded"
+        },
+        "sentences": [
+          {
+            "en": "This argument is pettier than the last one.",
+            "role": "basic",
+            "zh": "这场争论比上一场更琐碎。"
+          },
+          {
+            "en": "As the dispute dragged on, both sides became pettier, focusing on minor details instead of the real issue.",
+            "role": "ext",
+            "zh": "随着争执拖延，双方都变得更加小气，只关注细枝末节而不是真正的问题。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpetiə(r)/",
+      "us": "/ˈpetiər/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pettiest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最琐碎的；最斤斤计较的（petty 的最高级）",
+          "en": "superlative of petty: most trivial or most concerned with small, unimportant things"
+        },
+        "sentences": [
+          {
+            "en": "That was the pettiest argument I have ever heard.",
+            "role": "basic",
+            "zh": "那是我听过的最琐碎的争吵。"
+          },
+          {
+            "en": "Among all the complaints, his was the pettiest and did nothing to solve the real problem.",
+            "role": "ext",
+            "zh": "在所有抱怨中，他的抱怨最斤斤计较，对解决真正的问题毫无帮助。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpetiɪst/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pettifogging": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吹毛求疵的；过分关注琐事的",
+          "en": "paying too much attention to small, unimportant details"
+        },
+        "sentences": [
+          {
+            "en": "The manager's pettifogging rules made the office feel stressful.",
+            "role": "basic",
+            "zh": "经理那些吹毛求疵的规定让办公室气氛很紧张。"
+          },
+          {
+            "en": "Instead of focusing on the main problem, the committee spent hours on pettifogging objections that changed nothing.",
+            "role": "ext",
+            "zh": "委员会没有关注主要问题，反而花了好几个小时讨论那些无关紧要、吹毛求疵的反对意见。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpetɪfɒɡɪŋ/",
+      "us": "/ˈpetɪfɑːɡɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pettiness": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "琐碎；心胸狭窄；小气",
+          "en": "the quality of being petty; concern with small, unimportant things or a narrow-minded attitude"
+        },
+        "sentences": [
+          {
+            "en": "I don't want to waste time on such pettiness.",
+            "role": "basic",
+            "zh": "我不想在这种琐碎小事上浪费时间。"
+          },
+          {
+            "en": "The manager's pettiness made it hard for the team to focus on real problems.",
+            "role": "ext",
+            "zh": "经理的心胸狭窄让团队很难专注于真正的问题。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpetinəs/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "petting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "抚摸；爱抚",
+          "en": "the act of gently stroking or touching someone or an animal affectionately"
+        },
+        "sentences": [
+          {
+            "en": "The child gave the dog gentle petting.",
+            "role": "basic",
+            "zh": "孩子轻轻地抚摸着那只狗。"
+          },
+          {
+            "en": "The zoo asks visitors to avoid petting the animals.",
+            "role": "ext",
+            "zh": "动物园要求游客不要抚摸动物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpetɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pettish": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "易怒的；爱使性子的",
+          "en": "easily annoyed and tending to behave in a childish, bad-tempered way"
+        },
+        "sentences": [
+          {
+            "en": "The pettish child refused to eat his dinner.",
+            "role": "basic",
+            "zh": "那个爱使性子的孩子不肯吃晚饭。"
+          },
+          {
+            "en": "She became pettish when her plans were changed at the last minute.",
+            "role": "ext",
+            "zh": "计划在最后一刻被改变时，她变得很爱使性子。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpetɪʃ/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pettishly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "赌气地；任性地；小气地",
+          "en": "in a petty, sulky, or irritable way"
+        },
+        "sentences": [
+          {
+            "en": "She answered pettishly and turned away.",
+            "role": "basic",
+            "zh": "她赌气地回答了一句，然后转过身去。"
+          },
+          {
+            "en": "When his suggestion was ignored, he pettishly refused to help with the rest of the work.",
+            "role": "ext",
+            "zh": "他的建议被忽视后，他赌气地拒绝帮忙完成剩下的工作。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpetɪʃli/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "petty": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "琐碎的；不重要的",
+          "en": "small and not important"
+        },
+        "sentences": [
+          {
+            "en": "Do not fight over petty things.",
+            "role": "basic",
+            "zh": "不要为琐事争吵。"
+          },
+          {
+            "en": "Investment in youth services may help reduce petty crime by providing constructive activities and support.",
+            "role": "ext",
+            "zh": "投资青少年服务，为他们提供有益活动和支持，可能有助于减少轻微犯罪。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpeti/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "petulance": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "易怒；暴躁；任性",
+          "en": "the quality of being easily annoyed and behaving in a childish or bad-tempered way"
+        },
+        "sentences": [
+          {
+            "en": "His petulance made the meeting difficult.",
+            "role": "basic",
+            "zh": "他的暴躁让会议变得很难进行。"
+          },
+          {
+            "en": "The manager's petulance was obvious when he slammed the door after hearing the criticism.",
+            "role": "ext",
+            "zh": "听到批评后，经理摔门而去，他的暴躁显而易见。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpetjʊləns/",
+      "us": "/ˈpetʃələns/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "petulant": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "任性的；脾气坏的；爱耍性子的",
+          "en": "behaving in an impatient, childish, or bad-tempered way"
+        },
+        "sentences": [
+          {
+            "en": "The petulant child refused to share his toys.",
+            "role": "basic",
+            "zh": "那个任性的孩子拒绝分享他的玩具。"
+          },
+          {
+            "en": "After losing the game, he became petulant and complained about the rules.",
+            "role": "ext",
+            "zh": "输掉比赛后，他变得脾气很坏，抱怨起规则来。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpetʃələnt/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "petulantly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "任性地；闹脾气地；易怒地",
+          "en": "in a childish, bad-tempered way, especially when annoyed about something small"
+        },
+        "sentences": [
+          {
+            "en": "The little boy answered petulantly when his mother said he could not have another sweet.",
+            "role": "basic",
+            "zh": "妈妈说他不能再吃一颗糖时，小男孩闹脾气地回答。"
+          },
+          {
+            "en": "She pushed the papers aside petulantly, annoyed that no one had listened to her suggestion.",
+            "role": "ext",
+            "zh": "她气呼呼地把文件推到一边，因为没有人听她的建议而感到恼火。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpetʃələntli/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "petunia": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "矮牵牛（一种常见的观赏花卉）",
+          "en": "a garden plant with funnel-shaped flowers in colors such as purple, pink, or white"
+        },
+        "sentences": [
+          {
+            "en": "She planted a petunia in a pot by the window.",
+            "role": "basic",
+            "zh": "她在窗边的花盆里种了一株矮牵牛。"
+          },
+          {
+            "en": "The petunias along the garden path bloomed brightly all summer.",
+            "role": "ext",
+            "zh": "花园小径旁的矮牵牛整个夏天都开得很鲜艳。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/pəˈtjuːniə/",
+      "us": "/pəˈtuːniə/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "petunias": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "矮牵牛花（一种观赏植物）",
+          "en": "petunias: plural of petunia, a garden plant with funnel-shaped flowers"
+        },
+        "sentences": [
+          {
+            "en": "The petunias in our garden are purple and white.",
+            "role": "basic",
+            "zh": "我们花园里的矮牵牛花是紫色和白色的。"
+          },
+          {
+            "en": "She planted petunias along the path so the garden would look bright all summer.",
+            "role": "ext",
+            "zh": "她沿着小路种了矮牵牛花，好让花园整个夏天都显得明亮。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/pɪˈtjuːniəz/",
+      "us": "/pɪˈtuːniəz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

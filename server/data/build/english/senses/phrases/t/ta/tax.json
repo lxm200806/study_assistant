@@ -1,0 +1,730 @@
+{
+  "tax allowance": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "免税额；税收减免额",
+          "en": "an amount of income that is not taxed"
+        },
+        "sentences": [
+          {
+            "en": "Everyone gets a basic tax allowance each year.",
+            "role": "basic",
+            "zh": "每个人每年都有基本免税额。"
+          },
+          {
+            "en": "Because of her tax allowance, she paid less income tax than expected.",
+            "role": "ext",
+            "zh": "由于有免税额，她缴纳的所得税比预期少。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/tæks əˈlaʊəns/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tax avoidance": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（以合法手段）避税",
+          "en": "the legal use of methods to reduce the amount of tax you pay"
+        },
+        "sentences": [
+          {
+            "en": "Tax avoidance is legal, but many people think it is unfair.",
+            "role": "basic",
+            "zh": "避税是合法的，但很多人认为它不公平。"
+          },
+          {
+            "en": "The company was criticized for using tax avoidance schemes to pay less tax.",
+            "role": "ext",
+            "zh": "这家公司因利用避税方案少缴税款而受到批评。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/tæks əˈvɔɪdəns/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tax break": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "税收优惠；减税",
+          "en": "a reduction in the amount of tax someone has to pay, often given by the government to encourage certain activities"
+        },
+        "sentences": [
+          {
+            "en": "The government offered a tax break to small businesses.",
+            "role": "basic",
+            "zh": "政府向小企业提供了税收优惠。"
+          },
+          {
+            "en": "Many families rely on the tax break for childcare costs to make ends meet.",
+            "role": "ext",
+            "zh": "许多家庭依靠育儿费用的税收优惠来维持收支平衡。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtæks breɪk/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tax breaks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "税收优惠",
+          "en": "tax reductions or exemptions offered by a government to encourage certain activities"
+        },
+        "sentences": [
+          {
+            "en": "The government offers tax breaks to small businesses.",
+            "role": "basic",
+            "zh": "政府向小企业提供税收优惠。"
+          },
+          {
+            "en": "Many companies choose to invest in green technology because of the tax breaks available.",
+            "role": "ext",
+            "zh": "由于有税收优惠，许多公司选择投资绿色技术。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtæks breɪks/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tax credit": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "税收抵免；税额减免",
+          "en": "an amount of money that can be subtracted from the tax a person or business owes"
+        },
+        "sentences": [
+          {
+            "en": "The family received a tax credit for their child.",
+            "role": "basic",
+            "zh": "这家人因孩子获得了一项税收抵免。"
+          },
+          {
+            "en": "Low-income workers may qualify for a tax credit that reduces their annual tax bill.",
+            "role": "ext",
+            "zh": "低收入劳动者可能有资格获得一项税收抵免，从而减少年度应纳税额。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/tæks ˈkredɪt/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tax credits": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "税收抵免额；税额抵免",
+          "en": "amounts that can be subtracted from the tax a person or business owes"
+        },
+        "sentences": [
+          {
+            "en": "Families with children can get tax credits to reduce their tax bill.",
+            "role": "basic",
+            "zh": "有孩子的家庭可以获得税收抵免，以减少应缴税款。"
+          },
+          {
+            "en": "The government introduced new tax credits to help low-income workers keep more of their earnings.",
+            "role": "ext",
+            "zh": "政府推出了新的税收抵免政策，帮助低收入劳动者保留更多收入。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/tæks ˈkredɪts/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tax disc": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（贴在汽车、摩托车上的）圆形纳税凭证",
+          "en": "a small round paper disc displayed on a vehicle to show that vehicle tax has been paid"
+        },
+        "sentences": [
+          {
+            "en": "The tax disc is on the front window of the car.",
+            "role": "basic",
+            "zh": "纳税凭证贴在汽车的前窗上。"
+          },
+          {
+            "en": "Before driving the van, make sure the tax disc is still valid and clearly visible.",
+            "role": "ext",
+            "zh": "开这辆货车之前，请确认纳税凭证仍然有效并且清晰可见。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtæks dɪsk/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tax discs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（英国旧制）车辆路税证",
+          "en": "paper discs formerly displayed on a vehicle in the UK to show that vehicle tax had been paid"
+        },
+        "sentences": [
+          {
+            "en": "The old car still has two tax discs on its windscreen.",
+            "role": "basic",
+            "zh": "那辆旧车的挡风玻璃上还贴着两张路税证。"
+          },
+          {
+            "en": "Since the UK stopped issuing tax discs, drivers have checked their vehicle tax online instead.",
+            "role": "ext",
+            "zh": "自从英国停止发放路税证以来，司机们改为在网上查询车辆税。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/tæks dɪsks/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tax evasion": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "逃税；偷税；漏税",
+          "en": "the illegal act of not paying taxes that you owe"
+        },
+        "sentences": [
+          {
+            "en": "Tax evasion is against the law.",
+            "role": "basic",
+            "zh": "逃税是违法的。"
+          },
+          {
+            "en": "The company was fined heavily after an investigation revealed years of tax evasion.",
+            "role": "ext",
+            "zh": "调查发现该公司多年逃税后，公司被处以重罚。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/tæks ɪˈveɪʒən/",
+      "us": "/tæks ɪˈveʒən/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tax haven": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "避税天堂（指税率低、监管宽松的国家或地区）",
+          "en": "a country or place with low taxes and loose rules, used by people or companies to pay less tax"
+        },
+        "sentences": [
+          {
+            "en": "The small island is known as a tax haven.",
+            "role": "basic",
+            "zh": "这个小岛被称为避税天堂。"
+          },
+          {
+            "en": "Some large companies move their profits to a tax haven to reduce their tax bills.",
+            "role": "ext",
+            "zh": "一些大公司把利润转移到避税天堂，以减少税单。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/tæks ˈheɪvn/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tax havens": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "避税天堂（税率很低或提供税收优惠的国家或地区）",
+          "en": "countries or places with very low taxes or special tax advantages"
+        },
+        "sentences": [
+          {
+            "en": "Some companies use tax havens to pay less tax.",
+            "role": "basic",
+            "zh": "一些公司利用避税天堂少缴税。"
+          },
+          {
+            "en": "The report says that several large firms moved their profits to tax havens.",
+            "role": "ext",
+            "zh": "该报告称，几家大公司把利润转移到了避税天堂。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/tæks ˈheɪvnz/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tax man": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "税务员；税务官；税务部门（口语）",
+          "en": "a tax official or the tax authorities, used informally"
+        },
+        "sentences": [
+          {
+            "en": "The taxman came to check the shop's records.",
+            "role": "basic",
+            "zh": "税务员来检查这家店的账目。"
+          },
+          {
+            "en": "Small business owners often worry about what the taxman will ask for next.",
+            "role": "ext",
+            "zh": "小企业主常常担心税务部门接下来会要求什么。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtæksmæn/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tax relief": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "税收减免",
+          "en": "a reduction in the amount of tax that a person or business has to pay"
+        },
+        "sentences": [
+          {
+            "en": "The government offers tax relief to families with young children.",
+            "role": "basic",
+            "zh": "政府为有幼儿的家庭提供税收减免。"
+          },
+          {
+            "en": "Small businesses can apply for tax relief on equipment they buy to expand their operations.",
+            "role": "ext",
+            "zh": "小企业可以就为扩大经营而购买的设备申请税收减免。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtæks rɪˌliːf/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tax return": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "纳税申报表",
+          "en": "a form on which you report your income and pay tax"
+        },
+        "sentences": [
+          {
+            "en": "I need to send my tax return before the deadline.",
+            "role": "basic",
+            "zh": "我需要在截止日期前寄出我的纳税申报表。"
+          },
+          {
+            "en": "Because she runs a small business, she has to prepare a tax return every year.",
+            "role": "ext",
+            "zh": "因为她经营一家小企业，所以每年都必须准备纳税申报表。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/tæks rɪˈtɜːn/",
+      "us": "/tæks rɪˈtɝːn/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tax returns": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "纳税申报单",
+          "en": "official forms that a person or business sends to the tax authority to report income and pay tax"
+        },
+        "sentences": [
+          {
+            "en": "I need to send my tax returns before the end of the month.",
+            "role": "basic",
+            "zh": "我需要在这个月底前寄出我的纳税申报单。"
+          },
+          {
+            "en": "The accountant helped the small business owner prepare the tax returns accurately and on time.",
+            "role": "ext",
+            "zh": "会计帮助这位小企业主准确、按时地准备了纳税申报单。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/tæks rɪˈtɜːnz/",
+      "us": "/tæks rɪˈtɝːnz/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tax shelter": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "避税方法；避税手段",
+          "en": "a legal way of reducing the amount of tax you have to pay"
+        },
+        "sentences": [
+          {
+            "en": "A pension plan can be a tax shelter.",
+            "role": "basic",
+            "zh": "养老金计划可以是一种避税手段。"
+          },
+          {
+            "en": "The company set up a tax shelter to reduce its annual tax bill.",
+            "role": "ext",
+            "zh": "这家公司设立了一个避税安排，以减少每年的税单。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/tæks ˈʃeltə/",
+      "us": "/tæks ˈʃeltɚ/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tax shelters": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "避税手段；避税工具",
+          "en": "ways or arrangements used to reduce the amount of tax paid"
+        },
+        "sentences": [
+          {
+            "en": "Some people use tax shelters to pay less tax.",
+            "role": "basic",
+            "zh": "有些人利用避税手段少缴税。"
+          },
+          {
+            "en": "The government is reviewing tax shelters that allow wealthy investors to avoid paying large sums.",
+            "role": "ext",
+            "zh": "政府正在审查那些让富裕投资者得以规避大额税款的避税工具。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/tæks ˈʃeltəz/",
+      "us": "/tæks ˈʃeltɚz/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tax year": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "税务年度；纳税年度",
+          "en": "a twelve-month period used for calculating and paying taxes"
+        },
+        "sentences": [
+          {
+            "en": "The tax year starts in April in the UK.",
+            "role": "basic",
+            "zh": "英国的税务年度从四月开始。"
+          },
+          {
+            "en": "You should keep all your receipts until the end of the tax year.",
+            "role": "ext",
+            "zh": "你应该把所有收据保留到税务年度结束。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtæks jɪə/",
+      "us": "/ˈtæks jɪr/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tax years": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "纳税年度（复数）",
+          "en": "the twelve-month periods used for calculating and paying taxes"
+        },
+        "sentences": [
+          {
+            "en": "The company keeps records for three tax years.",
+            "role": "basic",
+            "zh": "这家公司保存三个纳税年度的记录。"
+          },
+          {
+            "en": "Because the loss occurred in two consecutive tax years, the accountant had to compare the rules for each period.",
+            "role": "ext",
+            "zh": "由于亏损发生在连续两个纳税年度，会计必须比较每个期间适用的规定。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtæks jɪəz/",
+      "us": "/ˈtæks jɪrz/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "taxi driver": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "出租车司机",
+          "en": "a person whose job is to drive a taxi"
+        },
+        "sentences": [
+          {
+            "en": "The taxi driver took us to the airport.",
+            "role": "basic",
+            "zh": "出租车司机把我们送到了机场。"
+          },
+          {
+            "en": "She gave the taxi driver a tip for his help with the luggage.",
+            "role": "ext",
+            "zh": "她因为出租车司机帮忙搬行李而给了他小费。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtæksi ˌdraɪvə/",
+      "us": "/ˈtæksi ˌdraɪvər/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "seed:jt-g5a"
+  },
+  "taxi rank": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "出租车候客点；出租车站",
+          "en": "a place where taxis wait for passengers"
+        },
+        "sentences": [
+          {
+            "en": "The taxi rank is near the station.",
+            "role": "basic",
+            "zh": "出租车候客点在车站附近。"
+          },
+          {
+            "en": "We waited at the taxi rank for about ten minutes before a cab arrived.",
+            "role": "ext",
+            "zh": "我们在出租车候客点等了大约十分钟才等到一辆出租车。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtæksi ræŋk/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "taxi ranks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "出租车候车区（复数）",
+          "en": "designated places where taxis wait for passengers"
+        },
+        "sentences": [
+          {
+            "en": "The taxi ranks are near the station.",
+            "role": "basic",
+            "zh": "出租车候车区在车站附近。"
+          },
+          {
+            "en": "During the festival, taxi ranks across the city were crowded with visitors.",
+            "role": "ext",
+            "zh": "节日期间，全市的出租车候车区都挤满了游客。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtæksi ræŋks/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "taxi stand": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "出租车候客处；出租车站",
+          "en": "a place where taxis wait for passengers"
+        },
+        "sentences": [
+          {
+            "en": "The taxi stand is near the station.",
+            "role": "basic",
+            "zh": "出租车候客处就在车站附近。"
+          },
+          {
+            "en": "We waited at the taxi stand for ten minutes before a car arrived.",
+            "role": "ext",
+            "zh": "我们在出租车候客处等了十分钟才来了一辆车。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtæksi stænd/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "taxi stands": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "出租车停靠站（复数）",
+          "en": "places where taxis wait for passengers"
+        },
+        "sentences": [
+          {
+            "en": "There are two taxi stands near the station.",
+            "role": "basic",
+            "zh": "车站附近有两个出租车停靠站。"
+          },
+          {
+            "en": "The city plans to add more taxi stands outside the airport to reduce waiting times.",
+            "role": "ext",
+            "zh": "该市计划在机场外增设更多出租车停靠站，以减少等候时间。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtæksi stænd/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

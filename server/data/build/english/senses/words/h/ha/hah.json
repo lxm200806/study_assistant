@@ -1,0 +1,52 @@
+{
+  "ha-ha": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "哈哈（表示笑声）",
+          "en": "used to represent laughter"
+        },
+        "sentences": [
+          {
+            "en": "Ha-ha! That was a funny joke.",
+            "role": "basic",
+            "zh": "哈哈！那个笑话真有趣。"
+          }
+        ],
+        "pos": "interj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhɑː hɑː/"
+    },
+    "topic": "emotion",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hah": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "哈哈（表示笑声或轻松语气）",
+          "en": "used to represent laughter or a relaxed, amused tone"
+        },
+        "sentences": [
+          {
+            "en": "Hah, that was a funny joke!",
+            "role": "basic",
+            "zh": "哈哈，那个笑话真有趣！"
+          }
+        ],
+        "pos": "interj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/hɑː/"
+    },
+    "topic": "emotion",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "s.r.c.c.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "罢工、暴动和民变险",
+          "en": "insurance covering loss or damage caused by strikes, riots and civil commotion"
+        },
+        "sentences": [
+          {
+            "en": "The policy includes s.r.c.c. cover for the factory.",
+            "role": "basic",
+            "zh": "这份保单包含该工厂的罢工、暴动和民变险保障。"
+          },
+          {
+            "en": "Because the warehouse is near a busy port, the company decided to add s.r.c.c. to its insurance policy.",
+            "role": "ext",
+            "zh": "由于仓库靠近繁忙的港口，公司决定在保单中增加罢工、暴动和民变险。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌes ɑː(r) siː ˈsiː/",
+      "us": "/ˌes ɑːr siː ˈsiː/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sr": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "高级的；资深的（senior 的缩写）",
+          "en": "abbreviation for senior: higher in rank or older"
+        },
+        "sentences": [
+          {
+            "en": "Mr. Li is a sr manager at the company.",
+            "role": "basic",
+            "zh": "李先生是公司的高级经理。"
+          },
+          {
+            "en": "The form asks you to write 'sr' after your father's name if you share the same name.",
+            "role": "ext",
+            "zh": "如果你和父亲同名，表格要求你在父亲的名字后写上“sr”表示“老”。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌesˈɑːr/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

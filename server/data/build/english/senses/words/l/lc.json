@@ -1,0 +1,87 @@
+{
+  "lcd": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "液晶显示；液晶显示器（Liquid Crystal Display 的缩写）",
+          "en": "abbreviation for Liquid Crystal Display: a screen technology using liquid crystals"
+        },
+        "sentences": [
+          {
+            "en": "This phone has an LCD screen.",
+            "role": "basic",
+            "zh": "这部手机有一块液晶显示屏。"
+          },
+          {
+            "en": "The new monitor uses an LCD panel, which makes it thinner and more energy-efficient than older screens.",
+            "role": "ext",
+            "zh": "这台新显示器采用液晶面板，因此比旧式屏幕更薄、更节能。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌel siː ˈdiː/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "lcds": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "液晶显示器（Liquid Crystal Displays）的复数形式",
+          "en": "plural of LCD; liquid crystal displays"
+        },
+        "sentences": [
+          {
+            "en": "The shop sells TVs and LCDs.",
+            "role": "basic",
+            "zh": "这家店出售电视和液晶显示器。"
+          },
+          {
+            "en": "Many older laptops used LCDs, which are lighter and thinner than traditional screens.",
+            "role": "ext",
+            "zh": "许多较旧的笔记本电脑使用液晶显示器，它们比传统屏幕更轻、更薄。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌel siː ˈdiːz/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "lct": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "缩写；常见于专业语境，如 least common type（最小公类型）等，具体含义需看上下文",
+          "en": "abbreviation used in specialized contexts, e.g. least common type; the exact meaning depends on context"
+        },
+        "sentences": [
+          {
+            "en": "The report uses the abbreviation LCT, so readers should check the glossary.",
+            "role": "basic",
+            "zh": "这份报告使用了缩写 LCT，因此读者应查看术语表。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌel siː ˈtiː/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

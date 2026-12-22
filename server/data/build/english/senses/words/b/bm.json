@@ -1,0 +1,177 @@
+{
+  "b-movie": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "B级片（低成本、常以娱乐或惊险内容为主的电影）",
+          "en": "a low-budget film, often made for entertainment or thrills"
+        },
+        "sentences": [
+          {
+            "en": "We watched a b-movie about a giant monster last night.",
+            "role": "basic",
+            "zh": "我们昨晚看了一部关于巨型怪兽的B级片。"
+          },
+          {
+            "en": "Although the b-movie had a tiny budget, its clever plot kept the audience entertained.",
+            "role": "ext",
+            "zh": "尽管这部B级片预算很少，但它巧妙的情节让观众看得津津有味。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbiːˌmuːvi/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "b-movies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "B级片（通常指低成本、低预算的商业电影，内容可能较为粗俗或暴力）",
+          "en": "low-budget commercial films, often considered less prestigious and sometimes containing crude or violent content"
+        },
+        "sentences": [
+          {
+            "en": "My uncle loves watching old b-movies late at night.",
+            "role": "basic",
+            "zh": "我叔叔喜欢深夜看老B级片。"
+          },
+          {
+            "en": "Although b-movies rarely win major awards, some have become cult classics among devoted fans.",
+            "role": "ext",
+            "zh": "尽管B级片很少获得重要奖项，但有些已成为忠实影迷心中的邪典经典。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbiː ˌmuːviz/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bmi": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "身体质量指数（body mass index 的缩写）",
+          "en": "abbreviation for body mass index, a measure of body fat based on height and weight"
+        },
+        "sentences": [
+          {
+            "en": "The doctor checked my BMI at the clinic.",
+            "role": "basic",
+            "zh": "医生在诊所检查了我的身体质量指数。"
+          },
+          {
+            "en": "A high BMI does not always mean a person is unhealthy, so doctors consider other factors too.",
+            "role": "ext",
+            "zh": "身体质量指数高并不总是意味着一个人不健康，因此医生也会考虑其他因素。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌbiː em ˈaɪ/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bmis": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "身体质量指数（BMI）的复数形式",
+          "en": "plural of BMI (body mass index), a measure of body fat based on height and weight"
+        },
+        "sentences": [
+          {
+            "en": "The doctor compared the BMIs of the two patients.",
+            "role": "basic",
+            "zh": "医生比较了这两位病人的身体质量指数。"
+          },
+          {
+            "en": "Researchers found that people with higher BMIs were more likely to develop certain health problems.",
+            "role": "ext",
+            "zh": "研究人员发现，身体质量指数较高的人更容易出现某些健康问题。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌbiː em ˈaɪz/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bmw": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "宝马（德国汽车品牌）；Bavarian Motor Works 的缩写",
+          "en": "a German car brand; abbreviation for Bavarian Motor Works"
+        },
+        "sentences": [
+          {
+            "en": "My uncle drives a BMW.",
+            "role": "basic",
+            "zh": "我叔叔开一辆宝马。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌbiː em ˈdʌbəljuː/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bmx": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小轮车越野赛；小轮车",
+          "en": "bicycle motocross; a sport or type of bicycle used for racing and performing tricks"
+        },
+        "sentences": [
+          {
+            "en": "He rides a BMX bike in the park.",
+            "role": "basic",
+            "zh": "他在公园里骑小轮车。"
+          },
+          {
+            "en": "BMX racing became popular among young people in the 1980s.",
+            "role": "ext",
+            "zh": "小轮车越野赛在20世纪80年代开始在年轻人中流行起来。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌbiː em ˈeks/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

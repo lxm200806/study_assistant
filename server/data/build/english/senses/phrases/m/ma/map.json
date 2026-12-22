@@ -1,0 +1,244 @@
+{
+  "map and compass": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "地图和指南针（用于辨别方向、规划路线的工具组合）",
+          "en": "a map and a compass used together for finding direction and planning a route"
+        },
+        "sentences": [
+          {
+            "en": "We took a map and compass on our hike.",
+            "role": "basic",
+            "zh": "我们徒步时带了地图和指南针。"
+          },
+          {
+            "en": "Before setting off into the forest, the guide checked his map and compass to make sure the group was heading the right way.",
+            "role": "ext",
+            "zh": "进入森林前，向导检查了地图和指南针，以确保队伍走对了方向。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/mæp ənd ˈkʌmpəs/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "map grid": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "地图网格（地图上由经纬线或方格线构成的定位网格）",
+          "en": "a network of lines on a map used to locate places"
+        },
+        "sentences": [
+          {
+            "en": "The map grid helps us find the town quickly.",
+            "role": "basic",
+            "zh": "地图网格帮助我们快速找到这个城镇。"
+          },
+          {
+            "en": "Before setting out, the hikers marked their position on the map grid.",
+            "role": "ext",
+            "zh": "出发前，徒步者在地图网格上标出了自己的位置。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/mæp ɡrɪd/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "map key": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "地图图例；地图上的符号说明",
+          "en": "a list on a map that explains what its symbols and colors mean"
+        },
+        "sentences": [
+          {
+            "en": "The map key shows what the blue lines mean.",
+            "role": "basic",
+            "zh": "地图图例说明了蓝线代表什么。"
+          },
+          {
+            "en": "Before you start hiking, check the map key so you can understand the symbols for trails and rivers.",
+            "role": "ext",
+            "zh": "开始徒步前，先查看地图图例，这样你就能看懂步道和河流的符号。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmæp kiː/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "map of the world": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "世界地图",
+          "en": "a map showing the countries and continents of the world"
+        },
+        "sentences": [
+          {
+            "en": "There is a map of the world on the classroom wall.",
+            "role": "basic",
+            "zh": "教室墙上有一张世界地图。"
+          },
+          {
+            "en": "Before planning our trip, we looked at a map of the world to compare the distances between the cities.",
+            "role": "ext",
+            "zh": "在计划旅行之前，我们看了一张世界地图来比较这些城市之间的距离。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmæp əv ðə ˈwɜːld/",
+      "us": "/ˈmæp əv ðə ˈwɜːrld/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "map out": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "规划；筹划；详细安排",
+          "en": "to plan or arrange something in detail"
+        },
+        "sentences": [
+          {
+            "en": "We need to map out our trip before we leave.",
+            "role": "basic",
+            "zh": "我们出发前需要把旅行规划好。"
+          },
+          {
+            "en": "The manager mapped out a clear plan for the project's first three months.",
+            "role": "ext",
+            "zh": "经理为项目的前三个月制定了一份清晰的计划。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/mæp aʊt/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maple leaves": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "枫叶（maple leaf 的复数）",
+          "en": "the leaves of a maple tree"
+        },
+        "sentences": [
+          {
+            "en": "The maple leaves are red in autumn.",
+            "role": "basic",
+            "zh": "秋天枫叶是红色的。"
+          },
+          {
+            "en": "We collected a few maple leaves from the park and pressed them in a book.",
+            "role": "ext",
+            "zh": "我们从公园里捡了几片枫叶，把它们夹在书里压平。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeɪpəl liːvz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maple syrup": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "枫糖浆",
+          "en": "a sweet syrup made from the sap of maple trees"
+        },
+        "sentences": [
+          {
+            "en": "I like maple syrup on my pancakes.",
+            "role": "basic",
+            "zh": "我喜欢在煎饼上放枫糖浆。"
+          },
+          {
+            "en": "The recipe calls for two tablespoons of maple syrup instead of sugar.",
+            "role": "ext",
+            "zh": "这个食谱要求用两汤匙枫糖浆代替糖。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌmeɪpəl ˈsɪrəp/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mapo tofu": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "麻婆豆腐（一种川菜，豆腐配肉末和麻辣酱汁）",
+          "en": "a spicy Sichuan dish of tofu cooked with minced meat and chili-bean sauce"
+        },
+        "sentences": [
+          {
+            "en": "I ordered mapo tofu for lunch.",
+            "role": "basic",
+            "zh": "我午餐点了麻婆豆腐。"
+          },
+          {
+            "en": "The restaurant's mapo tofu is famous for its rich, numbing spice.",
+            "role": "ext",
+            "zh": "这家餐馆的麻婆豆腐以浓郁麻香而闻名。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmɑːpəʊ ˈtəʊfuː/",
+      "us": "/ˈmɑːpoʊ ˈtoʊfuː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

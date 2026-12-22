@@ -1,0 +1,171 @@
+{
+  "ham and cheese sandwiches": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "火腿芝士三明治",
+          "en": "sandwiches filled with ham and cheese"
+        },
+        "sentences": [
+          {
+            "en": "I made ham and cheese sandwiches for lunch.",
+            "role": "basic",
+            "zh": "我做了火腿芝士三明治当午餐。"
+          },
+          {
+            "en": "The café sells ham and cheese sandwiches, but they often run out before noon.",
+            "role": "ext",
+            "zh": "这家咖啡馆卖火腿芝士三明治，但常常不到中午就卖完了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/hæm ənd tʃiːz ˈsænwɪtʃɪz/",
+      "us": "/hæm ənd tʃiːz ˈsændwɪtʃɪz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ham sandwich": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "火腿三明治",
+          "en": "a sandwich filled with ham"
+        },
+        "sentences": [
+          {
+            "en": "I ate a ham sandwich for lunch.",
+            "role": "basic",
+            "zh": "我午餐吃了一个火腿三明治。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/hæm ˈsænwɪdʒ/",
+      "us": "/hæm ˈsændwɪtʃ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hami melon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "哈密瓜",
+          "en": "a type of sweet melon with netted skin and orange flesh, originally from Hami, China"
+        },
+        "sentences": [
+          {
+            "en": "I bought a Hami melon at the market.",
+            "role": "basic",
+            "zh": "我在市场上买了一个哈密瓜。"
+          },
+          {
+            "en": "Hami melons are known for their sweet, juicy flesh and are often enjoyed in summer.",
+            "role": "ext",
+            "zh": "哈密瓜以其香甜多汁的果肉而闻名，常在夏天食用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæmiˈmelən/",
+      "us": "/ˈhɑːmiˈmelən/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g5a"
+  },
+  "hammer out": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "经过反复讨论或努力达成（协议、方案等）；推敲出",
+          "en": "to reach an agreement or produce a plan after much discussion or effort"
+        },
+        "sentences": [
+          {
+            "en": "The two sides hammered out a deal after a long talk.",
+            "role": "basic",
+            "zh": "双方经过长时间商谈后达成了一项协议。"
+          },
+          {
+            "en": "The committee spent weeks hammering out the details of the new policy.",
+            "role": "ext",
+            "zh": "委员会花了数周时间反复推敲新政策的细节。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæmə aʊt/",
+      "us": "/ˈhæmər aʊt/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hamster wheel": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "仓鼠跑轮",
+          "en": "a small wheel that a hamster runs in for exercise"
+        },
+        "sentences": [
+          {
+            "en": "The hamster is running on its hamster wheel.",
+            "role": "basic",
+            "zh": "仓鼠正在它的跑轮上跑。"
+          },
+          {
+            "en": "She cleaned the hamster wheel and put fresh bedding in the cage.",
+            "role": "ext",
+            "zh": "她清洗了仓鼠跑轮，并在笼子里铺上了新鲜的垫料。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "（比喻）无休止的忙碌循环；原地打转的忙碌状态",
+          "en": "a situation in which someone keeps working hard but makes no real progress"
+        },
+        "sentences": [
+          {
+            "en": "Working overtime every day feels like being on a hamster wheel.",
+            "role": "basic",
+            "zh": "每天加班感觉就像在跑轮上原地打转。"
+          },
+          {
+            "en": "Many young people feel trapped on a hamster wheel of long hours and low pay.",
+            "role": "ext",
+            "zh": "许多年轻人觉得自己被困在长时间工作、低薪的忙碌循环中。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæmstə wiːl/",
+      "us": "/ˈhæmstər wiːl/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

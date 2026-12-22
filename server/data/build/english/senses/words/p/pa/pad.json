@@ -1,0 +1,611 @@
+{
+  "pad": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "垫子；衬垫",
+          "en": "a flat piece of material used to protect, support, or make something more comfortable"
+        },
+        "sentences": [
+          {
+            "en": "Put a pad under the hot pan.",
+            "role": "basic",
+            "zh": "在热锅下面放一个垫子。"
+          },
+          {
+            "en": "She wiped the screen with a soft cleaning pad.",
+            "role": "ext",
+            "zh": "她用一块柔软的清洁垫擦拭屏幕。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pæd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "padded": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有衬垫的；加厚的",
+          "en": "filled or covered with soft material for comfort or protection"
+        },
+        "sentences": [
+          {
+            "en": "She wore a padded jacket in the cold weather.",
+            "role": "basic",
+            "zh": "天气寒冷时，她穿了一件加厚的夹克。"
+          },
+          {
+            "en": "The padded envelope protected the glass from breaking during delivery.",
+            "role": "ext",
+            "zh": "这个有衬垫的信封在投递过程中保护了玻璃不被摔碎。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpædɪd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "paddies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "稻田（paddy 的复数）",
+          "en": "fields where rice is grown; plural of paddy"
+        },
+        "sentences": [
+          {
+            "en": "The paddies are full of water.",
+            "role": "basic",
+            "zh": "稻田里满是水。"
+          },
+          {
+            "en": "After the rain, the farmers walked along the paddies to check the young rice plants.",
+            "role": "ext",
+            "zh": "雨后，农民们沿着稻田查看秧苗。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpædiz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "padding": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "填充物；衬垫",
+          "en": "soft material used to fill or protect something"
+        },
+        "sentences": [
+          {
+            "en": "The jacket has thick padding inside.",
+            "role": "basic",
+            "zh": "这件夹克里面有厚厚的衬垫。"
+          },
+          {
+            "en": "The box was packed with padding to keep the glass safe during shipping.",
+            "role": "ext",
+            "zh": "箱子里塞了填充物，以便运输时保护玻璃。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpædɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "paddington": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "帕丁顿（伦敦地名；也指帕丁顿熊）",
+          "en": "Paddington, a district of London; also Paddington Bear"
+        },
+        "sentences": [
+          {
+            "en": "Paddington is a well-known area in London.",
+            "role": "basic",
+            "zh": "帕丁顿是伦敦一个著名的地区。"
+          },
+          {
+            "en": "We took the train from Paddington Station to the west of England.",
+            "role": "ext",
+            "zh": "我们从帕丁顿车站乘火车前往英格兰西部。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpædɪŋtən/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "paddle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用桨划（船）；划桨",
+          "en": "to move a boat through water using a paddle"
+        },
+        "sentences": [
+          {
+            "en": "We paddle the boat across the lake.",
+            "role": "basic",
+            "zh": "我们划船穿过湖面。"
+          },
+          {
+            "en": "She paddled the canoe slowly along the river.",
+            "role": "ext",
+            "zh": "她沿着河慢慢划着独木舟。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpædəl/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "paddled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "划桨；用桨划动；拍打",
+          "en": "to move a boat with a paddle; to hit or touch lightly with a paddle or flat object"
+        },
+        "sentences": [
+          {
+            "en": "We paddled the boat across the lake.",
+            "role": "basic",
+            "zh": "我们划着船穿过湖面。"
+          },
+          {
+            "en": "The children paddled in the shallow water near the shore.",
+            "role": "ext",
+            "zh": "孩子们在岸边的浅水里玩水。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpædld/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "paddles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "短桨；桨（paddle 的复数）",
+          "en": "short oars used to move a small boat, especially a canoe"
+        },
+        "sentences": [
+          {
+            "en": "The two paddles are in the boat.",
+            "role": "basic",
+            "zh": "两支桨在船里。"
+          },
+          {
+            "en": "We took the paddles out of the canoe and carried them to the shore.",
+            "role": "ext",
+            "zh": "我们把桨从独木舟里拿出来，搬到了岸边。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpædlz/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "paddling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "划桨；用桨划船；涉水",
+          "en": "the act of moving a boat with a paddle, or walking in shallow water"
+        },
+        "sentences": [
+          {
+            "en": "Paddling is fun on a quiet lake.",
+            "role": "basic",
+            "zh": "在安静的湖上划桨很有趣。"
+          },
+          {
+            "en": "We spent the afternoon paddling along the river and stopped for a picnic on the bank.",
+            "role": "ext",
+            "zh": "我们下午沿着河划桨，并在岸边停下来野餐。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpædlɪŋ/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "paddock": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（牧马的）小围场；检阅场",
+          "en": "a small enclosed field where horses are kept or exercised; an enclosure at a racecourse or showground"
+        },
+        "sentences": [
+          {
+            "en": "The horses are kept in a paddock behind the barn.",
+            "role": "basic",
+            "zh": "这些马养在谷仓后面的小围场里。"
+          },
+          {
+            "en": "After the race, the jockey led the tired horse back to the paddock.",
+            "role": "ext",
+            "zh": "比赛结束后，骑师把疲惫的马牵回了检阅场。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "把…关入围场",
+          "en": "to put an animal into a paddock"
+        },
+        "sentences": [
+          {
+            "en": "They paddocked the sheep before the storm arrived.",
+            "role": "basic",
+            "zh": "暴风雨来临前，他们把羊关进了围场。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpædək/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "paddocks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指用作放牧的）围场，草地",
+          "en": "a small field or enclosure, especially one used for keeping horses or other animals"
+        },
+        "sentences": [
+          {
+            "en": "The horses are in the paddock.",
+            "role": "basic",
+            "zh": "马在围场里。"
+          },
+          {
+            "en": "After the storm, the farmer checked every paddock to make sure the fences were still standing.",
+            "role": "ext",
+            "zh": "暴风雨过后，农夫检查了每个围场，确保栅栏仍然完好。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpædək/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "paddy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "稻谷；稻田",
+          "en": "rice, especially rice still in its husk; a field where rice is grown"
+        },
+        "sentences": [
+          {
+            "en": "The farmers are harvesting paddy in the fields.",
+            "role": "basic",
+            "zh": "农民们正在田里收割稻谷。"
+          },
+          {
+            "en": "Heavy rain flooded the paddy fields and damaged much of the young crop.",
+            "role": "ext",
+            "zh": "大雨淹没了稻田，毁坏了许多幼苗。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpædi/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "padlock": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "挂锁；扣锁",
+          "en": "a small lock with a curved metal bar that is used to lock a door, gate, or box"
+        },
+        "sentences": [
+          {
+            "en": "She put a padlock on the garden gate.",
+            "role": "basic",
+            "zh": "她在花园门上挂了一把挂锁。"
+          },
+          {
+            "en": "The old padlock was rusty, so it took him several minutes to open it.",
+            "role": "ext",
+            "zh": "那把旧挂锁生锈了，所以他花了好几分钟才把它打开。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "（用挂锁）锁住",
+          "en": "to lock something with a padlock"
+        },
+        "sentences": [
+          {
+            "en": "Please padlock the gate before you leave.",
+            "role": "basic",
+            "zh": "离开前请用挂锁把门锁上。"
+          },
+          {
+            "en": "The workers padlocked the storage room to keep the tools safe overnight.",
+            "role": "ext",
+            "zh": "工人们用挂锁锁上了储藏室，以确保工具夜间安全。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpædlɒk/",
+      "us": "/ˈpædlɑk/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "padlocked": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "上锁的；用挂锁锁住的",
+          "en": "locked with a padlock"
+        },
+        "sentences": [
+          {
+            "en": "The gate was padlocked.",
+            "role": "basic",
+            "zh": "大门上了挂锁。"
+          },
+          {
+            "en": "The old shed remained padlocked all winter, so nobody could get inside.",
+            "role": "ext",
+            "zh": "那个旧棚屋整个冬天都锁着挂锁，所以没人能进去。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpædlɒkt/",
+      "us": "/ˈpædlɑːkt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "padlocking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用挂锁锁上；给……加挂锁",
+          "en": "locking something with a padlock"
+        },
+        "sentences": [
+          {
+            "en": "She is padlocking the gate before leaving.",
+            "role": "basic",
+            "zh": "她离开前正在用挂锁锁上大门。"
+          },
+          {
+            "en": "After the break-in, the shop owner started padlocking the back door every night.",
+            "role": "ext",
+            "zh": "那次入室盗窃之后，店主开始每晚用挂锁锁上后门。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpædlɒkɪŋ/",
+      "us": "/ˈpædlɑːkɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "padlocks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "挂锁",
+          "en": "a small lock with a curved metal bar that can be opened with a key"
+        },
+        "sentences": [
+          {
+            "en": "She put a padlock on the gate.",
+            "role": "basic",
+            "zh": "她在门上挂了一把挂锁。"
+          },
+          {
+            "en": "The old padlock was rusty, so he had to replace it before locking the shed.",
+            "role": "ext",
+            "zh": "那把旧挂锁生锈了，所以他锁棚子前不得不换掉它。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpædlɒk/",
+      "us": "/ˈpædlɑːk/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "padre": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "神父；牧师（尤用于西班牙语或意大利语语境）",
+          "en": "a priest, especially in Spanish- or Italian-speaking contexts"
+        },
+        "sentences": [
+          {
+            "en": "The padre greeted us at the church door.",
+            "role": "basic",
+            "zh": "神父在教堂门口迎接我们。"
+          },
+          {
+            "en": "After the long journey, the villagers asked the padre to bless their new home.",
+            "role": "ext",
+            "zh": "长途跋涉之后，村民们请神父为他们的新家祈福。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpɑːdreɪ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "padres": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（西班牙语）父亲们；神父们",
+          "en": "the plural of padre, meaning fathers or priests, especially in Spanish-speaking contexts"
+        },
+        "sentences": [
+          {
+            "en": "The padres in the village help the children with their schoolwork.",
+            "role": "basic",
+            "zh": "村里的神父们帮助孩子们做功课。"
+          },
+          {
+            "en": "After the long journey, the padres finally returned to their families.",
+            "role": "ext",
+            "zh": "经过长途旅行，父亲们终于回到了家人身边。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpɑːdreɪz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pads": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "护垫；衬垫（pad 的复数）",
+          "en": "soft pieces of material used to protect or cushion a part of the body or an object"
+        },
+        "sentences": [
+          {
+            "en": "The football player wears pads on his knees and shoulders.",
+            "role": "basic",
+            "zh": "这名足球运动员在膝盖和肩膀上戴着护垫。"
+          },
+          {
+            "en": "Before the long hike, she put extra pads in her boots to make them more comfortable.",
+            "role": "ext",
+            "zh": "长途徒步前，她在靴子里多垫了几块衬垫，让靴子更舒服。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pædz/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

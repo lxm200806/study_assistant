@@ -1,0 +1,93 @@
+{
+  "if": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "如果；假如",
+          "en": "used to say that something will happen or be true only when another thing happens or is true"
+        },
+        "sentences": [
+          {
+            "en": "If it rains, we stay inside.",
+            "role": "basic",
+            "zh": "如果下雨，我们就待在室内。"
+          },
+          {
+            "en": "If cities invest in safe cycling routes, more residents may choose bicycles for their daily journeys.",
+            "role": "ext",
+            "zh": "如果城市投资建设安全的自行车道，更多居民可能会选择骑车进行日常出行。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪf/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "if-": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "表示“如果、条件”的构词成分，常见于 if-clause、if-then 等复合词",
+          "en": "used in compounds to mean 'if' or 'conditional', as in if-clause and if-then"
+        },
+        "sentences": [
+          {
+            "en": "An if-clause often begins with the word 'if'.",
+            "role": "basic",
+            "zh": "if 从句通常以单词 if 开头。"
+          },
+          {
+            "en": "In programming, an if-then statement tells the computer what to do when a condition is true.",
+            "role": "ext",
+            "zh": "在编程中，if-then 语句告诉计算机在条件为真时该做什么。"
+          }
+        ],
+        "pos": "prefix"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪf/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "iffy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有问题的；有毛病的；不确定的；可疑的",
+          "en": "not certain, reliable, or in good condition; possibly wrong or dishonest"
+        },
+        "sentences": [
+          {
+            "en": "The weather looks iffy, so take an umbrella.",
+            "role": "basic",
+            "zh": "天气看起来不太确定，所以带把伞吧。"
+          },
+          {
+            "en": "His explanation sounded a bit iffy, so we asked him to check the facts again.",
+            "role": "ext",
+            "zh": "他的解释听起来有点可疑，所以我们让他再核实一下事实。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɪfi/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

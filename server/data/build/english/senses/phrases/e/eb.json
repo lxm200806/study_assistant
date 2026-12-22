@@ -1,0 +1,32 @@
+{
+  "e book": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电子书；电子版书籍",
+          "en": "a book that is read on a computer, tablet, or other electronic device"
+        },
+        "sentences": [
+          {
+            "en": "I read an e-book on my phone every night.",
+            "role": "basic",
+            "zh": "我每天晚上在手机上读电子书。"
+          },
+          {
+            "en": "The library now offers thousands of e-books that students can borrow online.",
+            "role": "ext",
+            "zh": "这家图书馆现在提供数千本电子书，学生可以在线借阅。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈiːbʊk/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "cnf": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "成本加运费价（C&F）",
+          "en": "a trade term meaning the price includes the cost of goods and freight to the named destination"
+        },
+        "sentences": [
+          {
+            "en": "The seller quoted a CNF price for the shipment.",
+            "role": "basic",
+            "zh": "卖方为这批货物报了成本加运费价。"
+          },
+          {
+            "en": "Under CNF terms, the buyer pays for insurance separately.",
+            "role": "ext",
+            "zh": "按成本加运费价条款，买方需另行支付保险费。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsiː en ˈef/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cnn": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "美国有线电视新闻网（Cable News Network 的缩写）",
+          "en": "abbreviation for Cable News Network, an American news television network"
+        },
+        "sentences": [
+          {
+            "en": "CNN is a well-known news network.",
+            "role": "basic",
+            "zh": "CNN 是一家知名的新闻网络。"
+          },
+          {
+            "en": "Many viewers turned to CNN for live coverage of the election.",
+            "role": "ext",
+            "zh": "许多观众收看 CNN 对选举的现场报道。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsiː en ˈen/"
+    },
+    "topic": "media",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

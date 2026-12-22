@@ -1,0 +1,154 @@
+{
+  "dexter": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "右边的；在右侧的（多用于纹章学等专业语境）",
+          "en": "on or of the right side, especially in heraldry"
+        },
+        "sentences": [
+          {
+            "en": "In heraldry, the dexter side is the right side of the shield.",
+            "role": "basic",
+            "zh": "在纹章学中，dexter 一侧指盾牌的右侧。"
+          },
+          {
+            "en": "The coat of arms shows a lion on the dexter side and a tower on the sinister side.",
+            "role": "ext",
+            "zh": "这枚纹章在右侧绘有一头狮子，在左侧绘有一座塔楼。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈdekstə(r)/",
+      "us": "/ˈdekstər/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dexterity": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（双手的）灵巧；（思维的）敏捷",
+          "en": "skill in using the hands; mental quickness and skill"
+        },
+        "sentences": [
+          {
+            "en": "The job requires good dexterity with your hands.",
+            "role": "basic",
+            "zh": "这份工作需要双手很灵巧。"
+          },
+          {
+            "en": "Her dexterity in solving puzzles impressed the whole team.",
+            "role": "ext",
+            "zh": "她解谜时的敏捷思维让整个团队印象深刻。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dekˈsterəti/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dexterous": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "灵巧的；熟练的",
+          "en": "skilled at using the hands or body; showing skill and quickness"
+        },
+        "sentences": [
+          {
+            "en": "The dexterous child can tie her shoes quickly.",
+            "role": "basic",
+            "zh": "这个灵巧的孩子能很快系好鞋带。"
+          },
+          {
+            "en": "Years of practice made the surgeon's hands dexterous enough to perform the delicate operation.",
+            "role": "ext",
+            "zh": "多年的练习使这位外科医生的双手足够灵巧，能够完成这项精细的手术。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdekstrəs/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dextral": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "右侧的；右手的；右旋的",
+          "en": "relating to or located on the right side; right-handed or right-turning"
+        },
+        "sentences": [
+          {
+            "en": "The dextral side of the shell is smoother.",
+            "role": "basic",
+            "zh": "这个贝壳的右侧更光滑。"
+          },
+          {
+            "en": "In this species, the dextral shell coils to the right, a feature that helps researchers distinguish it from closely related forms.",
+            "role": "ext",
+            "zh": "在这个物种中，右旋壳向右盘绕，这一特征有助于研究人员将其与近缘类型区分开来。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdekstrəl/"
+    },
+    "topic": "science",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dextrose": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "葡萄糖（一种单糖，常用于食品和医疗）",
+          "en": "a simple sugar (glucose), often used in food and medicine"
+        },
+        "sentences": [
+          {
+            "en": "Dextrose is a kind of sugar.",
+            "role": "basic",
+            "zh": "葡萄糖是一种糖。"
+          },
+          {
+            "en": "The drink contains dextrose, which gives the body quick energy.",
+            "role": "ext",
+            "zh": "这种饮料含有葡萄糖，能为身体快速提供能量。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈdekstrəʊz/",
+      "us": "/ˈdekstroʊz/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

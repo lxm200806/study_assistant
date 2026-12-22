@@ -1,0 +1,538 @@
+{
+  "mam": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "妈妈（口语，尤用于英国英语）",
+          "en": "mother (informal, especially in British English)"
+        },
+        "sentences": [
+          {
+            "en": "Mam, can I have some water?",
+            "role": "basic",
+            "zh": "妈妈，我可以喝点水吗？"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/mæm/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mama": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "妈妈（口语）",
+          "en": "mother (informal, used especially by or to children)"
+        },
+        "sentences": [
+          {
+            "en": "Mama, can I have some water?",
+            "role": "basic",
+            "zh": "妈妈，我可以喝点水吗？"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmɑːmə/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mamas": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "妈妈（们）",
+          "en": "mothers; the plural of mama"
+        },
+        "sentences": [
+          {
+            "en": "The mamas are talking in the park.",
+            "role": "basic",
+            "zh": "妈妈们在公园里聊天。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmɑːməz/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mamba": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "曼巴蛇；树眼镜蛇",
+          "en": "a large, fast-moving venomous snake found in Africa"
+        },
+        "sentences": [
+          {
+            "en": "A mamba is a very dangerous snake.",
+            "role": "basic",
+            "zh": "曼巴蛇是一种非常危险的蛇。"
+          },
+          {
+            "en": "The guide warned the hikers to stay away from the tall grass because a black mamba had been seen nearby.",
+            "role": "ext",
+            "zh": "向导警告徒步者远离高草，因为附近曾出现过一条黑曼巴蛇。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmæmbə/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mamma": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "妈妈（口语，尤用于称呼母亲）",
+          "en": "mother (informal, used especially when speaking to or about one's mother)"
+        },
+        "sentences": [
+          {
+            "en": "Mamma, can I have some water?",
+            "role": "basic",
+            "zh": "妈妈，我可以喝点水吗？"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmɑːmə/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mammal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "哺乳动物",
+          "en": "a type of animal that feeds milk to its young"
+        },
+        "sentences": [
+          {
+            "en": "A whale is a large mammal.",
+            "role": "basic",
+            "zh": "鲸是一种大型哺乳动物。"
+          },
+          {
+            "en": "Protecting marine mammals requires international cooperation because these animals often migrate across the waters of several countries.",
+            "role": "ext",
+            "zh": "保护海洋哺乳动物需要国际合作，因为这些动物经常跨越多个国家的水域迁徙。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmæml/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "mammalian": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "哺乳类的；哺乳动物的",
+          "en": "relating to mammals or characteristic of mammals"
+        },
+        "sentences": [
+          {
+            "en": "The whale is a mammalian animal that lives in the sea.",
+            "role": "basic",
+            "zh": "鲸是一种生活在海里的哺乳动物。"
+          },
+          {
+            "en": "Scientists compared the mammalian brain with that of birds to understand how memory develops.",
+            "role": "ext",
+            "zh": "科学家将哺乳动物的大脑与鸟类的大脑进行比较，以了解记忆是如何发展的。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/mæˈmeɪliən/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mammals": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "哺乳动物（mammal 的复数）",
+          "en": "animals that give birth to live young and feed them with milk"
+        },
+        "sentences": [
+          {
+            "en": "Whales and bats are mammals.",
+            "role": "basic",
+            "zh": "鲸和蝙蝠都是哺乳动物。"
+          },
+          {
+            "en": "Unlike birds, mammals usually give birth to live young and feed them with milk.",
+            "role": "ext",
+            "zh": "与鸟类不同，哺乳动物通常胎生并用乳汁哺育幼崽。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmæmlz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mammary": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乳腺的；乳房的",
+          "en": "relating to the breasts or milk-producing glands"
+        },
+        "sentences": [
+          {
+            "en": "The doctor examined the mammary glands carefully.",
+            "role": "basic",
+            "zh": "医生仔细检查了乳腺。"
+          },
+          {
+            "en": "Mammary cancer is more common in older women, so regular check-ups are important.",
+            "role": "ext",
+            "zh": "乳腺癌在年长女性中更常见，因此定期检查很重要。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmæməri/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mammas": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "妈妈（们）",
+          "en": "mothers; plural of mamma"
+        },
+        "sentences": [
+          {
+            "en": "The mammas are talking in the kitchen.",
+            "role": "basic",
+            "zh": "妈妈们正在厨房里聊天。"
+          },
+          {
+            "en": "At the school gate, several mammas waited for their children after the bell rang.",
+            "role": "ext",
+            "zh": "铃声响后，几位妈妈在学校门口等孩子。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmæməz/",
+      "us": "/ˈmɑːməz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mammies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "奶妈；保姆（mammy 的复数形式）",
+          "en": "plural of mammy: a woman employed to care for and nurse children"
+        },
+        "sentences": [
+          {
+            "en": "The old story mentions several mammies who cared for the children.",
+            "role": "basic",
+            "zh": "这个古老的故事提到了几位照顾孩子的奶妈。"
+          },
+          {
+            "en": "In the novel, the mammies are portrayed as central figures in the household.",
+            "role": "ext",
+            "zh": "在这部小说中，奶妈们被描绘成家庭中的核心人物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmæmiz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mammo-grams": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乳腺X线照片（mammogram 的复数）",
+          "en": "X-ray images of the breast, used especially to check for breast cancer"
+        },
+        "sentences": [
+          {
+            "en": "The doctor looked at her mammograms carefully.",
+            "role": "basic",
+            "zh": "医生仔细查看了她的乳腺X线照片。"
+          },
+          {
+            "en": "Regular mammograms can help doctors find breast cancer at an early stage.",
+            "role": "ext",
+            "zh": "定期做乳腺X线检查有助于医生在早期发现乳腺癌。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmæməɡræmz/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mammogram": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（用于筛查乳腺癌的）乳房X光造影检查",
+          "en": "an X-ray examination of the breast, used especially to screen for breast cancer"
+        },
+        "sentences": [
+          {
+            "en": "She had a mammogram at the hospital last week.",
+            "role": "basic",
+            "zh": "她上周在医院做了乳房X光检查。"
+          },
+          {
+            "en": "Doctors recommend that women over a certain age have a mammogram regularly to detect breast cancer early.",
+            "role": "ext",
+            "zh": "医生建议达到一定年龄的女性定期做乳房X光检查，以便及早发现乳腺癌。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmæməɡræm/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mammon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "财富；金钱（常含贬义，指贪恋钱财）",
+          "en": "wealth or money, especially when regarded as an evil influence or object of greed"
+        },
+        "sentences": [
+          {
+            "en": "He cared too much about mammon and forgot his friends.",
+            "role": "basic",
+            "zh": "他太看重金钱，忘了朋友。"
+          },
+          {
+            "en": "The novel criticizes a society that worships mammon above justice and kindness.",
+            "role": "ext",
+            "zh": "这部小说批评了一个把金钱看得比正义和善良更重要的社会。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmæmən/"
+    },
+    "topic": "economy",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mammoth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "巨大的；庞大的",
+          "en": "extremely large; huge"
+        },
+        "sentences": [
+          {
+            "en": "They built a mammoth shopping mall near the river.",
+            "role": "basic",
+            "zh": "他们在河边建了一座巨大的购物中心。"
+          },
+          {
+            "en": "Cleaning the mammoth old house took the whole family three days.",
+            "role": "ext",
+            "zh": "打扫那栋庞大的老房子花了全家人三天时间。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "猛犸（象）；庞然大物",
+          "en": "a large extinct elephant with long curved tusks; something very large"
+        },
+        "sentences": [
+          {
+            "en": "The museum has a skeleton of a mammoth.",
+            "role": "basic",
+            "zh": "博物馆里有一具猛犸象骨架。"
+          },
+          {
+            "en": "Scientists believe the mammoth disappeared thousands of years ago.",
+            "role": "ext",
+            "zh": "科学家认为猛犸象在数千年前就消失了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmæməθ/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mammoths": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "猛犸象（mammoth 的复数）",
+          "en": "large extinct elephants with long curved tusks and thick hair"
+        },
+        "sentences": [
+          {
+            "en": "Mammoths lived on Earth a long time ago.",
+            "role": "basic",
+            "zh": "猛犸象很久以前生活在地球上。"
+          },
+          {
+            "en": "Scientists study mammoths to learn about the climate of the Ice Age.",
+            "role": "ext",
+            "zh": "科学家研究猛犸象，以了解冰河时期的气候。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmæməθs/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mammy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（方言或口语）妈咪，妈妈",
+          "en": "an informal or dialect word for mother"
+        },
+        "sentences": [
+          {
+            "en": "The little boy ran to his mammy when he fell.",
+            "role": "basic",
+            "zh": "小男孩摔倒后跑向了他的妈妈。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmæmi/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mams": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "妈妈（mam 的复数，口语中对母亲的称呼）",
+          "en": "plural of 'mam'; mothers (informal, especially British English)"
+        },
+        "sentences": [
+          {
+            "en": "The two mams sat together and talked about their children.",
+            "role": "basic",
+            "zh": "两位妈妈坐在一起谈论她们的孩子。"
+          },
+          {
+            "en": "In the small town, many mams meet at the school gate every afternoon to pick up their children.",
+            "role": "ext",
+            "zh": "在这个小镇上，许多妈妈每天下午都会在校门口碰面接孩子。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/mæmz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

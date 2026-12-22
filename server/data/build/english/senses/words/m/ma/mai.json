@@ -1,0 +1,1541 @@
+{
+  "maid": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "女仆；女佣",
+          "en": "a female servant who works in someone's home"
+        },
+        "sentences": [
+          {
+            "en": "The maid cleaned the large house.",
+            "role": "basic",
+            "zh": "女仆打扫了那座大房子。"
+          },
+          {
+            "en": "Hotels should provide every maid with suitable equipment and sufficient time to clean rooms safely.",
+            "role": "ext",
+            "zh": "酒店应为每位女清洁服务员提供合适的设备和充足的时间，以安全地清扫客房。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/meɪd/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "maiden": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "首次的；初次的",
+          "en": "being the first of its kind for someone or something"
+        },
+        "sentences": [
+          {
+            "en": "The new ferry completed its maiden voyage this morning.",
+            "role": "basic",
+            "zh": "这艘新渡轮今天上午完成了首航。"
+          },
+          {
+            "en": "The aircraft's maiden flight marked an important step towards developing cleaner forms of regional transport.",
+            "role": "ext",
+            "zh": "这架飞机的首飞标志着开发更清洁的区域交通方式迈出了重要一步。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeɪdən/"
+    },
+    "topic": "travel",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "maidens": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "少女；年轻女子（maiden 的复数）",
+          "en": "young unmarried women or girls; plural of maiden"
+        },
+        "sentences": [
+          {
+            "en": "The maidens sang and danced at the village festival.",
+            "role": "basic",
+            "zh": "少女们在村里的节日上唱歌跳舞。"
+          },
+          {
+            "en": "In the old story, three maidens guarded the spring in the forest.",
+            "role": "ext",
+            "zh": "在那个古老的故事里，三位少女守护着森林中的泉水。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeɪdnz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maids": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "女仆；侍女（maid 的复数）",
+          "en": "women who are employed to clean and do other household work; female servants"
+        },
+        "sentences": [
+          {
+            "en": "The maids clean the rooms every morning.",
+            "role": "basic",
+            "zh": "女仆们每天早上打扫房间。"
+          },
+          {
+            "en": "In the old hotel, the maids were responsible for changing the sheets and tidying the guest rooms.",
+            "role": "ext",
+            "zh": "在那家老酒店里，女仆负责更换床单和整理客房。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/meɪdz/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maidservant": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "女仆；侍女",
+          "en": "a female servant, especially one who works in a house"
+        },
+        "sentences": [
+          {
+            "en": "The maidservant cleaned the rooms every morning.",
+            "role": "basic",
+            "zh": "女仆每天早上打扫房间。"
+          },
+          {
+            "en": "In the old novel, a loyal maidservant helped the young lady escape from the house.",
+            "role": "ext",
+            "zh": "在那部旧小说中，一位忠心的女仆帮助那位年轻小姐逃离了那座房子。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmeɪdsɜːvənt/",
+      "us": "/ˈmeɪdsɜːrvənt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mail": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "邮件；邮政",
+          "en": "letters and packages sent to people"
+        },
+        "sentences": [
+          {
+            "en": "The mail arrives in the morning.",
+            "role": "basic",
+            "zh": "邮件早上送到。"
+          },
+          {
+            "en": "Although digital communication is widespread, many rural residents still depend on mail for essential documents.",
+            "role": "ext",
+            "zh": "尽管数字通信已很普及，许多农村居民仍依赖邮政收取重要文件。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/meɪl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "mailbag": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "邮袋；装运邮件的袋子",
+          "en": "a bag used for carrying or transporting mail"
+        },
+        "sentences": [
+          {
+            "en": "The postman carried a heavy mailbag on his shoulder.",
+            "role": "basic",
+            "zh": "邮递员肩上背着一个沉重的邮袋。"
+          },
+          {
+            "en": "After the morning delivery, the mailbag was almost empty.",
+            "role": "ext",
+            "zh": "早上的投递结束后，邮袋几乎空了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeɪlbæɡ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mailbags": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "邮袋（mailbag 的复数形式）",
+          "en": "bags used for carrying mail"
+        },
+        "sentences": [
+          {
+            "en": "The postman carried two heavy mailbags.",
+            "role": "basic",
+            "zh": "邮递员提着两个沉重的邮袋。"
+          },
+          {
+            "en": "After the train arrived, workers quickly unloaded the mailbags from the last carriage.",
+            "role": "ext",
+            "zh": "火车到站后，工人们迅速从最后一节车厢卸下邮袋。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeɪlbæɡ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mailbox": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "邮箱；邮筒",
+          "en": "A box where letters and packages are delivered or collected."
+        },
+        "sentences": [
+          {
+            "en": "She checked the mailbox for letters.",
+            "role": "basic",
+            "zh": "她查看信箱里有没有信。"
+          },
+          {
+            "en": "Residents in remote areas may travel considerable distances to reach the nearest public mailbox.",
+            "role": "ext",
+            "zh": "偏远地区的居民可能需要走很远才能到达最近的公共邮筒。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmeɪlbɒks/",
+      "us": "/ˈmeɪlbɑːks/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "mailboxes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "邮箱（mailbox 的复数）",
+          "en": "plural of mailbox; boxes where letters are delivered or kept"
+        },
+        "sentences": [
+          {
+            "en": "There are two mailboxes in front of the house.",
+            "role": "basic",
+            "zh": "房子前面有两个邮箱。"
+          },
+          {
+            "en": "The mail carrier checks the mailboxes on our street every morning.",
+            "role": "ext",
+            "zh": "邮递员每天早上都会查看我们这条街上的邮箱。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmeɪlbɒksɪz/",
+      "us": "/ˈmeɪlbɑːksɪz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mailed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "邮寄（mail 的过去式和过去分词）",
+          "en": "past tense and past participle of mail; sent by post"
+        },
+        "sentences": [
+          {
+            "en": "She mailed the letter yesterday.",
+            "role": "basic",
+            "zh": "她昨天寄了那封信。"
+          },
+          {
+            "en": "The company mailed the new catalog to all its customers last week.",
+            "role": "ext",
+            "zh": "公司上周把新目录寄给了所有客户。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/meɪld/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mailing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "邮件；邮寄；邮寄品",
+          "en": "letters, packages, etc. sent by post, or the act of sending them"
+        },
+        "sentences": [
+          {
+            "en": "The mailing will arrive next week.",
+            "role": "basic",
+            "zh": "这批邮件下周会到。"
+          },
+          {
+            "en": "The company sends a mailing to customers every month.",
+            "role": "ext",
+            "zh": "这家公司每月向客户寄送一批邮件。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeɪlɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mailings": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "邮寄品；邮件（复数）",
+          "en": "items sent by mail, especially letters, advertisements, or other printed materials"
+        },
+        "sentences": [
+          {
+            "en": "The company sends mailings to its customers every month.",
+            "role": "basic",
+            "zh": "这家公司每个月都向客户寄送邮件。"
+          },
+          {
+            "en": "Many people throw away advertising mailings without reading them.",
+            "role": "ext",
+            "zh": "许多人看都不看就把广告邮件扔掉。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeɪlɪŋz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mailman": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "邮递员",
+          "en": "a person who delivers mail"
+        },
+        "sentences": [
+          {
+            "en": "The mailman brings letters to our house every morning.",
+            "role": "basic",
+            "zh": "邮递员每天早上把信送到我们家。"
+          },
+          {
+            "en": "When the mailman arrived with a large package, everyone in the office stopped to watch.",
+            "role": "ext",
+            "zh": "当邮递员带着一个大包裹到来时，办公室里的每个人都停下来看。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeɪlmæn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mailmen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "邮递员（mailman 的复数形式）",
+          "en": "plural of mailman: people who deliver mail"
+        },
+        "sentences": [
+          {
+            "en": "The mailmen bring letters to our street every morning.",
+            "role": "basic",
+            "zh": "邮递员每天早上把信送到我们这条街。"
+          },
+          {
+            "en": "During the holiday season, the mailmen work longer hours to deliver all the packages on time.",
+            "role": "ext",
+            "zh": "节假日期间，邮递员会延长工作时间，以便按时送达所有包裹。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeɪlmənz/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mailorder": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "邮购",
+          "en": "the practice of ordering goods by mail or online for delivery"
+        },
+        "sentences": [
+          {
+            "en": "She bought the shoes by mail order.",
+            "role": "basic",
+            "zh": "她通过邮购买了这双鞋。"
+          },
+          {
+            "en": "Mail order is convenient for people who live far from shops.",
+            "role": "ext",
+            "zh": "对于住得离商店很远的人来说，邮购很方便。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmeɪl ɔːdə(r)/",
+      "us": "/ˈmeɪl ɔːrdər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mails": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "邮寄；发送（mail 的第三人称单数形式）",
+          "en": "sends something by mail; third-person singular form of mail"
+        },
+        "sentences": [
+          {
+            "en": "She mails a letter to her friend every week.",
+            "role": "basic",
+            "zh": "她每周给朋友寄一封信。"
+          },
+          {
+            "en": "The company mails the documents to customers who request paper copies.",
+            "role": "ext",
+            "zh": "公司会把文件邮寄给要求纸质副本的客户。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/meɪlz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mailshot": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "邮寄广告；群发邮件广告",
+          "en": "advertising material sent by post or email to many people at once"
+        },
+        "sentences": [
+          {
+            "en": "The shop sent a mailshot to local families.",
+            "role": "basic",
+            "zh": "这家商店向当地家庭寄送了广告邮件。"
+          },
+          {
+            "en": "After the mailshot, the company received far more enquiries than expected.",
+            "role": "ext",
+            "zh": "群发广告邮件之后，公司收到的咨询比预期多得多。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmeɪlʃɒt/",
+      "us": "/ˈmeɪlʃɑːt/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mailshots": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "邮寄广告；群发邮件广告",
+          "en": "an advertisement or promotional message sent by post or email to many people"
+        },
+        "sentences": [
+          {
+            "en": "The shop sent a mailshot to its customers.",
+            "role": "basic",
+            "zh": "这家商店向顾客发送了一封邮寄广告。"
+          },
+          {
+            "en": "The company's latest mailshot was designed to attract new subscribers.",
+            "role": "ext",
+            "zh": "该公司最新的群发广告旨在吸引新订阅者。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmeɪlʃɒt/",
+      "us": "/ˈmeɪlʃɑːt/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maim": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使重伤致残",
+          "en": "To injure someone severely, causing lasting damage to their body."
+        },
+        "sentences": [
+          {
+            "en": "This machine could maim someone without its safety guard.",
+            "role": "basic",
+            "zh": "这台机器若没有安全防护装置，可能会使人重伤致残。"
+          },
+          {
+            "en": "Strict workplace inspections are essential because unguarded machinery can maim workers and leave them with lifelong disabilities.",
+            "role": "ext",
+            "zh": "严格的工作场所检查至关重要，因为缺乏防护的机器可能使工人重伤，并造成终身残疾。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/meɪm/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "word-atlas"
+  },
+  "maimed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "伤残的，残废的，致残的",
+          "en": "having a serious injury that damages part of the body, often permanently"
+        },
+        "sentences": [
+          {
+            "en": "The maimed soldier needed a new leg.",
+            "role": "basic",
+            "zh": "这名伤残士兵需要一条新腿。"
+          },
+          {
+            "en": "After the accident, the maimed worker was unable to return to his old job.",
+            "role": "ext",
+            "zh": "事故之后，这名伤残工人无法回到原来的工作岗位。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/meɪmd/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maiming": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "致残；使残废",
+          "en": "the act of injuring someone so severely that part of the body is permanently damaged or lost"
+        },
+        "sentences": [
+          {
+            "en": "The law punishes the maiming of animals.",
+            "role": "basic",
+            "zh": "法律惩罚使动物致残的行为。"
+          },
+          {
+            "en": "The report described the maiming of civilians as a serious violation of human rights.",
+            "role": "ext",
+            "zh": "该报告将致平民残废描述为严重侵犯人权的行为。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeɪmɪŋ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maims": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使伤残；严重伤害",
+          "en": "to injure someone seriously, often causing permanent damage"
+        },
+        "sentences": [
+          {
+            "en": "The accident maims several people every year.",
+            "role": "basic",
+            "zh": "每年这起事故都会使几个人严重受伤。"
+          },
+          {
+            "en": "Landmines still maim civilians long after a conflict has ended.",
+            "role": "ext",
+            "zh": "冲突结束很久之后，地雷仍会使平民严重致残。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/meɪmz/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "main": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "主要的",
+          "en": "the most important"
+        },
+        "sentences": [
+          {
+            "en": "The main door of the school is open.",
+            "role": "basic",
+            "zh": "学校正门开着。"
+          },
+          {
+            "en": "One main reason for urban migration is the wider range of employment opportunities available in cities.",
+            "role": "ext",
+            "zh": "人们迁往城市的一个主要原因是城市提供的就业机会更多。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/meɪn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "mainframe": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "主机；大型计算机",
+          "en": "a large, powerful computer, especially one used by organizations for critical applications"
+        },
+        "sentences": [
+          {
+            "en": "Banks still use a mainframe for records.",
+            "role": "basic",
+            "zh": "银行仍然使用主机来保存记录。"
+          },
+          {
+            "en": "The mainframe handles millions of transactions every day.",
+            "role": "ext",
+            "zh": "这台主机每天处理数百万笔交易。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeɪnfreɪm/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "mainframes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大型计算机（mainframe 的复数）",
+          "en": "large, powerful computers used especially by organizations for processing large amounts of data"
+        },
+        "sentences": [
+          {
+            "en": "Mainframes are still used by many banks.",
+            "role": "basic",
+            "zh": "许多银行仍在使用大型计算机。"
+          },
+          {
+            "en": "Although cloud computing is common today, mainframes remain important for handling huge volumes of financial transactions securely.",
+            "role": "ext",
+            "zh": "尽管如今云计算很普遍，大型计算机在安全处理海量金融交易方面仍然很重要。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeɪnfreɪmz/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mainland": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大陆（不包括附近岛屿的主要陆地）",
+          "en": "The main land area of a country or region, excluding nearby islands."
+        },
+        "sentences": [
+          {
+            "en": "We took the early ferry back to the mainland.",
+            "role": "basic",
+            "zh": "我们乘早班渡轮回到了大陆。"
+          },
+          {
+            "en": "Reliable transport links between small islands and the mainland are essential for healthcare access and economic development.",
+            "role": "ext",
+            "zh": "小岛与大陆之间可靠的交通联系对获得医疗服务和经济发展至关重要。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeɪnlənd/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "mainline": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（铁路）干线的，主线的；（人、观点、行为）主流的，传统的",
+          "en": "relating to a main railway line; mainstream or conventional"
+        },
+        "sentences": [
+          {
+            "en": "The mainline train leaves at nine.",
+            "role": "basic",
+            "zh": "这趟干线列车九点出发。"
+          },
+          {
+            "en": "Many mainline churches are struggling to attract younger members.",
+            "role": "ext",
+            "zh": "许多主流教会正努力吸引年轻成员。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "注射（毒品）",
+          "en": "to inject a drug into a vein"
+        },
+        "sentences": [
+          {
+            "en": "He was arrested for mainlining heroin.",
+            "role": "basic",
+            "zh": "他因静脉注射海洛因而被捕。"
+          },
+          {
+            "en": "Health workers warned that mainlining drugs carries a high risk of infection.",
+            "role": "ext",
+            "zh": "卫生工作者警告说，静脉注射毒品有很高的感染风险。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeɪnlaɪn/"
+    },
+    "topic": "travel",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mainlined": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "注射（毒品）；把……接入主干线",
+          "en": "injected a drug into a vein; connected something to a main line"
+        },
+        "sentences": [
+          {
+            "en": "The patient mainlined the medicine under a doctor's care.",
+            "role": "basic",
+            "zh": "病人在医生护理下通过静脉注射了药物。"
+          },
+          {
+            "en": "The new power station was mainlined into the national grid last month.",
+            "role": "ext",
+            "zh": "这座新电站上个月接入了国家电网。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeɪnlaɪnd/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mainlines": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "干线；主线（mainline 的复数）",
+          "en": "the main routes or lines of a transport or communication system"
+        },
+        "sentences": [
+          {
+            "en": "The city's mainlines carry trains to many towns.",
+            "role": "basic",
+            "zh": "这座城市的干线把火车送往许多城镇。"
+          },
+          {
+            "en": "Engineers are repairing the mainlines after the storm.",
+            "role": "ext",
+            "zh": "暴风雨过后，工程师们正在抢修干线。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeɪnlaɪnz/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mainlining": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "静脉注射毒品（尤指海洛因）",
+          "en": "the practice of injecting drugs, especially heroin, directly into a vein"
+        },
+        "sentences": [
+          {
+            "en": "Mainlining is extremely dangerous.",
+            "role": "basic",
+            "zh": "静脉注射毒品极其危险。"
+          },
+          {
+            "en": "Health workers warned that mainlining heroin can quickly lead to serious infections and overdose.",
+            "role": "ext",
+            "zh": "卫生工作者警告说，静脉注射海洛因会很快导致严重感染和过量。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeɪnlaɪnɪŋ/"
+    },
+    "topic": "health",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mainly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "主要地，大体上",
+          "en": "mostly, or more than anything else"
+        },
+        "sentences": [
+          {
+            "en": "The shop mainly sells fresh bread and cakes.",
+            "role": "basic",
+            "zh": "这家小店主要卖新鲜面包和蛋糕。"
+          },
+          {
+            "en": "Many rural communities depend mainly on agriculture, making them particularly vulnerable to changes in weather patterns.",
+            "role": "ext",
+            "zh": "许多农村社区主要依赖农业，因此尤其容易受到天气模式变化的影响。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeɪnli/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "mainmast": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "主桅（帆船上最高、最主要的桅杆）",
+          "en": "the tallest and most important mast on a sailing ship"
+        },
+        "sentences": [
+          {
+            "en": "The mainmast is the tallest mast on the ship.",
+            "role": "basic",
+            "zh": "主桅是船上最高的桅杆。"
+          },
+          {
+            "en": "During the storm, the sailors had to lower the sails from the mainmast to keep the ship safe.",
+            "role": "ext",
+            "zh": "暴风雨期间，水手们不得不降下主桅上的帆，以确保船只安全。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmeɪn mɑːst/",
+      "us": "/ˈmeɪn mæst/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mains": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "市电；主电源（尤指家庭或建筑中的供电系统）",
+          "en": "the main electricity supply in a building or area"
+        },
+        "sentences": [
+          {
+            "en": "The lamp is plugged into the mains.",
+            "role": "basic",
+            "zh": "这盏灯插在市电上。"
+          },
+          {
+            "en": "During the storm, the village lost its mains supply for several hours.",
+            "role": "ext",
+            "zh": "暴风雨期间，这个村庄的市电供应中断了好几个小时。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/meɪnz/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mainspring": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（观点、情感等的）主要原因，主要动机",
+          "en": "the main cause or source of something, especially a feeling or idea"
+        },
+        "sentences": [
+          {
+            "en": "Curiosity is the mainspring of his learning.",
+            "role": "basic",
+            "zh": "好奇心是他学习的主要动力。"
+          },
+          {
+            "en": "Many historians believe that fear of change was the mainspring behind the policy.",
+            "role": "ext",
+            "zh": "许多历史学家认为，对变革的恐惧是这项政策背后的主要动因。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeɪnsprɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mainsprings": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "主发条；主弹簧；主要动力或源泉",
+          "en": "the main spring that drives a mechanism; the chief source of energy or motivation"
+        },
+        "sentences": [
+          {
+            "en": "The mainspring of the old clock was broken.",
+            "role": "basic",
+            "zh": "那只旧钟的主发条断了。"
+          },
+          {
+            "en": "Curiosity is often the mainspring of scientific discovery.",
+            "role": "ext",
+            "zh": "好奇心常常是科学发现的主要动力。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeɪnsprɪŋ/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mainstay": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "支柱；中坚；主要依靠",
+          "en": "a person or thing that is the main support or most important part of something"
+        },
+        "sentences": [
+          {
+            "en": "Rice is a mainstay of the local diet.",
+            "role": "basic",
+            "zh": "大米是当地饮食的主要支柱。"
+          },
+          {
+            "en": "Tourism has long been a mainstay of the island's economy, providing jobs for thousands of residents.",
+            "role": "ext",
+            "zh": "旅游业长期以来一直是该岛经济的支柱，为数千名居民提供就业机会。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeɪnsteɪ/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mainstays": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "支柱；主要依靠；常备物",
+          "en": "a person or thing that is a main support or important part of something"
+        },
+        "sentences": [
+          {
+            "en": "Rice is a mainstay of many meals in Asia.",
+            "role": "basic",
+            "zh": "米饭是亚洲许多餐食中的主食。"
+          },
+          {
+            "en": "Tourism has long been a mainstay of the island's economy.",
+            "role": "ext",
+            "zh": "旅游业长期以来一直是该岛经济的支柱。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeɪnsteɪ/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mainstream": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "主流；主要趋势",
+          "en": "the ideas, attitudes, or activities that are shared by most people and regarded as normal"
+        },
+        "sentences": [
+          {
+            "en": "These ideas have entered the mainstream of political thought.",
+            "role": "basic",
+            "zh": "这些思想已经进入政治思想的主流。"
+          },
+          {
+            "en": "The documentary challenges mainstream assumptions about success.",
+            "role": "ext",
+            "zh": "这部纪录片挑战了关于成功的主流假设。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "主流的；大众的",
+          "en": "accepted by or typical of most people in a society"
+        },
+        "sentences": [
+          {
+            "en": "Mainstream media reported the story widely.",
+            "role": "basic",
+            "zh": "主流媒体广泛报道了这一事件。"
+          },
+          {
+            "en": "The band moved from underground clubs to mainstream success.",
+            "role": "ext",
+            "zh": "这支乐队从地下俱乐部走向了主流成功。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeɪnstriːm/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "book:cet4"
+  },
+  "mainstreams": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "主流；主流思想或群体",
+          "en": "the ideas, beliefs, or activities that are accepted by most people in a society"
+        },
+        "sentences": [
+          {
+            "en": "This idea is now part of the mainstream.",
+            "role": "basic",
+            "zh": "这个想法现在已成为主流的一部分。"
+          },
+          {
+            "en": "Many young artists work outside the mainstream and still find large audiences.",
+            "role": "ext",
+            "zh": "许多年轻艺术家在主流之外创作，却仍能找到大量受众。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "使成为主流；使融入主流",
+          "en": "to make something become accepted by most people"
+        },
+        "sentences": [
+          {
+            "en": "The school wants to mainstream students with special needs.",
+            "role": "basic",
+            "zh": "这所学校希望让有特殊需求的学生融入主流教育。"
+          },
+          {
+            "en": "Social media has helped mainstream several ideas that were once considered unusual.",
+            "role": "ext",
+            "zh": "社交媒体帮助一些曾被认为不寻常的想法成为主流。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeɪnstriːm/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maintain": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "维持；保持",
+          "en": "to keep something in existence or at the same level"
+        },
+        "sentences": [
+          {
+            "en": "We maintain a clean classroom.",
+            "role": "basic",
+            "zh": "我们保持教室清洁。"
+          },
+          {
+            "en": "Governments must maintain essential public services while responding to growing pressure on national budgets.",
+            "role": "ext",
+            "zh": "政府必须在应对国家预算压力不断增大的同时，维持基本公共服务。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/meɪnˈteɪn/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "maintained": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "维持；保持；保养（maintain 的过去式和过去分词）",
+          "en": "kept in good condition or continued at the same level (past tense and past participle of maintain)"
+        },
+        "sentences": [
+          {
+            "en": "The school maintained a clean and safe environment.",
+            "role": "basic",
+            "zh": "学校保持了一个干净安全的环境。"
+          },
+          {
+            "en": "Despite the heavy rain, the team maintained its lead throughout the match.",
+            "role": "ext",
+            "zh": "尽管下着大雨，这支队伍在整场比赛中一直保持领先。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/meɪnˈteɪnd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maintaining": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "保持，维持",
+          "en": "to keep something in the same state or condition"
+        },
+        "sentences": [
+          {
+            "en": "She is maintaining a healthy diet.",
+            "role": "basic",
+            "zh": "她正在保持健康的饮食。"
+          },
+          {
+            "en": "Maintaining a good balance between work and rest is important for long-term health.",
+            "role": "ext",
+            "zh": "保持工作与休息之间的良好平衡对长期健康很重要。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/meɪnˈteɪn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maintains": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "保持；维持；维修；坚持认为",
+          "en": "to keep something in a particular state or condition; to keep something in good repair; to state firmly that something is true"
+        },
+        "sentences": [
+          {
+            "en": "She maintains a clean and tidy room.",
+            "role": "basic",
+            "zh": "她保持房间干净整洁。"
+          },
+          {
+            "en": "The company maintains its equipment regularly to avoid breakdowns.",
+            "role": "ext",
+            "zh": "公司定期维护设备以避免故障。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/meɪnˈteɪn/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maintenance": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "维护；保养；维修",
+          "en": "work needed to keep something in good condition"
+        },
+        "sentences": [
+          {
+            "en": "Regular maintenance keeps my old bicycle safe to ride.",
+            "role": "basic",
+            "zh": "定期保养让我的旧自行车骑起来依然安全。"
+          },
+          {
+            "en": "Governments should budget for the long-term maintenance of public infrastructure rather than focusing solely on new construction.",
+            "role": "ext",
+            "zh": "政府应为公共基础设施的长期维护安排预算，而不应只关注新建工程。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeɪntənəns/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "maisonette": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "复式公寓（通常为两层，有独立入口）",
+          "en": "a small apartment, usually on two floors, with its own entrance"
+        },
+        "sentences": [
+          {
+            "en": "They live in a small maisonette near the station.",
+            "role": "basic",
+            "zh": "他们住在车站附近的一套小复式公寓里。"
+          },
+          {
+            "en": "The maisonette has its own front door and a narrow staircase leading to the bedroom.",
+            "role": "ext",
+            "zh": "这套复式公寓有独立的入户门，还有一段通往卧室的窄楼梯。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌmeɪzəˈnet/"
+    },
+    "topic": "city",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maisonettes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小住宅；复式公寓（常指两层的小公寓或小房子）",
+          "en": "a small house or apartment, often on two floors"
+        },
+        "sentences": [
+          {
+            "en": "They live in a small maisonette near the park.",
+            "role": "basic",
+            "zh": "他们住在公园附近的一套小复式公寓里。"
+          },
+          {
+            "en": "The maisonette has its own entrance and a small garden at the back.",
+            "role": "ext",
+            "zh": "这套复式公寓有独立入口，后面还有一个小花园。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌmeɪzəˈnet/"
+    },
+    "topic": "city",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maisy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "梅茜（女子名）",
+          "en": "a female given name"
+        },
+        "sentences": [
+          {
+            "en": "Maisy is my new classmate.",
+            "role": "basic",
+            "zh": "梅茜是我的新同学。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeɪzi/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maize": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "玉米；玉蜀黍",
+          "en": "a tall plant grown for its yellow seeds, or the seeds themselves"
+        },
+        "sentences": [
+          {
+            "en": "Farmers grow maize in this field.",
+            "role": "basic",
+            "zh": "农民在这块地里种玉米。"
+          },
+          {
+            "en": "Maize is an important crop in many countries, and it is used for food and animal feed.",
+            "role": "ext",
+            "zh": "玉米在许多国家都是重要作物，被用于食品和动物饲料。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/meɪz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

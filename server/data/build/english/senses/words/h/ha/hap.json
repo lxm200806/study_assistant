@@ -1,0 +1,462 @@
+{
+  "haphazard": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "随意的；杂乱的；无计划的",
+          "en": "done or arranged without plan or order"
+        },
+        "sentences": [
+          {
+            "en": "The books were in a haphazard pile.",
+            "role": "basic",
+            "zh": "那些书随意地堆成一摞。"
+          },
+          {
+            "en": "The project failed because of haphazard planning and poor communication.",
+            "role": "ext",
+            "zh": "由于计划杂乱无章且沟通不畅，这个项目失败了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/hæpˈhæzəd/",
+      "us": "/hæpˈhæzərd/"
+    },
+    "topic": "uncategorized",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "haphazardly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "杂乱无章地；随意地；偶然地",
+          "en": "in a careless or disorganized way, without planning"
+        },
+        "sentences": [
+          {
+            "en": "The books were haphazardly piled on the desk.",
+            "role": "basic",
+            "zh": "书被随意地堆在桌子上。"
+          },
+          {
+            "en": "Because the files had been stored haphazardly, it took her hours to find the contract she needed.",
+            "role": "ext",
+            "zh": "由于文件存放得杂乱无章，她花了好几个小时才找到需要的合同。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/hæpˈhæzədli/",
+      "us": "/ˌhæpˈhæzɚdli/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hapless": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（人）运气不好的，不幸的",
+          "en": "unlucky and often suffering because of bad luck"
+        },
+        "sentences": [
+          {
+            "en": "The hapless traveler lost his ticket and his bag.",
+            "role": "basic",
+            "zh": "那个倒霉的旅行者丢了票，也丢了包。"
+          },
+          {
+            "en": "The hapless team lost again after a series of careless mistakes.",
+            "role": "ext",
+            "zh": "那支倒霉的球队在一连串粗心失误后再次输掉了比赛。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæpləs/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "happen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发生",
+          "en": "to occur or take place"
+        },
+        "sentences": [
+          {
+            "en": "Accidents happen on wet floors.",
+            "role": "basic",
+            "zh": "湿滑的地板上会发生意外。"
+          },
+          {
+            "en": "Traffic accidents are more likely to happen when drivers are tired or distracted by mobile phones.",
+            "role": "ext",
+            "zh": "驾驶员疲劳或因手机分心时，更容易发生交通事故。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæpən/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "happened": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发生；碰巧（happen 的过去式）",
+          "en": "past tense of happen: to take place or occur; also used to mean to do something by chance"
+        },
+        "sentences": [
+          {
+            "en": "Something strange happened last night.",
+            "role": "basic",
+            "zh": "昨晚发生了一件奇怪的事。"
+          },
+          {
+            "en": "I happened to see an old friend at the station, so we talked for a while.",
+            "role": "ext",
+            "zh": "我碰巧在车站遇到一位老朋友，所以我们聊了一会儿。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæpənd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "happening": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "事件；发生的事",
+          "en": "Something that occurs, especially an unusual or interesting event."
+        },
+        "sentences": [
+          {
+            "en": "My uncle entertains us with stories of strange happenings.",
+            "role": "basic",
+            "zh": "叔叔给我们讲各种怪事，逗我们开心。"
+          },
+          {
+            "en": "Local newspapers record everyday happenings that help future researchers understand how communities lived and changed.",
+            "role": "ext",
+            "zh": "地方报纸记录日常事件，帮助后来的研究者了解社区居民的生活及其变化。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæpənɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "word-atlas"
+  },
+  "happenings": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发生的事；活动（happening 的复数）",
+          "en": "events or things that happen, especially unusual or interesting ones"
+        },
+        "sentences": [
+          {
+            "en": "The newspaper reports on local happenings.",
+            "role": "basic",
+            "zh": "这家报纸报道当地发生的事情。"
+          },
+          {
+            "en": "The festival includes music, food, and other happenings for the whole family.",
+            "role": "ext",
+            "zh": "这个节日包括音乐、美食以及其他适合全家参与的活动。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæpənɪŋz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "happens": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发生；碰巧",
+          "en": "to take place; to occur, especially by chance"
+        },
+        "sentences": [
+          {
+            "en": "What happens if I press this button?",
+            "role": "basic",
+            "zh": "如果我按这个按钮，会发生什么？"
+          },
+          {
+            "en": "She happened to be at the station when the train arrived.",
+            "role": "ext",
+            "zh": "火车到站时，她碰巧在车站。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæpən/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "happenstance": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "偶然情况；巧合",
+          "en": "a chance occurrence or coincidence, especially one that happens by accident"
+        },
+        "sentences": [
+          {
+            "en": "Meeting her at the station was pure happenstance.",
+            "role": "basic",
+            "zh": "在车站遇见她纯属巧合。"
+          },
+          {
+            "en": "The discovery was not the result of careful planning but of happenstance.",
+            "role": "ext",
+            "zh": "这一发现并非精心计划的结果，而是偶然情况造成的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæpənstæns/",
+      "us": "/ˈhæpənˌstæns/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "happier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更快乐的；更幸福的",
+          "en": "more happy or more pleased than before or than someone else"
+        },
+        "sentences": [
+          {
+            "en": "She looks happier today than yesterday.",
+            "role": "basic",
+            "zh": "她今天看起来比昨天更快乐。"
+          },
+          {
+            "en": "After moving to a quieter neighborhood, my grandparents seem much happier and sleep better at night.",
+            "role": "ext",
+            "zh": "搬到更安静的社区后，我的祖父母似乎快乐多了，晚上也睡得更好。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæpiə/",
+      "us": "/ˈhæpiər/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "happiest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最快乐的；最幸福的",
+          "en": "superlative of happy; most happy or most pleased"
+        },
+        "sentences": [
+          {
+            "en": "This is the happiest day of my life.",
+            "role": "basic",
+            "zh": "这是我一生中最快乐的一天。"
+          },
+          {
+            "en": "After months of hard work, she looked happiest when she finally held her diploma.",
+            "role": "ext",
+            "zh": "经过几个月的努力，她终于拿到毕业证书时看起来最幸福。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæpiɪst/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "happily": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "快乐地；高兴地",
+          "en": "In a happy way; with happiness."
+        },
+        "sentences": [
+          {
+            "en": "Students study the word happily in this book.",
+            "role": "basic",
+            "zh": "孩子们一起做三明治，开心地聊着天。"
+          },
+          {
+            "en": "Many residents would happily use public transport if services were more reliable and affordable.",
+            "role": "ext",
+            "zh": "如果公共交通服务更可靠、价格更实惠，许多居民都会乐意乘坐。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæp.əl.i/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "happiness": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "幸福；快乐",
+          "en": "the feeling of being happy"
+        },
+        "sentences": [
+          {
+            "en": "Her smile shows real happiness.",
+            "role": "basic",
+            "zh": "她的微笑流露出真正的快乐。"
+          },
+          {
+            "en": "Strong social connections often contribute more to lasting happiness than the purchase of expensive possessions.",
+            "role": "ext",
+            "zh": "与购买昂贵物品相比，牢固的社会联系往往更能带来持久的幸福。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæpinəs/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "happy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "快乐的；高兴的",
+          "en": "feeling glad and pleased"
+        },
+        "sentences": [
+          {
+            "en": "The kids are happy at the party.",
+            "role": "basic",
+            "zh": "孩子们在聚会上很开心。"
+          },
+          {
+            "en": "She felt happy and relaxed after finishing the project.",
+            "role": "ext",
+            "zh": "完成项目后，她感到开心又轻松。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæpi/"
+    },
+    "topic": "emotion",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "happy-go-lucky": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无忧无虑的；乐天派的；逍遥自在的",
+          "en": "carefree and not worrying about the future"
+        },
+        "sentences": [
+          {
+            "en": "My uncle is a happy-go-lucky man who never worries about money.",
+            "role": "basic",
+            "zh": "我叔叔是个无忧无虑的人，从不担心钱的事。"
+          },
+          {
+            "en": "Although she had little savings, her happy-go-lucky attitude helped her stay calm during the difficult months.",
+            "role": "ext",
+            "zh": "尽管她几乎没有积蓄，但她乐天派的态度帮助她在困难的几个月里保持平静。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌhæpi ɡəʊ ˈlʌki/",
+      "us": "/ˌhæpi ɡoʊ ˈlʌki/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

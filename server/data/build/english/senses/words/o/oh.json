@@ -1,0 +1,241 @@
+{
+  "o.henry": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "欧·亨利（美国短篇小说作家）",
+          "en": "O. Henry, the pen name of the American short-story writer William Sydney Porter"
+        },
+        "sentences": [
+          {
+            "en": "O. Henry is famous for his short stories.",
+            "role": "basic",
+            "zh": "欧·亨利以短篇小说闻名。"
+          },
+          {
+            "en": "Many readers enjoy O. Henry's stories because they often have surprising endings.",
+            "role": "ext",
+            "zh": "许多读者喜欢欧·亨利的小说，因为它们常常有出人意料的结尾。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌəʊ ˈhenri/",
+      "us": "/ˌoʊ ˈhenri/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oh": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "哦（表示惊讶、理解、应答等）",
+          "en": "used to express surprise, understanding, agreement, or to get someone's attention"
+        },
+        "sentences": [
+          {
+            "en": "Oh, I see what you mean.",
+            "role": "basic",
+            "zh": "哦，我明白你的意思了。"
+          },
+          {
+            "en": "Oh! That's a beautiful view.",
+            "role": "ext",
+            "zh": "哦！那景色真美。"
+          }
+        ],
+        "pos": "interj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əʊ/",
+      "us": "/oʊ/"
+    },
+    "topic": "emotion",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "oh,no": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "哦，不（表示惊讶、失望或担忧）",
+          "en": "used to express surprise, disappointment, or worry"
+        },
+        "sentences": [
+          {
+            "en": "Oh no, I forgot my keys!",
+            "role": "basic",
+            "zh": "哦，不，我忘带钥匙了！"
+          }
+        ],
+        "pos": "interj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌəʊ ˈnəʊ/",
+      "us": "/ˌoʊ ˈnoʊ/"
+    },
+    "topic": "emotion",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ohio": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "俄亥俄州（美国州名）",
+          "en": "a state in the Midwestern United States"
+        },
+        "sentences": [
+          {
+            "en": "Ohio is a state in the United States.",
+            "role": "basic",
+            "zh": "俄亥俄是美国的一个州。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əʊˈhaɪəʊ/",
+      "us": "/oʊˈhaɪoʊ/"
+    },
+    "topic": "travel",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ohm": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "欧姆（电阻单位）",
+          "en": "the SI unit of electrical resistance"
+        },
+        "sentences": [
+          {
+            "en": "One ohm is the resistance between two points when a current of one ampere flows under a voltage of one volt.",
+            "role": "basic",
+            "zh": "一欧姆是当一伏特电压下流过一安培电流时两点之间的电阻。"
+          },
+          {
+            "en": "The resistor is rated at 10 ohms, so it will limit the current in the circuit.",
+            "role": "ext",
+            "zh": "这个电阻器的额定值为10欧姆，因此它会限制电路中的电流。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əʊm/",
+      "us": "/oʊm/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "book:cet6"
+  },
+  "ohms": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "欧姆（电阻单位，复数形式）",
+          "en": "the plural of ohm, a unit for measuring electrical resistance"
+        },
+        "sentences": [
+          {
+            "en": "This resistor has a value of ten ohms.",
+            "role": "basic",
+            "zh": "这个电阻的阻值是十欧姆。"
+          },
+          {
+            "en": "The engineer measured the resistance and found it was only five ohms, which explained why the circuit overheated.",
+            "role": "ext",
+            "zh": "工程师测量了电阻，发现只有五欧姆，这解释了电路为何过热。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əʊmz/",
+      "us": "/oʊmz/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ohp": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "高射投影仪（overhead projector 的缩写）",
+          "en": "short for overhead projector, a device that projects images from a transparent sheet onto a screen"
+        },
+        "sentences": [
+          {
+            "en": "The teacher turned on the OHP to show the picture.",
+            "role": "basic",
+            "zh": "老师打开高射投影仪来展示图片。"
+          },
+          {
+            "en": "Before the presentation, she checked that the OHP was working properly.",
+            "role": "ext",
+            "zh": "演示前，她检查了高射投影仪是否正常工作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌəʊ eɪtʃ ˈpiː/",
+      "us": "/ˌoʊ eɪtʃ ˈpiː/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ohps": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "投影胶片（overhead projector sheets 的缩写）",
+          "en": "sheets of transparent film used with an overhead projector"
+        },
+        "sentences": [
+          {
+            "en": "The teacher put the ohps on the projector.",
+            "role": "basic",
+            "zh": "老师把投影胶片放在投影仪上。"
+          },
+          {
+            "en": "Please keep the ohps clean so that the text is easy to read.",
+            "role": "ext",
+            "zh": "请保持投影胶片清洁，以便文字容易看清。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌəʊ eɪtʃ ˈpiːz/",
+      "us": "/ˌoʊ eɪtʃ ˈpiːz/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

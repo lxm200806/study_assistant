@@ -1,0 +1,528 @@
+{
+  "baiji": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "白暨豚（一种淡水豚，也称白鱀豚）",
+          "en": "a freshwater dolphin native to China's Yangtze River, also called the Yangtze river dolphin"
+        },
+        "sentences": [
+          {
+            "en": "The baiji lived in the Yangtze River.",
+            "role": "basic",
+            "zh": "白暨豚生活在长江里。"
+          },
+          {
+            "en": "Scientists believe the baiji may now be extinct, making it one of the most endangered freshwater dolphins in the world.",
+            "role": "ext",
+            "zh": "科学家认为白暨豚现在可能已经灭绝，这使它成为世界上最濒危的淡水豚之一。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbaɪdʒi/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bail": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "保释金；保释",
+          "en": "money paid as security so that an accused person can be released from jail until trial"
+        },
+        "sentences": [
+          {
+            "en": "His family paid the bail.",
+            "role": "basic",
+            "zh": "他的家人支付了保释金。"
+          },
+          {
+            "en": "The suspect was released on bail pending trial.",
+            "role": "ext",
+            "zh": "嫌疑人在审判前获得保释。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/beɪl/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "bailed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "保释（某人）；为（某人）交保释金",
+          "en": "to pay money so that a person accused of a crime can leave prison until their trial"
+        },
+        "sentences": [
+          {
+            "en": "His family bailed him out of jail.",
+            "role": "basic",
+            "zh": "他的家人把他保释出了监狱。"
+          },
+          {
+            "en": "The suspect was bailed after paying a large sum of money.",
+            "role": "ext",
+            "zh": "嫌疑人在支付一大笔钱后获得保释。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "（非正式）放弃；退出",
+          "en": "to stop doing something or leave a situation, especially because it is difficult or unpleasant"
+        },
+        "sentences": [
+          {
+            "en": "He bailed on the plan at the last minute.",
+            "role": "basic",
+            "zh": "他在最后一刻放弃了这个计划。"
+          },
+          {
+            "en": "Several investors bailed when the company's profits began to fall.",
+            "role": "ext",
+            "zh": "当公司利润开始下滑时，几位投资者退出了。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "（非正式）迅速离开",
+          "en": "to leave a place quickly, especially to avoid trouble"
+        },
+        "sentences": [
+          {
+            "en": "The boys bailed before the teacher came back.",
+            "role": "basic",
+            "zh": "老师回来之前，男孩们就迅速离开了。"
+          },
+          {
+            "en": "When the argument got louder, she bailed and went home.",
+            "role": "ext",
+            "zh": "争吵声越来越大时，她迅速离开回了家。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/beɪld/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bailiff": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（法庭的）执达吏，法警；庭警；（地主的）管家，看守人",
+          "en": "an official who carries out court orders, such as taking property or removing people; also a landowner's agent or a person who looks after property"
+        },
+        "sentences": [
+          {
+            "en": "The bailiff came to the house with a court order.",
+            "role": "basic",
+            "zh": "执达吏带着法院命令来到这所房子。"
+          },
+          {
+            "en": "After the tenant ignored several warnings, the landlord asked a bailiff to take possession of the property.",
+            "role": "ext",
+            "zh": "在租户多次无视警告后，房东请执达吏收回该房产。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbeɪlɪf/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bailiffs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "执行官；法警（尤指负责收取欠款或强制执行法院命令的官员）",
+          "en": "officials who enforce court orders, especially by taking property or collecting debts"
+        },
+        "sentences": [
+          {
+            "en": "The bailiffs came to the house to collect the unpaid rent.",
+            "role": "basic",
+            "zh": "执行官来到这所房子收取未付的租金。"
+          },
+          {
+            "en": "After the court issued the order, bailiffs were sent to seize the company's equipment.",
+            "role": "ext",
+            "zh": "法院发出命令后，执行官被派去扣押该公司的设备。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbeɪlɪfs/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bailing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "舀水（使船不进水）；保释；退出",
+          "en": "present participle of bail: removing water from a boat; releasing someone on bail; withdrawing from a situation"
+        },
+        "sentences": [
+          {
+            "en": "They are bailing water out of the boat.",
+            "role": "basic",
+            "zh": "他们正在把船里的水舀出去。"
+          },
+          {
+            "en": "After the storm, the crew spent hours bailing to keep the small boat afloat.",
+            "role": "ext",
+            "zh": "暴风雨过后，船员们花了几个小时舀水，让小船保持漂浮。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbeɪlɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bails": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "保释金；保释（bail 的复数形式）",
+          "en": "money paid to release someone from prison until trial; the release itself (plural of bail)"
+        },
+        "sentences": [
+          {
+            "en": "The court set high bails for the two men.",
+            "role": "basic",
+            "zh": "法院为这两名男子设定了高额保释金。"
+          },
+          {
+            "en": "Because their bails were too expensive, they had to stay in prison until the trial.",
+            "role": "ext",
+            "zh": "由于保释金太高，他们不得不留在监狱里直到审判。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/beɪlz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "baird": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "贝尔德（苏格兰姓氏；常指电视先驱约翰·洛吉·贝尔德）",
+          "en": "Baird, a Scottish surname; often refers to John Logie Baird, a pioneer of television"
+        },
+        "sentences": [
+          {
+            "en": "John Logie Baird was a Scottish inventor.",
+            "role": "basic",
+            "zh": "约翰·洛吉·贝尔德是一位苏格兰发明家。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbeəd/",
+      "us": "/ˈberd/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bairn": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小孩；孩子（苏格兰及英格兰北部方言）",
+          "en": "a child (used especially in Scotland and northern England)"
+        },
+        "sentences": [
+          {
+            "en": "The bairn is playing in the garden.",
+            "role": "basic",
+            "zh": "那个小孩正在花园里玩。"
+          },
+          {
+            "en": "She looked after the bairns while their parents were at work.",
+            "role": "ext",
+            "zh": "孩子们的父母上班时，她照看这些孩子。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/beən/",
+      "us": "/bern/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bairns": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "孩子（苏格兰用语，bairn 的复数形式为 bairns）",
+          "en": "a child (Scottish English; plural: bairns)"
+        },
+        "sentences": [
+          {
+            "en": "The bairns are playing in the garden.",
+            "role": "basic",
+            "zh": "孩子们正在花园里玩。"
+          },
+          {
+            "en": "In many Scottish families, grandparents still call their grandchildren bairns.",
+            "role": "ext",
+            "zh": "在许多苏格兰家庭里，祖父母仍把孙辈叫作 bairns。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/beənz/",
+      "us": "/bernz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bait": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "诱饵；鱼饵",
+          "en": "food or something used to attract fish or animals, or to tempt people"
+        },
+        "sentences": [
+          {
+            "en": "The fisherman put bait on the hook.",
+            "role": "basic",
+            "zh": "渔夫把鱼饵放在鱼钩上。"
+          },
+          {
+            "en": "Some online advertisements use free gifts as bait to encourage consumers to share their personal information.",
+            "role": "ext",
+            "zh": "一些网络广告用免费礼品作诱饵，诱使消费者分享个人信息。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/beɪt/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "baited": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "放了诱饵的；被诱骗的",
+          "en": "having bait placed on or in it; tricked or lured"
+        },
+        "sentences": [
+          {
+            "en": "The baited hook was ready for fishing.",
+            "role": "basic",
+            "zh": "放了诱饵的鱼钩已经准备好钓鱼了。"
+          },
+          {
+            "en": "He felt baited into making a promise he could not keep.",
+            "role": "ext",
+            "zh": "他觉得自己被诱骗着许下了一个无法兑现的承诺。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "给……放诱饵；诱骗（bait 的过去式和过去分词）",
+          "en": "past tense and past participle of bait: to put bait on something or to trick someone"
+        },
+        "sentences": [
+          {
+            "en": "She baited the trap with a piece of cheese.",
+            "role": "basic",
+            "zh": "她用一块奶酪给陷阱放了诱饵。"
+          },
+          {
+            "en": "The advertisement baited customers with a price that was not actually available.",
+            "role": "ext",
+            "zh": "这则广告用一个实际上无法获得的价格诱骗顾客。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbeɪtɪd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "baiting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "诱饵；挑衅；引诱",
+          "en": "the act of using bait or provoking someone, especially to make them react"
+        },
+        "sentences": [
+          {
+            "en": "Baiting animals is not allowed in this park.",
+            "role": "basic",
+            "zh": "这个公园不允许用诱饵引诱动物。"
+          },
+          {
+            "en": "The online baiting of other users can quickly turn into serious harassment.",
+            "role": "ext",
+            "zh": "在网上挑衅其他用户可能很快演变成严重的骚扰。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbeɪtɪŋ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "baits": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指钓鱼用的）诱饵；饵；诱骗物",
+          "en": "something used to attract fish or animals, or to trick someone"
+        },
+        "sentences": [
+          {
+            "en": "He put some bait on the hook.",
+            "role": "basic",
+            "zh": "他在鱼钩上放了一些鱼饵。"
+          },
+          {
+            "en": "The free gift was just bait to make people buy the product.",
+            "role": "ext",
+            "zh": "那份免费礼物只是诱使人们购买该产品的诱饵。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "给……装饵；引诱；逗弄",
+          "en": "to put bait on a hook, or to deliberately make someone angry or tempted"
+        },
+        "sentences": [
+          {
+            "en": "They baited the trap with cheese.",
+            "role": "basic",
+            "zh": "他们在捕鼠器里放了奶酪作诱饵。"
+          },
+          {
+            "en": "He baited his brother by pretending to take his phone.",
+            "role": "ext",
+            "zh": "他假装拿走弟弟的手机来逗弄他。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/beɪt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "baize": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（用作牌桌、台球桌等衬垫的）台面呢",
+          "en": "a thick, soft woolen cloth used especially to cover billiard tables and card tables"
+        },
+        "sentences": [
+          {
+            "en": "The billiard table is covered with green baize.",
+            "role": "basic",
+            "zh": "这张台球桌铺着绿色台面呢。"
+          },
+          {
+            "en": "The old card table had a worn baize surface, so the players spread a clean cloth over it before starting the game.",
+            "role": "ext",
+            "zh": "那张旧牌桌的台面呢已经磨损，所以玩家们在开始游戏前铺上了一块干净的布。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/beɪz/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

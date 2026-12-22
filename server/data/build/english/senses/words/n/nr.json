@@ -1,0 +1,32 @@
+{
+  "nr": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "编号（number 的缩写，常用于表格、清单或地址中）",
+          "en": "abbreviation for 'number', used especially in lists, forms, or addresses"
+        },
+        "sentences": [
+          {
+            "en": "Please write your student nr on the form.",
+            "role": "basic",
+            "zh": "请在表格上写下你的学生编号。"
+          },
+          {
+            "en": "The invoice lists item nr 12 as out of stock.",
+            "role": "ext",
+            "zh": "发票上把第12号商品列为缺货。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌenˈɑːr/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

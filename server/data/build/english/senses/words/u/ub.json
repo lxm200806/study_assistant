@@ -1,0 +1,94 @@
+{
+  "uber-": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "超级；极其（用于构成形容词，表示程度极高）",
+          "en": "used to form adjectives meaning extremely or very"
+        },
+        "sentences": [
+          {
+            "en": "The new phone is uber-cool.",
+            "role": "basic",
+            "zh": "这款新手机超级酷。"
+          },
+          {
+            "en": "The restaurant has an uber-modern design that attracts young customers.",
+            "role": "ext",
+            "zh": "这家餐厅采用极其现代的设计，吸引了很多年轻顾客。"
+          }
+        ],
+        "pos": "prefix"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈuːbə/",
+      "us": "/ˈuːbər/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ubiquitous": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无处不在的；普遍存在的",
+          "en": "present or seeming to be present everywhere"
+        },
+        "sentences": [
+          {
+            "en": "Phones are ubiquitous today.",
+            "role": "basic",
+            "zh": "如今手机无处不在。"
+          },
+          {
+            "en": "In modern cities, surveillance cameras have become so ubiquitous that people hardly notice them.",
+            "role": "ext",
+            "zh": "在现代城市中，监控摄像头已变得如此普遍，以至于人们几乎注意不到它们。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/juːˈbɪkwɪtəs/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "ubiquity": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无所不在；随处可见",
+          "en": "the state of being present everywhere or very common"
+        },
+        "sentences": [
+          {
+            "en": "The ubiquity of smartphones has changed how people communicate.",
+            "role": "basic",
+            "zh": "智能手机的无所不在改变了人们的交流方式。"
+          },
+          {
+            "en": "The ubiquity of coffee shops in the city center reflects the growing demand for convenient workspaces.",
+            "role": "ext",
+            "zh": "市中心咖啡馆随处可见，反映出人们对便捷工作空间日益增长的需求。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/juːˈbɪkwəti/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

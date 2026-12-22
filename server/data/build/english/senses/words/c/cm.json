@@ -1,0 +1,59 @@
+{
+  "cm": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "厘米（centimetre 的缩写）",
+          "en": "centimetre; a unit of length equal to one hundredth of a metre"
+        },
+        "sentences": [
+          {
+            "en": "The pencil is about 15 cm long.",
+            "role": "basic",
+            "zh": "这支铅笔大约15厘米长。"
+          },
+          {
+            "en": "Please measure the width of the table in cm.",
+            "role": "ext",
+            "zh": "请用厘米测量桌子的宽度。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌsentɪˈmiːtə(r)/",
+      "us": "/ˌsentɪˈmiːtər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "book:mse-ket"
+  },
+  "cmdr": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "指挥官（Commander 的缩写，常用于头衔或非正式场合）",
+          "en": "abbreviation for Commander, used especially as a title or in informal contexts"
+        },
+        "sentences": [
+          {
+            "en": "Cmdr. Lee will speak to the crew this morning.",
+            "role": "basic",
+            "zh": "李指挥官今天上午将向全体船员讲话。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌsiː em diː ˈɑː(r)/",
+      "us": "/ˌsiː em diː ˈɑːr/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

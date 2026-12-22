@@ -1,0 +1,123 @@
+{
+  "p.c": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "个人计算机；“personal computer”的缩写",
+          "en": "abbreviation for personal computer"
+        },
+        "sentences": [
+          {
+            "en": "I use my PC to do my homework.",
+            "role": "basic",
+            "zh": "我用个人电脑做作业。"
+          },
+          {
+            "en": "The school bought new PCs for the computer lab.",
+            "role": "ext",
+            "zh": "学校为计算机实验室购买了新的个人电脑。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌpiːˈsiː/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pc": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "个人电脑",
+          "en": "A personal computer, especially one used at home or in an office."
+        },
+        "sentences": [
+          {
+            "en": "My PC takes ages to start on cold mornings.",
+            "role": "basic",
+            "zh": "天气寒冷的早晨，我的个人电脑要很久才能启动。"
+          },
+          {
+            "en": "Providing each student with a PC may improve access to digital resources, but requires substantial funding.",
+            "role": "ext",
+            "zh": "为每个学生配备一台个人电脑或许能改善数字资源的获取条件，但需要大量资金。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌpiː ˈsiː/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "pcm": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "脉冲编码调制",
+          "en": "pulse code modulation; a method of converting analog signals into digital data"
+        },
+        "sentences": [
+          {
+            "en": "PCM is used to turn sound into digital data.",
+            "role": "basic",
+            "zh": "PCM 用于把声音转换成数字数据。"
+          },
+          {
+            "en": "The recording system uses PCM to store audio with high accuracy.",
+            "role": "ext",
+            "zh": "该录音系统使用 PCM 高精度地存储音频。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/piː siː em/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pcs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "个人电脑（PC 的复数形式）",
+          "en": "plural of PC; personal computers"
+        },
+        "sentences": [
+          {
+            "en": "The school bought ten new pcs for the computer room.",
+            "role": "basic",
+            "zh": "学校为电脑室买了十台新个人电脑。"
+          },
+          {
+            "en": "The company replaced its old pcs with lighter models that are easier to carry.",
+            "role": "ext",
+            "zh": "公司把旧个人电脑换成了更轻、更方便携带的型号。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌpiː ˈsiːz/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,924 @@
+{
+  "ham": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "火腿",
+          "en": "meat from the upper part of a pig's leg, often cured or smoked"
+        },
+        "sentences": [
+          {
+            "en": "I eat ham in my sandwich.",
+            "role": "basic",
+            "zh": "我在三明治里夹火腿吃。"
+          },
+          {
+            "en": "Processed meats such as ham often contain substantial amounts of salt, which consumers should consider when planning meals.",
+            "role": "ext",
+            "zh": "火腿等加工肉类通常含盐量较高，消费者安排膳食时应考虑这一点。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/hæm/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "ham-fisted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "笨手笨脚的；（尤指双手）笨拙的",
+          "en": "clumsy and awkward, especially with the hands"
+        },
+        "sentences": [
+          {
+            "en": "He is ham-fisted and often drops things.",
+            "role": "basic",
+            "zh": "他笨手笨脚的，经常掉东西。"
+          },
+          {
+            "en": "The ham-fisted waiter knocked over a glass of wine while serving the guests.",
+            "role": "ext",
+            "zh": "那个笨手笨脚的服务员在招待客人时打翻了一杯葡萄酒。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌhæmˈfɪstɪd/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hamburg": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "汉堡（德国城市名）",
+          "en": "a major city and port in northern Germany"
+        },
+        "sentences": [
+          {
+            "en": "Hamburg is a big city in Germany.",
+            "role": "basic",
+            "zh": "汉堡是德国的一座大城市。"
+          },
+          {
+            "en": "The port of Hamburg is one of the busiest in Europe.",
+            "role": "ext",
+            "zh": "汉堡港是欧洲最繁忙的港口之一。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæmbɜːɡ/",
+      "us": "/ˈhæmbɜːrɡ/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hamburger": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "汉堡包",
+          "en": "a round bun split and filled with a cooked meat patty, often with other ingredients"
+        },
+        "sentences": [
+          {
+            "en": "He eats a hamburger at lunch.",
+            "role": "basic",
+            "zh": "他午餐吃了一个汉堡包。"
+          },
+          {
+            "en": "The restaurant is famous for its juicy hamburgers.",
+            "role": "ext",
+            "zh": "这家餐厅以其多汁的汉堡包而闻名。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæmbɜːɡə/",
+      "us": "/ˈhæmbɜːrɡər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "hamburgers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "汉堡包",
+          "en": "a round flat cake of minced meat, usually beef, served in a bun, often with other fillings"
+        },
+        "sentences": [
+          {
+            "en": "I would like a hamburger and some fries, please.",
+            "role": "basic",
+            "zh": "请给我一个汉堡包和一些薯条。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæmbɜːɡə(r)/",
+      "us": "/ˈhæmbɜːrɡər/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hamelin": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "哈梅林（德国西北部城市）",
+          "en": "Hamelin, a city in northwestern Germany"
+        },
+        "sentences": [
+          {
+            "en": "Hamelin is a city in Germany.",
+            "role": "basic",
+            "zh": "哈梅林是德国的一座城市。"
+          },
+          {
+            "en": "The story of the Pied Piper is closely associated with Hamelin.",
+            "role": "ext",
+            "zh": "花衣魔笛手的故事与哈梅林密切相关。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæməlɪn/"
+    },
+    "topic": "city",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hamilton": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "汉密尔顿（姓氏；加拿大城市）",
+          "en": "Hamilton (a surname; a city in Canada)"
+        },
+        "sentences": [
+          {
+            "en": "Hamilton is a city in Canada.",
+            "role": "basic",
+            "zh": "汉密尔顿是加拿大的一座城市。"
+          },
+          {
+            "en": "Many visitors go to Hamilton to see its waterfalls and museums.",
+            "role": "ext",
+            "zh": "许多游客去汉密尔顿看瀑布和博物馆。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæmɪltən/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hamlet": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小村庄",
+          "en": "a small village"
+        },
+        "sentences": [
+          {
+            "en": "They live in a quiet hamlet in the hills.",
+            "role": "basic",
+            "zh": "他们住在山里一个安静的小村庄。"
+          },
+          {
+            "en": "The hamlet has only a few houses and a small church.",
+            "role": "ext",
+            "zh": "这个小村庄只有几座房子和一座小教堂。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæmlət/",
+      "us": "/ˈhæmlɪt/"
+    },
+    "topic": "city",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "hamlets": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小村庄（hamlet 的复数形式）",
+          "en": "small villages, especially ones without a church"
+        },
+        "sentences": [
+          {
+            "en": "The map shows several hamlets along the river.",
+            "role": "basic",
+            "zh": "地图上标出了沿河的几个小村庄。"
+          },
+          {
+            "en": "Many hamlets in the mountains are difficult to reach in winter.",
+            "role": "ext",
+            "zh": "山区的许多小村庄在冬天很难到达。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæmlɪts/"
+    },
+    "topic": "city",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hammed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "夸张地表演；做作地演（ham 的过去式和过去分词）",
+          "en": "past tense and past participle of ham: to act in an exaggerated or overly theatrical way"
+        },
+        "sentences": [
+          {
+            "en": "The actor hammed his part and made the audience laugh.",
+            "role": "basic",
+            "zh": "那位演员夸张地表演他的角色，把观众逗笑了。"
+          },
+          {
+            "en": "During the school play, he hammed every line so much that even the teacher couldn't help smiling.",
+            "role": "ext",
+            "zh": "在学校话剧演出中，他把每句台词都演得十分夸张，连老师也忍不住笑了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/hæmd/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hammer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "锤子",
+          "en": "a tool for hitting nails into wood"
+        },
+        "sentences": [
+          {
+            "en": "Hit the nail with a hammer.",
+            "role": "basic",
+            "zh": "用锤子敲钉子。"
+          },
+          {
+            "en": "During practical lessons, students learn to use a hammer safely while building simple wooden structures.",
+            "role": "ext",
+            "zh": "在实践课上，学生通过搭建简单的木结构学习安全使用锤子。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæmə/",
+      "us": "/ˈhæmər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "hammered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "锤打成的；精疲力尽的；喝醉的",
+          "en": "shaped or made by hammering; extremely tired; very drunk"
+        },
+        "sentences": [
+          {
+            "en": "The hammered metal bowl looks beautiful.",
+            "role": "basic",
+            "zh": "这个锤打而成的金属碗看起来很漂亮。"
+          },
+          {
+            "en": "After the long hike, we were completely hammered and went straight to bed.",
+            "role": "ext",
+            "zh": "长途徒步之后，我们累得精疲力尽，直接上床睡觉了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæməd/",
+      "us": "/ˈhæmərd/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hammerhead": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "锤头鲨；笨蛋",
+          "en": "a shark with a wide, hammer-shaped head; (informal) a foolish person"
+        },
+        "sentences": [
+          {
+            "en": "A hammerhead swam slowly past the boat.",
+            "role": "basic",
+            "zh": "一条锤头鲨慢慢游过船边。"
+          },
+          {
+            "en": "The hammerhead's wide head helps it sense prey in the water.",
+            "role": "ext",
+            "zh": "锤头鲨宽大的头部有助于它在水中感知猎物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæməhed/",
+      "us": "/ˈhæmərhed/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hammering": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "锤打；重击；猛烈抨击",
+          "en": "the act or sound of hitting something repeatedly with a hammer; a severe attack or criticism"
+        },
+        "sentences": [
+          {
+            "en": "The hammering from the next room kept me awake.",
+            "role": "basic",
+            "zh": "隔壁房间的锤打声让我睡不着。"
+          },
+          {
+            "en": "After the team's hammering in the final, the coach promised major changes.",
+            "role": "ext",
+            "zh": "球队在决赛中惨败后，教练承诺会做出重大调整。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæmərɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hammers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "锤子（复数）",
+          "en": "tools with a heavy head used for hitting things"
+        },
+        "sentences": [
+          {
+            "en": "The workers put their hammers on the table.",
+            "role": "basic",
+            "zh": "工人们把锤子放在桌子上。"
+          },
+          {
+            "en": "Before starting the repair, he checked that all the hammers were in good condition.",
+            "role": "ext",
+            "zh": "开始修理前，他检查了所有锤子是否状况良好。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæməz/",
+      "us": "/ˈhæmərz/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hamming": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "夸张地表演；做作地演（ham 的现在分词）",
+          "en": "performing in an exaggerated or overly theatrical way; present participle of ham"
+        },
+        "sentences": [
+          {
+            "en": "He is hamming it up on stage.",
+            "role": "basic",
+            "zh": "他正在舞台上夸张地表演。"
+          },
+          {
+            "en": "The actor kept hamming it up during the rehearsal, which made the director laugh.",
+            "role": "ext",
+            "zh": "那名演员在排练时一直夸张地表演，把导演逗笑了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæmɪŋ/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hammock": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吊床",
+          "en": "a hanging bed or couch made of cloth or net, used for resting or sleeping"
+        },
+        "sentences": [
+          {
+            "en": "My father tied a hammock between two trees.",
+            "role": "basic",
+            "zh": "我父亲把一张吊床绑在两棵树之间。"
+          },
+          {
+            "en": "After hiking all morning, we relaxed in a hammock under the shade of the trees.",
+            "role": "ext",
+            "zh": "徒步了一上午后，我们在树荫下的吊床里放松休息。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæmək/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hammocks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吊床",
+          "en": "a hanging bed made of cloth or net, used for resting or sleeping"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather likes to sleep in a hammock in the garden.",
+            "role": "basic",
+            "zh": "我爷爷喜欢在花园里的吊床上睡觉。"
+          },
+          {
+            "en": "After a long hike, we tied a hammock between two trees and rested for an hour.",
+            "role": "ext",
+            "zh": "长途徒步之后，我们把吊床系在两棵树之间，休息了一个小时。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæmək/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hamper": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "妨碍；阻碍",
+          "en": "to make it more difficult for someone to do something"
+        },
+        "sentences": [
+          {
+            "en": "Heavy rain can hamper the rescue.",
+            "role": "basic",
+            "zh": "大雨可能妨碍救援工作。"
+          },
+          {
+            "en": "Limited access to reliable internet services can hamper economic development in remote rural communities.",
+            "role": "ext",
+            "zh": "可靠互联网服务的缺乏可能阻碍偏远农村社区的经济发展。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæmpə/",
+      "us": "/ˈhæmpər/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "hampered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "受阻碍的；行动不便的",
+          "en": "prevented or restricted from moving or acting freely"
+        },
+        "sentences": [
+          {
+            "en": "The team was hampered by bad weather.",
+            "role": "basic",
+            "zh": "这个团队受到了恶劣天气的阻碍。"
+          },
+          {
+            "en": "Her progress was hampered by a lack of reliable information.",
+            "role": "ext",
+            "zh": "由于缺乏可靠信息，她的进展受到了阻碍。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæmpəd/",
+      "us": "/ˈhæmpərd/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hampering": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "妨碍；阻碍",
+          "en": "making it difficult for something to happen or progress"
+        },
+        "sentences": [
+          {
+            "en": "Heavy rain is hampering the rescue work.",
+            "role": "basic",
+            "zh": "大雨正在妨碍救援工作。"
+          },
+          {
+            "en": "The lack of reliable data is seriously hampering efforts to improve public health.",
+            "role": "ext",
+            "zh": "缺乏可靠数据严重阻碍了改善公共卫生的努力。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæmpərɪŋ/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hampers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "礼品篮；装有食品或礼物的篮子（hampers 为复数形式）",
+          "en": "baskets or boxes filled with food or gifts, especially given as presents"
+        },
+        "sentences": [
+          {
+            "en": "The shop sells hampers for special occasions.",
+            "role": "basic",
+            "zh": "这家商店出售用于特殊场合的礼品篮。"
+          },
+          {
+            "en": "We prepared two hampers of fruit and cheese for the charity event.",
+            "role": "ext",
+            "zh": "我们为慈善活动准备了两篮水果和奶酪。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "妨碍；阻碍（hamper 的第三人称单数形式）",
+          "en": "to make it difficult for someone or something to move or make progress"
+        },
+        "sentences": [
+          {
+            "en": "Heavy rain hampers the rescue work.",
+            "role": "basic",
+            "zh": "大雨妨碍了救援工作。"
+          },
+          {
+            "en": "A lack of reliable data hampers the team's ability to make quick decisions.",
+            "role": "ext",
+            "zh": "缺乏可靠数据妨碍了团队快速做出决定的能力。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæmpəz/",
+      "us": "/ˈhæmpərz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hams": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "火腿（ham 的复数形式）",
+          "en": "the plural of ham; cured meat from a pig's leg or shoulder"
+        },
+        "sentences": [
+          {
+            "en": "The shop sells fresh hams every morning.",
+            "role": "basic",
+            "zh": "这家店每天早上都卖新鲜火腿。"
+          },
+          {
+            "en": "Several hams were hanging in the cold room, waiting to be smoked.",
+            "role": "ext",
+            "zh": "冷库里挂着几只火腿，等着被熏制。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/hæmz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hamster": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "仓鼠",
+          "en": "a small furry animal with a short tail and large cheek pouches, often kept as a pet"
+        },
+        "sentences": [
+          {
+            "en": "The hamster runs in its wheel.",
+            "role": "basic",
+            "zh": "仓鼠在轮子里跑。"
+          },
+          {
+            "en": "She keeps a hamster as a pet and feeds it sunflower seeds.",
+            "role": "ext",
+            "zh": "她养了一只仓鼠当宠物，喂它葵花籽。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæmstə/",
+      "us": "/ˈhæmstər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "hamsters": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "仓鼠",
+          "en": "a small furry animal with a short tail, often kept as a pet"
+        },
+        "sentences": [
+          {
+            "en": "My sister has two hamsters.",
+            "role": "basic",
+            "zh": "我妹妹有两只仓鼠。"
+          },
+          {
+            "en": "Hamsters are popular pets because they are small and easy to care for.",
+            "role": "ext",
+            "zh": "仓鼠因为体型小、容易照料而成为受欢迎的宠物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæmstəz/",
+      "us": "/ˈhæmstərz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hamstring": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "腘绳肌；腿筋",
+          "en": "one of the tendons at the back of the knee, or the muscles at the back of the thigh"
+        },
+        "sentences": [
+          {
+            "en": "He pulled a hamstring while running.",
+            "role": "basic",
+            "zh": "他跑步时拉伤了腿筋。"
+          },
+          {
+            "en": "The injury to his hamstring kept him out of the match for three weeks.",
+            "role": "ext",
+            "zh": "他的腿筋受伤使他三周无法参加比赛。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "严重妨碍；使受挫",
+          "en": "to seriously limit or weaken someone's ability to do something"
+        },
+        "sentences": [
+          {
+            "en": "The bad weather hamstrung the rescue team.",
+            "role": "basic",
+            "zh": "恶劣的天气严重妨碍了救援队的工作。"
+          },
+          {
+            "en": "Without enough funding, the project was hamstrung from the start.",
+            "role": "ext",
+            "zh": "由于资金不足，这个项目从一开始就受到严重制约。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæmstrɪŋ/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hamstringing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "妨碍；牵制；使行动不便",
+          "en": "to prevent someone or something from acting effectively; to hinder"
+        },
+        "sentences": [
+          {
+            "en": "The new rules are hamstringing small businesses.",
+            "role": "basic",
+            "zh": "新规定正在妨碍小企业的发展。"
+          },
+          {
+            "en": "By cutting the budget, the government is hamstringing the very agency it wants to reform.",
+            "role": "ext",
+            "zh": "政府削减预算，反而牵制了它自己想要改革的那个机构。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæmstrɪŋɪŋ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hamstrings": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "腘绳肌（大腿后侧肌群）",
+          "en": "the muscles at the back of the thigh"
+        },
+        "sentences": [
+          {
+            "en": "He hurt his hamstrings while running.",
+            "role": "basic",
+            "zh": "他跑步时拉伤了大腿后侧的腘绳肌。"
+          },
+          {
+            "en": "Runners often stretch their hamstrings before training to reduce the risk of injury.",
+            "role": "ext",
+            "zh": "跑步者常在训练前拉伸腘绳肌，以降低受伤风险。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæmstrɪŋz/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hamstrung": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "行动受限制的；受束缚的；使（计划或政策）受挫的",
+          "en": "unable to act freely or effectively because of a restriction or problem"
+        },
+        "sentences": [
+          {
+            "en": "The new rules left the team hamstrung.",
+            "role": "basic",
+            "zh": "新规定使这个团队的行动受到了限制。"
+          },
+          {
+            "en": "Without enough funding, the project was hamstrung from the start.",
+            "role": "ext",
+            "zh": "由于资金不足，这个项目从一开始就处处受限。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæmstrʌŋ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "dna": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "脱氧核糖核酸",
+          "en": "deoxyribonucleic acid; the molecule that carries genetic information in living things"
+        },
+        "sentences": [
+          {
+            "en": "DNA is found in almost every cell of the human body.",
+            "role": "basic",
+            "zh": "人体几乎每个细胞中都有DNA。"
+          },
+          {
+            "en": "Scientists use DNA evidence to help solve crimes and study how species are related.",
+            "role": "ext",
+            "zh": "科学家利用DNA证据帮助破案，并研究物种之间的亲缘关系。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdiː en ˈeɪ/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "f.p.a.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "平安险（Free from Particular Average 的缩写，指不承保单独海损的海洋货物运输保险）",
+          "en": "abbreviation for Free from Particular Average, a type of marine cargo insurance that does not cover particular average losses"
+        },
+        "sentences": [
+          {
+            "en": "The shipment is covered by f.p.a. insurance.",
+            "role": "basic",
+            "zh": "这批货物投保了平安险。"
+          },
+          {
+            "en": "Under an f.p.a. policy, the insurer does not pay for partial losses caused by rough weather unless the ship itself is damaged.",
+            "role": "ext",
+            "zh": "在平安险保单下，除非船舶本身受损，否则保险人不对恶劣天气造成的部分损失予以赔付。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌef piː ˈeɪ/"
+    },
+    "topic": "economy",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,506 @@
+{
+  "pagan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "异教徒；多神教徒",
+          "en": "a person who follows a religion that is not one of the major world religions, especially one that worships many gods"
+        },
+        "sentences": [
+          {
+            "en": "The old story says that a pagan lived in this village long ago.",
+            "role": "basic",
+            "zh": "这个古老的故事说，很久以前有个异教徒住在这个村子里。"
+          },
+          {
+            "en": "Historians often study how pagans and Christians interacted in ancient Europe.",
+            "role": "ext",
+            "zh": "历史学家常常研究古代欧洲异教徒与基督徒如何互动。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "异教的；异教徒的",
+          "en": "relating to paganism or pagans"
+        },
+        "sentences": [
+          {
+            "en": "The museum shows some pagan symbols from ancient times.",
+            "role": "basic",
+            "zh": "博物馆展出了一些古代的异教符号。"
+          },
+          {
+            "en": "Some pagan festivals were later adapted into Christian holidays.",
+            "role": "ext",
+            "zh": "一些异教节日后来被改编成了基督教节日。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpeɪɡən/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "paganism": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "异教；多神教信仰",
+          "en": "a religion or set of beliefs that worships multiple gods or nature, especially one considered non-Christian"
+        },
+        "sentences": [
+          {
+            "en": "Paganism includes many old beliefs about nature and gods.",
+            "role": "basic",
+            "zh": "异教信仰包含许多关于自然和神灵的古老信念。"
+          },
+          {
+            "en": "The museum explains how paganism influenced local festivals and traditions.",
+            "role": "ext",
+            "zh": "博物馆解释了异教信仰如何影响当地的节日和传统。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpeɪɡənɪzəm/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pagans": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "多神教徒；非主流宗教信徒（pagan 的复数形式）",
+          "en": "people who follow a polytheistic or non-mainstream religion, especially in contrast to Christianity, Judaism, or Islam"
+        },
+        "sentences": [
+          {
+            "en": "The pagans celebrated the harvest with songs and dances.",
+            "role": "basic",
+            "zh": "这些多神教徒用歌舞庆祝丰收。"
+          },
+          {
+            "en": "Historians often study how pagans and Christians interacted in ancient towns.",
+            "role": "ext",
+            "zh": "历史学家常常研究古代城镇中多神教徒与基督徒如何互动。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpeɪɡənz/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "page": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "书页；（书、报纸等的）一页",
+          "en": "one side of a sheet of paper in a book, newspaper, etc."
+        },
+        "sentences": [
+          {
+            "en": "Please open your book to page ten.",
+            "role": "basic",
+            "zh": "请把书翻到第十页。"
+          },
+          {
+            "en": "He turned the page and continued reading.",
+            "role": "ext",
+            "zh": "他翻过一页，继续阅读。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/peɪdʒ/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "pageant": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "盛大的（露天）演出；选美比赛",
+          "en": "a large public show or ceremony, often with costumes and music; also a beauty contest"
+        },
+        "sentences": [
+          {
+            "en": "The town held a pageant in the park last summer.",
+            "role": "basic",
+            "zh": "去年夏天，这个镇在公园里举办了一场盛大的演出。"
+          },
+          {
+            "en": "Hundreds of people gathered to watch the historical pageant, which featured actors in traditional costumes.",
+            "role": "ext",
+            "zh": "数百人聚集在一起观看这场历史主题的盛大演出，演员们穿着传统服装。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpædʒənt/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pageantry": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "盛典；盛况；华丽的仪式",
+          "en": "elaborate and impressive ceremony or display"
+        },
+        "sentences": [
+          {
+            "en": "The parade was full of color and pageantry.",
+            "role": "basic",
+            "zh": "游行充满了色彩和盛况。"
+          },
+          {
+            "en": "Visitors were drawn to the castle by the pageantry of the royal ceremony.",
+            "role": "ext",
+            "zh": "皇家仪式的盛况吸引游客来到城堡。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpædʒəntri/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pageants": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "盛大庆典；选美比赛（pageant 的复数）",
+          "en": "plural of pageant: elaborate public celebrations or beauty contests"
+        },
+        "sentences": [
+          {
+            "en": "The town holds pageants every summer.",
+            "role": "basic",
+            "zh": "这个小镇每年夏天都举行盛大庆典。"
+          },
+          {
+            "en": "Beauty pageants have become increasingly controversial in recent years.",
+            "role": "ext",
+            "zh": "近年来，选美比赛越来越有争议。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpædʒənts/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pageboy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（婚礼上新娘的）男伴童，小男傧相；童花头（一种发梢内卷的齐长发型）",
+          "en": "a young boy who carries the bride's train at a wedding; a short hairstyle with the ends curled under"
+        },
+        "sentences": [
+          {
+            "en": "The little pageboy carried the bride's train.",
+            "role": "basic",
+            "zh": "那个小男伴童托着新娘的裙摆。"
+          },
+          {
+            "en": "She wore her hair in a neat pageboy for the ceremony.",
+            "role": "ext",
+            "zh": "仪式上她把头发梳成了整齐的童花头。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpeɪdʒbɔɪ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pageboys": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "男花童；男傧相（婚礼中为新娘牵裙摆或捧花的小男孩）",
+          "en": "young boys who carry the bride's train or flowers at a wedding"
+        },
+        "sentences": [
+          {
+            "en": "The pageboys carried the bride's long train.",
+            "role": "basic",
+            "zh": "男花童们托着新娘的长裙摆。"
+          },
+          {
+            "en": "At the wedding, two pageboys in matching suits walked behind the bride.",
+            "role": "ext",
+            "zh": "婚礼上，两个穿着同款西装的男花童走在新娘身后。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpeɪdʒbɔɪz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "paged": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "分页的；有页码的",
+          "en": "divided into pages or having page numbers"
+        },
+        "sentences": [
+          {
+            "en": "The report is paged so readers can find each section easily.",
+            "role": "basic",
+            "zh": "这份报告分了页，读者可以很容易地找到每一部分。"
+          },
+          {
+            "en": "Please submit a clearly paged document with a table of contents.",
+            "role": "ext",
+            "zh": "请提交一份页码清晰并附有目录的文件。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpeɪdʒd/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pager": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "寻呼机；传呼机",
+          "en": "a small electronic device that receives messages and beeps to alert the user"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather still keeps an old pager in his drawer.",
+            "role": "basic",
+            "zh": "我爷爷的抽屉里还放着一台旧寻呼机。"
+          },
+          {
+            "en": "Before mobile phones became common, doctors often carried pagers so they could be reached in an emergency.",
+            "role": "ext",
+            "zh": "在手机普及之前，医生常常随身携带寻呼机，以便在紧急情况下能被联系到。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpeɪdʒə(r)/",
+      "us": "/ˈpeɪdʒər/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pagers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "寻呼机，传呼机（pager 的复数）",
+          "en": "small electronic devices that receive short messages or signals, used especially before mobile phones became common"
+        },
+        "sentences": [
+          {
+            "en": "In the past, doctors often carried pagers.",
+            "role": "basic",
+            "zh": "过去，医生常常随身携带寻呼机。"
+          },
+          {
+            "en": "Before mobile phones were widely used, pagers were an important way for hospitals to contact staff quickly.",
+            "role": "ext",
+            "zh": "在手机普及之前，寻呼机是医院快速联系工作人员的重要方式。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpeɪdʒəz/",
+      "us": "/ˈpeɪdʒərz/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pages": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "页；页面（page 的复数）",
+          "en": "plural of page; sheets or sides of a book, document, or website"
+        },
+        "sentences": [
+          {
+            "en": "The book has more than three hundred pages.",
+            "role": "basic",
+            "zh": "这本书有三百多页。"
+          },
+          {
+            "en": "Please check the last few pages of the report for the summary.",
+            "role": "ext",
+            "zh": "请查看报告最后几页的总结。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpeɪdʒɪz/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "paging": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "分页；页面划分",
+          "en": "the act or process of dividing information into pages"
+        },
+        "sentences": [
+          {
+            "en": "Paging helps organize a long document.",
+            "role": "basic",
+            "zh": "分页有助于整理长文档。"
+          },
+          {
+            "en": "The software's paging system keeps large reports easy to read.",
+            "role": "ext",
+            "zh": "该软件的分页系统使大型报告易于阅读。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpeɪdʒɪŋ/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pagoda": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "佛塔；宝塔",
+          "en": "a tall tower with several levels and curved roofs, often built as a Buddhist temple or monument"
+        },
+        "sentences": [
+          {
+            "en": "We saw an old pagoda near the river.",
+            "role": "basic",
+            "zh": "我们在河边看到一座古老的佛塔。"
+          },
+          {
+            "en": "The pagoda rises above the trees and can be seen from far away.",
+            "role": "ext",
+            "zh": "这座佛塔高耸于树梢之上，从远处就能看见。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/pəˈɡəʊdə/",
+      "us": "/pəˈɡoʊdə/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pagodas": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "宝塔；佛塔（pagoda 的复数）",
+          "en": "tall, multi-tiered towers, especially Buddhist temples or ornamental structures in East Asia"
+        },
+        "sentences": [
+          {
+            "en": "The park has two old pagodas.",
+            "role": "basic",
+            "zh": "这个公园里有两座古老的宝塔。"
+          },
+          {
+            "en": "Visitors can see several pagodas rising above the trees along the river.",
+            "role": "ext",
+            "zh": "游客可以看到几座宝塔从河边的树丛上方耸立出来。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/pəˈɡəʊdəz/",
+      "us": "/pəˈɡoʊdəz/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

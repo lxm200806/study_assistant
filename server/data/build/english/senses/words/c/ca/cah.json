@@ -1,0 +1,62 @@
+{
+  "cahoot": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "同伙；共谋（通常用于 in cahoots with）",
+          "en": "a partner in a secret plan or scheme, usually used in the phrase 'in cahoots with'"
+        },
+        "sentences": [
+          {
+            "en": "The two boys were in cahoots with each other.",
+            "role": "basic",
+            "zh": "这两个男孩串通一气。"
+          },
+          {
+            "en": "The manager was suspected of being in cahoots with the supplier to raise prices.",
+            "role": "ext",
+            "zh": "经理被怀疑与供应商串通抬高价格。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kəˈhuːt/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cahoots": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "合谋；勾结（常与 in 连用）",
+          "en": "secretly working together with someone, especially to do something dishonest or harmful"
+        },
+        "sentences": [
+          {
+            "en": "The two men were in cahoots to cheat the old woman.",
+            "role": "basic",
+            "zh": "这两个男人合谋欺骗那位老太太。"
+          },
+          {
+            "en": "Investigators believe the manager was in cahoots with the supplier to inflate the prices.",
+            "role": "ext",
+            "zh": "调查人员认为，经理与供应商勾结，抬高价格。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kəˈhuːts/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

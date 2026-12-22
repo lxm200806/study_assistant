@@ -1,0 +1,57 @@
+{
+  "ld": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（公司名称后）有限的（=Limited）",
+          "en": "used after a company name to mean Limited"
+        },
+        "sentences": [
+          {
+            "en": "The company is called Green Farm Ltd.",
+            "role": "basic",
+            "zh": "这家公司叫 Green Farm Ltd.。"
+          },
+          {
+            "en": "Please write the full company name, including Ltd, on the form.",
+            "role": "ext",
+            "zh": "请在表格上写全公司名称，包括 Ltd。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌelˈdiː/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ldc": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "欠发达国家（Less Developed Country 的缩写）",
+          "en": "abbreviation for Less Developed Country"
+        },
+        "sentences": [
+          {
+            "en": "The report compares living standards in several LDCs.",
+            "role": "basic",
+            "zh": "这份报告比较了几个欠发达国家的生活水平。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌel diː ˈsiː/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

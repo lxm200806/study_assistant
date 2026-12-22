@@ -1,0 +1,94 @@
+{
+  "loyal to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对…忠诚的；忠于…的",
+          "en": "remaining faithful and supportive to someone or something"
+        },
+        "sentences": [
+          {
+            "en": "The dog is loyal to its owner.",
+            "role": "basic",
+            "zh": "这只狗对主人很忠诚。"
+          },
+          {
+            "en": "She stayed loyal to her friends even when they disagreed with her.",
+            "role": "ext",
+            "zh": "即使朋友们不同意她的看法，她仍然忠于他们。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈlɔɪəl tə/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "loyalty card": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（商店的）会员卡；积分卡",
+          "en": "a card issued by a shop that gives customers rewards or discounts for repeated purchases"
+        },
+        "sentences": [
+          {
+            "en": "I use my loyalty card every time I shop at this supermarket.",
+            "role": "basic",
+            "zh": "我每次在这家超市购物都会使用我的会员卡。"
+          },
+          {
+            "en": "If you show your loyalty card at the checkout, you can collect points and receive discounts on future purchases.",
+            "role": "ext",
+            "zh": "如果你在结账时出示会员卡，就可以累积积分，并在以后购物时享受折扣。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈlɔɪəlti kɑːd/",
+      "us": "/ˈlɔɪəlti kɑːrd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "loyalty cards": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "会员积分卡；忠诚卡（商店用于奖励常客的卡）",
+          "en": "a card issued by a shop or company that rewards regular customers with points or discounts"
+        },
+        "sentences": [
+          {
+            "en": "I always use my loyalty card at the supermarket.",
+            "role": "basic",
+            "zh": "我在超市总是用我的会员积分卡。"
+          },
+          {
+            "en": "Many customers choose this café because its loyalty cards offer a free drink after ten purchases.",
+            "role": "ext",
+            "zh": "许多顾客选择这家咖啡馆，因为它的会员积分卡在消费十次后可免费兑换一杯饮品。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈlɔɪəlti kɑːdz/",
+      "us": "/ˈlɔɪəlti kɑːrdz/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,698 @@
+{
+  "low / high / top / full marks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "低分",
+          "en": "a low score or mark, especially in a test"
+        },
+        "sentences": [
+          {
+            "en": "He got a low in the math test.",
+            "role": "basic",
+            "zh": "他数学考试得了低分。"
+          },
+          {
+            "en": "A low in one subject does not mean you are a bad student.",
+            "role": "ext",
+            "zh": "一门科目得低分并不意味着你是个差学生。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "高分",
+          "en": "a high score or mark, especially in a test"
+        },
+        "sentences": [
+          {
+            "en": "She got a high in English.",
+            "role": "basic",
+            "zh": "她英语得了高分。"
+          },
+          {
+            "en": "Getting a high in every subject is difficult, but she worked hard for it.",
+            "role": "ext",
+            "zh": "每门科目都拿高分很难，但她为此付出了努力。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "最高分",
+          "en": "the highest score or mark"
+        },
+        "sentences": [
+          {
+            "en": "Tom got the top in the class.",
+            "role": "basic",
+            "zh": "汤姆得了全班最高分。"
+          },
+          {
+            "en": "She studied all week and finally got the top in the final exam.",
+            "role": "ext",
+            "zh": "她学了一整周，终于在期末考试中得了最高分。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "满分",
+          "en": "the highest possible score or mark"
+        },
+        "sentences": [
+          {
+            "en": "He got full marks in the spelling test.",
+            "role": "basic",
+            "zh": "他在拼写测试中得了满分。"
+          },
+          {
+            "en": "The teacher was surprised that so many students got full marks on the difficult test.",
+            "role": "ext",
+            "zh": "老师很惊讶，这么多学生在这场难题测试中得了满分。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ləʊ haɪ tɒp fʊl mɑːks/",
+      "us": "/loʊ haɪ tɑːp fʊl mɑːrks/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "low carbon life": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "低碳生活",
+          "en": "a way of living that produces as little carbon dioxide as possible"
+        },
+        "sentences": [
+          {
+            "en": "A low carbon life is good for the Earth.",
+            "role": "basic",
+            "zh": "低碳生活对地球有好处。"
+          },
+          {
+            "en": "Many young people try to practice a low carbon life by taking public transport and using less plastic.",
+            "role": "ext",
+            "zh": "许多年轻人通过乘坐公共交通和少用塑料来践行低碳生活。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ləʊ ˈkɑːbən laɪf/",
+      "us": "/loʊ ˈkɑːrbən laɪf/"
+    },
+    "topic": "environment",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "low energy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "低能量的；精力不足的",
+          "en": "having little energy or requiring little energy"
+        },
+        "sentences": [
+          {
+            "en": "After a long day at work, I feel low energy.",
+            "role": "basic",
+            "zh": "工作了一整天后，我感到精力不足。"
+          },
+          {
+            "en": "The doctor suggested a low energy diet to help him lose weight safely.",
+            "role": "ext",
+            "zh": "医生建议他采用低能量饮食，以帮助他安全减重。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ləʊ ˈenədʒi/",
+      "us": "/loʊ ˈenərdʒi/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "low life": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "罪犯；恶棍；社会渣滓；下层社会生活",
+          "en": "criminals or people of low social status; the world of such people"
+        },
+        "sentences": [
+          {
+            "en": "The police are looking for a low life who stole from an old woman.",
+            "role": "basic",
+            "zh": "警方正在寻找一个偷了老太太东西的恶棍。"
+          },
+          {
+            "en": "He spent years among the low life of the city before turning his life around.",
+            "role": "ext",
+            "zh": "他在改过自新之前，曾多年混迹于这座城市的下层社会。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ləʊ laɪf/",
+      "us": "/loʊ laɪf/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "low lying": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "低洼的；地势低的；低矮的",
+          "en": "situated at a low level, especially of land; low in height"
+        },
+        "sentences": [
+          {
+            "en": "The low-lying land near the river often floods in spring.",
+            "role": "basic",
+            "zh": "河边那片低洼的土地春天经常被水淹。"
+          },
+          {
+            "en": "Because the village sits in a low-lying area, heavy rain can quickly cut off the roads.",
+            "role": "ext",
+            "zh": "由于这个村庄位于低洼地带，大雨很容易迅速阻断道路。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌləʊ ˈlaɪɪŋ/",
+      "us": "/ˌloʊ ˈlaɪɪŋ/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "low place": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "低洼地；地势低的地方",
+          "en": "a place that is lower than the surrounding area"
+        },
+        "sentences": [
+          {
+            "en": "Water often collects in a low place after rain.",
+            "role": "basic",
+            "zh": "下雨后，水常常积聚在低洼处。"
+          },
+          {
+            "en": "The farmer planted rice in the low place near the river because it stays wet longer.",
+            "role": "ext",
+            "zh": "农民在河边低洼的地方种水稻，因为那里保持湿润的时间更长。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ləʊ pleɪs/",
+      "us": "/loʊ pleɪs/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "low rise": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "低腰的（服装）",
+          "en": "having a waistline that sits below the natural waist"
+        },
+        "sentences": [
+          {
+            "en": "She bought a pair of low-rise jeans.",
+            "role": "basic",
+            "zh": "她买了一条低腰牛仔裤。"
+          },
+          {
+            "en": "Low-rise trousers were very popular in the early 2000s, but many people now find them uncomfortable.",
+            "role": "ext",
+            "zh": "低腰裤在21世纪初非常流行，但现在很多人觉得穿着不舒服。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "低层的（建筑）",
+          "en": "having only a few floors"
+        },
+        "sentences": [
+          {
+            "en": "They live in a low-rise building near the park.",
+            "role": "basic",
+            "zh": "他们住在公园附近的一栋低层建筑里。"
+          },
+          {
+            "en": "The city is encouraging low-rise housing instead of tall apartment blocks.",
+            "role": "ext",
+            "zh": "这座城市正在鼓励建设低层住宅，而不是高层公寓楼。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌləʊ ˈraɪz/",
+      "us": "/ˌloʊ ˈraɪz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "low season": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "淡季；旅游或营业的淡季",
+          "en": "the time of year when there are fewest tourists or customers and prices are usually lower"
+        },
+        "sentences": [
+          {
+            "en": "Hotel prices are lower in the low season.",
+            "role": "basic",
+            "zh": "淡季时酒店价格较低。"
+          },
+          {
+            "en": "Because it was the low season, the beach was quiet and the restaurants were not crowded.",
+            "role": "ext",
+            "zh": "因为正值淡季，海滩很安静，餐馆也不拥挤。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈləʊ siːz(ə)n/",
+      "us": "/ˈloʊ siːz(ə)n/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "low tide": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "低潮；干潮；枯潮期",
+          "en": "the time when the sea is at its lowest level"
+        },
+        "sentences": [
+          {
+            "en": "We walked on the beach at low tide.",
+            "role": "basic",
+            "zh": "我们在低潮时走在海滩上。"
+          },
+          {
+            "en": "The fishing boats return to the harbor before low tide.",
+            "role": "ext",
+            "zh": "渔船在低潮前返回港口。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ləʊ taɪd/",
+      "us": "/loʊ taɪd/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "low tides": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "低潮；退潮时的低水位（low tide 的复数）",
+          "en": "the lowest water levels during the tidal cycle; periods when the tide is out"
+        },
+        "sentences": [
+          {
+            "en": "We walked on the beach at low tides and found many shells.",
+            "role": "basic",
+            "zh": "我们在低潮时走在海滩上，发现了许多贝壳。"
+          },
+          {
+            "en": "During low tides, the exposed rocks attract birds looking for food.",
+            "role": "ext",
+            "zh": "低潮期间，露出的岩石会吸引寻找食物的鸟。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ləʊ taɪdz/",
+      "us": "/loʊ taɪdz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "low water": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "低潮；低水位",
+          "en": "the time or level when the tide or water is at its lowest"
+        },
+        "sentences": [
+          {
+            "en": "The boat got stuck at low water.",
+            "role": "basic",
+            "zh": "低潮时，船搁浅了。"
+          },
+          {
+            "en": "Fishermen often check the rocks at low water to see what the tide has left behind.",
+            "role": "ext",
+            "zh": "渔民常在低潮时查看礁石，看看潮水留下了什么。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌləʊ ˈwɔːtə/",
+      "us": "/ˌloʊ ˈwɔːtər/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "low-earth orbit": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "近地轨道",
+          "en": "an orbit relatively close to Earth's surface, typically used by satellites and spacecraft"
+        },
+        "sentences": [
+          {
+            "en": "The satellite is in low-earth orbit.",
+            "role": "basic",
+            "zh": "这颗卫星位于近地轨道。"
+          },
+          {
+            "en": "Many communication satellites operate in low-earth orbit because it allows signals to travel with less delay.",
+            "role": "ext",
+            "zh": "许多通信卫星在近地轨道运行，因为这样可以减少信号传输的延迟。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌləʊ ˈɜːθ ˈɔːbɪt/",
+      "us": "/ˌloʊ ˈɜːrθ ˈɔːrbɪt/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "lower case": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（西文字母的）小写体",
+          "en": "the form of a letter used in writing and printing that is not capital"
+        },
+        "sentences": [
+          {
+            "en": "Please write your name in lower case.",
+            "role": "basic",
+            "zh": "请用小写字母写你的名字。"
+          },
+          {
+            "en": "The password must contain both upper and lower case letters.",
+            "role": "ext",
+            "zh": "密码必须同时包含大写和小写字母。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈləʊə keɪs/",
+      "us": "/ˈloʊər keɪs/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "lower class": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "下层阶级；底层社会",
+          "en": "the social group with the lowest income and status"
+        },
+        "sentences": [
+          {
+            "en": "Many people in the lower class work long hours for low pay.",
+            "role": "basic",
+            "zh": "许多下层阶级的人长时间工作，收入却很低。"
+          },
+          {
+            "en": "The report shows that children from the lower class are less likely to go to university.",
+            "role": "ext",
+            "zh": "报告显示，下层阶级家庭的孩子上大学的可能性较小。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌləʊə ˈklɑːs/",
+      "us": "/ˌloʊɚ ˈklæs/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "lower classes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "下层阶级；社会下层",
+          "en": "the social group with the lowest income, status, or education"
+        },
+        "sentences": [
+          {
+            "en": "The lower classes often work long hours for low pay.",
+            "role": "basic",
+            "zh": "下层阶级常常长时间工作却收入很低。"
+          },
+          {
+            "en": "Historically, the lower classes had little access to education or political power.",
+            "role": "ext",
+            "zh": "历史上，下层阶级很少有机会接受教育或获得政治权力。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌləʊə ˈklɑːsɪz/",
+      "us": "/ˌloʊɚ ˈklæsɪz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "lower leg": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小腿（膝盖以下、脚踝以上的部分）",
+          "en": "the part of the leg between the knee and the ankle"
+        },
+        "sentences": [
+          {
+            "en": "He hurt his lower leg while playing football.",
+            "role": "basic",
+            "zh": "他踢足球时伤到了小腿。"
+          },
+          {
+            "en": "The doctor examined her lower leg and said it was only a minor injury.",
+            "role": "ext",
+            "zh": "医生检查了她的小腿，说只是轻伤。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈləʊər leɡ/",
+      "us": "/ˈloʊər leɡ/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "lower one's voice": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "压低嗓音；放低声音",
+          "en": "to speak more quietly or in a lower voice"
+        },
+        "sentences": [
+          {
+            "en": "Please lower your voice; the baby is sleeping.",
+            "role": "basic",
+            "zh": "请小声点，宝宝在睡觉。"
+          },
+          {
+            "en": "She lowered her voice so that the people in the next room could not hear her.",
+            "role": "ext",
+            "zh": "她压低了声音，好让隔壁房间的人听不见她说话。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈləʊə wʌnz vɔɪs/",
+      "us": "/ˈloʊər wʌnz vɔɪs/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "lower the price": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "降价；降低价格",
+          "en": "to reduce the price of something"
+        },
+        "sentences": [
+          {
+            "en": "The shop lowered the price of the shoes.",
+            "role": "basic",
+            "zh": "这家商店降低了鞋子的价格。"
+          },
+          {
+            "en": "To attract more customers, the company decided to lower the price of its new phone.",
+            "role": "ext",
+            "zh": "为了吸引更多顾客，公司决定降低新款手机的价格。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈləʊə(r) ðə praɪs/",
+      "us": "/ˈloʊər ðə praɪs/"
+    },
+    "topic": "economy",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "lowest common denominator": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最小公分母；最低共同标准（常指为迎合大众而降低的标准）",
+          "en": "the smallest common denominator of two or more fractions; also, the lowest level or standard that appeals to the widest audience"
+        },
+        "sentences": [
+          {
+            "en": "The lowest common denominator of 1/2 and 1/3 is 6.",
+            "role": "basic",
+            "zh": "1/2 和 1/3 的最小公分母是 6。"
+          },
+          {
+            "en": "Critics say the show aims at the lowest common denominator and avoids anything challenging.",
+            "role": "ext",
+            "zh": "批评者说这个节目迎合最低共同标准，回避任何有挑战性的内容。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈləʊɪst ˈkɒmən dɪˈnɒmɪneɪtə(r)/",
+      "us": "/ˈloʊɪst ˈkɑːmən dɪˈnɑːmɪneɪtər/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "lowest common denominators": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最小公分母（复数）；最低共同标准",
+          "en": "the lowest common denominators of two or more fractions; also figuratively, the lowest shared standard or common level"
+        },
+        "sentences": [
+          {
+            "en": "To add these fractions, first find their lowest common denominators.",
+            "role": "basic",
+            "zh": "要计算这些分数的加法，先找出它们的最小公分母。"
+          },
+          {
+            "en": "The committee reduced the proposal to its lowest common denominators so that everyone could agree.",
+            "role": "ext",
+            "zh": "委员会把提案简化到最低共同标准，以便所有人都能达成一致。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈləʊɪst ˈkɒmən dɪˈnɒmɪneɪtəz/",
+      "us": "/ˈloʊɪst ˈkɑːmən dɪˈnɑːmɪneɪtərz/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

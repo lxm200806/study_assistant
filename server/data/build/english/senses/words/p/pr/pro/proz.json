@@ -1,0 +1,33 @@
+{
+  "prozac": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "氟西汀（一种抗抑郁药，商品名）",
+          "en": "a brand name for fluoxetine, an antidepressant drug"
+        },
+        "sentences": [
+          {
+            "en": "Prozac is a medicine used to treat depression.",
+            "role": "basic",
+            "zh": "氟西汀是一种用于治疗抑郁症的药物。"
+          },
+          {
+            "en": "After discussing the side effects with her doctor, she decided to try Prozac.",
+            "role": "ext",
+            "zh": "在与医生讨论副作用后，她决定尝试氟西汀。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈprəʊzæk/",
+      "us": "/ˈproʊzæk/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

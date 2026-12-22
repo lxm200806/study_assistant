@@ -1,0 +1,33 @@
+{
+  "omaha beach": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "奥马哈海滩（二战诺曼底登陆地点之一）",
+          "en": "Omaha Beach, a beach in Normandy that was one of the Allied landing sites on D-Day in World War II"
+        },
+        "sentences": [
+          {
+            "en": "Omaha Beach is in Normandy, France.",
+            "role": "basic",
+            "zh": "奥马哈海滩位于法国诺曼底。"
+          },
+          {
+            "en": "The museum near Omaha Beach tells the story of the soldiers who landed there in 1944.",
+            "role": "ext",
+            "zh": "奥马哈海滩附近的博物馆讲述了1944年在那里登陆的士兵们的故事。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈəʊməhɑː biːtʃ/",
+      "us": "/ˈoʊməhɑː biːtʃ/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "bhaji": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "印度炸蔬菜饼；咖喱蔬菜",
+          "en": "a fried vegetable fritter or vegetable curry dish in Indian cooking"
+        },
+        "sentences": [
+          {
+            "en": "We ordered onion bhaji with our meal.",
+            "role": "basic",
+            "zh": "我们点餐时点了洋葱炸蔬菜饼。"
+          },
+          {
+            "en": "The restaurant serves a spicy potato bhaji with fresh bread.",
+            "role": "ext",
+            "zh": "这家餐厅供应辣味土豆咖喱蔬菜，配新鲜面包。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbɑːdʒi/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bhajis": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "印度炸蔬菜饼（bhaji 的复数）",
+          "en": "plural of bhaji: small fried vegetable fritters, especially in Indian cuisine"
+        },
+        "sentences": [
+          {
+            "en": "We ordered onion bhajis with our curry.",
+            "role": "basic",
+            "zh": "我们点咖喱时配了洋葱炸蔬菜饼。"
+          },
+          {
+            "en": "The restaurant serves crispy bhajis made with fresh vegetables and spices.",
+            "role": "ext",
+            "zh": "这家餐厅供应用新鲜蔬菜和香料制成的酥脆炸蔬菜饼。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bəˈdʒiːz/",
+      "us": "/bəˈdʒiz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bhangra": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "班格拉舞（曲）；旁遮普传统民间歌舞，也指受其影响的流行舞曲",
+          "en": "a traditional Punjabi folk dance and music, or a modern popular music style influenced by it"
+        },
+        "sentences": [
+          {
+            "en": "They danced bhangra at the wedding.",
+            "role": "basic",
+            "zh": "他们在婚礼上跳了班格拉舞。"
+          },
+          {
+            "en": "The DJ mixed bhangra beats with modern pop music, and the whole crowd started dancing.",
+            "role": "ext",
+            "zh": "DJ 把班格拉节奏和现代流行音乐混在一起，全场观众都开始跳舞。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbʌŋɡrə/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bhp": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "制动马力（brake horsepower）",
+          "en": "brake horsepower; a unit used to measure the power of an engine"
+        },
+        "sentences": [
+          {
+            "en": "This car's engine produces 120 bhp.",
+            "role": "basic",
+            "zh": "这辆车的发动机功率为120制动马力。"
+          },
+          {
+            "en": "The brochure lists the engine's maximum output as 250 bhp, which helps buyers compare performance.",
+            "role": "ext",
+            "zh": "宣传册标明该发动机的最大输出功率为250制动马力，这有助于买家比较性能。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌbiː eɪtʃ ˈpiː/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

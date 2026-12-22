@@ -1,0 +1,4328 @@
+{
+  "b-road": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "B 级公路；乡镇公路",
+          "en": "a secondary road, especially in the UK, that is smaller than an A-road"
+        },
+        "sentences": [
+          {
+            "en": "We drove along a narrow B-road to reach the village.",
+            "role": "basic",
+            "zh": "我们沿着一条狭窄的 B 级公路开车到达那个村庄。"
+          },
+          {
+            "en": "Because the motorway was closed, we took a B-road through the countryside, which made the journey slower but more scenic.",
+            "role": "ext",
+            "zh": "由于高速公路封闭，我们改走一条穿过乡间的 B 级公路，这让行程变慢了，但风景更好。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbiː rəʊd/",
+      "us": "/ˈbiː roʊd/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "b-roads": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "B级公路；次要公路（复数）",
+          "en": "secondary roads, especially in the UK, that are less important than A-roads"
+        },
+        "sentences": [
+          {
+            "en": "We took the B-roads to avoid the traffic.",
+            "role": "basic",
+            "zh": "我们走B级公路以避开交通拥堵。"
+          },
+          {
+            "en": "Although B-roads are slower than motorways, they often pass through quiet villages.",
+            "role": "ext",
+            "zh": "虽然B级公路比高速公路慢，但它们常常穿过安静的村庄。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌbiː ˈrəʊdz/",
+      "us": "/ˌbiː ˈroʊdz/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broach": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "提出（敏感或困难的话题）；开始讨论",
+          "en": "to introduce a sensitive or difficult subject for discussion"
+        },
+        "sentences": [
+          {
+            "en": "She decided to broach the subject of money at dinner.",
+            "role": "basic",
+            "zh": "她决定在晚饭时提出钱的问题。"
+          },
+          {
+            "en": "He was reluctant to broach the issue of layoffs with his team, fearing it would damage morale.",
+            "role": "ext",
+            "zh": "他不愿向团队提出裁员问题，担心会打击士气。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "钻孔；在桶上开孔取液",
+          "en": "to make a hole in something, especially to draw liquid from a barrel"
+        },
+        "sentences": [
+          {
+            "en": "The worker broached the barrel to get some wine.",
+            "role": "basic",
+            "zh": "工人给桶钻孔取了些葡萄酒。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "胸针；钻头",
+          "en": "a decorative pin worn on clothing; a tool for making holes"
+        },
+        "sentences": [
+          {
+            "en": "She wore a silver broach on her coat.",
+            "role": "basic",
+            "zh": "她在外套上别了一枚银胸针。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/brəʊtʃ/",
+      "us": "/broʊtʃ/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broached": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "开始讨论（某话题），触及（某问题）",
+          "en": "to begin to talk about a subject or issue"
+        },
+        "sentences": [
+          {
+            "en": "She broached the subject of moving to a new city.",
+            "role": "basic",
+            "zh": "她开始谈起搬到新城市的话题。"
+          },
+          {
+            "en": "At the meeting, the manager finally broached the sensitive issue of staff cuts.",
+            "role": "ext",
+            "zh": "会上，经理终于触及了裁员这个敏感问题。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/brəʊtʃt/",
+      "us": "/broʊtʃt/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broaches": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "提出（敏感或困难的话题）；开始讨论",
+          "en": "to raise a sensitive or difficult subject for discussion"
+        },
+        "sentences": [
+          {
+            "en": "She broaches the subject carefully.",
+            "role": "basic",
+            "zh": "她谨慎地提出这个话题。"
+          },
+          {
+            "en": "He rarely broaches difficult topics at family dinners, preferring to keep the conversation light.",
+            "role": "ext",
+            "zh": "他在家庭聚餐时很少提起棘手的话题，更喜欢让谈话保持轻松。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "钻孔器；穿孔工具；胸针",
+          "en": "a tool for making holes, or a decorative pin worn on clothing"
+        },
+        "sentences": [
+          {
+            "en": "The workshop has several broaches for making holes.",
+            "role": "basic",
+            "zh": "车间里有几把用于打孔的钻孔器。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/brəʊtʃɪz/",
+      "us": "/broʊtʃɪz/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broaching": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拉削；铰孔；扩孔",
+          "en": "the process of cutting or enlarging a hole or shaping a surface with a broach"
+        },
+        "sentences": [
+          {
+            "en": "Broaching is used to cut a keyway in the metal part.",
+            "role": "basic",
+            "zh": "拉削用于在金属零件上加工键槽。"
+          },
+          {
+            "en": "The technician checked the broaching machine before starting the production run.",
+            "role": "ext",
+            "zh": "技术员在开始生产前检查了拉削机床。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrəʊtʃɪŋ/",
+      "us": "/ˈbroʊtʃɪŋ/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broad": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "宽的，宽阔的",
+          "en": "wide from one side to the other"
+        },
+        "sentences": [
+          {
+            "en": "They walked along a broad street.",
+            "role": "basic",
+            "zh": "他们沿着一条宽阔的街道走。"
+          },
+          {
+            "en": "The river is broad here, so it is difficult to swim across.",
+            "role": "ext",
+            "zh": "这条河在这里很宽，所以很难游过去。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/brɔːd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "broad-brush": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "概括性的；笼统的；大致的",
+          "en": "general and not detailed; covering a wide range without fine distinctions"
+        },
+        "sentences": [
+          {
+            "en": "The report gives only a broad-brush picture of the problem.",
+            "role": "basic",
+            "zh": "这份报告只对这个问题作了概括性的描述。"
+          },
+          {
+            "en": "A broad-brush approach may be useful at first, but it can hide important differences between regions.",
+            "role": "ext",
+            "zh": "笼统的方法起初可能有用，但它可能掩盖地区之间的重要差异。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbrɔːd brʌʃ/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broad-minded": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "心胸开阔的；开明的；宽宏大量的",
+          "en": "willing to accept and respect opinions, beliefs, or ways of life that are different from your own"
+        },
+        "sentences": [
+          {
+            "en": "My aunt is very broad-minded and never judges people by their background.",
+            "role": "basic",
+            "zh": "我姑姑心胸很开阔，从不以背景评判别人。"
+          },
+          {
+            "en": "A broad-minded manager listens to different ideas before making a decision, which helps the whole team feel valued.",
+            "role": "ext",
+            "zh": "开明的经理在做决定前会听取不同意见，这有助于让整个团队感到被重视。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌbrɔːdˈmaɪndɪd/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broadband": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "宽带；宽频带",
+          "en": "a high-speed internet connection that carries data over a wide range of frequencies"
+        },
+        "sentences": [
+          {
+            "en": "We have broadband at home.",
+            "role": "basic",
+            "zh": "我们家里有宽带。"
+          },
+          {
+            "en": "The new broadband service is much faster than our old connection.",
+            "role": "ext",
+            "zh": "新的宽带服务比我们以前的连接快得多。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "宽带的；宽频的",
+          "en": "relating to or using broadband technology"
+        },
+        "sentences": [
+          {
+            "en": "The school uses a broadband connection.",
+            "role": "basic",
+            "zh": "这所学校使用宽带连接。"
+          },
+          {
+            "en": "Broadband access has become essential for remote work in many rural areas.",
+            "role": "ext",
+            "zh": "在许多农村地区，宽带接入已成为远程工作的必要条件。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbrɔːdbænd/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broadcast": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "广播节目；播送",
+          "en": "A programme or transmission sent out by radio, television, or the internet."
+        },
+        "sentences": [
+          {
+            "en": "We use the word broadcast in class.",
+            "role": "basic",
+            "zh": "这家电台每天早晨早餐前播报本地新闻。"
+          },
+          {
+            "en": "Public television should broadcast educational programmes that help children understand science and develop an interest in learning.",
+            "role": "ext",
+            "zh": "公共电视台应播出教育节目，帮助儿童理解科学并培养学习兴趣。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "播送；广播",
+          "en": "To send out programmes by radio, television, or the internet."
+        },
+        "sentences": [],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrɔːdkɑːst/",
+      "us": "/ˈbrɔːdkæst/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "broadcasted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "播送；广播（broadcast 的规则过去式和过去分词，标准英语中更常用 broadcast）",
+          "en": "past tense and past participle of broadcast; the regular form broadcasted is less common than broadcast"
+        },
+        "sentences": [
+          {
+            "en": "The station broadcasted the news at noon.",
+            "role": "basic",
+            "zh": "电台在中午播送了这条新闻。"
+          },
+          {
+            "en": "Although the match was broadcasted live to millions of viewers, the network later apologized for the poor sound quality.",
+            "role": "ext",
+            "zh": "尽管这场比赛向数百万观众进行了现场直播，该电视台后来仍为音质不佳而道歉。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrɔːdkɑːstɪd/",
+      "us": "/ˈbrɔːdkæstɪd/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broadcaster": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "播音员；广播员；电视台/电台的主持人",
+          "en": "a person who speaks or presents on radio or television"
+        },
+        "sentences": [
+          {
+            "en": "The broadcaster read the news.",
+            "role": "basic",
+            "zh": "播音员播报了新闻。"
+          },
+          {
+            "en": "As a well-known broadcaster, she has interviewed many famous people.",
+            "role": "ext",
+            "zh": "作为一名知名播音员，她采访过许多名人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrɔːdkɑːstə/",
+      "us": "/ˈbrɔːdkæstər/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "broadcasters": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "广播员；广播公司（broadcaster 的复数）",
+          "en": "people or organizations that broadcast radio or television programs"
+        },
+        "sentences": [
+          {
+            "en": "The broadcasters reported the news every hour.",
+            "role": "basic",
+            "zh": "广播员每小时播报一次新闻。"
+          },
+          {
+            "en": "Several international broadcasters sent reporters to cover the election.",
+            "role": "ext",
+            "zh": "几家国际广播公司派记者报道了这次选举。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrɔːdkɑːstəz/",
+      "us": "/ˈbrɔːdkæstərz/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broadcasting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "广播；（无线电和电视的）节目制作和播放",
+          "en": "the activity or business of sending out radio or television programmes"
+        },
+        "sentences": [
+          {
+            "en": "Broadcasting began in the early twentieth century.",
+            "role": "basic",
+            "zh": "广播始于二十世纪初。"
+          },
+          {
+            "en": "The company has invested heavily in digital broadcasting to reach younger audiences.",
+            "role": "ext",
+            "zh": "该公司大力投资数字广播，以吸引年轻受众。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "广播；播送",
+          "en": "to send out a programme on radio or television"
+        },
+        "sentences": [
+          {
+            "en": "The station is broadcasting the match live.",
+            "role": "basic",
+            "zh": "这家电台正在直播这场比赛。"
+          },
+          {
+            "en": "By broadcasting the ceremony online, the university allowed alumni around the world to watch.",
+            "role": "ext",
+            "zh": "通过在网上播送典礼，这所大学让世界各地的校友都能观看。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrɔːdkɑːstɪŋ/",
+      "us": "/ˈbrɔːdkæstɪŋ/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broadcasts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "广播；播放；传播",
+          "en": "to send out a program or information by radio, television, or the internet"
+        },
+        "sentences": [
+          {
+            "en": "The radio station broadcasts the news every hour.",
+            "role": "basic",
+            "zh": "这家广播电台每小时播报一次新闻。"
+          },
+          {
+            "en": "The local TV channel broadcasts the football match live to millions of viewers.",
+            "role": "ext",
+            "zh": "当地电视频道向数百万观众直播这场足球比赛。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrɔːdkɑːsts/",
+      "us": "/ˈbrɔːdkæsts/"
+    },
+    "topic": "media",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broaden": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拓宽；扩大（范围、兴趣、视野等）",
+          "en": "To make something wider or increase its range, scope, or variety."
+        },
+        "sentences": [
+          {
+            "en": "Trying new recipes has broadened my knowledge of different cuisines.",
+            "role": "basic",
+            "zh": "尝试新食谱拓宽了我对不同菜系的认识。"
+          },
+          {
+            "en": "Schools should broaden access to arts education so that students from all backgrounds can develop their creative abilities.",
+            "role": "ext",
+            "zh": "学校应扩大艺术教育的覆盖范围，让各种背景的学生都能培养创造力。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrɔːdən/",
+      "us": "/ˈbrɑːdən/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "broadened": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拓宽；扩大（broaden 的过去式和过去分词）",
+          "en": "past tense and past participle of broaden: made wider or more extensive"
+        },
+        "sentences": [
+          {
+            "en": "The road was broadened last year.",
+            "role": "basic",
+            "zh": "这条路去年被拓宽了。"
+          },
+          {
+            "en": "Traveling abroad broadened her understanding of different cultures.",
+            "role": "ext",
+            "zh": "出国旅行拓宽了她对不同文化的理解。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbrɔːdnd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broadening": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拓宽，扩大；使变宽的过程",
+          "en": "the process of making something wider or more extensive"
+        },
+        "sentences": [
+          {
+            "en": "The broadening of the road will make traffic safer.",
+            "role": "basic",
+            "zh": "拓宽道路会让交通更安全。"
+          },
+          {
+            "en": "Studying abroad led to a broadening of her understanding of different cultures.",
+            "role": "ext",
+            "zh": "出国留学使她对不同文化的理解更加宽广。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbrɔːdnɪŋ/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broadens": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使变宽；使扩展；使（知识、兴趣等）变得广泛",
+          "en": "to make or become wider or more extensive; to make someone's knowledge, interests, etc. wider"
+        },
+        "sentences": [
+          {
+            "en": "Reading broadens your mind.",
+            "role": "basic",
+            "zh": "阅读能开阔你的思维。"
+          },
+          {
+            "en": "Travelling abroad broadens people's understanding of different cultures.",
+            "role": "ext",
+            "zh": "出国旅行能加深人们对不同文化的理解。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbrɔːdnz/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broader": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更广泛的；更宽的（broad 的比较级）",
+          "en": "comparative of broad; wider or covering more"
+        },
+        "sentences": [
+          {
+            "en": "This book gives us a broader view of the world.",
+            "role": "basic",
+            "zh": "这本书让我们对世界有了更广阔的视野。"
+          },
+          {
+            "en": "The new policy aims to reach a broader range of students, especially those in rural areas.",
+            "role": "ext",
+            "zh": "这项新政策旨在覆盖更广泛的学生群体，尤其是农村地区的学生。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrɔːdə(r)/",
+      "us": "/ˈbrɔːdər/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broadest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最广泛的；最宽的",
+          "en": "superlative of broad; widest in range or extent"
+        },
+        "sentences": [
+          {
+            "en": "This is the broadest street in our town.",
+            "role": "basic",
+            "zh": "这是我们镇上最宽的街道。"
+          },
+          {
+            "en": "The report offers the broadest overview of the problem so far.",
+            "role": "ext",
+            "zh": "这份报告提供了迄今为止对该问题最全面的概述。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbrɔːdɪst/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broadleaf": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阔叶树",
+          "en": "a tree with broad leaves, rather than needle-like leaves"
+        },
+        "sentences": [
+          {
+            "en": "This broadleaf grows well in warm, wet places.",
+            "role": "basic",
+            "zh": "这种阔叶树在温暖潮湿的地方长得很好。"
+          },
+          {
+            "en": "Unlike pines, broadleaves usually lose their leaves in autumn.",
+            "role": "ext",
+            "zh": "与松树不同，阔叶树通常在秋天落叶。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "阔叶的",
+          "en": "having broad leaves"
+        },
+        "sentences": [
+          {
+            "en": "The forest is full of broadleaf trees.",
+            "role": "basic",
+            "zh": "这片森林里长满了阔叶树。"
+          },
+          {
+            "en": "Broadleaf forests support a wide variety of wildlife.",
+            "role": "ext",
+            "zh": "阔叶林为各种各样的野生动物提供栖息地。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrɔːd.liːf/",
+      "us": "/ˈbrɑːd.liːf/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broadly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大体上；概括地；宽广地",
+          "en": "in general terms; generally; in a wide manner"
+        },
+        "sentences": [
+          {
+            "en": "Broadly speaking, the plan is a good one.",
+            "role": "basic",
+            "zh": "大体上说，这个计划是好的。"
+          },
+          {
+            "en": "The two studies broadly agree on the main causes of the problem.",
+            "role": "ext",
+            "zh": "这两项研究在问题的主要成因上大体一致。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbrɔːdli/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broads": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "宽的；广阔的；概括的（broad 的复数形式）",
+          "en": "wide or general; plural form of broad"
+        },
+        "sentences": [
+          {
+            "en": "The river is broad here, and the banks are covered with grass.",
+            "role": "basic",
+            "zh": "这里的河面很宽，两岸长满了草。"
+          },
+          {
+            "en": "The report gives broad outlines of the plan but few specific details.",
+            "role": "ext",
+            "zh": "这份报告概述了该计划的总体框架，但具体细节很少。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "宽阔的水域（broad 的复数形式）；（俚语）女子",
+          "en": "wide stretches of water; (slang) women"
+        },
+        "sentences": [
+          {
+            "en": "Boats sailed slowly across the broads.",
+            "role": "basic",
+            "zh": "船只缓缓驶过宽阔的水域。"
+          },
+          {
+            "en": "The Norfolk Broads are famous for their quiet waterways and wildlife.",
+            "role": "ext",
+            "zh": "诺福克湖区以其宁静的水道和野生动物而闻名。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/brɔːdz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broadsheet": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大幅报纸（通常指内容较严肃的报纸）",
+          "en": "a large-format newspaper, often one with serious news and analysis"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather reads a broadsheet every morning.",
+            "role": "basic",
+            "zh": "我爷爷每天早上读一份大幅报纸。"
+          },
+          {
+            "en": "The broadsheet published a detailed report on the election results.",
+            "role": "ext",
+            "zh": "这份大幅报纸刊登了一篇关于选举结果的详细报道。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbrɔːdʃiːt/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broadsheets": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大张报纸（尤指严肃报纸）",
+          "en": "large-format newspapers, especially serious ones"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather reads broadsheets every morning.",
+            "role": "basic",
+            "zh": "我爷爷每天早上都读大张报纸。"
+          },
+          {
+            "en": "Although many people now get news online, broadsheets still attract readers who value in-depth reporting.",
+            "role": "ext",
+            "zh": "尽管现在许多人从网上获取新闻，大张报纸仍然吸引着重视深度报道的读者。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbrɔːdʃiːts/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broadside": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（书面或口头的）猛烈抨击",
+          "en": "a strong written or spoken attack on someone or something"
+        },
+        "sentences": [
+          {
+            "en": "The newspaper published a broadside against the new policy.",
+            "role": "basic",
+            "zh": "这家报纸发表了一篇猛烈抨击新政策的文章。"
+          },
+          {
+            "en": "In his speech, the mayor launched a broadside at critics who claimed the project was a waste of money.",
+            "role": "ext",
+            "zh": "市长在演讲中猛烈抨击了那些声称该项目浪费资金的批评者。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "（船只）以舷侧对着；从侧面",
+          "en": "with the side facing a particular direction, especially of a ship"
+        },
+        "sentences": [
+          {
+            "en": "The ship turned broadside to the wind.",
+            "role": "basic",
+            "zh": "那艘船转成舷侧迎风。"
+          },
+          {
+            "en": "The old fishing boat drifted broadside to the current, making it hard for the crew to steer.",
+            "role": "ext",
+            "zh": "那艘旧渔船横着漂向水流，使船员很难掌舵。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbrɔːdsaɪd/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broadsides": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "舷炮齐射；舷侧；宽幅印刷品（broadsides 为 broadside 的复数）",
+          "en": "plural of broadside: a simultaneous firing of guns from one side of a ship; the side of a ship; or a large printed sheet or poster"
+        },
+        "sentences": [
+          {
+            "en": "The old ship fired broadsides during the battle.",
+            "role": "basic",
+            "zh": "那艘旧船在战斗中进行了舷炮齐射。"
+          },
+          {
+            "en": "The museum displayed several broadsides from the eighteenth century.",
+            "role": "ext",
+            "zh": "博物馆展出了几张18世纪的宽幅印刷品。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrɔːdsaɪdz/",
+      "us": "/ˈbrɔːdˌsaɪdz/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broadway": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "百老汇（美国纽约市著名的戏剧和音乐剧街区）",
+          "en": "the famous theater district in New York City, known for its musicals and plays"
+        },
+        "sentences": [
+          {
+            "en": "We saw a musical on Broadway.",
+            "role": "basic",
+            "zh": "我们在百老汇看了一场音乐剧。"
+          },
+          {
+            "en": "Many actors dream of performing on Broadway one day.",
+            "role": "ext",
+            "zh": "许多演员梦想有一天能在百老汇演出。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbrɔːdweɪ/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brocade": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "织锦；锦缎",
+          "en": "a rich fabric woven with a raised pattern, often made of silk or gold and silver thread"
+        },
+        "sentences": [
+          {
+            "en": "The dress is made of red brocade.",
+            "role": "basic",
+            "zh": "这条连衣裙是用红色锦缎做的。"
+          },
+          {
+            "en": "The museum displays a piece of brocade from the Ming Dynasty.",
+            "role": "ext",
+            "zh": "博物馆展出了一件明代织锦。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/brəˈkeɪd/",
+      "us": "/broʊˈkeɪd/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brocades": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "织锦；锦缎（brocade 的复数）",
+          "en": "rich, heavy fabrics woven with raised patterns, especially in gold or silver thread"
+        },
+        "sentences": [
+          {
+            "en": "The shop sells beautiful brocades from China.",
+            "role": "basic",
+            "zh": "这家店出售来自中国的漂亮织锦。"
+          },
+          {
+            "en": "The museum displayed several ancient brocades, whose intricate patterns had survived for centuries.",
+            "role": "ext",
+            "zh": "博物馆展出了几件古代织锦，其繁复的图案历经数百年仍保存下来。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/brəʊˈkeɪdz/",
+      "us": "/broʊˈkeɪdz/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broccoli": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "西兰花，青花菜",
+          "en": "a green vegetable with thick stems and tightly packed green flower heads"
+        },
+        "sentences": [
+          {
+            "en": "Children should eat green broccoli.",
+            "role": "basic",
+            "zh": "孩子们应该吃绿色的西兰花。"
+          },
+          {
+            "en": "Schools can encourage healthier eating by serving vegetables such as broccoli alongside familiar dishes.",
+            "role": "ext",
+            "zh": "学校可以在常见菜肴旁搭配西兰花等蔬菜，鼓励更健康的饮食。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrɒkəli/",
+      "us": "/ˈbrɑːkəli/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "brochure": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小册子；宣传册",
+          "en": "a thin book or booklet giving information about a product, place, or organization"
+        },
+        "sentences": [
+          {
+            "en": "The travel brochure shows hotels by the sea.",
+            "role": "basic",
+            "zh": "这本旅游宣传册展示了海边的酒店。"
+          },
+          {
+            "en": "University brochures can help prospective students compare courses, accommodation options, and the facilities available on campus.",
+            "role": "ext",
+            "zh": "大学宣传册可以帮助有意申请的学生比较课程、住宿选择及校园设施。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrəʊʃə(r)/",
+      "us": "/broʊˈʃʊr/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "brochures": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小册子；宣传册",
+          "en": "a small booklet or leaflet containing information or advertising"
+        },
+        "sentences": [
+          {
+            "en": "The hotel has brochures about local tours.",
+            "role": "basic",
+            "zh": "这家酒店有关于当地游览的小册子。"
+          },
+          {
+            "en": "Before booking the trip, she read several travel brochures to compare prices and activities.",
+            "role": "ext",
+            "zh": "预订旅行前，她读了几本旅游宣传册，比较价格和活动。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrəʊʃəz/",
+      "us": "/ˈbroʊʃərz/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brogue": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指爱尔兰人或苏格兰人说英语时带有的）土腔，方言口音",
+          "en": "a strong regional accent, especially an Irish or Scottish accent in English"
+        },
+        "sentences": [
+          {
+            "en": "He spoke English with a strong brogue.",
+            "role": "basic",
+            "zh": "他说英语时带着很重的爱尔兰口音。"
+          },
+          {
+            "en": "Her soft Scottish brogue made the old stories sound even more vivid.",
+            "role": "ext",
+            "zh": "她柔和的苏格兰口音让那些老故事听起来更加生动。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "（带有花纹的）粗皮鞋",
+          "en": "a strong leather shoe with decorative holes in the leather"
+        },
+        "sentences": [
+          {
+            "en": "He wore a pair of brown brogues to the office.",
+            "role": "basic",
+            "zh": "他穿着一双棕色粗皮鞋去办公室。"
+          },
+          {
+            "en": "The polished brogues looked smart with his tweed jacket.",
+            "role": "ext",
+            "zh": "那双擦亮的粗皮鞋配他的粗花呢夹克显得很精神。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/brəʊɡ/",
+      "us": "/broʊɡ/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brogues": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "布洛克鞋（鞋面有装饰性冲孔的皮鞋）",
+          "en": "leather shoes with decorative perforations on the upper"
+        },
+        "sentences": [
+          {
+            "en": "He wore brown brogues to the office.",
+            "role": "basic",
+            "zh": "他穿着棕色布洛克鞋去办公室。"
+          },
+          {
+            "en": "The polished brogues looked smart with his tweed jacket.",
+            "role": "ext",
+            "zh": "擦亮的布洛克鞋配他的粗花呢夹克显得很精神。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrəʊɡz/",
+      "us": "/ˈbroʊɡz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broil": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "烤；炙（尤指在烤架下或火上直接加热）",
+          "en": "to cook food by direct heat, especially under a grill or over a fire"
+        },
+        "sentences": [
+          {
+            "en": "We broiled some fish for dinner.",
+            "role": "basic",
+            "zh": "我们晚餐烤了些鱼。"
+          },
+          {
+            "en": "The chef broiled the steak quickly so that it stayed juicy inside.",
+            "role": "ext",
+            "zh": "厨师快速炙烤牛排，使其内部保持多汁。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/brɔɪl/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broiled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "烤的，焙的",
+          "en": "cooked by direct heat, especially under a grill or broiler"
+        },
+        "sentences": [
+          {
+            "en": "We had broiled fish for dinner.",
+            "role": "basic",
+            "zh": "我们晚餐吃了烤鱼。"
+          },
+          {
+            "en": "The restaurant serves broiled chicken with fresh vegetables.",
+            "role": "ext",
+            "zh": "这家餐厅供应烤鸡配新鲜蔬菜。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/brɔɪld/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broiler": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "烤鸡；适合烤制的嫩鸡；烤炉",
+          "en": "a young chicken suitable for roasting or grilling; a device for broiling food"
+        },
+        "sentences": [
+          {
+            "en": "We bought a broiler for dinner.",
+            "role": "basic",
+            "zh": "我们买了一只烤鸡当晚餐。"
+          },
+          {
+            "en": "The chef placed the seasoned broiler in the oven and set the timer.",
+            "role": "ext",
+            "zh": "厨师把调好味的嫩鸡放进烤箱，并设定了计时器。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrɔɪlə(r)/",
+      "us": "/ˈbrɔɪlɚ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broilers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "肉鸡（复数）",
+          "en": "chickens raised for meat"
+        },
+        "sentences": [
+          {
+            "en": "The farm raises broilers for the local market.",
+            "role": "basic",
+            "zh": "这家农场为当地市场饲养肉鸡。"
+          },
+          {
+            "en": "Because broilers grow quickly, farmers must carefully control their feed and living conditions.",
+            "role": "ext",
+            "zh": "由于肉鸡生长很快，农民必须仔细控制它们的饲料和饲养环境。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrɔɪləz/",
+      "us": "/ˈbrɔɪlərz/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broiling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "炙热的；酷热的",
+          "en": "extremely hot, especially of weather or heat"
+        },
+        "sentences": [
+          {
+            "en": "It was a broiling day, so we stayed inside.",
+            "role": "basic",
+            "zh": "那天酷热难耐，所以我们待在室内。"
+          },
+          {
+            "en": "The workers kept drinking water during the broiling afternoon heat.",
+            "role": "ext",
+            "zh": "工人们在酷热的午后高温中不断喝水。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbrɔɪlɪŋ/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broils": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "烤，炙（食物）",
+          "en": "to cook food by direct heat, especially under a grill or over a fire"
+        },
+        "sentences": [
+          {
+            "en": "She broils the fish for ten minutes.",
+            "role": "basic",
+            "zh": "她把鱼烤十分钟。"
+          },
+          {
+            "en": "The restaurant broils its steaks over an open flame, which gives them a smoky flavor.",
+            "role": "ext",
+            "zh": "这家餐厅用明火烤牛排，因此牛排带有烟熏味。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/brɔɪlz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broke": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "打破；弄坏（break 的过去式）",
+          "en": "past tense of break; to have broken something"
+        },
+        "sentences": [
+          {
+            "en": "He broke the window with a ball.",
+            "role": "basic",
+            "zh": "他用球打破了窗户。"
+          },
+          {
+            "en": "The storm broke several branches off the old tree.",
+            "role": "ext",
+            "zh": "暴风雨把老树上的几根树枝折断了。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "没钱的；身无分文的",
+          "en": "having no money"
+        },
+        "sentences": [
+          {
+            "en": "I can't buy lunch because I'm broke.",
+            "role": "basic",
+            "zh": "我买不了午饭，因为我没钱了。"
+          },
+          {
+            "en": "After paying the rent, he was completely broke until payday.",
+            "role": "ext",
+            "zh": "付完房租后，他在发薪日前身无分文。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/brəʊk/",
+      "us": "/broʊk/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broken": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "破碎的；损坏的",
+          "en": "Damaged and separated into pieces or no longer working."
+        },
+        "sentences": [
+          {
+            "en": "She carefully swept the broken glass into the dustpan.",
+            "role": "basic",
+            "zh": "她小心地把碎玻璃扫进簸箕里。"
+          },
+          {
+            "en": "Repairing broken household appliances rather than replacing them can reduce waste and conserve valuable natural resources.",
+            "role": "ext",
+            "zh": "维修损坏的家用电器而非更换它们，可以减少废弃物并节约宝贵的自然资源。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrəʊkən/",
+      "us": "/ˈbroʊkən/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "broken-down": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（车辆或机器）出故障的，坏掉的",
+          "en": "(of a vehicle or machine) not working because of a fault"
+        },
+        "sentences": [
+          {
+            "en": "The broken-down bus stopped by the road.",
+            "role": "basic",
+            "zh": "那辆坏掉的公交车停在了路边。"
+          },
+          {
+            "en": "We were late for the meeting because our broken-down car had to be towed to a garage.",
+            "role": "ext",
+            "zh": "我们开会迟到了，因为我们那辆出故障的车不得不被拖到修理厂。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌbrəʊkənˈdaʊn/",
+      "us": "/ˌbrokənˈdaʊn/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broken-hearted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "心碎的；伤心的",
+          "en": "extremely sad, especially because of a romantic disappointment or loss"
+        },
+        "sentences": [
+          {
+            "en": "She was broken-hearted when her best friend moved away.",
+            "role": "basic",
+            "zh": "她最好的朋友搬走时，她非常伤心。"
+          },
+          {
+            "en": "After the breakup, he felt broken-hearted for months and found it hard to talk about it.",
+            "role": "ext",
+            "zh": "分手后，他难过了好几个月，也很难开口谈起这件事。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌbrəʊkən ˈhɑːtɪd/",
+      "us": "/ˌbroʊkən ˈhɑːrtɪd/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broken-winged": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "折翅的；翅膀受伤的",
+          "en": "having a broken or injured wing"
+        },
+        "sentences": [
+          {
+            "en": "The broken-winged bird could not fly.",
+            "role": "basic",
+            "zh": "那只折翅的鸟飞不起来了。"
+          },
+          {
+            "en": "The volunteers found a broken-winged pigeon near the station and took it to a wildlife center.",
+            "role": "ext",
+            "zh": "志愿者在车站附近发现了一只折翅的鸽子，并把它送到了野生动物中心。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌbrəʊkən ˈwɪŋd/",
+      "us": "/ˌbroʊkən ˈwɪŋd/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brokenhearted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "心碎的；极度伤心的",
+          "en": "extremely sad, especially because of a romantic disappointment or loss"
+        },
+        "sentences": [
+          {
+            "en": "She was brokenhearted after her best friend moved away.",
+            "role": "basic",
+            "zh": "最好的朋友搬走后，她非常伤心。"
+          },
+          {
+            "en": "He felt brokenhearted when the relationship he had hoped for ended.",
+            "role": "ext",
+            "zh": "当他期盼的那段感情结束时，他感到心碎。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌbrəʊkənˈhɑːtɪd/",
+      "us": "/ˌbroʊkənˈhɑːrtɪd/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broker": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "经纪人；掮客",
+          "en": "a person who buys and sells things, such as property or shares, for other people"
+        },
+        "sentences": [
+          {
+            "en": "The broker helped us buy a small house.",
+            "role": "basic",
+            "zh": "这位经纪人帮我们买了一套小房子。"
+          },
+          {
+            "en": "Before signing the contract, she asked her broker to explain the fees in detail.",
+            "role": "ext",
+            "zh": "签合同前，她请经纪人详细解释费用。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "安排协商；协调",
+          "en": "to arrange an agreement between two people or groups"
+        },
+        "sentences": [
+          {
+            "en": "She brokered a deal between the two companies.",
+            "role": "basic",
+            "zh": "她促成了两家公司之间的一笔交易。"
+          },
+          {
+            "en": "The union brokered an agreement that satisfied both the workers and the management.",
+            "role": "ext",
+            "zh": "工会协调达成了一项令工人和管理层都满意的协议。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrəʊkə(r)/",
+      "us": "/ˈbroʊkər/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brokerage": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "经纪公司；代理公司；（经纪人收取的）佣金，中介费",
+          "en": "a company that buys and sells things for others, or the fee charged for this service"
+        },
+        "sentences": [
+          {
+            "en": "She works for a small brokerage in the city.",
+            "role": "basic",
+            "zh": "她在城里一家小型经纪公司工作。"
+          },
+          {
+            "en": "The brokerage charged a fee for helping them buy the house.",
+            "role": "ext",
+            "zh": "这家经纪公司为帮助他们买房收取了一笔费用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrəʊkərɪdʒ/",
+      "us": "/ˈbroʊkərɪdʒ/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brokerages": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "经纪公司（复数）；经纪业务（复数）",
+          "en": "companies that buy and sell stocks, bonds, etc. for others; brokerage businesses"
+        },
+        "sentences": [
+          {
+            "en": "Several brokerages offer online trading accounts.",
+            "role": "basic",
+            "zh": "几家经纪公司提供在线交易账户。"
+          },
+          {
+            "en": "After the market fell, many brokerages warned clients to review their investments carefully.",
+            "role": "ext",
+            "zh": "市场下跌后，许多经纪公司提醒客户仔细检查自己的投资。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrəʊkərɪdʒɪz/",
+      "us": "/ˈbroʊkərɪdʒɪz/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brokered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "由中间人促成的；经经纪达成的",
+          "en": "arranged or negotiated through a broker or intermediary"
+        },
+        "sentences": [
+          {
+            "en": "The brokered deal was signed by both companies.",
+            "role": "basic",
+            "zh": "这项由中间人促成的交易由两家公司签署。"
+          },
+          {
+            "en": "After weeks of talks, a brokered agreement finally ended the dispute.",
+            "role": "ext",
+            "zh": "经过数周谈判，一项由中间人促成的协议终于结束了这场争端。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "促成（交易）；作为中间人安排",
+          "en": "past tense and past participle of broker: arranged a deal between two sides"
+        },
+        "sentences": [
+          {
+            "en": "She brokered a peace deal between the two groups.",
+            "role": "basic",
+            "zh": "她促成了两个团体之间的和平协议。"
+          },
+          {
+            "en": "The bank brokered the sale of the building to a foreign investor.",
+            "role": "ext",
+            "zh": "这家银行促成了该建筑向一名外国投资者的出售。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrəʊkəd/",
+      "us": "/ˈbroʊkərd/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brokering": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "经纪，中介（行为）",
+          "en": "the activity of arranging deals or negotiations between other people or groups"
+        },
+        "sentences": [
+          {
+            "en": "Brokering is the work of helping two sides reach a deal.",
+            "role": "basic",
+            "zh": "经纪就是帮助双方达成交易的工作。"
+          },
+          {
+            "en": "The company specializes in brokering deals between local farmers and large supermarkets.",
+            "role": "ext",
+            "zh": "这家公司专门为当地农民和大型超市之间的交易做中介。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrəʊkərɪŋ/",
+      "us": "/ˈbroʊkərɪŋ/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brokers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "经纪人；中介人（broker 的复数）",
+          "en": "people whose job is to arrange deals between buyers and sellers, especially in finance or property"
+        },
+        "sentences": [
+          {
+            "en": "The brokers helped the family buy a new house.",
+            "role": "basic",
+            "zh": "这些经纪人帮助这家人买了一套新房子。"
+          },
+          {
+            "en": "Several brokers were involved in the sale of the company.",
+            "role": "ext",
+            "zh": "有几名经纪人参与了这家公司的出售交易。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrəʊkəz/",
+      "us": "/ˈbroʊkərz/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brollies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "雨伞（brolly 的复数，英式英语口语）",
+          "en": "plural of brolly: umbrellas, especially in British informal English"
+        },
+        "sentences": [
+          {
+            "en": "We took our brollies because it looked like rain.",
+            "role": "basic",
+            "zh": "因为看起来要下雨，我们带上了雨伞。"
+          },
+          {
+            "en": "The shop was full of colourful brollies, and most customers bought one before the storm arrived.",
+            "role": "ext",
+            "zh": "店里摆满了五颜六色的雨伞，大多数顾客在暴风雨来临前都买了一把。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrɒliz/",
+      "us": "/ˈbrɑːliz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brolly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（英式口语）雨伞",
+          "en": "an umbrella, especially one used in the rain"
+        },
+        "sentences": [
+          {
+            "en": "Take your brolly; it's going to rain.",
+            "role": "basic",
+            "zh": "带上你的雨伞，要下雨了。"
+          },
+          {
+            "en": "She shook the rain off her brolly before stepping into the shop.",
+            "role": "ext",
+            "zh": "她进商店前把雨伞上的雨水抖掉。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrɒli/",
+      "us": "/ˈbrɑli/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bromance": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "哥们情谊，男性间深厚的友情",
+          "en": "a close, affectionate friendship between two men"
+        },
+        "sentences": [
+          {
+            "en": "Tom and Jack have a strong bromance.",
+            "role": "basic",
+            "zh": "汤姆和杰克之间有着深厚的哥们情谊。"
+          },
+          {
+            "en": "Their bromance began at university and has lasted for over twenty years.",
+            "role": "ext",
+            "zh": "他们的哥们情谊始于大学，至今已持续了二十多年。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrəʊmæns/",
+      "us": "/ˈbroʊmæns/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bromances": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "兄弟情谊（尤指两个男性之间深厚的、非性爱的友谊）",
+          "en": "a close, non-romantic friendship between two men"
+        },
+        "sentences": [
+          {
+            "en": "Their bromance started when they met at college.",
+            "role": "basic",
+            "zh": "他们的兄弟情谊始于大学相识。"
+          },
+          {
+            "en": "The two actors often joke about their bromance in interviews, saying their friendship is stronger than any rivalry.",
+            "role": "ext",
+            "zh": "这两位演员在采访中经常拿他们的兄弟情谊开玩笑，说他们的友谊比任何竞争都牢固。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrəʊmæns/",
+      "us": "/ˈbroʊmæns/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bromide": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "溴化物；溴化物镇静剂",
+          "en": "a chemical compound containing bromine; formerly a sedative drug"
+        },
+        "sentences": [
+          {
+            "en": "The doctor gave him a bromide to help him sleep.",
+            "role": "basic",
+            "zh": "医生给他开了一种溴化物镇静剂帮助他入睡。"
+          },
+          {
+            "en": "In the laboratory, the students learned how to prepare a bromide solution safely.",
+            "role": "ext",
+            "zh": "在实验室里，学生们学习了如何安全地配制溴化物溶液。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "陈词滥调；老生常谈的话",
+          "en": "a commonplace or trite remark"
+        },
+        "sentences": [
+          {
+            "en": "His speech was full of bromides about hard work.",
+            "role": "basic",
+            "zh": "他的演讲充满了关于努力工作的陈词滥调。"
+          },
+          {
+            "en": "The manager's bromide that 'teamwork solves everything' did little to address the real problem.",
+            "role": "ext",
+            "zh": "经理那句“团队合作能解决一切”的老生常谈对解决真正的问题毫无帮助。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrəʊmaɪd/",
+      "us": "/ˈbroʊmaɪd/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bromides": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "溴化物（bromide 的复数）",
+          "en": "plural of bromide: chemical compounds containing bromine, or boring remarks"
+        },
+        "sentences": [
+          {
+            "en": "The lab stores several bromides in glass bottles.",
+            "role": "basic",
+            "zh": "实验室把几种溴化物存放在玻璃瓶里。"
+          },
+          {
+            "en": "His speech was full of bromides that everyone had heard before.",
+            "role": "ext",
+            "zh": "他的演讲满是老生常谈，大家以前都听过。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrəʊmaɪdz/",
+      "us": "/ˈbroʊmaɪdz/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bronc": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（北美西部）未驯服的烈马，野马",
+          "en": "an unbroken horse, especially one used in rodeo riding"
+        },
+        "sentences": [
+          {
+            "en": "The cowboy tried to ride the bronc.",
+            "role": "basic",
+            "zh": "那个牛仔试图骑上那匹烈马。"
+          },
+          {
+            "en": "At the rodeo, a young rider stayed on the bronc for eight seconds and won the crowd's applause.",
+            "role": "ext",
+            "zh": "在牛仔竞技表演中，一名年轻骑手在那匹烈马背上坚持了八秒，赢得了观众的掌声。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/brɒŋk/",
+      "us": "/brɑːŋk/"
+    },
+    "topic": "sport",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bronchial": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "支气管的",
+          "en": "relating to the bronchi, the tubes that carry air into the lungs"
+        },
+        "sentences": [
+          {
+            "en": "The doctor listened to her bronchial breathing.",
+            "role": "basic",
+            "zh": "医生听了她的支气管呼吸音。"
+          },
+          {
+            "en": "Cold air can irritate the bronchial tubes and make coughing worse.",
+            "role": "ext",
+            "zh": "冷空气会刺激支气管，使咳嗽加重。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrɒŋkiəl/",
+      "us": "/ˈbrɑːŋkiəl/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bronchitis": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "支气管炎",
+          "en": "inflammation of the bronchial tubes, often causing coughing"
+        },
+        "sentences": [
+          {
+            "en": "My uncle has bronchitis and coughs a lot.",
+            "role": "basic",
+            "zh": "我叔叔得了支气管炎，咳嗽得很厉害。"
+          },
+          {
+            "en": "Because her bronchitis had lasted for weeks, the doctor advised her to rest and avoid cold air.",
+            "role": "ext",
+            "zh": "由于她的支气管炎已经持续了好几周，医生建议她休息并避免接触冷空气。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/brɒŋˈkaɪtɪs/",
+      "us": "/brɑːŋˈkaɪtɪs/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bronco": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指美国西部的）野马，未驯服的马",
+          "en": "a wild or unbroken horse, especially in the western United States"
+        },
+        "sentences": [
+          {
+            "en": "The cowboy tried to ride the bronco.",
+            "role": "basic",
+            "zh": "那个牛仔试图骑上那匹野马。"
+          },
+          {
+            "en": "The bronco kicked hard and threw the rider into the dust.",
+            "role": "ext",
+            "zh": "那匹野马猛烈踢蹬，把骑手摔进了尘土里。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrɒŋkəʊ/",
+      "us": "/ˈbrɑːŋkoʊ/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broncos": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "野马（bronco 的复数）",
+          "en": "wild horses, especially untrained horses from the western United States"
+        },
+        "sentences": [
+          {
+            "en": "The broncos ran across the field.",
+            "role": "basic",
+            "zh": "那些野马跑过了田野。"
+          },
+          {
+            "en": "At the rodeo, several broncos bucked wildly as riders tried to stay on.",
+            "role": "ext",
+            "zh": "在牛仔竞技表演中，几匹野马猛烈地尥蹶子，骑手们努力留在马背上。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrɒŋkəʊz/",
+      "us": "/ˈbrɑːŋkoʊz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bronka": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "布隆卡（人名）",
+          "en": "Bronka (a personal name)"
+        },
+        "sentences": [
+          {
+            "en": "Bronka is a name I have never heard before.",
+            "role": "basic",
+            "zh": "布隆卡是我以前从未听过的名字。"
+          },
+          {
+            "en": "The letter was signed by Bronka, a friend of my grandmother.",
+            "role": "ext",
+            "zh": "这封信由布隆卡署名，她是我祖母的一位朋友。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrɒŋkə/",
+      "us": "/ˈbrɑːŋkə/"
+    },
+    "topic": "uncategorized",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bronte": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "勃朗特（姓氏，尤指英国作家夏洛蒂·勃朗特、艾米莉·勃朗特和安妮·勃朗特）",
+          "en": "a surname, especially of the English writers Charlotte, Emily, and Anne Brontë"
+        },
+        "sentences": [
+          {
+            "en": "Emily Brontë wrote the novel Wuthering Heights.",
+            "role": "basic",
+            "zh": "艾米莉·勃朗特写了小说《呼啸山庄》。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrɒnteɪ/",
+      "us": "/ˈbrɑːnteɪ/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brontosaurus": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "雷龙（一种大型长颈恐龙）",
+          "en": "a very large dinosaur with a long neck and tail"
+        },
+        "sentences": [
+          {
+            "en": "The brontosaurus had a very long neck.",
+            "role": "basic",
+            "zh": "雷龙有一条很长的脖子。"
+          },
+          {
+            "en": "Children at the museum were excited to see a model of a brontosaurus.",
+            "role": "ext",
+            "zh": "博物馆里的孩子们看到雷龙模型时非常兴奋。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌbrɒntəˈsɔːrəs/",
+      "us": "/ˌbrɑːntəˈsɔːrəs/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bronx": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "布朗克斯（美国纽约市的一个区）",
+          "en": "the Bronx; a borough of New York City"
+        },
+        "sentences": [
+          {
+            "en": "The Bronx is a borough of New York City.",
+            "role": "basic",
+            "zh": "布朗克斯是纽约市的一个区。"
+          },
+          {
+            "en": "Many visitors take the subway to the Bronx to see its parks and museums.",
+            "role": "ext",
+            "zh": "许多游客乘地铁去布朗克斯参观公园和博物馆。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/brɒŋks/",
+      "us": "/brɑːŋks/"
+    },
+    "topic": "city",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bronze": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "青铜",
+          "en": "A brown metal made mainly of copper and tin."
+        },
+        "sentences": [
+          {
+            "en": "The small statue is made of solid bronze.",
+            "role": "basic",
+            "zh": "这尊小雕像是用实心青铜制成的。"
+          },
+          {
+            "en": "Ancient tools made from bronze reveal how advances in metalworking transformed agriculture and trade across early societies.",
+            "role": "ext",
+            "zh": "古代青铜工具揭示了金属加工技术的进步如何改变早期社会的农业和贸易。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/brɒnz/",
+      "us": "/brɑːnz/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "bronzed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（皮肤）古铜色的，晒成古铜色的",
+          "en": "having skin that is brown from being in the sun"
+        },
+        "sentences": [
+          {
+            "en": "She came back from the beach with bronzed skin.",
+            "role": "basic",
+            "zh": "她从海滩回来时皮肤晒成了古铜色。"
+          },
+          {
+            "en": "After a week of sailing, his bronzed face made him look healthier than ever.",
+            "role": "ext",
+            "zh": "航行一周后，他古铜色的脸让他看起来比以往更健康。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/brɒnzd/",
+      "us": "/brɑːnzd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bronzes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "青铜制品；青铜雕塑（复数）",
+          "en": "objects or sculptures made of bronze (plural of bronze)"
+        },
+        "sentences": [
+          {
+            "en": "The museum has many ancient bronzes.",
+            "role": "basic",
+            "zh": "这家博物馆有许多古代青铜器。"
+          },
+          {
+            "en": "The exhibition displays bronzes from different dynasties, showing how metalworking techniques developed over time.",
+            "role": "ext",
+            "zh": "这次展览展出了不同朝代的青铜器，展示了金属加工技术如何随时间发展。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrɒnzɪz/",
+      "us": "/ˈbrɑːnzɪz/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brooch": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "胸针；领针；饰针",
+          "en": "a decorative pin or clasp worn on clothing"
+        },
+        "sentences": [
+          {
+            "en": "She wore a small silver brooch on her coat.",
+            "role": "basic",
+            "zh": "她在外套上戴了一枚小银胸针。"
+          },
+          {
+            "en": "The antique brooch, passed down through generations, was carefully polished before the family gathering.",
+            "role": "ext",
+            "zh": "那枚代代相传的古董胸针在家庭聚会前被仔细擦拭过。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/brəʊtʃ/",
+      "us": "/broʊtʃ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brooches": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "胸针；饰针",
+          "en": "a decorative pin worn on clothing"
+        },
+        "sentences": [
+          {
+            "en": "She wears a small brooch on her coat.",
+            "role": "basic",
+            "zh": "她在外套上戴着一枚小胸针。"
+          },
+          {
+            "en": "The antique brooch was passed down through the family for generations.",
+            "role": "ext",
+            "zh": "这枚古董胸针在家族中代代相传。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/brəʊtʃ/",
+      "us": "/broʊtʃ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brood": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "沉思；忧虑地反复想",
+          "en": "to think for a long time in a sad or worried way"
+        },
+        "sentences": [
+          {
+            "en": "Do not brood over one mistake.",
+            "role": "basic",
+            "zh": "不要为一个错误而耿耿于怀。"
+          },
+          {
+            "en": "Students who brood over minor setbacks may find it harder to maintain motivation during demanding courses.",
+            "role": "ext",
+            "zh": "对小挫折耿耿于怀的学生，可能更难在繁重的课程中保持学习动力。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bruːd/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "brooded": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "沉思；忧思；孵（蛋）",
+          "en": "past tense and past participle of brood: to think deeply and often unhappily about something; to sit on eggs to hatch them"
+        },
+        "sentences": [
+          {
+            "en": "She brooded over the problem all night.",
+            "role": "basic",
+            "zh": "她整夜都在为这个问题忧思。"
+          },
+          {
+            "en": "He brooded silently for days after the meeting, turning the criticism over in his mind.",
+            "role": "ext",
+            "zh": "会议之后，他沉默地忧思了好几天，反复琢磨那些批评。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbruːdɪd/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brooding": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "沉思的；忧郁的；阴沉的",
+          "en": "thinking deeply and seriously, often in a sad or worried way; dark and threatening"
+        },
+        "sentences": [
+          {
+            "en": "He sat by the window with a brooding look on his face.",
+            "role": "basic",
+            "zh": "他坐在窗边，脸上带着沉思的神情。"
+          },
+          {
+            "en": "The brooding sky warned us that a storm was coming.",
+            "role": "ext",
+            "zh": "阴沉的天空预示着暴风雨即将来临。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbruːdɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broods": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一窝（幼鸟或幼兽）；一窝孵出的幼崽",
+          "en": "a group of young birds or animals born or hatched at the same time"
+        },
+        "sentences": [
+          {
+            "en": "The hen keeps her brood warm under her wings.",
+            "role": "basic",
+            "zh": "母鸡把一窝小鸡护在翅膀下保暖。"
+          },
+          {
+            "en": "The farmer checked each brood carefully to make sure the chicks were healthy.",
+            "role": "ext",
+            "zh": "农夫仔细检查了每一窝小鸡，以确保它们健康。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "孵（蛋）；育雏",
+          "en": "to sit on eggs to hatch them, or to care for young birds"
+        },
+        "sentences": [
+          {
+            "en": "The bird broods its eggs in a nest.",
+            "role": "basic",
+            "zh": "这只鸟在巢里孵蛋。"
+          },
+          {
+            "en": "Some birds brood their eggs for weeks before the chicks hatch.",
+            "role": "ext",
+            "zh": "有些鸟会孵蛋好几周，直到小鸡孵出来。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bruːd/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broody": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "闷闷不乐的；郁郁寡欢的",
+          "en": "quiet and unhappy, often thinking about something for a long time"
+        },
+        "sentences": [
+          {
+            "en": "He sat by the window, broody and silent.",
+            "role": "basic",
+            "zh": "他坐在窗边，闷闷不乐，一言不发。"
+          },
+          {
+            "en": "After the meeting, she became broody and refused to talk to anyone.",
+            "role": "ext",
+            "zh": "会议结束后，她变得郁郁寡欢，不愿和任何人说话。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "（母鸡等）要孵蛋的；要下蛋的",
+          "en": "(of a hen or other bird) wanting to sit on eggs and hatch them"
+        },
+        "sentences": [
+          {
+            "en": "The broody hen stayed in the nest all day.",
+            "role": "basic",
+            "zh": "那只想孵蛋的母鸡整天待在窝里。"
+          },
+          {
+            "en": "When a hen becomes broody, she may stop laying eggs and sit on the nest for hours.",
+            "role": "ext",
+            "zh": "母鸡想孵蛋时，可能会停止下蛋，并在窝里一坐就是几个小时。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "一心想生孩子的；渴望有孩子的",
+          "en": "wanting very much to have a baby"
+        },
+        "sentences": [
+          {
+            "en": "She has been broody since her sister had a baby.",
+            "role": "basic",
+            "zh": "自从她姐姐生了孩子，她就一直很想有个孩子。"
+          },
+          {
+            "en": "Many people feel broody when they see a newborn baby, but not everyone wants to start a family.",
+            "role": "ext",
+            "zh": "很多人看到新生儿就会很想生孩子，但并不是每个人都想组建家庭。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbruːdi/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brook": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小溪，溪流",
+          "en": "a small stream"
+        },
+        "sentences": [
+          {
+            "en": "A clear brook ran through the green field.",
+            "role": "basic",
+            "zh": "一条清澈的小溪流过绿色的田野。"
+          },
+          {
+            "en": "We followed the brook upstream until we reached the waterfall.",
+            "role": "ext",
+            "zh": "我们沿着小溪向上游走，直到到达瀑布。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/brʊk/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "brooke": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "布鲁克（人名，亦作地名）",
+          "en": "Brooke, a given name or place name"
+        },
+        "sentences": [
+          {
+            "en": "Brooke is my new classmate.",
+            "role": "basic",
+            "zh": "布鲁克是我的新同学。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/brʊk/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brooked": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "容忍；容许（brook 的过去式和过去分词，常用于否定句或疑问句）",
+          "en": "past tense and past participle of brook: tolerated or allowed, usually used in negative or question forms"
+        },
+        "sentences": [
+          {
+            "en": "The manager brooked no delay.",
+            "role": "basic",
+            "zh": "经理不容许任何拖延。"
+          },
+          {
+            "en": "She brooked no criticism of her team's work, even when the comments were fair.",
+            "role": "ext",
+            "zh": "她不容许别人批评她团队的工作，即使那些意见是公正的。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/brʊkt/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brooking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "容忍；忍受（brook 的现在分词）",
+          "en": "present participle of brook: to tolerate or accept something"
+        },
+        "sentences": [
+          {
+            "en": "She is not brooking any delay.",
+            "role": "basic",
+            "zh": "她不容忍任何拖延。"
+          },
+          {
+            "en": "The manager made it clear that he was brooking no excuses for the missed deadline.",
+            "role": "ext",
+            "zh": "经理明确表示，他不会容忍任何错过截止日期的借口。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbrʊkɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brooklyn": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "布鲁克林区（美国纽约市的一个区）",
+          "en": "a borough of New York City, in the southwestern part of the city"
+        },
+        "sentences": [
+          {
+            "en": "Brooklyn is a borough of New York City.",
+            "role": "basic",
+            "zh": "布鲁克林是纽约市的一个区。"
+          },
+          {
+            "en": "Many young artists move to Brooklyn because it has a lively cultural scene.",
+            "role": "ext",
+            "zh": "许多年轻艺术家搬到布鲁克林，因为那里有活跃的文化氛围。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbrʊklɪn/"
+    },
+    "topic": "city",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brooks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小溪（brook 的复数形式）",
+          "en": "small streams or creeks (plural of brook)"
+        },
+        "sentences": [
+          {
+            "en": "The brooks in this area are very clean.",
+            "role": "basic",
+            "zh": "这个地区的小溪非常干净。"
+          },
+          {
+            "en": "After the heavy rain, the brooks flowed quickly through the valley.",
+            "role": "ext",
+            "zh": "大雨过后，小溪在山谷中流得很快。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/brʊks/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broom": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "扫帚；扫把",
+          "en": "a brush with a long handle, used for sweeping floors"
+        },
+        "sentences": [
+          {
+            "en": "Please sweep the floor with this broom.",
+            "role": "basic",
+            "zh": "请用这把扫帚扫地。"
+          },
+          {
+            "en": "She kept a broom and dustpan behind the kitchen door.",
+            "role": "ext",
+            "zh": "她在厨房门后放着一把扫帚和一个簸箕。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bruːm/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "broome": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "布鲁姆（澳大利亚西澳大利亚州城镇）",
+          "en": "Broome, a town in Western Australia"
+        },
+        "sentences": [
+          {
+            "en": "Broome is a town in Western Australia.",
+            "role": "basic",
+            "zh": "布鲁姆是澳大利亚西澳大利亚州的一个城镇。"
+          },
+          {
+            "en": "Many visitors go to Broome to enjoy its beaches and warm weather.",
+            "role": "ext",
+            "zh": "许多游客去布鲁姆享受海滩和温暖的天气。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bruːm/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brooms": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "扫帚",
+          "en": "a brush with a long handle, used for sweeping floors"
+        },
+        "sentences": [
+          {
+            "en": "There are two brooms behind the door.",
+            "role": "basic",
+            "zh": "门后有两把扫帚。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bruːm/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broomstick": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（旧式）长柄扫帚；扫帚柄",
+          "en": "a long-handled broom, especially an old-fashioned one"
+        },
+        "sentences": [
+          {
+            "en": "The old woman swept the floor with a broomstick.",
+            "role": "basic",
+            "zh": "那位老妇人用长柄扫帚扫地。"
+          },
+          {
+            "en": "In the story, the witch flew across the night sky on a broomstick.",
+            "role": "ext",
+            "zh": "故事里，女巫骑着扫帚柄飞过夜空。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbruːmstɪk/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broomsticks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "扫帚柄；扫帚",
+          "en": "the long handle of a broom, or a broom used for sweeping"
+        },
+        "sentences": [
+          {
+            "en": "She leaned the broomstick against the wall.",
+            "role": "basic",
+            "zh": "她把扫帚柄靠在墙上。"
+          },
+          {
+            "en": "In the story, the old woman flew across the night sky on a broomstick.",
+            "role": "ext",
+            "zh": "故事里，那位老妇人骑着一把扫帚飞过夜空。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbruːmstɪk/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bros.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "兄弟；哥们儿（非正式，常用于称呼或指朋友）",
+          "en": "brothers; a casual way to address or refer to male friends"
+        },
+        "sentences": [
+          {
+            "en": "Hey bros, are you coming to the game tonight?",
+            "role": "basic",
+            "zh": "嘿，哥们儿，你们今晚来看比赛吗？"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrɒz/",
+      "us": "/ˈbroʊz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（肉或蔬菜煮成的）清汤",
+          "en": "a thin soup made by cooking meat or vegetables in water"
+        },
+        "sentences": [
+          {
+            "en": "She sipped hot chicken broth in bed.",
+            "role": "basic",
+            "zh": "她在床上小口喝着热鸡汤。"
+          },
+          {
+            "en": "The recipe calls for simmering the bones for hours to make a rich broth.",
+            "role": "ext",
+            "zh": "这个食谱要求把骨头炖上几个小时，熬出浓郁的高汤。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/brɒθ/",
+      "us": "/brɔːθ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "brothel": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "妓院",
+          "en": "a place where people pay for sexual services"
+        },
+        "sentences": [
+          {
+            "en": "The police closed the brothel last week.",
+            "role": "basic",
+            "zh": "警方上周查封了那家妓院。"
+          },
+          {
+            "en": "The city council debated new rules to regulate brothels in the area.",
+            "role": "ext",
+            "zh": "市议会讨论了规范该地区妓院的新规定。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrɒθl/",
+      "us": "/ˈbrɑːθl/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brothels": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "妓院",
+          "en": "a place where people pay for sexual services"
+        },
+        "sentences": [
+          {
+            "en": "The police closed the brothel last month.",
+            "role": "basic",
+            "zh": "警方上个月关闭了那家妓院。"
+          },
+          {
+            "en": "Local residents complained that the brothel was operating near a school.",
+            "role": "ext",
+            "zh": "当地居民投诉说，那家妓院在学校附近营业。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrɒθəl/",
+      "us": "/ˈbrɑːθəl/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brother": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "兄弟",
+          "en": "a boy or man who has the same parents as you"
+        },
+        "sentences": [
+          {
+            "en": "My brother borrowed my bike this morning.",
+            "role": "basic",
+            "zh": "我弟弟今天早上借用了我的自行车。"
+          },
+          {
+            "en": "Older brothers and sisters can support younger children's learning by reading with them regularly at home.",
+            "role": "ext",
+            "zh": "哥哥姐姐可以通过经常在家陪弟弟妹妹阅读来帮助他们学习。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrʌðə/",
+      "us": "/ˈbrʌðər/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "brother-in-law": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "姐夫；妹夫；配偶的兄弟",
+          "en": "the brother of your spouse, or the husband of your sibling"
+        },
+        "sentences": [
+          {
+            "en": "My brother-in-law helped my sister carry their new sofa upstairs.",
+            "role": "basic",
+            "zh": "我姐夫帮姐姐把他们的新沙发搬上了楼。"
+          },
+          {
+            "en": "Sharing childcare with relatives, such as a brother-in-law, can help working parents manage their daily responsibilities.",
+            "role": "ext",
+            "zh": "与姐夫等亲属分担育儿工作，可以帮助在职父母应对日常责任。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbrʌðər ɪn lɔː/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "word-atlas"
+  },
+  "brotherhood": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "兄弟关系；手足情谊；同志情谊",
+          "en": "the relationship between brothers; a feeling of friendship and support among a group of people"
+        },
+        "sentences": [
+          {
+            "en": "The two boys share a strong brotherhood.",
+            "role": "basic",
+            "zh": "这两个男孩有着深厚的兄弟情谊。"
+          },
+          {
+            "en": "The soldiers developed a sense of brotherhood during their training.",
+            "role": "ext",
+            "zh": "士兵们在训练中培养出了同志情谊。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrʌðəhʊd/",
+      "us": "/ˈbrʌðərhʊd/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "brotherhoods": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "兄弟情谊；兄弟关系（brotherhood 的复数）",
+          "en": "the plural of brotherhood; feelings of friendship and loyalty between people, or groups of people with a shared purpose"
+        },
+        "sentences": [
+          {
+            "en": "The two clubs have strong brotherhoods built on trust.",
+            "role": "basic",
+            "zh": "这两个俱乐部建立在信任基础上的兄弟情谊很牢固。"
+          },
+          {
+            "en": "Across the region, workers' brotherhoods have joined forces to demand safer conditions.",
+            "role": "ext",
+            "zh": "在该地区，各工人兄弟会已联合起来要求更安全的工作条件。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrʌðəhʊdz/",
+      "us": "/ˈbrʌðərhʊdz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brotherly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "兄弟的；兄弟般的；亲切的",
+          "en": "of or like a brother; kind and friendly"
+        },
+        "sentences": [
+          {
+            "en": "He gave me a brotherly hug.",
+            "role": "basic",
+            "zh": "他给了我一个兄弟般的拥抱。"
+          },
+          {
+            "en": "The older boys showed brotherly concern for the new student.",
+            "role": "ext",
+            "zh": "那些大一点的男孩对新生表现出兄弟般的关心。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "兄弟般地；亲切地",
+          "en": "in a brotherly or friendly way"
+        },
+        "sentences": [
+          {
+            "en": "He smiled brotherly at his little sister.",
+            "role": "basic",
+            "zh": "他像哥哥一样对小妹妹微笑。"
+          },
+          {
+            "en": "The teammates treated the newcomer brotherly and helped him settle in.",
+            "role": "ext",
+            "zh": "队友们像兄弟一样对待新来的人，并帮助他适应。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrʌðəli/",
+      "us": "/ˈbrʌðərli/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brothers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "兄弟（们）",
+          "en": "more than one brother; male siblings"
+        },
+        "sentences": [
+          {
+            "en": "The two brothers play football together.",
+            "role": "basic",
+            "zh": "这对兄弟一起踢足球。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrʌðəz/",
+      "us": "/ˈbrʌðərz/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brothers-in-law": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "姐夫；妹夫；内兄；内弟；连襟（brother-in-law 的复数）",
+          "en": "the plural of brother-in-law; the husbands of one's sisters or the brothers of one's spouse"
+        },
+        "sentences": [
+          {
+            "en": "My two brothers-in-law came to dinner last night.",
+            "role": "basic",
+            "zh": "我的两个姐夫昨晚来吃晚饭了。"
+          },
+          {
+            "en": "At the family reunion, my brothers-in-law spent the afternoon fixing the old fence together.",
+            "role": "ext",
+            "zh": "在家庭聚会上，我的姐夫和妹夫一起花了一下午修那道旧篱笆。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbrʌðəz ɪn lɔː/",
+      "us": "/ˈbrʌðərz ɪn lɔː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "broths": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "肉汤，清汤（broth 的复数形式）",
+          "en": "the plural of broth; clear soups made by boiling meat, bones, or vegetables in water"
+        },
+        "sentences": [
+          {
+            "en": "The restaurant serves several hot broths in winter.",
+            "role": "basic",
+            "zh": "这家餐馆在冬天供应几种热汤。"
+          },
+          {
+            "en": "Different broths give the noodles very different flavors, so the cook tastes each one before serving.",
+            "role": "ext",
+            "zh": "不同的汤底会让面条呈现出很不一样的风味，所以厨师在上菜前会逐一品尝。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/brɒθs/",
+      "us": "/brɑːθs/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brought": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "带来；拿来（bring 的过去式和过去分词）",
+          "en": "past tense and past participle of bring; carried or took something to a place or person"
+        },
+        "sentences": [
+          {
+            "en": "She brought a cake to the party.",
+            "role": "basic",
+            "zh": "她带了一个蛋糕去聚会。"
+          },
+          {
+            "en": "The heavy rain brought the outdoor concert to an early end.",
+            "role": "ext",
+            "zh": "大雨使这场户外音乐会提前结束。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/brɔːt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brouhaha": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（由某事引起的）喧嚷，吵闹，骚动",
+          "en": "a noisy and excited reaction or discussion caused by something"
+        },
+        "sentences": [
+          {
+            "en": "The small mistake caused a brouhaha in the office.",
+            "role": "basic",
+            "zh": "这个小错误在办公室里引起了一阵喧嚷。"
+          },
+          {
+            "en": "After the announcement, there was a brouhaha among the fans, with many arguing about the decision online.",
+            "role": "ext",
+            "zh": "公告发布后，粉丝中一片喧嚷，许多人在网上争论这个决定。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbruːhɑːhɑː/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brow": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "眉毛；额头",
+          "en": "the line of hair above the eye, or the forehead"
+        },
+        "sentences": [
+          {
+            "en": "He raised a brow in surprise.",
+            "role": "basic",
+            "zh": "他惊讶地扬了扬眉毛。"
+          },
+          {
+            "en": "She wiped the sweat from her brow after the long run.",
+            "role": "ext",
+            "zh": "长跑之后，她擦去了额头上的汗水。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/braʊ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "browbeat": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "威吓；威逼；恫吓",
+          "en": "to frighten or force someone into doing something by threatening or bullying them"
+        },
+        "sentences": [
+          {
+            "en": "The older boys tried to browbeat him into giving them his lunch money.",
+            "role": "basic",
+            "zh": "那些大男孩试图威逼他把午餐钱交给他们。"
+          },
+          {
+            "en": "The manager was accused of browbeating his staff into working overtime without pay.",
+            "role": "ext",
+            "zh": "这名经理被指责威逼员工无偿加班。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbraʊbiːt/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "browbeaten": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被威逼的；被恐吓的",
+          "en": "frightened or forced into doing something by someone who speaks in an angry or threatening way"
+        },
+        "sentences": [
+          {
+            "en": "The browbeaten boy finally agreed to clean the room.",
+            "role": "basic",
+            "zh": "那个被威逼的男孩最终同意打扫房间。"
+          },
+          {
+            "en": "After months of criticism, she felt browbeaten into accepting the unfair terms.",
+            "role": "ext",
+            "zh": "经过几个月的批评，她感到自己被威逼着接受了不公平的条件。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbraʊbiːtən/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "browbeating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "威吓；欺压；胁迫",
+          "en": "the act of intimidating or bullying someone, especially by harsh or threatening speech"
+        },
+        "sentences": [
+          {
+            "en": "The manager's browbeating made the young worker very nervous.",
+            "role": "basic",
+            "zh": "经理的威吓让这位年轻员工非常紧张。"
+          },
+          {
+            "en": "She refused to accept the browbeating from her colleagues and reported the matter to her supervisor.",
+            "role": "ext",
+            "zh": "她拒绝接受同事的威吓，并把这件事报告给了主管。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbraʊbiːtɪŋ/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "browbeats": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "恐吓；威逼；以严厉言辞迫使（某人）服从",
+          "en": "to frighten or force someone into doing something by using harsh words or a threatening manner"
+        },
+        "sentences": [
+          {
+            "en": "The manager browbeats new staff into working late.",
+            "role": "basic",
+            "zh": "经理威逼新员工加班。"
+          },
+          {
+            "en": "She refused to be browbeaten into signing the contract before she had read it carefully.",
+            "role": "ext",
+            "zh": "她拒绝在仔细阅读合同之前被威逼着签字。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbraʊbiːt/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brown": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "棕色的，褐色的",
+          "en": "having the colour of chocolate or soil"
+        },
+        "sentences": [
+          {
+            "en": "A small brown dog is sleeping by the door.",
+            "role": "basic",
+            "zh": "一只棕色的小狗正在门边睡觉。"
+          },
+          {
+            "en": "During dry periods, grass often turns brown as plants conserve water and reduce their growth.",
+            "role": "ext",
+            "zh": "在干旱时期，植物为了保存水分会减缓生长，草也常因此变成褐色。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "棕色，褐色",
+          "en": "the colour of chocolate or soil"
+        },
+        "sentences": [
+          {
+            "en": "She likes to wear brown in autumn.",
+            "role": "basic",
+            "zh": "她秋天喜欢穿棕色衣服。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/braʊn/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "brown's": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "布朗的（姓氏 Brown 的所有格形式）",
+          "en": "the possessive form of the surname Brown"
+        },
+        "sentences": [
+          {
+            "en": "Brown's bag is on the chair.",
+            "role": "basic",
+            "zh": "布朗的包在椅子上。"
+          },
+          {
+            "en": "Brown's report was praised by the whole team.",
+            "role": "ext",
+            "zh": "布朗的报告受到了整个团队的称赞。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/braʊnz/"
+    },
+    "topic": "uncategorized",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brown-nosing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "谄媚；拍马屁",
+          "en": "the act of flattering someone, especially a superior, to gain favor"
+        },
+        "sentences": [
+          {
+            "en": "His brown-nosing made the other workers angry.",
+            "role": "basic",
+            "zh": "他的谄媚让其他员工很生气。"
+          },
+          {
+            "en": "Constant brown-nosing in meetings can damage a manager's credibility with the team.",
+            "role": "ext",
+            "zh": "在会议上不断拍马屁可能会损害经理在团队中的威信。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbraʊnˌnəʊzɪŋ/",
+      "us": "/ˈbraʊnˌnoʊzɪŋ/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "browned": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "煎得焦黄的；烤成褐色的",
+          "en": "cooked until the surface is brown"
+        },
+        "sentences": [
+          {
+            "en": "The chicken is browned on both sides.",
+            "role": "basic",
+            "zh": "鸡肉两面都煎得焦黄。"
+          },
+          {
+            "en": "Add the browned onions to the soup and simmer for ten minutes.",
+            "role": "ext",
+            "zh": "把煎至焦黄的洋葱加入汤中，再小火炖十分钟。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/braʊnd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "browner": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更棕的；更褐的（brown 的比较级）",
+          "en": "more brown in color; comparative of brown"
+        },
+        "sentences": [
+          {
+            "en": "This bread is browner than that one.",
+            "role": "basic",
+            "zh": "这个面包比那个更棕。"
+          },
+          {
+            "en": "After a week in the sun, his skin looked much browner than before.",
+            "role": "ext",
+            "zh": "晒了一周太阳后，他的皮肤看起来比以前棕多了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbraʊnə/",
+      "us": "/ˈbraʊnɚ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brownest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最棕色的；最褐色的（brown 的最高级）",
+          "en": "superlative of brown; having the most brown color"
+        },
+        "sentences": [
+          {
+            "en": "This is the brownest leaf in the pile.",
+            "role": "basic",
+            "zh": "这是那堆叶子里最棕的一片。"
+          },
+          {
+            "en": "Among all the autumn leaves on the path, the one near the gate was the brownest.",
+            "role": "ext",
+            "zh": "小路旁所有秋叶中，靠近大门的那片颜色最棕。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbraʊnɪst/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brownfield": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "棕色地带（指城镇中曾经兴建过房屋或工厂而现今废弃不用的土地）",
+          "en": "land in a town or city that was previously used for buildings or industry and is now abandoned or unused"
+        },
+        "sentences": [
+          {
+            "en": "The old factory site is a brownfield.",
+            "role": "basic",
+            "zh": "那个旧厂址是一块棕色地带。"
+          },
+          {
+            "en": "The city plans to turn the brownfield into a public park.",
+            "role": "ext",
+            "zh": "该市计划把这块棕色地带改造成公园。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbraʊnfiːld/"
+    },
+    "topic": "city",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brownie": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "布朗尼；巧克力蛋糕",
+          "en": "a small, rich chocolate cake, often cut into squares"
+        },
+        "sentences": [
+          {
+            "en": "I ate a brownie after lunch.",
+            "role": "basic",
+            "zh": "午饭后我吃了一块布朗尼。"
+          },
+          {
+            "en": "She baked a tray of brownies for the school bake sale.",
+            "role": "ext",
+            "zh": "她烤了一盘布朗尼，用于学校的烘焙义卖。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbraʊni/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brownies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "女童子军（brownie 的复数）",
+          "en": "girls who are members of the Brownies, the youngest section of the Girl Guides"
+        },
+        "sentences": [
+          {
+            "en": "The brownies meet at the school every Friday.",
+            "role": "basic",
+            "zh": "女童子军每周五在学校集合。"
+          },
+          {
+            "en": "After the hike, the brownies earned a badge for helping clean up the park.",
+            "role": "ext",
+            "zh": "徒步之后，女童子军因为帮忙清理公园而获得了一枚徽章。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbraʊniz/"
+    },
+    "topic": "society",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "browning": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（食物的）褐变；变褐",
+          "en": "the process of turning brown, especially of food"
+        },
+        "sentences": [
+          {
+            "en": "Browning happens when you cook meat.",
+            "role": "basic",
+            "zh": "烹饪肉类时会发生褐变。"
+          },
+          {
+            "en": "The browning of the apple slices was caused by exposure to air.",
+            "role": "ext",
+            "zh": "苹果片变褐是因为暴露在空气中。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbraʊnɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brownish": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "略带棕色（或褐色）的",
+          "en": "slightly brown in color"
+        },
+        "sentences": [
+          {
+            "en": "The leaves are brownish in autumn.",
+            "role": "basic",
+            "zh": "秋天时这些叶子略带褐色。"
+          },
+          {
+            "en": "The water in the pond looked brownish after the heavy rain.",
+            "role": "ext",
+            "zh": "大雨过后，池塘里的水看起来略带褐色。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbraʊnɪʃ/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "browns": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "棕色；褐色（brown 的复数）",
+          "en": "the plural of brown; brown colors or brown things"
+        },
+        "sentences": [
+          {
+            "en": "The leaves turn browns and reds in autumn.",
+            "role": "basic",
+            "zh": "秋天树叶变成棕色和红色。"
+          },
+          {
+            "en": "The artist mixed several browns to paint the old wooden door.",
+            "role": "ext",
+            "zh": "画家调了几种棕色来画那扇旧木门。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/braʊnz/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brownstone": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（美国19世纪建造的）褐沙石房屋",
+          "en": "a house built of brown stone, especially one built in the US in the 19th century"
+        },
+        "sentences": [
+          {
+            "en": "They live in an old brownstone near the park.",
+            "role": "basic",
+            "zh": "他们住在公园附近一栋古老的褐沙石房屋里。"
+          },
+          {
+            "en": "The narrow brownstone has been carefully restored, with its original wooden staircase and fireplaces still intact.",
+            "role": "ext",
+            "zh": "这栋狭窄的褐沙石房屋经过精心修复，原有的木楼梯和壁炉仍完好无损。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbraʊnstəʊn/",
+      "us": "/ˈbraʊnstoʊn/"
+    },
+    "topic": "city",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brownstones": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "褐砂石建筑（尤指纽约市的）",
+          "en": "houses built with brown sandstone, especially in New York City"
+        },
+        "sentences": [
+          {
+            "en": "The street is lined with old brownstones.",
+            "role": "basic",
+            "zh": "这条街两旁排列着古老的褐砂石建筑。"
+          },
+          {
+            "en": "Many brownstones in New York City have been carefully restored and are now expensive family homes.",
+            "role": "ext",
+            "zh": "纽约市的许多褐砂石建筑经过精心修复，如今已成为昂贵的家庭住宅。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbraʊnˌstəʊnz/",
+      "us": "/ˈbraʊnˌstoʊnz/"
+    },
+    "topic": "city",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "brows": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "眉毛（brow 的复数）；额头",
+          "en": "the plural of brow; the eyebrows or the forehead"
+        },
+        "sentences": [
+          {
+            "en": "She raised her brows in surprise.",
+            "role": "basic",
+            "zh": "她惊讶地扬起了眉毛。"
+          },
+          {
+            "en": "He frowned, drawing his brows together as he read the letter.",
+            "role": "ext",
+            "zh": "他读信时皱起眉头，双眉紧锁。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/braʊz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "browse": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "浏览；随便看看",
+          "en": "to look at things in a relaxed way without a particular purpose"
+        },
+        "sentences": [
+          {
+            "en": "Shoppers browse the books without buying any.",
+            "role": "basic",
+            "zh": "购物者浏览书籍，但什么也没买。"
+          },
+          {
+            "en": "I spent the afternoon browsing through old magazines at the library.",
+            "role": "ext",
+            "zh": "我在图书馆翻看旧杂志度过了一个下午。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/braʊz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "browsed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "浏览；随便翻阅",
+          "en": "to look through information, pages, or goods quickly without a specific purpose"
+        },
+        "sentences": [
+          {
+            "en": "I browsed the internet for an hour last night.",
+            "role": "basic",
+            "zh": "我昨晚在网上浏览了一个小时。"
+          },
+          {
+            "en": "She browsed the shelves for a birthday present for her sister.",
+            "role": "ext",
+            "zh": "她在货架间浏览，想给妹妹挑一份生日礼物。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/braʊz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "browser": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "浏览器；浏览（书本等）的人",
+          "en": "a computer program used to view websites; a person who looks through books or goods casually"
+        },
+        "sentences": [
+          {
+            "en": "I use a browser to check my email.",
+            "role": "basic",
+            "zh": "我用浏览器查看电子邮件。"
+          },
+          {
+            "en": "If the page does not load, try opening it in a different browser.",
+            "role": "ext",
+            "zh": "如果页面无法加载，试着用另一个浏览器打开它。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbraʊzə(r)/",
+      "us": "/ˈbraʊzər/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "browsers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "浏览器",
+          "en": "a computer program used to view websites"
+        },
+        "sentences": [
+          {
+            "en": "I use a browser to read the news online.",
+            "role": "basic",
+            "zh": "我用浏览器在线阅读新闻。"
+          },
+          {
+            "en": "Before installing the extension, make sure your browser is up to date.",
+            "role": "ext",
+            "zh": "安装扩展程序前，请确保你的浏览器是最新版本。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbraʊzə(r)/",
+      "us": "/ˈbraʊzər/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "browses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "浏览；随便翻阅",
+          "en": "to look through information, pages, or goods quickly without a specific purpose"
+        },
+        "sentences": [
+          {
+            "en": "She browses the internet every morning.",
+            "role": "basic",
+            "zh": "她每天早上浏览互联网。"
+          },
+          {
+            "en": "While waiting for the train, he browsed a few news websites on his phone.",
+            "role": "ext",
+            "zh": "等火车时，他用手机浏览了几个新闻网站。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/braʊz/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "browsing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "浏览；翻阅",
+          "en": "the act of looking through information, pages, or goods without a specific purpose"
+        },
+        "sentences": [
+          {
+            "en": "Browsing the internet is a common way to relax.",
+            "role": "basic",
+            "zh": "上网浏览是一种常见的放松方式。"
+          },
+          {
+            "en": "She spent the afternoon browsing through old photo albums before deciding which pictures to scan.",
+            "role": "ext",
+            "zh": "她花了一下午翻阅旧相册，然后才决定扫描哪些照片。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbraʊzɪŋ/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

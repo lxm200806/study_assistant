@@ -444,7 +444,7 @@ let syllableToken = 0
 function syllablePhonetics(word: Vocabulary, count: number): string[] {
   const raw = String(word.syllables?.uk || word.syllables?.us || '').trim()
   if (!raw) return []
-  const parts = raw.split('-').map(part => part.trim()).filter(Boolean)
+  const parts = (raw.includes('·') ? raw.split('·') : raw.split('-')).map(part => part.trim()).filter(Boolean)
   return parts.length === count ? parts : []
 }
 

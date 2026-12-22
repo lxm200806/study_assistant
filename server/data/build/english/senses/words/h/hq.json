@@ -1,0 +1,92 @@
+{
+  "h.q": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "总部；司令部（=headquarters）",
+          "en": "abbreviation for headquarters"
+        },
+        "sentences": [
+          {
+            "en": "The company's H.Q. is in Shanghai.",
+            "role": "basic",
+            "zh": "这家公司的总部在上海。"
+          },
+          {
+            "en": "The police sent the report to their H.Q. before the meeting.",
+            "role": "ext",
+            "zh": "警方在会议前把报告送到了他们的总部。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌeɪtʃ ˈkjuː/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hq": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "总部；司令部（headquarters 的缩写）",
+          "en": "abbreviation for headquarters: the main office or central command of an organization"
+        },
+        "sentences": [
+          {
+            "en": "The company's HQ is in Shanghai.",
+            "role": "basic",
+            "zh": "这家公司的总部在上海。"
+          },
+          {
+            "en": "Reporters gathered outside the police HQ after the announcement.",
+            "role": "ext",
+            "zh": "公告发布后，记者们聚集在警察总部外。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌeɪtʃ ˈkjuː/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hqs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "总部（headquarters 的非正式缩写）",
+          "en": "informal abbreviation for headquarters"
+        },
+        "sentences": [
+          {
+            "en": "The company's hqs are in Shanghai.",
+            "role": "basic",
+            "zh": "这家公司的总部在上海。"
+          },
+          {
+            "en": "After the merger, the two firms agreed to move their hqs to the same city.",
+            "role": "ext",
+            "zh": "合并后，两家公司同意把总部迁到同一座城市。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌeɪtʃ kjuː ˈes/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

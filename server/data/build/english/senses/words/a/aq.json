@@ -1,0 +1,650 @@
+{
+  "aqua": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "水绿色；浅蓝绿色",
+          "en": "a light blue-green color"
+        },
+        "sentences": [
+          {
+            "en": "She painted the wall aqua.",
+            "role": "basic",
+            "zh": "她把墙刷成了水绿色。"
+          },
+          {
+            "en": "The hotel's aqua curtains made the room feel bright and calm.",
+            "role": "ext",
+            "zh": "酒店的水绿色窗帘让房间显得明亮又宁静。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈækwə/",
+      "us": "/ˈækwə, ˈɑːkwə/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aquaculture": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "水产养殖",
+          "en": "the farming of fish, shellfish, and other aquatic animals or plants"
+        },
+        "sentences": [
+          {
+            "en": "Aquaculture is important for food production.",
+            "role": "basic",
+            "zh": "水产养殖对粮食生产很重要。"
+          },
+          {
+            "en": "The government is investing in aquaculture to support coastal communities.",
+            "role": "ext",
+            "zh": "政府正在投资水产养殖，以支持沿海社区。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈækwəkʌltʃə(r)/",
+      "us": "/ˈækwəˌkʌltʃɚ/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aquamarine": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "海蓝宝石；蓝绿色，海蓝色",
+          "en": "a pale blue-green gemstone; a pale blue-green color"
+        },
+        "sentences": [
+          {
+            "en": "She wore a ring with a small aquamarine stone.",
+            "role": "basic",
+            "zh": "她戴着一枚镶有小海蓝宝石的戒指。"
+          },
+          {
+            "en": "The sea near the island was a clear aquamarine, and the color seemed to change with the light.",
+            "role": "ext",
+            "zh": "岛屿附近的海水呈清澈的海蓝色，颜色似乎随着光线而变化。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌækwəməˈriːn/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aquamarines": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "海蓝宝石（aquamarine 的复数形式），浅蓝绿色的宝石",
+          "en": "plural of aquamarine; pale blue-green gemstones"
+        },
+        "sentences": [
+          {
+            "en": "She wore a necklace with three aquamarines.",
+            "role": "basic",
+            "zh": "她戴着一条镶有三颗海蓝宝石的项链。"
+          },
+          {
+            "en": "The jeweler displayed several aquamarines in a glass case, noting that their pale blue-green color made them popular for spring jewelry.",
+            "role": "ext",
+            "zh": "珠宝商在玻璃柜里展示了几颗海蓝宝石，并指出它们浅蓝绿色的色泽使其在春季珠宝中很受欢迎。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌækwəməˈriːnz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aquaphobia": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "恐水症；对水的强烈恐惧",
+          "en": "an extreme fear of water"
+        },
+        "sentences": [
+          {
+            "en": "Aquaphobia makes it hard for her to swim.",
+            "role": "basic",
+            "zh": "恐水症使她很难游泳。"
+          },
+          {
+            "en": "Because of his aquaphobia, he avoids pools and beaches, even on hot summer days.",
+            "role": "ext",
+            "zh": "由于恐水症，即使在炎热的夏日，他也避开游泳池和海滩。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌækwəˈfəʊbiə/",
+      "us": "/ˌækwəˈfoʊbiə/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aquaplane": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "滑水板",
+          "en": "a board used for riding on water while being pulled by a boat"
+        },
+        "sentences": [
+          {
+            "en": "He stood on an aquaplane behind the boat.",
+            "role": "basic",
+            "zh": "他站在船后的滑水板上。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "乘滑水板滑水；在潮湿路面上打滑",
+          "en": "to ride on an aquaplane; (of a vehicle) to slide on a wet road"
+        },
+        "sentences": [
+          {
+            "en": "The car began to aquaplane on the wet road.",
+            "role": "basic",
+            "zh": "汽车在湿滑的路面上开始打滑。"
+          },
+          {
+            "en": "Drivers should slow down when it rains, because a car can easily aquaplane and lose control.",
+            "role": "ext",
+            "zh": "下雨时司机应该减速，因为汽车很容易打滑并失去控制。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈækwəpleɪn/",
+      "us": "/ˈɑːkwəpleɪn/"
+    },
+    "topic": "sport",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aquaria": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "水族馆；水族箱（aquarium 的复数）",
+          "en": "plural of aquarium: tanks or buildings where fish and other water animals are kept"
+        },
+        "sentences": [
+          {
+            "en": "The city has two large aquaria.",
+            "role": "basic",
+            "zh": "这座城市有两个大型水族馆。"
+          },
+          {
+            "en": "Visitors can learn about marine life at the aquaria in the science museum.",
+            "role": "ext",
+            "zh": "游客可以在科学博物馆的水族馆里了解海洋生物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˈkweəriə/",
+      "us": "/əˈkweriə/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aquarist": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "水族爱好者；水族馆管理员",
+          "en": "a person who keeps fish in an aquarium, or who looks after an aquarium"
+        },
+        "sentences": [
+          {
+            "en": "My uncle is an aquarist and keeps many fish at home.",
+            "role": "basic",
+            "zh": "我叔叔是个水族爱好者，在家里养了很多鱼。"
+          },
+          {
+            "en": "As an experienced aquarist, she checks the water quality in her tank every week.",
+            "role": "ext",
+            "zh": "作为一名经验丰富的水族爱好者，她每周都会检查鱼缸的水质。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˈkweərɪst/",
+      "us": "/əˈkwerɪst/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aquarium": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "水族箱；水族馆",
+          "en": "a glass container or building where fish and water plants are kept"
+        },
+        "sentences": [
+          {
+            "en": "Colorful fish swim in the aquarium.",
+            "role": "basic",
+            "zh": "色彩斑斓的鱼在水族箱里游来游去。"
+          },
+          {
+            "en": "A well-managed aquarium can teach visitors about marine ecosystems and encourage greater concern for ocean conservation.",
+            "role": "ext",
+            "zh": "管理良好的水族馆可以让游客了解海洋生态系统，并促使他们更加关注海洋保护。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˈkweəriəm/",
+      "us": "/əˈkweriəm/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "aquariums": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "水族馆；鱼缸（aquarium 的复数）",
+          "en": "plural of aquarium: places where fish and other water animals are kept for people to see, or glass tanks for keeping fish"
+        },
+        "sentences": [
+          {
+            "en": "We visited two aquariums on our school trip.",
+            "role": "basic",
+            "zh": "我们在学校旅行中参观了两家水族馆。"
+          },
+          {
+            "en": "Modern aquariums often teach visitors about protecting ocean life.",
+            "role": "ext",
+            "zh": "现代水族馆常常向参观者宣传保护海洋生物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˈkweəriəmz/",
+      "us": "/əˈkweriəmz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aquarius": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "宝瓶座；宝瓶宫；属宝瓶座的人",
+          "en": "the eleventh sign of the zodiac, or a person born under this sign"
+        },
+        "sentences": [
+          {
+            "en": "My sister is an Aquarius.",
+            "role": "basic",
+            "zh": "我姐姐是宝瓶座。"
+          },
+          {
+            "en": "People born between January 20 and February 18 are often called Aquarius.",
+            "role": "ext",
+            "zh": "1月20日至2月18日之间出生的人通常被称为宝瓶座。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˈkweəriəs/",
+      "us": "/əˈkweriəs/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aquatic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "水生的；水栖的；与水有关的",
+          "en": "living or growing in water; relating to water"
+        },
+        "sentences": [
+          {
+            "en": "Fish are aquatic animals.",
+            "role": "basic",
+            "zh": "鱼是水生动物。"
+          },
+          {
+            "en": "The park has a large aquatic garden with many water plants.",
+            "role": "ext",
+            "zh": "这个公园有一个很大的水生植物园，里面有许多水生植物。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "水生植物（或动物）；水上运动（常用复数 aquatics）",
+          "en": "an aquatic plant or animal; (aquatics) water sports"
+        },
+        "sentences": [
+          {
+            "en": "The aquarium keeps several aquatics in separate tanks.",
+            "role": "basic",
+            "zh": "水族馆把几种水生生物分别养在不同的水槽里。"
+          },
+          {
+            "en": "She won two medals in aquatics at the national games.",
+            "role": "ext",
+            "zh": "她在全国运动会的水上项目中获得了两枚奖牌。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˈkwætɪk/",
+      "us": "/əˈkwɑːtɪk/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aquatics": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "水上运动（总称）",
+          "en": "sports and activities that take place in or on water"
+        },
+        "sentences": [
+          {
+            "en": "Aquatics includes swimming and diving.",
+            "role": "basic",
+            "zh": "水上运动包括游泳和跳水。"
+          },
+          {
+            "en": "The school's aquatics program offers swimming lessons for beginners and advanced training for competitive swimmers.",
+            "role": "ext",
+            "zh": "学校的水上运动项目为初学者提供游泳课程，也为竞技游泳者提供进阶训练。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈkwætɪks/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aqueduct": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "高架渠；渡槽；导水管",
+          "en": "a structure built to carry water over long distances, especially across valleys or roads"
+        },
+        "sentences": [
+          {
+            "en": "The old aqueduct still carries water to the town.",
+            "role": "basic",
+            "zh": "这座古老的高架渠仍然把水输送到镇上。"
+          },
+          {
+            "en": "Engineers repaired the stone aqueduct so that clean water could flow across the valley again.",
+            "role": "ext",
+            "zh": "工程师修复了这座石制高架渠，使干净的水能够再次流经山谷。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈækwɪdʌkt/"
+    },
+    "topic": "city",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aqueducts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "输水道；引水渠；高架渠",
+          "en": "a channel or pipe built to carry water over a long distance, often raised on arches"
+        },
+        "sentences": [
+          {
+            "en": "The old aqueducts carried water to the city.",
+            "role": "basic",
+            "zh": "这些古老的引水渠把水输送到城市。"
+          },
+          {
+            "en": "Roman engineers built aqueducts across valleys to supply towns with fresh water.",
+            "role": "ext",
+            "zh": "罗马工程师修建引水渠跨越山谷，为城镇供应淡水。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈækwɪdʌkt/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aqueous": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "水的；含水的；水质的",
+          "en": "of, containing, or relating to water"
+        },
+        "sentences": [
+          {
+            "en": "The scientist prepared an aqueous solution in the lab.",
+            "role": "basic",
+            "zh": "科学家在实验室里配制了一种水溶液。"
+          },
+          {
+            "en": "Aqueous solutions are widely used in chemistry experiments because water is a common solvent.",
+            "role": "ext",
+            "zh": "水溶液在化学实验中被广泛使用，因为水是一种常见的溶剂。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈeɪkwiəs/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aquifer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "地下蓄水层；含水层",
+          "en": "a layer of rock or soil underground that can hold and supply water"
+        },
+        "sentences": [
+          {
+            "en": "The town gets most of its water from an aquifer.",
+            "role": "basic",
+            "zh": "这个镇的大部分用水来自地下含水层。"
+          },
+          {
+            "en": "Overpumping the aquifer has caused the water level to drop sharply.",
+            "role": "ext",
+            "zh": "过度抽取含水层导致水位急剧下降。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈækwɪfə(r)/",
+      "us": "/ˈækwəfɚ/"
+    },
+    "topic": "environment",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aquifers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "含水层（地下可储存和输送水的岩层或沉积层）",
+          "en": "a layer of rock or sediment underground that can hold and carry water"
+        },
+        "sentences": [
+          {
+            "en": "Many towns get their drinking water from aquifers.",
+            "role": "basic",
+            "zh": "许多城镇从含水层获取饮用水。"
+          },
+          {
+            "en": "Overpumping can drain an aquifer faster than rainfall can refill it.",
+            "role": "ext",
+            "zh": "过度抽水可能使含水层的耗竭速度快于降雨补给速度。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈækwɪfə(r)/",
+      "us": "/ˈækwɪfər/"
+    },
+    "topic": "environment",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aquiline": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鹰钩状的；像鹰的（常形容鼻子）",
+          "en": "curved like an eagle's beak, especially of a nose"
+        },
+        "sentences": [
+          {
+            "en": "The old man had an aquiline nose.",
+            "role": "basic",
+            "zh": "那位老人长着一个鹰钩鼻。"
+          },
+          {
+            "en": "In the portrait, her aquiline profile gave her a striking, almost noble appearance.",
+            "role": "ext",
+            "zh": "在肖像画中，她鹰钩状的侧脸使她显得格外醒目，近乎高贵。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈækwɪlaɪn/",
+      "us": "/ˈækwəlaɪn/"
+    },
+    "topic": "daily",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aquiver": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "颤抖的；微微颤动的",
+          "en": "trembling or shaking slightly, especially with excitement or emotion"
+        },
+        "sentences": [
+          {
+            "en": "Her hands were aquiver as she opened the letter.",
+            "role": "basic",
+            "zh": "她打开信时，双手微微颤抖。"
+          },
+          {
+            "en": "The leaves were aquiver in the evening breeze, and the whole garden seemed to whisper.",
+            "role": "ext",
+            "zh": "树叶在晚风中轻轻颤动，整个花园仿佛在低语。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˈkwɪvə(r)/",
+      "us": "/əˈkwɪvər/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

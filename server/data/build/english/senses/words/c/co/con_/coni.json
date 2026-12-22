@@ -1,0 +1,151 @@
+{
+  "conical": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "圆锥形的；圆锥状的",
+          "en": "shaped like a cone"
+        },
+        "sentences": [
+          {
+            "en": "The tent has a conical roof.",
+            "role": "basic",
+            "zh": "这顶帐篷有一个圆锥形的顶。"
+          },
+          {
+            "en": "The scientist used a conical flask to hold the liquid during the experiment.",
+            "role": "ext",
+            "zh": "科学家在实验中使用锥形瓶盛放液体。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkɒnɪkl/",
+      "us": "/ˈkɑːnɪkl/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "conifer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "针叶树",
+          "en": "a tree that has needle-shaped leaves and produces cones"
+        },
+        "sentences": [
+          {
+            "en": "A pine tree is a conifer.",
+            "role": "basic",
+            "zh": "松树是一种针叶树。"
+          },
+          {
+            "en": "Many conifers keep their green needles through the winter, which helps them survive in cold mountain areas.",
+            "role": "ext",
+            "zh": "许多针叶树在冬天仍保留绿色针叶，这有助于它们在寒冷的山区生存。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkɒnɪfə(r)/",
+      "us": "/ˈkɑnɪfə(r)/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "coniferous": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "针叶树的；结球果的",
+          "en": "relating to or producing cones; (of trees) bearing cones, such as pines and firs"
+        },
+        "sentences": [
+          {
+            "en": "Pine trees are coniferous trees.",
+            "role": "basic",
+            "zh": "松树是针叶树。"
+          },
+          {
+            "en": "The northern part of the country is covered by coniferous forests that stay green all year round.",
+            "role": "ext",
+            "zh": "该国北部覆盖着常绿的针叶林。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kəˈnɪfərəs/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "conifers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "针叶树（复数）",
+          "en": "trees that produce cones and usually have needle-like leaves"
+        },
+        "sentences": [
+          {
+            "en": "Conifers stay green in winter.",
+            "role": "basic",
+            "zh": "针叶树在冬天仍然保持绿色。"
+          },
+          {
+            "en": "Many conifers grow in cold mountain areas, where their needle-like leaves help them survive the winter.",
+            "role": "ext",
+            "zh": "许多针叶树生长在寒冷的山区，它们针状的叶子有助于度过冬天。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkɒnɪfəz/",
+      "us": "/ˈkɑːnɪfərz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "coningsby": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "科宁斯比（英国地名）",
+          "en": "Coningsby, a village in Lincolnshire, England"
+        },
+        "sentences": [
+          {
+            "en": "Coningsby is a village in England.",
+            "role": "basic",
+            "zh": "科宁斯比是英格兰的一个村庄。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkɒnɪŋzbiː/",
+      "us": "/ˈkɑːnɪŋzbiː/"
+    },
+    "topic": "travel",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "eh": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（表示疑问、惊奇或请求确认）啊；嗯；是吧",
+          "en": "used to express surprise, doubt, or to ask for confirmation"
+        },
+        "sentences": [
+          {
+            "en": "Eh, what did you say?",
+            "role": "basic",
+            "zh": "啊，你说什么？"
+          },
+          {
+            "en": "You're coming to the party, eh?",
+            "role": "ext",
+            "zh": "你要来参加聚会，是吧？"
+          }
+        ],
+        "pos": "int."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/eɪ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

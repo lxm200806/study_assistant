@@ -1,0 +1,95 @@
+{
+  "other planets": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "其他行星",
+          "en": "planets other than the one being discussed, especially Earth"
+        },
+        "sentences": [
+          {
+            "en": "Scientists are looking for life on other planets.",
+            "role": "basic",
+            "zh": "科学家们正在其他行星上寻找生命。"
+          },
+          {
+            "en": "With better telescopes, astronomers can now study the atmospheres of other planets in greater detail.",
+            "role": "ext",
+            "zh": "借助更好的望远镜，天文学家现在能够更详细地研究其他行星的大气层。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʌðə ˈplænɪts/",
+      "us": "/ˈʌðər ˈplænɪts/"
+    },
+    "topic": "science",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "other shoe": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指等待的）另一件坏事；另一个问题（常用于 wait for the other shoe to drop）",
+          "en": "the next bad thing or problem that is expected to happen, especially in the phrase 'wait for the other shoe to drop'"
+        },
+        "sentences": [
+          {
+            "en": "Everyone waited for the other shoe to drop after the company announced the bad news.",
+            "role": "basic",
+            "zh": "公司宣布坏消息后，大家都在等着另一只靴子落地。"
+          },
+          {
+            "en": "When the first delay was announced, the team knew it was only a matter of time before the other shoe dropped.",
+            "role": "ext",
+            "zh": "第一次延误公布时，团队就知道另一件坏事迟早会发生。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʌðər ʃuː/",
+      "us": "/ˈʌðər ʃu/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "other than": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "除了…以外；不包括",
+          "en": "except for; apart from"
+        },
+        "sentences": [
+          {
+            "en": "No one other than Tom knows the answer.",
+            "role": "basic",
+            "zh": "除了汤姆，没有人知道答案。"
+          },
+          {
+            "en": "The shop is open every day other than Sunday.",
+            "role": "ext",
+            "zh": "这家商店除星期日外每天都营业。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʌðə ðæn/",
+      "us": "/ˈʌðər ðæn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

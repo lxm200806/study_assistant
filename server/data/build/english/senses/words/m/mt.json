@@ -1,0 +1,87 @@
+{
+  "mt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "山；峰（Mountain）",
+          "en": "abbreviation for Mountain, used especially in place names"
+        },
+        "sentences": [
+          {
+            "en": "Mt. Fuji is a famous mountain in Japan.",
+            "role": "basic",
+            "zh": "富士山是日本著名的山。"
+          },
+          {
+            "en": "The map marks Mt. Rainier near the western coast.",
+            "role": "ext",
+            "zh": "地图上标出了西海岸附近的雷尼尔山。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌemˈtiː/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "山脉（mountains 的缩写）",
+          "en": "abbreviation for mountains"
+        },
+        "sentences": [
+          {
+            "en": "The map shows the Rocky Mts in the west.",
+            "role": "basic",
+            "zh": "这张地图显示了西部的落基山脉。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌem tiː ˈes/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mtv": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "音乐电视（Music Television，美国音乐电视频道）",
+          "en": "Music Television, a US television channel known for music videos and entertainment programs"
+        },
+        "sentences": [
+          {
+            "en": "MTV is a famous music television channel.",
+            "role": "basic",
+            "zh": "MTV 是一个著名的音乐电视频道。"
+          },
+          {
+            "en": "Many young people in the 1980s watched MTV to discover new bands and music videos.",
+            "role": "ext",
+            "zh": "20世纪80年代，许多年轻人通过观看 MTV 来发现新乐队和音乐视频。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌem tiː ˈviː/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

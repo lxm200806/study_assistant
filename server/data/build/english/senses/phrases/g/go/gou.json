@@ -1,0 +1,126 @@
+{
+  "go up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "上升；增长",
+          "en": "to rise or increase in amount, level, or price"
+        },
+        "sentences": [
+          {
+            "en": "The price of milk has gone up again.",
+            "role": "basic",
+            "zh": "牛奶的价格又上涨了。"
+          },
+          {
+            "en": "As the sun went up, the temperature began to rise quickly.",
+            "role": "ext",
+            "zh": "随着太阳升起，气温开始迅速上升。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ ʌp/",
+      "us": "/ɡoʊ ʌp/"
+    },
+    "topic": "economy",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "go up so early": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "这么早就上去；这么早上去",
+          "en": "to go up (to a higher place) so early"
+        },
+        "sentences": [
+          {
+            "en": "Don't go up so early; the show starts at eight.",
+            "role": "basic",
+            "zh": "别这么早就上去，演出八点才开始。"
+          },
+          {
+            "en": "If you go up so early, you'll have to wait a long time before the meeting begins.",
+            "role": "ext",
+            "zh": "如果你这么早就上去，会议开始前你得等很久。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ ʌp səʊ ˈɜːli/",
+      "us": "/ɡoʊ ʌp soʊ ˈɜːrli/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "go up to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "走上前去；前往",
+          "en": "to move toward someone or something; to go as far as a place"
+        },
+        "sentences": [
+          {
+            "en": "She went up to the teacher to ask a question.",
+            "role": "basic",
+            "zh": "她走上前去向老师提问。"
+          },
+          {
+            "en": "After the meeting, he went up to the manager and thanked her for the advice.",
+            "role": "ext",
+            "zh": "会议结束后，他走到经理面前，感谢她的建议。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ ʌp tuː/",
+      "us": "/ɡoʊ ʌp tuː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "go upstairs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "上楼",
+          "en": "to move to a higher floor of a building"
+        },
+        "sentences": [
+          {
+            "en": "Let's go upstairs and see the bedrooms.",
+            "role": "basic",
+            "zh": "我们上楼去看看卧室吧。"
+          },
+          {
+            "en": "After dinner, the children went upstairs to finish their homework.",
+            "role": "ext",
+            "zh": "晚饭后，孩子们上楼去完成作业。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ ˌʌpˈsteəz/",
+      "us": "/ɡoʊ ˌʌpˈsterz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

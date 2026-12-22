@@ -1,0 +1,81 @@
+{
+  "p.a.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "每年（per annum 的缩写，常用于价格、利率等）",
+          "en": "per annum; every year (used especially after amounts of money or rates)"
+        },
+        "sentences": [
+          {
+            "en": "The rent is $12,000 p.a.",
+            "role": "basic",
+            "zh": "租金是每年 12,000 美元。"
+          },
+          {
+            "en": "The bank offers a savings account with an interest rate of 3% p.a.",
+            "role": "ext",
+            "zh": "这家银行提供年利率为 3% 的储蓄账户。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌpiː ˈeɪ/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pa": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "私人助理（personal assistant）",
+          "en": "abbreviation for personal assistant"
+        },
+        "sentences": [
+          {
+            "en": "She works as a PA for a busy manager.",
+            "role": "basic",
+            "zh": "她给一位忙碌的经理当私人助理。"
+          },
+          {
+            "en": "The PA arranged the meeting and booked the flights.",
+            "role": "ext",
+            "zh": "私人助理安排了会议并预订了航班。"
+          }
+        ],
+        "pos": "abbr."
+      },
+      {
+        "meaning": {
+          "zh": "爸爸（口语）",
+          "en": "father (informal)"
+        },
+        "sentences": [
+          {
+            "en": "Pa is cooking dinner tonight.",
+            "role": "basic",
+            "zh": "爸爸今晚做晚饭。"
+          },
+          {
+            "en": "When I was a child, Pa often told us stories after dinner.",
+            "role": "ext",
+            "zh": "我小时候，爸爸常在晚饭后给我们讲故事。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pɑː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

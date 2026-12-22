@@ -1,0 +1,458 @@
+{
+  "max": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最高的；最多的；最大限度的",
+          "en": "highest or greatest possible; maximum"
+        },
+        "sentences": [
+          {
+            "en": "The max speed of this car is 200 kilometers per hour.",
+            "role": "basic",
+            "zh": "这辆车的最高速度是每小时200公里。"
+          },
+          {
+            "en": "To save money, we set a max budget of 500 yuan for the trip.",
+            "role": "ext",
+            "zh": "为了省钱，我们为这次旅行设定了500元的最高预算。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "最大量；最大限度",
+          "en": "the greatest amount or number possible"
+        },
+        "sentences": [
+          {
+            "en": "The temperature reached a max of 35 degrees today.",
+            "role": "basic",
+            "zh": "今天气温最高达到35度。"
+          },
+          {
+            "en": "The elevator can hold a max of eight people at a time.",
+            "role": "ext",
+            "zh": "这部电梯一次最多能容纳八个人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/mæks/"
+    },
+    "topic": "uncategorized",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "max.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最大值；最大限度（maximum 的缩写）",
+          "en": "the greatest amount, number, or degree possible (short for maximum)"
+        },
+        "sentences": [
+          {
+            "en": "The max. speed on this road is 60 km/h.",
+            "role": "basic",
+            "zh": "这条路的最高限速是每小时60公里。"
+          },
+          {
+            "en": "Please write your name and the max. number of people you can bring.",
+            "role": "ext",
+            "zh": "请写下你的名字以及你最多能带的人数。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/mæks/"
+    },
+    "topic": "uncategorized",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maxi": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "长款的；大号的",
+          "en": "long, especially of a skirt or dress; large in size"
+        },
+        "sentences": [
+          {
+            "en": "She wore a maxi dress to the party.",
+            "role": "basic",
+            "zh": "她穿了一条长款连衣裙去参加聚会。"
+          },
+          {
+            "en": "The shop sells maxi skirts in several bright colors.",
+            "role": "ext",
+            "zh": "这家店出售几种亮色的长款半身裙。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "长款服装；大号物品",
+          "en": "a long garment, especially a maxi skirt or dress; a large size"
+        },
+        "sentences": [
+          {
+            "en": "This maxi is too long for me.",
+            "role": "basic",
+            "zh": "这件长款衣服对我来说太长了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmæksi/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maxim": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "格言；箴言",
+          "en": "a short statement expressing a general truth or rule of conduct"
+        },
+        "sentences": [
+          {
+            "en": "Honesty is a useful maxim.",
+            "role": "basic",
+            "zh": "诚实是一条有用的格言。"
+          },
+          {
+            "en": "The old maxim “practice makes perfect” still applies to language learning.",
+            "role": "ext",
+            "zh": "“熟能生巧”这句古老格言仍然适用于语言学习。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmæksɪm/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "maximal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最大限度的；最大的",
+          "en": "as great or as much as possible; of the greatest possible amount or degree"
+        },
+        "sentences": [
+          {
+            "en": "The team worked with maximal effort to finish the project on time.",
+            "role": "basic",
+            "zh": "团队尽了最大努力，按时完成了项目。"
+          },
+          {
+            "en": "To achieve maximal efficiency, the factory redesigned its production line and reduced unnecessary delays.",
+            "role": "ext",
+            "zh": "为了实现最大效率，这家工厂重新设计了生产线，并减少了不必要的延误。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmæksɪməl/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maximise": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使增加到最大限度；最大化",
+          "en": "to make something as large, effective, or profitable as possible"
+        },
+        "sentences": [
+          {
+            "en": "We need to maximise the use of our small office.",
+            "role": "basic",
+            "zh": "我们需要最大限度地利用我们的小办公室。"
+          },
+          {
+            "en": "The company changed its pricing strategy to maximise profits during the busy season.",
+            "role": "ext",
+            "zh": "公司调整了定价策略，以便在旺季实现利润最大化。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmæksɪmaɪz/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maximization": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最大化；使达到最大",
+          "en": "the act or process of making something as large or great as possible"
+        },
+        "sentences": [
+          {
+            "en": "The maximization of profit is the company's main goal.",
+            "role": "basic",
+            "zh": "利润最大化是这家公司的主要目标。"
+          },
+          {
+            "en": "The new policy focuses on the maximization of energy efficiency in public buildings.",
+            "role": "ext",
+            "zh": "新政策着重于实现公共建筑能源效率的最大化。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌmæksɪmaɪˈzeɪʃn/",
+      "us": "/ˌmæksɪməˈzeɪʃn/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maximize": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使最大化；充分利用",
+          "en": "to increase something as much as possible or use it fully"
+        },
+        "sentences": [
+          {
+            "en": "We added shelves to maximize space in our tiny kitchen.",
+            "role": "basic",
+            "zh": "我们加装了架子，以充分利用小厨房的空间。"
+          },
+          {
+            "en": "Cities should improve public transport to maximize access to employment while reducing dependence on private cars.",
+            "role": "ext",
+            "zh": "城市应改善公共交通，尽可能增加就业机会的可及性，同时减少对私家车的依赖。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmæksɪmaɪz/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "word-atlas"
+  },
+  "maximized": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使最大化；使达到最大",
+          "en": "made as large or great as possible"
+        },
+        "sentences": [
+          {
+            "en": "The company maximized its profits last year.",
+            "role": "basic",
+            "zh": "这家公司去年使利润达到了最大化。"
+          },
+          {
+            "en": "By reorganizing the warehouse, the manager maximized the available storage space.",
+            "role": "ext",
+            "zh": "通过重新整理仓库，经理使可用存储空间达到了最大化。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmæksɪmaɪzd/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maximizes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使最大化；使增至最大限度",
+          "en": "to make something as large, effective, or profitable as possible"
+        },
+        "sentences": [
+          {
+            "en": "The company maximizes its profits by cutting costs.",
+            "role": "basic",
+            "zh": "这家公司通过削减成本使利润最大化。"
+          },
+          {
+            "en": "The new software maximizes efficiency by automating routine tasks.",
+            "role": "ext",
+            "zh": "这款新软件通过自动化日常任务使效率最大化。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmæksɪmaɪzɪz/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maximizing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使最大化；最大限度地利用",
+          "en": "making something as large, effective, or successful as possible"
+        },
+        "sentences": [
+          {
+            "en": "The company is maximizing its profits this year.",
+            "role": "basic",
+            "zh": "这家公司今年正在使利润最大化。"
+          },
+          {
+            "en": "By maximizing the use of available resources, the team completed the project ahead of schedule.",
+            "role": "ext",
+            "zh": "通过最大限度地利用现有资源，团队提前完成了项目。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmæksɪmaɪzɪŋ/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maxims": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "格言，箴言（maxim 的复数）",
+          "en": "short statements expressing general truths or rules of conduct"
+        },
+        "sentences": [
+          {
+            "en": "My grandmother often repeats old maxims about kindness.",
+            "role": "basic",
+            "zh": "我奶奶经常重复关于善良的老格言。"
+          },
+          {
+            "en": "The book collects practical maxims that can guide everyday decisions.",
+            "role": "ext",
+            "zh": "这本书收集了一些可以指导日常决策的实用箴言。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmæksɪmz/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maximum": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最大值；最大限度",
+          "en": "the largest number or amount that is possible or allowed"
+        },
+        "sentences": [
+          {
+            "en": "The maximum score is one hundred.",
+            "role": "basic",
+            "zh": "最高分是一百分。"
+          },
+          {
+            "en": "Governments should set maximum limits on industrial emissions to protect public health and improve air quality.",
+            "role": "ext",
+            "zh": "政府应对工业排放设定上限，以保护公众健康并改善空气质量。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmæksɪməm/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "maxwell": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "麦克斯韦（磁通量单位）",
+          "en": "a unit of magnetic flux in the CGS system"
+        },
+        "sentences": [
+          {
+            "en": "One maxwell is a unit used to measure magnetic flux.",
+            "role": "basic",
+            "zh": "麦克斯韦是用来测量磁通量的单位。"
+          },
+          {
+            "en": "In older physics textbooks, magnetic flux was sometimes expressed in maxwells rather than webers.",
+            "role": "ext",
+            "zh": "在较早的物理教材中，磁通量有时用麦克斯韦而不是韦伯来表示。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmækswel/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

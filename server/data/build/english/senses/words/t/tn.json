@@ -1,0 +1,32 @@
+{
+  "tnt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "三硝基甲苯（一种烈性炸药）",
+          "en": "a powerful explosive, trinitrotoluene"
+        },
+        "sentences": [
+          {
+            "en": "TNT is a powerful explosive.",
+            "role": "basic",
+            "zh": "TNT 是一种烈性炸药。"
+          },
+          {
+            "en": "The workers used TNT to break up the rocks safely.",
+            "role": "ext",
+            "zh": "工人们使用 TNT 安全地炸开岩石。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌtiː en ˈtiː/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

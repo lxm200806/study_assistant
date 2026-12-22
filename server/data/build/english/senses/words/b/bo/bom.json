@@ -1,0 +1,612 @@
+{
+  "bomb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "炸弹",
+          "en": "a device that can explode"
+        },
+        "sentences": [
+          {
+            "en": "The bomb was found in time.",
+            "role": "basic",
+            "zh": "炸弹被及时发现。"
+          },
+          {
+            "en": "Construction projects may be delayed when workers discover an unexploded bomb left over from a past conflict.",
+            "role": "ext",
+            "zh": "当工人发现过去冲突遗留的未爆炸弹时，建设项目可能会延期。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bɒm/",
+      "us": "/bɑːm/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "bombard": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "轰炸；连续攻击；向…连续提问",
+          "en": "to attack a place with bombs, or to direct a continuous stream of questions, criticisms, etc. at someone"
+        },
+        "sentences": [
+          {
+            "en": "The planes bombarded the enemy camp at night.",
+            "role": "basic",
+            "zh": "飞机在夜间轰炸了敌军营地。"
+          },
+          {
+            "en": "Reporters bombarded the spokesman with questions after the meeting.",
+            "role": "ext",
+            "zh": "会后记者们向发言人连珠炮似的提问。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bɒmˈbɑːd/",
+      "us": "/bɑːmˈbɑːrd/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "bombard-ments": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "炮击；炮轰；连续轰炸",
+          "en": "repeated attacks with bombs or shells"
+        },
+        "sentences": [
+          {
+            "en": "The city suffered many bombardments during the war.",
+            "role": "basic",
+            "zh": "战争期间，这座城市遭受了许多次炮击。"
+          },
+          {
+            "en": "After weeks of bombardments, the old bridge was finally destroyed.",
+            "role": "ext",
+            "zh": "经过数周的连续轰炸，那座旧桥最终被摧毁了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bɒmˈbɑːdmənts/",
+      "us": "/bɑːmˈbɑːrdmənts/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bombarded": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "轰炸；连续不断地攻击（常指用信息、问题等）",
+          "en": "to attack continuously with bombs or with a lot of information, questions, etc."
+        },
+        "sentences": [
+          {
+            "en": "The city was bombarded for several days.",
+            "role": "basic",
+            "zh": "这座城市被轰炸了好几天。"
+          },
+          {
+            "en": "After the announcement, the company was bombarded with complaints from customers.",
+            "role": "ext",
+            "zh": "公告发布后，公司收到了顾客铺天盖地的投诉。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bɒmˈbɑːd/",
+      "us": "/bɑːmˈbɑːrd/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bombarding": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "炮击；轰击；猛烈抨击",
+          "en": "attacking with bombs or shells; criticizing someone or something very strongly"
+        },
+        "sentences": [
+          {
+            "en": "The enemy kept bombarding the town for three days.",
+            "role": "basic",
+            "zh": "敌人连续三天炮击这座城镇。"
+          },
+          {
+            "en": "Reporters were bombarding the minister with questions about the new policy.",
+            "role": "ext",
+            "zh": "记者们就新政策向部长连番提问。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bɒmˈbɑːdɪŋ/",
+      "us": "/bɑːmˈbɑːrdɪŋ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bombardment": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（猛烈而持久的）炮击，轰炸；一连串（想法、要求、质问或批评）",
+          "en": "a continuous attack with bombs or shells; a large number of questions, criticisms, or requests directed at someone at the same time"
+        },
+        "sentences": [
+          {
+            "en": "The city suffered heavy bombardment during the war.",
+            "role": "basic",
+            "zh": "战争期间，这座城市遭受了猛烈的轰炸。"
+          },
+          {
+            "en": "After the announcement, the minister faced a bombardment of questions from reporters.",
+            "role": "ext",
+            "zh": "声明发布后，部长面对记者们连珠炮般的提问。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bɒmˈbɑːdmənt/",
+      "us": "/bɑːmˈbɑːrdmənt/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bombards": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "炮轰；炮击；连续轰炸",
+          "en": "to attack a place continuously with bombs or shells"
+        },
+        "sentences": [
+          {
+            "en": "The enemy bombarded the town for three days.",
+            "role": "basic",
+            "zh": "敌人连续炮轰了这座城镇三天。"
+          },
+          {
+            "en": "During the war, the city was bombarded night after night, and many families had to leave their homes.",
+            "role": "ext",
+            "zh": "战争期间，这座城市夜复一夜地遭到炮轰，许多家庭不得不离开家园。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bɒmˈbɑːd/",
+      "us": "/bɑːmˈbɑːrd/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bombast": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "夸夸其谈；浮夸的言辞",
+          "en": "speech or writing that sounds impressive but is exaggerated and lacks real substance"
+        },
+        "sentences": [
+          {
+            "en": "His speech was full of bombast, but it had few real ideas.",
+            "role": "basic",
+            "zh": "他的演讲充满夸夸其谈，却没有什么真正的想法。"
+          },
+          {
+            "en": "The politician's bombast impressed some listeners, but critics dismissed it as empty rhetoric.",
+            "role": "ext",
+            "zh": "那位政客的浮夸言辞打动了一些听众，但批评者认为那只是空洞的套话。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒmbæst/",
+      "us": "/ˈbɑːmbæst/"
+    },
+    "topic": "media",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bombastic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "夸夸其谈的；大话连篇的；词藻华丽空洞的",
+          "en": "using very grand or impressive language that is often empty or exaggerated"
+        },
+        "sentences": [
+          {
+            "en": "His bombastic speech bored the audience.",
+            "role": "basic",
+            "zh": "他夸夸其谈的演讲让听众感到无聊。"
+          },
+          {
+            "en": "The article was criticized for its bombastic style, which used big words but said very little.",
+            "role": "ext",
+            "zh": "这篇文章因辞藻华丽却言之无物而受到批评。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bɒmˈbæstɪk/",
+      "us": "/bɑːmˈbæstɪk/"
+    },
+    "topic": "media",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bombay": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "孟买（印度城市，现官方名 Mumbai）",
+          "en": "Bombay: the former English name for Mumbai, a major city in India"
+        },
+        "sentences": [
+          {
+            "en": "Bombay is a large city in India.",
+            "role": "basic",
+            "zh": "孟买是印度的一座大城市。"
+          },
+          {
+            "en": "Many films made in Bombay are popular across India.",
+            "role": "ext",
+            "zh": "许多在孟买制作的电影在印度各地都很受欢迎。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bɒmˈbeɪ/",
+      "us": "/bɑːmˈbeɪ/"
+    },
+    "topic": "city",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bombed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "轰炸；投弹",
+          "en": "to attack a place by dropping bombs on it"
+        },
+        "sentences": [
+          {
+            "en": "The city was bombed during the war.",
+            "role": "basic",
+            "zh": "这座城市在战争期间遭到了轰炸。"
+          },
+          {
+            "en": "The enemy bombed the bridge to stop the army from crossing.",
+            "role": "ext",
+            "zh": "敌人轰炸了那座桥，以阻止军队通过。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "彻底失败的；搞砸的",
+          "en": "completely unsuccessful or badly done"
+        },
+        "sentences": [
+          {
+            "en": "The test was bombed by almost everyone.",
+            "role": "basic",
+            "zh": "几乎所有人都把这次考试考砸了。"
+          },
+          {
+            "en": "His first performance was bombed, but he kept practicing and improved.",
+            "role": "ext",
+            "zh": "他的第一次演出彻底失败了，但他坚持练习并取得了进步。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bɒmd/",
+      "us": "/bɑːmd/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bombed-out": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被炸弹炸毁的；遭轰炸破坏的",
+          "en": "destroyed or badly damaged by bombs"
+        },
+        "sentences": [
+          {
+            "en": "The bombed-out building was empty.",
+            "role": "basic",
+            "zh": "那座被炸毁的建筑空无一人。"
+          },
+          {
+            "en": "After the war, many families returned to bombed-out streets and tried to rebuild their homes.",
+            "role": "ext",
+            "zh": "战后，许多家庭回到被炸毁的街道，努力重建家园。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌbɒmd ˈaʊt/",
+      "us": "/ˌbɑːmd ˈaʊt/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bomber": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "轰炸机；投弹手",
+          "en": "an aircraft that drops bombs; a person who drops bombs"
+        },
+        "sentences": [
+          {
+            "en": "The bomber flew high above the city.",
+            "role": "basic",
+            "zh": "轰炸机在城市上空高高飞行。"
+          },
+          {
+            "en": "During the war, the bomber was used to attack enemy factories.",
+            "role": "ext",
+            "zh": "战争期间，轰炸机被用来攻击敌方工厂。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒmə(r)/",
+      "us": "/ˈbɑːmər/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bombers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "轰炸机（bomber 的复数）",
+          "en": "aircraft designed to drop bombs"
+        },
+        "sentences": [
+          {
+            "en": "The bombers flew high above the city.",
+            "role": "basic",
+            "zh": "轰炸机在城市上空高高飞过。"
+          },
+          {
+            "en": "During the war, bombers often flew at night to avoid enemy fighters.",
+            "role": "ext",
+            "zh": "战争期间，轰炸机常在夜间飞行以避开敌方战斗机。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒməz/",
+      "us": "/ˈbɑːmərz/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bombing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "轰炸；爆炸袭击",
+          "en": "the act of attacking a place with bombs"
+        },
+        "sentences": [
+          {
+            "en": "The bombing destroyed several buildings.",
+            "role": "basic",
+            "zh": "这次轰炸摧毁了几栋建筑。"
+          },
+          {
+            "en": "The city was evacuated after the bombing, and rescue teams searched the ruins for survivors.",
+            "role": "ext",
+            "zh": "轰炸发生后，这座城市被疏散，救援队则在废墟中搜寻幸存者。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒmɪŋ/",
+      "us": "/ˈbɑːmɪŋ/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bombings": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "轰炸，炸弹爆炸事件（bombing 的复数）",
+          "en": "plural of bombing: attacks in which bombs are used, or incidents in which bombs explode"
+        },
+        "sentences": [
+          {
+            "en": "The news reported several bombings in the city last month.",
+            "role": "basic",
+            "zh": "新闻报道了上个月该市发生的几起炸弹爆炸事件。"
+          },
+          {
+            "en": "The museum exhibition documents the bombings that destroyed much of the old town during the war.",
+            "role": "ext",
+            "zh": "博物馆的展览记录了战争期间摧毁老城区大部分地区的轰炸事件。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒmɪŋz/",
+      "us": "/ˈbɑːmɪŋz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bombs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "炸弹",
+          "en": "a weapon that explodes and causes damage"
+        },
+        "sentences": [
+          {
+            "en": "The police found a bomb in the old building.",
+            "role": "basic",
+            "zh": "警察在那栋旧楼里发现了一枚炸弹。"
+          },
+          {
+            "en": "The soldiers were trained to recognize different kinds of bombs.",
+            "role": "ext",
+            "zh": "士兵们接受过识别不同种类炸弹的训练。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bɒm/",
+      "us": "/bɑːm/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bombshell": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "令人震惊的消息；意外的坏消息",
+          "en": "a piece of news that is very surprising and often unpleasant"
+        },
+        "sentences": [
+          {
+            "en": "The news that the shop was closing was a bombshell.",
+            "role": "basic",
+            "zh": "商店要关门的消息令人震惊。"
+          },
+          {
+            "en": "When the manager announced the sudden job cuts, the bombshell left everyone in the office silent.",
+            "role": "ext",
+            "zh": "经理宣布突然裁员时，这个令人震惊的消息让办公室里所有人都沉默了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒmʃel/",
+      "us": "/ˈbɑːmʃel/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bombshells": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "令人震惊的消息（或事件）；炸弹（bombshell 的复数）",
+          "en": "shocking or surprising news or events; also the plural of bombshell, a bomb"
+        },
+        "sentences": [
+          {
+            "en": "The newspaper published several bombshells about the company.",
+            "role": "basic",
+            "zh": "这家报纸刊登了关于该公司的几条惊人消息。"
+          },
+          {
+            "en": "The investigation dropped one bombshell after another, forcing the minister to resign.",
+            "role": "ext",
+            "zh": "调查接连爆出惊人内幕，迫使部长辞职。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒmʃelz/",
+      "us": "/ˈbɑːmʃelz/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

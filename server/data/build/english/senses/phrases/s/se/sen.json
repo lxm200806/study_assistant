@@ -1,0 +1,2381 @@
+{
+  "senado square": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "议事亭前地（澳门著名广场）",
+          "en": "a famous public square in Macau"
+        },
+        "sentences": [
+          {
+            "en": "Senado Square is in the center of Macau.",
+            "role": "basic",
+            "zh": "议事亭前地位于澳门市中心。"
+          },
+          {
+            "en": "Many visitors take photos at Senado Square because of its traditional Portuguese-style buildings.",
+            "role": "ext",
+            "zh": "许多游客因议事亭前地的传统葡式建筑而在此拍照。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/səˈnɑːdəʊ skweə/",
+      "us": "/səˈnɑːdoʊ skwer/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send ... to ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "把……寄给/发送给/送到……",
+          "en": "to cause something to go or be delivered to a person or place"
+        },
+        "sentences": [
+          {
+            "en": "Please send this letter to your teacher.",
+            "role": "basic",
+            "zh": "请把这封信寄给你的老师。"
+          },
+          {
+            "en": "I sent the photos to my parents as soon as I got back to the hotel.",
+            "role": "ext",
+            "zh": "我一回到酒店就把照片发给了父母。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/send tə/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send ... to prison": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "把…送进监狱；判处…监禁",
+          "en": "to put someone in prison as a punishment"
+        },
+        "sentences": [
+          {
+            "en": "The judge sent the thief to prison.",
+            "role": "basic",
+            "zh": "法官把小偷送进了监狱。"
+          },
+          {
+            "en": "He was sent to prison for five years for stealing money from his company.",
+            "role": "ext",
+            "zh": "他因从公司偷钱被判处五年监禁。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsend tuː ˈprɪzn/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send a message": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发消息；传递信息",
+          "en": "to send a written or spoken message to someone; to communicate information"
+        },
+        "sentences": [
+          {
+            "en": "I will send a message to my mother when I arrive.",
+            "role": "basic",
+            "zh": "我到了以后会给妈妈发消息。"
+          },
+          {
+            "en": "The company sent a message to all employees about the new schedule.",
+            "role": "ext",
+            "zh": "公司给所有员工发了一条关于新时间安排的消息。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/send ə ˈmesɪdʒ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send a short message": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发送一条简短消息",
+          "en": "to send a brief message"
+        },
+        "sentences": [
+          {
+            "en": "Please send a short message to your mother.",
+            "role": "basic",
+            "zh": "请给你妈妈发一条简短消息。"
+          },
+          {
+            "en": "I will send a short message to the team to confirm the meeting time.",
+            "role": "ext",
+            "zh": "我会给团队发一条简短消息，确认会议时间。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/send ə ʃɔːt ˈmesɪdʒ/",
+      "us": "/send ə ʃɔːrt ˈmesɪdʒ/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send a telegram": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发电报",
+          "en": "to send a message by telegram"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather sent a telegram to his family.",
+            "role": "basic",
+            "zh": "我祖父给家人发了一封电报。"
+          },
+          {
+            "en": "Before mobile phones became common, people often sent a telegram to share urgent news.",
+            "role": "ext",
+            "zh": "在手机普及之前，人们常常发电报来传递紧急消息。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/send ə ˈtelɪɡræm/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send a text": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发送短信",
+          "en": "to send a short written message by phone"
+        },
+        "sentences": [
+          {
+            "en": "I will send a text to my mother tonight.",
+            "role": "basic",
+            "zh": "我今晚会给妈妈发一条短信。"
+          },
+          {
+            "en": "Please send a text when you arrive so I know you are safe.",
+            "role": "ext",
+            "zh": "你到了请发条短信，这样我就知道你安全了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/send ə tekst/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send a text message": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发送短信",
+          "en": "to send a short written message by phone"
+        },
+        "sentences": [
+          {
+            "en": "I will send a text message to my mother tonight.",
+            "role": "basic",
+            "zh": "我今晚会给妈妈发一条短信。"
+          },
+          {
+            "en": "Please send a text message when you arrive so we know you are safe.",
+            "role": "ext",
+            "zh": "你到了请发条短信，好让我们知道你平安。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/send ə tekst ˈmesɪdʒ/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send an e-mail": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发电子邮件",
+          "en": "to send a message to someone by email"
+        },
+        "sentences": [
+          {
+            "en": "I will send an e-mail to my teacher tonight.",
+            "role": "basic",
+            "zh": "我今晚会给老师发一封电子邮件。"
+          },
+          {
+            "en": "Please send an e-mail to the manager if you cannot attend the meeting.",
+            "role": "ext",
+            "zh": "如果你不能参加会议，请给经理发一封电子邮件。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/send æn ˈiːmeɪl/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send an email": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发送电子邮件",
+          "en": "to send a message to someone by email"
+        },
+        "sentences": [
+          {
+            "en": "I will send an email to my teacher tonight.",
+            "role": "basic",
+            "zh": "我今晚会给老师发一封电子邮件。"
+          },
+          {
+            "en": "Please send an email to the manager if you cannot attend the meeting.",
+            "role": "ext",
+            "zh": "如果你不能参加会议，请给经理发一封电子邮件。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/send æn ˈiːmeɪl/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send away": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "打发走；遣走；使离开",
+          "en": "to make someone leave or go away, often by ordering or dismissing them"
+        },
+        "sentences": [
+          {
+            "en": "The teacher sent the noisy boy away.",
+            "role": "basic",
+            "zh": "老师把那个吵闹的男孩打发走了。"
+          },
+          {
+            "en": "The company sent the new employee away for a week of training.",
+            "role": "ext",
+            "zh": "公司派新员工外出参加为期一周的培训。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsend əˈweɪ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send back": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "退回；寄回；送回",
+          "en": "to return something to the place or person it came from"
+        },
+        "sentences": [
+          {
+            "en": "Please send back the book to the library.",
+            "role": "basic",
+            "zh": "请把书还给图书馆。"
+          },
+          {
+            "en": "The shop asked me to send back the shoes because they were the wrong size.",
+            "role": "ext",
+            "zh": "商店让我把鞋寄回去，因为尺码不对。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/send bæk/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send cards": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "寄送卡片",
+          "en": "to send cards to someone, especially greeting cards"
+        },
+        "sentences": [
+          {
+            "en": "I send cards to my friends at Christmas.",
+            "role": "basic",
+            "zh": "圣诞节时我给朋友们寄卡片。"
+          },
+          {
+            "en": "Many people still send cards to relatives who live far away.",
+            "role": "ext",
+            "zh": "许多人仍然给住得远的亲戚寄卡片。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/send kɑːdz/",
+      "us": "/send kɑːrdz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send christmas cards": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "寄圣诞卡",
+          "en": "to send Christmas cards to people"
+        },
+        "sentences": [
+          {
+            "en": "We send Christmas cards to our friends every year.",
+            "role": "basic",
+            "zh": "我们每年都给朋友们寄圣诞卡。"
+          },
+          {
+            "en": "Instead of sending Christmas cards by post, many families now share holiday greetings online.",
+            "role": "ext",
+            "zh": "如今许多家庭不再通过邮寄方式寄圣诞卡，而是在网上互致节日问候。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/send ˈkrɪsməs kɑːdz/",
+      "us": "/send ˈkrɪsməs kɑːrdz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send e-mails": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发电子邮件",
+          "en": "to send messages by email"
+        },
+        "sentences": [
+          {
+            "en": "I send e-mails to my teacher every week.",
+            "role": "basic",
+            "zh": "我每周给老师发电子邮件。"
+          },
+          {
+            "en": "Please send e-mails to the team before the meeting starts.",
+            "role": "ext",
+            "zh": "请在会议开始前给团队发电子邮件。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsend ˈiːmeɪlz/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send emails": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发送电子邮件",
+          "en": "to send messages by email"
+        },
+        "sentences": [
+          {
+            "en": "I send emails to my teacher every week.",
+            "role": "basic",
+            "zh": "我每周给老师发电子邮件。"
+          },
+          {
+            "en": "Please send emails to all the team members before the meeting starts.",
+            "role": "ext",
+            "zh": "请在会议开始前给所有团队成员发送电子邮件。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/send ˈiːmeɪlz/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send flowers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "送花",
+          "en": "to give or deliver flowers to someone"
+        },
+        "sentences": [
+          {
+            "en": "I want to send flowers to my mother.",
+            "role": "basic",
+            "zh": "我想给妈妈送花。"
+          },
+          {
+            "en": "When her colleague was in hospital, she decided to send flowers to cheer him up.",
+            "role": "ext",
+            "zh": "同事住院时，她决定送花去让他振作起来。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/send ˈflaʊəz/",
+      "us": "/send ˈflaʊərz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send for": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "派人去请；召唤",
+          "en": "to ask someone to come, especially by sending a message or a person"
+        },
+        "sentences": [
+          {
+            "en": "Please send for a doctor.",
+            "role": "basic",
+            "zh": "请派人去请一位医生。"
+          },
+          {
+            "en": "When the old man fell ill, his family immediately sent for a doctor.",
+            "role": "ext",
+            "zh": "老人病倒后，他的家人立刻派人去请医生。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/send fɔː(r)/",
+      "us": "/send fɔːr/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send for sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "请某人来；派人去请某人",
+          "en": "to ask or arrange for someone to come, especially by sending a message or a person"
+        },
+        "sentences": [
+          {
+            "en": "The old man was ill, so his family sent for a doctor.",
+            "role": "basic",
+            "zh": "那位老人生病了，所以他的家人请来了医生。"
+          },
+          {
+            "en": "When the manager heard about the accident, he immediately sent for the person in charge.",
+            "role": "ext",
+            "zh": "经理听说这起事故后，立即派人去请负责人来。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/send fɔː ˈsʌmbədi/",
+      "us": "/send fɔːr ˈsʌmbədi/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send forth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发出；放出；长出",
+          "en": "to send out or produce something, such as light, sound, smell, or new growth"
+        },
+        "sentences": [
+          {
+            "en": "The old radio can send forth a weak signal.",
+            "role": "basic",
+            "zh": "这台旧收音机能发出微弱的信号。"
+          },
+          {
+            "en": "In spring, the tree sends forth new leaves after the cold winter.",
+            "role": "ext",
+            "zh": "春天，这棵树在寒冬过后长出新叶。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/send fɔːθ/",
+      "us": "/send fɔːrθ/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send in": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "提交；寄送；派遣",
+          "en": "to send something to a place or organization, especially by mail or online; to send someone to a place to do a job"
+        },
+        "sentences": [
+          {
+            "en": "Please send in your form by Friday.",
+            "role": "basic",
+            "zh": "请在周五前提交你的表格。"
+          },
+          {
+            "en": "The company sent in a team of engineers to check the damage.",
+            "role": "ext",
+            "zh": "公司派了一队工程师去检查损坏情况。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/send ɪn/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send instant messages": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发送即时消息",
+          "en": "to send messages that are delivered and read almost immediately, typically through a messaging app"
+        },
+        "sentences": [
+          {
+            "en": "I often send instant messages to my friends after school.",
+            "role": "basic",
+            "zh": "放学后我经常给朋友们发即时消息。"
+          },
+          {
+            "en": "During the meeting, she used her phone to send instant messages to a colleague instead of speaking out loud.",
+            "role": "ext",
+            "zh": "会议期间，她用手机给同事发即时消息，而不是大声说出来。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/send ˈɪnstənt ˈmesɪdʒɪz/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send into": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "把……送/派遣到……",
+          "en": "to send someone or something to a place or situation"
+        },
+        "sentences": [
+          {
+            "en": "The company will send him into the new office next week.",
+            "role": "basic",
+            "zh": "公司下周会派他去新办公室。"
+          },
+          {
+            "en": "The sudden news sent the whole team into a state of confusion.",
+            "role": "ext",
+            "zh": "这个突如其来的消息让整个团队陷入了混乱。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/send ˈɪntuː/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send messages": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发送信息；发消息",
+          "en": "to send text messages or other written messages to someone"
+        },
+        "sentences": [
+          {
+            "en": "I often send messages to my friends on my phone.",
+            "role": "basic",
+            "zh": "我经常用手机给朋友发消息。"
+          },
+          {
+            "en": "Please send messages to the group if you need to change the meeting time.",
+            "role": "ext",
+            "zh": "如果你需要更改会议时间，请给群里发消息。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/send ˈmesɪdʒɪz/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send off": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "给……送行；寄出；发出",
+          "en": "to say goodbye to someone who is leaving; to send something by post or dispatch it"
+        },
+        "sentences": [
+          {
+            "en": "We went to the airport to send off our friend.",
+            "role": "basic",
+            "zh": "我们去机场给朋友送行。"
+          },
+          {
+            "en": "Please send off the package before Friday so it arrives on time.",
+            "role": "ext",
+            "zh": "请在周五前把包裹寄出，以便它按时到达。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/send ɒf/",
+      "us": "/send ɔːf/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send out": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发出；寄出；派遣",
+          "en": "to send something or someone out from a place; to mail or dispatch"
+        },
+        "sentences": [
+          {
+            "en": "Please send out the invitations today.",
+            "role": "basic",
+            "zh": "请今天把邀请函寄出去。"
+          },
+          {
+            "en": "The company will send out a team to repair the damaged bridge.",
+            "role": "ext",
+            "zh": "公司将派出一支队伍去修复受损的桥梁。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/send aʊt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send out invitations": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发出邀请；寄发请柬",
+          "en": "to send invitations to people, especially for an event"
+        },
+        "sentences": [
+          {
+            "en": "We will send out invitations for the party next week.",
+            "role": "basic",
+            "zh": "我们下周会发出聚会的邀请。"
+          },
+          {
+            "en": "Before the conference, the organizers decided to send out invitations to all the speakers by email.",
+            "role": "ext",
+            "zh": "会议开始前，组织者决定通过电子邮件向所有演讲者发出邀请。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/send aʊt ˌɪnvɪˈteɪʃənz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send out the invitations": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发出邀请函；寄出请柬",
+          "en": "to send invitations to people, usually by mail or email"
+        },
+        "sentences": [
+          {
+            "en": "We will send out the invitations next week.",
+            "role": "basic",
+            "zh": "我们下周会发出邀请函。"
+          },
+          {
+            "en": "Before sending out the invitations, please check the guest list carefully.",
+            "role": "ext",
+            "zh": "在发出邀请函之前，请仔细核对宾客名单。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/send aʊt ðə ˌɪnvɪˈteɪʃənz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send postcards": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "寄明信片",
+          "en": "to mail postcards"
+        },
+        "sentences": [
+          {
+            "en": "I like to send postcards to my friends when I travel.",
+            "role": "basic",
+            "zh": "我旅行时喜欢给朋友们寄明信片。"
+          },
+          {
+            "en": "Before leaving the seaside town, she decided to send postcards to her colleagues back at the office.",
+            "role": "ext",
+            "zh": "离开这个海滨小镇前，她决定给办公室的同事们寄明信片。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɛnd ˈpəʊstˌkɑːdz/",
+      "us": "/sɛnd ˈpoʊstˌkɑrdz/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send sb to do sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "派某人去做某事；让某人去做某事",
+          "en": "to arrange for someone to go and do something"
+        },
+        "sentences": [
+          {
+            "en": "My mother sent me to buy some bread.",
+            "role": "basic",
+            "zh": "妈妈让我去买些面包。"
+          },
+          {
+            "en": "The manager sent a junior staff member to collect the documents from the client's office.",
+            "role": "ext",
+            "zh": "经理派了一名初级员工去客户办公室取文件。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/send ˈsʌmbədi tə duː ˈsʌmθɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send sb to sp": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "送某人去某地",
+          "en": "to arrange for someone to go to a place"
+        },
+        "sentences": [
+          {
+            "en": "My parents send me to school every morning.",
+            "role": "basic",
+            "zh": "我父母每天早上送我去学校。"
+          },
+          {
+            "en": "The company sent him to Shanghai for a three-month training program.",
+            "role": "ext",
+            "zh": "公司派他去上海参加为期三个月的培训项目。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/send ˈsʌmbədi tə ˈsʌmpleɪs/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send sb. away": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "赶走某人；解雇某人",
+          "en": "to make someone leave a place or job, often because you are angry or no longer want them there"
+        },
+        "sentences": [
+          {
+            "en": "The manager sent him away because he was always late.",
+            "role": "basic",
+            "zh": "经理把他解雇了，因为他总是迟到。"
+          },
+          {
+            "en": "When the noisy visitors refused to leave, the owner finally sent them away.",
+            "role": "ext",
+            "zh": "当那些吵闹的访客拒绝离开时，店主最终把他们赶走了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/send ˈsʌmbədi əˈweɪ/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send some chocolate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "送一些巧克力",
+          "en": "to send someone some chocolate"
+        },
+        "sentences": [
+          {
+            "en": "I want to send some chocolate to my friend.",
+            "role": "basic",
+            "zh": "我想送一些巧克力给我的朋友。"
+          },
+          {
+            "en": "Since she loves sweets, I decided to send some chocolate to her office as a birthday surprise.",
+            "role": "ext",
+            "zh": "因为她喜欢甜食，我决定送一些巧克力到她办公室，作为生日惊喜。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/send səm ˈtʃɒklət/",
+      "us": "/send səm ˈtʃɑːklət/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send sth back": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "把某物退回；寄回某物",
+          "en": "to return something by mail or send it back to where it came from"
+        },
+        "sentences": [
+          {
+            "en": "Please send the book back to the library.",
+            "role": "basic",
+            "zh": "请把书寄回图书馆。"
+          },
+          {
+            "en": "If the shoes don't fit, you can send them back within thirty days.",
+            "role": "ext",
+            "zh": "如果鞋子不合脚，你可以在三十天内把它们寄回。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/send sʌmθɪŋ bæk/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send sth. away": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "把某物寄出；把某物送走",
+          "en": "to send something to another place, especially by post or by having it taken there"
+        },
+        "sentences": [
+          {
+            "en": "I need to send this package away today.",
+            "role": "basic",
+            "zh": "我今天需要把这个包裹寄出去。"
+          },
+          {
+            "en": "The old machine was broken, so we decided to send it away for repair.",
+            "role": "ext",
+            "zh": "那台旧机器坏了，所以我们决定把它送去修理。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/send ˈsʌmθɪŋ əˈweɪ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send text messages": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发送短信",
+          "en": "to send short written messages by phone"
+        },
+        "sentences": [
+          {
+            "en": "My grandmother learned to send text messages on her new phone.",
+            "role": "basic",
+            "zh": "我奶奶学会了用新手机发送短信。"
+          },
+          {
+            "en": "Many people prefer to send text messages instead of making phone calls when they are in a quiet place.",
+            "role": "ext",
+            "zh": "在安静的地方，很多人更愿意发送短信而不是打电话。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/send tekst ˈmesɪdʒɪz/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send the email": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发送电子邮件",
+          "en": "to send an email message"
+        },
+        "sentences": [
+          {
+            "en": "Please send the email before noon.",
+            "role": "basic",
+            "zh": "请在中午前发送这封电子邮件。"
+          },
+          {
+            "en": "I forgot to send the email to the client, so I did it as soon as I got back to my desk.",
+            "role": "ext",
+            "zh": "我忘了把电子邮件发给客户，所以一回到办公桌就发了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/send ði ˈiːmeɪl/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send the invitations": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发送邀请；发出请柬",
+          "en": "to send out invitations to people"
+        },
+        "sentences": [
+          {
+            "en": "We need to send the invitations before Friday.",
+            "role": "basic",
+            "zh": "我们需要在周五之前发出邀请。"
+          },
+          {
+            "en": "Before sending the invitations, please check that everyone's name is spelled correctly.",
+            "role": "ext",
+            "zh": "在发送邀请之前，请检查每个人的名字是否拼写正确。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/send ði ˌɪnvɪˈteɪʃənz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发射；使升空",
+          "en": "to launch or cause something to rise into the air"
+        },
+        "sentences": [
+          {
+            "en": "They will send up a rocket tomorrow.",
+            "role": "basic",
+            "zh": "他们明天将发射一枚火箭。"
+          },
+          {
+            "en": "The weather station sends up a balloon every morning to collect data.",
+            "role": "ext",
+            "zh": "气象站每天早上放一个气球升空来收集数据。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/send ʌp/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "send your package": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "寄送你的包裹",
+          "en": "to send your package by mail or delivery service"
+        },
+        "sentences": [
+          {
+            "en": "Please send your package today.",
+            "role": "basic",
+            "zh": "请今天寄出你的包裹。"
+          },
+          {
+            "en": "You can send your package at the post office or arrange a pickup online.",
+            "role": "ext",
+            "zh": "你可以在邮局寄送包裹，也可以在网上预约上门取件。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/send jɔː ˈpækɪdʒ/",
+      "us": "/send jʊr ˈpækɪdʒ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sends shivers down my spine": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "让我脊背发凉；使我毛骨悚然",
+          "en": "to make me feel a sudden chill or strong fear or excitement"
+        },
+        "sentences": [
+          {
+            "en": "That strange noise sends shivers down my spine.",
+            "role": "basic",
+            "zh": "那个奇怪的声音让我脊背发凉。"
+          },
+          {
+            "en": "The way he described the abandoned house sends shivers down my spine every time I think about it.",
+            "role": "ext",
+            "zh": "每次想起他描述那座废弃房子的方式，我都会脊背发凉。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sendz ˈʃɪvəz daʊn maɪ spaɪn/",
+      "us": "/sendz ˈʃɪvərz daʊn maɪ spaɪn/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "senile dementia": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "老年性痴呆",
+          "en": "a type of dementia that mainly affects older people, causing memory loss and confusion"
+        },
+        "sentences": [
+          {
+            "en": "Her grandfather has senile dementia and often forgets names.",
+            "role": "basic",
+            "zh": "她的祖父患有老年性痴呆，经常忘记名字。"
+          },
+          {
+            "en": "As the population ages, more families are seeking support for relatives with senile dementia.",
+            "role": "ext",
+            "zh": "随着人口老龄化，越来越多的家庭正在为患有老年性痴呆的亲属寻求支持。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsiːnaɪl dɪˈmenʃiə/",
+      "us": "/ˈsiːnaɪl dɪˈmenʃə/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "senior citizen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（已退休或领取养老金的）老年人，长者",
+          "en": "an older person, especially one who is retired or receives a pension"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather is a senior citizen and he enjoys walking in the park.",
+            "role": "basic",
+            "zh": "我爷爷是一位老年人，他喜欢在公园里散步。"
+          },
+          {
+            "en": "The city offers free bus rides to every senior citizen during off-peak hours.",
+            "role": "ext",
+            "zh": "该市在非高峰时段为每位老年人提供免费公交乘车服务。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsiːnjə ˈsɪtɪzən/",
+      "us": "/ˈsiːnjɚ ˈsɪtɪzən/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "senior citizens": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "老年人；老年公民",
+          "en": "older people, especially those who are retired"
+        },
+        "sentences": [
+          {
+            "en": "The park has benches for senior citizens.",
+            "role": "basic",
+            "zh": "公园里有供老年人休息的长椅。"
+          },
+          {
+            "en": "The city offers free bus rides to senior citizens on weekends.",
+            "role": "ext",
+            "zh": "该市在周末为老年公民提供免费公交乘车服务。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌsiːniə ˈsɪtɪzənz/",
+      "us": "/ˌsiːniər ˈsɪtɪzənz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "senior high": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "高中（阶段）",
+          "en": "the stage of secondary education for students in the last three years before college or work"
+        },
+        "sentences": [
+          {
+            "en": "My sister is in senior high now.",
+            "role": "basic",
+            "zh": "我姐姐现在上高中。"
+          },
+          {
+            "en": "Senior high students often have to balance schoolwork with after-school activities.",
+            "role": "ext",
+            "zh": "高中生常常需要平衡学业和课外活动。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsiːniə haɪ/",
+      "us": "/ˈsiːniər haɪ/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "senior high school": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "高中；高级中学",
+          "en": "a school for students in the final years before college or work"
+        },
+        "sentences": [
+          {
+            "en": "My sister goes to a senior high school near our home.",
+            "role": "basic",
+            "zh": "我姐姐在我们家附近的一所高中上学。"
+          },
+          {
+            "en": "Students at this senior high school can choose courses that match their interests and future plans.",
+            "role": "ext",
+            "zh": "这所高中的学生可以选择与自己的兴趣和未来规划相符的课程。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌsiːniə ˈhaɪ skuːl/",
+      "us": "/ˌsiːniər ˈhaɪ skuːl/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "senior management": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "高层管理人员；高级管理层",
+          "en": "the most senior managers who make important decisions in an organization"
+        },
+        "sentences": [
+          {
+            "en": "Senior management will meet tomorrow to discuss the plan.",
+            "role": "basic",
+            "zh": "高层管理人员明天将开会讨论这个计划。"
+          },
+          {
+            "en": "The report recommends that senior management review the company's safety procedures every year.",
+            "role": "ext",
+            "zh": "该报告建议高层管理人员每年审查公司的安全程序。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsiːniə(r) ˈmænɪdʒmənt/",
+      "us": "/ˈsiːniər ˈmænɪdʒmənt/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "senior manager": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "高级经理；公司或组织中担任高级管理职位的人",
+          "en": "a manager with a high-level position in a company or organization"
+        },
+        "sentences": [
+          {
+            "en": "She is a senior manager at a large bank.",
+            "role": "basic",
+            "zh": "她是一家大银行的高级经理。"
+          },
+          {
+            "en": "The senior manager asked the team to review the budget before the meeting.",
+            "role": "ext",
+            "zh": "高级经理要求团队在会议前审查预算。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsiːniə ˈmænɪdʒə(r)/",
+      "us": "/ˈsiːniər ˈmænɪdʒər/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "seniors' lodge": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "老年公寓；养老院",
+          "en": "a residential building or facility where older people live, often with care services"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather lives in a seniors' lodge near the park.",
+            "role": "basic",
+            "zh": "我爷爷住在公园附近的一家老年公寓里。"
+          },
+          {
+            "en": "The city plans to build a new seniors' lodge with medical care and social activities for older residents.",
+            "role": "ext",
+            "zh": "该市计划新建一家老年公寓，为老年居民提供医疗护理和社交活动。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsiːniəz lɒdʒ/",
+      "us": "/ˈsiːniərz lɑːdʒ/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "seniors’ lodge": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "老年人活动小屋；老年活动室",
+          "en": "a small building or room where older people meet for social activities"
+        },
+        "sentences": [
+          {
+            "en": "The seniors’ lodge is next to the park.",
+            "role": "basic",
+            "zh": "老年活动室在公园旁边。"
+          },
+          {
+            "en": "Every Friday, the seniors’ lodge holds a tea party where older residents can chat and play cards.",
+            "role": "ext",
+            "zh": "每周五，老年活动室都会举办茶话会，年长的居民可以在那里聊天、打牌。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsiːniəz lɒdʒ/",
+      "us": "/ˈsiːniərz lɑːdʒ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sense of achievement": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "成就感；完成某事或取得成绩后产生的满足感",
+          "en": "a feeling of satisfaction from doing or achieving something"
+        },
+        "sentences": [
+          {
+            "en": "Finishing the project gave her a strong sense of achievement.",
+            "role": "basic",
+            "zh": "完成这个项目让她很有成就感。"
+          },
+          {
+            "en": "After months of practice, passing the exam brought him a real sense of achievement.",
+            "role": "ext",
+            "zh": "经过几个月的练习，通过考试让他真正有了成就感。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sens əv əˈtʃiːvmənt/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sense of control": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "掌控感；控制感",
+          "en": "the feeling that you are able to influence or manage what happens in your life or situation"
+        },
+        "sentences": [
+          {
+            "en": "Making a daily plan gives me a sense of control.",
+            "role": "basic",
+            "zh": "制定每日计划让我有一种掌控感。"
+          },
+          {
+            "en": "After the sudden change at work, she tried to regain a sense of control by setting small, clear goals.",
+            "role": "ext",
+            "zh": "工作中突然发生变化后，她试着通过设定小而明确的目标来重新获得掌控感。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sens əv kənˈtrəʊl/",
+      "us": "/sens əv kənˈtroʊl/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sense of direction": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "方向感；目标明确",
+          "en": "the ability to know which way to go; a clear idea of what one wants to achieve"
+        },
+        "sentences": [
+          {
+            "en": "She has a good sense of direction and never gets lost.",
+            "role": "basic",
+            "zh": "她方向感很好，从不迷路。"
+          },
+          {
+            "en": "After moving to a new city, he relied on his sense of direction to find his way around.",
+            "role": "ext",
+            "zh": "搬到新城市后，他靠自己的方向感认路。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sens əv dəˈrekʃən/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sense of humor": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "幽默感；能发现并欣赏事物有趣一面的能力或性格特点",
+          "en": "the ability or quality of finding things funny and making others laugh"
+        },
+        "sentences": [
+          {
+            "en": "My sister has a great sense of humor.",
+            "role": "basic",
+            "zh": "我姐姐很有幽默感。"
+          },
+          {
+            "en": "Even during stressful times at work, his sense of humor helps the team stay positive.",
+            "role": "ext",
+            "zh": "即使在工作中压力很大的时候，他的幽默感也能帮助团队保持积极。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sens əv ˈhjuːmə(r)/",
+      "us": "/sens əv ˈhjuːmər/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sense of humour": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "幽默感；能欣赏或制造幽默的能力",
+          "en": "the ability to find things funny or to make others laugh"
+        },
+        "sentences": [
+          {
+            "en": "My sister has a good sense of humour.",
+            "role": "basic",
+            "zh": "我姐姐很有幽默感。"
+          },
+          {
+            "en": "A good sense of humour can help people get through difficult times.",
+            "role": "ext",
+            "zh": "良好的幽默感能帮助人们度过困难时期。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sens əv ˈhjuːmə(r)/",
+      "us": "/sens əv ˈhjuːmər/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sense of occasion": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "隆重感；盛会的气氛",
+          "en": "the feeling that an event is special, important, or formal"
+        },
+        "sentences": [
+          {
+            "en": "The candles and music gave the dinner a real sense of occasion.",
+            "role": "basic",
+            "zh": "蜡烛和音乐让这顿晚餐充满了隆重的气氛。"
+          },
+          {
+            "en": "Although the ceremony was small, the guests' formal clothes and the speeches created a strong sense of occasion.",
+            "role": "ext",
+            "zh": "尽管仪式规模不大，但宾客的正装和致辞营造出浓厚的隆重感。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sens əv əˈkeɪʒn/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sense of responsibility": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "责任感；对自己行为及其后果负责的意识",
+          "en": "the awareness of being responsible for one's actions and their consequences"
+        },
+        "sentences": [
+          {
+            "en": "She has a strong sense of responsibility.",
+            "role": "basic",
+            "zh": "她有很强的责任感。"
+          },
+          {
+            "en": "Working as a team leader taught him to develop a sense of responsibility toward his colleagues.",
+            "role": "ext",
+            "zh": "担任团队负责人让他学会了培养对同事的责任感。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sens əv rɪˌspɒnsəˈbɪləti/",
+      "us": "/sens əv rɪˌspɑːnsəˈbɪləti/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sense of satisfaction": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "满足感；成就感",
+          "en": "a feeling of being pleased or content because something has been done well or achieved"
+        },
+        "sentences": [
+          {
+            "en": "Finishing the puzzle gave her a sense of satisfaction.",
+            "role": "basic",
+            "zh": "完成拼图让她有了一种满足感。"
+          },
+          {
+            "en": "After months of hard work, the team felt a strong sense of satisfaction when the project was finally approved.",
+            "role": "ext",
+            "zh": "经过数月的努力，项目最终获批时，团队感到一种强烈的满足感。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sens əv ˌsætɪsˈfækʃ(ə)n/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sense of security": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "安全感；对自身安全或稳定的信任感",
+          "en": "a feeling of being safe and protected"
+        },
+        "sentences": [
+          {
+            "en": "The child feels a sense of security when her mother is nearby.",
+            "role": "basic",
+            "zh": "妈妈在身边时，这个孩子会有安全感。"
+          },
+          {
+            "en": "A steady job can give people a sense of security, especially during uncertain times.",
+            "role": "ext",
+            "zh": "一份稳定的工作能给人安全感，尤其是在不确定的时期。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sens əv sɪˈkjʊərəti/",
+      "us": "/sens əv sɪˈkjʊrəti/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sense of smell": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "嗅觉；闻气味的能力",
+          "en": "the ability to notice or recognize smells"
+        },
+        "sentences": [
+          {
+            "en": "Dogs have a very good sense of smell.",
+            "role": "basic",
+            "zh": "狗的嗅觉非常灵敏。"
+          },
+          {
+            "en": "A bad cold can temporarily weaken your sense of smell, making food seem less tasty.",
+            "role": "ext",
+            "zh": "重感冒可能会暂时削弱你的嗅觉，让食物吃起来没那么香。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsens əv ˈsmel/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sense of touch": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "触觉；通过皮肤感知物体接触、质地和温度的能力",
+          "en": "the ability to feel things by touching them with the skin"
+        },
+        "sentences": [
+          {
+            "en": "The sense of touch helps us feel hot and cold.",
+            "role": "basic",
+            "zh": "触觉帮助我们感知冷热。"
+          },
+          {
+            "en": "Blind people often rely more on their sense of touch to recognize objects.",
+            "role": "ext",
+            "zh": "盲人常常更依赖触觉来辨认物体。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsens əv ˈtʌtʃ/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sense of worth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "价值感；自我价值感：对自己价值和重要性的认知与评价",
+          "en": "a feeling that one is valuable and important"
+        },
+        "sentences": [
+          {
+            "en": "Good friends can help you build a sense of worth.",
+            "role": "basic",
+            "zh": "好朋友能帮助你建立自我价值感。"
+          },
+          {
+            "en": "Volunteering gave her a stronger sense of worth because she could see how her help mattered to others.",
+            "role": "ext",
+            "zh": "志愿服务让她更有自我价值感，因为她能看到自己的帮助对别人有多重要。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sens əv wɜːθ/",
+      "us": "/sens əv wɜːrθ/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sense organ": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "感觉器官；感官",
+          "en": "an organ of the body that receives information from the environment, such as the eyes, ears, nose, tongue, or skin"
+        },
+        "sentences": [
+          {
+            "en": "The eyes and ears are sense organs.",
+            "role": "basic",
+            "zh": "眼睛和耳朵是感觉器官。"
+          },
+          {
+            "en": "Each sense organ sends signals to the brain so that we can understand what is happening around us.",
+            "role": "ext",
+            "zh": "每个感觉器官都会向大脑发送信号，使我们能够理解周围正在发生的事情。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsens ˌɔːɡən/",
+      "us": "/ˈsens ˌɔːrɡən/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sense organs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "感觉器官",
+          "en": "organs of the body that receive information from the environment, such as the eyes, ears, nose, tongue, and skin"
+        },
+        "sentences": [
+          {
+            "en": "The eyes and ears are sense organs.",
+            "role": "basic",
+            "zh": "眼睛和耳朵是感觉器官。"
+          },
+          {
+            "en": "Our sense organs help us notice changes in the environment, such as light, sound, and temperature.",
+            "role": "ext",
+            "zh": "我们的感觉器官帮助我们察觉环境中的变化，例如光、声音和温度。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sens ˈɔːɡənz/",
+      "us": "/sens ˈɔːrɡənz/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sensory experience": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "感官体验：通过视觉、听觉、嗅觉、味觉、触觉等感官获得的经验或感受",
+          "en": "an experience gained through the senses, such as sight, hearing, smell, taste, or touch"
+        },
+        "sentences": [
+          {
+            "en": "The museum offers a sensory experience for children.",
+            "role": "basic",
+            "zh": "这家博物馆为孩子们提供了一种感官体验。"
+          },
+          {
+            "en": "The restaurant aims to create a rich sensory experience through its food, music, and lighting.",
+            "role": "ext",
+            "zh": "这家餐厅旨在通过食物、音乐和灯光营造丰富的感官体验。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsensəri ɪkˈspɪəriəns/",
+      "us": "/ˈsensəri ɪkˈspɪriəns/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sensory organs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "感觉器官（如眼、耳、鼻、舌、皮肤等）",
+          "en": "organs of the body that receive information from the environment, such as the eyes, ears, nose, tongue, and skin"
+        },
+        "sentences": [
+          {
+            "en": "The eyes and ears are sensory organs.",
+            "role": "basic",
+            "zh": "眼睛和耳朵是感觉器官。"
+          },
+          {
+            "en": "Sensory organs send information about light, sound, and touch to the brain.",
+            "role": "ext",
+            "zh": "感觉器官把关于光、声音和触觉的信息传给大脑。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsensəri ˈɔːɡənz/",
+      "us": "/ˈsensəri ˈɔːrɡənz/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sent for help": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "派人求助；发出求助",
+          "en": "asked someone to come and help, or sent a request for help"
+        },
+        "sentences": [
+          {
+            "en": "The lost hikers sent for help as soon as they found a signal.",
+            "role": "basic",
+            "zh": "迷路的徒步者一找到信号就发出了求助。"
+          },
+          {
+            "en": "When the old bridge began to collapse, the villagers immediately sent for help from the nearest town.",
+            "role": "ext",
+            "zh": "当那座旧桥开始坍塌时，村民们立即向最近的城镇求助。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sent fɔː help/",
+      "us": "/sent fɔːr help/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sent it off": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "把它寄出；把它发出",
+          "en": "sent it away by mail or another delivery method"
+        },
+        "sentences": [
+          {
+            "en": "I wrote the letter and sent it off this morning.",
+            "role": "basic",
+            "zh": "我写好信，今天早上把它寄出去了。"
+          },
+          {
+            "en": "After checking the address twice, she packed the parcel and sent it off before the post office closed.",
+            "role": "ext",
+            "zh": "她核对了两遍地址，把包裹打包好，在邮局关门前把它寄了出去。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sent ɪt ɒf/",
+      "us": "/sent ɪt ɔːf/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sent out": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "寄出；发出；派出",
+          "en": "to send something or someone out; to mail, dispatch, or send away"
+        },
+        "sentences": [
+          {
+            "en": "I sent out the invitations yesterday.",
+            "role": "basic",
+            "zh": "我昨天把邀请函寄出去了。"
+          },
+          {
+            "en": "The company sent out a notice to all employees about the new schedule.",
+            "role": "ext",
+            "zh": "公司向所有员工发出了一份关于新时间安排的通知。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sent aʊt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sent up a rainbow": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发出了一道彩虹；使彩虹出现",
+          "en": "caused a rainbow to appear or rise into the sky"
+        },
+        "sentences": [
+          {
+            "en": "The sun came out and sent up a rainbow over the river.",
+            "role": "basic",
+            "zh": "太阳出来了，在河面上方映出了一道彩虹。"
+          },
+          {
+            "en": "After the storm, the bright light sent up a rainbow that stretched across the whole valley.",
+            "role": "ext",
+            "zh": "暴风雨过后，明亮的光线使一道彩虹升起，横跨整个山谷。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sent ʌp ə ˈreɪnbəʊ/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sentence ... to death": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "判处……死刑",
+          "en": "to officially order that someone be killed as a punishment for a crime"
+        },
+        "sentences": [
+          {
+            "en": "The judge sentenced the murderer to death.",
+            "role": "basic",
+            "zh": "法官判处那名杀人犯死刑。"
+          },
+          {
+            "en": "Under the old law, anyone found guilty of treason could be sentenced to death.",
+            "role": "ext",
+            "zh": "根据旧法律，任何被判叛国罪的人都可能被判处死刑。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsentəns tuː deθ/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sentence adverb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "句子副词（修饰整个句子或从句的副词，如 fortunately、however）",
+          "en": "an adverb that modifies a whole sentence or clause rather than a single word"
+        },
+        "sentences": [
+          {
+            "en": "“Fortunately” is a sentence adverb in this sentence.",
+            "role": "basic",
+            "zh": "在这句话中，“fortunately”是一个句子副词。"
+          },
+          {
+            "en": "Sentence adverbs like “however” and “fortunately” often come at the beginning of a sentence and show the speaker’s attitude.",
+            "role": "ext",
+            "zh": "像“however”和“fortunately”这样的句子副词常位于句首，用来表达说话者的态度。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsentəns ˈædvɜːb/",
+      "us": "/ˈsentəns ˈædvɚb/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sentence adverbs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "句子副词（修饰整个句子、表达说话人态度或评价的副词）",
+          "en": "adverbs that modify a whole sentence and express the speaker's attitude or comment"
+        },
+        "sentences": [
+          {
+            "en": "Sentence adverbs often come at the beginning of a sentence.",
+            "role": "basic",
+            "zh": "句子副词通常出现在句首。"
+          },
+          {
+            "en": "In academic writing, sentence adverbs such as \"however\" and \"therefore\" help show the writer's attitude and the logical connection between ideas.",
+            "role": "ext",
+            "zh": "在学术写作中，however 和 therefore 这类句子副词有助于表达作者的态度以及观点之间的逻辑关系。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsentəns ˈædvɜːbz/",
+      "us": "/ˈsentəns ˈædvɝːbz/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sentence element": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "句子成分",
+          "en": "a part of a sentence that has a particular grammatical function, such as the subject or object"
+        },
+        "sentences": [
+          {
+            "en": "The subject is an important sentence element.",
+            "role": "basic",
+            "zh": "主语是一个重要的句子成分。"
+          },
+          {
+            "en": "When analyzing a complex sentence, students should identify each sentence element and explain its grammatical role.",
+            "role": "ext",
+            "zh": "分析复杂句时，学生应识别每个句子成分并解释其语法作用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsentəns ˈelɪmənt/",
+      "us": "/ˈsɛntəns ˈɛləmənt/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sentence sb. to death": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "判处某人死刑",
+          "en": "to officially order that someone be killed as a punishment"
+        },
+        "sentences": [
+          {
+            "en": "The court sentenced the man to death.",
+            "role": "basic",
+            "zh": "法庭判处这名男子死刑。"
+          },
+          {
+            "en": "After a long trial, the judge sentenced him to death for the murder.",
+            "role": "ext",
+            "zh": "经过漫长的审判，法官因这起谋杀案判处他死刑。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsentəns ˈsʌmbədi tə ˈdeθ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sentence somebody to death": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "判处某人死刑",
+          "en": "to officially order that someone be killed as a punishment"
+        },
+        "sentences": [
+          {
+            "en": "The court sentenced the man to death for the murder.",
+            "role": "basic",
+            "zh": "法院因这起谋杀案判处该男子死刑。"
+          },
+          {
+            "en": "After a long trial, the judge sentenced the prisoner to death, a decision that sparked widespread debate.",
+            "role": "ext",
+            "zh": "经过漫长的审判，法官判处这名囚犯死刑，这一判决引发了广泛争论。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsentəns ˈsʌmbədi tə ˈdeθ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sentry box": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "岗亭；哨所",
+          "en": "a small shelter for a guard or sentry"
+        },
+        "sentences": [
+          {
+            "en": "The guard stood in the sentry box at the gate.",
+            "role": "basic",
+            "zh": "警卫站在大门口的岗亭里。"
+          },
+          {
+            "en": "A small sentry box was built beside the entrance to the military base.",
+            "role": "ext",
+            "zh": "军事基地入口旁建了一个小岗亭。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsentri bɒks/",
+      "us": "/ˈsentri bɑːks/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sentry boxes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "哨兵岗亭",
+          "en": "small shelters or booths where sentries stand on guard"
+        },
+        "sentences": [
+          {
+            "en": "The soldiers stood inside the sentry boxes at the gate.",
+            "role": "basic",
+            "zh": "士兵们站在大门口的哨兵岗亭里。"
+          },
+          {
+            "en": "Old sentry boxes can still be seen along the castle walls, reminding visitors of the site's military past.",
+            "role": "ext",
+            "zh": "沿着城堡城墙仍能看到旧时的哨兵岗亭，让游客想起这座遗址的军事历史。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsentri ˌbɒksɪz/",
+      "us": "/ˈsentri ˌbɑːksɪz/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

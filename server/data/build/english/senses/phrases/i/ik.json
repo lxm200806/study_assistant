@@ -1,0 +1,59 @@
+{
+  "i know": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我知道；我明白（用于表示已理解、同意或想到主意）",
+          "en": "used to show that you understand, agree, or have just thought of something"
+        },
+        "sentences": [
+          {
+            "en": "I know, the bus is late again.",
+            "role": "basic",
+            "zh": "我知道，公交车又晚了。"
+          }
+        ],
+        "pos": "interj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪ nəʊ/",
+      "us": "/aɪ noʊ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i know how you feel": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我明白你的感受",
+          "en": "used to tell someone that you understand their feelings or situation"
+        },
+        "sentences": [
+          {
+            "en": "I know how you feel. It's hard to lose a friend.",
+            "role": "basic",
+            "zh": "我明白你的感受。失去朋友很难受。"
+          },
+          {
+            "en": "I know how you feel about the move, but I'm sure you'll settle in soon.",
+            "role": "ext",
+            "zh": "我明白你对这次搬家是什么感受，但我相信你很快就会适应。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪ nəʊ haʊ juː fiːl/",
+      "us": "/aɪ noʊ haʊ ju fiːl/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

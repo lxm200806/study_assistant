@@ -1,0 +1,93 @@
+{
+  "sahara": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "撒哈拉沙漠（非洲北部的大沙漠）",
+          "en": "the Sahara Desert, a large desert in northern Africa"
+        },
+        "sentences": [
+          {
+            "en": "The Sahara is very hot and dry.",
+            "role": "basic",
+            "zh": "撒哈拉沙漠非常炎热干燥。"
+          },
+          {
+            "en": "Many people think of the Sahara when they hear the word 'desert'.",
+            "role": "ext",
+            "zh": "许多人听到“沙漠”这个词时会想到撒哈拉沙漠。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/səˈhɑːrə/",
+      "us": "/səˈherə/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sahib": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "先生，老爷（印度等地对有权势者或欧洲人的尊称，尤指英国统治时期）",
+          "en": "a respectful title used in India and some other places for a man of authority or a European, especially during British rule"
+        },
+        "sentences": [
+          {
+            "en": "The servant called the British officer \"sahib\".",
+            "role": "basic",
+            "zh": "仆人称呼那位英国军官为“老爷”。"
+          },
+          {
+            "en": "In the old novel, the Indian guide always addressed the English gentleman as sahib.",
+            "role": "ext",
+            "zh": "在那部旧小说里，印度向导总是称那位英国绅士为“老爷”。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsɑːhɪb/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sahibs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "先生们（印度或巴基斯坦等地对有身份或地位男士的尊称，复数形式）",
+          "en": "plural of 'sahib', a respectful title for a man of rank or status in India or Pakistan"
+        },
+        "sentences": [
+          {
+            "en": "The servants greeted the sahibs politely.",
+            "role": "basic",
+            "zh": "仆人们礼貌地向先生们问好。"
+          },
+          {
+            "en": "In the old colonial town, the sahibs were often addressed with great respect.",
+            "role": "ext",
+            "zh": "在这座古老的殖民城镇里，先生们常常受到极大的尊敬。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsɑːhɪbz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

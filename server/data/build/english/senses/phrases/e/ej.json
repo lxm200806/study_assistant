@@ -1,0 +1,64 @@
+{
+  "ejector seat": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（在紧急情况下将飞行员弹出舱外的）弹射座椅",
+          "en": "a seat in an aircraft that can throw the pilot out in an emergency"
+        },
+        "sentences": [
+          {
+            "en": "The pilot pulled the handle and the ejector seat fired.",
+            "role": "basic",
+            "zh": "飞行员拉下手柄，弹射座椅启动了。"
+          },
+          {
+            "en": "Before the test flight, engineers checked that the ejector seat would work reliably in cold weather.",
+            "role": "ext",
+            "zh": "试飞前，工程师检查了弹射座椅在寒冷天气下能否可靠工作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪˈdʒektə siːt/",
+      "us": "/ɪˈdʒektər siːt/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ejector seats": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "弹射座椅（飞行员紧急逃生时可将座椅连同人一起弹射出机舱的装置）",
+          "en": "seats in an aircraft that can be fired out of the cockpit to carry the pilot to safety in an emergency"
+        },
+        "sentences": [
+          {
+            "en": "The pilot checked the ejector seats before the flight.",
+            "role": "basic",
+            "zh": "飞行员在起飞前检查了弹射座椅。"
+          },
+          {
+            "en": "Modern fighter jets are equipped with ejector seats that can save a pilot's life in seconds.",
+            "role": "ext",
+            "zh": "现代战斗机配备了弹射座椅，能在几秒钟内挽救飞行员的生命。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪˈdʒektə siːts/",
+      "us": "/ɪˈdʒektər siːts/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,3270 @@
+{
+  "be sad for": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "为…感到悲伤；为…难过",
+          "en": "to feel sad about someone or something"
+        },
+        "sentences": [
+          {
+            "en": "I am sad for my friend because he lost his dog.",
+            "role": "basic",
+            "zh": "我为我的朋友感到难过，因为他的狗丢了。"
+          },
+          {
+            "en": "We were all sad for the family after hearing the bad news.",
+            "role": "ext",
+            "zh": "听到这个坏消息后，我们都为这家人感到难过。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː sæd fɔː(r)/",
+      "us": "/biː sæd fɔːr/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be safe to do sth.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "做某事是安全的；可以安全地做某事",
+          "en": "used to say that doing something is safe or not dangerous"
+        },
+        "sentences": [
+          {
+            "en": "It is safe to swim in this lake.",
+            "role": "basic",
+            "zh": "在这个湖里游泳是安全的。"
+          },
+          {
+            "en": "Before you leave the campsite, make sure it is safe to put out the fire.",
+            "role": "ext",
+            "zh": "离开营地前，要确保熄灭篝火是安全的。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː seɪf tuː duː ˈsʌmθɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be said to do": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "据说；据称（某人或某事物会做某事）",
+          "en": "used to report what people say someone or something does or will do"
+        },
+        "sentences": [
+          {
+            "en": "The old bridge is said to be very beautiful.",
+            "role": "basic",
+            "zh": "据说那座老桥非常漂亮。"
+          },
+          {
+            "en": "The company is said to be planning a new factory in the south.",
+            "role": "ext",
+            "zh": "据称这家公司正计划在南方建一座新工厂。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː sed tuː duː/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be satisfied with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对……感到满意",
+          "en": "to feel pleased or content with someone or something"
+        },
+        "sentences": [
+          {
+            "en": "I am satisfied with my new phone.",
+            "role": "basic",
+            "zh": "我对我的新手机很满意。"
+          },
+          {
+            "en": "Although the hotel was not perfect, most guests were satisfied with the service.",
+            "role": "ext",
+            "zh": "尽管这家酒店并不完美，但大多数客人对服务还是满意的。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ˈsætɪsfaɪd wɪð/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be satisfied with sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对某人感到满意；对某人满意",
+          "en": "to be pleased or content with someone"
+        },
+        "sentences": [
+          {
+            "en": "My teacher is satisfied with me.",
+            "role": "basic",
+            "zh": "我的老师对我很满意。"
+          },
+          {
+            "en": "After the interview, the manager seemed satisfied with the candidate.",
+            "role": "ext",
+            "zh": "面试结束后，经理似乎对这位候选人很满意。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ˈsætɪsfaɪd wɪð ˈsʌmbədi/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be scared": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "感到害怕的；恐惧的",
+          "en": "feeling afraid or frightened"
+        },
+        "sentences": [
+          {
+            "en": "The little boy is scared of the dark.",
+            "role": "basic",
+            "zh": "这个小男孩害怕黑暗。"
+          },
+          {
+            "en": "She was scared when she heard a strange noise outside the window.",
+            "role": "ext",
+            "zh": "听到窗外有奇怪的声音时，她感到很害怕。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː skeəd/",
+      "us": "/biː skerd/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be scared of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "害怕；对……感到恐惧",
+          "en": "to feel afraid of someone or something"
+        },
+        "sentences": [
+          {
+            "en": "My little sister is scared of the dark.",
+            "role": "basic",
+            "zh": "我妹妹怕黑。"
+          },
+          {
+            "en": "Many people are scared of speaking in public, but practice can help them feel more confident.",
+            "role": "ext",
+            "zh": "很多人害怕当众讲话，但练习可以帮助他们变得更自信。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː skeəd əv/",
+      "us": "/biː skerd əv/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be scared of heights": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "恐高；害怕高处",
+          "en": "to be afraid of being in high places"
+        },
+        "sentences": [
+          {
+            "en": "My little brother is scared of heights, so he won't go on the Ferris wheel.",
+            "role": "basic",
+            "zh": "我弟弟恐高，所以他不敢坐摩天轮。"
+          },
+          {
+            "en": "Although she is scared of heights, she still wants to try the glass bridge with her friends.",
+            "role": "ext",
+            "zh": "尽管她恐高，她还是想和朋友们一起试试玻璃桥。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː skeəd əv haɪts/",
+      "us": "/biː skerd əv haɪts/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be scared to death": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吓得要死；非常害怕",
+          "en": "to be extremely frightened"
+        },
+        "sentences": [
+          {
+            "en": "I am scared to death of spiders.",
+            "role": "basic",
+            "zh": "我特别怕蜘蛛。"
+          },
+          {
+            "en": "She was scared to death when the lights suddenly went out in the old house.",
+            "role": "ext",
+            "zh": "老房子里的灯突然熄灭时，她吓得要死。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː skeəd tuː deθ/",
+      "us": "/biː skerd tuː deθ/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be scarred with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "布满……的疤痕；留下……的创伤印记",
+          "en": "to have marks or scars from something, or to be deeply affected by a painful experience"
+        },
+        "sentences": [
+          {
+            "en": "His face is scarred with small marks from an old accident.",
+            "role": "basic",
+            "zh": "他的脸上因一次旧事故留下了许多小疤痕。"
+          },
+          {
+            "en": "The old wooden table is scarred with scratches from years of daily use.",
+            "role": "ext",
+            "zh": "这张旧木桌因多年日常使用而布满划痕。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː skɑːd wɪð/",
+      "us": "/biː skɑːrd wɪð/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be sceptical about sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对某事持怀疑态度；对……表示怀疑",
+          "en": "doubtful about or not easily convinced of something"
+        },
+        "sentences": [
+          {
+            "en": "I am sceptical about his plan.",
+            "role": "basic",
+            "zh": "我对他的计划持怀疑态度。"
+          },
+          {
+            "en": "Many scientists remain sceptical about the new treatment until more evidence is available.",
+            "role": "ext",
+            "zh": "在获得更多证据之前，许多科学家仍对这种新疗法持怀疑态度。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ˈskeptɪk(ə)l əˈbaʊt ˈsʌmθɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be sceptical of sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对某事持怀疑态度",
+          "en": "to doubt or question whether something is true, useful, or reliable"
+        },
+        "sentences": [
+          {
+            "en": "Many people are sceptical of the new plan.",
+            "role": "basic",
+            "zh": "许多人对这个新计划持怀疑态度。"
+          },
+          {
+            "en": "Scientists are sceptical of the results because the sample was very small.",
+            "role": "ext",
+            "zh": "科学家们对这些结果持怀疑态度，因为样本非常小。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ˈskeptɪk(ə)l əv ˈsʌmθɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be seated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "坐着的；就座的",
+          "en": "sitting down; in a sitting position"
+        },
+        "sentences": [
+          {
+            "en": "Please be seated before the show starts.",
+            "role": "basic",
+            "zh": "演出开始前请就座。"
+          },
+          {
+            "en": "When the guests were seated, the host began to speak.",
+            "role": "ext",
+            "zh": "客人们就座后，主人开始讲话。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ˈsiːtɪd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be second to none": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不亚于任何人（或事物）；首屈一指",
+          "en": "to be as good as anyone or anything; to be the best"
+        },
+        "sentences": [
+          {
+            "en": "Her cooking is second to none.",
+            "role": "basic",
+            "zh": "她的厨艺首屈一指。"
+          },
+          {
+            "en": "When it comes to customer service, this small hotel is second to none.",
+            "role": "ext",
+            "zh": "说到客户服务，这家小旅馆不亚于任何一家。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈsekənd tuː nʌn/",
+      "us": "/bi ˈsekənd tu nʌn/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be selling fast": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "卖得很快；畅销",
+          "en": "to be sold quickly because many people want to buy it"
+        },
+        "sentences": [
+          {
+            "en": "The new phone is selling fast.",
+            "role": "basic",
+            "zh": "这款新手机卖得很快。"
+          },
+          {
+            "en": "Tickets for the concert are selling fast, so you should book yours soon.",
+            "role": "ext",
+            "zh": "音乐会的票卖得很快，所以你应该尽快订票。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ˈselɪŋ ˈfæst/"
+    },
+    "topic": "economy",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be senior to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "比……年长；比……资格老",
+          "en": "older than someone, or having a higher rank or more experience than someone"
+        },
+        "sentences": [
+          {
+            "en": "My brother is senior to me by three years.",
+            "role": "basic",
+            "zh": "我哥哥比我大三岁。"
+          },
+          {
+            "en": "In this company, employees who have worked here longer are senior to new staff.",
+            "role": "ext",
+            "zh": "在这家公司，工作年限更长的员工比新员工资格老。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈsiːniə tuː/",
+      "us": "/biː ˈsiːniər tuː/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be sensitive to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对……敏感；对……反应强烈",
+          "en": "easily affected or strongly influenced by something"
+        },
+        "sentences": [
+          {
+            "en": "My skin is sensitive to sunlight.",
+            "role": "basic",
+            "zh": "我的皮肤对阳光很敏感。"
+          },
+          {
+            "en": "Children can be especially sensitive to changes in their daily routine.",
+            "role": "ext",
+            "zh": "儿童可能对日常作息的变化尤其敏感。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ˈsensətɪv tuː/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be sent away": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被送走；被送往（某处）；被打发走",
+          "en": "to be sent to another place, often away from home, or to be made to leave"
+        },
+        "sentences": [
+          {
+            "en": "The sick child was sent away to a hospital in the city.",
+            "role": "basic",
+            "zh": "那个生病的孩子被送往城里的一家医院。"
+          },
+          {
+            "en": "After the argument, he was sent away from the meeting and told to calm down.",
+            "role": "ext",
+            "zh": "争吵之后，他被要求离开会议并冷静下来。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː sent əˈweɪ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be sentenced to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被判刑；被判处……",
+          "en": "to be given a punishment by a court of law"
+        },
+        "sentences": [
+          {
+            "en": "He was sentenced to two years in prison.",
+            "role": "basic",
+            "zh": "他被判处两年监禁。"
+          },
+          {
+            "en": "The company's former manager was sentenced to a heavy fine for fraud.",
+            "role": "ext",
+            "zh": "该公司前经理因欺诈被判处高额罚金。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ˈsentənst tuː/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be sentenced to death": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被判处死刑",
+          "en": "to be officially given the punishment of death by a court"
+        },
+        "sentences": [
+          {
+            "en": "The man was sentenced to death for murder.",
+            "role": "basic",
+            "zh": "那名男子因谋杀被判处死刑。"
+          },
+          {
+            "en": "After a long trial, the prisoner was sentenced to death, a decision that sparked widespread debate.",
+            "role": "ext",
+            "zh": "经过漫长的审判，这名囚犯被判处死刑，这一判决引发了广泛争论。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ˈsentənst tuː deθ/"
+    },
+    "topic": "government",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be sentenced to life imprisonment": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被判终身监禁",
+          "en": "to be given a legal punishment of imprisonment for the rest of one's life"
+        },
+        "sentences": [
+          {
+            "en": "The man was sentenced to life imprisonment for murder.",
+            "role": "basic",
+            "zh": "那名男子因谋杀罪被判终身监禁。"
+          },
+          {
+            "en": "After a long trial, the former official was sentenced to life imprisonment for corruption and abuse of power.",
+            "role": "ext",
+            "zh": "经过漫长的审判，这名前官员因腐败和滥用职权被判终身监禁。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈsentənst tuː laɪf ɪmˈprɪznmənt/",
+      "us": "/bi ˈsentənst tu laɪf ɪmˈprɪznmənt/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be serious about": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "认真对待；对……是认真的",
+          "en": "to treat something or someone seriously; to be sincere about something"
+        },
+        "sentences": [
+          {
+            "en": "She is serious about learning English.",
+            "role": "basic",
+            "zh": "她认真对待英语学习。"
+          },
+          {
+            "en": "If you are serious about changing jobs, you should update your résumé now.",
+            "role": "ext",
+            "zh": "如果你真的打算换工作，现在就应该更新简历。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈsɪəriəs əˈbaʊt/",
+      "us": "/biː ˈsɪriəs əˈbaʊt/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be set in": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "以……为背景；设定在（某地或某时期）",
+          "en": "to have a particular place or time as the background of a story, film, etc."
+        },
+        "sentences": [
+          {
+            "en": "The story is set in a small village.",
+            "role": "basic",
+            "zh": "这个故事以一个小村庄为背景。"
+          },
+          {
+            "en": "The novel is set in London during the Second World War.",
+            "role": "ext",
+            "zh": "这部小说以第二次世界大战期间的伦敦为背景。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː set ɪn/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be set to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "预计会；将肯定；被设定为",
+          "en": "to be likely or certain to do something; to be arranged or programmed to do something"
+        },
+        "sentences": [
+          {
+            "en": "The meeting is set to start at nine.",
+            "role": "basic",
+            "zh": "会议定于九点开始。"
+          },
+          {
+            "en": "The new bridge is set to open next spring, which should make the daily commute much easier for local residents.",
+            "role": "ext",
+            "zh": "新桥预计明年春天开通，这应该会让当地居民的日常通勤方便很多。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː set tuː/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be shipped to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被运往；被装运到",
+          "en": "to be sent or transported to a place by ship or another means of transport"
+        },
+        "sentences": [
+          {
+            "en": "The books will be shipped to the school next week.",
+            "role": "basic",
+            "zh": "这些书下周将被运往那所学校。"
+          },
+          {
+            "en": "The machines were shipped to the factory by sea to reduce costs.",
+            "role": "ext",
+            "zh": "为了降低成本，这些机器通过海运被运往工厂。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bi ˈʃɪpt tə/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be shocked at": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对……感到震惊；对……感到非常惊讶",
+          "en": "to feel very surprised and upset by something"
+        },
+        "sentences": [
+          {
+            "en": "I was shocked at the news.",
+            "role": "basic",
+            "zh": "我对这个消息感到震惊。"
+          },
+          {
+            "en": "Many parents were shocked at the school's decision to cancel the trip.",
+            "role": "ext",
+            "zh": "许多家长对学校取消这次旅行的决定感到震惊。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ʃɒkt æt/",
+      "us": "/biː ʃɑːkt æt/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be shocked at sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对某事感到震惊",
+          "en": "to feel very surprised and upset by something"
+        },
+        "sentences": [
+          {
+            "en": "We were shocked at the news.",
+            "role": "basic",
+            "zh": "我们听到这个消息感到很震惊。"
+          },
+          {
+            "en": "Many parents were shocked at how much time their children spent online.",
+            "role": "ext",
+            "zh": "许多家长对孩子上网时间之长感到震惊。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bi ˈʃɒkt æt ˈsʌmθɪŋ/",
+      "us": "/bi ˈʃɑːkt æt ˈsʌmθɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be shocked that": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对……感到震惊；震惊于……",
+          "en": "to feel very surprised and upset because of something that has happened"
+        },
+        "sentences": [
+          {
+            "en": "I was shocked that he forgot my birthday.",
+            "role": "basic",
+            "zh": "他忘了我的生日，我感到很震惊。"
+          },
+          {
+            "en": "Many residents were shocked that the old library had been closed without any warning.",
+            "role": "ext",
+            "zh": "许多居民感到震惊，因为那座老图书馆在没有任何通知的情况下被关闭了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bi ˈʃɒkt ðət/",
+      "us": "/bi ˈʃɑːkt ðət/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be shocked to do": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对做某事感到震惊",
+          "en": "to feel very surprised or upset when doing something"
+        },
+        "sentences": [
+          {
+            "en": "I was shocked to hear the news.",
+            "role": "basic",
+            "zh": "听到这个消息，我感到很震惊。"
+          },
+          {
+            "en": "She was shocked to discover that the company had been hiding the truth for years.",
+            "role": "ext",
+            "zh": "她震惊地发现，这家公司多年来一直在隐瞒真相。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bi ʃɒkt tə duː/",
+      "us": "/bi ʃɑːkt tə duː/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be short for": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "是…的简称；是…的缩写",
+          "en": "to be an abbreviation or short form of something"
+        },
+        "sentences": [
+          {
+            "en": "“TV” is short for “television”.",
+            "role": "basic",
+            "zh": "“TV”是“television”的缩写。"
+          },
+          {
+            "en": "In many offices, “FYI” is short for “for your information”, and people often use it in emails.",
+            "role": "ext",
+            "zh": "在许多办公室里，“FYI”是“for your information”的缩写，人们常在电子邮件中使用它。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ʃɔːt fɔː(r)/",
+      "us": "/biː ʃɔːrt fɔːr/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be short of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "缺乏；缺少",
+          "en": "to not have enough of something"
+        },
+        "sentences": [
+          {
+            "en": "We are short of milk, so I need to buy some.",
+            "role": "basic",
+            "zh": "我们的牛奶不够了，所以我需要买一些。"
+          },
+          {
+            "en": "The hospital is short of nurses, so it has asked for more volunteers.",
+            "role": "ext",
+            "zh": "这家医院缺少护士，因此已经请求增加更多志愿者。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ʃɔːt əv/",
+      "us": "/biː ʃɔːrt əv/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be short of hands": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "人手不足；缺少人手",
+          "en": "not having enough workers or helpers"
+        },
+        "sentences": [
+          {
+            "en": "The shop is short of hands this week.",
+            "role": "basic",
+            "zh": "这家商店这周人手不足。"
+          },
+          {
+            "en": "Because the restaurant was short of hands during the holiday, the manager asked two part-time workers to stay longer.",
+            "role": "ext",
+            "zh": "由于假期期间餐厅人手不足，经理请两名兼职员工多留一会儿。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bi ʃɔːt əv hændz/",
+      "us": "/bi ʃɔːrt əv hændz/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be shot into orbit": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被发射进入轨道",
+          "en": "to be launched into orbit around a planet or other body"
+        },
+        "sentences": [
+          {
+            "en": "The small satellite was shot into orbit last week.",
+            "role": "basic",
+            "zh": "这颗小卫星上周被发射进入轨道。"
+          },
+          {
+            "en": "Once the weather satellite is shot into orbit, it will send back daily images of the clouds.",
+            "role": "ext",
+            "zh": "一旦这颗气象卫星被发射进入轨道，它就会每天传回云层图像。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ʃɒt ˈɪntə ˈɔːbɪt/",
+      "us": "/biː ʃɑːt ˈɪntə ˈɔːrbɪt/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be sick": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "生病；感到恶心，想吐",
+          "en": "to be ill or to feel that you are going to vomit"
+        },
+        "sentences": [
+          {
+            "en": "I am sick today, so I cannot go to school.",
+            "role": "basic",
+            "zh": "我今天生病了，所以不能去上学。"
+          },
+          {
+            "en": "After eating too much cake, she was sick on the way home.",
+            "role": "ext",
+            "zh": "吃了太多蛋糕后，她在回家的路上吐了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː sɪk/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be sick of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对……感到厌烦",
+          "en": "to be tired of or annoyed by something"
+        },
+        "sentences": [
+          {
+            "en": "I am sick of this rainy weather.",
+            "role": "basic",
+            "zh": "我受够了这种下雨的天气。"
+          },
+          {
+            "en": "After hearing the same excuse for the third time, she was sick of it.",
+            "role": "ext",
+            "zh": "第三次听到同样的借口后，她对此感到厌烦了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bi sɪk ɒv/",
+      "us": "/bi sɪk ʌv/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be similar": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "相似的；类似的",
+          "en": "having a resemblance to someone or something else"
+        },
+        "sentences": [
+          {
+            "en": "The two pictures are similar.",
+            "role": "basic",
+            "zh": "这两张图片很相似。"
+          },
+          {
+            "en": "Although the two cities are similar in size, their cultures are quite different.",
+            "role": "ext",
+            "zh": "尽管这两座城市规模相似，但它们的文化却大不相同。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈsɪmələ(r)/",
+      "us": "/biː ˈsɪmələr/"
+    },
+    "topic": "thinking",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be similar in sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在…方面相似",
+          "en": "to be alike in a particular respect"
+        },
+        "sentences": [
+          {
+            "en": "The two brothers are similar in height.",
+            "role": "basic",
+            "zh": "这两兄弟身高相似。"
+          },
+          {
+            "en": "Although the two cities are similar in size, they differ greatly in culture.",
+            "role": "ext",
+            "zh": "尽管这两座城市规模相似，但文化差异很大。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bi ˈsɪmɪlə(r) ɪn sʌmθɪŋ/",
+      "us": "/bi ˈsɪmələr ɪn sʌmθɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be similar in sth.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在某方面相似",
+          "en": "to be alike in a particular way or respect"
+        },
+        "sentences": [
+          {
+            "en": "The two brothers are similar in height.",
+            "role": "basic",
+            "zh": "这两兄弟身高相似。"
+          },
+          {
+            "en": "Although the two cities are similar in size, they differ greatly in culture.",
+            "role": "ext",
+            "zh": "尽管这两座城市面积相似，但文化差异很大。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bi ˈsɪmɪlə ɪn ˈsʌmθɪŋ/",
+      "us": "/bi ˈsɪmələr ɪn ˈsʌmθɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be similar to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "类似于；与……相似",
+          "en": "resembling or like something or someone else"
+        },
+        "sentences": [
+          {
+            "en": "This flower is similar to a rose.",
+            "role": "basic",
+            "zh": "这朵花类似于玫瑰。"
+          },
+          {
+            "en": "The new smartphone is similar to the old model in size, but it has a much better camera.",
+            "role": "ext",
+            "zh": "这款新智能手机的尺寸与旧款相似，但摄像头要好得多。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈsɪmələ tuː/",
+      "us": "/biː ˈsɪmələr tuː/"
+    },
+    "topic": "thinking",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be sincere": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "真诚；诚恳",
+          "en": "to be honest and genuine in what you say or do"
+        },
+        "sentences": [
+          {
+            "en": "Please be sincere when you say sorry.",
+            "role": "basic",
+            "zh": "道歉时请真诚一些。"
+          },
+          {
+            "en": "If you want to build trust, you need to be sincere in your conversations with others.",
+            "role": "ext",
+            "zh": "如果你想建立信任，就需要在与他人交谈时保持真诚。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bi sɪnˈsɪə/",
+      "us": "/bi sɪnˈsɪr/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be situated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "位于；坐落于",
+          "en": "to be in a particular place or position"
+        },
+        "sentences": [
+          {
+            "en": "The hotel is situated near the train station.",
+            "role": "basic",
+            "zh": "这家酒店位于火车站附近。"
+          },
+          {
+            "en": "The small village is situated at the foot of the mountain, where visitors can enjoy quiet walks and fresh air.",
+            "role": "ext",
+            "zh": "这个小村庄坐落在山脚下，游客可以在那里安静地散步并呼吸新鲜空气。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bɪ ˈsɪtʃueɪtɪd/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be skilled in": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "擅长（做某事）；在……方面有技能",
+          "en": "to have a high level of ability or skill in something"
+        },
+        "sentences": [
+          {
+            "en": "She is skilled in cooking.",
+            "role": "basic",
+            "zh": "她擅长烹饪。"
+          },
+          {
+            "en": "The company is looking for someone who is skilled in handling customer complaints.",
+            "role": "ext",
+            "zh": "这家公司正在寻找擅长处理客户投诉的人。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː skɪld ɪn/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be smart enough": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "足够聪明；聪明到足以做某事",
+          "en": "to be clever enough to do something"
+        },
+        "sentences": [
+          {
+            "en": "You need to be smart enough to solve this puzzle.",
+            "role": "basic",
+            "zh": "你需要足够聪明才能解出这个谜题。"
+          },
+          {
+            "en": "To succeed in this job, you must be smart enough to spot problems before they become serious.",
+            "role": "ext",
+            "zh": "要在这份工作中取得成功，你必须足够聪明，能在问题变得严重之前发现它们。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː smɑːt ɪˈnʌf/",
+      "us": "/bi smɑːrt ɪˈnʌf/"
+    },
+    "topic": "thinking",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be sorry for": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "为……感到抱歉；为……感到遗憾",
+          "en": "to feel regret or sympathy about someone or something"
+        },
+        "sentences": [
+          {
+            "en": "I am sorry for being late.",
+            "role": "basic",
+            "zh": "我为迟到感到抱歉。"
+          },
+          {
+            "en": "She was sorry for not telling him the truth earlier.",
+            "role": "ext",
+            "zh": "她为没有早点告诉他真相而感到抱歉。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈsɒri fɔː(r)/",
+      "us": "/biː ˈsɑːri fɔːr/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be spoiled for choice": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "选择太多而难以决定；好东西多得挑花了眼",
+          "en": "to have so many good options that it is difficult to choose"
+        },
+        "sentences": [
+          {
+            "en": "At the dessert table, we were spoiled for choice.",
+            "role": "basic",
+            "zh": "在甜品台前，我们挑花了眼。"
+          },
+          {
+            "en": "With so many excellent restaurants in the neighborhood, visitors are often spoiled for choice.",
+            "role": "ext",
+            "zh": "附近有这么多很棒的餐馆，游客常常挑花了眼。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː spɔɪld fɔː tʃɔɪs/",
+      "us": "/biː spɔɪld fɔːr tʃɔɪs/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be stocked with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "储备有；备有（某物）",
+          "en": "to be supplied or filled with a particular thing"
+        },
+        "sentences": [
+          {
+            "en": "The kitchen is stocked with rice and noodles.",
+            "role": "basic",
+            "zh": "厨房里备有大米和面条。"
+          },
+          {
+            "en": "Before the storm, the shop was stocked with candles, batteries, and bottled water.",
+            "role": "ext",
+            "zh": "暴风雨来临前，这家商店备足了蜡烛、电池和瓶装水。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː stɒkt wɪð/",
+      "us": "/biː stɑːkt wɪð/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be stranded on a glacier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被困在冰川上",
+          "en": "to be trapped on a glacier and unable to leave"
+        },
+        "sentences": [
+          {
+            "en": "The climbers were stranded on a glacier after the storm.",
+            "role": "basic",
+            "zh": "暴风雪过后，登山者被困在了冰川上。"
+          },
+          {
+            "en": "When the rescue helicopter could not land, the team remained stranded on a glacier for two days.",
+            "role": "ext",
+            "zh": "由于救援直升机无法降落，这支队伍在冰川上被困了两天。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈstrændɪd ɒn ə ˈɡlæsiə(r)/",
+      "us": "/biː ˈstrændɪd ɑːn ə ˈɡleɪʃər/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be strange to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对……来说陌生；不熟悉",
+          "en": "to be unfamiliar to someone or something"
+        },
+        "sentences": [
+          {
+            "en": "The new city is strange to me.",
+            "role": "basic",
+            "zh": "这座城市对我来说很陌生。"
+          },
+          {
+            "en": "At first, the way people greeted each other was strange to the foreign visitor.",
+            "role": "ext",
+            "zh": "起初，人们互相问候的方式对这位外国访客来说很陌生。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː streɪndʒ tuː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be stressed out": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "紧张；压力很大",
+          "en": "feeling very worried or under a lot of pressure"
+        },
+        "sentences": [
+          {
+            "en": "She is stressed out before the exam.",
+            "role": "basic",
+            "zh": "考试前她压力很大。"
+          },
+          {
+            "en": "After working late every night this week, he is completely stressed out and needs a break.",
+            "role": "ext",
+            "zh": "这周每天晚上都加班后，他压力大得不得了，需要休息一下。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː strest aʊt/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be strict": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "要求严格的；严厉的",
+          "en": "demanding that rules are obeyed and standards are met"
+        },
+        "sentences": [
+          {
+            "en": "My parents are strict about bedtime.",
+            "role": "basic",
+            "zh": "我父母对睡觉时间要求很严格。"
+          },
+          {
+            "en": "The coach is strict with the players, but they respect him.",
+            "role": "ext",
+            "zh": "教练对球员要求严格，但球员们都很尊敬他。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː strɪkt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be strict about": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对……要求严格",
+          "en": "to demand high standards or firm rules concerning something"
+        },
+        "sentences": [
+          {
+            "en": "My parents are strict about my bedtime.",
+            "role": "basic",
+            "zh": "我父母对我的睡觉时间要求很严格。"
+          },
+          {
+            "en": "The school is strict about students using phones during class.",
+            "role": "ext",
+            "zh": "学校对学生在课堂上使用手机要求很严格。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː strɪkt əˈbaʊt/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be strict about sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在…方面很严格；对某事严格要求",
+          "en": "to demand high standards or strict rules about something"
+        },
+        "sentences": [
+          {
+            "en": "My parents are strict about my bedtime.",
+            "role": "basic",
+            "zh": "我父母对我的睡觉时间要求很严格。"
+          },
+          {
+            "en": "The school is strict about students using phones during class.",
+            "role": "ext",
+            "zh": "学校对学生在课堂上使用手机要求很严格。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː strɪkt əˈbaʊt ˈsʌmθɪŋ/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be strict in": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对……严格；在……方面要求严格",
+          "en": "to demand high standards in a particular area or activity"
+        },
+        "sentences": [
+          {
+            "en": "Our teacher is strict in class.",
+            "role": "basic",
+            "zh": "我们的老师在课堂上很严格。"
+          },
+          {
+            "en": "The company is strict in checking the quality of its products.",
+            "role": "ext",
+            "zh": "这家公司在检查产品质量方面要求很严格。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː strɪkt ɪn/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be strict in sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对某事要求严格；在某事上严格",
+          "en": "to demand high standards or enforce rules strictly in a particular matter"
+        },
+        "sentences": [
+          {
+            "en": "Our teacher is strict in checking homework.",
+            "role": "basic",
+            "zh": "我们的老师检查作业很严格。"
+          },
+          {
+            "en": "The company is strict in protecting customer data, so employees must follow clear security rules.",
+            "role": "ext",
+            "zh": "这家公司在保护客户数据方面要求严格，因此员工必须遵守明确的安全规定。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː strɪkt ɪn ˈsʌmθɪŋ/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be strict with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对……严格；对……要求严格",
+          "en": "to demand high standards of behavior or performance from someone"
+        },
+        "sentences": [
+          {
+            "en": "My parents are strict with me about my homework.",
+            "role": "basic",
+            "zh": "我父母对我的作业要求很严格。"
+          },
+          {
+            "en": "The coach is strict with the players, but he always explains why the rules matter.",
+            "role": "ext",
+            "zh": "教练对球员要求很严格，但他总会解释这些规则为什么重要。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː strɪkt wɪð/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be strict with sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对某人严格；对某人要求严格",
+          "en": "to demand high standards of behavior or performance from someone"
+        },
+        "sentences": [
+          {
+            "en": "My parents are strict with me about my homework.",
+            "role": "basic",
+            "zh": "我父母对我的作业要求很严格。"
+          },
+          {
+            "en": "The new coach is strict with the players, but they respect him because he helps them improve.",
+            "role": "ext",
+            "zh": "新教练对球员要求严格，但球员们尊重他，因为他帮助他们进步。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː strɪkt wɪð ˈsʌmbədi/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be struck down by diseases": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被疾病击倒；因疾病而病倒",
+          "en": "to become seriously ill because of a disease"
+        },
+        "sentences": [
+          {
+            "en": "Many old people are struck down by diseases in winter.",
+            "role": "basic",
+            "zh": "许多老人在冬天被疾病击倒。"
+          },
+          {
+            "en": "Without clean water and good medical care, whole communities can be struck down by diseases that are easy to prevent.",
+            "role": "ext",
+            "zh": "如果没有干净的水和良好的医疗条件，整个社区都可能被那些容易预防的疾病击倒。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ˈstrʌk daʊn baɪ dɪˈziːzɪz/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be stuck in": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "陷入；困于",
+          "en": "to be unable to move or make progress because of a difficult situation"
+        },
+        "sentences": [
+          {
+            "en": "We were stuck in traffic for an hour.",
+            "role": "basic",
+            "zh": "我们堵车堵了一个小时。"
+          },
+          {
+            "en": "After the heavy snow, many drivers were stuck in their cars on the highway.",
+            "role": "ext",
+            "zh": "大雪过后，许多司机被困在高速公路上的车里。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː stʌk ɪn/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be subject to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "受……支配；须遵守；易受……影响",
+          "en": "to be controlled by, required to obey, or likely to be affected by something"
+        },
+        "sentences": [
+          {
+            "en": "All visitors are subject to the museum's rules.",
+            "role": "basic",
+            "zh": "所有参观者都必须遵守博物馆的规定。"
+          },
+          {
+            "en": "The new policy is subject to approval by the local government.",
+            "role": "ext",
+            "zh": "这项新政策须经当地政府批准。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈsʌbdʒɪkt tuː/",
+      "us": "/biː ˈsʌbdʒekt tuː/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be subject to our final confirmation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "以我方最后确认为准",
+          "en": "subject to our final confirmation; not final until we confirm it"
+        },
+        "sentences": [
+          {
+            "en": "The delivery date is subject to our final confirmation.",
+            "role": "basic",
+            "zh": "交货日期以我方最后确认为准。"
+          },
+          {
+            "en": "Please note that the quoted price is subject to our final confirmation after we review the order details.",
+            "role": "ext",
+            "zh": "请注意，报价在我们审核订单细节后以我方最后确认为准。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈsʌbdʒɪkt tə ˈaʊə(r) ˈfaɪnl ˌkɒnfəˈmeɪʃn/",
+      "us": "/biː ˈsʌbdʒɪkt tə ˈaʊər ˈfaɪnl ˌkɑːnfərˈmeɪʃn/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be successful in": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在……中取得成功；成功做到……",
+          "en": "to succeed in doing or achieving something"
+        },
+        "sentences": [
+          {
+            "en": "She was successful in finding a new job.",
+            "role": "basic",
+            "zh": "她成功找到了一份新工作。"
+          },
+          {
+            "en": "The company was successful in reducing its costs without cutting jobs.",
+            "role": "ext",
+            "zh": "这家公司成功降低了成本，同时没有裁员。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː səkˈsesfl ɪn/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be successful in doing sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "成功做某事；在某事上取得成功",
+          "en": "to succeed in doing something"
+        },
+        "sentences": [
+          {
+            "en": "She was successful in passing the driving test.",
+            "role": "basic",
+            "zh": "她成功通过了驾照考试。"
+          },
+          {
+            "en": "The team was successful in finding a solution to the problem.",
+            "role": "ext",
+            "zh": "这个团队成功找到了问题的解决办法。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː səkˈsesf(ə)l ɪn ˈduːɪŋ ˈsʌmθɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be suitable for": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "适合……；对……合适",
+          "en": "to be right or appropriate for someone or something"
+        },
+        "sentences": [
+          {
+            "en": "This book is suitable for young children.",
+            "role": "basic",
+            "zh": "这本书适合小孩子。"
+          },
+          {
+            "en": "The new software is suitable for small businesses that need a simple accounting system.",
+            "role": "ext",
+            "zh": "这款新软件适合需要简单会计系统的小型企业。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈsuːtəb(ə)l fɔː(r)/",
+      "us": "/biː ˈsuːtəb(ə)l fɔːr/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be suitable to do": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "适合做某事",
+          "en": "to be right or appropriate for doing something"
+        },
+        "sentences": [
+          {
+            "en": "This book is suitable to read to young children.",
+            "role": "basic",
+            "zh": "这本书适合读给小孩子听。"
+          },
+          {
+            "en": "The new software is suitable to use on older computers because it does not require much memory.",
+            "role": "ext",
+            "zh": "这款新软件适合在旧电脑上使用，因为它不需要太多内存。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ˈsuːtəbl tə duː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be suited to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "适合于；适宜于",
+          "en": "to be right or suitable for someone or something"
+        },
+        "sentences": [
+          {
+            "en": "This job is suited to people who like working with children.",
+            "role": "basic",
+            "zh": "这份工作适合喜欢和孩子打交道的人。"
+          },
+          {
+            "en": "The course is well suited to students who want to improve their writing skills.",
+            "role": "ext",
+            "zh": "这门课程很适合想提高写作能力的学生。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ˈsuːtɪd tuː/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be superior to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "优于；胜过",
+          "en": "better in quality or ability than someone or something else"
+        },
+        "sentences": [
+          {
+            "en": "This phone is superior to my old one.",
+            "role": "basic",
+            "zh": "这部手机比我的旧手机好。"
+          },
+          {
+            "en": "The new model is superior to the old one in both speed and safety.",
+            "role": "ext",
+            "zh": "新型号在速度和安全性上都优于旧型号。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː suːˈpɪəriə tuː/",
+      "us": "/biː suːˈpɪriər tuː/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be supplied in bulk": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "批量供应；散装供应",
+          "en": "to be provided in large quantities, often without individual packaging"
+        },
+        "sentences": [
+          {
+            "en": "The rice is supplied in bulk to the school kitchen.",
+            "role": "basic",
+            "zh": "大米以散装形式供应给学校厨房。"
+          },
+          {
+            "en": "Because the chemicals are supplied in bulk, the factory can store them in large tanks and use them as needed.",
+            "role": "ext",
+            "zh": "由于这些化学品是批量供应的，工厂可以把它们储存在大罐中并按需使用。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː səˈplaɪd ɪn ˈbʌlk/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be supplied to sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被提供给某人",
+          "en": "to be given or provided to someone"
+        },
+        "sentences": [
+          {
+            "en": "Free water will be supplied to every visitor.",
+            "role": "basic",
+            "zh": "将向每位访客免费提供水。"
+          },
+          {
+            "en": "The new textbooks will be supplied to all students before the term begins.",
+            "role": "ext",
+            "zh": "新学期开始前，新教材将提供给所有学生。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː səˈplaɪd tuː ˈsʌmbədi/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be supplied with ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被提供……；配备有……",
+          "en": "to be given or provided with something"
+        },
+        "sentences": [
+          {
+            "en": "The students are supplied with free books.",
+            "role": "basic",
+            "zh": "学生们免费获得书籍。"
+          },
+          {
+            "en": "The new hospital is supplied with modern equipment.",
+            "role": "ext",
+            "zh": "这家新医院配备了现代化设备。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː səˈplaɪd wɪð/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be supportive": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "支持的；给予支持的",
+          "en": "giving help, encouragement, or approval to someone"
+        },
+        "sentences": [
+          {
+            "en": "My parents are always supportive of my choices.",
+            "role": "basic",
+            "zh": "我的父母总是支持我的选择。"
+          },
+          {
+            "en": "A good manager should be supportive when employees face difficulties.",
+            "role": "ext",
+            "zh": "当员工遇到困难时，一位好的管理者应该给予支持。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bi səˈpɔːtɪv/",
+      "us": "/bi səˈpɔːrtɪv/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be supposed to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "应该；按理说；被期望",
+          "en": "to be expected or required to do something"
+        },
+        "sentences": [
+          {
+            "en": "You are supposed to wear a seat belt in the car.",
+            "role": "basic",
+            "zh": "你在车里应该系安全带。"
+          },
+          {
+            "en": "The meeting is supposed to start at nine, but the manager hasn't arrived yet.",
+            "role": "ext",
+            "zh": "会议按理说九点开始，但经理还没到。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː səˈpəʊzd tuː/",
+      "us": "/biː səˈpoʊzd tuː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be supposed to ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "应该做……；按理说……",
+          "en": "to be expected or required to do something"
+        },
+        "sentences": [
+          {
+            "en": "You are supposed to wear a helmet when you ride a bike.",
+            "role": "basic",
+            "zh": "你骑自行车时应该戴头盔。"
+          },
+          {
+            "en": "The train is supposed to arrive at nine, but it is already ten minutes late.",
+            "role": "ext",
+            "zh": "这趟火车按理说九点到，但已经晚了十分钟。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː səˈpəʊzd tuː/",
+      "us": "/biː səˈpoʊzd tuː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be supposed to be sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "应当是（某物）；按理说是（某物）",
+          "en": "to be expected or intended to be something"
+        },
+        "sentences": [
+          {
+            "en": "This book is supposed to be a dictionary.",
+            "role": "basic",
+            "zh": "这本书应该是一本词典。"
+          },
+          {
+            "en": "The new building is supposed to be a library, but it still looks like an office.",
+            "role": "ext",
+            "zh": "这栋新楼按理说应该是一座图书馆，但它看起来仍然像办公楼。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bi səˈpəʊzd tə bi ˈsʌmθɪŋ/",
+      "us": "/bi səˈpoʊzd tə bi ˈsʌmθɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be supposed to do": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "应当；应该；按理说",
+          "en": "to be expected or required to do something"
+        },
+        "sentences": [
+          {
+            "en": "You are supposed to do your homework before dinner.",
+            "role": "basic",
+            "zh": "你应该在晚饭前做作业。"
+          },
+          {
+            "en": "The new employees are supposed to do a safety training course before they start work.",
+            "role": "ext",
+            "zh": "新员工在开始工作前应该参加安全培训课程。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː səˈpəʊzd tuː duː/",
+      "us": "/biː səˈpoʊzd tuː duː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be supposed to do / be sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "应当做（某事）；应该是（某物）；按计划或预期要……",
+          "en": "to be expected or required to do or be something"
+        },
+        "sentences": [
+          {
+            "en": "You are supposed to finish your homework before dinner.",
+            "role": "basic",
+            "zh": "你应该在晚饭前完成作业。"
+          },
+          {
+            "en": "The meeting is supposed to start at nine, but the manager still hasn't arrived.",
+            "role": "ext",
+            "zh": "会议本应九点开始，但经理还没到。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bi səˈpəʊzd tə duː/",
+      "us": "/bi səˈpoʊzd tə duː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be supposed to do / be sth.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "应该（做某事）；按理说（是……）",
+          "en": "to be expected or required to do or be something"
+        },
+        "sentences": [
+          {
+            "en": "You are supposed to be quiet in the library.",
+            "role": "basic",
+            "zh": "在图书馆里你应该保持安静。"
+          },
+          {
+            "en": "The meeting is supposed to start at nine, but the manager hasn't arrived yet.",
+            "role": "ext",
+            "zh": "会议按理说九点开始，但经理还没到。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bi səˈpəʊzd tuː/",
+      "us": "/bi səˈpoʊzd tuː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be supposed to do sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "应当做…；被期望做某事（表示根据规定、期望或约定应该做某事）",
+          "en": "to be expected or required to do something, especially because of a rule, arrangement, or expectation"
+        },
+        "sentences": [
+          {
+            "en": "You are supposed to do your homework before dinner.",
+            "role": "basic",
+            "zh": "你应该在晚饭前做作业。"
+          },
+          {
+            "en": "Visitors are supposed to do their part by keeping the park clean and quiet.",
+            "role": "ext",
+            "zh": "游客应当尽自己的一份力，保持公园干净安静。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː səˈpəʊzd tuː duː ˈsʌmθɪŋ/",
+      "us": "/biː səˈpoʊzd tuː duː ˈsʌmθɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be supposed to do/be sth.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "应该做某事；按理说应做/是某事",
+          "en": "to be expected or required to do or be something"
+        },
+        "sentences": [
+          {
+            "en": "You are supposed to finish your homework before dinner.",
+            "role": "basic",
+            "zh": "你应该在晚饭前完成作业。"
+          },
+          {
+            "en": "The train is supposed to arrive at nine, but it is often late.",
+            "role": "ext",
+            "zh": "这趟火车按理说九点到，但它经常晚点。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː səˈpəʊzd tuː duː/biː ˈsʌmθɪŋ/",
+      "us": "/biː səˈpoʊzd tuː duː/biː ˈsʌmθɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be sure": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "确信；一定",
+          "en": "to feel certain about something, or to be certain to do something"
+        },
+        "sentences": [
+          {
+            "en": "Be sure to lock the door before you leave.",
+            "role": "basic",
+            "zh": "离开前一定要锁门。"
+          },
+          {
+            "en": "If you are not sure about the answer, check the instructions again.",
+            "role": "ext",
+            "zh": "如果你对答案不确定，就再检查一遍说明。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ʃʊə/",
+      "us": "/biː ʃʊr/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be sure about": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "确信……；对……有把握",
+          "en": "certain or confident about something"
+        },
+        "sentences": [
+          {
+            "en": "I am sure about the time of the meeting.",
+            "role": "basic",
+            "zh": "我确定会议的时间。"
+          },
+          {
+            "en": "Before you sign the contract, make sure you are sure about all the terms.",
+            "role": "ext",
+            "zh": "在签合同之前，请确保你对所有条款都很有把握。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ʃʊə əˈbaʊt/",
+      "us": "/biː ʃʊr əˈbaʊt/"
+    },
+    "topic": "thinking",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be sure of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "确信；对……有把握",
+          "en": "to feel certain about something"
+        },
+        "sentences": [
+          {
+            "en": "I am sure of the answer.",
+            "role": "basic",
+            "zh": "我对这个答案很有把握。"
+          },
+          {
+            "en": "Before you sign the contract, be sure of all the details.",
+            "role": "ext",
+            "zh": "在签合同之前，要确保你清楚所有细节。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ʃʊə əv/",
+      "us": "/biː ʃʊr əv/"
+    },
+    "topic": "thinking",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be sure that": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "确信某事；确保某事",
+          "en": "to feel certain that something is true or to make certain that something happens"
+        },
+        "sentences": [
+          {
+            "en": "I am sure that the door is locked.",
+            "role": "basic",
+            "zh": "我确信门锁好了。"
+          },
+          {
+            "en": "Please be sure that all the windows are closed before you leave the office.",
+            "role": "ext",
+            "zh": "离开办公室前，请确保所有窗户都关好了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ʃʊə(r) ðət/",
+      "us": "/biː ʃʊr ðæt/"
+    },
+    "topic": "thinking",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be sure to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一定；务必",
+          "en": "used to say that something will certainly happen or that someone must do something"
+        },
+        "sentences": [
+          {
+            "en": "Be sure to lock the door before you leave.",
+            "role": "basic",
+            "zh": "离开前务必锁好门。"
+          },
+          {
+            "en": "If you plan to visit the museum on Monday, be sure to check its opening hours online first.",
+            "role": "ext",
+            "zh": "如果你打算周一去参观博物馆，务必先在网上查看开放时间。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ʃʊə tuː/",
+      "us": "/biː ʃʊr tuː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be sure to do": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一定会做某事；务必做某事",
+          "en": "to be certain to do something, or to make sure that you do something"
+        },
+        "sentences": [
+          {
+            "en": "Be sure to lock the door before you leave.",
+            "role": "basic",
+            "zh": "离开前一定要锁门。"
+          },
+          {
+            "en": "If you plan to visit the museum on Monday, be sure to check its opening hours online first.",
+            "role": "ext",
+            "zh": "如果你打算周一去参观博物馆，务必先在网上查看开放时间。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ʃʊə tuː duː/",
+      "us": "/biː ʃʊr tuː duː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be sure to do sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一定要做某事；务必做某事；一定会做某事",
+          "en": "to make certain to do something, or to be certain to do something"
+        },
+        "sentences": [
+          {
+            "en": "Be sure to lock the door before you leave.",
+            "role": "basic",
+            "zh": "离开前一定要锁门。"
+          },
+          {
+            "en": "If you plan to visit the museum on Monday, be sure to check its opening hours online first.",
+            "role": "ext",
+            "zh": "如果你打算周一去参观博物馆，务必先在网上查看开放时间。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ʃʊə tuː duː ˈsʌmθɪŋ/",
+      "us": "/biː ʃʊr tuː duː ˈsʌmθɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be surprised at": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对……感到惊讶；对……感到吃惊",
+          "en": "to feel surprised about something or someone"
+        },
+        "sentences": [
+          {
+            "en": "I was surprised at the news.",
+            "role": "basic",
+            "zh": "我对这个消息感到惊讶。"
+          },
+          {
+            "en": "She was surprised at how quickly the children adapted to the new school.",
+            "role": "ext",
+            "zh": "她对孩子们如此快地适应新学校感到惊讶。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː səˈpraɪzd æt/",
+      "us": "/biː sərˈpraɪzd æt/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be surprised at sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对某事感到惊讶",
+          "en": "to feel surprised about something"
+        },
+        "sentences": [
+          {
+            "en": "I was surprised at the news.",
+            "role": "basic",
+            "zh": "我对这个消息感到惊讶。"
+          },
+          {
+            "en": "Many parents are surprised at how quickly their children learn to use smartphones.",
+            "role": "ext",
+            "zh": "许多家长对孩子学会使用智能手机的速度之快感到惊讶。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː səˈpraɪzd æt ˈsʌmθɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be surprised that": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对某事感到惊讶",
+          "en": "to feel surprised about something"
+        },
+        "sentences": [
+          {
+            "en": "I was surprised that she remembered my name.",
+            "role": "basic",
+            "zh": "我很惊讶她竟然记得我的名字。"
+          },
+          {
+            "en": "We were surprised that the meeting ended so early.",
+            "role": "ext",
+            "zh": "我们对会议这么早就结束感到惊讶。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː səˈpraɪzd ðət/",
+      "us": "/biː səˈpraɪzd ðæt/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be surprised to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对……感到惊讶；惊讶于……",
+          "en": "to feel surprised about something"
+        },
+        "sentences": [
+          {
+            "en": "I was surprised to see him at the party.",
+            "role": "basic",
+            "zh": "在聚会上看到他，我感到很惊讶。"
+          },
+          {
+            "en": "She was surprised to learn that the meeting had been canceled.",
+            "role": "ext",
+            "zh": "得知会议已被取消，她感到很惊讶。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː səˈpraɪzd tuː/",
+      "us": "/biː sərˈpraɪzd tuː/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be surprised to ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对……感到惊讶；惊讶于……",
+          "en": "to feel surprised about something or to do something"
+        },
+        "sentences": [
+          {
+            "en": "I was surprised to see my old friend at the station.",
+            "role": "basic",
+            "zh": "在车站看到老朋友，我感到很惊讶。"
+          },
+          {
+            "en": "She was surprised to learn that the meeting had been moved to Friday.",
+            "role": "ext",
+            "zh": "得知会议改到了星期五，她感到很惊讶。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː səˈpraɪzd tuː/",
+      "us": "/biː sərˈpraɪzd tuː/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be surprised to do": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对做某事感到惊讶",
+          "en": "to feel surprised about doing something"
+        },
+        "sentences": [
+          {
+            "en": "I was surprised to see him at the party.",
+            "role": "basic",
+            "zh": "在聚会上看到他，我很惊讶。"
+          },
+          {
+            "en": "She was surprised to find that the shop had already closed.",
+            "role": "ext",
+            "zh": "她惊讶地发现那家商店已经关门了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bi səˈpraɪzd tə duː/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be surrounded by": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被……包围；周围有……",
+          "en": "to have someone or something all around you"
+        },
+        "sentences": [
+          {
+            "en": "The small village is surrounded by green hills.",
+            "role": "basic",
+            "zh": "这个小村庄被青山环绕。"
+          },
+          {
+            "en": "During the meeting, she felt surrounded by people who disagreed with her.",
+            "role": "ext",
+            "zh": "会议期间，她觉得自己被持不同意见的人包围着。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː səˈraʊndɪd baɪ/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be surrounded with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被……包围；周围满是……",
+          "en": "to have many people or things all around one"
+        },
+        "sentences": [
+          {
+            "en": "The little house is surrounded with flowers.",
+            "role": "basic",
+            "zh": "这座小房子周围满是鲜花。"
+          },
+          {
+            "en": "After the concert, the singer was surrounded with excited fans asking for autographs.",
+            "role": "ext",
+            "zh": "音乐会结束后，那位歌手被兴奋地索要签名的歌迷包围了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː səˈraʊndɪd wɪð/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "best actor in a leading role": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（奥斯卡）最佳男主角奖",
+          "en": "an Academy Award given to the actor with the best leading performance in a film"
+        },
+        "sentences": [
+          {
+            "en": "He won the award for best actor in a leading role.",
+            "role": "basic",
+            "zh": "他获得了最佳男主角奖。"
+          },
+          {
+            "en": "The young actor was nominated for best actor in a leading role for his performance in the film.",
+            "role": "ext",
+            "zh": "这位年轻演员因在该片中的表演获得最佳男主角奖提名。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/best ˈæktər ɪn ə ˈliːdɪŋ rəʊl/",
+      "us": "/best ˈæktər ɪn ə ˈliːdɪŋ roʊl/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "best friend": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最好的朋友；挚友",
+          "en": "a person's closest and most trusted friend"
+        },
+        "sentences": [
+          {
+            "en": "Lily is my best friend.",
+            "role": "basic",
+            "zh": "莉莉是我最好的朋友。"
+          },
+          {
+            "en": "Even after we moved to different cities, my best friend and I still call each other every week.",
+            "role": "ext",
+            "zh": "即使我们搬到了不同的城市，我和我最好的朋友仍然每周互相打电话。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌbest ˈfrend/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "best known": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最知名的；最为人所知的",
+          "en": "most famous or most widely recognized"
+        },
+        "sentences": [
+          {
+            "en": "She is best known for her children's books.",
+            "role": "basic",
+            "zh": "她最出名的是她的儿童读物。"
+          },
+          {
+            "en": "The city is best known for its historic bridges and lively night markets.",
+            "role": "ext",
+            "zh": "这座城市最出名的是它的历史桥梁和热闹的夜市。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌbest ˈnəʊn/",
+      "us": "/ˌbest ˈnoʊn/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "best man": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "伴郎；男傧相",
+          "en": "a man chosen by the groom to help him at his wedding"
+        },
+        "sentences": [
+          {
+            "en": "My brother will be the best man at my wedding.",
+            "role": "basic",
+            "zh": "我哥哥将在我的婚礼上担任伴郎。"
+          },
+          {
+            "en": "As the best man, he gave a short speech and kept the rings safe until the ceremony.",
+            "role": "ext",
+            "zh": "作为伴郎，他做了简短的发言，并在仪式前保管好戒指。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌbest ˈmæn/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "best of all": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最棒的是；最重要的是",
+          "en": "used to introduce the most important or attractive point among several"
+        },
+        "sentences": [
+          {
+            "en": "The hotel is clean and quiet, and best of all, it is cheap.",
+            "role": "basic",
+            "zh": "这家酒店干净又安静，最棒的是还很便宜。"
+          },
+          {
+            "en": "We enjoyed the trip, but best of all was meeting the local people.",
+            "role": "ext",
+            "zh": "我们很享受这次旅行，但最棒的是结识了当地人。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌbest əv ˈɔːl/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "best of breed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "同类中最好的（产品、品种或事物）",
+          "en": "the best example or product of its kind"
+        },
+        "sentences": [
+          {
+            "en": "This phone is the best of breed in its price range.",
+            "role": "basic",
+            "zh": "这款手机是同类价格区间中最好的。"
+          },
+          {
+            "en": "The company only sells best-of-breed software that has been tested by experts.",
+            "role": "ext",
+            "zh": "这家公司只销售经过专家测试的同类最佳软件。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌbest əv ˈbriːd/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "best of breeds": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "同类中最优秀的（人或事物）",
+          "en": "the best person or thing among others of the same kind"
+        },
+        "sentences": [
+          {
+            "en": "This small car is the best of breeds for city driving.",
+            "role": "basic",
+            "zh": "这辆小型车是城市驾驶中同类里最出色的。"
+          },
+          {
+            "en": "Among the young engineers in the company, she is considered the best of breeds because she solves problems quickly and works well with others.",
+            "role": "ext",
+            "zh": "在公司年轻工程师中，她被认为是最优秀的，因为她解决问题迅速，而且善于与他人合作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/best əv briːdz/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "best picture": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "(奥斯卡)最佳影片奖",
+          "en": "the Academy Award for the best film of the year"
+        },
+        "sentences": [
+          {
+            "en": "The film won the best picture award at the Oscars.",
+            "role": "basic",
+            "zh": "这部电影获得了奥斯卡最佳影片奖。"
+          },
+          {
+            "en": "Although it was a low-budget production, the movie was nominated for best picture and surprised many critics.",
+            "role": "ext",
+            "zh": "尽管这是一部低预算作品，这部电影仍获得了最佳影片提名，令许多影评人感到意外。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/best ˈpɪktʃə/",
+      "us": "/best ˈpɪktʃər/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "best practice": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最佳做法；最优方法",
+          "en": "a method or way of doing something that is generally accepted as the most effective or appropriate"
+        },
+        "sentences": [
+          {
+            "en": "Washing your hands before eating is a best practice for good health.",
+            "role": "basic",
+            "zh": "饭前洗手是保持健康的最佳做法。"
+          },
+          {
+            "en": "The company shared its best practices for remote teamwork with other departments.",
+            "role": "ext",
+            "zh": "该公司与其他部门分享了远程团队协作的最佳做法。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/best ˈpræktɪs/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "best price": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最优惠价格；最低价格",
+          "en": "the lowest or most favorable price available"
+        },
+        "sentences": [
+          {
+            "en": "Can you give me your best price?",
+            "role": "basic",
+            "zh": "你能给我最优惠的价格吗？"
+          },
+          {
+            "en": "Before buying the laptop, she compared several stores online to make sure she got the best price.",
+            "role": "ext",
+            "zh": "买这台笔记本电脑之前，她在网上比较了几家商店，以确保拿到最优惠的价格。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbest praɪs/"
+    },
+    "topic": "economy",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "best seller": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "畅销书；畅销品",
+          "en": "a book or other product that sells in very large numbers"
+        },
+        "sentences": [
+          {
+            "en": "This novel is a best seller.",
+            "role": "basic",
+            "zh": "这本小说是畅销书。"
+          },
+          {
+            "en": "Her latest cookbook quickly became a best seller, and the publisher had to print more copies.",
+            "role": "ext",
+            "zh": "她最新的烹饪书很快成为畅销书，出版商不得不加印。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/best ˈselə(r)/",
+      "us": "/best ˈselər/"
+    },
+    "topic": "media",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "best sellers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "畅销品；畅销书（或畅销商品）",
+          "en": "products, especially books, that sell in very large numbers"
+        },
+        "sentences": [
+          {
+            "en": "These books are best sellers in many countries.",
+            "role": "basic",
+            "zh": "这些书在许多国家都是畅销书。"
+          },
+          {
+            "en": "The bookstore put its best sellers near the entrance so that customers could find them easily.",
+            "role": "ext",
+            "zh": "书店把畅销书放在入口附近，方便顾客找到。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/best ˈseləz/",
+      "us": "/best ˈselərz/"
+    },
+    "topic": "media",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "best wishes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最好的祝愿；诚挚的祝福",
+          "en": "a polite expression used to wish someone happiness or success"
+        },
+        "sentences": [
+          {
+            "en": "Best wishes to you and your family.",
+            "role": "basic",
+            "zh": "祝你和你的家人一切顺利。"
+          },
+          {
+            "en": "Please accept our best wishes for your new job.",
+            "role": "ext",
+            "zh": "请接受我们对你的新工作的诚挚祝福。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/best ˈwɪʃɪz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "best wishes to ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "祝……；向……致以最美好的祝愿",
+          "en": "used to express good wishes to someone"
+        },
+        "sentences": [
+          {
+            "en": "Best wishes to you and your family.",
+            "role": "basic",
+            "zh": "祝你和你的家人一切顺利。"
+          },
+          {
+            "en": "Please send my best wishes to everyone at the office.",
+            "role": "ext",
+            "zh": "请代我向办公室的每一位同事致以最美好的祝愿。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/best ˈwɪʃɪz tuː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

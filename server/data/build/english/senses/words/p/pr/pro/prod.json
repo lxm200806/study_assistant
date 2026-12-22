@@ -1,0 +1,752 @@
+{
+  "prod": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "催促；激励",
+          "en": "to encourage or remind someone to act, often repeatedly"
+        },
+        "sentences": [
+          {
+            "en": "Do not prod me to decide now.",
+            "role": "basic",
+            "zh": "别催我现在就做决定。"
+          },
+          {
+            "en": "The manager prodded the team to meet the deadline.",
+            "role": "ext",
+            "zh": "经理催促团队赶上截止日期。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/prɒd/",
+      "us": "/prɑːd/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "prodded": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "轻推；刺；催促",
+          "en": "pushed or poked someone or something with a finger or pointed object; urged someone to act"
+        },
+        "sentences": [
+          {
+            "en": "She prodded the sleeping cat gently with her finger.",
+            "role": "basic",
+            "zh": "她用手指轻轻推了推睡着的猫。"
+          },
+          {
+            "en": "The manager prodded his team to finish the report before the deadline.",
+            "role": "ext",
+            "zh": "经理催促团队在截止日期前完成报告。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈprɒdɪd/",
+      "us": "/ˈprɑːdɪd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prodding": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "催促；刺激；轻推",
+          "en": "the act of pushing or urging someone to do something"
+        },
+        "sentences": [
+          {
+            "en": "After a little prodding, she agreed to join us.",
+            "role": "basic",
+            "zh": "稍微催促了一下之后，她同意加入我们。"
+          },
+          {
+            "en": "With gentle prodding from his teacher, he finally shared his idea with the class.",
+            "role": "ext",
+            "zh": "在老师温和的鼓励下，他终于向全班分享了自己的想法。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈprɒdɪŋ/",
+      "us": "/ˈprɑdɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prodigal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "挥霍的；浪费的",
+          "en": "spending money or resources wastefully"
+        },
+        "sentences": [
+          {
+            "en": "The prodigal son spent all his money and returned home.",
+            "role": "basic",
+            "zh": "那个挥霍无度的儿子花光了所有的钱，然后回到了家。"
+          },
+          {
+            "en": "His prodigal spending on luxury cars left him deeply in debt.",
+            "role": "ext",
+            "zh": "他在豪车上挥霍无度，结果负债累累。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "浪子；挥霍者",
+          "en": "a person who wastes money or resources"
+        },
+        "sentences": [
+          {
+            "en": "The prodigal finally realized how much he had wasted.",
+            "role": "basic",
+            "zh": "这个浪子终于意识到自己浪费了多少。"
+          },
+          {
+            "en": "After years abroad, the prodigal returned to ask his family for forgiveness.",
+            "role": "ext",
+            "zh": "在国外多年后，这个浪子回来请求家人的原谅。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈprɒdɪɡl/",
+      "us": "/ˈprɑːdɪɡl/"
+    },
+    "topic": "economy",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prodigals": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "挥霍者；浪子（prodigal 的复数）",
+          "en": "people who spend money or resources wastefully; wasteful or extravagant people"
+        },
+        "sentences": [
+          {
+            "en": "The story is about two prodigals who return home after wasting their money.",
+            "role": "basic",
+            "zh": "这个故事讲的是两个挥霍完钱财后回家的浪子。"
+          },
+          {
+            "en": "In the novel, the family's prodigals are welcomed back despite their past mistakes.",
+            "role": "ext",
+            "zh": "在这部小说中，尽管这些浪子过去犯过错，家人还是欢迎他们回来。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈprɒdɪɡəlz/",
+      "us": "/ˈprɑːdɪɡəlz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prodigies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "神童；奇才（prodigy 的复数）",
+          "en": "young people with extraordinary talent or ability"
+        },
+        "sentences": [
+          {
+            "en": "The school is famous for teaching young prodigies in music and math.",
+            "role": "basic",
+            "zh": "这所学校以培养音乐和数学方面的少年神童而闻名。"
+          },
+          {
+            "en": "Some child prodigies struggle later in life when their early success no longer comes easily.",
+            "role": "ext",
+            "zh": "一些神童在日后的生活中会遇到困难，因为早期的成功不再来得那么容易。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈprɒdɪdʒiz/",
+      "us": "/ˈprɑːdɪdʒiz/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prodigious": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "巨大的；惊人的；非凡的",
+          "en": "extremely large or impressive; remarkable"
+        },
+        "sentences": [
+          {
+            "en": "The old tree had a prodigious number of branches.",
+            "role": "basic",
+            "zh": "那棵老树有数量惊人的树枝。"
+          },
+          {
+            "en": "Her prodigious memory allowed her to recall every detail of the lecture.",
+            "role": "ext",
+            "zh": "她惊人的记忆力使她能够回忆起讲座的每一个细节。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/prəˈdɪdʒəs/"
+    },
+    "topic": "uncategorized",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prodigiously": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "惊人地；大量地；非凡地",
+          "en": "to a remarkably great degree; in a surprisingly large or impressive way"
+        },
+        "sentences": [
+          {
+            "en": "The young pianist practiced prodigiously every day.",
+            "role": "basic",
+            "zh": "这位年轻钢琴家每天都非常刻苦地练习。"
+          },
+          {
+            "en": "She was prodigiously talented, yet she remained modest about her achievements.",
+            "role": "ext",
+            "zh": "她才华惊人，却对自己的成就始终谦逊。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/prəˈdɪdʒəsli/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prodigy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（有音乐、数学或体育等天赋的）天才，奇才，神童",
+          "en": "a young person with exceptional talent or ability, especially in music, mathematics, or sport"
+        },
+        "sentences": [
+          {
+            "en": "The young pianist is a prodigy.",
+            "role": "basic",
+            "zh": "这位年轻的钢琴家是个神童。"
+          },
+          {
+            "en": "At only ten, she was already regarded as a prodigy in mathematics, solving problems that puzzled university students.",
+            "role": "ext",
+            "zh": "年仅十岁时，她就被视为数学神童，能解出令大学生困惑的题目。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈprɒdədʒi/",
+      "us": "/ˈprɑːdədʒi/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prods": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "戳，捅；催促，激励",
+          "en": "to push or poke someone or something with a finger or pointed object; to urge someone to act"
+        },
+        "sentences": [
+          {
+            "en": "She prods the dough with her finger to see if it is ready.",
+            "role": "basic",
+            "zh": "她用手指戳了戳面团，看看是否好了。"
+          },
+          {
+            "en": "The coach prods the players to work harder when they look tired.",
+            "role": "ext",
+            "zh": "当球员们看起来疲惫时，教练会督促他们更加努力。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "戳，捅；催促；戳人的东西",
+          "en": "a poke or push; an act of urging someone; a pointed object used for poking"
+        },
+        "sentences": [
+          {
+            "en": "He gave the sleeping dog a gentle prod with his foot.",
+            "role": "basic",
+            "zh": "他用脚轻轻碰了碰那只睡着的狗。"
+          },
+          {
+            "en": "A few prods from his manager finally made him send the report.",
+            "role": "ext",
+            "zh": "经理催了几次，他终于把报告发了出去。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/prɒdz/",
+      "us": "/prɑːdz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "produce": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "生产；制造；产生",
+          "en": "to make, create, or grow something"
+        },
+        "sentences": [
+          {
+            "en": "Farms produce food for the town.",
+            "role": "basic",
+            "zh": "农场为镇上生产食物。"
+          },
+          {
+            "en": "Investing in renewable energy can produce long-term benefits for both local communities and the environment.",
+            "role": "ext",
+            "zh": "投资可再生能源可以为当地社区和环境带来长期益处。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/prəˈdjuːs/",
+      "us": "/prəˈduːs/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "produced": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "生产；制造；产生；制作",
+          "en": "to make, create, or bring into existence"
+        },
+        "sentences": [
+          {
+            "en": "This factory produced 500 cars last month.",
+            "role": "basic",
+            "zh": "这家工厂上个月生产了500辆汽车。"
+          },
+          {
+            "en": "The documentary was produced by a small independent studio and has won several awards.",
+            "role": "ext",
+            "zh": "这部纪录片由一家小型独立工作室制作，并已获得多个奖项。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/prəˈdjuːst/",
+      "us": "/prəˈduːst/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "producer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "生产者；生产商；制片人",
+          "en": "a person or company that makes or grows goods, or a person who organizes the making of a film, play, etc."
+        },
+        "sentences": [
+          {
+            "en": "The country is a major producer of coffee.",
+            "role": "basic",
+            "zh": "这个国家是咖啡的主要生产国。"
+          },
+          {
+            "en": "As a film producer, she is responsible for raising money and managing the production.",
+            "role": "ext",
+            "zh": "作为电影制片人，她负责筹集资金和管理制作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/prəˈdjuːsə(r)/",
+      "us": "/prəˈduːsər/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "book:cet6"
+  },
+  "producers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "生产者（生态系统中能制造有机物的生物）；制片人（影视）",
+          "en": "organisms that make their own food in an ecosystem; people who manage the making of a film or TV show"
+        },
+        "sentences": [
+          {
+            "en": "Plants are producers because they make their own food.",
+            "role": "basic",
+            "zh": "植物是生产者，因为它们能自己制造食物。"
+          },
+          {
+            "en": "In this food chain, the producers are the green plants at the bottom.",
+            "role": "ext",
+            "zh": "在这条食物链中，生产者是位于底层的绿色植物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/prəˈdjuːsəz/",
+      "us": "/prəˈduːsərz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "produces": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "生产；制造；产生；引起",
+          "en": "to make or grow something, or to cause something to happen"
+        },
+        "sentences": [
+          {
+            "en": "This factory produces cars.",
+            "role": "basic",
+            "zh": "这家工厂生产汽车。"
+          },
+          {
+            "en": "The new policy is expected to produce better results for local farmers.",
+            "role": "ext",
+            "zh": "这项新政策有望为当地农民带来更好的结果。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/prəˈdjuːs/",
+      "us": "/prəˈduːs/"
+    },
+    "topic": "economy",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "producing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "生产；制造；产生",
+          "en": "making or creating something, especially goods or results"
+        },
+        "sentences": [
+          {
+            "en": "The factory is producing a lot of cars this year.",
+            "role": "basic",
+            "zh": "这家工厂今年正在生产大量汽车。"
+          },
+          {
+            "en": "By using cleaner energy, the company is producing fewer harmful emissions.",
+            "role": "ext",
+            "zh": "通过使用更清洁的能源，这家公司正在产生更少的有害排放物。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/prəˈdjuːsɪŋ/",
+      "us": "/prəˈduːsɪŋ/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "product": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "产品；产物",
+          "en": "something that is made or grown to be sold, or the result of a process"
+        },
+        "sentences": [
+          {
+            "en": "This product is new and useful.",
+            "role": "basic",
+            "zh": "这款产品既新颖又实用。"
+          },
+          {
+            "en": "Consumers increasingly prefer products that use less packaging and can be repaired rather than replaced.",
+            "role": "ext",
+            "zh": "消费者越来越偏好包装更少、能够维修而不必更换的产品。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈprɒdʌkt/",
+      "us": "/ˈprɑːdʌkt/"
+    },
+    "topic": "economy",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "production": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "生产；制造；产量",
+          "en": "the process of making, growing, or producing something, or the amount produced"
+        },
+        "sentences": [
+          {
+            "en": "Food production needs rain and sun.",
+            "role": "basic",
+            "zh": "粮食生产需要雨水和阳光。"
+          },
+          {
+            "en": "Cleaner energy production can reduce air pollution while supporting the development of a modern economy.",
+            "role": "ext",
+            "zh": "更清洁的能源生产可以减少空气污染，同时支持现代经济的发展。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/prəˈdʌkʃn/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "productions": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "生产；产品；制作（production 的复数）",
+          "en": "plural of production: the process of making goods, or the goods, films, plays, etc. that are produced"
+        },
+        "sentences": [
+          {
+            "en": "The factory's productions are sold in many countries.",
+            "role": "basic",
+            "zh": "这家工厂生产的产品销往许多国家。"
+          },
+          {
+            "en": "The theater's new productions have attracted large audiences this season.",
+            "role": "ext",
+            "zh": "这家剧院本季的新制作吸引了大批观众。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/prəˈdʌkʃənz/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "productive": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "富有成效的；多产的",
+          "en": "yielding favorable results; producing or able to produce large amounts of goods, crops, or other commodities"
+        },
+        "sentences": [
+          {
+            "en": "It was a productive meeting this morning.",
+            "role": "basic",
+            "zh": "今天上午的会议富有成效。"
+          },
+          {
+            "en": "Flexible working arrangements can help employees remain productive while balancing professional responsibilities with family commitments.",
+            "role": "ext",
+            "zh": "灵活的工作安排可以帮助员工兼顾工作职责和家庭义务，同时保持高效。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/prəˈdʌktɪv/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "productively": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "高效地；富有成效地",
+          "en": "in a way that produces good results or achieves a lot"
+        },
+        "sentences": [
+          {
+            "en": "She works productively every morning.",
+            "role": "basic",
+            "zh": "她每天上午都工作得很高效。"
+          },
+          {
+            "en": "The team spent the afternoon productively, finishing the report ahead of schedule.",
+            "role": "ext",
+            "zh": "团队高效地度过了下午，提前完成了报告。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/prəˈdʌktɪvli/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "productivity": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "生产率；生产力",
+          "en": "the rate at which a person, company, or country produces goods or services, especially in relation to the effort or resources used"
+        },
+        "sentences": [
+          {
+            "en": "New software has helped increase productivity in the office.",
+            "role": "basic",
+            "zh": "新软件帮助提高了办公室的工作效率。"
+          },
+          {
+            "en": "The company is looking for ways to improve productivity without hiring more staff.",
+            "role": "ext",
+            "zh": "公司正在寻找在不增加员工的情况下提高生产率的方法。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌprɒdʌkˈtɪvəti/",
+      "us": "/ˌproʊdʌkˈtɪvəti/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "book:cet6"
+  },
+  "products": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "产品；商品",
+          "en": "things that are made or grown to be sold or used"
+        },
+        "sentences": [
+          {
+            "en": "The shop sells many products for the home.",
+            "role": "basic",
+            "zh": "这家商店出售许多家居产品。"
+          },
+          {
+            "en": "The company plans to launch several new products next year to attract younger customers.",
+            "role": "ext",
+            "zh": "该公司计划明年推出几款新产品，以吸引更年轻的顾客。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈprɒdʌkt/",
+      "us": "/ˈprɑːdʌkt/"
+    },
+    "topic": "economy",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

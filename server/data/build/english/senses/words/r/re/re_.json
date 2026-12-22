@@ -1,0 +1,92 @@
+{
+  "r.e.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "Re: 表示“关于”或“回复”；R.E. 也可指“房地产”（Real Estate）",
+          "en": "Re: used to mean 'about' or 'reply'; R.E. can also mean 'Real Estate'"
+        },
+        "sentences": [
+          {
+            "en": "Please write “Re:” at the start of the email subject.",
+            "role": "basic",
+            "zh": "请在邮件主题开头写上“Re:”。"
+          },
+          {
+            "en": "The agent’s card says “R.E.”, which means he works in real estate.",
+            "role": "ext",
+            "zh": "这位经纪人的名片上写着“R.E.”，意思是他在房地产行业工作。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɑːr ˈiː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "re": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（用于电子邮件主题）关于；事由",
+          "en": "used in the subject line of an email to mean 'about' or 'regarding'"
+        },
+        "sentences": [
+          {
+            "en": "Please write 'Re: meeting' in the subject line.",
+            "role": "basic",
+            "zh": "请在邮件主题栏写上“Re: meeting”。"
+          },
+          {
+            "en": "I received an email with 'Re: your application' in the subject.",
+            "role": "ext",
+            "zh": "我收到一封主题为“Re: your application”的电子邮件。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/riː/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "re-": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "重新；再",
+          "en": "again; once more"
+        },
+        "sentences": [
+          {
+            "en": "Please rewrite this sentence.",
+            "role": "basic",
+            "zh": "请重写这个句子。"
+          },
+          {
+            "en": "The company had to rebuild its reputation after the scandal.",
+            "role": "ext",
+            "zh": "丑闻之后，公司不得不重建自己的声誉。"
+          }
+        ],
+        "pos": "prefix"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/riː/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

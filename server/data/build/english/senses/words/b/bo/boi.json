@@ -1,0 +1,419 @@
+{
+  "boil": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "煮沸；烧开",
+          "en": "to heat a liquid until it bubbles and turns into gas"
+        },
+        "sentences": [
+          {
+            "en": "Boil the water before you drink it.",
+            "role": "basic",
+            "zh": "喝水前先把水烧开。"
+          },
+          {
+            "en": "Residents should boil drinking water when flooding has damaged local supplies and increased the risk of infection.",
+            "role": "ext",
+            "zh": "当洪水破坏当地供水并增加感染风险时，居民应将饮用水煮沸。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bɔɪl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "boil-boiled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "煮沸；煮",
+          "en": "to heat a liquid until it bubbles, or to cook food in boiling water"
+        },
+        "sentences": [
+          {
+            "en": "Please boil some water for the tea.",
+            "role": "basic",
+            "zh": "请烧些水泡茶。"
+          },
+          {
+            "en": "She boiled the eggs for five minutes before serving them.",
+            "role": "ext",
+            "zh": "她把鸡蛋煮了五分钟才端上桌。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "煮熟的；煮沸的",
+          "en": "cooked in boiling water, or having been heated until boiling"
+        },
+        "sentences": [
+          {
+            "en": "I like boiled eggs for breakfast.",
+            "role": "basic",
+            "zh": "我早餐喜欢吃煮鸡蛋。"
+          },
+          {
+            "en": "The recipe calls for boiled potatoes, not fried ones.",
+            "role": "ext",
+            "zh": "这个食谱需要煮土豆，而不是炸土豆。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bɔɪl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boiled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "煮熟的；煮沸的",
+          "en": "cooked by being boiled in water"
+        },
+        "sentences": [
+          {
+            "en": "She had a boiled egg for breakfast.",
+            "role": "basic",
+            "zh": "她早餐吃了一个煮鸡蛋。"
+          },
+          {
+            "en": "The recipe calls for two boiled potatoes, mashed and mixed with butter.",
+            "role": "ext",
+            "zh": "这道食谱需要两个煮熟的土豆，捣碎后与黄油混合。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bɔɪld/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "book:mse-ket"
+  },
+  "boiler": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "锅炉；热水器",
+          "en": "a device that heats water or produces steam for use in buildings or machines"
+        },
+        "sentences": [
+          {
+            "en": "The boiler in our house broke down, so we had no hot water.",
+            "role": "basic",
+            "zh": "我们家的热水器坏了，所以没有热水。"
+          },
+          {
+            "en": "Engineers inspected the boiler to ensure it was operating safely.",
+            "role": "ext",
+            "zh": "工程师检查了锅炉，以确保其安全运行。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɔɪlə(r)/",
+      "us": "/ˈbɔɪlər/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "book:cet6"
+  },
+  "boilerplate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "模板（尤指法律文件或商业文档中的标准化文本）",
+          "en": "standardized text used as a template, especially in legal or business documents"
+        },
+        "sentences": [
+          {
+            "en": "The lawyer used boilerplate to start the contract.",
+            "role": "basic",
+            "zh": "律师用模板文本起草合同。"
+          },
+          {
+            "en": "Much of the agreement is boilerplate, so the parties only need to discuss the key terms.",
+            "role": "ext",
+            "zh": "这份协议大部分是标准化模板文本，因此双方只需讨论关键条款。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɔɪləpleɪt/",
+      "us": "/ˈbɔɪlərpleɪt/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boilerplates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "模板；样板文件；套话",
+          "en": "standard text or code used repeatedly with little change"
+        },
+        "sentences": [
+          {
+            "en": "The lawyer used a boilerplate for the contract.",
+            "role": "basic",
+            "zh": "律师用了一份合同模板。"
+          },
+          {
+            "en": "The email was full of boilerplate, so it said very little.",
+            "role": "ext",
+            "zh": "这封邮件满是套话，所以几乎没说什么实质内容。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɔɪləpleɪt/",
+      "us": "/ˈbɔɪlərpleɪt/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boilers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "锅炉；热水器",
+          "en": "a device that heats water or produces steam for heating or power"
+        },
+        "sentences": [
+          {
+            "en": "The boiler in our building is very old.",
+            "role": "basic",
+            "zh": "我们楼里的锅炉很旧了。"
+          },
+          {
+            "en": "The factory replaced its old boilers with more efficient ones to reduce energy costs.",
+            "role": "ext",
+            "zh": "这家工厂用更高效的锅炉替换了旧锅炉，以降低能源成本。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɔɪlə(r)/",
+      "us": "/ˈbɔɪlər/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boiling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "沸腾；煮沸",
+          "en": "the process or state of boiling"
+        },
+        "sentences": [
+          {
+            "en": "Boiling makes the water safe to drink.",
+            "role": "basic",
+            "zh": "煮沸能使水变得可以安全饮用。"
+          },
+          {
+            "en": "After ten minutes of boiling, the vegetables were soft enough to eat.",
+            "role": "ext",
+            "zh": "煮了十分钟后，蔬菜已经软到可以吃了。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "炽热的；很热的",
+          "en": "extremely hot"
+        },
+        "sentences": [
+          {
+            "en": "The soup is boiling hot, so be careful.",
+            "role": "basic",
+            "zh": "汤滚烫滚烫的，小心点。"
+          },
+          {
+            "en": "We walked home under a boiling sun and were glad to reach the shade.",
+            "role": "ext",
+            "zh": "我们在烈日下走回家，到了阴凉处才松了口气。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "沸腾；煮（boil 的现在分词）",
+          "en": "the present participle of boil; bubbling or cooking in very hot water"
+        },
+        "sentences": [
+          {
+            "en": "The water is boiling in the pot.",
+            "role": "basic",
+            "zh": "锅里的水正在沸腾。"
+          },
+          {
+            "en": "She stood by the stove, boiling noodles for the children.",
+            "role": "ext",
+            "zh": "她站在炉子旁，给孩子们煮面条。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbɔɪlɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boils": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（液体）沸腾；煮沸；烧开",
+          "en": "to reach the temperature at which a liquid bubbles and turns to gas; to heat a liquid until it boils"
+        },
+        "sentences": [
+          {
+            "en": "Water boils at 100 degrees Celsius.",
+            "role": "basic",
+            "zh": "水在100摄氏度时沸腾。"
+          },
+          {
+            "en": "She boils the eggs for about eight minutes before serving them.",
+            "role": "ext",
+            "zh": "她先把鸡蛋煮大约八分钟，然后再端上桌。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bɔɪlz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boise": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "博伊西（美国爱达荷州首府）",
+          "en": "Boise, the capital city of Idaho in the United States"
+        },
+        "sentences": [
+          {
+            "en": "Boise is the capital of Idaho.",
+            "role": "basic",
+            "zh": "博伊西是爱达荷州的首府。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbɔɪsi/"
+    },
+    "topic": "city",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boisterous": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "喧闹的；吵闹的；狂暴的",
+          "en": "noisy, energetic, and often rough or uncontrolled"
+        },
+        "sentences": [
+          {
+            "en": "The boisterous children ran around the playground.",
+            "role": "basic",
+            "zh": "那些吵闹的孩子们在操场上跑来跑去。"
+          },
+          {
+            "en": "The boisterous crowd cheered loudly as the team scored.",
+            "role": "ext",
+            "zh": "球队得分时，喧闹的人群大声欢呼。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbɔɪstərəs/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boisterously": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "喧闹地；吵闹地；兴高采烈地",
+          "en": "in a noisy, energetic, and cheerful way"
+        },
+        "sentences": [
+          {
+            "en": "The children laughed boisterously in the garden.",
+            "role": "basic",
+            "zh": "孩子们在花园里大声欢笑，十分喧闹。"
+          },
+          {
+            "en": "After the final whistle, the fans celebrated boisterously in the streets.",
+            "role": "ext",
+            "zh": "终场哨声响起后，球迷们在街上兴高采烈地庆祝，喧闹不已。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbɔɪstərəsli/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

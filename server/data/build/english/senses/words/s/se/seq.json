@@ -1,0 +1,750 @@
+{
+  "sequel": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "续集；续篇",
+          "en": "a book, film, or other work that continues the story of an earlier one"
+        },
+        "sentences": [
+          {
+            "en": "The sequel comes out next year.",
+            "role": "basic",
+            "zh": "续集明年上映。"
+          },
+          {
+            "en": "The sequel failed to live up to the success of the original film.",
+            "role": "ext",
+            "zh": "这部续集未能达到原版电影的成功。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsiːkwəl/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "sequela": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "后遗症；后果",
+          "en": "a condition or effect that results from a disease, injury, or earlier event, often a lasting one"
+        },
+        "sentences": [
+          {
+            "en": "The doctor said the cough was a sequela of his illness.",
+            "role": "basic",
+            "zh": "医生说这种咳嗽是他患病后的后遗症。"
+          },
+          {
+            "en": "Years after the accident, she still suffered from a sequela that made walking difficult.",
+            "role": "ext",
+            "zh": "事故多年后，她仍受后遗症困扰，行走困难。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɪˈkwiːlə/",
+      "us": "/sɪˈkwelə/"
+    },
+    "topic": "health",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sequels": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "续集；续篇（电影、书籍等的后续作品）",
+          "en": "a film, book, etc. that continues the story of an earlier one"
+        },
+        "sentences": [
+          {
+            "en": "The sequel was even more popular than the first film.",
+            "role": "basic",
+            "zh": "这部续集比第一部电影更受欢迎。"
+          },
+          {
+            "en": "After the success of the original novel, the author wrote two sequels.",
+            "role": "ext",
+            "zh": "原版小说成功后，作者又写了两部续篇。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsiːkwəlz/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sequence": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "顺序；一系列相关事物（按先后排列）",
+          "en": "a set of related things or events that come one after another in a particular order"
+        },
+        "sentences": [
+          {
+            "en": "Follow this sequence of steps.",
+            "role": "basic",
+            "zh": "按照这一系列步骤的顺序来做。"
+          },
+          {
+            "en": "Understanding the sequence of events helps researchers identify the factors that contributed to an environmental disaster.",
+            "role": "ext",
+            "zh": "了解事件发生的先后顺序，有助于研究人员找出导致环境灾难的因素。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsiːkwəns/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "sequenced": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "按顺序排列；为……排序（sequence 的过去式和过去分词）",
+          "en": "arranged in a particular order; past tense and past participle of sequence"
+        },
+        "sentences": [
+          {
+            "en": "The teacher sequenced the pictures from first to last.",
+            "role": "basic",
+            "zh": "老师把这些图片从第一张到最后一张按顺序排好了。"
+          },
+          {
+            "en": "The editor sequenced the scenes so that the story would be easier to follow.",
+            "role": "ext",
+            "zh": "编辑把场景按顺序编排，使故事更容易理解。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsiːkwənst/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sequencer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "音序器（用于录制、编辑和播放音乐序列的电子设备或软件）",
+          "en": "an electronic device or software used to record, edit, and play back sequences of musical notes or sounds"
+        },
+        "sentences": [
+          {
+            "en": "The band used a sequencer to add electronic sounds to their song.",
+            "role": "basic",
+            "zh": "乐队用音序器给他们的歌曲加入了电子音效。"
+          },
+          {
+            "en": "Before the concert, the producer programmed the sequencer so that the backing track would stay perfectly in time with the drummer.",
+            "role": "ext",
+            "zh": "演出前，制作人给音序器编好了程序，使伴奏与鼓手保持完全同步。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsiːkwənsə(r)/",
+      "us": "/ˈsiːkwənsər/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sequencers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "音序器（用于录制和编辑音乐序列的电子设备或软件）",
+          "en": "an electronic device or software used to record and edit sequences of musical notes"
+        },
+        "sentences": [
+          {
+            "en": "The band used two sequencers to create the rhythm.",
+            "role": "basic",
+            "zh": "乐队用了两台音序器来制作节奏。"
+          },
+          {
+            "en": "Modern music producers often combine hardware sequencers with computer software to arrange complex patterns.",
+            "role": "ext",
+            "zh": "现代音乐制作人常把硬件音序器与电脑软件结合，用来编排复杂的节奏型。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "测序仪（用于测定 DNA 等生物序列的仪器）",
+          "en": "a machine used to determine the order of biological sequences such as DNA"
+        },
+        "sentences": [
+          {
+            "en": "The lab bought new sequencers for DNA testing.",
+            "role": "basic",
+            "zh": "实验室买了新的测序仪用于 DNA 检测。"
+          },
+          {
+            "en": "High-speed sequencers have made it possible to analyze thousands of genetic samples in a single day.",
+            "role": "ext",
+            "zh": "高速测序仪使一天内分析数千份基因样本成为可能。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsiːkwənsəz/",
+      "us": "/ˈsiːkwənsərz/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sequences": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "序列；顺序；一连串（sequence 的复数）",
+          "en": "plural of sequence: ordered series of things or events"
+        },
+        "sentences": [
+          {
+            "en": "The teacher wrote two number sequences on the board.",
+            "role": "basic",
+            "zh": "老师在黑板上写了两个数字序列。"
+          },
+          {
+            "en": "Scientists compared the DNA sequences from several samples to find similarities.",
+            "role": "ext",
+            "zh": "科学家比较了多个样本的DNA序列，以寻找相似之处。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsiːkwənsɪz/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sequencing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（基因或DNA的）测序",
+          "en": "the process of determining the order of genes or DNA"
+        },
+        "sentences": [
+          {
+            "en": "DNA sequencing helps scientists study genes.",
+            "role": "basic",
+            "zh": "DNA测序帮助科学家研究基因。"
+          },
+          {
+            "en": "The sequencing of the virus's genome took only a few days.",
+            "role": "ext",
+            "zh": "这种病毒的基因组测序只花了几天时间。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsiːkwənsɪŋ/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sequential": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "按次序的；顺序的；序列的",
+          "en": "following a fixed order; arranged in a sequence"
+        },
+        "sentences": [
+          {
+            "en": "Please read the sequential steps before you start.",
+            "role": "basic",
+            "zh": "开始前请阅读按顺序排列的步骤。"
+          },
+          {
+            "en": "The software processes the data in a sequential manner, so each stage must finish before the next begins.",
+            "role": "ext",
+            "zh": "该软件按顺序处理数据，因此每个阶段都必须完成后才能进入下一阶段。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɪˈkwenʃl/",
+      "us": "/sɪˈkwenʃəl/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sequentially": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "按顺序地；依次地",
+          "en": "in a particular order, one after another"
+        },
+        "sentences": [
+          {
+            "en": "Please answer the questions sequentially.",
+            "role": "basic",
+            "zh": "请按顺序回答问题。"
+          },
+          {
+            "en": "The files are processed sequentially, so the last one may take longer to finish.",
+            "role": "ext",
+            "zh": "这些文件是按顺序处理的，所以最后一个可能需要更长时间才能完成。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sɪˈkwenʃəli/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sequester": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使隔离；使与他人隔绝",
+          "en": "to keep someone or something separate from other people or things"
+        },
+        "sentences": [
+          {
+            "en": "The judge decided to sequester the jury during the trial.",
+            "role": "basic",
+            "zh": "法官决定在审判期间隔离陪审团。"
+          },
+          {
+            "en": "During the investigation, the company sequestered all relevant documents in a secure room.",
+            "role": "ext",
+            "zh": "调查期间，公司把所有相关文件隔离存放在一个安全房间里。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɪˈkwestə(r)/",
+      "us": "/sɪˈkwestɚ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sequestered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "幽静的；与世隔绝的；隐居的",
+          "en": "quiet and isolated from other people or places"
+        },
+        "sentences": [
+          {
+            "en": "They stayed in a sequestered village for the weekend.",
+            "role": "basic",
+            "zh": "他们周末待在一个幽静的村庄里。"
+          },
+          {
+            "en": "The writer chose a sequestered cottage far from the city so she could work without interruptions.",
+            "role": "ext",
+            "zh": "这位作家选择了一间远离城市的幽静小屋，以便不受打扰地工作。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɪˈkwestəd/",
+      "us": "/sɪˈkwestərd/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sequestering": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "隔离；使隔绝；扣押（财产）；封存（碳等）",
+          "en": "the act of isolating or setting apart; legally taking possession of property; storing carbon away from the atmosphere"
+        },
+        "sentences": [
+          {
+            "en": "The company is sequestering carbon in the soil.",
+            "role": "basic",
+            "zh": "这家公司正在把碳封存在土壤中。"
+          },
+          {
+            "en": "By sequestering the jury during the trial, the court tried to prevent outside influence.",
+            "role": "ext",
+            "zh": "审判期间，法院通过隔离陪审团来防止外界影响。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sɪˈkwestərɪŋ/"
+    },
+    "topic": "environment",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sequesters": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "隔离；扣押；封存（碳等）",
+          "en": "to isolate or set apart; to take legal possession of; to store away, especially carbon"
+        },
+        "sentences": [
+          {
+            "en": "The court sequesters the company's assets during the investigation.",
+            "role": "basic",
+            "zh": "调查期间，法院扣押了该公司的资产。"
+          },
+          {
+            "en": "Forests sequester large amounts of carbon dioxide, helping to slow climate change.",
+            "role": "ext",
+            "zh": "森林封存大量二氧化碳，有助于减缓气候变化。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɪˈkwestəz/",
+      "us": "/sɪˈkwestərz/"
+    },
+    "topic": "environment",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sequestrate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（通常指按照法庭决议）扣押，查封（债务人资产）",
+          "en": "to officially take control of someone's property or assets, especially by a court order, until a debt is paid or a legal case is decided"
+        },
+        "sentences": [
+          {
+            "en": "The court sequestrated the company's assets.",
+            "role": "basic",
+            "zh": "法院查封了该公司的资产。"
+          },
+          {
+            "en": "After the debtor failed to repay the loan, the bank asked the court to sequestrate his property.",
+            "role": "ext",
+            "zh": "债务人未能偿还贷款后，银行请求法院扣押其财产。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsiːkwəstreɪt/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sequestrated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "扣押；没收（财产）；隔离；隔离保管",
+          "en": "to take legal possession of property, especially until a debt is paid; to isolate or set apart"
+        },
+        "sentences": [
+          {
+            "en": "The court sequestrated the company's property.",
+            "role": "basic",
+            "zh": "法院扣押了该公司的财产。"
+          },
+          {
+            "en": "After the dispute, the bank sequestrated the funds until the debt was settled.",
+            "role": "ext",
+            "zh": "纠纷发生后，银行扣押了这笔资金，直到债务结清。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sɪˈkwestreɪtɪd/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sequestrates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "扣押；查封；没收（财产）；隔离；使隔绝",
+          "en": "to take legal possession of someone's property temporarily, or to isolate someone or something"
+        },
+        "sentences": [
+          {
+            "en": "The court sequestrates his property until the case is settled.",
+            "role": "basic",
+            "zh": "法院扣押他的财产，直到案件了结。"
+          },
+          {
+            "en": "When a company fails to pay its debts, a court may sequestrates its assets to protect the creditors.",
+            "role": "ext",
+            "zh": "当公司无力偿还债务时，法院可能查封其资产以保护债权人。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sɪˈkwestreɪts/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sequestrating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "扣押（财产）；隔离；封存（碳等）",
+          "en": "seizing or isolating something, especially property or carbon"
+        },
+        "sentences": [
+          {
+            "en": "The court is sequestrating the company's property.",
+            "role": "basic",
+            "zh": "法院正在扣押该公司的财产。"
+          },
+          {
+            "en": "By sequestrating carbon in the soil, farmers can help reduce greenhouse gases.",
+            "role": "ext",
+            "zh": "通过将碳封存在土壤中，农民可以帮助减少温室气体。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sɪˈkwestreɪtɪŋ/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sequestration": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "扣押，查封；隔离，隔离（尤指碳封存）",
+          "en": "the act of taking legal possession of property or assets, or the act of isolating or storing something, especially carbon"
+        },
+        "sentences": [
+          {
+            "en": "The court ordered the sequestration of the company's assets.",
+            "role": "basic",
+            "zh": "法院下令查封该公司的资产。"
+          },
+          {
+            "en": "Carbon sequestration is seen as one way to reduce greenhouse gas emissions.",
+            "role": "ext",
+            "zh": "碳封存被视为减少温室气体排放的一种方式。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsiːkwəˈstreɪʃn/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sequin": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（装饰衣服的）闪光小圆片，小亮片",
+          "en": "a small shiny disc sewn onto clothing as decoration"
+        },
+        "sentences": [
+          {
+            "en": "She sewed a sequin onto her dress.",
+            "role": "basic",
+            "zh": "她在连衣裙上缝了一颗小亮片。"
+          },
+          {
+            "en": "The dancer's costume was covered in gold sequins that sparkled under the stage lights.",
+            "role": "ext",
+            "zh": "舞者的服装缀满了金色小亮片，在舞台灯光下闪闪发光。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsiːkwɪn/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sequinned": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "缀有闪亮小圆片的",
+          "en": "decorated with small shiny discs called sequins"
+        },
+        "sentences": [
+          {
+            "en": "She wore a sequinned dress to the party.",
+            "role": "basic",
+            "zh": "她穿了一条缀有闪亮小圆片的连衣裙去参加聚会。"
+          },
+          {
+            "en": "The sequinned jacket caught the light as the singer walked onto the stage.",
+            "role": "ext",
+            "zh": "歌手走上舞台时，那件缀满亮片的夹克在灯光下闪闪发亮。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsiːkwɪnd/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sequins": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "亮片（缝在衣物上作装饰的小圆片）",
+          "en": "small shiny discs sewn onto clothing as decoration"
+        },
+        "sentences": [
+          {
+            "en": "Her dress is covered with silver sequins.",
+            "role": "basic",
+            "zh": "她的连衣裙上缀满了银色亮片。"
+          },
+          {
+            "en": "The dancer's costume sparkled with sequins under the stage lights.",
+            "role": "ext",
+            "zh": "在舞台灯光下，舞者的服装因亮片而闪闪发光。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsiːkwɪnz/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sequoia": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "红杉；巨杉（生长于美国加利福尼亚州的高大树木）",
+          "en": "a very tall tree that grows in California, especially a giant sequoia or coast redwood"
+        },
+        "sentences": [
+          {
+            "en": "The sequoia in the park is very tall.",
+            "role": "basic",
+            "zh": "公园里的那棵红杉非常高。"
+          },
+          {
+            "en": "Visitors often stop to take photos of the ancient sequoia, whose trunk is wider than a car.",
+            "role": "ext",
+            "zh": "游客常常停下来给那棵古老的红杉拍照，它的树干比一辆汽车还宽。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sɪˈkwɔɪə/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

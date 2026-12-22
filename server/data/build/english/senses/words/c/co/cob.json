@@ -1,0 +1,572 @@
+{
+  "cob": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "玉米穗轴；短腿壮马",
+          "en": "the central part of an ear of corn; a short, strong horse"
+        },
+        "sentences": [
+          {
+            "en": "She threw the corn cob into the bin.",
+            "role": "basic",
+            "zh": "她把玉米穗轴扔进了垃圾桶。"
+          },
+          {
+            "en": "The farmer fed the cob to the short, strong horse.",
+            "role": "ext",
+            "zh": "农夫把玉米穗轴喂给了那匹短腿壮马。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kɒb/",
+      "us": "/kɑːb/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cobalt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "钴；钴蓝色，深蓝色",
+          "en": "a hard, silver-white metal used in alloys and magnets; a deep blue color"
+        },
+        "sentences": [
+          {
+            "en": "Cobalt is a metal used in batteries.",
+            "role": "basic",
+            "zh": "钴是一种用于电池的金属。"
+          },
+          {
+            "en": "The artist mixed cobalt with white paint to create a bright blue.",
+            "role": "ext",
+            "zh": "这位画家把钴蓝色与白色颜料混合，调出明亮的蓝色。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkəʊbɔːlt/",
+      "us": "/ˈkoʊbɔːlt/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cobble": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鹅卵石（常用于复数 cobbles，指鹅卵石路面）",
+          "en": "a small round stone, often used in plural to mean a street paved with such stones"
+        },
+        "sentences": [
+          {
+            "en": "The old street is paved with cobbles.",
+            "role": "basic",
+            "zh": "这条老街是用鹅卵石铺成的。"
+          },
+          {
+            "en": "She tripped on the uneven cobbles in the narrow alley.",
+            "role": "ext",
+            "zh": "她在狭窄小巷里不平的鹅卵石路面上绊了一下。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "粗制滥造；匆忙拼凑（常与 together 连用）",
+          "en": "to make or put something together quickly and roughly, often with together"
+        },
+        "sentences": [
+          {
+            "en": "They cobbled together a simple shelter for the night.",
+            "role": "basic",
+            "zh": "他们匆忙拼凑了一个简易的过夜棚子。"
+          },
+          {
+            "en": "The report was cobbled together from old data and guesswork.",
+            "role": "ext",
+            "zh": "这份报告是用旧数据和猜测匆忙拼凑而成的。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkɒbl/",
+      "us": "/ˈkɑːbl/"
+    },
+    "topic": "city",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "cobbled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "铺有鹅卵石的",
+          "en": "paved with cobblestones"
+        },
+        "sentences": [
+          {
+            "en": "The old street is cobbled.",
+            "role": "basic",
+            "zh": "这条老街铺着鹅卵石。"
+          },
+          {
+            "en": "We walked slowly along the narrow cobbled lane, enjoying the quiet morning.",
+            "role": "ext",
+            "zh": "我们沿着狭窄的鹅卵石小巷慢慢走着，享受着宁静的早晨。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "修补（鞋）；匆忙拼凑",
+          "en": "to repair shoes; to put something together quickly or roughly"
+        },
+        "sentences": [
+          {
+            "en": "He cobbled the old shoes.",
+            "role": "basic",
+            "zh": "他修补了那双旧鞋。"
+          },
+          {
+            "en": "The team cobbled together a simple plan just before the meeting.",
+            "role": "ext",
+            "zh": "团队在会议前匆忙拼凑出了一个简单的计划。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkɒb(ə)ld/",
+      "us": "/ˈkɑːb(ə)ld/"
+    },
+    "topic": "city",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cobbler": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鞋匠；补鞋匠",
+          "en": "a person whose job is making or repairing shoes"
+        },
+        "sentences": [
+          {
+            "en": "The cobbler repaired my old shoes.",
+            "role": "basic",
+            "zh": "鞋匠修好了我的旧鞋。"
+          },
+          {
+            "en": "The cobbler on the corner has been fixing shoes for over thirty years.",
+            "role": "ext",
+            "zh": "街角的鞋匠修鞋已经三十多年了。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "水果烤饼",
+          "en": "a sweet baked dish made with fruit and a thick crust or topping"
+        },
+        "sentences": [
+          {
+            "en": "We had peach cobbler for dessert.",
+            "role": "basic",
+            "zh": "我们甜点吃了桃子烤饼。"
+          },
+          {
+            "en": "She served warm apple cobbler with a scoop of vanilla ice cream.",
+            "role": "ext",
+            "zh": "她端上了热苹果烤饼，还配了一勺香草冰淇淋。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkɒblə(r)/",
+      "us": "/ˈkɑːblər/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cobblers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鞋匠；补鞋匠（cobbler 的复数）；(英式口语) 胡说，废话",
+          "en": "people who make or repair shoes (plural of cobbler); (BrE informal) nonsense"
+        },
+        "sentences": [
+          {
+            "en": "The cobblers on this street repair shoes quickly.",
+            "role": "basic",
+            "zh": "这条街上的鞋匠修鞋很快。"
+          },
+          {
+            "en": "Don't believe him—what he just said is a load of cobblers.",
+            "role": "ext",
+            "zh": "别信他——他刚才说的全是废话。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkɒbləz/",
+      "us": "/ˈkɑːblərz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cobbles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鹅卵石，圆石（常指铺路用的圆石）",
+          "en": "small, rounded stones, especially those used to cover a road or path"
+        },
+        "sentences": [
+          {
+            "en": "The old street is covered with cobbles.",
+            "role": "basic",
+            "zh": "这条老街铺满了鹅卵石。"
+          },
+          {
+            "en": "After the rain, the cobbles in the square were wet and slippery.",
+            "role": "ext",
+            "zh": "雨后，广场上的鹅卵石又湿又滑。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkɒblz/",
+      "us": "/ˈkɑːblz/"
+    },
+    "topic": "city",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cobblestone": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "圆石；鹅卵石（常指铺路用的圆石）",
+          "en": "a small rounded stone, especially one used for paving streets"
+        },
+        "sentences": [
+          {
+            "en": "The old street is made of cobblestone.",
+            "role": "basic",
+            "zh": "这条老街是用圆石铺成的。"
+          },
+          {
+            "en": "Walking on the uneven cobblestone path, she had to watch her step carefully.",
+            "role": "ext",
+            "zh": "走在不平整的圆石小路上，她不得不小心脚下。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkɒb(ə)lstəʊn/",
+      "us": "/ˈkɑːb(ə)lstoʊn/"
+    },
+    "topic": "city",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cobblestones": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鹅卵石（铺路石）",
+          "en": "small, rounded stones used to cover streets or paths"
+        },
+        "sentences": [
+          {
+            "en": "The old street is covered with cobblestones.",
+            "role": "basic",
+            "zh": "这条老街铺着鹅卵石。"
+          },
+          {
+            "en": "After the rain, the cobblestones in the square shone in the sunlight.",
+            "role": "ext",
+            "zh": "雨后，广场上的鹅卵石在阳光下闪闪发亮。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkɒblstəʊnz/",
+      "us": "/ˈkɑːblstoʊnz/"
+    },
+    "topic": "city",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cobbling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "胡乱拼凑；粗制滥造；胡编乱造",
+          "en": "the act of making or putting something together roughly or carelessly; also, inventing something in a clumsy or dishonest way"
+        },
+        "sentences": [
+          {
+            "en": "His cobbling of old parts made the machine work for a while.",
+            "role": "basic",
+            "zh": "他用旧零件胡乱拼凑，让机器暂时运转了起来。"
+          },
+          {
+            "en": "The report was criticized for its cobbling together of unrelated facts.",
+            "role": "ext",
+            "zh": "这份报告因把不相关的事实胡乱拼凑在一起而受到批评。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkɒbəlɪŋ/",
+      "us": "/ˈkɑːbəlɪŋ/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cobra": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "眼镜蛇",
+          "en": "a poisonous snake that can spread the skin around its neck into a hood"
+        },
+        "sentences": [
+          {
+            "en": "The cobra lifts its wide hood.",
+            "role": "basic",
+            "zh": "眼镜蛇抬起了它宽大的颈部皮褶。"
+          },
+          {
+            "en": "Visitors were warned to stay away from the cobra's nest.",
+            "role": "ext",
+            "zh": "游客被警告要远离眼镜蛇的巢穴。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkəʊbrə/",
+      "us": "/ˈkoʊbrə/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "cobras": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "眼镜蛇（cobra 的复数形式）",
+          "en": "plural of cobra: venomous snakes that can spread the skin around their necks into a hood"
+        },
+        "sentences": [
+          {
+            "en": "Cobras live in parts of Asia and Africa.",
+            "role": "basic",
+            "zh": "眼镜蛇生活在亚洲和非洲的一些地区。"
+          },
+          {
+            "en": "When threatened, cobras raise the front of their bodies and spread their hoods to look larger.",
+            "role": "ext",
+            "zh": "受到威胁时，眼镜蛇会抬起身体前部并展开颈部皮褶，使自己看起来更大。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkəʊbrəz/",
+      "us": "/ˈkoʊbrəz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cobs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "玉米棒（穗）（cob 的复数）",
+          "en": "the central part of an ear of corn, with the kernels attached (plural of cob)"
+        },
+        "sentences": [
+          {
+            "en": "We picked two cobs of corn from the garden.",
+            "role": "basic",
+            "zh": "我们从菜园里摘了两穗玉米。"
+          },
+          {
+            "en": "After the harvest, the farmer dried the cobs in the sun before storing them.",
+            "role": "ext",
+            "zh": "收获后，农民把玉米棒晒干再储存起来。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "矮壮的马（cob 的复数）",
+          "en": "short, strong horses (plural of cob)"
+        },
+        "sentences": [
+          {
+            "en": "The farm has several cobs for riding.",
+            "role": "basic",
+            "zh": "这个农场有几匹矮壮的马供骑行。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kɒbz/",
+      "us": "/kɑːbz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cobweb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蜘蛛网",
+          "en": "a net of threads made by a spider"
+        },
+        "sentences": [
+          {
+            "en": "A cobweb hung in the corner.",
+            "role": "basic",
+            "zh": "角落里挂着一张蜘蛛网。"
+          },
+          {
+            "en": "She brushed the cobwebs from the old furniture.",
+            "role": "ext",
+            "zh": "她拂去旧家具上的蜘蛛网。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkɒbweb/",
+      "us": "/ˈkɑːbweb/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "cobwebbed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "布满蜘蛛网的；结满蛛网的",
+          "en": "covered with cobwebs"
+        },
+        "sentences": [
+          {
+            "en": "The old shed was dark and cobwebbed.",
+            "role": "basic",
+            "zh": "那个旧棚屋又暗又布满蜘蛛网。"
+          },
+          {
+            "en": "After years of neglect, the attic was cobwebbed and dusty, with sunlight filtering through the broken window.",
+            "role": "ext",
+            "zh": "多年无人打理后，阁楼结满蛛网、积满灰尘，阳光从破窗透进来。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkɒbwebd/",
+      "us": "/ˈkɑːbwebd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cobwebs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蜘蛛网（cobweb 的复数）",
+          "en": "nets of sticky threads made by spiders, especially old ones covered with dust"
+        },
+        "sentences": [
+          {
+            "en": "There are cobwebs in the corners of the old room.",
+            "role": "basic",
+            "zh": "那个旧房间的角落里有蜘蛛网。"
+          },
+          {
+            "en": "After the house had been empty for years, thick cobwebs hung from the ceiling.",
+            "role": "ext",
+            "zh": "房子空置多年后，天花板上挂着厚厚的蜘蛛网。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkɒbwebz/",
+      "us": "/ˈkɑːbwebz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

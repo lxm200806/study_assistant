@@ -1,0 +1,826 @@
+{
+  "pro-lapses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（器官）脱垂；下垂",
+          "en": "to slip or fall down from the normal position, especially of an organ"
+        },
+        "sentences": [
+          {
+            "en": "The doctor said the womb prolapses in some older women.",
+            "role": "basic",
+            "zh": "医生说，一些年长女性的子宫会脱垂。"
+          },
+          {
+            "en": "If the tissue prolapses repeatedly, the patient may need surgery.",
+            "role": "ext",
+            "zh": "如果组织反复脱垂，患者可能需要手术。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "脱垂；下垂",
+          "en": "a condition in which an organ slips or falls down from its normal position"
+        },
+        "sentences": [
+          {
+            "en": "A prolapse can cause pain and discomfort.",
+            "role": "basic",
+            "zh": "脱垂可能引起疼痛和不适。"
+          },
+          {
+            "en": "The scan showed two small prolapses in the pelvic area.",
+            "role": "ext",
+            "zh": "扫描显示骨盆区域有两处小的脱垂。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈprəʊlæpsɪz/",
+      "us": "/ˈproʊlæpsɪz/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pro-life": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "反对人工流产的；支持生命权的",
+          "en": "opposed to abortion and supporting the protection of unborn life"
+        },
+        "sentences": [
+          {
+            "en": "She is pro-life and believes abortion should be restricted.",
+            "role": "basic",
+            "zh": "她反对人工流产，认为应当限制堕胎。"
+          },
+          {
+            "en": "The pro-life group organized a peaceful march to express its views on abortion.",
+            "role": "ext",
+            "zh": "这个反堕胎团体组织了一场和平游行，以表达其对堕胎问题的看法。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌprəʊ ˈlaɪf/",
+      "us": "/ˌproʊ ˈlaɪf/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prolapse": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "脱垂；下垂",
+          "en": "the slipping or falling down of an organ or part of the body from its normal position"
+        },
+        "sentences": [
+          {
+            "en": "The doctor said she had a prolapse of the uterus.",
+            "role": "basic",
+            "zh": "医生说她的子宫脱垂了。"
+          },
+          {
+            "en": "After the surgery, the risk of a prolapse was greatly reduced.",
+            "role": "ext",
+            "zh": "手术后，脱垂的风险大大降低了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈprəʊlæps/",
+      "us": "/ˈproʊlæps/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prolapsed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指器官）脱垂的",
+          "en": "having slipped or fallen out of its normal position, especially of an organ"
+        },
+        "sentences": [
+          {
+            "en": "The doctor said she had a prolapsed uterus.",
+            "role": "basic",
+            "zh": "医生说她的子宫脱垂了。"
+          },
+          {
+            "en": "After the scan, the nurse explained that a prolapsed disc can press on nearby nerves and cause back pain.",
+            "role": "ext",
+            "zh": "扫描后，护士解释说脱出的椎间盘会压迫附近的神经并引起背痛。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈprəʊlæpst/",
+      "us": "/ˈproʊlæpst/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prolapsing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（器官或组织）脱出，脱垂",
+          "en": "to slip or fall out of the normal position, especially of an organ or body part"
+        },
+        "sentences": [
+          {
+            "en": "The doctor said the tissue was prolapsing.",
+            "role": "basic",
+            "zh": "医生说那块组织正在脱垂。"
+          },
+          {
+            "en": "If the organ keeps prolapsing, the patient may need surgery.",
+            "role": "ext",
+            "zh": "如果这个器官持续脱垂，病人可能需要手术。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈprəʊlæpsɪŋ/",
+      "us": "/ˈproʊlæpsɪŋ/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prole": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无产阶级者；工人（常含贬义）",
+          "en": "a member of the working class, often used in a derogatory way"
+        },
+        "sentences": [
+          {
+            "en": "The novel describes the hard life of a prole in the city.",
+            "role": "basic",
+            "zh": "这部小说描写了一个城市工人的艰苦生活。"
+          },
+          {
+            "en": "Some critics argue that the term 'prole' reveals more about the speaker's prejudice than about the workers themselves.",
+            "role": "ext",
+            "zh": "一些批评者认为，“prole”这个词更多暴露的是说话者的偏见，而不是工人本身。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/prəʊl/",
+      "us": "/proʊl/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "proles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无产者；底层劳动者（prole 的复数，常含贬义）",
+          "en": "working-class people, especially when regarded as a group; plural of prole, often derogatory"
+        },
+        "sentences": [
+          {
+            "en": "The old novel describes the proles as poor but hardworking.",
+            "role": "basic",
+            "zh": "那部旧小说把无产者描写成贫穷但勤劳的人。"
+          },
+          {
+            "en": "In the story, the wealthy few live in comfort while the proles struggle to survive.",
+            "role": "ext",
+            "zh": "在故事中，少数富人生活舒适，而无产者却在为生存挣扎。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈprəʊlz/",
+      "us": "/ˈproʊlz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "proletarian": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无产者；无产阶级的一员",
+          "en": "a member of the proletariat, especially a worker who owns little property"
+        },
+        "sentences": [
+          {
+            "en": "The novel tells the story of a poor proletarian who fights for a better life.",
+            "role": "basic",
+            "zh": "这部小说讲述了一个为更好生活而奋斗的贫穷无产者的故事。"
+          },
+          {
+            "en": "In the nineteenth century, many proletarians worked long hours in factories for very low pay.",
+            "role": "ext",
+            "zh": "在19世纪，许多无产者在工厂里长时间工作，报酬却非常低。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "无产阶级的；无产者的",
+          "en": "relating to the proletariat or its members"
+        },
+        "sentences": [
+          {
+            "en": "The book describes the living conditions of the proletarian class.",
+            "role": "basic",
+            "zh": "这本书描述了无产阶级的生活状况。"
+          },
+          {
+            "en": "The film presents a proletarian perspective on the industrial revolution.",
+            "role": "ext",
+            "zh": "这部电影从无产阶级的视角展现了工业革命。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌprəʊləˈteəriən/",
+      "us": "/ˌproʊləˈteriən/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "proletarians": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无产阶级者；无产者（proletarian 的复数）",
+          "en": "members of the working class, especially those who own little or no property"
+        },
+        "sentences": [
+          {
+            "en": "The proletarians worked long hours in the factory.",
+            "role": "basic",
+            "zh": "无产者在工厂里长时间工作。"
+          },
+          {
+            "en": "In the nineteenth century, many proletarians organized unions to demand better wages and safer working conditions.",
+            "role": "ext",
+            "zh": "在19世纪，许多无产者组织工会，要求更好的工资和更安全的工作条件。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌprəʊlɪˈteəriənz/",
+      "us": "/ˌproʊlɪˈteriənz/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "proletariat": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无产阶级（尤指工人阶级）",
+          "en": "the working class, especially those who do not own the means of production"
+        },
+        "sentences": [
+          {
+            "en": "The proletariat refers to the working class.",
+            "role": "basic",
+            "zh": "无产阶级指的是工人阶级。"
+          },
+          {
+            "en": "In the nineteenth century, many writers argued that the proletariat deserved better working conditions.",
+            "role": "ext",
+            "zh": "在19世纪，许多作家认为无产阶级应当获得更好的工作条件。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌprəʊləˈteəriət/",
+      "us": "/ˌproʊləˈteriət/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "proliferate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "迅速增殖；激增",
+          "en": "to increase rapidly in number or amount"
+        },
+        "sentences": [
+          {
+            "en": "Small shops proliferate in town.",
+            "role": "basic",
+            "zh": "小镇上的小商店迅速增多。"
+          },
+          {
+            "en": "Online courses have proliferated in recent years.",
+            "role": "ext",
+            "zh": "近年来，在线课程激增。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/prəˈlɪfəreɪt/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "proliferated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "激增；迅速增殖；迅速蔓延（proliferate 的过去式和过去分词）",
+          "en": "increased rapidly in number or spread widely (past tense and past participle of proliferate)"
+        },
+        "sentences": [
+          {
+            "en": "Online shops proliferated in the city.",
+            "role": "basic",
+            "zh": "网店在这座城市里迅速增多。"
+          },
+          {
+            "en": "After the new policy was introduced, small businesses proliferated across the region.",
+            "role": "ext",
+            "zh": "新政策出台后，小企业在该地区迅速增多。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/prəˈlɪfəreɪtɪd/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "proliferates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "激增；迅速繁殖；广泛传播",
+          "en": "to increase rapidly in number or spread widely"
+        },
+        "sentences": [
+          {
+            "en": "Rumors proliferate quickly online.",
+            "role": "basic",
+            "zh": "谣言在网上迅速传播。"
+          },
+          {
+            "en": "Small businesses have proliferated in the city since the new policy was introduced.",
+            "role": "ext",
+            "zh": "自从新政策出台以来，这座城市的小企业数量激增。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/prəˈlɪfəreɪt/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "proliferating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "迅速增殖的；迅速蔓延的",
+          "en": "increasing rapidly in number or spreading quickly"
+        },
+        "sentences": [
+          {
+            "en": "The proliferating weeds are covering the garden.",
+            "role": "basic",
+            "zh": "迅速蔓延的杂草正在覆盖花园。"
+          },
+          {
+            "en": "Proliferating online shops have changed how people buy everyday goods.",
+            "role": "ext",
+            "zh": "迅速增多的网店改变了人们购买日常用品的方式。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/prəˈlɪfəreɪtɪŋ/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "proliferation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "激增；扩散；增殖",
+          "en": "a rapid increase in number or spread of something"
+        },
+        "sentences": [
+          {
+            "en": "The proliferation of cheap phones has changed daily life.",
+            "role": "basic",
+            "zh": "廉价手机的激增改变了日常生活。"
+          },
+          {
+            "en": "Experts are concerned about the proliferation of false information online.",
+            "role": "ext",
+            "zh": "专家担心虚假信息在网上迅速扩散。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/prəˌlɪfəˈreɪʃn/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prolific": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "多产的；作品丰富的",
+          "en": "producing a large number of works, results, or offspring"
+        },
+        "sentences": [
+          {
+            "en": "She is a prolific writer.",
+            "role": "basic",
+            "zh": "她是一位多产的作家。"
+          },
+          {
+            "en": "Prolific researchers can contribute substantially to scientific progress, but publication quantity should not outweigh quality.",
+            "role": "ext",
+            "zh": "成果丰硕的研究者能大力推动科学进步，但发表数量不应比质量更受重视。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/prəˈlɪfɪk/"
+    },
+    "topic": "education",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "prolix": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "冗长的；啰嗦的",
+          "en": "using too many words and therefore too long"
+        },
+        "sentences": [
+          {
+            "en": "His prolix speech made everyone tired.",
+            "role": "basic",
+            "zh": "他冗长的演讲让每个人都感到疲倦。"
+          },
+          {
+            "en": "The report was so prolix that the main findings were hard to identify.",
+            "role": "ext",
+            "zh": "这份报告过于冗长，以至于很难找出主要结论。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈprəʊlɪks/",
+      "us": "/ˈproʊlɪks/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prologue": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "开场白；序言；序幕",
+          "en": "an introductory part of a book, play, or other work"
+        },
+        "sentences": [
+          {
+            "en": "The prologue explains how the story begins.",
+            "role": "basic",
+            "zh": "序言解释了故事是如何开始的。"
+          },
+          {
+            "en": "Before the main performance, the director gave a short prologue about the play's history.",
+            "role": "ext",
+            "zh": "正式演出前，导演简短介绍了这部剧的历史作为开场白。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "为……作序；加上前言",
+          "en": "to provide a prologue for a book or other work"
+        },
+        "sentences": [
+          {
+            "en": "The author prologued the novel with a short note.",
+            "role": "basic",
+            "zh": "作者为这部小说加了一段简短的前言。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈprəʊlɒɡ/",
+      "us": "/ˈproʊlɔːɡ/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prologues": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "序言；开场白",
+          "en": "an introductory part of a book, play, or other work"
+        },
+        "sentences": [
+          {
+            "en": "The prologue explains how the story begins.",
+            "role": "basic",
+            "zh": "序言解释了故事是如何开始的。"
+          },
+          {
+            "en": "Before the main performance, the director gave a short prologue about the play's history.",
+            "role": "ext",
+            "zh": "正式演出前，导演简短介绍了这部戏剧的历史作为开场白。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈprəʊlɒɡ/",
+      "us": "/ˈproʊlɔːɡ/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prolong": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "延长；拖延",
+          "en": "to make something last longer, especially in time"
+        },
+        "sentences": [
+          {
+            "en": "Do not prolong the meeting.",
+            "role": "basic",
+            "zh": "不要延长会议。"
+          },
+          {
+            "en": "Regular exercise can help prolong your life.",
+            "role": "ext",
+            "zh": "经常锻炼有助于延长寿命。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/prəˈlɒŋ/",
+      "us": "/prəˈlɔːŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "prolongation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "延长；延期",
+          "en": "the act of making something last longer or continue for a longer time"
+        },
+        "sentences": [
+          {
+            "en": "The prolongation of the meeting made everyone tired.",
+            "role": "basic",
+            "zh": "会议的延长让每个人都累了。"
+          },
+          {
+            "en": "The prolongation of the negotiations was caused by disagreements over pay.",
+            "role": "ext",
+            "zh": "谈判的延长是由于在薪酬问题上的分歧造成的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌprəʊlɒŋˈɡeɪʃn/",
+      "us": "/ˌproʊlɔːŋˈɡeɪʃn/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prolongations": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "延长；延长部分（prolongation 的复数）",
+          "en": "acts of making something last longer, or the parts added to extend something"
+        },
+        "sentences": [
+          {
+            "en": "The prolongations of the meeting made everyone tired.",
+            "role": "basic",
+            "zh": "会议的多次延长让每个人都累了。"
+          },
+          {
+            "en": "Repeated prolongations of the negotiations delayed the final agreement by several weeks.",
+            "role": "ext",
+            "zh": "谈判一再延长，使最终协议推迟了好几周。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/prəˌlɒŋˈɡeɪʃnz/",
+      "us": "/prəˌlɑːŋˈɡeɪʃnz/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prolonged": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "持续的；长时间的；延长的",
+          "en": "lasting for a long time or longer than usual"
+        },
+        "sentences": [
+          {
+            "en": "She suffered from prolonged pain after the accident.",
+            "role": "basic",
+            "zh": "事故后她遭受了长时间的疼痛。"
+          },
+          {
+            "en": "Prolonged exposure to loud noise can damage your hearing.",
+            "role": "ext",
+            "zh": "长时间暴露在噪音中会损害听力。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/prəˈlɒŋd/",
+      "us": "/prəˈlɔːŋd/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "book:cet6"
+  },
+  "prolonging": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "延长，拖长",
+          "en": "making something last longer"
+        },
+        "sentences": [
+          {
+            "en": "They are prolonging the meeting by asking more questions.",
+            "role": "basic",
+            "zh": "他们通过提出更多问题来延长会议。"
+          },
+          {
+            "en": "Prolonging the discussion without a clear goal will only waste everyone's time.",
+            "role": "ext",
+            "zh": "没有明确目标地拖延讨论只会浪费大家的时间。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/prəˈlɒŋɪŋ/",
+      "us": "/prəˈlɑːŋɪŋ/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "prolongs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "延长；使持续更久",
+          "en": "to make something last longer"
+        },
+        "sentences": [
+          {
+            "en": "The medicine prolongs the patient's life.",
+            "role": "basic",
+            "zh": "这种药延长了病人的生命。"
+          },
+          {
+            "en": "Regular exercise can prolong your life and improve its quality.",
+            "role": "ext",
+            "zh": "经常锻炼可以延长寿命并提高生活质量。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/prəˈlɒŋ/",
+      "us": "/prəˈlɔːŋ/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

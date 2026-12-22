@@ -1,0 +1,2897 @@
+{
+  "t-rex": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "霸王龙（Tyrannosaurus rex 的缩写）",
+          "en": "a large, meat-eating dinosaur; short for Tyrannosaurus rex"
+        },
+        "sentences": [
+          {
+            "en": "The T-rex had very short arms and a huge head.",
+            "role": "basic",
+            "zh": "霸王龙的手臂很短，头却很大。"
+          },
+          {
+            "en": "In the museum, the children stood quietly in front of the T-rex skeleton and imagined how it once hunted.",
+            "role": "ext",
+            "zh": "在博物馆里，孩子们安静地站在霸王龙骨架前，想象它曾经如何捕猎。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌtiː ˈreks/"
+    },
+    "topic": "science",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "treacheries": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "背叛行为；背信弃义的事（treachery 的复数）",
+          "en": "acts of betrayal or disloyalty; plural of treachery"
+        },
+        "sentences": [
+          {
+            "en": "The story is about the treacheries of a king's closest friends.",
+            "role": "basic",
+            "zh": "这个故事讲的是国王最亲密的朋友们的背叛行为。"
+          },
+          {
+            "en": "After years of small treacheries, the partners finally lost all trust in each other.",
+            "role": "ext",
+            "zh": "经过多年的小背叛，合伙人们最终彼此完全失去了信任。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtretʃəriz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "treacherous": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "背叛的；背信弃义的",
+          "en": "behaving in a dishonest way that betrays someone's trust"
+        },
+        "sentences": [
+          {
+            "en": "He was a treacherous friend who told others my secrets.",
+            "role": "basic",
+            "zh": "他是个背信弃义的朋友，把我的秘密告诉了别人。"
+          },
+          {
+            "en": "The treacherous official secretly sold information to a rival company.",
+            "role": "ext",
+            "zh": "那个背信弃义的官员暗中把信息卖给了竞争对手公司。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "危险的；险恶的",
+          "en": "dangerous and difficult to deal with, especially because conditions can change suddenly"
+        },
+        "sentences": [
+          {
+            "en": "The mountain road is treacherous in winter.",
+            "role": "basic",
+            "zh": "这条山路在冬天很危险。"
+          },
+          {
+            "en": "Rescuers warned that the icy path was treacherous and could collapse at any moment.",
+            "role": "ext",
+            "zh": "救援人员警告说，这条结冰的小路十分险恶，随时可能塌陷。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtretʃərəs/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "treachery": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "背叛；背信弃义",
+          "en": "the act of betraying someone who trusts you"
+        },
+        "sentences": [
+          {
+            "en": "His treachery shocked the whole team.",
+            "role": "basic",
+            "zh": "他的背叛让整个团队震惊。"
+          },
+          {
+            "en": "The novel portrays the treachery of a trusted advisor who secretly worked for the enemy.",
+            "role": "ext",
+            "zh": "这部小说描绘了一位深受信任的顾问暗中为敌人效力的背叛行为。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtretʃəri/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "treacle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "糖浆；糖蜜",
+          "en": "a thick sweet syrup, especially one made from sugar"
+        },
+        "sentences": [
+          {
+            "en": "She poured some treacle over her pancakes.",
+            "role": "basic",
+            "zh": "她在煎饼上倒了一些糖浆。"
+          },
+          {
+            "en": "The recipe calls for a spoonful of treacle to give the cake a rich, dark flavor.",
+            "role": "ext",
+            "zh": "这个食谱需要一勺糖蜜，让蛋糕带有浓郁深沉的甜味。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtriːkl/",
+      "us": "/ˈtriːkəl/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tread": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "踩，踏",
+          "en": "to put your foot down on something"
+        },
+        "sentences": [
+          {
+            "en": "Do not tread on the wet floor.",
+            "role": "basic",
+            "zh": "不要踩在湿滑的地板上。"
+          },
+          {
+            "en": "She trod carefully on the icy path.",
+            "role": "ext",
+            "zh": "她在结冰的小路上小心翼翼地走着。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/tred/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "treading": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "踩；踏；行走（tread 的现在分词/动名词）",
+          "en": "the present participle or gerund of tread: stepping or walking on something"
+        },
+        "sentences": [
+          {
+            "en": "She is treading carefully on the wet floor.",
+            "role": "basic",
+            "zh": "她正小心地踩在湿漉漉的地板上。"
+          },
+          {
+            "en": "The hikers were treading along the narrow path when the rain started.",
+            "role": "ext",
+            "zh": "徒步者们正沿着狭窄的小路行走，这时下起了雨。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtredɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "treadle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（缝纫机、织布机等的）踏板",
+          "en": "a pedal or lever operated by the foot, especially on a sewing machine or loom"
+        },
+        "sentences": [
+          {
+            "en": "She pressed the treadle with her foot to start the sewing machine.",
+            "role": "basic",
+            "zh": "她用脚踩下踏板，启动缝纫机。"
+          },
+          {
+            "en": "The old loom was powered by a wooden treadle, which the weaver operated rhythmically while guiding the threads.",
+            "role": "ext",
+            "zh": "那台旧织布机由木制踏板驱动，织工一边引导纱线，一边有节奏地踩动踏板。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtredl/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "treadles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（旧式纺织机等的）踏脚板，踏板",
+          "en": "a pedal or foot lever used to operate an old-fashioned machine, especially a loom"
+        },
+        "sentences": [
+          {
+            "en": "The old sewing machine has two treadles.",
+            "role": "basic",
+            "zh": "这台旧缝纫机有两个踏板。"
+          },
+          {
+            "en": "She pressed the treadles with her feet while the loom moved smoothly.",
+            "role": "ext",
+            "zh": "她双脚踩着踏板，织布机平稳地运转着。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtredl/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "treadmill": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "跑步机",
+          "en": "An exercise machine with a moving surface for walking or running."
+        },
+        "sentences": [
+          {
+            "en": "I walk on the treadmill when it rains outside.",
+            "role": "basic",
+            "zh": "外面下雨时，我就在跑步机上走路。"
+          },
+          {
+            "en": "She runs on the treadmill for thirty minutes every morning.",
+            "role": "ext",
+            "zh": "她每天早上在跑步机上跑三十分钟。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "繁重而单调的工作（或生活）",
+          "en": "A boring and tiring routine of work or life that seems hard to escape."
+        },
+        "sentences": [
+          {
+            "en": "For some employees, the treadmill of daily work leaves little time for family life or personal interests.",
+            "role": "ext",
+            "zh": "对一些员工来说，日复一日的繁重工作让他们几乎没有时间顾及家庭生活或个人兴趣。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtredmɪl/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "word-atlas"
+  },
+  "treadmills": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "跑步机（treadmill 的复数形式）",
+          "en": "a machine with a moving belt on which people walk or run for exercise"
+        },
+        "sentences": [
+          {
+            "en": "The gym has several treadmills.",
+            "role": "basic",
+            "zh": "这家健身房有几台跑步机。"
+          },
+          {
+            "en": "She uses the treadmills at the gym for thirty minutes every morning.",
+            "role": "ext",
+            "zh": "她每天早上在健身房用跑步机锻炼三十分钟。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtredmɪlz/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "treads": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（轮胎的）胎面花纹",
+          "en": "the raised pattern on the surface of a tyre that helps it grip the road"
+        },
+        "sentences": [
+          {
+            "en": "The treads on these tyres are still deep.",
+            "role": "basic",
+            "zh": "这些轮胎的胎面花纹还很深。"
+          },
+          {
+            "en": "Worn treads can make a car less safe on wet roads.",
+            "role": "ext",
+            "zh": "磨损的胎面花纹会降低汽车在湿滑路面上的安全性。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "踩；踏（tread 的第三人称单数形式）",
+          "en": "third-person singular of tread: to step or walk on something"
+        },
+        "sentences": [
+          {
+            "en": "She treads carefully on the icy path.",
+            "role": "basic",
+            "zh": "她在结冰的小路上小心地走着。"
+          },
+          {
+            "en": "He treads softly so as not to wake the baby.",
+            "role": "ext",
+            "zh": "他轻轻地走，以免吵醒婴儿。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/tredz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "treason": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "叛国（罪）；通敌；背叛",
+          "en": "the crime of betraying one's country, especially by helping an enemy"
+        },
+        "sentences": [
+          {
+            "en": "The spy was charged with treason.",
+            "role": "basic",
+            "zh": "那名间谍被指控犯有叛国罪。"
+          },
+          {
+            "en": "Historical trials for treason reveal how governments have defined loyalty and responded to perceived threats.",
+            "role": "ext",
+            "zh": "历史上的叛国罪审判揭示了政府如何界定忠诚，以及如何应对其认定的威胁。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtriːzn/"
+    },
+    "topic": "government",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "treasonable": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "谋反的；涉及叛国罪的",
+          "en": "relating to or involving treason; likely to be considered treason"
+        },
+        "sentences": [
+          {
+            "en": "The court found the letter to be treasonable.",
+            "role": "basic",
+            "zh": "法庭认定这封信涉及叛国罪。"
+          },
+          {
+            "en": "During the war, spreading such rumors was regarded as a treasonable act and could lead to arrest.",
+            "role": "ext",
+            "zh": "战争期间，散布此类谣言被视为叛国行为，可能导致被捕。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtriːzənəbl/",
+      "us": "/ˈtriːzənəbəl/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "treasure": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "财宝；珍宝",
+          "en": "valuable objects such as gold, jewels, or other precious things"
+        },
+        "sentences": [
+          {
+            "en": "They found treasure under the sand.",
+            "role": "basic",
+            "zh": "他们在沙子下面发现了财宝。"
+          },
+          {
+            "en": "Museums preserve cultural treasures so that future generations can understand the achievements and traditions of earlier societies.",
+            "role": "ext",
+            "zh": "博物馆保存文化珍宝，让后代能够了解早期社会的成就和传统。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "珍爱；珍惜",
+          "en": "to value something or someone very much"
+        },
+        "sentences": [
+          {
+            "en": "I treasure the time I spend with my family.",
+            "role": "basic",
+            "zh": "我珍惜和家人在一起的时光。"
+          },
+          {
+            "en": "She treasures the letters her grandmother wrote to her.",
+            "role": "ext",
+            "zh": "她珍藏着祖母写给她的信。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtreʒə/",
+      "us": "/ˈtreʒər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "treasured": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "宝贵的；珍贵的；珍爱的",
+          "en": "very valuable or important to someone; cherished"
+        },
+        "sentences": [
+          {
+            "en": "This ring is a treasured gift from my grandmother.",
+            "role": "basic",
+            "zh": "这枚戒指是我祖母送给我的珍贵礼物。"
+          },
+          {
+            "en": "The old photographs are treasured memories of our family holidays.",
+            "role": "ext",
+            "zh": "这些老照片是我们家庭假期中珍贵的回忆。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "珍爱；珍惜（treasure 的过去式和过去分词）",
+          "en": "past tense and past participle of treasure; valued and kept carefully"
+        },
+        "sentences": [
+          {
+            "en": "She treasured the letter for many years.",
+            "role": "basic",
+            "zh": "她多年来一直珍藏着那封信。"
+          },
+          {
+            "en": "He treasured every moment he spent with his old friends.",
+            "role": "ext",
+            "zh": "他珍惜与老朋友们共度的每一刻。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtreʒəd/",
+      "us": "/ˈtreʒərd/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "treasurer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "司库；财务主管",
+          "en": "a person responsible for managing the money of an organization"
+        },
+        "sentences": [
+          {
+            "en": "The treasurer keeps the club's financial records.",
+            "role": "basic",
+            "zh": "司库负责保管俱乐部的财务记录。"
+          },
+          {
+            "en": "As treasurer, she presented the annual budget to the committee.",
+            "role": "ext",
+            "zh": "作为财务主管，她向委员会提交了年度预算。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtreʒərə(r)/",
+      "us": "/ˈtreʒərər/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "book:cet6"
+  },
+  "treasurers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "财务主管；司库；出纳员（treasurer 的复数形式为 treasurers）",
+          "en": "a person who is responsible for the money and financial records of an organization or group"
+        },
+        "sentences": [
+          {
+            "en": "The treasurer keeps the club's money safe.",
+            "role": "basic",
+            "zh": "财务主管保管俱乐部的钱。"
+          },
+          {
+            "en": "The treasurers of both teams met to discuss the budget for the tournament.",
+            "role": "ext",
+            "zh": "两支队伍的财务主管会面，讨论锦标赛的预算。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtreʒərə(r)/",
+      "us": "/ˈtreʒərər/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "treasures": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "金银财宝；宝藏；珍宝（treasure 的复数）",
+          "en": "valuable objects such as gold, jewels, or other precious things; things that are greatly valued"
+        },
+        "sentences": [
+          {
+            "en": "The museum displays many ancient treasures.",
+            "role": "basic",
+            "zh": "这家博物馆展出许多古代珍宝。"
+          },
+          {
+            "en": "For the villagers, the old letters were family treasures that they kept in a wooden box.",
+            "role": "ext",
+            "zh": "对村民们来说，这些旧信件是保存在木箱里的家族珍宝。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtreʒəz/",
+      "us": "/ˈtreʒərz/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "treasuries": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "国库券；公债；金库（treasury 的复数）",
+          "en": "government bonds or securities; also plural of treasury, meaning a place where public money is kept"
+        },
+        "sentences": [
+          {
+            "en": "The bank bought some treasuries last week.",
+            "role": "basic",
+            "zh": "这家银行上周买了一些国库券。"
+          },
+          {
+            "en": "Investors often buy treasuries when they expect interest rates to fall.",
+            "role": "ext",
+            "zh": "投资者预计利率会下降时，往往会购买国库券。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtreʒəriz/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "treasuring": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "珍视；珍藏",
+          "en": "to value or keep something very carefully because it is important to you"
+        },
+        "sentences": [
+          {
+            "en": "She is treasuring the old photos from her childhood.",
+            "role": "basic",
+            "zh": "她珍藏着童年时的旧照片。"
+          },
+          {
+            "en": "After years abroad, he began treasuring the simple routines of home life.",
+            "role": "ext",
+            "zh": "在国外多年后，他开始珍视家庭生活中简单的日常。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtreʒə(r)/",
+      "us": "/ˈtreʒər/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "treasury": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "财政部；国库；宝库",
+          "en": "a government department that manages public money; a place where valuable things are kept"
+        },
+        "sentences": [
+          {
+            "en": "The treasury manages the country's money.",
+            "role": "basic",
+            "zh": "财政部管理国家的资金。"
+          },
+          {
+            "en": "The museum's treasury holds ancient gold coins and rare jewels.",
+            "role": "ext",
+            "zh": "博物馆的宝库收藏着古代金币和珍稀珠宝。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtreʒəri/"
+    },
+    "topic": "government",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "treat": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对待；处理",
+          "en": "to behave towards someone or deal with something in a particular way"
+        },
+        "sentences": [
+          {
+            "en": "We should treat everyone with respect.",
+            "role": "basic",
+            "zh": "我们应该尊重地对待每个人。"
+          },
+          {
+            "en": "Employers should treat all applicants fairly and assess their suitability using relevant skills rather than personal background.",
+            "role": "ext",
+            "zh": "雇主应公平对待所有求职者，依据相关技能而非个人背景评估他们是否适合岗位。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "款待；特别好吃的东西",
+          "en": "something special that you give someone or enjoy, especially food"
+        },
+        "sentences": [
+          {
+            "en": "Mum buys us a sweet treat.",
+            "role": "basic",
+            "zh": "妈妈给我们买了一份甜美的点心。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/triːt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "treatable": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "可治疗的；能治好的",
+          "en": "able to be treated or cured"
+        },
+        "sentences": [
+          {
+            "en": "This illness is treatable if you see a doctor early.",
+            "role": "basic",
+            "zh": "如果你早点看医生，这种病是可以治疗的。"
+          },
+          {
+            "en": "Although the condition is treatable, patients may need long-term care.",
+            "role": "ext",
+            "zh": "尽管这种疾病可以治疗，患者仍可能需要长期护理。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtriːtəbl/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "treated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "治疗过的；处理过的；对待过的",
+          "en": "having received medical treatment, a particular process, or a particular kind of treatment"
+        },
+        "sentences": [
+          {
+            "en": "The treated wood is safe to use outdoors.",
+            "role": "basic",
+            "zh": "这种处理过的木材可以在户外安全使用。"
+          },
+          {
+            "en": "Patients who are treated early usually recover faster.",
+            "role": "ext",
+            "zh": "早期接受治疗的患者通常恢复得更快。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtriːtɪd/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "treaties": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "条约（treaty 的复数形式）",
+          "en": "formal written agreements between countries, especially ones made after negotiation and signed by their governments"
+        },
+        "sentences": [
+          {
+            "en": "The two countries signed several treaties to keep peace.",
+            "role": "basic",
+            "zh": "这两个国家签署了几项条约以维持和平。"
+          },
+          {
+            "en": "International treaties on climate change require governments to reduce carbon emissions and report their progress regularly.",
+            "role": "ext",
+            "zh": "关于气候变化的国际条约要求各国政府减少碳排放并定期报告进展。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtriːtiz/"
+    },
+    "topic": "government",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "treating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "治疗；对待；款待；处理（treat 的现在分词/动名词）",
+          "en": "the present participle or gerund of treat: giving medical care, behaving toward someone, offering food or entertainment, or dealing with something"
+        },
+        "sentences": [
+          {
+            "en": "The doctor is treating the child's cough.",
+            "role": "basic",
+            "zh": "医生正在治疗这个孩子的咳嗽。"
+          },
+          {
+            "en": "Treating customers with respect is important for any business.",
+            "role": "ext",
+            "zh": "尊重地对待顾客对任何企业都很重要。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtriːtɪŋ/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "treatise": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "专著；论文",
+          "en": "a long serious book or written work on one subject"
+        },
+        "sentences": [
+          {
+            "en": "She wrote a treatise on law.",
+            "role": "basic",
+            "zh": "她写了一部法学专著。"
+          },
+          {
+            "en": "The philosopher's treatise on education argues that practical experience should play a central role in learning.",
+            "role": "ext",
+            "zh": "这位哲学家的教育论著主张，实践经验应在学习中发挥核心作用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtri:tɪs/",
+      "us": "/ˈtritɪs/"
+    },
+    "topic": "education",
+    "level": "C2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "treatises": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "论文；专著；论述",
+          "en": "long, formal written works that discuss a subject in detail"
+        },
+        "sentences": [
+          {
+            "en": "The library has many old treatises on law.",
+            "role": "basic",
+            "zh": "这家图书馆有许多关于法律的古老专著。"
+          },
+          {
+            "en": "Her professor recommended several treatises on ancient philosophy for the seminar.",
+            "role": "ext",
+            "zh": "她的教授为研讨会推荐了几部关于古代哲学的专著。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtriːtɪsɪz/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "treatment": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "治疗；疗法",
+          "en": "medical care given to a patient for an illness or injury"
+        },
+        "sentences": [
+          {
+            "en": "The treatment helps his bad cough.",
+            "role": "basic",
+            "zh": "这种治疗有助于缓解他的严重咳嗽。"
+          },
+          {
+            "en": "Access to affordable medical treatment is essential for reducing health inequalities between wealthy and disadvantaged communities.",
+            "role": "ext",
+            "zh": "获得负担得起的医疗服务，对于缩小富裕社区与弱势社区之间的健康差距至关重要。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtriːtmənt/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "treatments": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "治疗；疗法；处理",
+          "en": "medical care or methods used to cure an illness or injury; ways of dealing with something"
+        },
+        "sentences": [
+          {
+            "en": "The doctor said there are several treatments for this illness.",
+            "role": "basic",
+            "zh": "医生说这种病有几种治疗方法。"
+          },
+          {
+            "en": "New treatments for the disease are being tested in hospitals across the country.",
+            "role": "ext",
+            "zh": "这种疾病的新疗法正在全国各地的医院进行测试。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtriːtmənts/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "treats": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "零食；小点心；款待（treat 的复数）",
+          "en": "small snacks or special things given as a reward or pleasure; plural of treat"
+        },
+        "sentences": [
+          {
+            "en": "The children got some treats after dinner.",
+            "role": "basic",
+            "zh": "孩子们晚饭后得到了一些小点心。"
+          },
+          {
+            "en": "She always brings treats for the dog when she visits.",
+            "role": "ext",
+            "zh": "她每次来访都会给狗带些零食。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/triːts/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "treaty": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "条约；国家间协议",
+          "en": "a formal agreement between countries"
+        },
+        "sentences": [
+          {
+            "en": "We heard about the new treaty on the radio.",
+            "role": "basic",
+            "zh": "我们从广播中听说了这项新条约。"
+          },
+          {
+            "en": "An international treaty can establish shared environmental standards, but its success depends on effective enforcement.",
+            "role": "ext",
+            "zh": "国际条约可以确立共同的环境标准，但其成功取决于有效执行。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtriːti/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "treble": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "三倍的；三倍地",
+          "en": "three times as much or as many"
+        },
+        "sentences": [
+          {
+            "en": "The cost will treble next year.",
+            "role": "basic",
+            "zh": "明年的成本将增至三倍。"
+          },
+          {
+            "en": "Investment in renewable energy could treble over the next decade if governments introduce stronger financial incentives.",
+            "role": "ext",
+            "zh": "如果政府推出更有力的财政激励措施，可再生能源投资可能在未来十年增至三倍。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtrebl/",
+      "us": "/ˈtrebəl/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "trebled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "增至三倍；使增至三倍（treble 的过去式和过去分词）",
+          "en": "increased to three times as much, or made three times as much; past tense and past participle of treble"
+        },
+        "sentences": [
+          {
+            "en": "The number of students trebled in five years.",
+            "role": "basic",
+            "zh": "学生人数在五年内增至三倍。"
+          },
+          {
+            "en": "Since the new factory opened, the town's population has trebled, putting great pressure on local housing and schools.",
+            "role": "ext",
+            "zh": "自从新工厂开业以来，该镇人口已增至三倍，给当地住房和学校带来了巨大压力。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtrebld/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trebles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "高音部；高音歌手；高音乐器（treble 的复数）",
+          "en": "plural of treble: high-pitched parts, singers, or instruments"
+        },
+        "sentences": [
+          {
+            "en": "The choir has two trebles and three altos.",
+            "role": "basic",
+            "zh": "这个合唱团有两名高音歌手和三名中音歌手。"
+          },
+          {
+            "en": "In the final movement, the trebles rise above the rest of the orchestra.",
+            "role": "ext",
+            "zh": "在最后一个乐章中，高音部的声音高过了乐队的其他部分。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtrebəlz/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trebling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "增至三倍；使增至三倍",
+          "en": "to become three times as much or as many; to make something three times as much or as many"
+        },
+        "sentences": [
+          {
+            "en": "The number of visitors is trebling this year.",
+            "role": "basic",
+            "zh": "今年游客数量正在增至三倍。"
+          },
+          {
+            "en": "By trebling its investment in clean energy, the company hopes to cut its carbon emissions significantly.",
+            "role": "ext",
+            "zh": "通过将清洁能源投资增至三倍，该公司希望大幅减少碳排放。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtreblɪŋ/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trebuchets": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "抛石机；配重式投石机",
+          "en": "a large medieval siege engine that uses a counterweight to throw heavy stones"
+        },
+        "sentences": [
+          {
+            "en": "The museum has a model of a trebuchet.",
+            "role": "basic",
+            "zh": "博物馆里有一个抛石机的模型。"
+          },
+          {
+            "en": "During the siege, the army used trebuchets to throw heavy stones at the castle walls.",
+            "role": "ext",
+            "zh": "围城期间，军队用抛石机向城堡城墙投掷沉重的石块。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtrebjʊʃeɪ/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tree": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "树；树木",
+          "en": "a tall plant with a wooden trunk and branches"
+        },
+        "sentences": [
+          {
+            "en": "A bird sits in the tree.",
+            "role": "basic",
+            "zh": "一只鸟停在树上。"
+          },
+          {
+            "en": "Planting trees in urban areas provides shade, improves air quality, and creates valuable habitats for wildlife.",
+            "role": "ext",
+            "zh": "在城市地区植树能提供树荫、改善空气质量，并为野生动物创造宝贵的栖息地。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/triː/"
+    },
+    "topic": "nature",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "tree-lined": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "两旁有树的；（道路等）植有树木的",
+          "en": "having trees along the sides"
+        },
+        "sentences": [
+          {
+            "en": "We walked along a tree-lined street.",
+            "role": "basic",
+            "zh": "我们沿着一条两旁有树的街道散步。"
+          },
+          {
+            "en": "The tree-lined avenue becomes especially beautiful in autumn.",
+            "role": "ext",
+            "zh": "这条两旁种满树的林荫大道在秋天尤其美丽。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtriːlaɪnd/"
+    },
+    "topic": "city",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tree-top": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "树梢；树顶",
+          "en": "the top part of a tree"
+        },
+        "sentences": [
+          {
+            "en": "A bird is sitting in the treetop.",
+            "role": "basic",
+            "zh": "一只鸟停在树梢上。"
+          },
+          {
+            "en": "From the treetop, we could see the whole village.",
+            "role": "ext",
+            "zh": "从树顶望去，我们能看到整个村庄。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtriːtɒp/",
+      "us": "/ˈtriːtɑːp/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "treehouse": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "树屋；建在树上的小屋",
+          "en": "a small house built in a tree, often for children to play in"
+        },
+        "sentences": [
+          {
+            "en": "The children are playing in the treehouse.",
+            "role": "basic",
+            "zh": "孩子们正在树屋里玩。"
+          },
+          {
+            "en": "My uncle built a wooden treehouse in the old oak tree behind his garden.",
+            "role": "ext",
+            "zh": "我叔叔在他花园后面的老橡树上建了一座木制树屋。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtriːhaʊs/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "treehouses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "树屋（建在树上的房屋）",
+          "en": "a small house built in a tree"
+        },
+        "sentences": [
+          {
+            "en": "The children love playing in the treehouse.",
+            "role": "basic",
+            "zh": "孩子们喜欢在树屋里玩。"
+          },
+          {
+            "en": "They built a treehouse in the old oak tree at the back of the garden.",
+            "role": "ext",
+            "zh": "他们在花园后面的老橡树上建了一座树屋。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtriːhaʊs/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "treeless": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无树木的；没有长树的",
+          "en": "having no trees; without trees"
+        },
+        "sentences": [
+          {
+            "en": "The island is small and treeless.",
+            "role": "basic",
+            "zh": "这个小岛没有树。"
+          },
+          {
+            "en": "After the fire, the hillside became almost treeless.",
+            "role": "ext",
+            "zh": "火灾之后，那片山坡几乎变得光秃秃的，没有树了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtriːləs/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trees": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "树；树木（tree 的复数）",
+          "en": "tall plants with a trunk, branches, and leaves; plural of tree"
+        },
+        "sentences": [
+          {
+            "en": "There are many trees in the park.",
+            "role": "basic",
+            "zh": "公园里有很多树。"
+          },
+          {
+            "en": "The trees along the river provide shade and help clean the air.",
+            "role": "ext",
+            "zh": "河边的树木提供阴凉，并有助于净化空气。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/triːz/"
+    },
+    "topic": "nature",
+    "level": "A1",
+    "origin": "seed:jt-g6a"
+  },
+  "treetop": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "树梢；树顶",
+          "en": "the top part of a tree"
+        },
+        "sentences": [
+          {
+            "en": "A bird is sitting in the treetop.",
+            "role": "basic",
+            "zh": "一只鸟正停在树梢上。"
+          },
+          {
+            "en": "The wind shook the treetops, and leaves fell onto the path.",
+            "role": "ext",
+            "zh": "风吹动了树梢，树叶落到了小路上。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtriːtɒp/",
+      "us": "/ˈtriːtɑːp/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "treetops": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "树梢；树顶",
+          "en": "the highest parts or tops of trees"
+        },
+        "sentences": [
+          {
+            "en": "Birds are singing in the treetops.",
+            "role": "basic",
+            "zh": "鸟儿在树梢上唱歌。"
+          },
+          {
+            "en": "At sunset, the treetops glowed orange against the darkening sky.",
+            "role": "ext",
+            "zh": "日落时，树梢在渐暗的天空映衬下泛着橙光。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtriːtɒps/",
+      "us": "/ˈtriːtɑːps/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trek": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "长途跋涉",
+          "en": "to walk a long distance, especially across difficult terrain"
+        },
+        "sentences": [
+          {
+            "en": "We trek through the hills for many hours.",
+            "role": "basic",
+            "zh": "我们在山丘间长途跋涉了好几个小时。"
+          },
+          {
+            "en": "Visitors who trek through remote mountain regions can support local economies by hiring guides and purchasing local supplies.",
+            "role": "ext",
+            "zh": "在偏远山区徒步的游客可以通过雇用向导和购买当地物资来支持当地经济。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/trek/"
+    },
+    "topic": "travel",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "trekked": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "长途跋涉；艰难地行走（trek 的过去式和过去分词）",
+          "en": "to walk a long way, especially over difficult ground; past tense and past participle of trek"
+        },
+        "sentences": [
+          {
+            "en": "They trekked through the forest for three hours.",
+            "role": "basic",
+            "zh": "他们在森林里跋涉了三个小时。"
+          },
+          {
+            "en": "After their car broke down, the family trekked several miles to the nearest village.",
+            "role": "ext",
+            "zh": "汽车抛锚后，这家人步行了好几英里才到达最近的村庄。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/trekt/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trekker": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "徒步旅行者；徒步登山者",
+          "en": "a person who goes on a long, often difficult walk, especially in the countryside or mountains"
+        },
+        "sentences": [
+          {
+            "en": "The trekker carried a heavy bag up the hill.",
+            "role": "basic",
+            "zh": "这位徒步旅行者背着重包爬上山坡。"
+          },
+          {
+            "en": "Every trekker on the mountain trail was advised to check the weather before setting off.",
+            "role": "ext",
+            "zh": "山间小径上的每位徒步者都被建议出发前查看天气。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtrekə(r)/",
+      "us": "/ˈtrekər/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trekking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "徒步旅行；长途步行",
+          "en": "the activity of going on a long walk, especially in the countryside or mountains"
+        },
+        "sentences": [
+          {
+            "en": "Trekking is a popular activity in the mountains.",
+            "role": "basic",
+            "zh": "徒步旅行在山里是一项很受欢迎的活动。"
+          },
+          {
+            "en": "We spent three days trekking through the national park and saw some amazing views.",
+            "role": "ext",
+            "zh": "我们在国家公园里徒步了三天，看到了许多迷人的景色。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtrekɪŋ/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "treks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指长途的）徒步旅行，远足",
+          "en": "a long, difficult walk, especially in the countryside or mountains"
+        },
+        "sentences": [
+          {
+            "en": "We went on a trek in the mountains last summer.",
+            "role": "basic",
+            "zh": "去年夏天我们去山里徒步旅行了。"
+          },
+          {
+            "en": "The three-day trek across the desert was exhausting but unforgettable.",
+            "role": "ext",
+            "zh": "穿越沙漠的三天徒步旅行令人筋疲力尽，却令人难忘。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/trek/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trellis": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（支撑攀缘植物的）棚架，格架",
+          "en": "a frame or structure of crossed strips used to support climbing plants"
+        },
+        "sentences": [
+          {
+            "en": "The roses are growing up the trellis.",
+            "role": "basic",
+            "zh": "玫瑰正沿着棚架向上生长。"
+          },
+          {
+            "en": "We fixed a wooden trellis to the garden wall so the climbing plants could spread across it.",
+            "role": "ext",
+            "zh": "我们在花园墙上固定了一个木制棚架，好让攀缘植物沿着它蔓延。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtrelɪs/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trellises": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "格子架（trellis 的复数形式），常用于支撑藤蔓植物",
+          "en": "plural of trellis: frames or structures of crossed strips used to support climbing plants"
+        },
+        "sentences": [
+          {
+            "en": "The garden has several wooden trellises for climbing plants.",
+            "role": "basic",
+            "zh": "花园里有几个用来支撑攀缘植物的木制格子架。"
+          },
+          {
+            "en": "Along the south wall, the trellises were covered with roses by midsummer.",
+            "role": "ext",
+            "zh": "到仲夏时，南墙边的格子架上已经爬满了玫瑰。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtrelɪsɪz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tremble": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "颤抖，发抖",
+          "en": "to shake slightly, especially because you are cold, frightened, or weak"
+        },
+        "sentences": [
+          {
+            "en": "His hands tremble in the cold wind.",
+            "role": "basic",
+            "zh": "他的双手在寒风中颤抖。"
+          },
+          {
+            "en": "She trembled with fear as she opened the letter.",
+            "role": "ext",
+            "zh": "她打开信时害怕得发抖。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtrembl/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "trembled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "颤抖，发抖",
+          "en": "to shake slightly, especially because of fear, cold, or excitement"
+        },
+        "sentences": [
+          {
+            "en": "She trembled with cold in the snow.",
+            "role": "basic",
+            "zh": "她在雪地里冷得发抖。"
+          },
+          {
+            "en": "His hands trembled slightly as he opened the letter from the hospital.",
+            "role": "ext",
+            "zh": "他打开医院寄来的信时，双手微微发抖。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtrembl/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trembles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "颤抖；哆嗦（tremble 的第三人称单数形式）",
+          "en": "shakes slightly, especially because of fear, cold, or excitement"
+        },
+        "sentences": [
+          {
+            "en": "She trembles when she feels cold.",
+            "role": "basic",
+            "zh": "她感到冷的时候会发抖。"
+          },
+          {
+            "en": "His voice trembles slightly whenever he talks about the accident.",
+            "role": "ext",
+            "zh": "每当他谈起那场事故，他的声音都会微微颤抖。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtremblz/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trembling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发抖；战栗",
+          "en": "the act or state of shaking involuntarily"
+        },
+        "sentences": [
+          {
+            "en": "The trembling in his hands made it hard to hold the cup.",
+            "role": "basic",
+            "zh": "他双手发抖，很难拿稳杯子。"
+          },
+          {
+            "en": "She tried to hide the trembling in her voice as she spoke.",
+            "role": "ext",
+            "zh": "她说话时尽量掩饰声音里的颤抖。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "发抖的；战栗的",
+          "en": "shaking involuntarily, especially from fear, cold, or emotion"
+        },
+        "sentences": [
+          {
+            "en": "The trembling child stood by the door.",
+            "role": "basic",
+            "zh": "那个发抖的孩子站在门边。"
+          },
+          {
+            "en": "With trembling fingers, he opened the letter from the hospital.",
+            "role": "ext",
+            "zh": "他用颤抖的手指打开了医院寄来的信。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "发抖；打颤",
+          "en": "to shake involuntarily, especially from fear, cold, or emotion"
+        },
+        "sentences": [
+          {
+            "en": "She was trembling with cold.",
+            "role": "basic",
+            "zh": "她冷得直发抖。"
+          },
+          {
+            "en": "His voice was trembling as he told us what had happened.",
+            "role": "ext",
+            "zh": "他告诉我们发生了什么时，声音在发抖。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtremblɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tremendous": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "巨大的；极大的；极好的",
+          "en": "very large or great; extremely good"
+        },
+        "sentences": [
+          {
+            "en": "The storm caused tremendous damage to the town.",
+            "role": "basic",
+            "zh": "这场风暴给小镇造成了巨大的破坏。"
+          },
+          {
+            "en": "Rapid urban growth places tremendous pressure on housing, transport networks and essential public services.",
+            "role": "ext",
+            "zh": "城市的快速发展给住房、交通网络和基本公共服务带来了巨大压力。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/trɪˈmendəs/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "tremendously": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "非常；极其地",
+          "en": "very much; extremely"
+        },
+        "sentences": [
+          {
+            "en": "She was tremendously happy to see her old friend.",
+            "role": "basic",
+            "zh": "见到老朋友，她非常高兴。"
+          },
+          {
+            "en": "The new medicine has tremendously improved patients' quality of life.",
+            "role": "ext",
+            "zh": "这种新药极大地改善了患者的生活质量。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/trəˈmendəsli/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tremolo": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "颤音；震音（歌声或乐器演奏中快速重复同一音的效果）",
+          "en": "a rapid repeated variation in pitch or loudness of a sung or played note"
+        },
+        "sentences": [
+          {
+            "en": "The singer used a soft tremolo at the end of the song.",
+            "role": "basic",
+            "zh": "歌手在歌曲结尾处用了轻柔的颤音。"
+          },
+          {
+            "en": "The guitarist added a gentle tremolo to make the melody sound more emotional.",
+            "role": "ext",
+            "zh": "吉他手加入轻柔的震音，使旋律听起来更有感情。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtremələʊ/",
+      "us": "/ˈtreməloʊ/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tremor": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "轻微震动；（身体的）颤抖",
+          "en": "a slight shaking movement, especially of the ground or of a person's body"
+        },
+        "sentences": [
+          {
+            "en": "A tremor shook the cups on the table.",
+            "role": "basic",
+            "zh": "一阵轻微震动使桌上的杯子晃动起来。"
+          },
+          {
+            "en": "Sensitive monitoring equipment can detect a minor tremor that people living nearby may not notice.",
+            "role": "ext",
+            "zh": "灵敏的监测设备能够探测到附近居民可能察觉不到的轻微震动。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtremə/",
+      "us": "/ˈtremər/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "tremors": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "震颤；震动（tremor 的复数）",
+          "en": "small shaking movements, often caused by fear, illness, or an earthquake"
+        },
+        "sentences": [
+          {
+            "en": "The old man's hands had slight tremors.",
+            "role": "basic",
+            "zh": "那位老人的双手有轻微的颤抖。"
+          },
+          {
+            "en": "After the earthquake, people felt tremors for several days.",
+            "role": "ext",
+            "zh": "地震过后，人们连续几天都感觉到震动。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtreməz/",
+      "us": "/ˈtremərz/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tremulous": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "颤抖的；战栗的；发抖的",
+          "en": "shaking slightly, especially because of fear, weakness, or emotion"
+        },
+        "sentences": [
+          {
+            "en": "Her hands were tremulous as she opened the letter.",
+            "role": "basic",
+            "zh": "她打开信时，双手微微颤抖。"
+          },
+          {
+            "en": "In a tremulous voice, the old man described what he had seen that night.",
+            "role": "ext",
+            "zh": "老人用颤抖的声音描述了那天晚上他看到的情景。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtremjələs/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tremulously": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "颤抖地；声音发颤地",
+          "en": "in a trembling or shaky way, especially because of fear, cold, or strong emotion"
+        },
+        "sentences": [
+          {
+            "en": "She spoke tremulously as she opened the letter.",
+            "role": "basic",
+            "zh": "她打开信时，声音发颤地说话。"
+          },
+          {
+            "en": "He held the cup tremulously, afraid that he might drop it in front of everyone.",
+            "role": "ext",
+            "zh": "他颤抖地端着杯子，生怕在众人面前把它摔了。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtremjələsli/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trench": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "壕沟；战壕",
+          "en": "a long narrow ditch in the ground, especially one used by soldiers for protection"
+        },
+        "sentences": [
+          {
+            "en": "Soldiers hid in a deep trench.",
+            "role": "basic",
+            "zh": "士兵们躲在一条深战壕里。"
+          },
+          {
+            "en": "Before laying underground cables, engineers must ensure that each trench is stable and safe for workers.",
+            "role": "ext",
+            "zh": "铺设地下电缆之前，工程师必须确保每条沟槽稳固，并保障工人安全。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/trentʃ/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "trenchant": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（批评、评论等）鲜明的，犀利的，尖锐的，中肯的",
+          "en": "expressed in a strong, clear, and direct way, especially in criticism"
+        },
+        "sentences": [
+          {
+            "en": "Her trenchant comments made everyone think carefully.",
+            "role": "basic",
+            "zh": "她犀利的评论让每个人都认真思考起来。"
+          },
+          {
+            "en": "The reviewer's trenchant analysis exposed the weaknesses in the company's plan.",
+            "role": "ext",
+            "zh": "评论者犀利的分析揭示了公司计划中的弱点。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtrentʃənt/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trenches": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "壕沟；战壕（trench 的复数）",
+          "en": "long, narrow ditches dug in the ground, especially for soldiers to shelter in during a war"
+        },
+        "sentences": [
+          {
+            "en": "The soldiers hid in the trenches during the battle.",
+            "role": "basic",
+            "zh": "士兵们在战斗中躲在战壕里。"
+          },
+          {
+            "en": "Heavy rain filled the trenches with muddy water, making it hard for the soldiers to move.",
+            "role": "ext",
+            "zh": "大雨使战壕里灌满了泥水，士兵们很难行动。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtrentʃɪz/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trend": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "趋势；动向",
+          "en": "a general direction in which a situation is changing or developing"
+        },
+        "sentences": [
+          {
+            "en": "A new fashion trend started here.",
+            "role": "basic",
+            "zh": "一种新的时尚潮流从这里开始。"
+          },
+          {
+            "en": "The growing trend towards remote working may reduce traffic congestion in major cities.",
+            "role": "ext",
+            "zh": "远程办公日益增长的趋势可能缓解大城市的交通拥堵。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/trend/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "trend-setter": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "开创新风尚的人（或机构）；引领潮流者",
+          "en": "a person or organization that starts or popularizes a new fashion, style, or idea"
+        },
+        "sentences": [
+          {
+            "en": "She is a trend-setter in the fashion world.",
+            "role": "basic",
+            "zh": "她是时尚界的潮流引领者。"
+          },
+          {
+            "en": "The small company became a trend-setter by launching a new kind of electric bike.",
+            "role": "ext",
+            "zh": "这家小公司通过推出一款新型电动自行车，成为了行业潮流的引领者。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtrendˌsetə(r)/",
+      "us": "/ˈtrendˌsetər/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trend-setters": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "引领潮流者；潮流引领者",
+          "en": "people who set or popularize new trends"
+        },
+        "sentences": [
+          {
+            "en": "These young designers are trend-setters in fashion.",
+            "role": "basic",
+            "zh": "这些年轻设计师是时尚界的潮流引领者。"
+          },
+          {
+            "en": "Social media has made it easier for trend-setters to influence what people buy.",
+            "role": "ext",
+            "zh": "社交媒体让潮流引领者更容易影响人们的购买选择。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtrendˌsetəz/",
+      "us": "/ˈtrendˌsetərz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trendier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更时髦的，更流行的",
+          "en": "more fashionable or popular than something else"
+        },
+        "sentences": [
+          {
+            "en": "This jacket is trendier than my old one.",
+            "role": "basic",
+            "zh": "这件夹克比我的旧夹克更时髦。"
+          },
+          {
+            "en": "Young people often choose trendier clothes when they go out.",
+            "role": "ext",
+            "zh": "年轻人外出时常常选择更时髦的衣服。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtrendiə(r)/",
+      "us": "/ˈtrendiər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trendies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（非正式）时尚的人；时髦的人（trendy 的复数）",
+          "en": "people who are very fashionable, especially those who follow the latest trends"
+        },
+        "sentences": [
+          {
+            "en": "The trendies in our class always wear the newest clothes.",
+            "role": "basic",
+            "zh": "我们班那些时髦的人总是穿最新款的衣服。"
+          },
+          {
+            "en": "The café has become a popular meeting place for local trendies who want to be seen in the latest styles.",
+            "role": "ext",
+            "zh": "这家咖啡馆已成为当地时髦人士的热门聚会地点，他们希望以最新潮的装扮示人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtrendiz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trendiest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最时髦的；最流行的",
+          "en": "most fashionable or popular at a particular time"
+        },
+        "sentences": [
+          {
+            "en": "This is the trendiest café in our town.",
+            "role": "basic",
+            "zh": "这是我们镇上最时髦的咖啡馆。"
+          },
+          {
+            "en": "She always wears the trendiest clothes, even when she is just going to the supermarket.",
+            "role": "ext",
+            "zh": "她总是穿最时髦的衣服，哪怕只是去超市。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtrendiɪst/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trends": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "趋势；动向（trend 的复数形式）",
+          "en": "general directions in which something is developing or changing"
+        },
+        "sentences": [
+          {
+            "en": "These trends show that more people are shopping online.",
+            "role": "basic",
+            "zh": "这些趋势表明越来越多的人在网上购物。"
+          },
+          {
+            "en": "Researchers are studying recent trends in consumer behavior to predict future demand.",
+            "role": "ext",
+            "zh": "研究人员正在研究消费者行为的最新趋势，以预测未来的需求。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/trendz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trendsetter": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "引领潮流的人；开创者",
+          "en": "a person who starts or popularizes new ideas, styles, or products"
+        },
+        "sentences": [
+          {
+            "en": "She is a trendsetter in the fashion world.",
+            "role": "basic",
+            "zh": "她是时尚界的潮流引领者。"
+          },
+          {
+            "en": "As a young designer, he became a trendsetter by combining traditional patterns with modern materials.",
+            "role": "ext",
+            "zh": "作为一名年轻设计师，他通过将传统图案与现代材料结合，成为了潮流引领者。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtrendsetə(r)/",
+      "us": "/ˈtrendsetər/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trendy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "时髦的，流行的",
+          "en": "very fashionable at a particular time"
+        },
+        "sentences": [
+          {
+            "en": "She wears trendy clothes.",
+            "role": "basic",
+            "zh": "她穿着时髦的衣服。"
+          },
+          {
+            "en": "The café is popular among young people for its trendy interior design.",
+            "role": "ext",
+            "zh": "这家咖啡馆因其时髦的室内设计而受到年轻人的欢迎。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtrendi/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "trent": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "特伦特（姓氏；男子名）",
+          "en": "Trent (a surname or male given name)"
+        },
+        "sentences": [
+          {
+            "en": "Trent is my new neighbor.",
+            "role": "basic",
+            "zh": "特伦特是我的新邻居。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/trent/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trepidation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "惊恐；惶恐；忐忑不安",
+          "en": "a feeling of fear or worry about something that may happen"
+        },
+        "sentences": [
+          {
+            "en": "She felt trepidation before her first speech.",
+            "role": "basic",
+            "zh": "她在第一次演讲前感到忐忑不安。"
+          },
+          {
+            "en": "Despite his trepidation about moving abroad, he decided to accept the job offer.",
+            "role": "ext",
+            "zh": "尽管对移居国外感到忐忑不安，他还是决定接受这份工作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌtrepɪˈdeɪʃn/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trespass": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "擅自进入，非法侵入（他人土地或领地）",
+          "en": "to go onto someone's land or property without permission"
+        },
+        "sentences": [
+          {
+            "en": "Visitors must not trespass on farm land.",
+            "role": "basic",
+            "zh": "游客不得擅自进入农场土地。"
+          },
+          {
+            "en": "Clear boundaries around protected habitats can discourage trespass and reduce disturbance to nesting birds.",
+            "role": "ext",
+            "zh": "在受保护栖息地周围划定清晰边界，可以阻止擅自闯入并减少对筑巢鸟类的干扰。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtrespəs/",
+      "us": "/ˈtrespæs/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "trespassed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "擅入，擅闯；非法进入",
+          "en": "to enter someone's land or property without permission"
+        },
+        "sentences": [
+          {
+            "en": "The man trespassed on the farmer's land.",
+            "role": "basic",
+            "zh": "那个男人擅自闯入了农民的土地。"
+          },
+          {
+            "en": "The hikers were warned not to trespass on private property, but one of them trespassed anyway.",
+            "role": "ext",
+            "zh": "徒步者被警告不要擅闯私人领地，但其中一人还是闯了进去。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtrespəs/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trespasser": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "擅自进入者；侵入者",
+          "en": "a person who enters someone's land or property without permission"
+        },
+        "sentences": [
+          {
+            "en": "The farmer saw a trespasser in his field.",
+            "role": "basic",
+            "zh": "农夫看到田里有一个擅自进入的人。"
+          },
+          {
+            "en": "The sign warns trespassers that they may be prosecuted.",
+            "role": "ext",
+            "zh": "这块告示警告擅自进入者可能会被起诉。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtrespəsə(r)/",
+      "us": "/ˈtrespæsər/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trespassers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "闯入者；擅入者；非法进入者",
+          "en": "people who enter land or a building without permission"
+        },
+        "sentences": [
+          {
+            "en": "The sign warns trespassers to keep out.",
+            "role": "basic",
+            "zh": "这个标牌警告擅入者不要进入。"
+          },
+          {
+            "en": "The farmer put up a fence to keep trespassers off his land.",
+            "role": "ext",
+            "zh": "农民竖起围栏，防止擅入者进入他的土地。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtrespəsəz/",
+      "us": "/ˈtrespəsərz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trespasses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "非法侵入（他人土地或房产）；侵犯，违反",
+          "en": "to enter someone's land or property without permission; to violate a rule or right"
+        },
+        "sentences": [
+          {
+            "en": "If someone trespasses on private land, the owner can call the police.",
+            "role": "basic",
+            "zh": "如果有人非法侵入私人土地，土地所有者可以报警。"
+          },
+          {
+            "en": "The new law says that anyone who trespasses on protected nature reserves will face a heavy fine.",
+            "role": "ext",
+            "zh": "新法律规定，任何非法进入自然保护区的人都将面临高额罚款。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "非法侵入行为；罪过（复数）",
+          "en": "acts of entering land or property without permission; sins or wrongdoings (plural)"
+        },
+        "sentences": [
+          {
+            "en": "The farmer put up signs to warn people against trespasses.",
+            "role": "basic",
+            "zh": "农民立起牌子警告人们不要非法侵入。"
+          },
+          {
+            "en": "In the old story, the villagers confessed their trespasses and asked for forgiveness.",
+            "role": "ext",
+            "zh": "在那个古老的故事里，村民们承认了自己的罪过并请求宽恕。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtrespəsɪz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trespassing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "非法侵入（他人土地或场所）；擅闯",
+          "en": "the act of entering someone's land or property without permission"
+        },
+        "sentences": [
+          {
+            "en": "The sign says that trespassing is not allowed.",
+            "role": "basic",
+            "zh": "牌子上写着禁止非法进入。"
+          },
+          {
+            "en": "The farmer reported the trespassing after he found strangers walking across his fields.",
+            "role": "ext",
+            "zh": "农夫发现陌生人穿过他的田地后，举报了这起非法侵入事件。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtrespəsɪŋ/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tress": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指女子的）一绺长发；长发",
+          "en": "a lock or long strand of hair, especially a woman's hair"
+        },
+        "sentences": [
+          {
+            "en": "A dark tress fell across her shoulder.",
+            "role": "basic",
+            "zh": "一绺深色长发垂落在她的肩上。"
+          },
+          {
+            "en": "The wind lifted a loose tress from her forehead as she turned to speak.",
+            "role": "ext",
+            "zh": "她转头说话时，风把她额前的一绺散发吹了起来。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/tres/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tresses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指女性的）长发",
+          "en": "long hair, especially a woman's hair"
+        },
+        "sentences": [
+          {
+            "en": "Her golden tresses fell over her shoulders.",
+            "role": "basic",
+            "zh": "她的金色长发垂落在肩上。"
+          },
+          {
+            "en": "The wind lifted the dancer's dark tresses as she turned.",
+            "role": "ext",
+            "zh": "舞者转身时，风扬起了她的深色长发。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtresɪz/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trestle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "支架；搁凳；栈桥支架",
+          "en": "a support frame with legs, used for a tabletop, bridge, or similar structure"
+        },
+        "sentences": [
+          {
+            "en": "The workers put the tabletop on a wooden trestle.",
+            "role": "basic",
+            "zh": "工人们把桌面放在一个木制支架上。"
+          },
+          {
+            "en": "The old bridge was supported by a series of steel trestles.",
+            "role": "ext",
+            "zh": "那座旧桥由一系列钢制支架支撑。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtresl/",
+      "us": "/ˈtresəl/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trestles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "支架；栈桥；架凳（trestle 的复数）",
+          "en": "plural of trestle: supports or frames used to hold something up, or a bridge supported by trestles"
+        },
+        "sentences": [
+          {
+            "en": "The workers put the long boards on two wooden trestles.",
+            "role": "basic",
+            "zh": "工人们把长木板放在两个木支架上。"
+          },
+          {
+            "en": "The old railway line crosses the river on a series of trestles.",
+            "role": "ext",
+            "zh": "那条旧铁路通过一系列栈桥跨过河流。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtreslz/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trevor": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "特雷弗（男名）",
+          "en": "a male given name"
+        },
+        "sentences": [
+          {
+            "en": "Trevor is my new neighbor.",
+            "role": "basic",
+            "zh": "特雷弗是我的新邻居。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtrevə/",
+      "us": "/ˈtrevər/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

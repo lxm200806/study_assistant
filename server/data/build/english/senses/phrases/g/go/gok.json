@@ -1,0 +1,64 @@
+{
+  "go kayaking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "划皮艇；去划皮艇",
+          "en": "to go on a trip or activity in a kayak"
+        },
+        "sentences": [
+          {
+            "en": "We go kayaking on the lake every summer.",
+            "role": "basic",
+            "zh": "我们每年夏天都去湖上划皮艇。"
+          },
+          {
+            "en": "If the weather stays calm, we plan to go kayaking along the river before sunset.",
+            "role": "ext",
+            "zh": "如果天气一直平静，我们打算在日落前沿着河去划皮艇。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ ˈkaɪækɪŋ/",
+      "us": "/ɡoʊ ˈkaɪækɪŋ/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "go-kart race": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "卡丁车比赛",
+          "en": "a race in which people drive small, low racing cars called go-karts"
+        },
+        "sentences": [
+          {
+            "en": "My cousin took part in a go-kart race last weekend.",
+            "role": "basic",
+            "zh": "我表哥上周末参加了一场卡丁车比赛。"
+          },
+          {
+            "en": "The go-kart race was so exciting that the crowd cheered every time the drivers sped past.",
+            "role": "ext",
+            "zh": "这场卡丁车比赛非常刺激，每当车手飞驰而过，观众都会欢呼。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɡəʊ kɑːt reɪs/",
+      "us": "/ˈɡoʊ kɑrt reɪs/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

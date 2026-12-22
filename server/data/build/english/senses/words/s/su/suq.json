@@ -1,0 +1,32 @@
+{
+  "suq": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指中东或北非的）集市，市场",
+          "en": "a market, especially in the Middle East or North Africa"
+        },
+        "sentences": [
+          {
+            "en": "We bought fruit at the suq.",
+            "role": "basic",
+            "zh": "我们在集市上买了水果。"
+          },
+          {
+            "en": "The old suq is crowded with shops selling spices and cloth.",
+            "role": "ext",
+            "zh": "这个老集市里挤满了出售香料和布料的店铺。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/suːk/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

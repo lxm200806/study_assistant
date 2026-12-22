@@ -1,0 +1,62 @@
+{
+  "s.a.e.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "贴足邮资并写有回邮地址的信封（s.a.e. 为 stamped addressed envelope 的缩写）",
+          "en": "an envelope with a stamp and the sender's address on it, sent so that someone can reply"
+        },
+        "sentences": [
+          {
+            "en": "Please send a stamped addressed envelope, or s.a.e., with your request.",
+            "role": "basic",
+            "zh": "请随申请寄来一个贴足邮资并写有回邮地址的信封（s.a.e.）。"
+          },
+          {
+            "en": "The application form asks you to enclose an s.a.e. so that the office can return your documents.",
+            "role": "ext",
+            "zh": "申请表要求你附上一个贴足邮资并写有回邮地址的信封，以便办公室寄回你的文件。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌes eɪ ˈiː/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "s.a.e.s": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "密封评估材料（英国 GCSE 英语文学考试中考试前不得提前打开的试卷材料）",
+          "en": "sealed assessment materials: exam papers that must not be opened before the exam in GCSE English Literature"
+        },
+        "sentences": [
+          {
+            "en": "The teacher locked the s.a.e.s in a safe before the exam.",
+            "role": "basic",
+            "zh": "考试前，老师把密封评估材料锁进了保险柜。"
+          },
+          {
+            "en": "Students are not allowed to see the s.a.e.s until the exam begins.",
+            "role": "ext",
+            "zh": "考试开始前，学生不得查看密封评估材料。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌes eɪ iː ˈes/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

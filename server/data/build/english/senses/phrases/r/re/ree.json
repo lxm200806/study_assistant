@@ -1,0 +1,63 @@
+{
+  "reed college": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "里德学院（美国俄勒冈州波特兰市的一所私立文理学院）",
+          "en": "Reed College, a private liberal arts college in Portland, Oregon, USA"
+        },
+        "sentences": [
+          {
+            "en": "Reed College is in Portland, Oregon.",
+            "role": "basic",
+            "zh": "里德学院位于美国俄勒冈州的波特兰市。"
+          },
+          {
+            "en": "She chose Reed College because she wanted a small liberal arts school with a strong academic reputation.",
+            "role": "ext",
+            "zh": "她选择里德学院，是因为她想上一所学术声誉良好、规模较小的文理学院。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/riːd ˈkɒlɪdʒ/",
+      "us": "/riːd ˈkɑːlɪdʒ/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reed flute cave": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "芦笛岩（广西桂林著名溶洞景点）",
+          "en": "Reed Flute Cave, a famous limestone cave attraction in Guilin, Guangxi, China"
+        },
+        "sentences": [
+          {
+            "en": "Reed Flute Cave is a famous cave in Guilin.",
+            "role": "basic",
+            "zh": "芦笛岩是桂林一个著名的溶洞。"
+          },
+          {
+            "en": "Visitors to Reed Flute Cave can see colorful lights on the rock formations.",
+            "role": "ext",
+            "zh": "到芦笛岩参观的游客可以看到岩石上五颜六色的灯光。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːd fluːt ˈkeɪv/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

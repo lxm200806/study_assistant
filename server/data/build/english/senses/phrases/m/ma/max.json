@@ -1,0 +1,112 @@
+{
+  "max out": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "达到上限；用尽（额度、容量等）",
+          "en": "to reach the highest limit of something, such as a credit card, a quota, or a capacity"
+        },
+        "sentences": [
+          {
+            "en": "She maxed out her credit card buying gifts.",
+            "role": "basic",
+            "zh": "她买礼物把信用卡刷到了额度上限。"
+          },
+          {
+            "en": "The gym was maxed out, so we had to wait for a free machine.",
+            "role": "ext",
+            "zh": "健身房已经满员，我们只好等有空闲的器械。"
+          }
+        ],
+        "pos": "phr."
+      },
+      {
+        "meaning": {
+          "zh": "（口语）发挥到极致；全力以赴",
+          "en": "to do something with as much effort or intensity as possible"
+        },
+        "sentences": [
+          {
+            "en": "He maxed out on the last lap and won the race.",
+            "role": "basic",
+            "zh": "他在最后一圈拼尽全力，赢得了比赛。"
+          },
+          {
+            "en": "With the deadline approaching, the team decided to max out their effort and work through the weekend.",
+            "role": "ext",
+            "zh": "随着截止日期临近，团队决定全力以赴，周末也加班工作。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/mæks aʊt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "max planck": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "马克斯·普朗克（德国物理学家）",
+          "en": "Max Planck, a German physicist known for his work in quantum theory"
+        },
+        "sentences": [
+          {
+            "en": "Max Planck was a famous German physicist.",
+            "role": "basic",
+            "zh": "马克斯·普朗克是一位著名的德国物理学家。"
+          },
+          {
+            "en": "Max Planck's ideas helped shape modern physics and quantum theory.",
+            "role": "ext",
+            "zh": "马克斯·普朗克的思想帮助塑造了现代物理学和量子理论。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌmæks ˈplæŋk/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maxwell food centre": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "麦士威熟食中心（新加坡著名熟食中心）",
+          "en": "Maxwell Food Centre, a well-known hawker centre in Singapore"
+        },
+        "sentences": [
+          {
+            "en": "We had lunch at Maxwell Food Centre.",
+            "role": "basic",
+            "zh": "我们在麦士威熟食中心吃了午饭。"
+          },
+          {
+            "en": "Maxwell Food Centre is famous for its chicken rice and attracts many visitors.",
+            "role": "ext",
+            "zh": "麦士威熟食中心以海南鸡饭闻名，吸引了许多游客。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmækswɛl fuːd ˈsɛntə/",
+      "us": "/ˈmækswɛl fuːd ˈsɛntər/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

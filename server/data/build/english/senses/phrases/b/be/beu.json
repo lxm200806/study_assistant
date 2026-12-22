@@ -1,0 +1,1422 @@
+{
+  "be unable to ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不能……；无法……",
+          "en": "not able to do something"
+        },
+        "sentences": [
+          {
+            "en": "I am unable to come to the party tonight.",
+            "role": "basic",
+            "zh": "我今晚不能来参加聚会。"
+          },
+          {
+            "en": "Because of the heavy snow, the train was unable to leave on time.",
+            "role": "ext",
+            "zh": "由于大雪，火车无法准时出发。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ʌnˈeɪbl tuː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be unable to do sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不能做某事；无法做某事",
+          "en": "to not be able to do something"
+        },
+        "sentences": [
+          {
+            "en": "I am unable to come to the party tonight.",
+            "role": "basic",
+            "zh": "我今晚不能来参加聚会。"
+          },
+          {
+            "en": "Because the road was flooded, the drivers were unable to reach the village.",
+            "role": "ext",
+            "zh": "由于道路被洪水淹没，司机们无法到达那个村庄。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ʌnˈeɪb(ə)l tuː duː ˈsʌmθɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be unable to do sth.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不能做某事；无法做某事",
+          "en": "to not be able to do something"
+        },
+        "sentences": [
+          {
+            "en": "I am unable to come to the meeting today.",
+            "role": "basic",
+            "zh": "我今天不能来参加会议。"
+          },
+          {
+            "en": "Because of the heavy snow, many drivers were unable to reach the airport on time.",
+            "role": "ext",
+            "zh": "由于大雪，许多司机无法按时到达机场。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ʌnˈeɪbl tuː duː ˈsʌmθɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be unable to get out of bed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无法下床",
+          "en": "to be unable to leave one's bed, usually because of illness, injury, or weakness"
+        },
+        "sentences": [
+          {
+            "en": "After the operation, she was unable to get out of bed for two days.",
+            "role": "basic",
+            "zh": "手术后，她两天都无法下床。"
+          },
+          {
+            "en": "Because of his high fever, he was unable to get out of bed and had to ask his neighbor for help.",
+            "role": "ext",
+            "zh": "由于高烧，他无法下床，只好向邻居求助。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bi ʌnˈeɪbl tu ɡet aʊt əv bed/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be unaware of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不知道；未意识到",
+          "en": "not knowing or not realizing that something exists or is happening"
+        },
+        "sentences": [
+          {
+            "en": "She was unaware of the mistake in her report.",
+            "role": "basic",
+            "zh": "她没有意识到报告中的错误。"
+          },
+          {
+            "en": "Many people are unaware of how much personal information they share online.",
+            "role": "ext",
+            "zh": "许多人没有意识到自己在网上分享了多少个人信息。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˌʌnəˈweə əv/",
+      "us": "/biː ˌʌnəˈwer əv/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be unaware of sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不知道…；没有意识到…",
+          "en": "not knowing or not realizing something"
+        },
+        "sentences": [
+          {
+            "en": "She was unaware of the mistake in the report.",
+            "role": "basic",
+            "zh": "她没有意识到报告中的错误。"
+          },
+          {
+            "en": "Many people are unaware of how much water they waste every day.",
+            "role": "ext",
+            "zh": "许多人没有意识到自己每天浪费了多少水。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˌʌnəˈweə əv ˈsʌmθɪŋ/",
+      "us": "/biː ˌʌnəˈwer əv ˈsʌmθɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be uncertain about": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不确定；拿不准",
+          "en": "to not be sure about something"
+        },
+        "sentences": [
+          {
+            "en": "I am uncertain about the time of the meeting.",
+            "role": "basic",
+            "zh": "我不确定会议的时间。"
+          },
+          {
+            "en": "Many students are still uncertain about which courses to choose next term.",
+            "role": "ext",
+            "zh": "许多学生仍不确定下学期该选哪些课程。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ʌnˈsɜːt(ə)n əˈbaʊt/",
+      "us": "/biː ʌnˈsɜːrt(ə)n əˈbaʊt/"
+    },
+    "topic": "thinking",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be uncertain of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不确定；对……不确定",
+          "en": "not sure about something or not confident about a result"
+        },
+        "sentences": [
+          {
+            "en": "I am uncertain of the answer.",
+            "role": "basic",
+            "zh": "我不确定答案。"
+          },
+          {
+            "en": "She was uncertain of whether the meeting would be postponed.",
+            "role": "ext",
+            "zh": "她不确定会议是否会推迟。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ʌnˈsɜːt(ə)n əv/",
+      "us": "/biː ʌnˈsɜːrt(ə)n əv/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be unconscious of ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "未意识到…；不知道……",
+          "en": "not aware of something"
+        },
+        "sentences": [
+          {
+            "en": "He is unconscious of the danger.",
+            "role": "basic",
+            "zh": "他没有意识到危险。"
+          },
+          {
+            "en": "Many people are unconscious of how much time they spend on their phones.",
+            "role": "ext",
+            "zh": "许多人没有意识到自己花在手机上的时间有多少。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ʌnˈkɒnʃəs əv/",
+      "us": "/biː ʌnˈkɑːnʃəs əv/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be under close watch": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "受到严密监视；被密切注意",
+          "en": "to be watched or monitored very closely"
+        },
+        "sentences": [
+          {
+            "en": "The suspect is under close watch by the police.",
+            "role": "basic",
+            "zh": "那名嫌疑人正受到警方的严密监视。"
+          },
+          {
+            "en": "After the security breach, the company's computer systems were kept under close watch for several weeks.",
+            "role": "ext",
+            "zh": "安全漏洞事件发生后，公司的计算机系统被密切监控了好几周。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈʌndə kləʊz wɒtʃ/",
+      "us": "/biː ˈʌndər kloʊz wɑːtʃ/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be under consideration": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "正在考虑中；正在审议中",
+          "en": "being thought about or examined carefully before a decision is made"
+        },
+        "sentences": [
+          {
+            "en": "Your request is under consideration.",
+            "role": "basic",
+            "zh": "你的请求正在考虑中。"
+          },
+          {
+            "en": "Several proposals are under consideration, and the committee will announce its decision next week.",
+            "role": "ext",
+            "zh": "有几项提案正在审议中，委员会将于下周宣布决定。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈʌndə kənˌsɪdəˈreɪʃ(ə)n/",
+      "us": "/biː ˈʌndər kənˌsɪdəˈreɪʃ(ə)n/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be under construction": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在修建中；正在施工",
+          "en": "being built or repaired and not yet finished"
+        },
+        "sentences": [
+          {
+            "en": "The new bridge is under construction.",
+            "role": "basic",
+            "zh": "这座新桥正在修建中。"
+          },
+          {
+            "en": "The road near our school will be under construction for three months, so we need to take a different route.",
+            "role": "ext",
+            "zh": "我们学校附近的路将施工三个月，所以我们需要走另一条路线。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈʌndə kənˈstrʌkʃ(ə)n/",
+      "us": "/biː ˈʌndər kənˈstrʌkʃ(ə)n/"
+    },
+    "topic": "city",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be under one's charge": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "由某人负责；在某人负责之下",
+          "en": "to be managed or looked after by someone"
+        },
+        "sentences": [
+          {
+            "en": "The new students are under the teacher's charge.",
+            "role": "basic",
+            "zh": "这些新生由这位老师负责。"
+          },
+          {
+            "en": "All the equipment in the lab is under the manager's charge, so please report any problems to her.",
+            "role": "ext",
+            "zh": "实验室里的所有设备都由经理负责，所以有问题请向她报告。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈʌndə wʌnz tʃɑːdʒ/",
+      "us": "/biː ˈʌndər wʌnz tʃɑːrdʒ/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be under the charge of sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在某人的掌管之下；由某人负责",
+          "en": "to be managed or looked after by someone"
+        },
+        "sentences": [
+          {
+            "en": "The children are under the charge of their aunt this weekend.",
+            "role": "basic",
+            "zh": "这个周末孩子们由他们的姑姑照看。"
+          },
+          {
+            "en": "During the renovation, the whole project will be under the charge of an experienced engineer.",
+            "role": "ext",
+            "zh": "装修期间，整个项目将由一位经验丰富的工程师负责。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈʌndə ðə tʃɑːdʒ əv ˈsʌmbədi/",
+      "us": "/biː ˈʌndər ðə tʃɑːrdʒ əv ˈsʌmbədi/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be unfamiliar with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对…不熟悉；不熟悉",
+          "en": "to have little or no knowledge or experience of something or someone"
+        },
+        "sentences": [
+          {
+            "en": "I am unfamiliar with this computer program.",
+            "role": "basic",
+            "zh": "我不熟悉这个电脑程序。"
+          },
+          {
+            "en": "Many new employees are unfamiliar with the company's safety rules, so the training session is essential.",
+            "role": "ext",
+            "zh": "许多新员工不熟悉公司的安全规定，因此培训课程很有必要。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˌʌnfəˈmɪliə wɪð/",
+      "us": "/biː ˌʌnfəˈmɪliər wɪð/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be unfit to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不适合做某事；没有能力或资格做某事",
+          "en": "not suitable or able to do something"
+        },
+        "sentences": [
+          {
+            "en": "He is unfit to drive after drinking.",
+            "role": "basic",
+            "zh": "他喝酒后不适合开车。"
+          },
+          {
+            "en": "The doctor said that she is unfit to return to work until her condition improves.",
+            "role": "ext",
+            "zh": "医生说，在她的状况好转之前，她不适合重返工作岗位。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ʌnˈfɪt tuː/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be unfit to ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不适合（做某事）；不胜任（做某事）",
+          "en": "not suitable or able to do something"
+        },
+        "sentences": [
+          {
+            "en": "He is unfit to drive after taking that medicine.",
+            "role": "basic",
+            "zh": "服了那种药后，他不适合开车。"
+          },
+          {
+            "en": "The old building is unfit to be used as a school because it is not safe enough.",
+            "role": "ext",
+            "zh": "这栋旧楼不够安全，不适合用作学校。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ʌnˈfɪt tuː/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be ungraded with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "与……不匹配；与……不相称",
+          "en": "to not match or be suitable for something"
+        },
+        "sentences": [
+          {
+            "en": "His skills are ungraded with the job.",
+            "role": "basic",
+            "zh": "他的技能与这份工作不匹配。"
+          },
+          {
+            "en": "The old furniture is ungraded with the modern design of the room.",
+            "role": "ext",
+            "zh": "这件旧家具与房间的现代设计不相称。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ʌnˈɡreɪdɪd wɪð/",
+      "us": "/bi ʌnˈɡreɪdɪd wɪð/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be unique to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "为……所特有；仅存在于……",
+          "en": "existing only in a particular place, group, or situation"
+        },
+        "sentences": [
+          {
+            "en": "This bird is unique to the island.",
+            "role": "basic",
+            "zh": "这种鸟是该岛特有的。"
+          },
+          {
+            "en": "The custom is unique to this small village and has been passed down for generations.",
+            "role": "ext",
+            "zh": "这一习俗为这个小村庄所特有，已世代相传。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː juˈniːk tuː/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be unmarketable": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "滞销的；无法销售的",
+          "en": "not able to be sold or marketed successfully"
+        },
+        "sentences": [
+          {
+            "en": "These old phones are unmarketable now.",
+            "role": "basic",
+            "zh": "这些旧手机现在卖不出去了。"
+          },
+          {
+            "en": "Because of the design problem, the product became unmarketable and the company had to recall it.",
+            "role": "ext",
+            "zh": "由于设计问题，这款产品变得无法销售，公司不得不将其召回。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ʌnˈmɑːkɪtəbl/",
+      "us": "/biː ʌnˈmɑːrkɪtəbl/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be unsalable": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "滞销；卖不出去",
+          "en": "to be impossible to sell"
+        },
+        "sentences": [
+          {
+            "en": "These old shoes are unsalable.",
+            "role": "basic",
+            "zh": "这些旧鞋卖不出去。"
+          },
+          {
+            "en": "Because of the poor design, the new product was unsalable and had to be withdrawn from the market.",
+            "role": "ext",
+            "zh": "由于设计不佳，这款新产品滞销，不得不从市场上撤回。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ʌnˈseɪləbl/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be unsure of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对……不确定；对……没有把握",
+          "en": "to not feel certain or confident about something or someone"
+        },
+        "sentences": [
+          {
+            "en": "I am unsure of the answer.",
+            "role": "basic",
+            "zh": "我不确定答案。"
+          },
+          {
+            "en": "She was unsure of whether she had locked the door before leaving.",
+            "role": "ext",
+            "zh": "她不确定自己出门前是否锁了门。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˌʌnˈʃʊə əv/",
+      "us": "/biː ˌʌnˈʃʊr əv/"
+    },
+    "topic": "thinking",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be unwilling to do": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不愿意做某事；不情愿做某事",
+          "en": "to not want to do something, especially because you do not like it or do not agree with it"
+        },
+        "sentences": [
+          {
+            "en": "She is unwilling to help us.",
+            "role": "basic",
+            "zh": "她不愿意帮助我们。"
+          },
+          {
+            "en": "Many employees are unwilling to work on weekends without extra pay.",
+            "role": "ext",
+            "zh": "许多员工不愿意在没有额外报酬的情况下周末工作。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ʌnˈwɪlɪŋ tuː duː/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "起床；起来",
+          "en": "to be out of bed and awake"
+        },
+        "sentences": [
+          {
+            "en": "I am up at seven every morning.",
+            "role": "basic",
+            "zh": "我每天早上七点起床。"
+          },
+          {
+            "en": "By the time the alarm rang, everyone in the house was already up.",
+            "role": "ext",
+            "zh": "闹钟响的时候，家里每个人都已经起床了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ʌp/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be up against": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "面临（困难、对手或挑战）",
+          "en": "to have to deal with a difficult situation, problem, or opponent"
+        },
+        "sentences": [
+          {
+            "en": "The small team is up against a much stronger opponent.",
+            "role": "basic",
+            "zh": "这支小球队正面对一个强大得多的对手。"
+          },
+          {
+            "en": "With the deadline approaching, the company is up against serious financial pressure.",
+            "role": "ext",
+            "zh": "随着截止日期临近，这家公司正面临严重的财务压力。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ʌp əˈɡeɪnst/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be up to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "高达；由……决定；正在做（某事）",
+          "en": "to reach as high as a particular number or amount; to be decided by someone; to be doing something"
+        },
+        "sentences": [
+          {
+            "en": "The temperature can be up to 40 degrees here in summer.",
+            "role": "basic",
+            "zh": "这里夏天温度可高达40度。"
+          },
+          {
+            "en": "Whether we go hiking tomorrow is up to the weather.",
+            "role": "ext",
+            "zh": "我们明天是否去徒步取决于天气。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bi ʌp tuː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be up to me,": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "由我决定；取决于我",
+          "en": "to be my decision or responsibility"
+        },
+        "sentences": [
+          {
+            "en": "Whether we go out tonight is up to me.",
+            "role": "basic",
+            "zh": "今晚是否出去由我决定。"
+          },
+          {
+            "en": "The final choice of the restaurant is up to me, so I’ll pick somewhere quiet.",
+            "role": "ext",
+            "zh": "最终选哪家餐厅由我决定，所以我会挑一个安静的地方。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bi ʌp tuː miː/",
+      "us": "/bi ʌp tu mi/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be up to sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "由某人决定；取决于某人",
+          "en": "used to say that someone has the right or responsibility to decide something"
+        },
+        "sentences": [
+          {
+            "en": "Whether we go out tonight is up to you.",
+            "role": "basic",
+            "zh": "我们今晚是否出去由你决定。"
+          },
+          {
+            "en": "It is up to the manager to decide how the budget is spent.",
+            "role": "ext",
+            "zh": "预算怎么花由经理决定。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ʌp tuː ˈsʌmbədi/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be up to sb's expectation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "达到某人的期望；符合某人的期望",
+          "en": "to reach or meet someone's expectations"
+        },
+        "sentences": [
+          {
+            "en": "The new phone is up to my expectation.",
+            "role": "basic",
+            "zh": "这部新手机达到了我的期望。"
+          },
+          {
+            "en": "Although the team worked hard, the final result was not up to the manager's expectation.",
+            "role": "ext",
+            "zh": "尽管团队很努力，最终结果仍未达到经理的期望。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ʌp tu ˈsʌmbədiz ˌekspekˈteɪʃn/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be up to something": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在做某事（常指秘密地或调皮地做某事）",
+          "en": "to be doing something, often secretly or mischievously"
+        },
+        "sentences": [
+          {
+            "en": "The children are up to something in the garden.",
+            "role": "basic",
+            "zh": "孩子们正在花园里搞什么名堂。"
+          },
+          {
+            "en": "I don't trust him; he's always up to something when he smiles like that.",
+            "role": "ext",
+            "zh": "我不信任他；他那样笑的时候总是在搞什么鬼。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bi ʌp tuː ˈsʌmθɪŋ/",
+      "us": "/bi ʌp tu ˈsʌmθɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be up to you": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "由你决定；取决于你",
+          "en": "used to say that someone can decide something"
+        },
+        "sentences": [
+          {
+            "en": "Should we eat at home or go out? It's up to you.",
+            "role": "basic",
+            "zh": "我们在家吃还是出去吃？由你决定。"
+          },
+          {
+            "en": "Whether we accept the offer is up to you, but please think about it carefully.",
+            "role": "ext",
+            "zh": "我们是否接受这个提议由你决定，但请仔细考虑一下。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bi ʌp tə juː/",
+      "us": "/bi ʌp tə ju/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be upgraded with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用……升级；配备上……",
+          "en": "to be improved or equipped with something new"
+        },
+        "sentences": [
+          {
+            "en": "The old computer was upgraded with a new screen.",
+            "role": "basic",
+            "zh": "这台旧电脑换上了一块新屏幕。"
+          },
+          {
+            "en": "The factory's machines were upgraded with energy-saving parts last year.",
+            "role": "ext",
+            "zh": "去年，这家工厂的机器用节能部件进行了升级。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bi ʌpˈɡreɪdɪd wɪð/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be upright and just": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "为人正直、公正",
+          "en": "to behave in an honest, moral, and fair way"
+        },
+        "sentences": [
+          {
+            "en": "A good leader should be upright and just.",
+            "role": "basic",
+            "zh": "一个好的领导者应该为人正直、公正。"
+          },
+          {
+            "en": "Even when it was difficult, she tried to be upright and just in her decisions.",
+            "role": "ext",
+            "zh": "即使处境艰难，她在做决定时仍努力做到正直公正。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bi ˈʌpraɪt ənd dʒʌst/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be upset with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对……不高兴；对……感到不满",
+          "en": "to feel unhappy or annoyed with someone or something"
+        },
+        "sentences": [
+          {
+            "en": "My mother is upset with me because I forgot to call her.",
+            "role": "basic",
+            "zh": "我妈妈对我不高兴，因为我忘了给她打电话。"
+          },
+          {
+            "en": "The manager was upset with the team for missing the deadline, but she stayed calm and discussed how to fix the problem.",
+            "role": "ext",
+            "zh": "经理对团队错过截止日期感到不满，但她保持冷静，并讨论了如何解决问题。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ʌpˈset wɪð/",
+      "us": "/bi ʌpˈset wɪð/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be used as": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被用做；被当作",
+          "en": "to be used for a particular purpose or in a particular way"
+        },
+        "sentences": [
+          {
+            "en": "This box can be used as a table.",
+            "role": "basic",
+            "zh": "这个箱子可以用作桌子。"
+          },
+          {
+            "en": "In many schools, the gym is also used as a meeting hall for large events.",
+            "role": "ext",
+            "zh": "在许多学校，体育馆也被用作举办大型活动的会议厅。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː juːzd æz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be used for": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用来做…；用于",
+          "en": "to be used for a particular purpose"
+        },
+        "sentences": [
+          {
+            "en": "This box is used for storing old books.",
+            "role": "basic",
+            "zh": "这个箱子用来存放旧书。"
+          },
+          {
+            "en": "The new software is used for managing customer records and scheduling appointments.",
+            "role": "ext",
+            "zh": "这款新软件用于管理客户记录和安排预约。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː juːzd fɔː(r)/",
+      "us": "/biː juːzd fɔːr/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be used for doing sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被用来做某事；用于做某事",
+          "en": "to be used for a particular purpose or activity"
+        },
+        "sentences": [
+          {
+            "en": "This box is used for keeping old photos.",
+            "role": "basic",
+            "zh": "这个盒子被用来存放旧照片。"
+          },
+          {
+            "en": "The small room at the back is used for storing tools and spare parts.",
+            "role": "ext",
+            "zh": "后面的小房间被用来存放工具和备用零件。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː juːzd fɔː ˈduːɪŋ ˈsʌmθɪŋ/",
+      "us": "/biː juːzd fɔːr ˈduːɪŋ ˈsʌmθɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be used to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "习惯于（做某事或某种情况）",
+          "en": "to be accustomed to doing something or to a situation"
+        },
+        "sentences": [
+          {
+            "en": "I am used to getting up early.",
+            "role": "basic",
+            "zh": "我习惯于早起。"
+          },
+          {
+            "en": "After a few weeks in the new job, she was used to working with a large team.",
+            "role": "ext",
+            "zh": "在新工作干了几个星期后，她习惯了和一大群人一起工作。"
+          }
+        ],
+        "pos": "phr."
+      },
+      {
+        "meaning": {
+          "zh": "被用于（做某事）",
+          "en": "to be used for a particular purpose"
+        },
+        "sentences": [
+          {
+            "en": "This room is used to store old books.",
+            "role": "basic",
+            "zh": "这个房间被用来存放旧书。"
+          },
+          {
+            "en": "The money collected at the event is used to support local schools.",
+            "role": "ext",
+            "zh": "活动中筹集的资金被用于支持当地学校。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈjuːst tuː/",
+      "us": "/bi ˈjuːst tu/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be used to do": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被用来做；被用于做某事",
+          "en": "to be used for doing something or to achieve a purpose"
+        },
+        "sentences": [
+          {
+            "en": "This knife is used to cut bread.",
+            "role": "basic",
+            "zh": "这把刀是用来切面包的。"
+          },
+          {
+            "en": "The money raised at the concert will be used to build a new library in the village.",
+            "role": "ext",
+            "zh": "音乐会筹集的资金将被用来在村里建一座新图书馆。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː juːst tə duː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be used to do sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被用来做某事；用于做某事",
+          "en": "to be used for doing something; to be employed to do something"
+        },
+        "sentences": [
+          {
+            "en": "This knife is used to cut bread.",
+            "role": "basic",
+            "zh": "这把刀是用来切面包的。"
+          },
+          {
+            "en": "In many schools, computers are used to help students learn English.",
+            "role": "ext",
+            "zh": "在许多学校，电脑被用来帮助学生学习英语。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː juːzd tuː duː ˈsʌmθɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be used to do sth.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被用于做某事",
+          "en": "to be used for doing something"
+        },
+        "sentences": [
+          {
+            "en": "This knife is used to cut bread.",
+            "role": "basic",
+            "zh": "这把刀是用来切面包的。"
+          },
+          {
+            "en": "The old factory is now used to store books and other materials.",
+            "role": "ext",
+            "zh": "这座旧工厂现在被用来存放书籍和其他材料。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bi juːst tə duː ˈsʌmθɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be used to doing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "习惯于做某事；适应并习惯于某种行为或情况",
+          "en": "to be accustomed to doing something; to have become familiar with a habit or situation"
+        },
+        "sentences": [
+          {
+            "en": "I am used to getting up early.",
+            "role": "basic",
+            "zh": "我习惯早起。"
+          },
+          {
+            "en": "After a few weeks in the new job, she was used to dealing with customers every day.",
+            "role": "ext",
+            "zh": "在新工作干了几个星期后，她习惯了每天和顾客打交道。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː juːzd tuː ˈduːɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be used to doing sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "习惯于做某事",
+          "en": "to be accustomed to doing something"
+        },
+        "sentences": [
+          {
+            "en": "I am used to getting up early.",
+            "role": "basic",
+            "zh": "我习惯于早起。"
+          },
+          {
+            "en": "After a few months in the new city, she was used to taking the subway to work every morning.",
+            "role": "ext",
+            "zh": "在新城市住了几个月后，她习惯了每天早上坐地铁上班。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː juːst tuː ˈduːɪŋ ˈsʌmθɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be used to doing sth.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "习惯于做某事",
+          "en": "to be accustomed to doing something"
+        },
+        "sentences": [
+          {
+            "en": "I am used to getting up early.",
+            "role": "basic",
+            "zh": "我习惯于早起。"
+          },
+          {
+            "en": "After a few weeks in the new job, she was used to dealing with customers every day.",
+            "role": "ext",
+            "zh": "在新工作干了几个星期后，她习惯了每天和顾客打交道。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː juːst tə ˈduːɪŋ ˈsʌmθɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be used to sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "习惯于某人；对某人习以为常",
+          "en": "familiar with someone and no longer surprised or bothered by them"
+        },
+        "sentences": [
+          {
+            "en": "I am used to my roommate now.",
+            "role": "basic",
+            "zh": "我现在习惯我的室友了。"
+          },
+          {
+            "en": "After working with him for years, she is used to his blunt way of speaking.",
+            "role": "ext",
+            "zh": "和他共事多年后，她已经习惯了他直率的说话方式。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ˈjuːst tə ˈsʌmbədi/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be used to sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "习惯于某事；对某事已经适应",
+          "en": "to be familiar with something and no longer find it strange or difficult"
+        },
+        "sentences": [
+          {
+            "en": "I am used to the noise in this city.",
+            "role": "basic",
+            "zh": "我已经习惯这座城市的噪音了。"
+          },
+          {
+            "en": "After a few weeks, she was used to working night shifts and no longer felt tired in the morning.",
+            "role": "ext",
+            "zh": "几周之后，她习惯了上夜班，早上也不再觉得累了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː juːst tuː ˈsʌmθɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

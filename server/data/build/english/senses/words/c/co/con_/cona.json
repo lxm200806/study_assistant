@@ -1,0 +1,33 @@
+{
+  "conan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "柯南（日本漫画及动画《名侦探柯南》的主人公）",
+          "en": "Conan, the main character in the Japanese manga and anime series Detective Conan"
+        },
+        "sentences": [
+          {
+            "en": "Conan is a famous detective in a Japanese cartoon.",
+            "role": "basic",
+            "zh": "柯南是日本动画片里一位著名的侦探。"
+          },
+          {
+            "en": "Many children enjoy watching Conan solve difficult cases with his friends.",
+            "role": "ext",
+            "zh": "许多孩子喜欢看柯南和朋友们一起破解难题。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkəʊnən/",
+      "us": "/ˈkoʊnən/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

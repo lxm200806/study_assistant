@@ -1,0 +1,188 @@
+{
+  "go camping": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "去野营；去露营",
+          "en": "to go on a camping trip, usually staying outdoors in a tent"
+        },
+        "sentences": [
+          {
+            "en": "We often go camping in the summer.",
+            "role": "basic",
+            "zh": "我们夏天经常去露营。"
+          },
+          {
+            "en": "Since the weather was clear, they decided to go camping by the lake for the weekend.",
+            "role": "ext",
+            "zh": "由于天气晴朗，他们决定周末去湖边露营。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ ˈkæmpɪŋ/",
+      "us": "/ɡoʊ ˈkæmpɪŋ/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "go canoeing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "划独木舟；乘独木舟游玩或运动",
+          "en": "to travel or take part in the activity of paddling a canoe"
+        },
+        "sentences": [
+          {
+            "en": "We often go canoeing on the lake in summer.",
+            "role": "basic",
+            "zh": "夏天我们经常在湖上划独木舟。"
+          },
+          {
+            "en": "The school organized a weekend trip for students to go canoeing along the river.",
+            "role": "ext",
+            "zh": "学校组织了一次周末活动，让学生沿河划独木舟。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ kəˈnuːɪŋ/",
+      "us": "/ɡoʊ kəˈnuːɪŋ/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "go chores": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "做家务",
+          "en": "to do household tasks such as cleaning, washing, or tidying"
+        },
+        "sentences": [
+          {
+            "en": "I do chores every Saturday morning.",
+            "role": "basic",
+            "zh": "我每个星期六早上做家务。"
+          },
+          {
+            "en": "After dinner, the children do chores together before they watch TV.",
+            "role": "ext",
+            "zh": "晚饭后，孩子们先一起做家务，然后才看电视。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/duː tʃɔːz/",
+      "us": "/duː tʃɔːrz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "go climbing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "去攀岩；去爬山",
+          "en": "to go rock climbing or mountain climbing as an activity"
+        },
+        "sentences": [
+          {
+            "en": "We often go climbing on Sundays.",
+            "role": "basic",
+            "zh": "我们经常在星期天去攀岩。"
+          },
+          {
+            "en": "Since the weather was perfect, my friends and I decided to go climbing in the mountains near our town.",
+            "role": "ext",
+            "zh": "因为天气非常好，我和朋友们决定去我们镇附近的山里攀岩。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ ˈklaɪmɪŋ/",
+      "us": "/ɡoʊ ˈklaɪmɪŋ/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "go crazy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发疯；变得疯狂；失去理智",
+          "en": "to become mentally ill or behave in a very strange or uncontrolled way"
+        },
+        "sentences": [
+          {
+            "en": "He went crazy after losing his job.",
+            "role": "basic",
+            "zh": "他失业后变得发疯了。"
+          },
+          {
+            "en": "The children went crazy with excitement when they saw the snow.",
+            "role": "ext",
+            "zh": "孩子们看到雪时兴奋得发狂。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ ˈkreɪzi/",
+      "us": "/ɡoʊ ˈkreɪzi/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "go cycling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "去骑自行车（尤指作为运动或休闲活动）",
+          "en": "to ride a bicycle, especially as a sport or leisure activity"
+        },
+        "sentences": [
+          {
+            "en": "We often go cycling in the park on weekends.",
+            "role": "basic",
+            "zh": "我们周末经常去公园骑自行车。"
+          },
+          {
+            "en": "She decided to go cycling along the coast to enjoy the fresh air and scenery.",
+            "role": "ext",
+            "zh": "她决定沿着海岸骑自行车，享受新鲜空气和风景。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ ˈsaɪklɪŋ/",
+      "us": "/ɡoʊ ˈsaɪklɪŋ/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "seed:pep-g6b-legacy"
+  }
+}

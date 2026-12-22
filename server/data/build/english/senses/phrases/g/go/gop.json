@@ -1,0 +1,126 @@
+{
+  "go past ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "经过；走过（某处）",
+          "en": "to pass by or move past a place or person"
+        },
+        "sentences": [
+          {
+            "en": "We go past the bank every morning.",
+            "role": "basic",
+            "zh": "我们每天早上都经过那家银行。"
+          },
+          {
+            "en": "If you go past the post office, you will see the library on your left.",
+            "role": "ext",
+            "zh": "如果你经过邮局，就会看到图书馆在你的左边。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ pɑːst/",
+      "us": "/ɡoʊ pæst/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "go plogging": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "去拾荒慢跑（边慢跑边捡垃圾）",
+          "en": "to go jogging while picking up litter"
+        },
+        "sentences": [
+          {
+            "en": "We go plogging in the park every Sunday morning.",
+            "role": "basic",
+            "zh": "我们每周日早上都去公园拾荒慢跑。"
+          },
+          {
+            "en": "More and more people go plogging along the river to keep the environment clean.",
+            "role": "ext",
+            "zh": "越来越多的人沿着河边拾荒慢跑，以保持环境清洁。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ ˈplɒɡɪŋ/",
+      "us": "/ɡoʊ ˈplɑːɡɪŋ/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "go pop": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "突然爆裂；发出砰的一声",
+          "en": "to burst suddenly with a short, sharp sound"
+        },
+        "sentences": [
+          {
+            "en": "The balloon went pop when the child squeezed it.",
+            "role": "basic",
+            "zh": "孩子一捏，气球就砰的一声爆了。"
+          },
+          {
+            "en": "The old tire went pop on the highway, so we had to pull over and change it.",
+            "role": "ext",
+            "zh": "旧轮胎在高速公路上砰的一声爆了，所以我们只好靠边停车换胎。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ pɒp/",
+      "us": "/ɡoʊ pɑp/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "go public": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "公开；公之于众；（公司）上市",
+          "en": "to make information public; (of a company) to start selling shares to the public"
+        },
+        "sentences": [
+          {
+            "en": "The company decided to go public last year.",
+            "role": "basic",
+            "zh": "这家公司去年决定上市。"
+          },
+          {
+            "en": "After months of pressure, the government finally went public with the report.",
+            "role": "ext",
+            "zh": "在数月压力之后，政府终于公开了这份报告。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ ˈpʌblɪk/",
+      "us": "/ɡoʊ ˈpʌblɪk/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

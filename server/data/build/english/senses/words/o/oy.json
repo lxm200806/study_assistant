@@ -1,0 +1,127 @@
+{
+  "oyster": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "牡蛎；蚝",
+          "en": "A shellfish with a rough shell, sometimes producing pearls."
+        },
+        "sentences": [
+          {
+            "en": "The oyster shell felt rough against my fingers.",
+            "role": "basic",
+            "zh": "牡蛎壳摸起来很粗糙。"
+          },
+          {
+            "en": "Restoring oyster populations can improve coastal water quality because these shellfish filter particles from the surrounding water.",
+            "role": "ext",
+            "zh": "恢复牡蛎种群有助于改善沿海水质，因为这类贝类能过滤周围水中的颗粒物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔɪstə/",
+      "us": "/ˈɔɪstər/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "oystercatcher": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蛎鹬（一种长嘴、黑白相间的海鸟）",
+          "en": "a black-and-white shorebird with a long orange-red bill"
+        },
+        "sentences": [
+          {
+            "en": "We saw an oystercatcher on the beach.",
+            "role": "basic",
+            "zh": "我们在海滩上看到了一只蛎鹬。"
+          },
+          {
+            "en": "The oystercatcher used its long bill to pry open shellfish along the rocky shore.",
+            "role": "ext",
+            "zh": "那只蛎鹬用长嘴撬开岩石海岸上的贝类。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔɪstəkætʃə(r)/",
+      "us": "/ˈɔɪstərkætʃər/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oystercatchers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蛎鹬",
+          "en": "a black-and-white shorebird with a long orange-red bill that feeds on shellfish"
+        },
+        "sentences": [
+          {
+            "en": "An oystercatcher stood on the beach.",
+            "role": "basic",
+            "zh": "一只蛎鹬站在海滩上。"
+          },
+          {
+            "en": "At low tide, several oystercatchers searched the mudflats for shellfish.",
+            "role": "ext",
+            "zh": "退潮时，几只蛎鹬在泥滩上寻找贝类。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔɪstəˌkætʃə(r)/",
+      "us": "/ˈɔɪstərˌkætʃər/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oysters": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "牡蛎（复数）",
+          "en": "oysters; edible shellfish with rough shells"
+        },
+        "sentences": [
+          {
+            "en": "We ate fresh oysters at the seaside restaurant.",
+            "role": "basic",
+            "zh": "我们在海边餐厅吃了新鲜的牡蛎。"
+          },
+          {
+            "en": "The chef served the oysters on ice with lemon and a little pepper.",
+            "role": "ext",
+            "zh": "厨师把牡蛎放在冰上，配上柠檬和少许胡椒端上桌。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔɪstəz/",
+      "us": "/ˈɔɪstərz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "pvc": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "聚氯乙烯",
+          "en": "polyvinyl chloride; a strong plastic used for pipes, windows, and other products"
+        },
+        "sentences": [
+          {
+            "en": "The pipe is made of PVC.",
+            "role": "basic",
+            "zh": "这根管子是用聚氯乙烯制成的。"
+          },
+          {
+            "en": "PVC is widely used in construction because it is durable and easy to maintain.",
+            "role": "ext",
+            "zh": "聚氯乙烯因耐用且易于维护而被广泛用于建筑业。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌpiː viː ˈsiː/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pvt.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（军队中的）二等兵（private 的缩写）",
+          "en": "a soldier of the lowest rank; abbreviation of private"
+        },
+        "sentences": [
+          {
+            "en": "The new pvt. was told to clean the barracks.",
+            "role": "basic",
+            "zh": "这名新来的二等兵被要求打扫营房。"
+          },
+          {
+            "en": "After six months of training, the pvt. was assigned to a unit near the border.",
+            "role": "ext",
+            "zh": "经过六个月的训练，这名二等兵被分配到了边境附近的一支部队。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌpiː viː ˈtiː/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

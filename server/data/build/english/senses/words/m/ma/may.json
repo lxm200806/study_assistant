@@ -1,0 +1,755 @@
+{
+  "may": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "可能，也许；（表示许可）可以",
+          "en": "used to express possibility or permission"
+        },
+        "sentences": [
+          {
+            "en": "It may rain this afternoon, so take an umbrella.",
+            "role": "basic",
+            "zh": "今天下午可能会下雨，所以带把伞吧。"
+          },
+          {
+            "en": "You may leave the classroom after you finish the test.",
+            "role": "ext",
+            "zh": "完成考试后你可以离开教室。"
+          }
+        ],
+        "pos": "modal v."
+      },
+      {
+        "meaning": {
+          "zh": "山楂花",
+          "en": "the flower of the hawthorn tree"
+        },
+        "sentences": [
+          {
+            "en": "The may blossoms in spring are white and fragrant.",
+            "role": "ext",
+            "zh": "春天开放的山楂花洁白而芬芳。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/meɪ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "maya": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "玛雅人；玛雅文明",
+          "en": "a member of an ancient Indigenous people of Central America, or their civilization"
+        },
+        "sentences": [
+          {
+            "en": "The Maya built many stone temples in Central America.",
+            "role": "basic",
+            "zh": "玛雅人在中美洲建造了许多石庙。"
+          },
+          {
+            "en": "Historians study the Maya to understand how their cities and calendar developed.",
+            "role": "ext",
+            "zh": "历史学家研究玛雅人，以了解他们的城市和历法是如何发展的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmaɪə/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mayan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "玛雅人；玛雅语",
+          "en": "a member of the Maya people, or the Maya language"
+        },
+        "sentences": [
+          {
+            "en": "The Mayan built large stone temples in the forest.",
+            "role": "basic",
+            "zh": "玛雅人在森林里建造了大型石庙。"
+          },
+          {
+            "en": "Many Mayan still live in parts of Mexico and Central America today.",
+            "role": "ext",
+            "zh": "如今仍有许多玛雅人生活在墨西哥和中美洲的部分地区。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "玛雅人的；玛雅语的",
+          "en": "relating to the Maya people, their culture, or their language"
+        },
+        "sentences": [
+          {
+            "en": "This book is about Mayan history.",
+            "role": "basic",
+            "zh": "这本书讲的是玛雅历史。"
+          },
+          {
+            "en": "The museum displays Mayan pottery and tools from ancient times.",
+            "role": "ext",
+            "zh": "博物馆展出了古代的玛雅陶器和工具。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmaɪən/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maybe": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "也许，可能",
+          "en": "used to say that something is possible but not certain"
+        },
+        "sentences": [
+          {
+            "en": "Maybe we can play after lunch.",
+            "role": "basic",
+            "zh": "如果天气好转，也许我们可以去野餐。"
+          },
+          {
+            "en": "Maybe cities could reduce traffic congestion by offering cheaper public transport rather than building more roads.",
+            "role": "ext",
+            "zh": "也许城市可以通过提供更便宜的公共交通，而非修建更多道路，来缓解交通拥堵。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeɪbi/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "mayday": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（飞机或船只遇险时发出的）无线电呼救信号",
+          "en": "a radio distress signal used by ships or aircraft in an emergency"
+        },
+        "sentences": [
+          {
+            "en": "The pilot sent a mayday signal when the engine failed.",
+            "role": "basic",
+            "zh": "发动机失灵时，飞行员发出了求救信号。"
+          },
+          {
+            "en": "After the storm damaged the boat, the captain repeated \"mayday\" over the radio until the coast guard answered.",
+            "role": "ext",
+            "zh": "暴风雨损坏船只后，船长在无线电中反复呼叫“求救”，直到海岸警卫队回应。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeɪdeɪ/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maydays": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（mayday 的复数）求救信号，国际无线电求救呼号",
+          "en": "plural of mayday: urgent distress signals used by ships or aircraft"
+        },
+        "sentences": [
+          {
+            "en": "The pilot sent several maydays before the plane went down.",
+            "role": "basic",
+            "zh": "飞机坠毁前，飞行员发出了几次求救信号。"
+          },
+          {
+            "en": "The coast guard received repeated maydays from the sinking fishing boat and immediately sent a rescue team.",
+            "role": "ext",
+            "zh": "海岸警卫队收到那艘正在下沉的渔船反复发出的求救信号，立即派出了救援队。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeɪdeɪz/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mayella": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "梅耶拉（女子名）",
+          "en": "a female given name"
+        },
+        "sentences": [
+          {
+            "en": "Mayella is a girl's name.",
+            "role": "basic",
+            "zh": "梅耶拉是一个女孩的名字。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/meɪˈjelə/"
+    },
+    "topic": "uncategorized",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mayfair": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "梅费尔（伦敦市中心的上流住宅区，也指伦敦上流社交界）",
+          "en": "an expensive residential area in central London, also used to refer to fashionable London society"
+        },
+        "sentences": [
+          {
+            "en": "Mayfair is a famous area in London.",
+            "role": "basic",
+            "zh": "梅费尔是伦敦一个著名的地区。"
+          },
+          {
+            "en": "The hotel is in Mayfair, close to many luxury shops and restaurants.",
+            "role": "ext",
+            "zh": "这家酒店位于梅费尔，靠近许多奢侈品商店和餐厅。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmeɪfeə(r)/",
+      "us": "/ˈmeɪfer/"
+    },
+    "topic": "city",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mayflies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蜉蝣（mayfly 的复数）",
+          "en": "small insects with delicate wings that live near water and have a very short adult life"
+        },
+        "sentences": [
+          {
+            "en": "Mayflies often fly above rivers in summer.",
+            "role": "basic",
+            "zh": "夏天，蜉蝣常常在河流上方飞舞。"
+          },
+          {
+            "en": "Because adult mayflies live for only a short time, large numbers of them can appear near the water at once.",
+            "role": "ext",
+            "zh": "由于成年蜉蝣寿命很短，它们可能同时大量出现在水边。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeɪflaɪz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mayflower": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "五月花号（1620年载英国清教徒前往北美的著名船只）",
+          "en": "the Mayflower, the ship that carried English Pilgrims to North America in 1620"
+        },
+        "sentences": [
+          {
+            "en": "The Mayflower sailed across the Atlantic Ocean in 1620.",
+            "role": "basic",
+            "zh": "五月花号于1620年横渡大西洋。"
+          },
+          {
+            "en": "Many Americans learn about the Mayflower because its passengers helped establish a colony in New England.",
+            "role": "ext",
+            "zh": "许多美国人了解五月花号，因为船上的乘客帮助在新英格兰建立了一个殖民地。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmeɪˌflaʊə(r)/",
+      "us": "/ˈmeɪˌflaʊər/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mayfly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蜉蝣",
+          "en": "a small insect with delicate wings that lives as an adult for only a short time"
+        },
+        "sentences": [
+          {
+            "en": "A mayfly landed on the water.",
+            "role": "basic",
+            "zh": "一只蜉蝣落在了水面上。"
+          },
+          {
+            "en": "Mayflies often appear in large numbers near rivers in summer.",
+            "role": "ext",
+            "zh": "夏天，蜉蝣常常大量出现在河流附近。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeɪflaɪ/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mayhem": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "骚乱；混乱；破坏",
+          "en": "a situation of violent disorder, confusion, or destruction"
+        },
+        "sentences": [
+          {
+            "en": "The storm caused mayhem in the small town.",
+            "role": "basic",
+            "zh": "这场暴风雨在小镇造成了混乱。"
+          },
+          {
+            "en": "When the concert ended, mayhem broke out as thousands of fans rushed toward the exits.",
+            "role": "ext",
+            "zh": "音乐会结束时，成千上万的歌迷涌向出口，现场陷入一片混乱。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeɪhem/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maynt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（非正式）可能不；不可以（may not 的缩写）",
+          "en": "informal contraction of 'may not'"
+        },
+        "sentences": [
+          {
+            "en": "It mayn't rain today, so we can go out.",
+            "role": "basic",
+            "zh": "今天可能不下雨，所以我们可以出门。"
+          },
+          {
+            "en": "You mayn't use your phone during the exam, even if you finish early.",
+            "role": "ext",
+            "zh": "即使你提前做完，考试期间也不可以使用手机。"
+          }
+        ],
+        "pos": "modal v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/meɪnt/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mayn’t": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "may not 的缩写形式，表示“可能不”或“不可以”",
+          "en": "short form of 'may not', used to say that something is possible but not certain, or that something is not allowed"
+        },
+        "sentences": [
+          {
+            "en": "You mayn’t go out alone after dark.",
+            "role": "basic",
+            "zh": "天黑后你不可以独自外出。"
+          },
+          {
+            "en": "She mayn’t have received the message yet, so let’s call her again.",
+            "role": "ext",
+            "zh": "她可能还没收到消息，所以我们再给她打个电话吧。"
+          }
+        ],
+        "pos": "modal v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/meɪnt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mayo": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蛋黄酱",
+          "en": "a thick, creamy sauce made from egg yolks and oil, often used in sandwiches and salads"
+        },
+        "sentences": [
+          {
+            "en": "I put some mayo on my sandwich.",
+            "role": "basic",
+            "zh": "我在三明治上抹了一些蛋黄酱。"
+          },
+          {
+            "en": "She mixed the tuna with a little mayo and served it on toast.",
+            "role": "ext",
+            "zh": "她把金枪鱼和一点蛋黄酱拌在一起，然后放在吐司上端上桌。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmeɪ.əʊ/",
+      "us": "/ˈmeɪ.oʊ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mayonnaise": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蛋黄酱",
+          "en": "a thick, creamy sauce made from egg yolks, oil, and vinegar or lemon juice"
+        },
+        "sentences": [
+          {
+            "en": "I put some mayonnaise on my sandwich.",
+            "role": "basic",
+            "zh": "我在三明治上抹了一些蛋黄酱。"
+          },
+          {
+            "en": "She mixed mayonnaise with lemon juice to make a simple dressing for the salad.",
+            "role": "ext",
+            "zh": "她把蛋黄酱和柠檬汁混合，做成简单的沙拉酱。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌmeɪəˈneɪz/",
+      "us": "/ˈmeɪəneɪz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mayor": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "市长",
+          "en": "the elected head of a town or city"
+        },
+        "sentences": [
+          {
+            "en": "The mayor opened the new library.",
+            "role": "basic",
+            "zh": "市长为新图书馆揭幕。"
+          },
+          {
+            "en": "The newly elected mayor has promised to improve public transport and create more affordable housing for residents.",
+            "role": "ext",
+            "zh": "新当选的市长承诺改善公共交通，并为居民提供更多可负担住房。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/meə/",
+      "us": "/ˈmeɪər/"
+    },
+    "topic": "government",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "mayoral": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "市长的；与市长有关的",
+          "en": "relating to a mayor or the office of mayor"
+        },
+        "sentences": [
+          {
+            "en": "The mayoral election will be held next month.",
+            "role": "basic",
+            "zh": "市长选举将于下个月举行。"
+          },
+          {
+            "en": "During the mayoral campaign, candidates debated how to improve public transport and reduce traffic in the city center.",
+            "role": "ext",
+            "zh": "在市长竞选期间，候选人就如何改善公共交通和减少市中心交通拥堵展开了辩论。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeɪərəl/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mayoress": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "女市长；市长夫人",
+          "en": "a female mayor, or the wife of a mayor"
+        },
+        "sentences": [
+          {
+            "en": "The mayoress opened the new library.",
+            "role": "basic",
+            "zh": "女市长为这座新图书馆揭幕。"
+          },
+          {
+            "en": "At the charity dinner, the mayoress thanked the volunteers for their hard work.",
+            "role": "ext",
+            "zh": "在慈善晚宴上，市长夫人感谢了志愿者们的辛勤付出。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/meəˈres/",
+      "us": "/ˈmeɪərəs/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mayoresses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "女市长（mayoress 的复数）",
+          "en": "plural of mayoress: women who are mayors, or the wives of mayors"
+        },
+        "sentences": [
+          {
+            "en": "The mayoresses attended the town meeting together.",
+            "role": "basic",
+            "zh": "几位女市长一起参加了镇上的会议。"
+          },
+          {
+            "en": "Two mayoresses from neighboring towns visited the school to talk about local government.",
+            "role": "ext",
+            "zh": "来自邻镇的两名女市长访问了这所学校，谈论地方政府的工作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeərɪsɪz/"
+    },
+    "topic": "government",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mayors": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "市长（mayor 的复数形式）",
+          "en": "the plural of mayor; elected heads of city governments"
+        },
+        "sentences": [
+          {
+            "en": "The mayors met to discuss city problems.",
+            "role": "basic",
+            "zh": "市长们会面讨论城市问题。"
+          },
+          {
+            "en": "Several mayors called for more funding for public transport.",
+            "role": "ext",
+            "zh": "几位市长呼吁为公共交通提供更多资金。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmeəz/",
+      "us": "/ˈmeɪərz/"
+    },
+    "topic": "government",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mays": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "山楂花；山楂树（may 的复数）",
+          "en": "hawthorn flowers or hawthorn trees; plural of may"
+        },
+        "sentences": [
+          {
+            "en": "The mays are white in spring.",
+            "role": "basic",
+            "zh": "春天里山楂花是白色的。"
+          },
+          {
+            "en": "In old English poetry, mays often symbolize the arrival of spring.",
+            "role": "ext",
+            "zh": "在古英语诗歌中，山楂花常象征春天的到来。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/meɪz/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mayve": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "也许；可能",
+          "en": "used to say that something is possible or uncertain"
+        },
+        "sentences": [
+          {
+            "en": "Maybe she is at home.",
+            "role": "basic",
+            "zh": "她也许在家。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeɪbi/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "may’ve": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "可能已经（是、做、有）……（may have 的缩写）",
+          "en": "short form of 'may have', used to say that something possibly happened or was true"
+        },
+        "sentences": [
+          {
+            "en": "She may’ve missed the bus.",
+            "role": "basic",
+            "zh": "她可能已经错过了公交车。"
+          },
+          {
+            "en": "They may’ve forgotten to lock the door before leaving.",
+            "role": "ext",
+            "zh": "他们离开前可能已经忘了锁门。"
+          }
+        ],
+        "pos": "modal v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/meɪ əv/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

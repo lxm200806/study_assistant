@@ -1,0 +1,62 @@
+{
+  "cv": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "简历",
+          "en": "a short written record of your education and work experience, used when applying for a job"
+        },
+        "sentences": [
+          {
+            "en": "Please send your CV with your application.",
+            "role": "basic",
+            "zh": "请随申请一起发送你的简历。"
+          },
+          {
+            "en": "Before the interview, she updated her CV to highlight her recent project experience.",
+            "role": "ext",
+            "zh": "面试前，她更新了简历，以突出自己最近的项目经验。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsiː ˈviː/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cvs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "简历（CV 的复数形式，指多份简历）",
+          "en": "plural of CV; more than one curriculum vitae or résumé"
+        },
+        "sentences": [
+          {
+            "en": "The company received many CVs for the job.",
+            "role": "basic",
+            "zh": "这家公司收到了许多应聘该职位的简历。"
+          },
+          {
+            "en": "Before the interview, the manager compared the candidates' CVs carefully.",
+            "role": "ext",
+            "zh": "面试前，经理仔细比较了候选人的简历。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsiː ˈviːz/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

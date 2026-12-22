@@ -1,0 +1,663 @@
+{
+  "go fast": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "快速行进；开得快",
+          "en": "to move or travel quickly"
+        },
+        "sentences": [
+          {
+            "en": "The red car can go fast.",
+            "role": "basic",
+            "zh": "那辆红色汽车能开得很快。"
+          },
+          {
+            "en": "If you go fast on this wet road, you may lose control of the car.",
+            "role": "ext",
+            "zh": "如果你在这条湿滑的路上开得太快，可能会失去对汽车的控制。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ fɑːst/",
+      "us": "/ɡoʊ fæst/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "go faster": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "走得更快；开得更快；加快速度",
+          "en": "to move, travel, or operate at a higher speed"
+        },
+        "sentences": [
+          {
+            "en": "Please go faster, or we will be late.",
+            "role": "basic",
+            "zh": "请走快点，不然我们要迟到了。"
+          },
+          {
+            "en": "The driver had to go faster to catch the last ferry.",
+            "role": "ext",
+            "zh": "司机不得不开快一点，才能赶上最后一班渡轮。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ ˈfɑːstə/",
+      "us": "/ɡoʊ ˈfæstɚ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "go fishing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "去钓鱼",
+          "en": "to go to a place to catch fish as a leisure activity"
+        },
+        "sentences": [
+          {
+            "en": "We often go fishing by the river on weekends.",
+            "role": "basic",
+            "zh": "我们周末经常去河边钓鱼。"
+          },
+          {
+            "en": "He decided to go fishing early in the morning to avoid the crowds.",
+            "role": "ext",
+            "zh": "他决定一大早去钓鱼以避开人群。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ ˈfɪʃɪŋ/",
+      "us": "/ɡoʊ ˈfɪʃɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g4b"
+  },
+  "go fishing / hiking / shopping": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "去钓鱼；去远足；去购物",
+          "en": "to go fishing, hiking, or shopping"
+        },
+        "sentences": [
+          {
+            "en": "We go fishing every Sunday.",
+            "role": "basic",
+            "zh": "我们每个星期天都去钓鱼。"
+          },
+          {
+            "en": "They go hiking in the mountains on weekends.",
+            "role": "basic",
+            "zh": "他们周末去山里远足。"
+          },
+          {
+            "en": "Let's go shopping this afternoon.",
+            "role": "basic",
+            "zh": "我们今天下午去购物吧。"
+          },
+          {
+            "en": "Since the weather was perfect, we decided to go hiking instead of staying at home.",
+            "role": "ext",
+            "zh": "因为天气很好，我们决定去远足，而不是待在家里。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ ˈfɪʃɪŋ/ /ɡəʊ ˈhaɪkɪŋ/ /ɡəʊ ˈʃɒpɪŋ/",
+      "us": "/ɡoʊ ˈfɪʃɪŋ/ /ɡoʊ ˈhaɪkɪŋ/ /ɡoʊ ˈʃɑːpɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "go for": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "喜欢；选择；追求",
+          "en": "to like or choose something; to try to achieve something"
+        },
+        "sentences": [
+          {
+            "en": "I usually go for tea in the morning.",
+            "role": "basic",
+            "zh": "我早上通常选择喝茶。"
+          },
+          {
+            "en": "She decided to go for the manager's job because she felt ready for a new challenge.",
+            "role": "ext",
+            "zh": "她决定争取经理职位，因为她觉得自己准备好迎接新挑战了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ fɔː(r)/",
+      "us": "/ɡoʊ fɔːr/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "go for a bicycle ride": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "去骑自行车兜风；骑自行车出行",
+          "en": "to go out for a ride on a bicycle"
+        },
+        "sentences": [
+          {
+            "en": "We often go for a bicycle ride in the park on Sundays.",
+            "role": "basic",
+            "zh": "我们星期天经常去公园骑自行车兜风。"
+          },
+          {
+            "en": "After finishing her homework, she decided to go for a bicycle ride along the river to relax.",
+            "role": "ext",
+            "zh": "做完作业后，她决定沿着河边骑自行车兜风放松一下。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ fər ə ˈbaɪsɪkl raɪd/",
+      "us": "/ɡoʊ fər ə ˈbaɪsɪkəl raɪd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "go for a hike": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "去远足；去徒步旅行",
+          "en": "to go on a long walk in the countryside or mountains, especially for pleasure"
+        },
+        "sentences": [
+          {
+            "en": "We go for a hike every Sunday.",
+            "role": "basic",
+            "zh": "我们每个星期天都去远足。"
+          },
+          {
+            "en": "If the weather stays clear, we'll go for a hike in the hills before lunch.",
+            "role": "ext",
+            "zh": "如果天气一直晴朗，我们会在午饭前去山里徒步。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ fɔːr ə haɪk/",
+      "us": "/ɡoʊ fɔːr ə haɪk/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "go for a meal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "去吃饭；外出用餐",
+          "en": "to go out to eat a meal, especially at a restaurant"
+        },
+        "sentences": [
+          {
+            "en": "Let's go for a meal after work.",
+            "role": "basic",
+            "zh": "我们下班后去吃饭吧。"
+          },
+          {
+            "en": "Since it was her birthday, we decided to go for a meal at a small restaurant near the river.",
+            "role": "ext",
+            "zh": "因为那天是她的生日，我们决定去河边的一家小餐馆吃饭。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ fər ə miːl/",
+      "us": "/ɡoʊ fər ə miːl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "go for a new look": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "尝试新造型；换个新形象",
+          "en": "to try a new appearance or style"
+        },
+        "sentences": [
+          {
+            "en": "She wants to go for a new look before the party.",
+            "role": "basic",
+            "zh": "她想在聚会前换个新造型。"
+          },
+          {
+            "en": "After years of wearing the same style, he decided to go for a new look and asked a stylist for advice.",
+            "role": "ext",
+            "zh": "穿了多年同样的风格后，他决定换个新形象，并向造型师寻求建议。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ fər ə njuː lʊk/",
+      "us": "/ɡoʊ fər ə nuː lʊk/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "go for a picnic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "去野餐",
+          "en": "to go outdoors to eat a meal, usually bringing food with you"
+        },
+        "sentences": [
+          {
+            "en": "We will go for a picnic in the park on Sunday.",
+            "role": "basic",
+            "zh": "我们星期天要去公园野餐。"
+          },
+          {
+            "en": "Since the weather was warm and sunny, the whole family decided to go for a picnic by the lake.",
+            "role": "ext",
+            "zh": "因为天气温暖晴朗，全家人决定去湖边野餐。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ fɔːr ə ˈpɪknɪk/",
+      "us": "/ɡoʊ fɔːr ə ˈpɪknɪk/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "go for a run": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "去跑步",
+          "en": "to go out for a run as exercise"
+        },
+        "sentences": [
+          {
+            "en": "I go for a run every morning.",
+            "role": "basic",
+            "zh": "我每天早上都去跑步。"
+          },
+          {
+            "en": "After a long day at work, she likes to go for a run in the park to clear her head.",
+            "role": "ext",
+            "zh": "工作了一整天后，她喜欢去公园跑步来放松头脑。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ fɔːr ə rʌn/",
+      "us": "/ɡoʊ fɔːr ə rʌn/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "go for a swim": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "去游泳",
+          "en": "to go to a pool, lake, sea, etc. to swim"
+        },
+        "sentences": [
+          {
+            "en": "Let's go for a swim this afternoon.",
+            "role": "basic",
+            "zh": "我们今天下午去游泳吧。"
+          },
+          {
+            "en": "After a long day at work, she likes to go for a swim to relax.",
+            "role": "ext",
+            "zh": "工作了一整天后，她喜欢去游泳放松一下。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ fɔːr ə swɪm/",
+      "us": "/ɡoʊ fɔːr ə swɪm/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "go for a walk": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "去散步",
+          "en": "to go outside and walk for pleasure or exercise"
+        },
+        "sentences": [
+          {
+            "en": "Let's go for a walk after dinner.",
+            "role": "basic",
+            "zh": "晚饭后我们去散步吧。"
+          },
+          {
+            "en": "She likes to go for a walk in the park before work.",
+            "role": "ext",
+            "zh": "她喜欢上班前去公园散步。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ fɔː ə wɔːk/",
+      "us": "/ɡoʊ fɔːr ə wɔːk/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g5b-legacy"
+  },
+  "go for an outing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "去郊游；外出游玩",
+          "en": "to go on a short trip, especially outdoors, for pleasure"
+        },
+        "sentences": [
+          {
+            "en": "We will go for an outing this Sunday.",
+            "role": "basic",
+            "zh": "这个星期天我们要去郊游。"
+          },
+          {
+            "en": "Since the weather was warm and sunny, the whole family decided to go for an outing to the lake.",
+            "role": "ext",
+            "zh": "因为天气温暖晴朗，全家人决定去湖边郊游。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ fɔːr æn ˈaʊtɪŋ/",
+      "us": "/ɡoʊ fɔːr æn ˈaʊtɪŋ/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "go for it": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "努力吧；加油；大胆去做",
+          "en": "used to encourage someone to try something or to go ahead with it"
+        },
+        "sentences": [
+          {
+            "en": "You want to join the school team? Go for it!",
+            "role": "basic",
+            "zh": "你想加入校队？那就去试试吧！"
+          },
+          {
+            "en": "She was nervous about applying for the job, but her friends told her to go for it.",
+            "role": "ext",
+            "zh": "她对申请那份工作感到紧张，但朋友们鼓励她大胆去试。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ fɔːr ɪt/",
+      "us": "/ɡoʊ fɔːr ɪt/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "go for long walk": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "去长时间散步；远足",
+          "en": "to go on a long walk, especially for exercise or pleasure"
+        },
+        "sentences": [
+          {
+            "en": "We go for a long walk every Sunday morning.",
+            "role": "basic",
+            "zh": "我们每个星期天早上都去长时间散步。"
+          },
+          {
+            "en": "After lunch, my grandparents decided to go for a long walk along the river to enjoy the fresh air.",
+            "role": "ext",
+            "zh": "午饭后，我的祖父母决定沿着河边去长时间散步，享受新鲜空气。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ fɔː(r) ə lɒŋ wɔːk/",
+      "us": "/ɡoʊ fɔːr ə lɔːŋ wɔːk/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "go for some place": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "前往某地；去某个地方",
+          "en": "to go to a particular place"
+        },
+        "sentences": [
+          {
+            "en": "Let's go for some place quiet to talk.",
+            "role": "basic",
+            "zh": "我们去个安静的地方谈谈吧。"
+          },
+          {
+            "en": "After the meeting, we decided to go for some place near the river for dinner.",
+            "role": "ext",
+            "zh": "会议结束后，我们决定去河边附近的某个地方吃晚饭。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ fə(r) sʌm pleɪs/",
+      "us": "/ɡoʊ fər sʌm pleɪs/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "go for sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "去做某事；争取得到某物",
+          "en": "to try to get or achieve something; to choose or attempt something"
+        },
+        "sentences": [
+          {
+            "en": "She decided to go for the job.",
+            "role": "basic",
+            "zh": "她决定去争取那份工作。"
+          },
+          {
+            "en": "If you really want that scholarship, you should go for it and prepare carefully.",
+            "role": "ext",
+            "zh": "如果你真的想拿到那份奖学金，就应该努力争取并认真准备。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ fɔː ˈsʌmθɪŋ/",
+      "us": "/ɡoʊ fɔːr ˈsʌmθɪŋ/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "go forward": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "前进；向前走；继续推进",
+          "en": "to move ahead or continue making progress"
+        },
+        "sentences": [
+          {
+            "en": "Please go forward and stand near the door.",
+            "role": "basic",
+            "zh": "请向前走，站在门附近。"
+          },
+          {
+            "en": "After the meeting, the team decided to go forward with the new plan.",
+            "role": "ext",
+            "zh": "会议结束后，团队决定继续推进新计划。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ ˈfɔːwəd/",
+      "us": "/ɡoʊ ˈfɔːrwərd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "go from bad to worse": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "每况愈下；越来越坏",
+          "en": "to become worse and worse"
+        },
+        "sentences": [
+          {
+            "en": "The weather went from bad to worse during our trip.",
+            "role": "basic",
+            "zh": "我们旅行期间天气越来越糟。"
+          },
+          {
+            "en": "After the first mistake, the situation went from bad to worse, and the manager had to step in.",
+            "role": "ext",
+            "zh": "第一个错误之后，情况每况愈下，经理不得不介入。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɡəʊ frɒm bæd tuː wɜːs/",
+      "us": "/ɡoʊ frʌm bæd tuː wɜːrs/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "go further": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "走得更远；进一步（做某事）",
+          "en": "to travel or move a greater distance; to do more or go beyond what has already been done"
+        },
+        "sentences": [
+          {
+            "en": "We were tired, so we didn't go further.",
+            "role": "basic",
+            "zh": "我们累了，所以没有再往前走。"
+          },
+          {
+            "en": "The report goes further than earlier studies by examining how the policy affects small businesses.",
+            "role": "ext",
+            "zh": "这份报告比早先的研究更进一步，考察了该政策如何影响小企业。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɡəʊ ˈfɜːðə(r)/",
+      "us": "/ˈɡoʊ ˈfɜːrðər/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

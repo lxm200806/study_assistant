@@ -1,0 +1,838 @@
+{
+  "dismal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "忧郁的；凄凉的；令人沮丧的；（外表）阴暗的，沉闷的",
+          "en": "sad, depressing, or causing a feeling of gloom; dark and dreary in appearance"
+        },
+        "sentences": [
+          {
+            "en": "The weather was dismal all day.",
+            "role": "basic",
+            "zh": "一整天天气都很阴沉。"
+          },
+          {
+            "en": "After losing the match, the team walked off the field in dismal silence.",
+            "role": "ext",
+            "zh": "输掉比赛后，队员们在一片沮丧的沉默中走下了球场。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪzməl/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dismally": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阴沉地；凄凉地；沮丧地；糟糕地",
+          "en": "in a gloomy, sad, or very poor way"
+        },
+        "sentences": [
+          {
+            "en": "The weather was dismally cold and wet.",
+            "role": "basic",
+            "zh": "天气阴沉寒冷又潮湿。"
+          },
+          {
+            "en": "The team performed dismally in the final match and lost by four goals.",
+            "role": "ext",
+            "zh": "这支球队在决赛中表现糟糕，输了四个球。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪzməli/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dismantle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拆除；拆卸",
+          "en": "to take apart a structure or machine into pieces"
+        },
+        "sentences": [
+          {
+            "en": "Workers dismantle the old bridge.",
+            "role": "basic",
+            "zh": "工人们拆除这座旧桥。"
+          },
+          {
+            "en": "The mechanic had to dismantle the engine to find the fault.",
+            "role": "ext",
+            "zh": "机械师不得不拆开发动机来找出故障。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪsˈmæntl/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "dismantled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拆除；拆卸；解体",
+          "en": "to take apart or pull down a structure, machine, or system"
+        },
+        "sentences": [
+          {
+            "en": "The old bridge was dismantled last year.",
+            "role": "basic",
+            "zh": "那座旧桥去年被拆除了。"
+          },
+          {
+            "en": "After the factory closed, workers dismantled the machines and sold the parts.",
+            "role": "ext",
+            "zh": "工厂关闭后，工人们拆除了机器并卖掉了零件。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪsˈmæntld/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dismantles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拆除；拆开；废除",
+          "en": "to take something apart or down; to end or remove a system or organization"
+        },
+        "sentences": [
+          {
+            "en": "The worker dismantles the old machine carefully.",
+            "role": "basic",
+            "zh": "工人小心地拆开那台旧机器。"
+          },
+          {
+            "en": "The company dismantles its outdated system before installing the new one.",
+            "role": "ext",
+            "zh": "公司在安装新系统之前拆除了过时的系统。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪsˈmæntlz/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dismantling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拆卸；拆开；废除",
+          "en": "taking something apart or gradually ending a system or organization"
+        },
+        "sentences": [
+          {
+            "en": "They are dismantling the old machine.",
+            "role": "basic",
+            "zh": "他们正在拆卸那台旧机器。"
+          },
+          {
+            "en": "The company is dismantling its outdated management system to improve efficiency.",
+            "role": "ext",
+            "zh": "公司正在废除过时的管理制度以提高效率。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪsˈmæntlɪŋ/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dismay": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "惊愕；沮丧",
+          "en": "a feeling of shock and worry"
+        },
+        "sentences": [
+          {
+            "en": "The news filled her with dismay.",
+            "role": "basic",
+            "zh": "这个消息让她感到惊愕和沮丧。"
+          },
+          {
+            "en": "Residents expressed dismay at plans to replace their local park with a large commercial development.",
+            "role": "ext",
+            "zh": "对于将当地公园改建成大型商业项目的计划，居民们表示震惊和失望。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪsˈmeɪ/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "dismayed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "沮丧的；失望的；惊愕的",
+          "en": "feeling unhappy, worried, or shocked because of something that has happened"
+        },
+        "sentences": [
+          {
+            "en": "She was dismayed to hear the bad news.",
+            "role": "basic",
+            "zh": "听到这个坏消息，她感到很沮丧。"
+          },
+          {
+            "en": "Many residents were dismayed by the sudden closure of the local library.",
+            "role": "ext",
+            "zh": "当地图书馆突然关闭，许多居民对此感到失望。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "使沮丧；使失望；使惊愕",
+          "en": "to make someone feel unhappy, worried, or shocked"
+        },
+        "sentences": [
+          {
+            "en": "The result dismayed the whole team.",
+            "role": "basic",
+            "zh": "这个结果让整个团队都很沮丧。"
+          },
+          {
+            "en": "It dismayed her to see how much the old neighborhood had changed.",
+            "role": "ext",
+            "zh": "看到老街区变化如此之大，她感到很失望。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪsˈmeɪd/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dismaying": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "令人沮丧的，使人失望的",
+          "en": "causing someone to feel disappointed, worried, or unhappy"
+        },
+        "sentences": [
+          {
+            "en": "The news was dismaying for everyone.",
+            "role": "basic",
+            "zh": "这个消息让每个人都感到沮丧。"
+          },
+          {
+            "en": "It was dismaying to discover that the repairs would cost far more than expected.",
+            "role": "ext",
+            "zh": "发现维修费用远超预期，这令人十分沮丧。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪsˈmeɪɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dismays": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使沮丧；使气馁；使惊愕",
+          "en": "to make someone feel unhappy, worried, or disappointed"
+        },
+        "sentences": [
+          {
+            "en": "The bad news dismayed everyone in the room.",
+            "role": "basic",
+            "zh": "这个坏消息让房间里的每个人都很沮丧。"
+          },
+          {
+            "en": "The sudden rise in prices dismayed many families who were already struggling to make ends meet.",
+            "role": "ext",
+            "zh": "物价突然上涨让许多本已入不敷出的家庭感到十分沮丧。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪsˈmeɪ/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dismember": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "肢解；分割…的躯体；瓜分",
+          "en": "to cut or tear the body or parts of something into pieces; to divide a country or organization into parts"
+        },
+        "sentences": [
+          {
+            "en": "The old story says the enemy tried to dismember the king's body.",
+            "role": "basic",
+            "zh": "这个古老的故事说，敌人试图肢解国王的尸体。"
+          },
+          {
+            "en": "After the war, powerful countries tried to dismember the defeated nation and divide its land among themselves.",
+            "role": "ext",
+            "zh": "战后，强国试图瓜分战败国，把它的土地分给自己。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪsˈmembə(r)/",
+      "us": "/dɪsˈmembɚ/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dismembered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被肢解的；被分割的",
+          "en": "having the limbs or parts separated or cut off"
+        },
+        "sentences": [
+          {
+            "en": "The police found a dismembered body in the old house.",
+            "role": "basic",
+            "zh": "警方在那座旧房子里发现了一具被肢解的尸体。"
+          },
+          {
+            "en": "In the novel, the dismembered statue was a symbol of the city's violent past.",
+            "role": "ext",
+            "zh": "在这部小说中，那尊被肢解的雕像象征着这座城市暴力的过去。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪsˈmembəd/",
+      "us": "/dɪsˈmembərd/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dismembering": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "肢解；分解（dismember 的现在分词）",
+          "en": "the present participle of dismember: cutting or tearing a body or thing into parts"
+        },
+        "sentences": [
+          {
+            "en": "The police found evidence of someone dismembering the body.",
+            "role": "basic",
+            "zh": "警方发现了有人肢解尸体的证据。"
+          },
+          {
+            "en": "In the novel, the villain is described as dismembering his victims in a remote forest.",
+            "role": "ext",
+            "zh": "小说中，那个反派被描述为在偏远森林里肢解受害者。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪsˈmembərɪŋ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dismemberment": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "肢解；分割；分裂",
+          "en": "the act of cutting or tearing a body or structure into separate parts; the state of being divided into parts"
+        },
+        "sentences": [
+          {
+            "en": "The police found evidence of dismemberment in the old house.",
+            "role": "basic",
+            "zh": "警方在那座老房子里发现了肢解的证据。"
+          },
+          {
+            "en": "The novel describes the dismemberment of the empire into several smaller states.",
+            "role": "ext",
+            "zh": "这部小说描写了该帝国分裂成几个较小国家的经过。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪsˈmembəmənt/",
+      "us": "/dɪsˈmembərmənt/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dismembers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "肢解；把…分成几部分；使解体",
+          "en": "to cut or tear a body or object into separate parts; to break something apart"
+        },
+        "sentences": [
+          {
+            "en": "The old machine dismembers the wood into small pieces.",
+            "role": "basic",
+            "zh": "这台旧机器把木头切成小块。"
+          },
+          {
+            "en": "The documentary shows how the storm dismembered the abandoned ship.",
+            "role": "ext",
+            "zh": "这部纪录片展示了风暴如何把那艘废弃的船拆散。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪsˈmembə(r)/",
+      "us": "/dɪsˈmembər/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dismiss": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "解散；打发走；让…离开",
+          "en": "to send away or allow to leave, especially a group of people"
+        },
+        "sentences": [
+          {
+            "en": "The teacher will dismiss the class early.",
+            "role": "basic",
+            "zh": "听完细节之前，别急着否定她的想法。"
+          },
+          {
+            "en": "Governments should not dismiss public concerns about the long-term environmental effects of industrial expansion.",
+            "role": "ext",
+            "zh": "政府不应忽视公众对工业扩张长期环境影响的担忧。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪsˈmɪs/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "dismissal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "解雇；开除",
+          "en": "the act of removing someone from a job or position"
+        },
+        "sentences": [
+          {
+            "en": "His dismissal from the company surprised everyone.",
+            "role": "basic",
+            "zh": "他被公司解雇让所有人都很吃惊。"
+          },
+          {
+            "en": "The manager was criticized for the unfair dismissal of two experienced workers.",
+            "role": "ext",
+            "zh": "经理因不公平地解雇两名有经验的员工而受到批评。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪsˈmɪs(ə)l/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dismissals": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "解雇；开除（dismissal 的复数）",
+          "en": "acts of removing someone from a job or position; firings"
+        },
+        "sentences": [
+          {
+            "en": "The company announced two dismissals last week.",
+            "role": "basic",
+            "zh": "公司上周宣布了两起解雇。"
+          },
+          {
+            "en": "The report criticized the manager for making dismissals without following proper procedures.",
+            "role": "ext",
+            "zh": "报告批评该经理未遵循正当程序就进行解雇。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪsˈmɪsəlz/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dismissed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "解雇；解散；不予受理；驳回",
+          "en": "to remove someone from a job or position; to end a case or claim; to reject an idea or suggestion"
+        },
+        "sentences": [
+          {
+            "en": "The manager dismissed the worker for being late too often.",
+            "role": "basic",
+            "zh": "经理因这名员工经常迟到而解雇了他。"
+          },
+          {
+            "en": "The judge dismissed the case because there was not enough evidence.",
+            "role": "ext",
+            "zh": "由于证据不足，法官驳回了这起案件。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪsˈmɪst/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dismisses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "解雇；解散；驳回；不予考虑",
+          "en": "to remove someone from a job or position; to end a group or meeting; to refuse to consider an idea, claim, or person seriously"
+        },
+        "sentences": [
+          {
+            "en": "The manager dismisses the worker.",
+            "role": "basic",
+            "zh": "经理解雇了那名工人。"
+          },
+          {
+            "en": "The judge dismissed the case because there was not enough evidence.",
+            "role": "ext",
+            "zh": "由于证据不足，法官驳回了这起案件。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪsˈmɪs/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dismissing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "解雇；解散；驳回；不予考虑",
+          "en": "the present participle of dismiss: removing someone from a job, ending a group or case, or refusing to consider something"
+        },
+        "sentences": [
+          {
+            "en": "The manager is dismissing two workers today.",
+            "role": "basic",
+            "zh": "经理今天要解雇两名工人。"
+          },
+          {
+            "en": "She kept dismissing his concerns as unimportant, which made him feel ignored.",
+            "role": "ext",
+            "zh": "她一直把他的担忧当作不重要的事而不予理会，这让他觉得自己被忽视了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪsˈmɪsɪŋ/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dismissive": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "轻蔑的；不屑一顾的；认为不重要的",
+          "en": "showing that you think someone or something is not worth considering or taking seriously"
+        },
+        "sentences": [
+          {
+            "en": "She gave a dismissive wave and walked away.",
+            "role": "basic",
+            "zh": "她不屑地挥了挥手，然后走开了。"
+          },
+          {
+            "en": "The manager was dismissive of the young employee's suggestion, even though it could have saved the team time.",
+            "role": "ext",
+            "zh": "经理对这位年轻员工的建议不屑一顾，尽管它本可以为团队节省时间。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪsˈmɪsɪv/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dismissively": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "轻蔑地；不屑一顾地",
+          "en": "in a way that shows you think something is not worth considering or is unimportant"
+        },
+        "sentences": [
+          {
+            "en": "She waved her hand dismissively and walked away.",
+            "role": "basic",
+            "zh": "她不屑地挥了挥手，走开了。"
+          },
+          {
+            "en": "When I suggested a different plan, he dismissed it dismissively without even listening.",
+            "role": "ext",
+            "zh": "当我提出另一个方案时，他连听都没听就不屑地否决了。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪsˈmɪsɪvli/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dismount": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "下马；下车",
+          "en": "to get off a horse, bicycle, or motorcycle"
+        },
+        "sentences": [
+          {
+            "en": "She dismounted from her bike at the gate.",
+            "role": "basic",
+            "zh": "她在门口从自行车上下来。"
+          },
+          {
+            "en": "The rider dismounted carefully and led the horse into the stable.",
+            "role": "ext",
+            "zh": "骑手小心地下马，把马牵进了马厩。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪsˈmaʊnt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dismounted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "下马；下车；卸下",
+          "en": "got off a horse, bicycle, or vehicle; removed something from a support"
+        },
+        "sentences": [
+          {
+            "en": "The rider dismounted from his horse.",
+            "role": "basic",
+            "zh": "骑手从马上下来。"
+          },
+          {
+            "en": "After the long ride, she dismounted and stretched her legs.",
+            "role": "ext",
+            "zh": "骑了很久之后，她下了车，伸展了一下双腿。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪsˈmaʊntɪd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dismounting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "下马；下车；拆卸（dismount 的现在分词/动名词）",
+          "en": "getting off a horse or bicycle; taking something apart from its support"
+        },
+        "sentences": [
+          {
+            "en": "She is dismounting from her horse carefully.",
+            "role": "basic",
+            "zh": "她正小心地从马上下来。"
+          },
+          {
+            "en": "After dismounting from his bike, he checked the front wheel before continuing.",
+            "role": "ext",
+            "zh": "从自行车上下来后，他检查了前轮才继续前行。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪsˈmaʊntɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dismounts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "下马；从（马、自行车等）上下来",
+          "en": "to get off a horse, bicycle, or similar vehicle"
+        },
+        "sentences": [
+          {
+            "en": "The rider dismounts carefully after the race.",
+            "role": "basic",
+            "zh": "比赛结束后，骑手小心地下马。"
+          },
+          {
+            "en": "When the horse stops by the gate, she dismounts and leads it into the stable.",
+            "role": "ext",
+            "zh": "当马在门口停下时，她下马并把它牵进马厩。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪsˈmaʊnt/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

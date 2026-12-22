@@ -1,0 +1,205 @@
+{
+  "proof": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "证据",
+          "en": "information or documents that show something is true"
+        },
+        "sentences": [
+          {
+            "en": "We need proof of her story.",
+            "role": "basic",
+            "zh": "我们需要她所说事情的证据。"
+          },
+          {
+            "en": "Governments should require clear proof of a treatment's effectiveness before allowing it to be widely marketed.",
+            "role": "ext",
+            "zh": "政府应要求提供治疗方法有效的明确证据，才允许其大范围上市推广。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pruːf/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "proofread": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "校对，校读",
+          "en": "to read and check text for errors before it is published or sent"
+        },
+        "sentences": [
+          {
+            "en": "Please proofread the letter before you send it.",
+            "role": "basic",
+            "zh": "寄信前请先校对一下。"
+          },
+          {
+            "en": "She proofread the manuscript carefully to catch any typos.",
+            "role": "ext",
+            "zh": "她仔细校对了手稿，以找出任何打字错误。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpruːfriːd/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "proofreader": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "校对员",
+          "en": "a person whose job is to check written material for errors before it is published"
+        },
+        "sentences": [
+          {
+            "en": "The proofreader found several spelling mistakes in the report.",
+            "role": "basic",
+            "zh": "校对员在报告里发现了几个拼写错误。"
+          },
+          {
+            "en": "Before the magazine went to print, the proofreader carefully checked every page for errors in spelling, grammar, and punctuation.",
+            "role": "ext",
+            "zh": "杂志付印前，校对员仔细检查了每一页的拼写、语法和标点错误。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpruːfriːdə(r)/",
+      "us": "/ˈpruːfriːdər/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "proofreading": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "校对",
+          "en": "checking written material for errors before its final version"
+        },
+        "sentences": [
+          {
+            "en": "I am proofreading my sister's essay at the kitchen table.",
+            "role": "basic",
+            "zh": "我正在餐桌旁校对姐姐的作文。"
+          },
+          {
+            "en": "Careful proofreading helps students remove spelling errors and present their research more professionally.",
+            "role": "ext",
+            "zh": "仔细校对能帮助学生消除拼写错误，更专业地呈现研究成果。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/p'ru:fr'edɪŋ/",
+      "us": "/p'rufr'edɪŋ/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "word-atlas"
+  },
+  "proofreads": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "校对；校阅（proofread 的第三人称单数形式）",
+          "en": "to read and correct written material for errors (third-person singular of proofread)"
+        },
+        "sentences": [
+          {
+            "en": "She proofreads the report before sending it.",
+            "role": "basic",
+            "zh": "她在发送报告前会先校对。"
+          },
+          {
+            "en": "Our editor proofreads every article carefully to catch spelling and grammar mistakes.",
+            "role": "ext",
+            "zh": "我们的编辑会仔细校对每篇文章，以找出拼写和语法错误。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpruːfriːdz/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "proofs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "证据；证明（proof 的复数）",
+          "en": "facts or evidence that show something is true"
+        },
+        "sentences": [
+          {
+            "en": "The police found proofs of his guilt.",
+            "role": "basic",
+            "zh": "警方找到了他有罪的证据。"
+          },
+          {
+            "en": "The lawyer presented several proofs to support her argument.",
+            "role": "ext",
+            "zh": "律师提交了几份证据来支持她的论点。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "校样；样张（proof 的复数）",
+          "en": "printed copies of a text used for checking before final printing"
+        },
+        "sentences": [
+          {
+            "en": "The editor checked the proofs carefully.",
+            "role": "basic",
+            "zh": "编辑仔细检查了校样。"
+          },
+          {
+            "en": "After the author reviewed the proofs, the book went to press.",
+            "role": "ext",
+            "zh": "作者审阅校样后，这本书就付印了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pruːfs/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

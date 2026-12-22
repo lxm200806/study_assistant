@@ -1,0 +1,87 @@
+{
+  "ww": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "字母 Ww（英语字母表的第二十三个字母）",
+          "en": "the letter Ww, the 23rd letter of the English alphabet"
+        },
+        "sentences": [
+          {
+            "en": "The letter Ww is the 23rd letter of the English alphabet.",
+            "role": "basic",
+            "zh": "字母 Ww 是英语字母表的第二十三个字母。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdʌbəljuː/"
+    },
+    "topic": "education",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "wwf": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "世界自然基金会（World Wide Fund for Nature 的缩写）",
+          "en": "abbreviation for World Wide Fund for Nature, an international organization that works to protect wildlife and the environment"
+        },
+        "sentences": [
+          {
+            "en": "WWF works to protect wild animals and their habitats.",
+            "role": "basic",
+            "zh": "世界自然基金会致力于保护野生动物及其栖息地。"
+          },
+          {
+            "en": "The WWF has launched a campaign to raise awareness of endangered species.",
+            "role": "ext",
+            "zh": "世界自然基金会发起了一项活动，以提高人们对濒危物种的认识。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdʌbljuː dʌbljuː ˈef/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "www": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "万维网（World Wide Web）",
+          "en": "World Wide Web; the system of linked pages and resources on the internet"
+        },
+        "sentences": [
+          {
+            "en": "The address begins with www.",
+            "role": "basic",
+            "zh": "这个网址以 www 开头。"
+          },
+          {
+            "en": "Many people type www before a website name, but modern browsers often do not require it.",
+            "role": "ext",
+            "zh": "很多人在网站名称前输入 www，但现代浏览器通常并不要求这样做。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdʌbəljuː ˌdʌbəljuː ˈdʌbəljuː/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

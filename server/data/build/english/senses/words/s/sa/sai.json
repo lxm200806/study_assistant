@@ -1,0 +1,520 @@
+{
+  "said": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（say的过去式和过去分词）说；讲",
+          "en": "past tense and past participle of say; to have spoken or stated something"
+        },
+        "sentences": [
+          {
+            "en": "She said hello to me.",
+            "role": "basic",
+            "zh": "她向我打了招呼。"
+          },
+          {
+            "en": "He said that he would call me after work, but he forgot.",
+            "role": "ext",
+            "zh": "他说下班后会给我打电话，但他忘了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sed/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sail": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "航行；乘船航行",
+          "en": "to travel on water in a boat or ship"
+        },
+        "sentences": [
+          {
+            "en": "They sail across the blue lake.",
+            "role": "basic",
+            "zh": "他们乘船驶过蓝色的湖面。"
+          },
+          {
+            "en": "Ships that sail through sensitive marine habitats should follow strict rules to protect wildlife.",
+            "role": "ext",
+            "zh": "驶经敏感海洋栖息地的船只应遵守严格规定，以保护野生动物。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/seɪl/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "sailboat": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "帆船",
+          "en": "a boat that moves by using sails"
+        },
+        "sentences": [
+          {
+            "en": "We saw a small sailboat on the lake.",
+            "role": "basic",
+            "zh": "我们在湖上看到一艘小帆船。"
+          },
+          {
+            "en": "The sailboat moved slowly across the bay as the wind grew stronger.",
+            "role": "ext",
+            "zh": "随着风越来越大，那艘帆船缓缓驶过海湾。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈseɪlbəʊt/",
+      "us": "/ˈseɪlboʊt/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sailboats": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "帆船（复数）",
+          "en": "boats that move by using sails"
+        },
+        "sentences": [
+          {
+            "en": "There are many sailboats on the lake.",
+            "role": "basic",
+            "zh": "湖上有许多帆船。"
+          },
+          {
+            "en": "On windy days, sailboats move quickly across the water.",
+            "role": "ext",
+            "zh": "有风的日子里，帆船在水面上快速行驶。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈseɪlbəʊt/",
+      "us": "/ˈseɪlboʊt/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sailcloth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "帆布；厚篷帆布（用于制作船帆、帐篷等）",
+          "en": "strong, heavy cloth used especially for making sails or tents"
+        },
+        "sentences": [
+          {
+            "en": "The old boat still has a sailcloth cover.",
+            "role": "basic",
+            "zh": "那条旧船上还盖着一块帆布。"
+          },
+          {
+            "en": "Sailcloth is tough enough to withstand strong winds and rain.",
+            "role": "ext",
+            "zh": "帆布足够结实，能够经受强风和雨水。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈseɪlklɒθ/",
+      "us": "/ˈseɪlklɔθ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sailed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "航行；乘船航行（sail 的过去式和过去分词）",
+          "en": "past tense and past participle of sail; traveled by boat or ship"
+        },
+        "sentences": [
+          {
+            "en": "The ship sailed across the sea.",
+            "role": "basic",
+            "zh": "那艘船航行过海。"
+          },
+          {
+            "en": "We sailed to the island early in the morning before the wind became too strong.",
+            "role": "ext",
+            "zh": "我们一大早就乘船去了那座岛，那时风还没有变得太大。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/seɪld/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sailfish": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "旗鱼",
+          "en": "a large, fast-swimming ocean fish with a long pointed bill and a tall sail-like dorsal fin"
+        },
+        "sentences": [
+          {
+            "en": "A sailfish has a long bill and a tall fin.",
+            "role": "basic",
+            "zh": "旗鱼有长长的吻部和高高的背鳍。"
+          },
+          {
+            "en": "The fishermen released the sailfish after taking a quick photo.",
+            "role": "ext",
+            "zh": "渔民们快速拍了一张照片后，把那条旗鱼放回了海里。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseɪlfɪʃ/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sailing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "帆船运动；航行",
+          "en": "the activity or sport of sailing boats; the act of travelling by boat with sails"
+        },
+        "sentences": [
+          {
+            "en": "We went sailing on the lake last weekend.",
+            "role": "basic",
+            "zh": "上周末我们去湖上玩帆船了。"
+          },
+          {
+            "en": "Sailing clubs can encourage outdoor exercise while teaching young people teamwork and respect for marine environments.",
+            "role": "ext",
+            "zh": "帆船俱乐部能鼓励户外锻炼，同时培养年轻人的团队合作精神和对海洋环境的尊重。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseɪ.lɪŋ/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "sailings": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "航行班次；船期",
+          "en": "scheduled departures of ships or boats"
+        },
+        "sentences": [
+          {
+            "en": "There are three sailings to the island every day.",
+            "role": "basic",
+            "zh": "每天有三班船开往那个岛。"
+          },
+          {
+            "en": "Because of the storm, all sailings from the harbor were canceled until the next morning.",
+            "role": "ext",
+            "zh": "由于暴风雨，港口所有船班都取消到第二天早上。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseɪlɪŋz/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sailor": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "水手；海员",
+          "en": "a person who works on a ship, especially one who is not an officer"
+        },
+        "sentences": [
+          {
+            "en": "The sailor works on the big ship.",
+            "role": "basic",
+            "zh": "这名水手在大船上工作。"
+          },
+          {
+            "en": "Modern navigation technology helps sailors avoid dangerous waters, but practical experience remains essential for safety at sea.",
+            "role": "ext",
+            "zh": "现代导航技术帮助海员避开危险水域，但实践经验对海上安全仍至关重要。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈseɪlə/",
+      "us": "/ˈseɪlər/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "sailors": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "水手们；船员们",
+          "en": "people who work on a ship or boat"
+        },
+        "sentences": [
+          {
+            "en": "The sailors are working on the ship.",
+            "role": "basic",
+            "zh": "水手们正在船上工作。"
+          },
+          {
+            "en": "After a long voyage, the sailors were glad to see land again.",
+            "role": "ext",
+            "zh": "经过漫长的航行后，水手们很高兴再次看到陆地。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseɪləz/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sails": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "帆（sail 的复数形式）",
+          "en": "the plural of sail; pieces of cloth that catch the wind to move a boat"
+        },
+        "sentences": [
+          {
+            "en": "The boat has two white sails.",
+            "role": "basic",
+            "zh": "这条船有两面白色的帆。"
+          },
+          {
+            "en": "Strong winds filled the sails and pushed the small boat across the lake.",
+            "role": "ext",
+            "zh": "强风鼓满了帆，把小船推过湖面。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/seɪlz/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "saint": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "圣人；圣徒（尤指基督教中被教会正式封圣的人）",
+          "en": "a holy person, especially one officially recognized by the Christian Church"
+        },
+        "sentences": [
+          {
+            "en": "People remember the kind saint in stories.",
+            "role": "basic",
+            "zh": "人们记得故事中那位善良的圣人。"
+          },
+          {
+            "en": "The church was named after a local saint who helped the poor.",
+            "role": "ext",
+            "zh": "这座教堂以一位帮助穷人的当地圣徒命名。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/seɪnt/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "sainthood": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "圣徒身份；成为圣徒的状态",
+          "en": "the state or status of being a saint"
+        },
+        "sentences": [
+          {
+            "en": "The church celebrated her sainthood after many years.",
+            "role": "basic",
+            "zh": "多年之后，教会庆祝她成为圣徒。"
+          },
+          {
+            "en": "His path to sainthood was marked by decades of service to the poor and sick.",
+            "role": "ext",
+            "zh": "他通往圣徒身份的道路以数十年服务穷人和病人为标志。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseɪnthʊd/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "saintliness": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "圣洁；圣人般的品德",
+          "en": "the quality of being saintly; great holiness or moral goodness"
+        },
+        "sentences": [
+          {
+            "en": "Her saintliness was known to everyone in the village.",
+            "role": "basic",
+            "zh": "她的圣洁品德为村里每个人所知。"
+          },
+          {
+            "en": "Although he was admired for his saintliness, he never claimed to be perfect.",
+            "role": "ext",
+            "zh": "尽管他因圣人般的品德而受人敬仰，但他从不声称自己完美无缺。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseɪntlinəs/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "saintly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "圣洁的；似圣徒的；善良的",
+          "en": "very holy, good, or patient, like a saint"
+        },
+        "sentences": [
+          {
+            "en": "She is a saintly woman who always helps her neighbors.",
+            "role": "basic",
+            "zh": "她是一位善良圣洁的女士，总是帮助邻居。"
+          },
+          {
+            "en": "Despite the long wait, the saintly nurse remained calm and kind to every patient.",
+            "role": "ext",
+            "zh": "尽管等待了很久，那位圣洁的护士仍对每位病人保持冷静和友善。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseɪntli/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "saints": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "圣人；圣徒（saint 的复数形式，尤指被教会正式封圣的人）",
+          "en": "people officially recognized by a church as holy, especially after death; plural of saint"
+        },
+        "sentences": [
+          {
+            "en": "Many churches are named after saints.",
+            "role": "basic",
+            "zh": "许多教堂以圣徒的名字命名。"
+          },
+          {
+            "en": "In the old town, visitors can see paintings of saints on the walls of the cathedral.",
+            "role": "ext",
+            "zh": "在老城区，游客可以看到大教堂墙上的圣徒画像。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/seɪnts/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

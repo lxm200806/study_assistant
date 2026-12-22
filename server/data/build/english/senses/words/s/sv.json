@@ -1,0 +1,57 @@
+{
+  "svalbard": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "斯瓦尔巴群岛（挪威属地，位于北极地区）",
+          "en": "a group of islands in the Arctic belonging to Norway"
+        },
+        "sentences": [
+          {
+            "en": "Svalbard is a group of islands in the Arctic.",
+            "role": "basic",
+            "zh": "斯瓦尔巴群岛是北极地区的一组岛屿。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsvɑːlbɑːrd/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "svelte": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "苗条的；体态优雅的",
+          "en": "slim and graceful in appearance"
+        },
+        "sentences": [
+          {
+            "en": "She looked svelte in her new black dress.",
+            "role": "basic",
+            "zh": "她穿着新的黑色连衣裙，显得苗条优雅。"
+          },
+          {
+            "en": "The dancer's svelte figure made every movement look effortless on stage.",
+            "role": "ext",
+            "zh": "这位舞者苗条优雅的身形让舞台上的每个动作都显得轻松自如。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/svelt/"
+    },
+    "topic": "daily",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "be jealous of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "嫉妒……的；对……感到妒忌的",
+          "en": "feeling unhappy because someone has something you want or because someone has advantages you do not have"
+        },
+        "sentences": [
+          {
+            "en": "She is jealous of her sister's new bike.",
+            "role": "basic",
+            "zh": "她嫉妒姐姐的新自行车。"
+          },
+          {
+            "en": "He is jealous of his colleague's promotion, even though he knows she worked hard for it.",
+            "role": "ext",
+            "zh": "他嫉妒同事升职，尽管他知道她为此付出了很多努力。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ˈdʒeləs əv/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be joined at the hip": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "形影不离；关系极为亲密（常指两人总在一起）",
+          "en": "to be very close to someone and spend almost all your time together"
+        },
+        "sentences": [
+          {
+            "en": "The two sisters are joined at the hip and do everything together.",
+            "role": "basic",
+            "zh": "这对姐妹形影不离，什么事都一起做。"
+          },
+          {
+            "en": "Since they started the project, the manager and her assistant have been joined at the hip, meeting clients and making decisions as a team.",
+            "role": "ext",
+            "zh": "自从项目启动以来，经理和她的助理就形影不离，一起会见客户、共同做决定。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː dʒɔɪnd æt ðə hɪp/",
+      "us": "/bi dʒɔɪnd æt ðə hɪp/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be joined to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "连接；与……相连",
+          "en": "to be connected or attached to something"
+        },
+        "sentences": [
+          {
+            "en": "This bridge is joined to the island.",
+            "role": "basic",
+            "zh": "这座桥与那座岛相连。"
+          },
+          {
+            "en": "The new library is joined to the old building by a glass walkway.",
+            "role": "ext",
+            "zh": "新图书馆通过一条玻璃通道与旧楼相连。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː dʒɔɪnd tuː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be just like": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "与……非常像；简直就像",
+          "en": "to be very similar to someone or something; to be exactly like"
+        },
+        "sentences": [
+          {
+            "en": "Your new bag is just like mine.",
+            "role": "basic",
+            "zh": "你的新包和我的非常像。"
+          },
+          {
+            "en": "The little boy is just like his father when he laughs.",
+            "role": "ext",
+            "zh": "这个小男孩笑起来简直就像他父亲。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː dʒʌst laɪk/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

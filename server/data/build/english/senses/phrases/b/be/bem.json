@@ -1,0 +1,1187 @@
+{
+  "be mad": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "生气；发怒（常与 at/with 连用）",
+          "en": "to be angry or annoyed, often with someone"
+        },
+        "sentences": [
+          {
+            "en": "Don't be mad at me. I didn't break your cup.",
+            "role": "basic",
+            "zh": "别生我的气，我没有打碎你的杯子。"
+          },
+          {
+            "en": "She was mad with her brother for telling everyone her secret.",
+            "role": "ext",
+            "zh": "她因为哥哥把她的秘密告诉了所有人而对他很生气。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː mæd/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be mad at": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对……生气；对……发怒",
+          "en": "to feel angry with someone"
+        },
+        "sentences": [
+          {
+            "en": "Mom is mad at me because I broke her cup.",
+            "role": "basic",
+            "zh": "妈妈生我的气，因为我打碎了她的杯子。"
+          },
+          {
+            "en": "She was still mad at her brother for forgetting to pick her up, even after he apologized.",
+            "role": "ext",
+            "zh": "即使哥哥道了歉，她仍然因为哥哥忘记接她而生气。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː mæd æt/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be mad at sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "生某人的气；对某人恼火",
+          "en": "to be angry or annoyed with someone"
+        },
+        "sentences": [
+          {
+            "en": "My sister is mad at me because I broke her cup.",
+            "role": "basic",
+            "zh": "我妹妹生我的气，因为我打碎了她的杯子。"
+          },
+          {
+            "en": "Don't be mad at him for being late; the traffic was terrible.",
+            "role": "ext",
+            "zh": "别因为他迟到就生他的气，交通糟透了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː mæd æt ˈsʌmbədi/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be made from": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "由……制成；由……做成",
+          "en": "to be made using a particular material or substance"
+        },
+        "sentences": [
+          {
+            "en": "This paper is made from wood.",
+            "role": "basic",
+            "zh": "这种纸是用木头制成的。"
+          },
+          {
+            "en": "The new running shoes are made from recycled plastic bottles.",
+            "role": "ext",
+            "zh": "这款新跑鞋是用回收的塑料瓶制成的。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː meɪd frɒm/",
+      "us": "/biː meɪd frʌm/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be made in": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在…制造；产自…",
+          "en": "to be produced or manufactured in a particular place"
+        },
+        "sentences": [
+          {
+            "en": "This watch was made in Switzerland.",
+            "role": "basic",
+            "zh": "这块手表是瑞士制造的。"
+          },
+          {
+            "en": "The shoes are made in a small factory in Vietnam, and they are sold in many countries.",
+            "role": "ext",
+            "zh": "这些鞋是在越南的一家小工厂制造的，销往许多国家。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː meɪd ɪn/"
+    },
+    "topic": "economy",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be made into": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被制成……；被加工成……",
+          "en": "to be used as material to produce something else"
+        },
+        "sentences": [
+          {
+            "en": "The old wood can be made into a small table.",
+            "role": "basic",
+            "zh": "这些旧木头可以被制成一张小桌子。"
+          },
+          {
+            "en": "Recycled plastic bottles can be made into new clothes, which helps reduce waste.",
+            "role": "ext",
+            "zh": "回收的塑料瓶可以被制成新衣服，这有助于减少浪费。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː meɪd ˈɪntuː/"
+    },
+    "topic": "environment",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be made of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "由……制成",
+          "en": "made from a particular material or substance"
+        },
+        "sentences": [
+          {
+            "en": "This table is made of wood.",
+            "role": "basic",
+            "zh": "这张桌子是木头做的。"
+          },
+          {
+            "en": "The bridge is made of steel and concrete, so it can support heavy traffic.",
+            "role": "ext",
+            "zh": "这座桥由钢和混凝土制成，因此能够承受繁重的交通。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː meɪd əv/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be made of chocolate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "由巧克力制成",
+          "en": "made from chocolate"
+        },
+        "sentences": [
+          {
+            "en": "This rabbit is made of chocolate.",
+            "role": "basic",
+            "zh": "这只兔子是由巧克力制成的。"
+          },
+          {
+            "en": "The cake looks like a real car, but it is made of chocolate.",
+            "role": "ext",
+            "zh": "这个蛋糕看起来像一辆真车，但它是由巧克力制成的。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈmeɪd ʌv ˈtʃɒklɪt/",
+      "us": "/biː ˈmeɪd ʌv ˈtʃɑːklɪt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be made of cotton": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "由棉花制成",
+          "en": "made from cotton"
+        },
+        "sentences": [
+          {
+            "en": "This shirt is made of cotton.",
+            "role": "basic",
+            "zh": "这件衬衫是棉质的。"
+          },
+          {
+            "en": "The towels in this hotel are made of cotton, so they feel soft and dry quickly.",
+            "role": "ext",
+            "zh": "这家酒店的毛巾是棉质的，所以摸起来柔软，而且干得快。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː meɪd ɒv ˈkɒtn/",
+      "us": "/biː meɪd əv ˈkɑːtn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be made of pumpkins": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "由南瓜制成",
+          "en": "made from pumpkins"
+        },
+        "sentences": [
+          {
+            "en": "This soup is made of pumpkins.",
+            "role": "basic",
+            "zh": "这汤是用南瓜做的。"
+          },
+          {
+            "en": "The lanterns at the festival were made of pumpkins, not plastic.",
+            "role": "ext",
+            "zh": "节日上的灯笼是用南瓜做的，不是塑料的。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈmeɪd ɒv ˈpʌmpkɪnz/",
+      "us": "/biː ˈmeɪd ʌv ˈpʌmpkɪnz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be made of silk": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "由丝绸制成",
+          "en": "made from silk"
+        },
+        "sentences": [
+          {
+            "en": "This dress is made of silk.",
+            "role": "basic",
+            "zh": "这条连衣裙是由丝绸制成的。"
+          },
+          {
+            "en": "The scarf she bought in Hangzhou is made of silk and feels very soft.",
+            "role": "ext",
+            "zh": "她在杭州买的那条围巾是由丝绸制成的，摸起来非常柔软。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː meɪd əv sɪlk/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be made out of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用…制成；由…制成",
+          "en": "to be made from a particular material or substance"
+        },
+        "sentences": [
+          {
+            "en": "This box is made out of old paper.",
+            "role": "basic",
+            "zh": "这个盒子是用旧纸做的。"
+          },
+          {
+            "en": "The bridge is made out of steel and concrete, so it can carry heavy traffic.",
+            "role": "ext",
+            "zh": "这座桥由钢和混凝土建成，因此能承受繁重的交通。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː meɪd aʊt əv/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be made to do sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被迫做某事；被要求做某事",
+          "en": "to be forced or required to do something"
+        },
+        "sentences": [
+          {
+            "en": "The children were made to wash their hands before dinner.",
+            "role": "basic",
+            "zh": "孩子们被要求饭前洗手。"
+          },
+          {
+            "en": "After the accident, the driver was made to take a new driving test.",
+            "role": "ext",
+            "zh": "事故发生后，那名司机被要求重新参加驾驶考试。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː meɪd tuː duː ˈsʌmθɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be made up of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "由……构成；由……组成",
+          "en": "to consist of or be formed from particular parts or members"
+        },
+        "sentences": [
+          {
+            "en": "The team is made up of five students.",
+            "role": "basic",
+            "zh": "这个团队由五名学生组成。"
+          },
+          {
+            "en": "The committee is made up of representatives from several local organizations.",
+            "role": "ext",
+            "zh": "该委员会由来自几个地方组织的代表组成。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː meɪd ʌp əv/"
+    },
+    "topic": "uncategorized",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be make of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "由……制成",
+          "en": "to be made from a particular material or substance"
+        },
+        "sentences": [
+          {
+            "en": "This table is made of wood.",
+            "role": "basic",
+            "zh": "这张桌子是木头做的。"
+          },
+          {
+            "en": "The bridge is made of steel and concrete, so it can support heavy traffic.",
+            "role": "ext",
+            "zh": "这座桥由钢和混凝土制成，因此能够承受繁重的交通。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈmeɪd əv/",
+      "us": "/bi ˈmeɪd əv/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be marked with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "标有；带有……标记",
+          "en": "to have a mark, sign, or label on it"
+        },
+        "sentences": [
+          {
+            "en": "The box is marked with a red star.",
+            "role": "basic",
+            "zh": "这个盒子上标有一颗红星。"
+          },
+          {
+            "en": "All the files in this folder are marked with the date they were created.",
+            "role": "ext",
+            "zh": "这个文件夹里的所有文件都标有创建日期。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː mɑːkt wɪð/",
+      "us": "/biː mɑːrkt wɪð/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be married": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "已婚的；结婚",
+          "en": "having a husband or wife; in the state of being married"
+        },
+        "sentences": [
+          {
+            "en": "They are married.",
+            "role": "basic",
+            "zh": "他们结婚了。"
+          },
+          {
+            "en": "My parents have been married for thirty years.",
+            "role": "ext",
+            "zh": "我父母已经结婚三十年了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ˈmærid/"
+    },
+    "topic": "society",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be married to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "与……结婚；是……的配偶",
+          "en": "to have someone as one's husband or wife; to be in a marriage with someone"
+        },
+        "sentences": [
+          {
+            "en": "She is married to a teacher.",
+            "role": "basic",
+            "zh": "她嫁给了一位老师。"
+          },
+          {
+            "en": "After living abroad for years, he is now married to a local doctor and has settled in the town.",
+            "role": "ext",
+            "zh": "在国外生活多年后，他现在与当地一位医生结了婚，并在这个小镇安顿下来。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bi ˈmærid tə/"
+    },
+    "topic": "society",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be married to sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "与某人结婚；嫁给某人；娶某人",
+          "en": "to have someone as one's husband or wife"
+        },
+        "sentences": [
+          {
+            "en": "She is married to a teacher.",
+            "role": "basic",
+            "zh": "她嫁给了一位老师。"
+          },
+          {
+            "en": "My cousin has been married to her husband for ten years.",
+            "role": "ext",
+            "zh": "我表姐和她丈夫已经结婚十年了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ˈmærid tuː ˈsʌmbədi/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be married to sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "专心投入于某事；与某事紧密结合",
+          "en": "to be very devoted to or closely involved with something"
+        },
+        "sentences": [
+          {
+            "en": "She is married to her work.",
+            "role": "basic",
+            "zh": "她一心扑在工作上。"
+          },
+          {
+            "en": "As a scientist, he is married to his research and rarely takes a holiday.",
+            "role": "ext",
+            "zh": "作为一名科学家，他全身心投入研究，很少休假。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bi ˈmærid tuː ˈsʌmθɪŋ/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be married with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "已婚并育有（孩子）；已婚并拥有……",
+          "en": "to be married and have (children or something specified)"
+        },
+        "sentences": [
+          {
+            "en": "She is married with two children.",
+            "role": "basic",
+            "zh": "她已婚，有两个孩子。"
+          },
+          {
+            "en": "He is married with a son and a daughter, and he often talks about how busy family life is.",
+            "role": "ext",
+            "zh": "他已婚，有一个儿子和一个女儿，他经常谈起家庭生活有多忙。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ˈmærid wɪð/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be mean to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对……刻薄；对……不友善",
+          "en": "to treat someone in an unkind or unfair way"
+        },
+        "sentences": [
+          {
+            "en": "Don't be mean to your little brother.",
+            "role": "basic",
+            "zh": "不要对你弟弟刻薄。"
+          },
+          {
+            "en": "Some classmates were mean to him because he was new at school.",
+            "role": "ext",
+            "zh": "有些同学因为他是新来的就对他不友善。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː miːn tə/",
+      "us": "/bi min tə/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be mean to sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对某人刻薄；对某人不友善",
+          "en": "to treat someone in an unkind or cruel way"
+        },
+        "sentences": [
+          {
+            "en": "Don't be mean to your little brother.",
+            "role": "basic",
+            "zh": "不要对你弟弟刻薄。"
+          },
+          {
+            "en": "It was mean of him to laugh at her mistake in front of everyone.",
+            "role": "ext",
+            "zh": "他当众嘲笑她的错误，真是太刻薄了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː miːn tuː ˈsʌmbədi/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be meant for": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "为……而准备；注定属于",
+          "en": "intended or designed for someone or something"
+        },
+        "sentences": [
+          {
+            "en": "This gift is meant for my little sister.",
+            "role": "basic",
+            "zh": "这份礼物是给我妹妹的。"
+          },
+          {
+            "en": "The new training program is meant for employees who want to improve their management skills.",
+            "role": "ext",
+            "zh": "这个新的培训项目是为想要提高管理技能的员工准备的。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ment fə(r)/",
+      "us": "/biː ment fər/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be meant to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "本意是；旨在；应该",
+          "en": "to be intended or expected to do something"
+        },
+        "sentences": [
+          {
+            "en": "This sign is meant to help visitors.",
+            "role": "basic",
+            "zh": "这个标志是为了帮助游客的。"
+          },
+          {
+            "en": "The new rules are meant to protect workers, not to make their jobs harder.",
+            "role": "ext",
+            "zh": "这些新规定旨在保护工人，而不是让他们的工作更难。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ment tuː/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be meant to do": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "应该做；本意是；注定要",
+          "en": "to be intended or expected to do something; to be supposed to do something"
+        },
+        "sentences": [
+          {
+            "en": "You are meant to turn off the lights when you leave.",
+            "role": "basic",
+            "zh": "你离开时应该关灯。"
+          },
+          {
+            "en": "The new rules are meant to protect students, not to make their lives harder.",
+            "role": "ext",
+            "zh": "这些新规定本意是保护学生，而不是让他们的生活更艰难。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ment tə duː/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be meant to do sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "应该做某事；本打算做某事",
+          "en": "to be intended or expected to do something"
+        },
+        "sentences": [
+          {
+            "en": "These books are meant to help children learn to read.",
+            "role": "basic",
+            "zh": "这些书是用来帮助儿童学习阅读的。"
+          },
+          {
+            "en": "The new rules are meant to protect workers, but some people think they are too strict.",
+            "role": "ext",
+            "zh": "这些新规定旨在保护工人，但有些人认为它们过于严格。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ment tuː duː ˈsʌmθɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be measured in": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "以……为单位计量；用……来衡量",
+          "en": "to be expressed or quantified using a particular unit or standard"
+        },
+        "sentences": [
+          {
+            "en": "The length of the room is measured in meters.",
+            "role": "basic",
+            "zh": "这个房间的长度以米为单位计量。"
+          },
+          {
+            "en": "In this study, economic progress is measured in terms of household income rather than GDP alone.",
+            "role": "ext",
+            "zh": "在这项研究中，经济进步是以家庭收入而非仅以国内生产总值来衡量的。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈmeʒəd ɪn/",
+      "us": "/biː ˈmeʒərd ɪn/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be misled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被误导；受到错误引导",
+          "en": "to be given wrong information or a wrong idea, so that you believe or do something incorrect"
+        },
+        "sentences": [
+          {
+            "en": "I was misled by the wrong sign and went the wrong way.",
+            "role": "basic",
+            "zh": "我被错误的指示牌误导，走错了路。"
+          },
+          {
+            "en": "Many consumers were misled by the advertisement into thinking the product was completely natural.",
+            "role": "ext",
+            "zh": "许多消费者被广告误导，以为该产品完全是天然的。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː mɪsˈled/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be missing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "丢失的；失踪的；缺少的",
+          "en": "lost, absent, or not present"
+        },
+        "sentences": [
+          {
+            "en": "My keys are missing.",
+            "role": "basic",
+            "zh": "我的钥匙不见了。"
+          },
+          {
+            "en": "The police are looking for a missing child.",
+            "role": "ext",
+            "zh": "警方正在寻找一名失踪儿童。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ˈmɪsɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be misunderstood": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被误解",
+          "en": "to be understood incorrectly or wrongly"
+        },
+        "sentences": [
+          {
+            "en": "I often feel misunderstood by my classmates.",
+            "role": "basic",
+            "zh": "我常常觉得被同学们误解。"
+          },
+          {
+            "en": "Her quiet manner is easily misunderstood as unfriendliness.",
+            "role": "ext",
+            "zh": "她安静的性格很容易被误解为不友好。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bi ˌmɪsʌndəˈstʊd/",
+      "us": "/bi ˌmɪsʌndərˈstʊd/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be mixed with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "与……混合；与……有关联（常指与不好的人或事物）",
+          "en": "to be combined with something; to be associated with someone or something, often undesirable"
+        },
+        "sentences": [
+          {
+            "en": "The paint is mixed with water.",
+            "role": "basic",
+            "zh": "这种颜料和水混合在一起。"
+          },
+          {
+            "en": "His name has been mixed with several scandals in the past few years.",
+            "role": "ext",
+            "zh": "过去几年里，他的名字与几起丑闻联系在了一起。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː mɪkst wɪð/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be modelled after": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "根据…模仿；仿造",
+          "en": "to be copied or designed based on something else"
+        },
+        "sentences": [
+          {
+            "en": "The new library is modelled after an old castle.",
+            "role": "basic",
+            "zh": "这座新图书馆是仿照一座古堡建造的。"
+          },
+          {
+            "en": "The city's new park is modelled after a famous garden in Japan, with a pond and a small bridge.",
+            "role": "ext",
+            "zh": "这座城市的新公园是仿照日本一座著名花园设计的，里面有一个池塘和一座小桥。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈmɒd(ə)ld ˈɑːftə(r)/",
+      "us": "/biː ˈmɑːd(ə)ld ˈæftər/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be more about": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "主要是关于；更侧重于",
+          "en": "to be mainly about or more concerned with something"
+        },
+        "sentences": [
+          {
+            "en": "This book is more about friendship than adventure.",
+            "role": "basic",
+            "zh": "这本书主要是关于友谊，而不是冒险。"
+          },
+          {
+            "en": "The meeting was more about finding a practical solution than blaming anyone.",
+            "role": "ext",
+            "zh": "这次会议更侧重于找到切实可行的解决办法，而不是责怪任何人。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bi ˈmɔːr əˈbaʊt/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be more likely to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更可能；更有可能",
+          "en": "more probable; having a greater chance of happening"
+        },
+        "sentences": [
+          {
+            "en": "People who exercise are more likely to stay healthy.",
+            "role": "basic",
+            "zh": "经常锻炼的人更有可能保持健康。"
+          },
+          {
+            "en": "Students who ask questions in class are more likely to understand the lesson.",
+            "role": "ext",
+            "zh": "在课堂上提问的学生更有可能理解课程内容。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː mɔː ˈlaɪkli tuː/",
+      "us": "/biː mɔːr ˈlaɪkli tuː/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be more likely to do": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更有可能做某事",
+          "en": "to be more likely to do something; to have a greater chance of doing something"
+        },
+        "sentences": [
+          {
+            "en": "People who exercise regularly are more likely to sleep well.",
+            "role": "basic",
+            "zh": "经常锻炼的人更有可能睡得好。"
+          },
+          {
+            "en": "Students who ask questions in class are more likely to understand the material deeply.",
+            "role": "ext",
+            "zh": "在课堂上提问的学生更有可能深入理解所学内容。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː mɔː(r) ˈlaɪkli tuː duː/",
+      "us": "/biː ˈmɔːr ˈlaɪkli tuː duː/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be most popular with the customers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最受顾客欢迎",
+          "en": "to be liked or chosen by customers more than anything else"
+        },
+        "sentences": [
+          {
+            "en": "This cake is most popular with the customers.",
+            "role": "basic",
+            "zh": "这款蛋糕最受顾客欢迎。"
+          },
+          {
+            "en": "The new coffee flavor is most popular with the customers during the morning rush.",
+            "role": "ext",
+            "zh": "在早高峰时段，这款新口味咖啡最受顾客欢迎。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈməʊst ˈpɒpjʊlə(r) wɪð ðə ˈkʌstəməz/",
+      "us": "/biː ˈmoʊst ˈpɑːpjələr wɪð ðə ˈkʌstəmərz/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be moved by": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被…感动；因…而感动",
+          "en": "to feel emotional or touched because of someone or something"
+        },
+        "sentences": [
+          {
+            "en": "I was moved by her kind words.",
+            "role": "basic",
+            "zh": "她善意的话语让我很感动。"
+          },
+          {
+            "en": "Many people were moved by the story of the young doctor who stayed at the hospital for days.",
+            "role": "ext",
+            "zh": "许多人被那位连续几天留在医院的年轻医生的故事感动了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː muːvd baɪ/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "be moved to tears": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "感动得落泪；因深受感动而流泪",
+          "en": "to feel so emotionally touched that one cries"
+        },
+        "sentences": [
+          {
+            "en": "She was moved to tears by the story.",
+            "role": "basic",
+            "zh": "她被这个故事感动得落泪了。"
+          },
+          {
+            "en": "Many in the audience were moved to tears when the old soldier spoke about his fallen friends.",
+            "role": "ext",
+            "zh": "当那位老兵谈起牺牲的战友时，许多观众都感动得落泪了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈmuːvd tuː tɪəz/",
+      "us": "/biː ˈmuːvd tuː tɪrz/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

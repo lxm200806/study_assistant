@@ -1,0 +1,32 @@
+{
+  "diy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自己动手做；DIY（do-it-yourself）",
+          "en": "the activity of making or repairing things yourself instead of paying someone else to do it"
+        },
+        "sentences": [
+          {
+            "en": "My dad likes DIY, so he often fixes things at home.",
+            "role": "basic",
+            "zh": "我爸爸喜欢自己动手，所以他经常在家修东西。"
+          },
+          {
+            "en": "The shop sells DIY tools and materials for people who want to decorate their own homes.",
+            "role": "ext",
+            "zh": "这家商店出售供人们自己装修房屋使用的DIY工具和材料。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdiː aɪ ˈwaɪ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

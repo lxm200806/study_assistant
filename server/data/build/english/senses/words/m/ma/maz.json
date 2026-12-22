@@ -1,0 +1,62 @@
+{
+  "maze": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "迷宫；错综复杂的曲径",
+          "en": "a network of paths designed so that it is difficult to find the way out"
+        },
+        "sentences": [
+          {
+            "en": "The children got lost in the maze.",
+            "role": "basic",
+            "zh": "孩子们在迷宫里迷路了。"
+          },
+          {
+            "en": "The garden maze was so confusing that we needed a map to find our way out.",
+            "role": "ext",
+            "zh": "花园迷宫太复杂了，我们需要地图才能找到出口。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/meɪz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mazes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "迷宫（maze 的复数形式）",
+          "en": "plural of maze: networks of paths or passages designed to be difficult to find a way through"
+        },
+        "sentences": [
+          {
+            "en": "The children got lost in the mazes at the park.",
+            "role": "basic",
+            "zh": "孩子们在公园的迷宫里迷路了。"
+          },
+          {
+            "en": "The garden is famous for its carefully designed mazes, which attract visitors from all over the country.",
+            "role": "ext",
+            "zh": "这座花园以其精心设计的迷宫而闻名，吸引了来自全国各地的游客。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/meɪz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

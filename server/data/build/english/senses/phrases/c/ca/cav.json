@@ -1,0 +1,153 @@
+{
+  "cave ceiling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "洞顶；洞穴顶部",
+          "en": "the top inner surface of a cave"
+        },
+        "sentences": [
+          {
+            "en": "Water dripped from the cave ceiling.",
+            "role": "basic",
+            "zh": "水从洞顶滴下来。"
+          },
+          {
+            "en": "The guide shone a light on the cave ceiling to show the bats.",
+            "role": "ext",
+            "zh": "导游用手电照向洞顶，让游客看那些蝙蝠。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/keɪv ˈsiːlɪŋ/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cave house": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "窑洞；洞穴住宅",
+          "en": "a house built into or inside a cave or hillside"
+        },
+        "sentences": [
+          {
+            "en": "They live in a cave house in the north of China.",
+            "role": "basic",
+            "zh": "他们住在中国北方的一座窑洞里。"
+          },
+          {
+            "en": "Many cave houses in the region have been repaired and turned into small hotels for visitors.",
+            "role": "ext",
+            "zh": "该地区的许多窑洞经过修缮，被改造成了供游客入住的小旅馆。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/keɪv haʊs/"
+    },
+    "topic": "city",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "caveat emptor": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "买主自负其责；货物售出，概不退换",
+          "en": "the principle that the buyer is responsible for checking the quality of goods before buying"
+        },
+        "sentences": [
+          {
+            "en": "The sign in the shop says caveat emptor, so check the goods carefully before you buy.",
+            "role": "basic",
+            "zh": "商店里的牌子写着“买主自负其责”，所以购买前要仔细检查商品。"
+          },
+          {
+            "en": "In second-hand car sales, caveat emptor often applies, which is why buyers should have the vehicle inspected first.",
+            "role": "ext",
+            "zh": "在二手车交易中，往往适用“买主自负其责”的原则，因此买家应先请人检查车辆。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌkæviæt ˈemptɔː(r)/",
+      "us": "/ˌkæviæt ˈemptɔːr/"
+    },
+    "topic": "economy",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cavity wall": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "空心墙，夹层墙（由两层墙体及中间空腔构成，常用于保温或隔音）",
+          "en": "a wall made of two layers with a hollow space between them, used for insulation or soundproofing"
+        },
+        "sentences": [
+          {
+            "en": "The house has cavity walls to keep it warm in winter.",
+            "role": "basic",
+            "zh": "这栋房子有夹层墙，冬天能保暖。"
+          },
+          {
+            "en": "Insulating the cavity wall reduced the family's heating bills significantly.",
+            "role": "ext",
+            "zh": "给夹层墙加装保温层后，这家的取暖费用明显降低了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkævəti wɔːl/"
+    },
+    "topic": "city",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cavity walls": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "空心墙（由两层墙体及中间空腔构成的墙）",
+          "en": "walls built with two layers and an empty space between them"
+        },
+        "sentences": [
+          {
+            "en": "Cavity walls help keep houses warm.",
+            "role": "basic",
+            "zh": "空心墙有助于让房屋保持温暖。"
+          },
+          {
+            "en": "The builder explained that cavity walls can reduce heat loss and help prevent damp from reaching the inside of the house.",
+            "role": "ext",
+            "zh": "建筑工人解释说，空心墙可以减少热量流失，并有助于防止潮气进入屋内。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkævəti wɔːlz/"
+    },
+    "topic": "city",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

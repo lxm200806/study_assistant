@@ -1,0 +1,977 @@
+{
+  "poo": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大便；（儿语）屎",
+          "en": "solid waste from the body; a child's word for feces"
+        },
+        "sentences": [
+          {
+            "en": "The baby has poo in his diaper.",
+            "role": "basic",
+            "zh": "宝宝的尿布里有大便。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "拉大便；排便",
+          "en": "to pass solid waste from the body; used especially by or to children"
+        },
+        "sentences": [
+          {
+            "en": "The puppy pooed on the floor.",
+            "role": "basic",
+            "zh": "小狗在地板上拉了大便。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/puː/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pooch": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "狗（口语，常指宠物狗）",
+          "en": "a dog, especially a pet dog (informal)"
+        },
+        "sentences": [
+          {
+            "en": "My pooch loves to play in the park.",
+            "role": "basic",
+            "zh": "我的狗喜欢在公园里玩。"
+          },
+          {
+            "en": "The little pooch waited by the door until its owner came home.",
+            "role": "ext",
+            "zh": "那只小狗在门口等着，直到主人回家。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/puːtʃ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pooches": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小狗（非正式用语，pooch 的复数形式）",
+          "en": "dogs, especially small or pet dogs, used informally"
+        },
+        "sentences": [
+          {
+            "en": "The two pooches are sleeping by the door.",
+            "role": "basic",
+            "zh": "那两只小狗正睡在门边。"
+          },
+          {
+            "en": "Every morning, the old man walks his pooches around the park before breakfast.",
+            "role": "ext",
+            "zh": "每天早晨，这位老人在早饭前带着他的小狗们在公园里散步。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/puːtʃɪz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "poodle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "贵宾犬；贵妇犬",
+          "en": "a dog with thick curly hair, often kept as a pet"
+        },
+        "sentences": [
+          {
+            "en": "My aunt has a small poodle.",
+            "role": "basic",
+            "zh": "我姑姑有一只小贵宾犬。"
+          },
+          {
+            "en": "The poodle waited patiently outside the shop while its owner bought some bread.",
+            "role": "ext",
+            "zh": "主人买面包时，那只贵宾犬在店外耐心地等着。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpuːdl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "poodles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "贵宾犬（poodle 的复数形式）",
+          "en": "the plural form of poodle, a breed of dog with curly hair"
+        },
+        "sentences": [
+          {
+            "en": "The poodles are playing in the park.",
+            "role": "basic",
+            "zh": "这些贵宾犬正在公园里玩耍。"
+          },
+          {
+            "en": "She takes her two poodles to the groomer every month.",
+            "role": "ext",
+            "zh": "她每个月都带她的两只贵宾犬去美容。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpuːdlz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "poof": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "噗（表示突然消失或出现的声音）",
+          "en": "used to represent a sudden puff or a sudden disappearance"
+        },
+        "sentences": [
+          {
+            "en": "Poof! The rabbit disappeared from the hat.",
+            "role": "basic",
+            "zh": "噗！兔子从帽子里消失了。"
+          },
+          {
+            "en": "With a loud poof, the magician made the whole box vanish.",
+            "role": "ext",
+            "zh": "随着一声响亮的“噗”，魔术师让整个箱子消失了。"
+          }
+        ],
+        "pos": "interj."
+      },
+      {
+        "meaning": {
+          "zh": "噗的一声；突然消失",
+          "en": "a sudden puff of air or smoke, or a sudden disappearance"
+        },
+        "sentences": [
+          {
+            "en": "There was a poof of smoke, and then nothing.",
+            "role": "basic",
+            "zh": "冒出一股烟，然后什么也没有了。"
+          },
+          {
+            "en": "The old car went off with a poof and a cloud of dust.",
+            "role": "ext",
+            "zh": "那辆旧车“噗”地一声开走了，扬起一片尘土。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pʊf/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "poofs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（poof 的复数）噗的一声；蓬松的发髻（非正式）",
+          "en": "plural of poof: a sudden puffing sound; a puffy hairstyle (informal)"
+        },
+        "sentences": [
+          {
+            "en": "The magician disappeared in a cloud of smoke with three loud poofs.",
+            "role": "basic",
+            "zh": "魔术师伴随着三声“噗”的响声，在一团烟雾中消失了。"
+          },
+          {
+            "en": "She wore her hair in two neat poofs for the party.",
+            "role": "ext",
+            "zh": "她参加聚会时把头发梳成了两个整齐的蓬松发髻。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "（英式俚语，冒犯性）对男同性恋者的蔑称",
+          "en": "(British slang, offensive) a derogatory term for a gay man"
+        },
+        "sentences": [
+          {
+            "en": "The word 'poofs' is an offensive slang term and should not be used.",
+            "role": "basic",
+            "zh": "“poofs”是一个冒犯性的俚语词，不应使用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/puːfs/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "poofter": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（英式俚语，冒犯性）男同性恋者；对男同性恋者的侮辱性称呼",
+          "en": "an offensive British slang term for a gay man"
+        },
+        "sentences": [
+          {
+            "en": "The word \"poofter\" is an insult and should not be used.",
+            "role": "basic",
+            "zh": "“poofter”是一个侮辱性词语，不应使用。"
+          },
+          {
+            "en": "In a discussion about respectful language, the teacher explained why \"poofter\" is considered offensive.",
+            "role": "ext",
+            "zh": "在关于尊重性语言的讨论中，老师解释了为什么“poofter”被视为冒犯性用语。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpʊftə(r)/",
+      "us": "/ˈpʊftər/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "poofters": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（英式英语，冒犯性俚语）男同性恋者（复数）",
+          "en": "plural of 'poofter', an offensive British slang term for a gay man"
+        },
+        "sentences": [
+          {
+            "en": "The word \"poofters\" is an offensive slang term and should not be used.",
+            "role": "basic",
+            "zh": "“poofters”是一个冒犯性的俚语词，不应使用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpʊftəz/",
+      "us": "/ˈpʊftərz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "poofy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蓬松的；鼓胀的",
+          "en": "soft, full, and puffed up in shape"
+        },
+        "sentences": [
+          {
+            "en": "She wore a poofy pink dress to the party.",
+            "role": "basic",
+            "zh": "她穿着一条蓬松的粉色连衣裙去参加聚会。"
+          },
+          {
+            "en": "The baker's poofy bread looked soft and fresh, so we bought two loaves.",
+            "role": "ext",
+            "zh": "面包师做的面包蓬松柔软，看起来很新鲜，所以我们买了两条。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpuːfi/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pooh-pooh": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "轻视；蔑视；对……不以为然",
+          "en": "to dismiss or treat something as unimportant or foolish"
+        },
+        "sentences": [
+          {
+            "en": "Don't pooh-pooh his idea before you hear it.",
+            "role": "basic",
+            "zh": "在听他说完之前，别对他的想法不以为然。"
+          },
+          {
+            "en": "Some critics pooh-poohed the plan as unrealistic, but it later proved successful.",
+            "role": "ext",
+            "zh": "一些批评者曾轻视该计划，认为它不切实际，但后来证明它是成功的。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌpuː ˈpuː/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pooh-poohed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "轻视，嘲笑；对……不以为然",
+          "en": "to treat an idea, suggestion, or person as silly or unimportant"
+        },
+        "sentences": [
+          {
+            "en": "She pooh-poohed my idea, but it was actually quite good.",
+            "role": "basic",
+            "zh": "她对我的想法不以为然，但其实那个想法相当不错。"
+          },
+          {
+            "en": "The manager pooh-poohed the young engineer's proposal, only to see it succeed a year later.",
+            "role": "ext",
+            "zh": "经理对那位年轻工程师的提议嗤之以鼻，结果一年后却看到它成功了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌpuːˈpuːd/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pooh-poohing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "轻蔑地否认或贬低",
+          "en": "to dismiss or belittle something as unimportant or foolish"
+        },
+        "sentences": [
+          {
+            "en": "He kept pooh-poohing my idea, but I still think it could work.",
+            "role": "basic",
+            "zh": "他一直在贬低我的想法，但我仍然认为它可能行得通。"
+          },
+          {
+            "en": "By pooh-poohing the early warnings, the company left itself unprepared for the crisis.",
+            "role": "ext",
+            "zh": "公司对早期警告嗤之以鼻，结果在危机来临时毫无准备。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌpuː ˈpuːɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pooh-poohs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "轻视，不屑一顾（尤指以轻蔑的言语或态度对待）",
+          "en": "to dismiss or treat something as unimportant or unworthy of serious attention"
+        },
+        "sentences": [
+          {
+            "en": "He pooh-poohs every new idea before even hearing it.",
+            "role": "basic",
+            "zh": "他甚至还没听完就轻视每一个新想法。"
+          },
+          {
+            "en": "The manager pooh-poohed the staff's concerns about the new schedule, which only made them more frustrated.",
+            "role": "ext",
+            "zh": "经理对员工关于新排班的担忧不屑一顾，这只会让他们更加沮丧。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌpuː ˈpuːz/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pool": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "游泳池",
+          "en": "a place filled with water for swimming"
+        },
+        "sentences": [
+          {
+            "en": "We swim in the pool.",
+            "role": "basic",
+            "zh": "我们在游泳池里游泳。"
+          },
+          {
+            "en": "The hotel has a large outdoor pool.",
+            "role": "ext",
+            "zh": "这家酒店有一个大型室外游泳池。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "集中（资源、资金等）",
+          "en": "to collect and share resources, money, etc. for a common purpose"
+        },
+        "sentences": [
+          {
+            "en": "Small businesses can pool their resources to purchase equipment that would otherwise be too expensive.",
+            "role": "ext",
+            "zh": "小企业可以集中资源，购买单独承担会过于昂贵的设备。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/puːl/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "pooled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "汇集的；合并的",
+          "en": "combined or shared by several people or groups"
+        },
+        "sentences": [
+          {
+            "en": "The pooled money was used to buy books for the class.",
+            "role": "basic",
+            "zh": "汇集起来的钱被用来给班级买书。"
+          },
+          {
+            "en": "The pooled results from the two studies showed a clear improvement.",
+            "role": "ext",
+            "zh": "两项研究汇集起来的结果显示出明显的改善。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/puːld/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pooling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "集中；汇集；共享（资源、资金等）",
+          "en": "the act of combining resources, money, or information so they can be shared or used together"
+        },
+        "sentences": [
+          {
+            "en": "Pooling the money helped the small team buy the equipment.",
+            "role": "basic",
+            "zh": "把钱集中起来帮助这个小团队买到了设备。"
+          },
+          {
+            "en": "The pooling of resources across departments reduced costs and improved efficiency.",
+            "role": "ext",
+            "zh": "跨部门集中资源降低了成本并提高了效率。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "池化（计算机领域，常指将相邻数据合并为更少特征的操作）",
+          "en": "(computing) an operation that combines nearby values into fewer features, often used in neural networks"
+        },
+        "sentences": [
+          {
+            "en": "Pooling reduces the size of the data in the network.",
+            "role": "basic",
+            "zh": "池化会减小网络中数据的规模。"
+          },
+          {
+            "en": "In image processing, pooling helps the model focus on the most important features.",
+            "role": "ext",
+            "zh": "在图像处理中，池化有助于模型关注最重要的特征。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpuːlɪŋ/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pools": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "水池；游泳池（pool 的复数）",
+          "en": "plural of pool; areas of water, especially swimming pools"
+        },
+        "sentences": [
+          {
+            "en": "The hotel has two swimming pools.",
+            "role": "basic",
+            "zh": "这家酒店有两个游泳池。"
+          },
+          {
+            "en": "After the heavy rain, water pools formed on the road.",
+            "role": "ext",
+            "zh": "大雨过后，路面上形成了水洼。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/puːlz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "poop": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（口语）粪便；屎",
+          "en": "solid waste from the body; feces (informal)"
+        },
+        "sentences": [
+          {
+            "en": "The dog left poop on the sidewalk.",
+            "role": "basic",
+            "zh": "狗在人行道上拉了屎。"
+          },
+          {
+            "en": "Please clean up your dog's poop after it goes to the bathroom.",
+            "role": "ext",
+            "zh": "狗方便完后，请清理它的粪便。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "（口语）拉屎；排便",
+          "en": "to pass solid waste from the body (informal)"
+        },
+        "sentences": [
+          {
+            "en": "The baby pooped in his diaper.",
+            "role": "basic",
+            "zh": "宝宝在尿布里拉屎了。"
+          },
+          {
+            "en": "Our puppy pooped on the carpet again, so we had to clean it up.",
+            "role": "ext",
+            "zh": "我们的小狗又在地毯上拉屎了，所以我们只好把它清理干净。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "（老式帆船的）艉楼",
+          "en": "the raised deck at the stern of an old sailing ship"
+        },
+        "sentences": [
+          {
+            "en": "The captain stood on the poop and looked out to sea.",
+            "role": "basic",
+            "zh": "船长站在艉楼上眺望大海。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/puːp/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pooped": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "筋疲力尽的；疲惫不堪的",
+          "en": "very tired; exhausted"
+        },
+        "sentences": [
+          {
+            "en": "I was pooped after the long walk.",
+            "role": "basic",
+            "zh": "走了很长的路后，我累坏了。"
+          },
+          {
+            "en": "After working all day and then cooking dinner, she was completely pooped.",
+            "role": "ext",
+            "zh": "工作了一整天又做了晚饭后，她彻底累坏了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/puːpt/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "poops": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "粪便（poop 的复数；非正式，尤指儿童的或用于幽默语境）",
+          "en": "plural of poop; feces, especially a child's, used informally or humorously"
+        },
+        "sentences": [
+          {
+            "en": "The baby's poops are soft and yellow.",
+            "role": "basic",
+            "zh": "宝宝的粪便又软又黄。"
+          },
+          {
+            "en": "The vet asked how often the puppy poops and whether the poops look normal.",
+            "role": "ext",
+            "zh": "兽医问小狗多久排便一次，以及粪便看起来是否正常。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/puːps/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "poor": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "贫穷的，贫困的",
+          "en": "having very little money and few possessions"
+        },
+        "sentences": [
+          {
+            "en": "The poor kitten is wet and cold.",
+            "role": "basic",
+            "zh": "这户贫困家庭几乎买不起新鲜蔬菜。"
+          },
+          {
+            "en": "Poor public transport can limit employment opportunities for people living far from major urban centres.",
+            "role": "ext",
+            "zh": "公共交通不便可能限制远离主要城市中心的居民的就业机会。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "可怜的，令人同情的",
+          "en": "deserving sympathy or pity"
+        },
+        "sentences": [],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/pɔː/",
+      "us": "/pʊr/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "poorer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更穷的；更贫穷的（poor 的比较级）",
+          "en": "comparative of poor: having less money or fewer possessions than someone or something else"
+        },
+        "sentences": [
+          {
+            "en": "My cousin is poorer than me, but he is very happy.",
+            "role": "basic",
+            "zh": "我表弟比我穷，但他很快乐。"
+          },
+          {
+            "en": "After the factory closed, many families in the town became poorer and had to ask for help.",
+            "role": "ext",
+            "zh": "工厂关闭后，镇上许多家庭变得更穷，不得不寻求帮助。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpʊərə(r)/",
+      "us": "/ˈpʊrər/"
+    },
+    "topic": "society",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "poorest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最贫穷的；最穷的",
+          "en": "superlative of poor; having the least money or fewest possessions"
+        },
+        "sentences": [
+          {
+            "en": "This is the poorest village in the area.",
+            "role": "basic",
+            "zh": "这是该地区最贫穷的村庄。"
+          },
+          {
+            "en": "The report shows that the poorest families are hit hardest by rising food prices.",
+            "role": "ext",
+            "zh": "报告显示，最贫困的家庭受食品价格上涨的冲击最大。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpʊərɪst/",
+      "us": "/ˈpʊrɪst/"
+    },
+    "topic": "society",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "poorhouse": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（旧时的）贫民所，济贫院",
+          "en": "a building in the past where poor people were given shelter and support"
+        },
+        "sentences": [
+          {
+            "en": "The old poorhouse still stands at the end of the street.",
+            "role": "basic",
+            "zh": "那座旧济贫院仍然矗立在街道尽头。"
+          },
+          {
+            "en": "In the nineteenth century, many poor families had no choice but to enter the poorhouse.",
+            "role": "ext",
+            "zh": "在19世纪，许多贫困家庭别无选择，只能进入济贫院。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpɔːhaʊs/",
+      "us": "/ˈpʊrhaʊs/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "poorhouses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "贫民收容所（poorhouse 的复数）",
+          "en": "plural of poorhouse: a public institution where poor people were given shelter and support"
+        },
+        "sentences": [
+          {
+            "en": "In the past, poorhouses gave shelter to people who had no money.",
+            "role": "basic",
+            "zh": "过去，贫民收容所为没有钱的人提供住所。"
+          },
+          {
+            "en": "Many poorhouses were built in the nineteenth century to house the poor, but conditions inside were often harsh.",
+            "role": "ext",
+            "zh": "许多贫民收容所建于19世纪，用来安置穷人，但里面的条件往往很艰苦。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpɔːhaʊzɪz/",
+      "us": "/ˈpɔːrhaʊzɪz/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "poorly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拙劣地；不足地；不好地",
+          "en": "in a way that is not good or not enough"
+        },
+        "sentences": [
+          {
+            "en": "She slept poorly last night.",
+            "role": "basic",
+            "zh": "她昨晚睡得很不好。"
+          },
+          {
+            "en": "The team performed poorly in the second half and lost the match.",
+            "role": "ext",
+            "zh": "这支球队下半场表现很差，最终输掉了比赛。"
+          }
+        ],
+        "pos": "adv."
+      },
+      {
+        "meaning": {
+          "zh": "身体不适的；有病的",
+          "en": "feeling ill or unwell"
+        },
+        "sentences": [
+          {
+            "en": "He felt poorly this morning, so he stayed in bed.",
+            "role": "basic",
+            "zh": "他今天早上感觉不舒服，所以卧床休息。"
+          },
+          {
+            "en": "After the long journey, she looked pale and said she was feeling poorly.",
+            "role": "ext",
+            "zh": "长途旅行后，她脸色苍白，说自己身体不舒服。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpʊəli/",
+      "us": "/ˈpʊrli/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "poos": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（非正式，尤指儿童用语）粪便；便便",
+          "en": "informal, especially child-directed: feces; poop"
+        },
+        "sentences": [
+          {
+            "en": "The baby has poo in his diaper.",
+            "role": "basic",
+            "zh": "宝宝的尿布里有便便。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/puː/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

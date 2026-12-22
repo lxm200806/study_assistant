@@ -1,0 +1,196 @@
+{
+  "bah": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（表示轻蔑、失望或恼怒等）呸",
+          "en": "used to express contempt, disappointment, or annoyance"
+        },
+        "sentences": [
+          {
+            "en": "Bah! I don't believe a word of it.",
+            "role": "basic",
+            "zh": "呸！我一个字也不信。"
+          },
+          {
+            "en": "Bah, the train is late again, and I have an important meeting this morning.",
+            "role": "ext",
+            "zh": "呸，火车又晚点了，而我今天上午还有个重要会议。"
+          }
+        ],
+        "pos": "interj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bɑː/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bahamas": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "巴哈马（加勒比海岛国）",
+          "en": "a country consisting of islands in the Caribbean"
+        },
+        "sentences": [
+          {
+            "en": "The Bahamas is a country in the Caribbean.",
+            "role": "basic",
+            "zh": "巴哈马是加勒比地区的一个国家。"
+          },
+          {
+            "en": "Many tourists visit the Bahamas to enjoy its beaches and clear blue water.",
+            "role": "ext",
+            "zh": "许多游客前往巴哈马，享受那里的海滩和清澈湛蓝的海水。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bəˈhɑːməz/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bahamian": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "巴哈马的；巴哈马人的",
+          "en": "relating to the Bahamas or its people"
+        },
+        "sentences": [
+          {
+            "en": "She is a Bahamian singer.",
+            "role": "basic",
+            "zh": "她是一位巴哈马歌手。"
+          },
+          {
+            "en": "The Bahamian government announced a new plan to protect the islands' coral reefs.",
+            "role": "ext",
+            "zh": "巴哈马政府宣布了一项保护这些岛屿珊瑚礁的新计划。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "巴哈马人",
+          "en": "a person from the Bahamas"
+        },
+        "sentences": [
+          {
+            "en": "My neighbor is a Bahamian.",
+            "role": "basic",
+            "zh": "我的邻居是巴哈马人。"
+          },
+          {
+            "en": "Many Bahamians depend on tourism for their income.",
+            "role": "ext",
+            "zh": "许多巴哈马人依靠旅游业获得收入。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bəˈheɪmiən/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bahamians": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "巴哈马人；巴哈马群岛居民（Bahamian 的复数）",
+          "en": "people from the Bahamas; plural of Bahamian"
+        },
+        "sentences": [
+          {
+            "en": "Many Bahamians live on small islands.",
+            "role": "basic",
+            "zh": "许多巴哈马人住在小岛上。"
+          },
+          {
+            "en": "Bahamians often celebrate their culture with music and dancing.",
+            "role": "ext",
+            "zh": "巴哈马人常常用音乐和舞蹈庆祝自己的文化。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bəˈhɑːmiənz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bahmad": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "巴姆德（姓氏）",
+          "en": "a surname of Arabic origin"
+        },
+        "sentences": [
+          {
+            "en": "Mr. Bahmad is our new neighbor.",
+            "role": "basic",
+            "zh": "巴姆德先生是我们的新邻居。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbɑːməd/"
+    },
+    "topic": "uncategorized",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "baht": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "铢（泰国货币单位）",
+          "en": "the basic unit of money in Thailand"
+        },
+        "sentences": [
+          {
+            "en": "This shirt costs 500 baht.",
+            "role": "basic",
+            "zh": "这件衬衫售价500铢。"
+          },
+          {
+            "en": "Before the trip, she exchanged some dollars for baht at the airport.",
+            "role": "ext",
+            "zh": "出发前，她在机场把一些美元兑换成了泰铢。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bɑːt/"
+    },
+    "topic": "economy",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

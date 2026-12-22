@@ -1,0 +1,511 @@
+{
+  "sugar": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "食糖",
+          "en": "sweet white or brown grains for food"
+        },
+        "sentences": [
+          {
+            "en": "I put sugar in my tea.",
+            "role": "basic",
+            "zh": "我往茶里加了糖。"
+          },
+          {
+            "en": "Reducing sugar consumption can help prevent health problems associated with an unhealthy diet.",
+            "role": "ext",
+            "zh": "减少糖的摄入有助于预防与不健康饮食有关的健康问题。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃʊɡə/",
+      "us": "/ˈʃʊɡər/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "sugar-coated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "裹有糖衣的；甜言蜜语的；美化的",
+          "en": "covered with sugar; made to seem more pleasant or acceptable than it really is"
+        },
+        "sentences": [
+          {
+            "en": "The children love sugar-coated sweets.",
+            "role": "basic",
+            "zh": "孩子们喜欢裹糖衣的糖果。"
+          },
+          {
+            "en": "His sugar-coated apology did not convince anyone that he was truly sorry.",
+            "role": "ext",
+            "zh": "他那番甜言蜜语的道歉并没有让任何人相信他真心悔过。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌʃʊɡə ˈkəʊtɪd/",
+      "us": "/ˌʃʊɡər ˈkoʊtɪd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sugarcane": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "甘蔗",
+          "en": "a tall tropical grass grown for its sweet juice, used to make sugar"
+        },
+        "sentences": [
+          {
+            "en": "Sugarcane grows in warm places.",
+            "role": "basic",
+            "zh": "甘蔗生长在温暖的地方。"
+          },
+          {
+            "en": "Farmers cut the sugarcane and send it to a factory to make sugar.",
+            "role": "ext",
+            "zh": "农民收割甘蔗，然后把它送到工厂制糖。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃʊɡəkeɪn/",
+      "us": "/ˈʃʊɡərˌkeɪn/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sugared": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "加糖的；裹糖的",
+          "en": "containing sugar or covered with sugar"
+        },
+        "sentences": [
+          {
+            "en": "She likes sugared almonds.",
+            "role": "basic",
+            "zh": "她喜欢糖衣杏仁。"
+          },
+          {
+            "en": "The bakery sells sugared doughnuts that are popular with children.",
+            "role": "ext",
+            "zh": "这家面包店卖的裹糖甜甜圈很受孩子们欢迎。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃʊɡəd/",
+      "us": "/ˈʃʊɡərd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sugaring": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "加糖；糖渍（过程）",
+          "en": "the process of adding sugar to food or preserving it with sugar"
+        },
+        "sentences": [
+          {
+            "en": "Sugaring the fruit helps it last longer.",
+            "role": "basic",
+            "zh": "给水果加糖有助于它保存得更久。"
+          },
+          {
+            "en": "The sugaring of the berries is done slowly so the fruit keeps its shape.",
+            "role": "ext",
+            "zh": "浆果的糖渍过程进行得很慢，这样水果能保持形状。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃʊɡərɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sugars": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "糖类；多种糖（sugar 的复数形式）",
+          "en": "different types of sugar, or sugars as a group"
+        },
+        "sentences": [
+          {
+            "en": "Fruit contains natural sugars.",
+            "role": "basic",
+            "zh": "水果含有天然糖分。"
+          },
+          {
+            "en": "The label lists the total sugars in each serving.",
+            "role": "ext",
+            "zh": "标签列出了每份食品中的总糖含量。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃʊɡəz/",
+      "us": "/ˈʃʊɡərz/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sugary": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "含糖的；甜的",
+          "en": "Containing a lot of sugar; sweet."
+        },
+        "sentences": [
+          {
+            "en": "I try not to eat sugary snacks.",
+            "role": "basic",
+            "zh": "我尽量不吃含糖零食。"
+          },
+          {
+            "en": "The doctor advised him to cut down on sugary drinks to protect his teeth.",
+            "role": "ext",
+            "zh": "医生建议他少喝含糖饮料以保护牙齿。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃʊɡəri/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "suggest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "建议",
+          "en": "to give an idea about what to do"
+        },
+        "sentences": [
+          {
+            "en": "I suggest we play in the park.",
+            "role": "basic",
+            "zh": "我建议我们去公园玩。"
+          },
+          {
+            "en": "Recent studies suggest that access to green spaces can improve mental health among urban residents.",
+            "role": "ext",
+            "zh": "近期研究表明，能够接触绿地可能有助于改善城市居民的心理健康。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/səˈdʒest/"
+    },
+    "topic": "thinking",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "suggested": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "建议的；提议的",
+          "en": "put forward as an idea or plan"
+        },
+        "sentences": [
+          {
+            "en": "The suggested time is nine o'clock.",
+            "role": "basic",
+            "zh": "建议的时间是九点。"
+          },
+          {
+            "en": "The committee discussed the suggested changes to the school rules.",
+            "role": "ext",
+            "zh": "委员会讨论了针对校规提出的修改建议。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/səˈdʒestɪd/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "suggestible": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "易受影响的；耳根软的；容易接受暗示的",
+          "en": "easily influenced by other people's suggestions or ideas"
+        },
+        "sentences": [
+          {
+            "en": "Young children are often suggestible.",
+            "role": "basic",
+            "zh": "小孩子往往容易受他人影响。"
+          },
+          {
+            "en": "Because he was tired and suggestible, the salesman easily persuaded him to buy the expensive watch.",
+            "role": "ext",
+            "zh": "由于他又累又容易受他人影响，推销员轻易说服他买下了那块昂贵的手表。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/səˈdʒestəbl/",
+      "us": "/səɡˈdʒestəbəl, səˈdʒes-/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "suggesting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "建议；提出；暗示",
+          "en": "present participle of suggest: proposing an idea or indicating something indirectly"
+        },
+        "sentences": [
+          {
+            "en": "She is suggesting a new plan for the meeting.",
+            "role": "basic",
+            "zh": "她正在为会议提出一个新计划。"
+          },
+          {
+            "en": "The rising number of complaints is suggesting that the service needs to be improved.",
+            "role": "ext",
+            "zh": "投诉数量的上升表明这项服务需要改进。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/səˈdʒestɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "suggestion": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "建议；提议",
+          "en": "an idea or plan that you offer for someone to consider"
+        },
+        "sentences": [
+          {
+            "en": "I have a suggestion for the trip.",
+            "role": "basic",
+            "zh": "关于这次旅行，我有一个建议。"
+          },
+          {
+            "en": "The suggestion to expand cycle lanes received strong support from residents concerned about road safety.",
+            "role": "ext",
+            "zh": "扩建自行车道的建议得到了关注道路安全的居民的大力支持。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/səˈdʒestʃən/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "suggestions": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "建议，提议（suggestion 的复数）",
+          "en": "ideas or plans that are offered for someone to consider"
+        },
+        "sentences": [
+          {
+            "en": "She gave me some useful suggestions.",
+            "role": "basic",
+            "zh": "她给了我一些有用的建议。"
+          },
+          {
+            "en": "The manager listened to all the suggestions from the team before making a decision.",
+            "role": "ext",
+            "zh": "经理在做出决定前听取了团队提出的所有建议。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/səˈdʒestʃənz/"
+    },
+    "topic": "thinking",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "suggestive": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使人想起…的；引起联想的；暗示的",
+          "en": "making you think of something or suggesting something indirectly"
+        },
+        "sentences": [
+          {
+            "en": "The smell of the sea was suggestive of summer holidays.",
+            "role": "basic",
+            "zh": "大海的气味让人想起暑假。"
+          },
+          {
+            "en": "His choice of words was suggestive of a deeper problem that he was not willing to discuss openly.",
+            "role": "ext",
+            "zh": "他的措辞暗示着一个他不愿公开讨论的更深层问题。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "性暗示的；性挑逗的",
+          "en": "containing or expressing sexual suggestions in an indirect way"
+        },
+        "sentences": [
+          {
+            "en": "The song has suggestive lyrics that some parents find unsuitable for children.",
+            "role": "basic",
+            "zh": "这首歌的歌词带有性暗示，一些家长认为不适合孩子听。"
+          },
+          {
+            "en": "The advertisement was criticized for using suggestive images to sell a product aimed at teenagers.",
+            "role": "ext",
+            "zh": "这则广告因使用带有性暗示的画面来推销面向青少年的产品而受到批评。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/səˈdʒestɪv/",
+      "us": "/səɡˈdʒestɪv/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "suggestively": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "挑逗地；意味深长地；暗示性地",
+          "en": "in a way that suggests something, often something sexual or secret"
+        },
+        "sentences": [
+          {
+            "en": "She smiled suggestively at him.",
+            "role": "basic",
+            "zh": "她意味深长地朝他笑了笑。"
+          },
+          {
+            "en": "He raised his eyebrows suggestively, making everyone wonder what he meant.",
+            "role": "ext",
+            "zh": "他意味深长地挑了挑眉，让大家都想知道他是什么意思。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/səˈdʒestɪvli/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "suggests": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "建议；提议",
+          "en": "to put forward an idea or plan for someone to consider"
+        },
+        "sentences": [
+          {
+            "en": "I suggest we take a short break.",
+            "role": "basic",
+            "zh": "我建议我们休息一会儿。"
+          },
+          {
+            "en": "The doctor suggested that he should get more sleep.",
+            "role": "ext",
+            "zh": "医生建议他多睡一会儿。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/səˈdʒest/"
+    },
+    "topic": "thinking",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

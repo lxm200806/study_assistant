@@ -1,0 +1,64 @@
+{
+  "bozo": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "笨蛋；傻瓜（非正式，含贬义）",
+          "en": "a foolish or stupid person (informal, often offensive)"
+        },
+        "sentences": [
+          {
+            "en": "Don't be a bozo—read the instructions first.",
+            "role": "basic",
+            "zh": "别犯傻了——先读说明。"
+          },
+          {
+            "en": "He acted like a total bozo at the meeting and embarrassed everyone.",
+            "role": "ext",
+            "zh": "他在会上表现得像个十足的傻瓜，让所有人都很尴尬。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊzəʊ/",
+      "us": "/ˈboʊzoʊ/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bozos": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（非正式，贬义）笨蛋；傻瓜（bozo 的复数）",
+          "en": "plural of bozo: foolish or silly people (informal, derogatory)"
+        },
+        "sentences": [
+          {
+            "en": "Those bozos forgot to bring the tickets.",
+            "role": "basic",
+            "zh": "那些笨蛋忘了带票。"
+          },
+          {
+            "en": "The manager told the bozos to stop joking around and finish the report.",
+            "role": "ext",
+            "zh": "经理让那些傻瓜别再胡闹，赶紧把报告写完。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊzəʊz/",
+      "us": "/ˈboʊzoʊz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

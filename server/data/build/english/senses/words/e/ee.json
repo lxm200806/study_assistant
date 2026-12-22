@@ -1,0 +1,244 @@
+{
+  "ee": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "字母E的小写形式",
+          "en": "the lowercase form of the letter E"
+        },
+        "sentences": [
+          {
+            "en": "The word \"see\" has two e's.",
+            "role": "basic",
+            "zh": "单词“see”里有两个字母e。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/iː/"
+    },
+    "topic": "education",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "eectrochemical": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电化学的",
+          "en": "relating to the study of the relationship between electricity and chemical reactions"
+        },
+        "sentences": [
+          {
+            "en": "The lab uses electrochemical methods to test the battery.",
+            "role": "basic",
+            "zh": "实验室用电化学方法测试电池。"
+          },
+          {
+            "en": "Researchers are developing electrochemical sensors that can detect tiny amounts of pollution in water.",
+            "role": "ext",
+            "zh": "研究人员正在开发能够检测水中微量污染物的电化学传感器。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪˌlektrəʊˈkemɪkəl/",
+      "us": "/ɪˌlektroʊˈkemɪkəl/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "eel": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鳗鱼",
+          "en": "a long thin fish that looks like a snake"
+        },
+        "sentences": [
+          {
+            "en": "The eel swims in the river.",
+            "role": "basic",
+            "zh": "鳗鱼在河里游动。"
+          },
+          {
+            "en": "Eels are often served grilled in Japanese restaurants.",
+            "role": "ext",
+            "zh": "在日本餐厅里，鳗鱼常被烤制后食用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/iːl/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "eels": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鳗鱼（eel 的复数）",
+          "en": "long, thin fish that look like snakes"
+        },
+        "sentences": [
+          {
+            "en": "There are many eels in this river.",
+            "role": "basic",
+            "zh": "这条河里有很多鳗鱼。"
+          },
+          {
+            "en": "The restaurant serves fresh eels caught by local fishermen.",
+            "role": "ext",
+            "zh": "这家餐厅供应当地渔民捕获的新鲜鳗鱼。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/iːlz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "eerie": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "怪异的；令人毛骨悚然的",
+          "en": "strange and frightening in a mysterious way"
+        },
+        "sentences": [
+          {
+            "en": "An eerie silence filled the old house.",
+            "role": "basic",
+            "zh": "那座老房子里弥漫着一种诡异的寂静。"
+          },
+          {
+            "en": "The fog gave the empty street an eerie glow under the streetlights.",
+            "role": "ext",
+            "zh": "雾气让空荡的街道在路灯下泛着一种诡异的光。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɪəri/",
+      "us": "/ˈɪri/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "eerier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更阴森的，更令人毛骨悚然的",
+          "en": "more strange and frightening"
+        },
+        "sentences": [
+          {
+            "en": "The old house looked eerier at night.",
+            "role": "basic",
+            "zh": "那座老房子在夜里显得更阴森。"
+          },
+          {
+            "en": "As the fog thickened, the empty street became even eerier than before.",
+            "role": "ext",
+            "zh": "随着雾气变浓，空荡荡的街道比之前更加阴森。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɪəriər/",
+      "us": "/ˈɪriər/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "eeriest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最可怕的；最怪异的",
+          "en": "most strange and frightening"
+        },
+        "sentences": [
+          {
+            "en": "That old house is the eeriest place in the village.",
+            "role": "basic",
+            "zh": "那座老房子是村里最可怕的地方。"
+          },
+          {
+            "en": "Walking through the empty hospital at night, she felt it was the eeriest experience of her life.",
+            "role": "ext",
+            "zh": "夜里走过空荡荡的医院时，她觉得那是她一生中最诡异的经历。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɪəriɪst/",
+      "us": "/ˈɪriɪst/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "eerily": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "怪异地；阴森地",
+          "en": "in a strange and frightening way"
+        },
+        "sentences": [
+          {
+            "en": "The old house looked eerily dark at night.",
+            "role": "basic",
+            "zh": "那座老房子在夜里显得阴森黑暗。"
+          },
+          {
+            "en": "The empty street was eerily quiet after the storm.",
+            "role": "ext",
+            "zh": "暴风雨过后，空荡荡的街道安静得有些诡异。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɪəriəli/",
+      "us": "/ˈɪriəli/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

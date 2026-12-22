@@ -1,0 +1,4396 @@
+{
+  "crab": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "螃蟹",
+          "en": "a sea animal with a hard shell, ten legs, and two claws"
+        },
+        "sentences": [
+          {
+            "en": "The crab walks on the sand.",
+            "role": "basic",
+            "zh": "螃蟹在沙滩上爬行。"
+          },
+          {
+            "en": "We caught a large crab while walking along the beach.",
+            "role": "ext",
+            "zh": "我们在海滩散步时抓到一只大螃蟹。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kræb/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "crabbed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乖戾的；脾气坏的；难懂的",
+          "en": "bad-tempered and unpleasant; also (of writing) difficult to read or understand"
+        },
+        "sentences": [
+          {
+            "en": "The old man was crabbed and rarely smiled.",
+            "role": "basic",
+            "zh": "那位老人脾气乖戾，很少笑。"
+          },
+          {
+            "en": "His crabbed handwriting made the note almost impossible to read.",
+            "role": "ext",
+            "zh": "他潦草难辨的字迹让那张便条几乎无法读懂。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkræbɪd/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crabbier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更易怒的；更脾气坏的（crabby 的比较级）",
+          "en": "more irritable or bad-tempered; comparative of crabby"
+        },
+        "sentences": [
+          {
+            "en": "He gets crabbier when he is tired.",
+            "role": "basic",
+            "zh": "他累的时候会变得更易怒。"
+          },
+          {
+            "en": "After a long day at work, she seemed crabbier than usual and snapped at everyone.",
+            "role": "ext",
+            "zh": "工作了一整天后，她似乎比平时更易怒，对每个人都发火。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkræbiə/",
+      "us": "/ˈkræbiər/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crabby": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "脾气乖戾的；易怒的",
+          "en": "bad-tempered and easily annoyed"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather gets crabby when he is hungry.",
+            "role": "basic",
+            "zh": "我爷爷饿的时候会变得脾气不好。"
+          },
+          {
+            "en": "She was crabby all morning because the train was delayed and she missed her meeting.",
+            "role": "ext",
+            "zh": "因为火车晚点，她错过了会议，所以整个上午都脾气很坏。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkræbi/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crabmeat": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蟹肉",
+          "en": "the meat from a crab, eaten as food"
+        },
+        "sentences": [
+          {
+            "en": "I like crabmeat in my salad.",
+            "role": "basic",
+            "zh": "我喜欢在沙拉里放蟹肉。"
+          },
+          {
+            "en": "The restaurant serves fresh crabmeat with lemon and butter.",
+            "role": "ext",
+            "zh": "这家餐厅供应配柠檬和黄油的鲜蟹肉。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkræbmiːt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crabs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "螃蟹（crab 的复数）",
+          "en": "plural of crab; crabs are sea animals with a hard shell and claws"
+        },
+        "sentences": [
+          {
+            "en": "We saw many crabs on the beach.",
+            "role": "basic",
+            "zh": "我们在海滩上看到了许多螃蟹。"
+          },
+          {
+            "en": "At low tide, the children carefully turned over rocks to look for small crabs hiding underneath.",
+            "role": "ext",
+            "zh": "退潮时，孩子们小心地翻开石头，寻找藏在下面的小螃蟹。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kræbz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crack": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "裂缝；裂纹",
+          "en": "a narrow opening or line on a surface, often caused by damage"
+        },
+        "sentences": [
+          {
+            "en": "There is a crack in the wall.",
+            "role": "basic",
+            "zh": "我最喜欢的蓝色杯子上有一道细细的裂纹。"
+          },
+          {
+            "en": "Engineers discovered a crack in the bridge during a routine inspection and recommended immediate repairs.",
+            "role": "ext",
+            "zh": "工程师在例行检查中发现桥梁有一道裂缝，并建议立即维修。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kræk/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "crackdown": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "严厉打击，镇压",
+          "en": "strong action taken to stop illegal or unacceptable behavior"
+        },
+        "sentences": [
+          {
+            "en": "The city began a crime crackdown.",
+            "role": "basic",
+            "zh": "该市开始严厉打击犯罪。"
+          },
+          {
+            "en": "The government launched a crackdown on tax evasion.",
+            "role": "ext",
+            "zh": "政府发起了对逃税行为的严厉打击。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkrækdaʊn/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "crackdowns": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "镇压行动；严厉打击（常指对非法活动的）",
+          "en": "severe actions taken by authorities to stop illegal or unwanted activities"
+        },
+        "sentences": [
+          {
+            "en": "The city announced new crackdowns on illegal parking.",
+            "role": "basic",
+            "zh": "该市宣布对违法停车进行新的严厉打击。"
+          },
+          {
+            "en": "Recent crackdowns on tax evasion have forced several companies to review their financial records.",
+            "role": "ext",
+            "zh": "近期对逃税行为的严厉打击迫使几家公司重新审查其财务记录。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkrækdaʊnz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cracked": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有裂纹的；破裂的；声音嘶哑的",
+          "en": "having a crack or cracks; damaged by cracking; (of a voice) rough and harsh"
+        },
+        "sentences": [
+          {
+            "en": "The cup is cracked, so please don't use it.",
+            "role": "basic",
+            "zh": "这个杯子有裂纹，请不要用它。"
+          },
+          {
+            "en": "After shouting for hours, his voice became cracked and he could hardly speak.",
+            "role": "ext",
+            "zh": "喊了几个小时后，他的声音变得嘶哑，几乎说不出话来。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "（crack 的过去式和过去分词）使破裂；裂开",
+          "en": "past tense and past participle of crack; broke or caused to break with a crack"
+        },
+        "sentences": [
+          {
+            "en": "The ice cracked under his feet.",
+            "role": "basic",
+            "zh": "冰在他脚下裂开了。"
+          },
+          {
+            "en": "The old mirror cracked when it fell off the wall.",
+            "role": "ext",
+            "zh": "那面旧镜子从墙上掉下来时裂开了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/krækt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cracker": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "薄脆饼干",
+          "en": "a thin, crisp biscuit, often eaten with cheese"
+        },
+        "sentences": [
+          {
+            "en": "I packed some crackers and cheese for the picnic.",
+            "role": "basic",
+            "zh": "我装了些薄脆饼干和奶酪，准备野餐时吃。"
+          },
+          {
+            "en": "Although crackers are convenient snacks, some varieties contain substantial amounts of salt and should be eaten in moderation.",
+            "role": "ext",
+            "zh": "虽然薄脆饼干食用方便，但某些种类含盐量较高，应适量食用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkrækə/",
+      "us": "/ˈkrækər/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "word-atlas"
+  },
+  "crackers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "薄脆饼干（cracker 的复数）",
+          "en": "thin, crisp biscuits, usually eaten as a snack"
+        },
+        "sentences": [
+          {
+            "en": "I ate some crackers with cheese.",
+            "role": "basic",
+            "zh": "我吃了一些配奶酪的薄脆饼干。"
+          },
+          {
+            "en": "She put a box of crackers on the table for the guests.",
+            "role": "ext",
+            "zh": "她把一盒薄脆饼干放在桌上招待客人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkrækəz/",
+      "us": "/ˈkrækərz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cracking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "极好的；令人兴奋的",
+          "en": "excellent or exciting"
+        },
+        "sentences": [
+          {
+            "en": "We had a cracking time at the beach.",
+            "role": "basic",
+            "zh": "我们在海滩上玩得非常开心。"
+          },
+          {
+            "en": "The team put on a cracking performance in the final match.",
+            "role": "ext",
+            "zh": "这支队伍在决赛中表现得非常出色。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "破裂；裂开；破解",
+          "en": "the act or process of breaking or being broken; the act of solving a code"
+        },
+        "sentences": [
+          {
+            "en": "The cracking of the ice woke us up.",
+            "role": "basic",
+            "zh": "冰面裂开的声音把我们吵醒了。"
+          },
+          {
+            "en": "Cracking the code took the researchers several months.",
+            "role": "ext",
+            "zh": "破解这个密码花了研究人员好几个月的时间。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkrækɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crackle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发出噼啪声",
+          "en": "to make a series of short sharp sounds"
+        },
+        "sentences": [
+          {
+            "en": "Dry wood began to crackle in the fire.",
+            "role": "basic",
+            "zh": "干木头在火中开始噼啪作响。"
+          },
+          {
+            "en": "The radio crackled with static as we tried to tune in.",
+            "role": "ext",
+            "zh": "我们试图调台时，收音机因静电发出噼啪声。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "噼啪声",
+          "en": "a series of short sharp sounds"
+        },
+        "sentences": [
+          {
+            "en": "We heard the crackle of dry leaves under our feet.",
+            "role": "basic",
+            "zh": "我们听到脚下干树叶的噼啪声。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkrækl/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "crackled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "噼啪作响的；发出爆裂声的",
+          "en": "making a series of short, sharp cracking sounds"
+        },
+        "sentences": [
+          {
+            "en": "The fire crackled softly in the fireplace.",
+            "role": "basic",
+            "zh": "炉火在壁炉里轻轻地噼啪作响。"
+          },
+          {
+            "en": "As the old radio crackled to life, everyone in the room fell silent.",
+            "role": "ext",
+            "zh": "当那台旧收音机噼啪一声响起来时，房间里的每个人都安静了下来。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkrækld/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crackles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发出噼啪声；噼啪作响",
+          "en": "to make a series of short, sharp sounds"
+        },
+        "sentences": [
+          {
+            "en": "The fire crackles in the fireplace.",
+            "role": "basic",
+            "zh": "火在壁炉里噼啪作响。"
+          },
+          {
+            "en": "As the old radio warms up, it crackles softly before the music begins.",
+            "role": "ext",
+            "zh": "旧收音机预热时，在音乐响起前会轻轻地发出噼啪声。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkrækəlz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crackling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "噼啪作响的；发出爆裂声的",
+          "en": "making a series of short, sharp sounds"
+        },
+        "sentences": [
+          {
+            "en": "The crackling fire kept us warm.",
+            "role": "basic",
+            "zh": "噼啪作响的火让我们保持温暖。"
+          },
+          {
+            "en": "We sat by the crackling campfire and listened to the sounds of the forest.",
+            "role": "ext",
+            "zh": "我们坐在噼啪作响的营火旁，听着森林里的声音。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "（烤猪肉的）脆皮",
+          "en": "the crisp skin of roasted pork"
+        },
+        "sentences": [
+          {
+            "en": "The roast pork has delicious crackling.",
+            "role": "basic",
+            "zh": "这烤猪肉有美味的脆皮。"
+          },
+          {
+            "en": "She served the roast pork with golden crackling and apple sauce.",
+            "role": "ext",
+            "zh": "她端上烤猪肉，配着金黄的脆皮和苹果酱。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkræklɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crackly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指录音或广播）有噼啪杂音的；吱吱啦啦的",
+          "en": "making or having a crackling sound, especially in a recording or broadcast"
+        },
+        "sentences": [
+          {
+            "en": "The old radio sounds crackly.",
+            "role": "basic",
+            "zh": "这台旧收音机听起来有噼啪杂音。"
+          },
+          {
+            "en": "The recording was so crackly that I could hardly understand what the speaker said.",
+            "role": "ext",
+            "zh": "录音的噼啪杂音太重，我几乎听不懂说话人在说什么。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkrækli/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crackpot": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "古怪的人；不切实际的人",
+          "en": "a person with strange or unrealistic ideas"
+        },
+        "sentences": [
+          {
+            "en": "My uncle is a crackpot who believes the moon is made of cheese.",
+            "role": "basic",
+            "zh": "我叔叔是个古怪的人，他相信月亮是奶酪做的。"
+          },
+          {
+            "en": "Although his neighbors dismissed him as a crackpot, his unusual invention eventually attracted investors.",
+            "role": "ext",
+            "zh": "尽管邻居们把他当作怪人而不屑一顾，他不同寻常的发明最终吸引了投资者。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "古怪的；不切实际的",
+          "en": "strange or unrealistic"
+        },
+        "sentences": [
+          {
+            "en": "That crackpot idea will never work.",
+            "role": "basic",
+            "zh": "那个不切实际的想法永远行不通。"
+          },
+          {
+            "en": "The committee rejected the crackpot proposal without serious discussion.",
+            "role": "ext",
+            "zh": "委员会没有认真讨论就否决了那个离奇的提议。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkrækpɒt/",
+      "us": "/ˈkrækpɑt/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crackpots": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "古怪的人；异想天开的人（crackpot 的复数）",
+          "en": "people with strange or unrealistic ideas; eccentric people"
+        },
+        "sentences": [
+          {
+            "en": "The town is full of crackpots who believe in strange theories.",
+            "role": "basic",
+            "zh": "这个镇上满是相信奇怪理论的怪人。"
+          },
+          {
+            "en": "Although his colleagues dismissed him and his friends as crackpots, their unconventional research eventually led to a useful discovery.",
+            "role": "ext",
+            "zh": "尽管同事们把他和他的朋友们当作异想天开的怪人，他们非传统的研究最终带来了一项有用的发现。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkrækpɒt/",
+      "us": "/ˈkrækpɑːt/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cracks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "裂缝；缝隙（crack 的复数形式）",
+          "en": "narrow lines or openings where something has split or broken"
+        },
+        "sentences": [
+          {
+            "en": "There are cracks in the old wall.",
+            "role": "basic",
+            "zh": "那面旧墙上有裂缝。"
+          },
+          {
+            "en": "After the earthquake, workers checked the building for cracks in the walls and ceiling.",
+            "role": "ext",
+            "zh": "地震后，工人们检查了这栋建筑的墙壁和天花板是否有裂缝。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kræks/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cradle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "摇篮",
+          "en": "a small bed that can rock a baby"
+        },
+        "sentences": [
+          {
+            "en": "The baby lay in the cradle.",
+            "role": "basic",
+            "zh": "宝宝躺在摇篮里。"
+          },
+          {
+            "en": "The region is often described as a cradle of agriculture because of its early farming settlements.",
+            "role": "ext",
+            "zh": "由于拥有早期的农耕聚落，这一地区常被称为农业的发源地。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkreɪdl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "cradled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "轻轻抱着；把……抱在怀里；托住",
+          "en": "held gently in the arms or supported carefully"
+        },
+        "sentences": [
+          {
+            "en": "She cradled the baby in her arms.",
+            "role": "basic",
+            "zh": "她把婴儿轻轻抱在怀里。"
+          },
+          {
+            "en": "The nurse cradled the newborn carefully while the parents watched.",
+            "role": "ext",
+            "zh": "父母看着时，护士小心地把新生儿抱在怀里。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkreɪdld/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cradles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "摇篮（cradle 的复数）",
+          "en": "plural of cradle: small beds for babies that can rock"
+        },
+        "sentences": [
+          {
+            "en": "The hospital has several cradles for newborn babies.",
+            "role": "basic",
+            "zh": "医院里有几个供新生儿使用的摇篮。"
+          },
+          {
+            "en": "In the museum, old wooden cradles show how families cared for babies long ago.",
+            "role": "ext",
+            "zh": "在博物馆里，古老的木摇篮展示了很久以前家庭如何照料婴儿。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkreɪdlz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cradling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "轻抱；搂抱；轻摇",
+          "en": "holding someone or something gently and protectively, often while rocking"
+        },
+        "sentences": [
+          {
+            "en": "She was cradling the baby in her arms.",
+            "role": "basic",
+            "zh": "她正把婴儿抱在怀里。"
+          },
+          {
+            "en": "He stood by the window, cradling a cup of hot tea as he watched the rain.",
+            "role": "ext",
+            "zh": "他站在窗边，双手捧着一杯热茶，看着外面的雨。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkreɪdlɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "craft": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "手艺；工艺",
+          "en": "a special skill or art, especially in making things by hand"
+        },
+        "sentences": [
+          {
+            "en": "Basket weaving is a traditional craft.",
+            "role": "basic",
+            "zh": "编篮子是一门传统手艺。"
+          },
+          {
+            "en": "Traditional craft workshops can preserve cultural knowledge while creating employment opportunities in rural communities.",
+            "role": "ext",
+            "zh": "传统手工艺作坊既能保存文化知识，也能为农村社区创造就业机会。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/krɑːft/",
+      "us": "/kræft/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "crafted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "精心制作的；手工制作的",
+          "en": "made with skill and care, often by hand"
+        },
+        "sentences": [
+          {
+            "en": "She gave me a beautifully crafted wooden box.",
+            "role": "basic",
+            "zh": "她送给我一个制作精美的木盒。"
+          },
+          {
+            "en": "The report was carefully crafted to make the main points clear to busy readers.",
+            "role": "ext",
+            "zh": "这份报告经过精心撰写，以便让忙碌的读者清楚理解要点。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkrɑːftɪd/",
+      "us": "/ˈkræftɪd/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "craftier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更狡猾的；更巧妙的",
+          "en": "more clever and cunning, often in a way that deceives others"
+        },
+        "sentences": [
+          {
+            "en": "The fox in the story is craftier than the other animals.",
+            "role": "basic",
+            "zh": "故事里的狐狸比其他动物更狡猾。"
+          },
+          {
+            "en": "He became craftier after losing the first game, hiding his best moves until the end.",
+            "role": "ext",
+            "zh": "输掉第一局后他变得更狡猾，把最好的招数留到最后才用。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkrɑːftiə(r)/",
+      "us": "/ˈkræftiər/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "craftiest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最狡猾的；最精于算计的",
+          "en": "most clever at getting what you want, especially by deceiving others"
+        },
+        "sentences": [
+          {
+            "en": "The craftiest fox in the story tricks everyone.",
+            "role": "basic",
+            "zh": "故事里最狡猾的狐狸骗过了所有人。"
+          },
+          {
+            "en": "Among the candidates, he was the craftiest negotiator, always finding a way to get the best deal.",
+            "role": "ext",
+            "zh": "在候选人中，他是最精于算计的谈判者，总能找到办法拿到最有利的条件。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkrɑːftiɪst/",
+      "us": "/ˈkræftiɪst/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "craftily": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "狡猾地；巧妙地",
+          "en": "in a clever and often dishonest way"
+        },
+        "sentences": [
+          {
+            "en": "He craftily hid the broken cup behind the box.",
+            "role": "basic",
+            "zh": "他狡猾地把破杯子藏在盒子后面。"
+          },
+          {
+            "en": "The salesman craftily avoided answering the question about the price.",
+            "role": "ext",
+            "zh": "那个推销员狡猾地回避了关于价格的问题。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkrɑːftɪli/",
+      "us": "/ˈkræftɪli/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crafting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "制作；手艺；精心制作",
+          "en": "the activity or skill of making things, especially by hand or with care"
+        },
+        "sentences": [
+          {
+            "en": "She enjoys crafting small gifts for her friends.",
+            "role": "basic",
+            "zh": "她喜欢为朋友们制作小礼物。"
+          },
+          {
+            "en": "The workshop teaches basic crafting skills using paper and cloth.",
+            "role": "ext",
+            "zh": "这个工作坊教授使用纸和布制作物品的基本手艺。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkrɑːftɪŋ/",
+      "us": "/ˈkræftɪŋ/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crafts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "工艺；手工艺；手艺",
+          "en": "skills and activities involved in making things by hand, or objects made in this way"
+        },
+        "sentences": [
+          {
+            "en": "She enjoys making crafts with paper and glue.",
+            "role": "basic",
+            "zh": "她喜欢用纸和胶水做手工。"
+          },
+          {
+            "en": "The local market sells traditional crafts made by villagers.",
+            "role": "ext",
+            "zh": "当地市场出售村民制作的传统手工艺品。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "精心制作（craft 的第三人称单数形式）",
+          "en": "third-person singular form of craft: makes something with skill and care"
+        },
+        "sentences": [
+          {
+            "en": "He crafts small wooden toys for children.",
+            "role": "basic",
+            "zh": "他为孩子们精心制作小木玩具。"
+          },
+          {
+            "en": "The writer crafts each sentence carefully to create a vivid scene.",
+            "role": "ext",
+            "zh": "这位作家精心打磨每个句子，以营造生动的场景。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/krɑːfts/",
+      "us": "/kræfts/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "craftsman": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "工匠；手艺人",
+          "en": "a person skilled at making things by hand"
+        },
+        "sentences": [
+          {
+            "en": "The craftsman carved the chair.",
+            "role": "basic",
+            "zh": "那位工匠雕刻了这把椅子。"
+          },
+          {
+            "en": "Supporting local craftsmen can preserve traditional skills while providing communities with sustainable sources of income.",
+            "role": "ext",
+            "zh": "支持当地手艺人既能保护传统技艺，也能为社区提供可持续的收入来源。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkrɑːftsmən/",
+      "us": "/ˈkræftsmən/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "craftsmanship": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "手艺；工艺；精湛技艺",
+          "en": "Skill in making things, especially by hand."
+        },
+        "sentences": [
+          {
+            "en": "The handmade chair shows beautiful craftsmanship in every joint.",
+            "role": "basic",
+            "zh": "这把手工椅子的每一处接合都展现出精湛工艺。"
+          },
+          {
+            "en": "Preserving traditional craftsmanship can support local economies while protecting cultural knowledge passed down through generations.",
+            "role": "ext",
+            "zh": "保护传统手艺既能支持地方经济，也能保护代代相传的文化知识。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkrɑːftsmənʃɪp/",
+      "us": "/ˈkræftsmənʃɪp/"
+    },
+    "topic": "work",
+    "level": "C1",
+    "origin": "word-atlas"
+  },
+  "craftsmen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "工匠；手艺人（craftsman 的复数）",
+          "en": "skilled people who make things by hand, especially with great care and skill"
+        },
+        "sentences": [
+          {
+            "en": "The craftsmen make beautiful wooden chairs.",
+            "role": "basic",
+            "zh": "这些工匠制作漂亮的木椅。"
+          },
+          {
+            "en": "Local craftsmen were invited to repair the old bridge using traditional methods.",
+            "role": "ext",
+            "zh": "当地工匠受邀用传统方法修复这座古桥。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkrɑːftsmən/",
+      "us": "/ˈkræftsmən/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "craftspeople": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "工匠；手艺人；工艺师（craftsperson 的复数）",
+          "en": "people who make things skillfully by hand, especially as a job"
+        },
+        "sentences": [
+          {
+            "en": "The craftspeople make beautiful bowls by hand.",
+            "role": "basic",
+            "zh": "这些工匠手工制作漂亮的小碗。"
+          },
+          {
+            "en": "Local craftspeople were invited to show their skills at the summer festival.",
+            "role": "ext",
+            "zh": "当地手艺人受邀在夏季艺术节上展示技艺。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkrɑːftsˌpiːpl/",
+      "us": "/ˈkræftsˌpiːpl/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "craftsperson": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "工匠；手艺人（复数 craftspeople）",
+          "en": "a person who makes things skillfully by hand"
+        },
+        "sentences": [
+          {
+            "en": "The craftsperson made a small wooden bowl.",
+            "role": "basic",
+            "zh": "这位工匠做了一个小木碗。"
+          },
+          {
+            "en": "Visitors can watch a local craftsperson shape clay into pots at the weekend market.",
+            "role": "ext",
+            "zh": "游客可以在周末集市上观看当地手艺人把黏土做成陶罐。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkrɑːftspɜːsn/",
+      "us": "/ˈkræftspɜːrsn/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "craftswoman": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "女工匠；女手艺人；女工艺师",
+          "en": "a woman who makes things skillfully by hand, especially as a craftsperson"
+        },
+        "sentences": [
+          {
+            "en": "The craftswoman made a beautiful wooden bowl.",
+            "role": "basic",
+            "zh": "这位女工匠做了一个漂亮的木碗。"
+          },
+          {
+            "en": "After years of training, the craftswoman opened a small workshop where she teaches young people traditional skills.",
+            "role": "ext",
+            "zh": "经过多年训练，这位女工艺师开了一间小作坊，在那里教年轻人传统技艺。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkrɑːftswʊmən/",
+      "us": "/ˈkræftswʊmən/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "craftswomen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "女工匠；女手艺人（craftswoman 的复数）",
+          "en": "women who make things skillfully by hand, especially as a job or craft"
+        },
+        "sentences": [
+          {
+            "en": "The craftswomen make beautiful baskets by hand.",
+            "role": "basic",
+            "zh": "这些女工匠手工制作漂亮的花篮。"
+          },
+          {
+            "en": "Several craftswomen from the village showed their pottery at the local fair.",
+            "role": "ext",
+            "zh": "村里几位女工匠在当地集市上展示了她们的陶器。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkrɑːftswɪmən/",
+      "us": "/ˈkræftswɪmən/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "craftwork": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "手工艺品；手工艺制作",
+          "en": "objects made by hand, or the activity of making them"
+        },
+        "sentences": [
+          {
+            "en": "She sells craftwork at the local market.",
+            "role": "basic",
+            "zh": "她在当地市场卖手工艺品。"
+          },
+          {
+            "en": "The museum displays traditional craftwork from villages across the region.",
+            "role": "ext",
+            "zh": "这家博物馆展出来自该地区各村落的传统手工艺品。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkrɑːftwɜːk/",
+      "us": "/ˈkræftwɜːrk/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crafty": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "狡猾的；狡诈的",
+          "en": "clever at getting what you want, especially by deceiving others"
+        },
+        "sentences": [
+          {
+            "en": "A crafty fox stole the farmer's hen.",
+            "role": "basic",
+            "zh": "一只狡猾的狐狸偷走了农夫的母鸡。"
+          },
+          {
+            "en": "She gave a crafty smile, knowing she had outwitted her opponent.",
+            "role": "ext",
+            "zh": "她狡黠地一笑，知道自己已经智胜了对手。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkrɑːfti/",
+      "us": "/ˈkræfti/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "crag": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "峭壁；危崖；陡峭的岩石",
+          "en": "a steep, rugged rock or cliff"
+        },
+        "sentences": [
+          {
+            "en": "A small bird sat on the crag.",
+            "role": "basic",
+            "zh": "一只小鸟停在峭壁上。"
+          },
+          {
+            "en": "The climbers rested below the crag before starting the final ascent.",
+            "role": "ext",
+            "zh": "登山者在开始最后一段攀登前，在峭壁下休息。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kræɡ/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "craggy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "多峭壁的；崎岖的；（脸）轮廓分明、皱纹明显的",
+          "en": "having many steep, rough rocks; (of a face) having strong, rough features"
+        },
+        "sentences": [
+          {
+            "en": "The craggy mountain is hard to climb.",
+            "role": "basic",
+            "zh": "这座多峭壁的山很难攀登。"
+          },
+          {
+            "en": "The old fisherman had a craggy face and a warm smile.",
+            "role": "ext",
+            "zh": "那位老渔夫面容粗犷、皱纹明显，笑容却很温暖。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkræɡi/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crags": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "峭壁；悬崖（crag 的复数）",
+          "en": "steep, rugged rocks or cliffs"
+        },
+        "sentences": [
+          {
+            "en": "The crags are very steep.",
+            "role": "basic",
+            "zh": "这些峭壁非常陡峭。"
+          },
+          {
+            "en": "Hikers stopped to admire the crags rising above the valley.",
+            "role": "ext",
+            "zh": "徒步者停下来欣赏从山谷上方耸起的峭壁。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kræɡz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "craic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乐趣，欢闹（爱尔兰英语常用，指愉快的交谈或娱乐）",
+          "en": "fun, lively conversation, or enjoyment, especially in Irish English"
+        },
+        "sentences": [
+          {
+            "en": "We had great craic at the party last night.",
+            "role": "basic",
+            "zh": "我们昨晚在聚会上玩得很开心。"
+          },
+          {
+            "en": "The best part of the trip was the craic in the local pubs.",
+            "role": "ext",
+            "zh": "这次旅行最棒的部分是在当地酒吧里的欢闹时光。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kræk/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crake": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "秧鸡（一种小型涉禽）",
+          "en": "a small marsh bird with long toes and a short tail"
+        },
+        "sentences": [
+          {
+            "en": "We saw a crake near the water.",
+            "role": "basic",
+            "zh": "我们在水边看到了一只秧鸡。"
+          },
+          {
+            "en": "The crake disappeared into the reeds before we could take a photo.",
+            "role": "ext",
+            "zh": "我们还没来得及拍照，那只秧鸡就消失在芦苇丛中了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kreɪk/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cram": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "塞满；硬塞",
+          "en": "to push too many things into a space"
+        },
+        "sentences": [
+          {
+            "en": "Do not cram clothes into the small bag.",
+            "role": "basic",
+            "zh": "不要把衣服硬塞进这个小包里。"
+          },
+          {
+            "en": "Students who cram for examinations may remember facts briefly but struggle to develop a deeper understanding.",
+            "role": "ext",
+            "zh": "考前突击的学生可能暂时记住知识，却难以形成更深入的理解。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kræm/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "crammed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "挤满的；塞满的",
+          "en": "very full of people or things; packed tightly"
+        },
+        "sentences": [
+          {
+            "en": "The bus was crammed with students.",
+            "role": "basic",
+            "zh": "公共汽车上挤满了学生。"
+          },
+          {
+            "en": "Her suitcase was crammed with clothes and books for the trip.",
+            "role": "ext",
+            "zh": "她的行李箱里塞满了旅行要带的衣服和书。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kræmd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crammer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（应付考试的）强化训练补习学校（或教师）；强化训练用书",
+          "en": "a school, teacher, or book that gives intensive preparation for exams"
+        },
+        "sentences": [
+          {
+            "en": "She went to a crammer to prepare for the exam.",
+            "role": "basic",
+            "zh": "她去了一家强化补习学校为考试做准备。"
+          },
+          {
+            "en": "Many students rely on a crammer in the final weeks before the entrance exam.",
+            "role": "ext",
+            "zh": "许多学生在入学考试前的最后几周依赖强化补习班。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkræmə(r)/",
+      "us": "/ˈkræmər/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crammers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "补习学校；应试培训机构（常指为考试进行密集训练的机构）",
+          "en": "schools or institutions that give intensive training, especially to prepare students for exams"
+        },
+        "sentences": [
+          {
+            "en": "Many parents send their children to crammers before important exams.",
+            "role": "basic",
+            "zh": "许多家长在重要考试前把孩子送到补习学校。"
+          },
+          {
+            "en": "Some critics argue that crammers focus too much on test scores rather than real understanding.",
+            "role": "ext",
+            "zh": "一些批评者认为，应试培训机构过于关注考试分数，而不是真正的理解。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "临时抱佛脚的人；突击复习者",
+          "en": "people who study intensively for a short time, especially just before an exam"
+        },
+        "sentences": [
+          {
+            "en": "Crammers often stay up late the night before a test.",
+            "role": "basic",
+            "zh": "临时抱佛脚的人常常在考试前一晚熬夜。"
+          },
+          {
+            "en": "Although crammers may pass the exam, they often forget the material soon afterward.",
+            "role": "ext",
+            "zh": "尽管临时抱佛脚的人可能通过考试，但他们往往很快就忘了所学内容。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkræməz/",
+      "us": "/ˈkræmərz/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cramming": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "填鸭式学习；临时抱佛脚",
+          "en": "the practice of studying intensively for a short time, especially before an exam"
+        },
+        "sentences": [
+          {
+            "en": "Cramming is not a good way to learn.",
+            "role": "basic",
+            "zh": "填鸭式学习不是好的学习方法。"
+          },
+          {
+            "en": "Many students rely on cramming the night before the exam, but they soon forget what they have learned.",
+            "role": "ext",
+            "zh": "许多学生依赖考前一晚临时抱佛脚，但很快就忘了学过的东西。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "塞满；填鸭式学习（cram 的现在分词）",
+          "en": "present participle of cram: to fill something tightly or to study intensively"
+        },
+        "sentences": [
+          {
+            "en": "She is cramming for her English test.",
+            "role": "basic",
+            "zh": "她正在为英语考试临时抱佛脚。"
+          },
+          {
+            "en": "He was cramming books into his bag when the bus arrived.",
+            "role": "ext",
+            "zh": "公交车到站时，他正把书塞进包里。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkræmɪŋ/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cramp": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "抽筋；痉挛性疼痛",
+          "en": "Sudden pain caused by a muscle tightening involuntarily."
+        },
+        "sentences": [
+          {
+            "en": "A sudden cramp in my calf stopped me swimming.",
+            "role": "basic",
+            "zh": "小腿突然抽筋，我只好停止游泳。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "束缚；限制",
+          "en": "To restrict or limit someone or something excessively."
+        },
+        "sentences": [
+          {
+            "en": "Excessively strict classroom rules may cramp students' creativity and discourage them from exploring unfamiliar ideas.",
+            "role": "ext",
+            "zh": "过于严格的课堂规则可能束缚学生的创造力，使他们不愿探索陌生的想法。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kræmp/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "word-atlas"
+  },
+  "cramped": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "狭窄的；拥挤的",
+          "en": "too small and crowded for comfort"
+        },
+        "sentences": [
+          {
+            "en": "The room was cramped and had only one small window.",
+            "role": "basic",
+            "zh": "这个房间很狭窄，只有一扇小窗户。"
+          },
+          {
+            "en": "After hours in the cramped bus, everyone was eager to stretch their legs.",
+            "role": "ext",
+            "zh": "在拥挤的公交车上待了几个小时后，大家都迫不及待地想活动一下腿脚。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "束缚；使痉挛",
+          "en": "to restrict or cause to become stiff and painful"
+        },
+        "sentences": [
+          {
+            "en": "The tight shoes cramped his toes.",
+            "role": "basic",
+            "zh": "这双紧鞋挤得他的脚趾很不舒服。"
+          },
+          {
+            "en": "Cold water can cramp your muscles if you swim too soon after eating.",
+            "role": "ext",
+            "zh": "饭后过早游泳时，冷水可能会让你的肌肉抽筋。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kræmpt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cramping": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "抽筋；痉挛",
+          "en": "a sudden, painful tightening of a muscle"
+        },
+        "sentences": [
+          {
+            "en": "I often get cramping in my legs after running.",
+            "role": "basic",
+            "zh": "我跑步后腿部经常抽筋。"
+          },
+          {
+            "en": "The doctor said the cramping was caused by dehydration and advised her to drink more water.",
+            "role": "ext",
+            "zh": "医生说这种痉挛是脱水引起的，建议她多喝水。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkræmpɪŋ/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crampon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（登山者固定在靴底的）冰爪",
+          "en": "a metal device with spikes attached to the bottom of a boot to help someone walk on ice or snow"
+        },
+        "sentences": [
+          {
+            "en": "He put on his crampons before climbing the icy slope.",
+            "role": "basic",
+            "zh": "他在攀爬结冰的斜坡前穿上了冰爪。"
+          },
+          {
+            "en": "The guide checked that every climber's crampons were securely fastened before they crossed the glacier.",
+            "role": "ext",
+            "zh": "向导在大家穿越冰川前检查了每位登山者的冰爪是否牢固系好。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkræmpɒn/",
+      "us": "/ˈkræmpɑn/"
+    },
+    "topic": "sport",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crampons": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "冰爪（登山或攀冰时套在鞋底、用于防滑的带齿金属装置）",
+          "en": "metal spikes attached to boots to prevent slipping on ice or snow"
+        },
+        "sentences": [
+          {
+            "en": "He put on his crampons before walking on the ice.",
+            "role": "basic",
+            "zh": "他在冰面上行走前穿上了冰爪。"
+          },
+          {
+            "en": "The climbers checked their crampons carefully before starting the steep ascent.",
+            "role": "ext",
+            "zh": "登山者在开始陡峭攀登前仔细检查了他们的冰爪。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkræmpɒnz/",
+      "us": "/ˈkræmpɑːnz/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cramps": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "痉挛，抽筋（cramp 的复数形式）",
+          "en": "sudden, painful tightening of a muscle, often in the plural"
+        },
+        "sentences": [
+          {
+            "en": "I often get cramps in my legs at night.",
+            "role": "basic",
+            "zh": "我夜里腿经常抽筋。"
+          },
+          {
+            "en": "After running for an hour without stretching, she developed painful cramps in both calves.",
+            "role": "ext",
+            "zh": "跑了一个小时没有拉伸后，她两条小腿都出现了疼痛的抽筋。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kræmps/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crams": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "塞满；挤满；临时死记硬背",
+          "en": "to fill or pack something tightly; to force into a small space; to study hurriedly for an exam"
+        },
+        "sentences": [
+          {
+            "en": "She crams her clothes into a small bag.",
+            "role": "basic",
+            "zh": "她把衣服塞进一个小包里。"
+          },
+          {
+            "en": "He always crams for exams the night before.",
+            "role": "ext",
+            "zh": "他总是考试前一晚临时抱佛脚。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kræmz/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cranberries": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蔓越莓（cranberry 的复数）",
+          "en": "small, round, red berries that grow in wet areas and are often eaten dried or used in sauces"
+        },
+        "sentences": [
+          {
+            "en": "I like cranberries in my salad.",
+            "role": "basic",
+            "zh": "我喜欢在沙拉里放蔓越莓。"
+          },
+          {
+            "en": "Dried cranberries are a popular topping for breakfast cereal.",
+            "role": "ext",
+            "zh": "蔓越莓干是早餐麦片常见的配料。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkræn.bər.iz/",
+      "us": "/ˈkræn.ber.iz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cranberry": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "越橘；小红莓",
+          "en": "a small, round, red fruit that grows in wet areas and is often used in sauces or drinks"
+        },
+        "sentences": [
+          {
+            "en": "I put a few cranberries in my salad.",
+            "role": "basic",
+            "zh": "我在沙拉里放了几颗小红莓。"
+          },
+          {
+            "en": "Cranberry sauce is a traditional side dish at many Thanksgiving dinners.",
+            "role": "ext",
+            "zh": "小红莓酱是许多感恩节晚餐上的传统配菜。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkrænbəri/",
+      "us": "/ˈkrænberi/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crane": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鹤",
+          "en": "a large bird with long legs and a long neck"
+        },
+        "sentences": [
+          {
+            "en": "A crane stood in the shallow water.",
+            "role": "basic",
+            "zh": "一只鹤站在浅水里。"
+          },
+          {
+            "en": "The crane spread its wings and flew slowly over the lake.",
+            "role": "ext",
+            "zh": "那只鹤展开翅膀，缓缓飞过湖面。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "起重机",
+          "en": "a tall machine used for lifting heavy objects"
+        },
+        "sentences": [
+          {
+            "en": "The crane lifted the heavy beam onto the roof.",
+            "role": "basic",
+            "zh": "起重机把沉重的横梁吊到了屋顶上。"
+          },
+          {
+            "en": "Construction companies use cranes to assemble tall buildings efficiently, but strict safety procedures remain essential.",
+            "role": "ext",
+            "zh": "建筑公司利用起重机高效建造高层建筑，但严格的安全规程仍然必不可少。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kreɪn/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "craned": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "伸长（脖子）看；探身看",
+          "en": "stretched one's neck to look at something"
+        },
+        "sentences": [
+          {
+            "en": "She craned her neck to see the screen.",
+            "role": "basic",
+            "zh": "她伸长脖子去看屏幕。"
+          },
+          {
+            "en": "The passengers craned their necks toward the window as the train entered the tunnel.",
+            "role": "ext",
+            "zh": "火车进入隧道时，乘客们纷纷伸长脖子朝车窗望去。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kreɪnd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "craneflies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大蚊（cranefly 的复数）",
+          "en": "large, long-legged flies that look like mosquitoes but do not bite"
+        },
+        "sentences": [
+          {
+            "en": "Craneflies often fly into houses at night.",
+            "role": "basic",
+            "zh": "大蚊晚上常常飞进屋里。"
+          },
+          {
+            "en": "In late summer, craneflies gather around the garden lights, and their long legs make them easy to recognize.",
+            "role": "ext",
+            "zh": "夏末时，大蚊聚集在花园的灯周围，它们的长腿使它们很容易被认出来。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkreɪnflaɪz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cranefly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大蚊（一种腿长、形似蚊子的昆虫）",
+          "en": "a long-legged flying insect that looks like a large mosquito"
+        },
+        "sentences": [
+          {
+            "en": "A cranefly landed on the window.",
+            "role": "basic",
+            "zh": "一只大蚊落在了窗户上。"
+          },
+          {
+            "en": "Craneflies often come into houses at night because they are attracted to light.",
+            "role": "ext",
+            "zh": "大蚊常在夜间飞进屋里，因为它们会被灯光吸引。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkreɪnflaɪ/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cranes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鹤（crane 的复数）",
+          "en": "plural of crane: large birds with long legs and long necks"
+        },
+        "sentences": [
+          {
+            "en": "We saw several cranes standing in the shallow water.",
+            "role": "basic",
+            "zh": "我们看到几只鹤站在浅水里。"
+          },
+          {
+            "en": "Every spring, cranes fly north to their breeding grounds.",
+            "role": "ext",
+            "zh": "每年春天，鹤都会飞往北方的繁殖地。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kreɪnz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crania": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "颅骨（cranium 的复数）",
+          "en": "the plural of cranium; the skulls, especially the bones enclosing the brain"
+        },
+        "sentences": [
+          {
+            "en": "The museum displays several ancient crania in a glass case.",
+            "role": "basic",
+            "zh": "博物馆在一个玻璃柜里展出了几具古代颅骨。"
+          },
+          {
+            "en": "By comparing the crania found at the site, researchers could estimate the age and health of the people who lived there.",
+            "role": "ext",
+            "zh": "通过比较在该遗址发现的颅骨，研究人员能够推断出曾在那里生活的人的年龄和健康状况。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkreɪniə/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cranial": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "头盖骨的；颅骨的",
+          "en": "relating to the skull or cranium"
+        },
+        "sentences": [
+          {
+            "en": "The doctor examined the cranial bones carefully.",
+            "role": "basic",
+            "zh": "医生仔细检查了颅骨。"
+          },
+          {
+            "en": "A cranial injury can affect how the brain functions, so doctors monitor patients closely after an accident.",
+            "role": "ext",
+            "zh": "颅部损伤可能影响大脑功能，因此医生在事故后会密切监测患者。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkreɪniəl/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "craning": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "伸长脖子（看）；探身（看）",
+          "en": "stretching one's neck to see or look more closely"
+        },
+        "sentences": [
+          {
+            "en": "People were craning their necks to see the parade.",
+            "role": "basic",
+            "zh": "人们伸长脖子看游行。"
+          },
+          {
+            "en": "She kept craning forward to catch a glimpse of the stage.",
+            "role": "ext",
+            "zh": "她不断向前探身，想看一眼舞台。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkreɪnɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cranium": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "颅；头盖骨",
+          "en": "the skull, especially the part that encloses the brain"
+        },
+        "sentences": [
+          {
+            "en": "The doctor examined the patient's cranium.",
+            "role": "basic",
+            "zh": "医生检查了病人的颅骨。"
+          },
+          {
+            "en": "The museum displayed a fossilized cranium from an ancient animal.",
+            "role": "ext",
+            "zh": "博物馆展出了一件古代动物的化石头骨。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkreɪniəm/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "craniums": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "颅骨（cranium 的复数）",
+          "en": "the plural of cranium; the bones that form the skull"
+        },
+        "sentences": [
+          {
+            "en": "The museum displays several animal craniums in glass cases.",
+            "role": "basic",
+            "zh": "博物馆在玻璃柜里展出了几个动物的颅骨。"
+          },
+          {
+            "en": "Scientists compared the craniums of ancient humans to understand how their brains developed.",
+            "role": "ext",
+            "zh": "科学家比较了古人类的颅骨，以了解他们的大脑是如何发育的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkreɪniəmz/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crank": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "曲柄",
+          "en": "a handle that turns a machine"
+        },
+        "sentences": [
+          {
+            "en": "Turn the crank to start the old engine.",
+            "role": "basic",
+            "zh": "转动曲柄来启动那台旧发动机。"
+          },
+          {
+            "en": "He used a crank to lift the bucket from the well.",
+            "role": "ext",
+            "zh": "他用曲柄把桶从井里提上来。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kræŋk/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "cranked": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用曲柄转动的； crank 的过去式和过去分词",
+          "en": "operated or turned by a crank; past tense and past participle of crank"
+        },
+        "sentences": [
+          {
+            "en": "The old music box was cranked by hand.",
+            "role": "basic",
+            "zh": "那个旧音乐盒是用手摇曲柄转动的。"
+          },
+          {
+            "en": "After the power failed, the workers cranked the generator until the lights came back on.",
+            "role": "ext",
+            "zh": "停电后，工人们摇动发电机，直到灯重新亮起来。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kræŋkt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cranking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "转动（曲柄）；用力拉；（发动机）高速运转",
+          "en": "turning a crank; pulling or turning something with force; (of an engine) running fast"
+        },
+        "sentences": [
+          {
+            "en": "He was cranking the old machine by hand.",
+            "role": "basic",
+            "zh": "他正用手转动那台旧机器。"
+          },
+          {
+            "en": "The engine kept cranking but would not start in the cold weather.",
+            "role": "ext",
+            "zh": "天气寒冷时，发动机一直试图启动，却怎么也打不着火。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkræŋkɪŋ/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cranks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "曲柄（复数）",
+          "en": "plural of crank: handles or levers used to turn a machine or mechanism"
+        },
+        "sentences": [
+          {
+            "en": "The old bicycle has two metal cranks.",
+            "role": "basic",
+            "zh": "这辆旧自行车有两个金属曲柄。"
+          },
+          {
+            "en": "He turned the cranks slowly to raise the heavy gate.",
+            "role": "ext",
+            "zh": "他慢慢转动曲柄，把沉重的大门升起来。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "古怪的人（复数）",
+          "en": "plural of crank: people with unusual or eccentric ideas"
+        },
+        "sentences": [
+          {
+            "en": "Some people call him one of the town's cranks.",
+            "role": "basic",
+            "zh": "有些人称他是镇上的怪人之一。"
+          },
+          {
+            "en": "The meeting attracted a few cranks with strange theories about the weather.",
+            "role": "ext",
+            "zh": "这次会议吸引了几位对天气持有奇怪理论的怪人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kræŋks/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crankshaft": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "曲轴；曲柄轴（内燃机中把活塞的往复运动转化为旋转运动的轴）",
+          "en": "a shaft with cranks that converts the up-and-down motion of pistons into rotation, especially in an engine"
+        },
+        "sentences": [
+          {
+            "en": "The mechanic checked the crankshaft for damage.",
+            "role": "basic",
+            "zh": "机械师检查了曲轴是否有损坏。"
+          },
+          {
+            "en": "When the engine failed, the crankshaft had to be replaced before the car could run again.",
+            "role": "ext",
+            "zh": "发动机出故障后，必须更换曲轴，汽车才能重新行驶。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkræŋkʃɑːft/",
+      "us": "/ˈkræŋkʃæft/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crankshafts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "曲轴",
+          "en": "a shaft with cranks that converts the up-and-down motion of pistons into rotation, or rotation into up-and-down motion"
+        },
+        "sentences": [
+          {
+            "en": "The engine has two crankshafts.",
+            "role": "basic",
+            "zh": "这台发动机有两根曲轴。"
+          },
+          {
+            "en": "A worn crankshaft can cause the engine to vibrate and lose power.",
+            "role": "ext",
+            "zh": "磨损的曲轴会导致发动机振动并失去动力。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkræŋkʃɑːft/",
+      "us": "/ˈkræŋkʃæft/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cranky": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "脾气坏的；易怒的",
+          "en": "bad-tempered and easily annoyed"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather gets cranky when he is hungry.",
+            "role": "basic",
+            "zh": "我爷爷饿的时候会变得脾气不好。"
+          },
+          {
+            "en": "After a long day at work, she was too cranky to enjoy the family dinner.",
+            "role": "ext",
+            "zh": "工作了一整天后，她脾气太差，没法好好享受家庭晚餐。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "古怪的；怪异的",
+          "en": "strange or unusual, especially in an old-fashioned way"
+        },
+        "sentences": [
+          {
+            "en": "He has a cranky old car that makes a lot of noise.",
+            "role": "basic",
+            "zh": "他有一辆古怪的旧车，开起来噪音很大。"
+          },
+          {
+            "en": "The shop sells cranky gadgets that nobody really needs.",
+            "role": "ext",
+            "zh": "这家店卖一些古怪的小玩意儿，其实没人真正需要。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkræŋki/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crannies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小缝隙；小裂缝（cranny 的复数）",
+          "en": "small narrow openings or cracks, especially in walls or rocks"
+        },
+        "sentences": [
+          {
+            "en": "Dust collects in the crannies of the old wall.",
+            "role": "basic",
+            "zh": "灰尘积聚在旧墙的小缝隙里。"
+          },
+          {
+            "en": "She cleaned every nook and cranny of the kitchen before the guests arrived.",
+            "role": "ext",
+            "zh": "客人到来之前，她把厨房的每个角落和缝隙都打扫干净了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkræniz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cranny": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "缝隙；裂缝；小角落",
+          "en": "a small narrow opening or crack, especially in a wall or rock"
+        },
+        "sentences": [
+          {
+            "en": "A little mouse hid in a cranny in the wall.",
+            "role": "basic",
+            "zh": "一只小老鼠躲在墙缝里。"
+          },
+          {
+            "en": "Dust had collected in every cranny of the old wooden cupboard.",
+            "role": "ext",
+            "zh": "旧木柜的每个缝隙里都积了灰尘。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkræni/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crap": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（粗俗）粪便；废话，胡扯",
+          "en": "(vulgar) feces; nonsense or rubbish"
+        },
+        "sentences": [
+          {
+            "en": "The dog left crap on the sidewalk.",
+            "role": "basic",
+            "zh": "狗在人行道上拉了屎。"
+          },
+          {
+            "en": "Don't believe that crap about free money.",
+            "role": "ext",
+            "zh": "别相信那种关于免费拿钱的鬼话。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "（粗俗）排便；拉屎",
+          "en": "(vulgar) to defecate"
+        },
+        "sentences": [
+          {
+            "en": "The cat crapped on the carpet again.",
+            "role": "basic",
+            "zh": "猫又在地毯上拉屎了。"
+          },
+          {
+            "en": "He was so nervous that he nearly crapped his pants.",
+            "role": "ext",
+            "zh": "他紧张得差点拉在裤子里。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "（粗俗）质量差的；蹩脚的",
+          "en": "(vulgar) very bad or of poor quality"
+        },
+        "sentences": [
+          {
+            "en": "This is a crap phone.",
+            "role": "basic",
+            "zh": "这部手机真差劲。"
+          },
+          {
+            "en": "We stayed in a crap hotel with no hot water.",
+            "role": "ext",
+            "zh": "我们住进了一家没有热水的破旅馆。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kræp/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crapped": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（非正式，粗俗用语）拉屎；把……搞砸",
+          "en": "past tense and past participle of crap; (informal, vulgar) to defecate, or to do something very badly"
+        },
+        "sentences": [
+          {
+            "en": "The dog crapped on the neighbor's lawn.",
+            "role": "basic",
+            "zh": "那只狗在邻居家的草坪上拉了屎。"
+          },
+          {
+            "en": "He crapped out at the last minute and lost the whole game.",
+            "role": "ext",
+            "zh": "他在最后一刻搞砸了，输掉了整场比赛。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kræpt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crappier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更糟糕的；更差劲的（crappy 的比较级，非正式）",
+          "en": "comparative of crappy; worse in quality or condition (informal)"
+        },
+        "sentences": [
+          {
+            "en": "This phone is crappier than my old one.",
+            "role": "basic",
+            "zh": "这部手机比我旧的那部更差劲。"
+          },
+          {
+            "en": "The service at the cheaper hotel was crappier than we expected, so we checked out early.",
+            "role": "ext",
+            "zh": "那家便宜酒店的服务比我们预想的更糟糕，所以我们提前退房了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkræpiə/",
+      "us": "/ˈkræpiər/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crappiest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最差的；最糟糕的（crappy 的最高级，非正式）",
+          "en": "superlative of crappy; the worst or of the lowest quality (informal)"
+        },
+        "sentences": [
+          {
+            "en": "This is the crappiest phone I have ever used.",
+            "role": "basic",
+            "zh": "这是我用过的最差的手机。"
+          },
+          {
+            "en": "After the storm, the road was in the crappiest condition anyone could remember.",
+            "role": "ext",
+            "zh": "暴风雨过后，这条路处于大家记忆中最为糟糕的状态。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkræpiɪst/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crapping": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（非正式，粗鲁用语）拉屎；排便",
+          "en": "to defecate (informal and vulgar)"
+        },
+        "sentences": [
+          {
+            "en": "The dog was crapping on the neighbor's lawn again.",
+            "role": "basic",
+            "zh": "那只狗又在邻居家的草坪上拉屎了。"
+          },
+          {
+            "en": "He apologized for crapping in the park and promised to clean it up.",
+            "role": "ext",
+            "zh": "他为在公园里拉屎道歉，并承诺清理干净。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkræpɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crappy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "劣质的，蹩脚的（非正式，含冒犯意味）",
+          "en": "of very poor quality; bad (informal and offensive)"
+        },
+        "sentences": [
+          {
+            "en": "This is a crappy phone.",
+            "role": "basic",
+            "zh": "这是一部很差的手机。"
+          },
+          {
+            "en": "The hotel was cheap, but the service was crappy and the room was noisy.",
+            "role": "ext",
+            "zh": "这家酒店很便宜，但服务很差，房间也很吵。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkræpi/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "craps": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "掷骰子游戏（一种以掷两枚骰子下注的赌博游戏）",
+          "en": "a gambling game played with two dice"
+        },
+        "sentences": [
+          {
+            "en": "They played craps at the casino.",
+            "role": "basic",
+            "zh": "他们在赌场玩掷骰子游戏。"
+          },
+          {
+            "en": "Although craps looks complicated at first, the basic rules are easy to learn.",
+            "role": "ext",
+            "zh": "虽然掷骰子游戏乍看很复杂，但基本规则很容易学会。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kræps/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crash": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "碰撞；撞毁",
+          "en": "to hit something, usually causing damage"
+        },
+        "sentences": [
+          {
+            "en": "The car crashed into a tree on the wet road.",
+            "role": "basic",
+            "zh": "那辆车在湿滑的路上撞到了一棵树上。"
+          },
+          {
+            "en": "Be careful not to crash the computer by turning it off suddenly.",
+            "role": "basic",
+            "zh": "小心不要突然关机导致电脑崩溃。"
+          },
+          {
+            "en": "Financial markets can crash when investors suddenly lose confidence in the stability of the economy.",
+            "role": "ext",
+            "zh": "当投资者突然对经济的稳定性失去信心时，金融市场可能暴跌。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kræʃ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "crash-land": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "(使)强行着陆；(使)紧急降落",
+          "en": "to land an aircraft in an emergency, usually causing damage"
+        },
+        "sentences": [
+          {
+            "en": "The small plane had to crash-land in a field.",
+            "role": "basic",
+            "zh": "那架小型飞机不得不在田野里紧急降落。"
+          },
+          {
+            "en": "After the engine failed, the pilot managed to crash-land the aircraft safely on a beach.",
+            "role": "ext",
+            "zh": "发动机失灵后，飞行员设法让飞机安全地紧急降落在海滩上。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌkræʃˈlænd/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crash-landed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（使）紧急迫降；坠毁着陆",
+          "en": "to land an aircraft in an emergency, often causing damage"
+        },
+        "sentences": [
+          {
+            "en": "The small plane crash-landed in a field.",
+            "role": "basic",
+            "zh": "那架小飞机在一片田地里紧急迫降。"
+          },
+          {
+            "en": "After the engine failed, the pilot crash-landed the aircraft safely near the coast.",
+            "role": "ext",
+            "zh": "发动机失灵后，飞行员驾驶飞机在海岸附近安全紧急迫降。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌkræʃ ˈlændɪd/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crash-landing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（飞机等）紧急迫降",
+          "en": "the act of landing an aircraft in an emergency, often causing damage"
+        },
+        "sentences": [
+          {
+            "en": "The pilot made a crash-landing in a field.",
+            "role": "basic",
+            "zh": "飞行员在田野里进行了紧急迫降。"
+          },
+          {
+            "en": "After the engine failed, the crew had to attempt a crash-landing on the beach.",
+            "role": "ext",
+            "zh": "发动机失灵后，机组人员不得不尝试在海滩上紧急迫降。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkræʃ ˌlændɪŋ/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crash-landings": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "迫降；紧急着陆",
+          "en": "an emergency landing of an aircraft, especially when it is damaged or cannot fly normally"
+        },
+        "sentences": [
+          {
+            "en": "The pilot made a crash-landing in a field.",
+            "role": "basic",
+            "zh": "飞行员在田野里进行了迫降。"
+          },
+          {
+            "en": "After the engine failed, the crew had to attempt a crash-landing in heavy fog.",
+            "role": "ext",
+            "zh": "发动机失灵后，机组人员不得不在大雾中尝试迫降。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkræʃ ˌlændɪŋ/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crash-lands": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（飞机等）紧急迫降；坠毁着陆",
+          "en": "to land an aircraft in an emergency, often with damage or injury"
+        },
+        "sentences": [
+          {
+            "en": "The small plane crash-lands in a field after the engine fails.",
+            "role": "basic",
+            "zh": "发动机失灵后，这架小型飞机紧急迫降在一片田野里。"
+          },
+          {
+            "en": "If the pilot cannot reach the runway, the aircraft may crash-lands in shallow water.",
+            "role": "ext",
+            "zh": "如果飞行员无法到达跑道，飞机可能会在浅水中坠毁着陆。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌkræʃ ˈlændz/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crashed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "碰撞；坠毁；（计算机）崩溃",
+          "en": "hit something violently and often be damaged; (of a computer) stop working suddenly"
+        },
+        "sentences": [
+          {
+            "en": "The car crashed into a tree.",
+            "role": "basic",
+            "zh": "那辆车撞到了一棵树上。"
+          },
+          {
+            "en": "The plane crashed shortly after takeoff, but all passengers survived.",
+            "role": "ext",
+            "zh": "飞机起飞后不久坠毁，但所有乘客都幸存了下来。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kræʃt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crashes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "猛撞；碰撞（crash 的第三人称单数形式）",
+          "en": "third-person singular of crash: hits something violently and noisily"
+        },
+        "sentences": [
+          {
+            "en": "The car crashes into the tree.",
+            "role": "basic",
+            "zh": "那辆车撞到了树上。"
+          },
+          {
+            "en": "When the storm hits, the waves crash against the rocks and the wind crashes through the trees.",
+            "role": "ext",
+            "zh": "暴风雨来临时，海浪猛烈拍打岩石，狂风呼啸着穿过树林。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkræʃɪz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crashing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（crash 的现在分词/动名词）撞击；坠毁；崩溃；发出巨响",
+          "en": "the present participle or gerund of crash: hitting something violently, falling or failing suddenly, or making a loud noise"
+        },
+        "sentences": [
+          {
+            "en": "The waves were crashing against the rocks.",
+            "role": "basic",
+            "zh": "海浪正猛烈地拍打着岩石。"
+          },
+          {
+            "en": "After crashing his bike into the fence, he had to walk home.",
+            "role": "ext",
+            "zh": "他的自行车撞上栅栏后，他只好步行回家。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkræʃɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crass": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "粗俗的；愚蠢的；缺乏教养的",
+          "en": "very rude, stupid, or lacking good manners and judgment"
+        },
+        "sentences": [
+          {
+            "en": "His crass joke made everyone at the table uncomfortable.",
+            "role": "basic",
+            "zh": "他那个粗俗的笑话让餐桌上的每个人都不舒服。"
+          },
+          {
+            "en": "The company's crass attempt to profit from the disaster was widely criticized.",
+            "role": "ext",
+            "zh": "这家公司想从灾难中牟利的粗鄙企图受到了广泛批评。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kræs/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crasser": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更粗俗的；更粗鲁的（crass 的比较级）",
+          "en": "comparative of crass: more crude, rude, or lacking good manners"
+        },
+        "sentences": [
+          {
+            "en": "His joke was crasser than the one before.",
+            "role": "basic",
+            "zh": "他的笑话比前一个更粗俗。"
+          },
+          {
+            "en": "The second advertisement was even crasser than the first, and many viewers complained.",
+            "role": "ext",
+            "zh": "第二个广告比第一个还要粗俗，许多观众都提出了抱怨。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkræsər/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crassest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最粗俗的；最粗鲁的；最愚蠢的",
+          "en": "superlative of crass: most crude, insensitive, or stupid"
+        },
+        "sentences": [
+          {
+            "en": "That was the crassest joke I have ever heard.",
+            "role": "basic",
+            "zh": "那是我听过的最粗俗的笑话。"
+          },
+          {
+            "en": "His crassest remark at the meeting offended several colleagues.",
+            "role": "ext",
+            "zh": "他在会上最粗鲁的一句话冒犯了好几位同事。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkræsɪst/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crassly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "粗俗地；无礼地；过分地",
+          "en": "in a very rude, insensitive, or excessively obvious way"
+        },
+        "sentences": [
+          {
+            "en": "He crassly laughed at her mistake.",
+            "role": "basic",
+            "zh": "他粗俗地嘲笑她的错误。"
+          },
+          {
+            "en": "The company crassly ignored the workers' concerns and announced the cuts anyway.",
+            "role": "ext",
+            "zh": "公司无礼地无视工人们的担忧，还是宣布了裁员。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkræsli/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crassness": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "粗鲁；粗俗；麻木不仁",
+          "en": "the quality of being very rude, insensitive, or lacking good judgment"
+        },
+        "sentences": [
+          {
+            "en": "His crassness made everyone at the table uncomfortable.",
+            "role": "basic",
+            "zh": "他的粗鲁让桌上的每个人都感到不舒服。"
+          },
+          {
+            "en": "The crassness of the joke was obvious even to the children.",
+            "role": "ext",
+            "zh": "这个笑话的粗俗连孩子们都看得出来。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkrɑːsnəs/",
+      "us": "/ˈkræsnəs/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "板条箱；周转箱",
+          "en": "A strong container, often made of wood or plastic, used for storing or transporting goods."
+        },
+        "sentences": [
+          {
+            "en": "We carried a crate of apples into the kitchen.",
+            "role": "basic",
+            "zh": "我们把一箱苹果搬进了厨房。"
+          },
+          {
+            "en": "Reusable plastic crates can reduce packaging waste when food suppliers establish reliable systems for collecting empty containers.",
+            "role": "ext",
+            "zh": "如果食品供应商建立可靠的空箱回收机制，可重复使用的塑料周转箱就能减少包装废弃物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kreɪt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "word-atlas"
+  },
+  "crated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "把……装入板条箱",
+          "en": "to put something into a crate"
+        },
+        "sentences": [
+          {
+            "en": "The workers crated the apples before shipping them.",
+            "role": "basic",
+            "zh": "工人们把苹果装入板条箱后才发货。"
+          },
+          {
+            "en": "All the equipment was carefully crated to prevent damage during transport.",
+            "role": "ext",
+            "zh": "所有设备都被仔细装入板条箱，以防运输途中损坏。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkreɪtɪd/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crater": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "陨石坑；火山口；（爆炸或撞击形成的）大坑",
+          "en": "a large hole in the ground caused by an explosion or something hitting it, such as a meteorite or volcanic activity"
+        },
+        "sentences": [
+          {
+            "en": "The moon has a huge round crater.",
+            "role": "basic",
+            "zh": "月球上有一个巨大的圆形陨石坑。"
+          },
+          {
+            "en": "Scientists studied the crater left by the meteorite impact.",
+            "role": "ext",
+            "zh": "科学家们研究了陨石撞击留下的坑。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkreɪtə(r)/",
+      "us": "/ˈkreɪtər/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "cratered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "坑坑洼洼的；布满坑洞的",
+          "en": "covered with craters or hollows"
+        },
+        "sentences": [
+          {
+            "en": "The moon's surface is cratered.",
+            "role": "basic",
+            "zh": "月球表面布满坑洞。"
+          },
+          {
+            "en": "After the meteor shower, scientists studied the cratered ground for clues about the impact.",
+            "role": "ext",
+            "zh": "流星雨过后，科学家研究了布满坑洞的地面，以寻找有关撞击的线索。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkreɪtəd/",
+      "us": "/ˈkreɪtərd/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "craters": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "坑；陨石坑；火山口（crater 的复数）",
+          "en": "plural of crater: large bowl-shaped holes in the ground, especially on the moon or caused by volcanoes"
+        },
+        "sentences": [
+          {
+            "en": "The moon has many craters.",
+            "role": "basic",
+            "zh": "月球上有许多陨石坑。"
+          },
+          {
+            "en": "Scientists study craters to learn more about the history of the moon.",
+            "role": "ext",
+            "zh": "科学家研究陨石坑，以更多地了解月球的历史。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkreɪtəz/",
+      "us": "/ˈkreɪtərz/"
+    },
+    "topic": "science",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "板条箱；木箱",
+          "en": "a large box made of wooden slats, used for storing or transporting goods"
+        },
+        "sentences": [
+          {
+            "en": "The workers put the apples into a wooden crate.",
+            "role": "basic",
+            "zh": "工人们把苹果装进一个木箱里。"
+          },
+          {
+            "en": "Several crates of fresh vegetables were delivered to the market early this morning.",
+            "role": "ext",
+            "zh": "今天一大早，几箱新鲜蔬菜被送到了市场。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kreɪt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "把……装入板条箱；装箱",
+          "en": "the act of packing something into a crate"
+        },
+        "sentences": [
+          {
+            "en": "They are crating the apples for shipping.",
+            "role": "basic",
+            "zh": "他们正在把苹果装箱以便运输。"
+          },
+          {
+            "en": "After crating the fragile equipment, the workers loaded it onto the truck.",
+            "role": "ext",
+            "zh": "工人们把易碎设备装箱后，将其装上卡车。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkreɪtɪŋ/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cravat": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（男用）阔领带，领巾",
+          "en": "a wide necktie or scarf worn around the neck, especially by men"
+        },
+        "sentences": [
+          {
+            "en": "He wore a dark cravat with his suit.",
+            "role": "basic",
+            "zh": "他穿西装时系了一条深色阔领带。"
+          },
+          {
+            "en": "The old portrait shows a gentleman in a silk cravat, a style rarely seen today.",
+            "role": "ext",
+            "zh": "那幅旧肖像画中是一位系着丝绸阔领带的绅士，这种风格如今已很少见。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/krəˈvæt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cravats": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "领巾；领带（尤指旧式或正式场合佩戴的宽领带）",
+          "en": "a wide necktie or scarf worn around the neck, especially in formal or old-fashioned dress"
+        },
+        "sentences": [
+          {
+            "en": "He wore a silk cravat with his suit.",
+            "role": "basic",
+            "zh": "他穿西装时系了一条丝绸领巾。"
+          },
+          {
+            "en": "In the old portrait, the gentleman is wearing a dark cravat and a long coat.",
+            "role": "ext",
+            "zh": "在那幅旧肖像中，这位绅士系着深色领巾，穿着长外套。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/krəˈvæt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crave": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "渴望",
+          "en": "to want something very much"
+        },
+        "sentences": [
+          {
+            "en": "After the walk I crave a cold drink.",
+            "role": "basic",
+            "zh": "走了很长一段路后，我特别想喝一杯冷饮。"
+          },
+          {
+            "en": "Many urban residents crave contact with nature, highlighting the importance of accessible parks and green spaces.",
+            "role": "ext",
+            "zh": "许多城市居民渴望亲近自然，这凸显了便利可达的公园和绿地的重要性。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kreɪv/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "craved": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "渴望；热望（crave 的过去式和过去分词）",
+          "en": "past tense and past participle of crave; wanted something very much"
+        },
+        "sentences": [
+          {
+            "en": "After the long walk, she craved a cold drink.",
+            "role": "basic",
+            "zh": "走了很长一段路后，她很想喝一杯冷饮。"
+          },
+          {
+            "en": "He craved recognition from his colleagues, but he rarely asked for it.",
+            "role": "ext",
+            "zh": "他渴望得到同事的认可，却很少主动争取。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kreɪvd/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "craven": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "懦弱的；毫无志气的",
+          "en": "very cowardly; lacking courage"
+        },
+        "sentences": [
+          {
+            "en": "The craven soldier ran away from the battle.",
+            "role": "basic",
+            "zh": "那个懦弱的士兵从战斗中逃跑了。"
+          },
+          {
+            "en": "His craven refusal to defend his colleagues shocked everyone.",
+            "role": "ext",
+            "zh": "他怯懦地拒绝为同事辩护，令所有人震惊。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "怯懦者；懦夫",
+          "en": "a cowardly person"
+        },
+        "sentences": [
+          {
+            "en": "He was called a craven for not helping his friend.",
+            "role": "basic",
+            "zh": "他因为不帮助朋友而被叫做懦夫。"
+          },
+          {
+            "en": "History will remember him as a craven who abandoned his post.",
+            "role": "ext",
+            "zh": "历史将把他记作一个擅离职守的懦夫。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkreɪvən/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "craves": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "渴望；非常想要（crave 的第三人称单数形式）",
+          "en": "to want something very much; third-person singular form of crave"
+        },
+        "sentences": [
+          {
+            "en": "She craves chocolate after dinner.",
+            "role": "basic",
+            "zh": "她晚饭后非常想吃巧克力。"
+          },
+          {
+            "en": "After weeks of busy work, he craves a quiet weekend by the sea.",
+            "role": "ext",
+            "zh": "忙碌工作几周后，他渴望在海边度过一个安静的周末。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kreɪvz/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "craving": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "渴望；强烈的欲望",
+          "en": "a strong desire for something"
+        },
+        "sentences": [
+          {
+            "en": "She had a craving for chocolate.",
+            "role": "basic",
+            "zh": "她非常想吃巧克力。"
+          },
+          {
+            "en": "After weeks of eating only vegetables, he developed a strong craving for a hot meal.",
+            "role": "ext",
+            "zh": "连续几周只吃蔬菜后，他非常渴望吃一顿热饭。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkreɪvɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cravings": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "渴望；强烈的欲望（craving 的复数）",
+          "en": "strong desires, especially for food or drink"
+        },
+        "sentences": [
+          {
+            "en": "She often has cravings for chocolate at night.",
+            "role": "basic",
+            "zh": "她晚上经常特别想吃巧克力。"
+          },
+          {
+            "en": "After weeks of dieting, his cravings for sugary snacks became hard to control.",
+            "role": "ext",
+            "zh": "节食几周后，他对甜食的强烈渴望变得难以控制。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkreɪvɪŋz/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crawfish": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "淡水螯虾",
+          "en": "a small freshwater shellfish with claws, often eaten as food"
+        },
+        "sentences": [
+          {
+            "en": "We caught a crawfish in the river.",
+            "role": "basic",
+            "zh": "我们在河里抓到一只淡水螯虾。"
+          },
+          {
+            "en": "In Louisiana, people often boil crawfish with spices and serve them at family gatherings.",
+            "role": "ext",
+            "zh": "在路易斯安那州，人们常把淡水螯虾和香料一起煮，在家庭聚会上享用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkrɔːfɪʃ/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crawl": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "爬行；匍匐前进",
+          "en": "to move forward on your hands and knees or with your body close to the ground"
+        },
+        "sentences": [
+          {
+            "en": "Babies crawl before they walk.",
+            "role": "basic",
+            "zh": "宝宝先会爬，然后才会走。"
+          },
+          {
+            "en": "During peak hours, traffic crawls through the city centre, increasing journey times and vehicle emissions.",
+            "role": "ext",
+            "zh": "高峰时段，车辆在市中心缓慢行驶，增加了出行时间和尾气排放。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/krɔːl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "crawled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "爬行；缓慢行进；（网页）抓取",
+          "en": "to move slowly on hands and knees or close to the ground; to move very slowly; (of a web crawler) to visit and index web pages"
+        },
+        "sentences": [
+          {
+            "en": "The baby crawled across the floor.",
+            "role": "basic",
+            "zh": "婴儿爬过地板。"
+          },
+          {
+            "en": "Traffic crawled along the highway because of the heavy rain.",
+            "role": "ext",
+            "zh": "由于大雨，高速公路上的车辆缓慢前行。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/krɔːl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crawler": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "网络爬虫，网络搜索器（自动浏览网页并收集信息的计算机程序）",
+          "en": "a computer program that automatically visits websites and collects information"
+        },
+        "sentences": [
+          {
+            "en": "A crawler visits websites and collects information.",
+            "role": "basic",
+            "zh": "网络爬虫会访问网站并收集信息。"
+          },
+          {
+            "en": "The search engine uses a crawler to index new pages quickly.",
+            "role": "ext",
+            "zh": "搜索引擎使用网络爬虫快速为新页面建立索引。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkrɔːlə(r)/",
+      "us": "/ˈkrɔːlər/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crawlers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "网络爬虫（自动抓取网页信息的程序）",
+          "en": "programs that automatically visit web pages and collect information"
+        },
+        "sentences": [
+          {
+            "en": "Web crawlers collect information from many websites.",
+            "role": "basic",
+            "zh": "网络爬虫从许多网站收集信息。"
+          },
+          {
+            "en": "Search engines use crawlers to discover new pages and update their indexes.",
+            "role": "ext",
+            "zh": "搜索引擎使用网络爬虫发现新页面并更新索引。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkrɔːləz/",
+      "us": "/ˈkrɔːlərz/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crawling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "爬行；缓慢移动",
+          "en": "the act of moving slowly on hands and knees or close to the ground"
+        },
+        "sentences": [
+          {
+            "en": "The baby's crawling made his parents laugh.",
+            "role": "basic",
+            "zh": "宝宝的爬行让他的父母笑了。"
+          },
+          {
+            "en": "After the storm, the crawling of traffic through the flooded streets lasted for hours.",
+            "role": "ext",
+            "zh": "暴风雨过后，车流在积水的街道上缓慢移动了好几个小时。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkrɔːlɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crawls": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "爬行；缓慢移动（尤指昆虫或蜘蛛）",
+          "en": "to move slowly on hands and knees or with the body close to the ground; (of insects or spiders) to move in this way"
+        },
+        "sentences": [
+          {
+            "en": "A small spider crawls across the floor.",
+            "role": "basic",
+            "zh": "一只小蜘蛛爬过地板。"
+          },
+          {
+            "en": "Traffic crawls along the road during the evening rush hour.",
+            "role": "ext",
+            "zh": "晚高峰时，车辆在路上缓慢行驶。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/krɔːlz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crawly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "令人毛骨悚然的；有爬虫般感觉的",
+          "en": "making you feel nervous or disgusted, as if insects are crawling on you"
+        },
+        "sentences": [
+          {
+            "en": "The dark basement gave me a crawly feeling.",
+            "role": "basic",
+            "zh": "那个黑暗的地下室让我感到毛骨悚然。"
+          },
+          {
+            "en": "After walking through the damp forest, she felt crawly and wanted to wash her hands.",
+            "role": "ext",
+            "zh": "穿过潮湿的森林后，她觉得身上像有虫子在爬，想赶紧洗手。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkrɔːli/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crayfish": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小龙虾；淡水螯虾",
+          "en": "a small freshwater shellfish with a hard shell and two large claws"
+        },
+        "sentences": [
+          {
+            "en": "We caught a crayfish in the river.",
+            "role": "basic",
+            "zh": "我们在河里抓到一只小龙虾。"
+          },
+          {
+            "en": "The restaurant is famous for its spicy crayfish, which attracts visitors from nearby cities.",
+            "role": "ext",
+            "zh": "这家餐馆以麻辣小龙虾闻名，吸引着附近城市的游客。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkreɪfɪʃ/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crayon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蜡笔",
+          "en": "a stick of colored wax used for drawing"
+        },
+        "sentences": [
+          {
+            "en": "The child draws with a crayon.",
+            "role": "basic",
+            "zh": "孩子用蜡笔画画。"
+          },
+          {
+            "en": "She used a red crayon to color the apple.",
+            "role": "ext",
+            "zh": "她用红色蜡笔给苹果涂色。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkreɪ.ɒn/",
+      "us": "/ˈkreɪ.ɑːn/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "crayons": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蜡笔（crayon 的复数）",
+          "en": "colored wax sticks used for drawing"
+        },
+        "sentences": [
+          {
+            "en": "The children are drawing with crayons.",
+            "role": "basic",
+            "zh": "孩子们正在用蜡笔画画。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkreɪənz/"
+    },
+    "topic": "education",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "craze": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（短暂的）狂热；热潮",
+          "en": "a sudden enthusiasm for something that becomes very popular for a short time"
+        },
+        "sentences": [
+          {
+            "en": "There is a craze for that new game.",
+            "role": "basic",
+            "zh": "那款新游戏正掀起一股热潮。"
+          },
+          {
+            "en": "Social media can turn a local fashion into a global craze within a remarkably short period.",
+            "role": "ext",
+            "zh": "社交媒体能在极短的时间内将一种地方时尚变成全球热潮。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kreɪz/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "crazed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "疯狂的；发狂的；狂热的",
+          "en": "wild and uncontrolled, often because of strong emotion or mental disturbance"
+        },
+        "sentences": [
+          {
+            "en": "The crazed dog ran around the yard.",
+            "role": "basic",
+            "zh": "那只发狂的狗在院子里乱跑。"
+          },
+          {
+            "en": "After hours of waiting, the crazed fans rushed toward the stage.",
+            "role": "ext",
+            "zh": "等了几个小时后，狂热的粉丝们冲向舞台。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kreɪzd/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crazes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "狂热；一时风尚（指短暂而强烈的兴趣或流行）",
+          "en": "short-lived but intense interests or fashions"
+        },
+        "sentences": [
+          {
+            "en": "Toy crazes often come and go quickly.",
+            "role": "basic",
+            "zh": "玩具热潮往往来得快去得也快。"
+          },
+          {
+            "en": "Social media has helped turn small hobbies into global crazes.",
+            "role": "ext",
+            "zh": "社交媒体帮助一些小爱好变成了全球性的狂热风尚。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kreɪzɪz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crazier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更疯狂的；更不理智的",
+          "en": "more crazy or less sensible than someone or something else"
+        },
+        "sentences": [
+          {
+            "en": "This idea is crazier than the last one.",
+            "role": "basic",
+            "zh": "这个主意比上一个更疯狂。"
+          },
+          {
+            "en": "After a long week at work, he felt crazier than ever and decided to take a break.",
+            "role": "ext",
+            "zh": "工作了一整周后，他觉得自己比以往更不理智，于是决定休息一下。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkreɪziə(r)/"
+    },
+    "topic": "thinking",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crazies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "疯子们；疯狂的人（crazy 的复数形式，非正式）",
+          "en": "crazy people (plural of crazy, informal)"
+        },
+        "sentences": [
+          {
+            "en": "The crazies in the movie are funny, not scary.",
+            "role": "basic",
+            "zh": "电影里的那些疯子很好笑，并不可怕。"
+          },
+          {
+            "en": "Some people call the protesters crazies, but that is not a fair description.",
+            "role": "ext",
+            "zh": "有些人把抗议者称为疯子，但这种说法并不公平。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkreɪziz/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "craziest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最疯狂的；最离谱的",
+          "en": "superlative of crazy; most crazy or most unreasonable"
+        },
+        "sentences": [
+          {
+            "en": "That was the craziest idea I have ever heard.",
+            "role": "basic",
+            "zh": "那是我听过的最疯狂的想法。"
+          },
+          {
+            "en": "After a long week at work, he decided to do the craziest thing he could think of and go skydiving.",
+            "role": "ext",
+            "zh": "工作了一整周后，他决定做一件能想到的最疯狂的事——去跳伞。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkreɪziɪst/"
+    },
+    "topic": "thinking",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "crazily": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发狂地；疯狂地；狂热地",
+          "en": "in a wild, foolish, or extremely enthusiastic way"
+        },
+        "sentences": [
+          {
+            "en": "He drove crazily down the street.",
+            "role": "basic",
+            "zh": "他沿着街道疯狂地开车。"
+          },
+          {
+            "en": "The fans cheered crazily when the singer appeared on stage.",
+            "role": "ext",
+            "zh": "歌手一登台，粉丝们就狂热地欢呼起来。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkreɪzɪli/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "craziness": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "荒唐；疯狂；混乱",
+          "en": "Behaviour or situations that are extremely foolish, wild, or chaotic"
+        },
+        "sentences": [
+          {
+            "en": "We needed a quiet walk after the craziness of moving.",
+            "role": "basic",
+            "zh": "搬家的忙乱过后，我们需要安静地散散步。"
+          },
+          {
+            "en": "The apparent craziness of paying enormous prices for fashionable goods reflects the powerful influence of advertising.",
+            "role": "ext",
+            "zh": "为时髦商品支付高昂价格看似荒唐，却反映出广告的强大影响力。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkreɪzinəs/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "word-atlas"
+  },
+  "crazy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "疯狂的；荒唐的",
+          "en": "strange or foolish"
+        },
+        "sentences": [
+          {
+            "en": "That crazy idea makes everyone laugh.",
+            "role": "basic",
+            "zh": "那个荒唐的想法让大家都笑了。"
+          },
+          {
+            "en": "Although some people consider car-free cities a crazy idea, such policies could significantly improve urban air quality.",
+            "role": "ext",
+            "zh": "尽管一些人认为无车城市是个荒唐的想法，这类政策却可能显著改善城市空气质量。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkreɪzi/"
+    },
+    "topic": "thinking",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  }
+}

@@ -1,0 +1,962 @@
+{
+  "dish": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "盘子，碟子",
+          "en": "a flat container used for serving or eating food"
+        },
+        "sentences": [
+          {
+            "en": "Please put the strawberries on the blue dish.",
+            "role": "basic",
+            "zh": "请把草莓放进那个蓝色盘子里。"
+          },
+          {
+            "en": "She washed the dishes after dinner.",
+            "role": "ext",
+            "zh": "晚饭后她洗了盘子。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "菜肴，一道菜",
+          "en": "a particular type of food prepared in a certain way"
+        },
+        "sentences": [
+          {
+            "en": "This dish is very popular in China.",
+            "role": "basic",
+            "zh": "这道菜在中国很受欢迎。"
+          },
+          {
+            "en": "Traditional dishes can attract international tourists while helping local communities preserve their distinctive food culture.",
+            "role": "ext",
+            "zh": "传统菜肴既能吸引国际游客，也能帮助当地社区保留独特的饮食文化。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪʃ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "dish-shaped": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "碟状的；盘状的",
+          "en": "shaped like a dish; shallow and round with a raised edge"
+        },
+        "sentences": [
+          {
+            "en": "The satellite has a dish-shaped antenna.",
+            "role": "basic",
+            "zh": "这颗卫星有一个碟状天线。"
+          },
+          {
+            "en": "The dish-shaped roof collects rainwater and directs it into a tank.",
+            "role": "ext",
+            "zh": "这个盘状屋顶收集雨水，并将其导入水箱。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪʃ ʃeɪpt/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "disharmony": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不协调；不和谐；不一致",
+          "en": "a lack of harmony or agreement; disagreement or conflict"
+        },
+        "sentences": [
+          {
+            "en": "There is disharmony between the two teams.",
+            "role": "basic",
+            "zh": "这两个团队之间不和谐。"
+          },
+          {
+            "en": "The constant disharmony among the committee members made it difficult to reach any decision.",
+            "role": "ext",
+            "zh": "委员会成员之间持续的不和使得很难达成任何决定。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪsˈhɑːməni/",
+      "us": "/dɪsˈhɑːrməni/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dishcloth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "擦碗布；洗碗布",
+          "en": "a cloth used for washing or drying dishes"
+        },
+        "sentences": [
+          {
+            "en": "Please use the dishcloth to dry the plates.",
+            "role": "basic",
+            "zh": "请用这块擦碗布把盘子擦干。"
+          },
+          {
+            "en": "After washing the dishes, she hung the dishcloth over the tap to dry.",
+            "role": "ext",
+            "zh": "洗完碗后，她把洗碗布挂在水龙头上晾干。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈdɪʃklɒθ/",
+      "us": "/ˈdɪʃklɔθ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dishcloths": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "洗碗布；擦碗布",
+          "en": "a cloth used for washing or drying dishes"
+        },
+        "sentences": [
+          {
+            "en": "Please put the dishcloth on the hook after you wash the dishes.",
+            "role": "basic",
+            "zh": "洗完碗后，请把洗碗布挂在钩子上。"
+          },
+          {
+            "en": "The dishcloth was still damp, so she hung it by the window to dry before using it again.",
+            "role": "ext",
+            "zh": "洗碗布还是湿的，所以她把它挂在窗边晾干后再用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈdɪʃklɒθ/",
+      "us": "/ˈdɪʃklɔːθ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dishearten": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使沮丧；使气馁；使灰心",
+          "en": "to make someone lose confidence or enthusiasm"
+        },
+        "sentences": [
+          {
+            "en": "The bad news disheartened the whole team.",
+            "role": "basic",
+            "zh": "这个坏消息使整个团队都很沮丧。"
+          },
+          {
+            "en": "Don't let one failure dishearten you; keep trying and learn from it.",
+            "role": "ext",
+            "zh": "不要让一次失败使你气馁；继续努力并从中学习。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪsˈhɑːt(ə)n/",
+      "us": "/dɪsˈhɑːrt(ə)n/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "disheartened": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "灰心的；气馁的；沮丧的",
+          "en": "feeling discouraged or having lost confidence and hope"
+        },
+        "sentences": [
+          {
+            "en": "She felt disheartened after failing the test.",
+            "role": "basic",
+            "zh": "考试不及格后，她感到很灰心。"
+          },
+          {
+            "en": "Although the team was disheartened by the early loss, they kept practicing and improved steadily.",
+            "role": "ext",
+            "zh": "尽管球队因早早失利而士气低落，他们仍坚持训练并稳步进步。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪsˈhɑːt(ə)nd/",
+      "us": "/dɪsˈhɑːrt(ə)nd/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "disheartening": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "令人灰心的；令人气馁的",
+          "en": "making you feel discouraged or less hopeful"
+        },
+        "sentences": [
+          {
+            "en": "The news was disheartening for the whole team.",
+            "role": "basic",
+            "zh": "这个消息让整个团队都很灰心。"
+          },
+          {
+            "en": "It was disheartening to see so few people attend the meeting after all our efforts.",
+            "role": "ext",
+            "zh": "我们费了那么多力气，看到来开会的人这么少，真令人气馁。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪsˈhɑːtnɪŋ/",
+      "us": "/dɪsˈhɑːrtnɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dished": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（非正式）搞砸的；失败的",
+          "en": "informal: ruined or failed"
+        },
+        "sentences": [
+          {
+            "en": "The party was completely dished after the power went out.",
+            "role": "basic",
+            "zh": "停电后，派对彻底搞砸了。"
+          },
+          {
+            "en": "Our plans for the weekend were dished when the train was cancelled.",
+            "role": "ext",
+            "zh": "火车取消后，我们周末的计划泡汤了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪʃt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dishes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "餐具（尤指用过的盘子、碗等）",
+          "en": "plates, bowls, and other utensils used for eating, especially after a meal"
+        },
+        "sentences": [
+          {
+            "en": "We wash the dishes after dinner.",
+            "role": "basic",
+            "zh": "晚饭后我们洗碗碟。"
+          },
+          {
+            "en": "She stacked the clean dishes in the cupboard.",
+            "role": "ext",
+            "zh": "她把干净的碗碟叠放在橱柜里。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪʃɪz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "dishevel": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使（头发或衣服）凌乱",
+          "en": "to make someone's hair or clothes untidy"
+        },
+        "sentences": [
+          {
+            "en": "The wind disheveled her hair.",
+            "role": "basic",
+            "zh": "风把她的头发吹乱了。"
+          },
+          {
+            "en": "He rushed out of the house, his clothes disheveled after a sleepless night.",
+            "role": "ext",
+            "zh": "他冲出了房子，一夜没睡，衣服凌乱不堪。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪˈʃevəl/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "disheveled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "衣冠不整的；头发凌乱的；不整洁的",
+          "en": "having untidy hair or clothes; messy in appearance"
+        },
+        "sentences": [
+          {
+            "en": "He looked disheveled after the long flight.",
+            "role": "basic",
+            "zh": "长途飞行后，他看起来衣冠不整。"
+          },
+          {
+            "en": "She arrived at the meeting slightly disheveled, with her hair blown about by the wind.",
+            "role": "ext",
+            "zh": "她到会时略显凌乱，头发被风吹得乱蓬蓬的。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪˈʃevəld/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dishevelled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "(头发、衣服、仪容等)蓬乱的，不整洁的",
+          "en": "having untidy hair, clothes, or appearance"
+        },
+        "sentences": [
+          {
+            "en": "He looked tired and dishevelled after the long trip.",
+            "role": "basic",
+            "zh": "长途旅行后，他看起来又累又蓬乱。"
+          },
+          {
+            "en": "She arrived at the meeting slightly dishevelled, having run through the rain.",
+            "role": "ext",
+            "zh": "她冒雨跑来，到会时略显蓬乱。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪˈʃevld/",
+      "us": "/dɪˈʃevəld/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dishing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "盛（食物）；上菜；分发（食物）",
+          "en": "the present participle of dish: serving or putting food into dishes"
+        },
+        "sentences": [
+          {
+            "en": "She is dishing out the soup for the children.",
+            "role": "basic",
+            "zh": "她正在给孩子们盛汤。"
+          },
+          {
+            "en": "The volunteers were dishing out hot meals to people affected by the flood.",
+            "role": "ext",
+            "zh": "志愿者们正在向受洪水影响的人们分发热饭。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪʃɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dishonest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不诚实的；欺骗的",
+          "en": "not honest; willing to lie or cheat"
+        },
+        "sentences": [
+          {
+            "en": "The dishonest clerk stole the money.",
+            "role": "basic",
+            "zh": "那个不诚实的职员偷了钱。"
+          },
+          {
+            "en": "It would be dishonest to claim that we had finished the project.",
+            "role": "ext",
+            "zh": "声称我们已经完成了项目是不诚实的。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪsˈɒnɪst/",
+      "us": "/dɪsˈɑːnɪst/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "dishonestly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不诚实地；不正直地",
+          "en": "in a way that is not honest or truthful"
+        },
+        "sentences": [
+          {
+            "en": "He answered the question dishonestly.",
+            "role": "basic",
+            "zh": "他不诚实地回答了这个问题。"
+          },
+          {
+            "en": "The company was accused of acting dishonestly to avoid paying taxes.",
+            "role": "ext",
+            "zh": "这家公司被指控为逃税而采取不诚实的行为。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪsˈɒnɪstli/",
+      "us": "/dɪsˈɑːnɪstli/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dishonesty": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不诚实；欺诈",
+          "en": "the quality or act of being dishonest; lack of honesty"
+        },
+        "sentences": [
+          {
+            "en": "The teacher told the students that dishonesty is never acceptable.",
+            "role": "basic",
+            "zh": "老师告诉学生们，不诚实是绝不可接受的。"
+          },
+          {
+            "en": "The company lost its reputation because of repeated dishonesty in its advertising.",
+            "role": "ext",
+            "zh": "由于广告中屡次出现不诚实行为，这家公司失去了声誉。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪsˈɒnɪsti/",
+      "us": "/dɪsˈɑːnɪsti/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dishonor": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "耻辱；不名誉",
+          "en": "loss of respect or good name; disgrace"
+        },
+        "sentences": [
+          {
+            "en": "The lie brought him dishonor.",
+            "role": "basic",
+            "zh": "那个谎言给他带来了耻辱。"
+          },
+          {
+            "en": "He chose death rather than live in dishonor.",
+            "role": "ext",
+            "zh": "他宁死也不愿忍辱偷生。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪsˈɒnə/",
+      "us": "/dɪsˈɑːnər/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "dishonorable": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不光彩的；可耻的",
+          "en": "deserving disapproval because of dishonest or unfair behaviour"
+        },
+        "sentences": [
+          {
+            "en": "He felt that cheating at cards was dishonorable.",
+            "role": "basic",
+            "zh": "他认为打牌作弊是不光彩的。"
+          },
+          {
+            "en": "Dishonorable conduct by public officials can weaken trust in institutions and discourage citizens from participating in politics.",
+            "role": "ext",
+            "zh": "公职人员的不光彩行为会削弱公众对机构的信任，并使公民不愿参与政治。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪsˈɒnərəbl/",
+      "us": "/dɪsˈɑːnərəbl/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "word-atlas"
+  },
+  "dishonour": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "耻辱；名誉受损",
+          "en": "Loss of honour or respect; shame."
+        },
+        "sentences": [
+          {
+            "en": "His cheating brought dishonour on the whole team.",
+            "role": "basic",
+            "zh": "他的作弊行为使整个团队蒙羞。"
+          },
+          {
+            "en": "Companies that dishonour their commitments to workers risk losing public trust and damaging their long-term commercial prospects.",
+            "role": "ext",
+            "zh": "不履行对员工承诺的公司可能失去公众信任，并损害其长期商业前景。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "使蒙羞；不履行（承诺等）",
+          "en": "To bring shame on someone or something; to fail to keep a promise or agreement."
+        },
+        "sentences": [
+          {
+            "en": "Companies that dishonour their commitments to workers risk losing public trust and damaging their long-term commercial prospects.",
+            "role": "ext",
+            "zh": "不履行对员工承诺的公司可能失去公众信任，并损害其长期商业前景。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪsˈɒnə/",
+      "us": "/dɪsˈɑːnər/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "dishonourable": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不名誉的；可耻的；不光彩的",
+          "en": "deserving or causing shame; not honest or morally acceptable"
+        },
+        "sentences": [
+          {
+            "en": "It is dishonourable to lie about your friend.",
+            "role": "basic",
+            "zh": "对朋友撒谎是不光彩的。"
+          },
+          {
+            "en": "The company was criticized for its dishonourable treatment of loyal employees.",
+            "role": "ext",
+            "zh": "这家公司因不光彩地对待忠实员工而受到批评。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪsˈɒnərəbl/",
+      "us": "/dɪsˈɑːnərəbl/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dishonourably": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不光彩地；不名誉地",
+          "en": "in a way that is not honest or morally acceptable"
+        },
+        "sentences": [
+          {
+            "en": "He acted dishonourably by lying to his friends.",
+            "role": "basic",
+            "zh": "他对朋友撒谎，行为不光彩。"
+          },
+          {
+            "en": "The officer was dismissed after he dishonourably used his position for personal gain.",
+            "role": "ext",
+            "zh": "那名官员因不光彩地利用职位谋取私利而被免职。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪsˈɒnərəbli/",
+      "us": "/dɪsˈɑːnərəbli/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dishonoured": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不名誉的；丧失名誉的；失约的；未承兑的",
+          "en": "having lost honour or respect; (of a cheque) not accepted or paid"
+        },
+        "sentences": [
+          {
+            "en": "The dishonoured soldier was removed from his post.",
+            "role": "basic",
+            "zh": "这名名誉扫地的士兵被免去了职务。"
+          },
+          {
+            "en": "The bank returned the dishonoured cheque to the customer.",
+            "role": "ext",
+            "zh": "银行把未承兑的支票退给了客户。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪsˈɒnəd/",
+      "us": "/dɪsˈɑːnərd/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dishonouring": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使丢脸；使蒙羞；侮辱",
+          "en": "to bring shame or disgrace to someone or something; to treat with disrespect"
+        },
+        "sentences": [
+          {
+            "en": "He was accused of dishonouring his family.",
+            "role": "basic",
+            "zh": "他被指责给家人丢脸。"
+          },
+          {
+            "en": "The company was criticized for dishonouring its promise to protect customer data.",
+            "role": "ext",
+            "zh": "该公司因违背保护客户数据的承诺而受到批评。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪsˈɒnərɪŋ/",
+      "us": "/dɪsˈɑːnərɪŋ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dishonours": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使丢脸；侮辱；不尊敬",
+          "en": "to bring shame or disrespect to someone or something"
+        },
+        "sentences": [
+          {
+            "en": "His rude behavior dishonours his family.",
+            "role": "basic",
+            "zh": "他的粗鲁行为使他的家人丢脸。"
+          },
+          {
+            "en": "The company dishonours its promise when it ignores customers' complaints.",
+            "role": "ext",
+            "zh": "公司无视顾客的投诉，就是违背了自己的承诺。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪsˈɒnəz/",
+      "us": "/dɪsˈɑːnərz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dishtowel": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "洗碗布；擦碗巾",
+          "en": "a cloth used for drying dishes"
+        },
+        "sentences": [
+          {
+            "en": "Please put the dishtowel on the hook.",
+            "role": "basic",
+            "zh": "请把洗碗布挂在钩子上。"
+          },
+          {
+            "en": "After washing the plates, she wiped them with a clean dishtowel.",
+            "role": "ext",
+            "zh": "洗完盘子后，她用一块干净的擦碗巾把它们擦干。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪʃtaʊəl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dishwasher": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "洗碗机",
+          "en": "a machine that washes dishes and kitchen utensils"
+        },
+        "sentences": [
+          {
+            "en": "Please put the plates in the dishwasher after lunch.",
+            "role": "basic",
+            "zh": "午饭吃完后，请把盘子放进洗碗机。"
+          },
+          {
+            "en": "Running a dishwasher only when it is full can help households conserve water and energy.",
+            "role": "ext",
+            "zh": "等洗碗机装满后再运行，有助于家庭节约水和能源。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈdɪʃwɒʃə(r)/",
+      "us": "/ˈdɪʃwɑːʃər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "dishwashers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "洗碗机",
+          "en": "a machine that washes dishes and other kitchen items automatically"
+        },
+        "sentences": [
+          {
+            "en": "Our new dishwasher is very quiet.",
+            "role": "basic",
+            "zh": "我们的新洗碗机非常安静。"
+          },
+          {
+            "en": "Before buying a dishwasher, check how much water it uses.",
+            "role": "ext",
+            "zh": "买洗碗机之前，先看看它耗多少水。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈdɪʃwɒʃə(r)/",
+      "us": "/ˈdɪʃwɑːʃər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dishwater": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "洗碗水；洗过餐具的脏水",
+          "en": "water that has been used to wash dishes and is dirty"
+        },
+        "sentences": [
+          {
+            "en": "The sink was full of dirty dishwater.",
+            "role": "basic",
+            "zh": "水槽里满是脏的洗碗水。"
+          },
+          {
+            "en": "After washing all the plates, she poured the dishwater down the drain.",
+            "role": "ext",
+            "zh": "洗完所有盘子后，她把洗碗水倒进了下水道。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈdɪʃˌwɔːtə(r)/",
+      "us": "/ˈdɪʃˌwɔːtər/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dishy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指男人）帅气的，迷人的",
+          "en": "attractive, especially of a man"
+        },
+        "sentences": [
+          {
+            "en": "Her new neighbor is really dishy.",
+            "role": "basic",
+            "zh": "她的新邻居真的很帅。"
+          },
+          {
+            "en": "Everyone at the party agreed that the young actor was dishy.",
+            "role": "ext",
+            "zh": "派对上的每个人都认为那位年轻演员很迷人。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪʃi/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

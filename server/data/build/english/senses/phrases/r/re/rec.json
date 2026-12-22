@@ -1,0 +1,2327 @@
+{
+  "receive ... from ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "从…收到……",
+          "en": "to get something from someone or somewhere"
+        },
+        "sentences": [
+          {
+            "en": "I received a letter from my friend.",
+            "role": "basic",
+            "zh": "我收到了朋友的一封信。"
+          },
+          {
+            "en": "She received a warm welcome from the local people.",
+            "role": "ext",
+            "zh": "她受到了当地人的热情欢迎。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈsiːv frɒm/",
+      "us": "/rɪˈsiːv frʌm/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "receive a call": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "接到电话；接听电话",
+          "en": "to get or answer a phone call"
+        },
+        "sentences": [
+          {
+            "en": "I received a call from my mother this morning.",
+            "role": "basic",
+            "zh": "今天早上我接到了妈妈的电话。"
+          },
+          {
+            "en": "She was about to leave when she received a call from the hospital.",
+            "role": "ext",
+            "zh": "她正要离开时，接到了医院打来的电话。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈsiːv ə kɔːl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "receive a lot of money": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "收到很多钱",
+          "en": "to get a large amount of money"
+        },
+        "sentences": [
+          {
+            "en": "She received a lot of money from her grandmother.",
+            "role": "basic",
+            "zh": "她从祖母那里收到了很多钱。"
+          },
+          {
+            "en": "After the company was sold, the founder received a lot of money and decided to invest it in local schools.",
+            "role": "ext",
+            "zh": "公司被出售后，创始人收到了一大笔钱，并决定将其投资于当地学校。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈsiːv ə lɒt əv ˈmʌni/",
+      "us": "/rɪˈsiːv ə lɑːt əv ˈmʌni/"
+    },
+    "topic": "economy",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "receive a prize": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "获得奖品；领奖",
+          "en": "to be given a prize as a reward or recognition"
+        },
+        "sentences": [
+          {
+            "en": "She received a prize for her drawing.",
+            "role": "basic",
+            "zh": "她因为自己的画获得了一个奖品。"
+          },
+          {
+            "en": "The young scientist received a prize for her research on clean energy.",
+            "role": "ext",
+            "zh": "这位年轻科学家因清洁能源研究而获奖。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈsiːv ə praɪz/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "receive an award": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "获奖；获得奖项",
+          "en": "to be given an award for something"
+        },
+        "sentences": [
+          {
+            "en": "She received an award for her hard work.",
+            "role": "basic",
+            "zh": "她因努力工作而获奖。"
+          },
+          {
+            "en": "The young scientist received an award for her research on clean energy.",
+            "role": "ext",
+            "zh": "这位年轻科学家因清洁能源研究而获奖。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈsiːv ən əˈwɔːd/",
+      "us": "/rɪˈsiːv ən əˈwɔːrd/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "receive cards": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "收到卡片",
+          "en": "to get cards, especially greeting cards, from someone"
+        },
+        "sentences": [
+          {
+            "en": "I receive cards from my friends on my birthday.",
+            "role": "basic",
+            "zh": "我生日时会收到朋友们寄来的卡片。"
+          },
+          {
+            "en": "Every December, the residents of the small town receive cards from relatives living abroad.",
+            "role": "ext",
+            "zh": "每年十二月，这个小镇的居民都会收到住在国外的亲戚寄来的卡片。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈsiːv kɑːdz/",
+      "us": "/rɪˈsiv kɑrdz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "receive college education": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "接受大学教育",
+          "en": "to receive a college education; to study at a college or university"
+        },
+        "sentences": [
+          {
+            "en": "She hopes to receive a college education in another city.",
+            "role": "basic",
+            "zh": "她希望去另一个城市接受大学教育。"
+          },
+          {
+            "en": "Many students work part-time so that they can receive a college education without putting too much pressure on their families.",
+            "role": "ext",
+            "zh": "许多学生做兼职，以便在接受大学教育的同时不给家里带来太大压力。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈsiːv ˈkɒlɪdʒ ˌedʒuˈkeɪʃən/",
+      "us": "/rɪˈsiːv ˈkɑːlɪdʒ ˌedʒuˈkeɪʃən/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "receive degree": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "获得学位",
+          "en": "to be awarded a degree after completing a course of study"
+        },
+        "sentences": [
+          {
+            "en": "She will receive her degree next summer.",
+            "role": "basic",
+            "zh": "她明年夏天将获得学位。"
+          },
+          {
+            "en": "After four years of study, he received a degree in engineering and began working for a local company.",
+            "role": "ext",
+            "zh": "经过四年的学习，他获得了工程学学位，并开始在一家当地公司工作。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈsiːv dɪˈɡriː/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "receive higher education": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "接受高等教育",
+          "en": "to study at a college or university after finishing secondary school"
+        },
+        "sentences": [
+          {
+            "en": "Many young people hope to receive higher education in another city.",
+            "role": "basic",
+            "zh": "许多年轻人希望去另一个城市接受高等教育。"
+          },
+          {
+            "en": "Students who receive higher education often gain better job opportunities after graduation.",
+            "role": "ext",
+            "zh": "接受高等教育的学生毕业后往往能获得更好的工作机会。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈsiːv ˈhaɪə ˌedʒuˈkeɪʃn/",
+      "us": "/rɪˈsiːv ˈhaɪər ˌedʒuˈkeɪʃn/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "receive one's doctor's degree": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "获得博士学位",
+          "en": "to be awarded a doctoral degree"
+        },
+        "sentences": [
+          {
+            "en": "She received her doctor's degree last year.",
+            "role": "basic",
+            "zh": "她去年获得了博士学位。"
+          },
+          {
+            "en": "After years of research, he finally received his doctor's degree and began teaching at a university.",
+            "role": "ext",
+            "zh": "经过多年研究，他终于获得了博士学位，并开始在一所大学任教。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈsiːv wʌnz ˈdɒktəz dɪˈɡriː/",
+      "us": "/rɪˈsiːv wʌnz ˈdɑːktərz dɪˈɡriː/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "receive presents": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "收到礼物",
+          "en": "to get gifts from someone"
+        },
+        "sentences": [
+          {
+            "en": "Children love to receive presents at Christmas.",
+            "role": "basic",
+            "zh": "孩子们喜欢在圣诞节收到礼物。"
+          },
+          {
+            "en": "She was excited to receive presents from her friends on her birthday.",
+            "role": "ext",
+            "zh": "生日那天收到朋友们送的礼物，她很兴奋。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈsiːv ˈpreznts/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "received pronunciation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（英国英语的）标准发音（缩略形式为 RP）",
+          "en": "the standard accent of British English, often associated with educated speakers in southern England"
+        },
+        "sentences": [
+          {
+            "en": "Received pronunciation is often called RP for short.",
+            "role": "basic",
+            "zh": "标准发音通常简称为 RP。"
+          },
+          {
+            "en": "Many newsreaders on the BBC used to speak with received pronunciation, but today a wider range of accents is heard.",
+            "role": "ext",
+            "zh": "过去许多 BBC 新闻播音员使用标准发音，但如今可以听到更多种类的口音。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˌsiːvd prəˌnʌnsiˈeɪʃən/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reception centre": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（政府或慈善机构开办的）收容中心，接待中心",
+          "en": "a place run by a government or charity where people in need, such as refugees or homeless people, can stay and receive help"
+        },
+        "sentences": [
+          {
+            "en": "The family stayed at a reception centre for two nights.",
+            "role": "basic",
+            "zh": "这家人在一家收容中心住了两晚。"
+          },
+          {
+            "en": "Volunteers at the reception centre helped the new arrivals fill in their forms and find temporary housing.",
+            "role": "ext",
+            "zh": "收容中心的志愿者帮助新来的人填写表格并寻找临时住所。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈsepʃn ˈsentə(r)/",
+      "us": "/rɪˈsepʃn ˈsentər/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reception centres": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "接待中心；收容中心",
+          "en": "places where people are received, especially for temporary accommodation or assistance"
+        },
+        "sentences": [
+          {
+            "en": "The city has two reception centres for new arrivals.",
+            "role": "basic",
+            "zh": "这座城市有两个接待新来者的中心。"
+          },
+          {
+            "en": "During the flood, local reception centres provided food and shelter for families who had lost their homes.",
+            "role": "ext",
+            "zh": "洪水期间，当地收容中心为失去家园的家庭提供食物和住所。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈsepʃən ˈsentəz/",
+      "us": "/rɪˈsepʃən ˈsentɚz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reception class": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "学前班（英国小学中接收四至五岁儿童的班级）",
+          "en": "the first class in a British primary school for children aged about four to five"
+        },
+        "sentences": [
+          {
+            "en": "My little sister starts reception class next week.",
+            "role": "basic",
+            "zh": "我妹妹下周开始上学前班。"
+          },
+          {
+            "en": "Children in reception class spend much of the day learning through play.",
+            "role": "ext",
+            "zh": "学前班的孩子一天中大部分时间都在通过游戏学习。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈsepʃən klɑːs/",
+      "us": "/rɪˈsepʃən klæs/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reception classes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（英国小学的）学前班，幼儿班",
+          "en": "the first year of primary school in the UK, for children aged about four to five"
+        },
+        "sentences": [
+          {
+            "en": "My little sister is in one of the reception classes at the local school.",
+            "role": "basic",
+            "zh": "我妹妹在当地学校的一个学前班里。"
+          },
+          {
+            "en": "The reception classes have been given a new outdoor play area to help the children settle in.",
+            "role": "ext",
+            "zh": "学前班获得了一个新的户外游乐区，帮助孩子们适应学校生活。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈsepʃən ˈklɑːsɪz/",
+      "us": "/rɪˈsepʃən ˈklæsɪz/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reception desk": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "接待台；前台",
+          "en": "the desk at the entrance of a hotel, office, etc. where visitors are received and helped"
+        },
+        "sentences": [
+          {
+            "en": "Please ask at the reception desk.",
+            "role": "basic",
+            "zh": "请到前台询问。"
+          },
+          {
+            "en": "The reception desk is on the left side of the hotel lobby.",
+            "role": "ext",
+            "zh": "接待台在酒店大堂的左侧。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈsepʃn desk/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reception office": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "接待室；传达室",
+          "en": "an office where visitors are received and directed"
+        },
+        "sentences": [
+          {
+            "en": "Please wait in the reception office.",
+            "role": "basic",
+            "zh": "请在接待室等候。"
+          },
+          {
+            "en": "The reception office is on the ground floor, next to the main entrance.",
+            "role": "ext",
+            "zh": "接待室在一楼，紧邻正门。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈsepʃ(ə)n ˈɒfɪs/",
+      "us": "/rɪˈsepʃ(ə)n ˈɑːfɪs/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reception room": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "接待室；会客室",
+          "en": "a room used for receiving visitors or guests"
+        },
+        "sentences": [
+          {
+            "en": "The reception room is on the first floor.",
+            "role": "basic",
+            "zh": "接待室在一楼。"
+          },
+          {
+            "en": "Visitors were asked to wait in the reception room until the manager was free.",
+            "role": "ext",
+            "zh": "来访者被请到接待室等候，直到经理有空。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈsepʃn ruːm/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reception rooms": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "接待室；会客室（复数）",
+          "en": "rooms used for receiving and entertaining guests, especially in a large house or hotel"
+        },
+        "sentences": [
+          {
+            "en": "The hotel has two reception rooms on the ground floor.",
+            "role": "basic",
+            "zh": "这家酒店的一楼有两间接待室。"
+          },
+          {
+            "en": "Guests were asked to wait in the reception rooms until the manager arrived.",
+            "role": "ext",
+            "zh": "客人们被请到接待室等候经理到来。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈsepʃən ruːmz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "recipe book": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "食谱书；烹饪书",
+          "en": "a book containing recipes and instructions for cooking"
+        },
+        "sentences": [
+          {
+            "en": "This recipe book has many easy dishes.",
+            "role": "basic",
+            "zh": "这本食谱书里有很多简单的菜。"
+          },
+          {
+            "en": "She bought a new recipe book to try some traditional dishes at home.",
+            "role": "ext",
+            "zh": "她买了一本新食谱书，想在家尝试一些传统菜肴。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈresəpi bʊk/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "recite poems": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "背诵诗歌",
+          "en": "to say poems aloud from memory"
+        },
+        "sentences": [
+          {
+            "en": "The children recite poems in class every Friday.",
+            "role": "basic",
+            "zh": "孩子们每周五在课堂上背诵诗歌。"
+          },
+          {
+            "en": "At the school festival, she recited poems by several famous Chinese poets.",
+            "role": "ext",
+            "zh": "在学校艺术节上，她背诵了几位中国著名诗人的诗作。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈsaɪt ˈpəʊɪmz/",
+      "us": "/rɪˈsaɪt ˈpoʊəmz/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reciting poems": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "背诵诗歌；朗诵诗歌",
+          "en": "saying poems aloud from memory or as a performance"
+        },
+        "sentences": [
+          {
+            "en": "The children enjoy reciting poems in class.",
+            "role": "basic",
+            "zh": "孩子们喜欢在课堂上背诵诗歌。"
+          },
+          {
+            "en": "She practiced reciting poems every evening before the school competition.",
+            "role": "ext",
+            "zh": "学校比赛前，她每天晚上都练习朗诵诗歌。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈsaɪtɪŋ ˈpəʊɪmz/",
+      "us": "/rɪˈsaɪtɪŋ ˈpoʊəmz/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reckon on": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "指望；依赖；预计",
+          "en": "to expect or depend on something or someone"
+        },
+        "sentences": [
+          {
+            "en": "You can reckon on me for help.",
+            "role": "basic",
+            "zh": "你可以指望我帮忙。"
+          },
+          {
+            "en": "We are reckoning on about fifty guests for the party.",
+            "role": "ext",
+            "zh": "我们预计会有大约五十位客人来参加聚会。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈrekən ɒn/",
+      "us": "/ˈrekən ɑːn/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reclining seat": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "可后仰座椅；可调节靠背的座位",
+          "en": "a seat whose back can be tilted backward for comfort"
+        },
+        "sentences": [
+          {
+            "en": "This train has a reclining seat for every passenger.",
+            "role": "basic",
+            "zh": "这列火车为每位乘客都配有可后仰座椅。"
+          },
+          {
+            "en": "After the long meeting, she adjusted her reclining seat and tried to rest during the flight.",
+            "role": "ext",
+            "zh": "开完漫长的会议后，她调好后仰座椅，想在飞行途中休息一下。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈklaɪnɪŋ siːt/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "recognise ... as ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "认出…是…；承认…是…",
+          "en": "to identify or acknowledge someone or something as a particular person or thing"
+        },
+        "sentences": [
+          {
+            "en": "I recognised the man as my old teacher.",
+            "role": "basic",
+            "zh": "我认出那个男人是我以前的老师。"
+          },
+          {
+            "en": "The government finally recognised the area as a protected nature reserve.",
+            "role": "ext",
+            "zh": "政府最终承认该地区为自然保护区。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈrekəɡnaɪz æz/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "recognize ... as ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "将…视为…；认可…为…",
+          "en": "to accept or officially consider someone or something as a particular thing"
+        },
+        "sentences": [
+          {
+            "en": "The school recognizes her as a talented writer.",
+            "role": "basic",
+            "zh": "学校认可她是一位有才华的作家。"
+          },
+          {
+            "en": "The government officially recognized the area as a national park last year.",
+            "role": "ext",
+            "zh": "政府去年正式将该地区认定为国家公园。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈrekəɡnaɪz æz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "recommend doing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "建议做（某事）",
+          "en": "to advise doing something"
+        },
+        "sentences": [
+          {
+            "en": "I recommend doing your homework before dinner.",
+            "role": "basic",
+            "zh": "我建议你在晚饭前做作业。"
+          },
+          {
+            "en": "The doctor recommends doing light exercise every day to improve your health.",
+            "role": "ext",
+            "zh": "医生建议每天做轻度运动来改善健康。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌrekəˈmend ˈduːɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "recommend doing sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "建议做某事；推荐做某事",
+          "en": "to advise or suggest that someone do something"
+        },
+        "sentences": [
+          {
+            "en": "I recommend doing some exercise every day.",
+            "role": "basic",
+            "zh": "我建议每天做些运动。"
+          },
+          {
+            "en": "The doctor recommended doing more walking to improve her health.",
+            "role": "ext",
+            "zh": "医生建议她多走路以改善健康状况。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌrekəˈmend ˈduːɪŋ ˈsʌmθɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "recommend sb sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "向某人推荐某物",
+          "en": "to suggest something to someone as suitable or worth choosing"
+        },
+        "sentences": [
+          {
+            "en": "Can you recommend me a good book?",
+            "role": "basic",
+            "zh": "你能给我推荐一本好书吗？"
+          },
+          {
+            "en": "The doctor recommended my father a low-salt diet.",
+            "role": "ext",
+            "zh": "医生建议我父亲采用低盐饮食。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌrekəˈmend ˈsʌmbədi ˈsʌmθɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "recommend sb to do": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "建议/推荐某人做某事",
+          "en": "to advise or suggest that someone do something"
+        },
+        "sentences": [
+          {
+            "en": "I recommend you to see a doctor.",
+            "role": "basic",
+            "zh": "我建议你去看医生。"
+          },
+          {
+            "en": "The teacher recommended us to read the article before class.",
+            "role": "ext",
+            "zh": "老师建议我们课前读这篇文章。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌrekəˈmend ˈsʌmbədi tə duː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "recommend sth to sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "向某人推荐某物",
+          "en": "to suggest something to someone as suitable or worth choosing"
+        },
+        "sentences": [
+          {
+            "en": "Can you recommend a good book to me?",
+            "role": "basic",
+            "zh": "你能向我推荐一本好书吗？"
+          },
+          {
+            "en": "The hotel staff recommended a quiet restaurant to us, and we really enjoyed the meal there.",
+            "role": "ext",
+            "zh": "酒店工作人员向我们推荐了一家安静的餐厅，我们在那里吃得很愉快。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌrekəˈmend/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "recommend that": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "建议……；提议……",
+          "en": "used to say that someone should do something or that something should happen"
+        },
+        "sentences": [
+          {
+            "en": "I recommend that you take a short break.",
+            "role": "basic",
+            "zh": "我建议你休息一会儿。"
+          },
+          {
+            "en": "The doctor recommended that she drink more water and get enough sleep.",
+            "role": "ext",
+            "zh": "医生建议她多喝水并保证充足睡眠。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌrekəˈmend ðæt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "reconnaissance satellites": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "侦察卫星（reconnaissance satellite 的复数）",
+          "en": "satellites used to observe and gather information about an area, especially for military purposes"
+        },
+        "sentences": [
+          {
+            "en": "Reconnaissance satellites take pictures of the Earth from space.",
+            "role": "basic",
+            "zh": "侦察卫星从太空拍摄地球的照片。"
+          },
+          {
+            "en": "Modern reconnaissance satellites can detect small changes on the ground and send the data back quickly.",
+            "role": "ext",
+            "zh": "现代侦察卫星能够探测到地面上的细微变化，并迅速将数据传回。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈkɒnɪsns ˈsætəlaɪts/",
+      "us": "/rɪˈkɑːnɪsns ˈsætəlaɪts/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "record a single": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "录制单曲",
+          "en": "to record a single song for release"
+        },
+        "sentences": [
+          {
+            "en": "The band plans to record a single next month.",
+            "role": "basic",
+            "zh": "这支乐队计划下个月录制一首单曲。"
+          },
+          {
+            "en": "After signing with a new label, the singer went into the studio to record a single that would introduce her to a wider audience.",
+            "role": "ext",
+            "zh": "与新唱片公司签约后，这位歌手走进录音棚录制了一首单曲，借此让更多听众认识她。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈkɔːd ə ˈsɪŋɡl/",
+      "us": "/rɪˈkɔːrd ə ˈsɪŋɡl/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "record an album": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "录制专辑",
+          "en": "to make a recording of a collection of songs for release"
+        },
+        "sentences": [
+          {
+            "en": "The band plans to record an album this summer.",
+            "role": "basic",
+            "zh": "这支乐队计划今年夏天录制一张专辑。"
+          },
+          {
+            "en": "After years of playing small clubs, she finally got the chance to record an album with a professional producer.",
+            "role": "ext",
+            "zh": "在小俱乐部演出多年后，她终于有机会与专业制作人一起录制专辑。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈkɔːd ən ˈælbəm/",
+      "us": "/rɪˈkɔːrd ən ˈælbəm/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "record birdsong": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "录制鸟鸣",
+          "en": "to make an audio recording of birds singing"
+        },
+        "sentences": [
+          {
+            "en": "We went to the park to record birdsong early in the morning.",
+            "role": "basic",
+            "zh": "我们一大早就去公园录制鸟鸣。"
+          },
+          {
+            "en": "The researchers used a small microphone to record birdsong in the forest without disturbing the birds.",
+            "role": "ext",
+            "zh": "研究人员用一个小麦克风在森林里录制鸟鸣，同时不打扰鸟儿。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈkɔːd ˈbɜːdsɒŋ/",
+      "us": "/rɪˈkɔrd ˈbɜrdˌsɔŋ/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "record card": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "记录卡；登记卡（用于记录个人信息、成绩或其他数据的卡片）",
+          "en": "a card used to keep a record of a person's information, results, or other data"
+        },
+        "sentences": [
+          {
+            "en": "The teacher wrote my name on a record card.",
+            "role": "basic",
+            "zh": "老师把我的名字写在了一张记录卡上。"
+          },
+          {
+            "en": "Please fill in this record card with your contact details and bring it to the front desk.",
+            "role": "ext",
+            "zh": "请在这张登记卡上填写您的联系方式，并把它带到前台。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈrekɔːd kɑːd/",
+      "us": "/ˈrekərd kɑːrd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "record company": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "唱片公司；录音公司",
+          "en": "a company that produces and sells recorded music"
+        },
+        "sentences": [
+          {
+            "en": "She works for a small record company in London.",
+            "role": "basic",
+            "zh": "她在伦敦一家小型唱片公司工作。"
+          },
+          {
+            "en": "The record company decided to delay the album's release until next spring.",
+            "role": "ext",
+            "zh": "唱片公司决定把专辑的发行推迟到明年春天。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈrekɔːd ˌkʌmpəni/",
+      "us": "/ˈrekərd ˌkʌmpəni/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "record holder": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "纪录保持者；记录保持者",
+          "en": "a person or thing that holds the best recorded result in a particular activity or event"
+        },
+        "sentences": [
+          {
+            "en": "She is the world record holder in the 100-meter race.",
+            "role": "basic",
+            "zh": "她是100米赛跑的世界纪录保持者。"
+          },
+          {
+            "en": "After breaking the old mark, the young swimmer became the new record holder for her country.",
+            "role": "ext",
+            "zh": "打破旧纪录后，这位年轻游泳运动员成为该国新的纪录保持者。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈrekɔːd ˌhəʊldə(r)/",
+      "us": "/ˈrekərd ˌhoʊldər/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "record holders": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "纪录保持者",
+          "en": "people who currently hold a record, especially in sport"
+        },
+        "sentences": [
+          {
+            "en": "The record holders received medals at the ceremony.",
+            "role": "basic",
+            "zh": "纪录保持者在颁奖仪式上获得了奖牌。"
+          },
+          {
+            "en": "After breaking the world record, she joined the list of record holders in swimming.",
+            "role": "ext",
+            "zh": "打破世界纪录后，她跻身游泳项目的纪录保持者之列。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈrekɔːd ˈhəʊldəz/",
+      "us": "/ˈrekərd ˈhoʊldərz/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "record player": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "留声机；唱片机：一种用于播放唱片的设备",
+          "en": "a machine that plays music from records"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather still has an old record player.",
+            "role": "basic",
+            "zh": "我爷爷还有一台旧唱片机。"
+          },
+          {
+            "en": "She found a record player at the flea market and bought it for her father.",
+            "role": "ext",
+            "zh": "她在跳蚤市场发现了一台唱片机，就买下来送给了父亲。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈrekɔːd ˌpleɪə(r)/",
+      "us": "/ˈrekərd ˌpleɪər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "record players": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "留声机；唱机（复数）",
+          "en": "machines that play music from vinyl records"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather still has two old record players.",
+            "role": "basic",
+            "zh": "我爷爷还留着两台旧唱机。"
+          },
+          {
+            "en": "Before CDs became popular, record players were common in many homes.",
+            "role": "ext",
+            "zh": "在CD流行之前，唱机在许多家庭中很常见。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈrekɔːd ˈpleɪəz/",
+      "us": "/ˈrekərd ˈpleɪərz/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "record producer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "唱片制作人；负责录音制作的人",
+          "en": "a person who oversees the recording and production of music"
+        },
+        "sentences": [
+          {
+            "en": "The record producer helped the band make their first album.",
+            "role": "basic",
+            "zh": "这位唱片制作人帮助乐队制作了他们的第一张专辑。"
+          },
+          {
+            "en": "After hearing the demo, the record producer suggested changing the song's tempo and adding a stronger chorus.",
+            "role": "ext",
+            "zh": "听完小样后，唱片制作人建议改变歌曲的速度，并加入更有力的副歌。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈrekɔːd prəˈdjuːsə(r)/",
+      "us": "/ˈrekərd prəˈduːsər/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "record sheet": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "记录单；登记表",
+          "en": "a sheet of paper used to write down information or records"
+        },
+        "sentences": [
+          {
+            "en": "Please write your name on the record sheet.",
+            "role": "basic",
+            "zh": "请在记录单上写下你的名字。"
+          },
+          {
+            "en": "The teacher asked us to fill in the record sheet after each experiment.",
+            "role": "ext",
+            "zh": "老师要求我们每次实验后填写记录单。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈrekɔːd ʃiːt/",
+      "us": "/ˈrekərd ʃiːt/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "record videos": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "录制视频",
+          "en": "to make a video recording of something"
+        },
+        "sentences": [
+          {
+            "en": "She likes to record videos of her cat.",
+            "role": "basic",
+            "zh": "她喜欢给她的猫录视频。"
+          },
+          {
+            "en": "Before the trip, he used his phone to record videos of the route so he would not get lost.",
+            "role": "ext",
+            "zh": "出发前，他用手机把路线录成视频，以免迷路。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈkɔːd ˈvɪdiəʊz/",
+      "us": "/rɪˈkɔːrd ˈvɪdioʊz/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "recorded delivery": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "挂号邮寄（一种需签收并留有投递记录的邮政服务）",
+          "en": "a postal service in which a letter or parcel is signed for on delivery and a record is kept"
+        },
+        "sentences": [
+          {
+            "en": "I sent the letter by recorded delivery.",
+            "role": "basic",
+            "zh": "我用挂号邮寄寄了这封信。"
+          },
+          {
+            "en": "If you want proof that the documents arrived, use recorded delivery.",
+            "role": "ext",
+            "zh": "如果你想要文件已送达的证明，请使用挂号邮寄。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˌkɔːdɪd dɪˈlɪvəri/",
+      "us": "/rɪˌkɔːrdɪd dɪˈlɪvəri/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "recorded music": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "录制音乐；录音音乐",
+          "en": "music that has been recorded and is played from a recording rather than performed live"
+        },
+        "sentences": [
+          {
+            "en": "She listens to recorded music on her phone every morning.",
+            "role": "basic",
+            "zh": "她每天早上用手机听录制音乐。"
+          },
+          {
+            "en": "The rise of streaming services has changed how people discover and buy recorded music.",
+            "role": "ext",
+            "zh": "流媒体服务的兴起改变了人们发现和购买录制音乐的方式。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈkɔːdɪd ˈmjuːzɪk/",
+      "us": "/rɪˈkɔːrdɪd ˈmjuːzɪk/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "records of the grand historian": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《史记》（司马迁所著的中国纪传体通史）",
+          "en": "a major Chinese historical work by Sima Qian, covering early Chinese history"
+        },
+        "sentences": [
+          {
+            "en": "Records of the Grand Historian is a famous Chinese history book.",
+            "role": "basic",
+            "zh": "《史记》是一部著名的中国历史著作。"
+          },
+          {
+            "en": "Many students read Records of the Grand Historian to learn about ancient China.",
+            "role": "ext",
+            "zh": "许多学生阅读《史记》来了解古代中国。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈrekɔːdz əv ðə ˈɡrænd hɪˈstɔːriən/",
+      "us": "/ˈrekərdz əv ðə ˈɡrænd hɪˈstɔːriən/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "recover from": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "从……中恢复；从……中复原",
+          "en": "to become healthy, strong, or normal again after an illness, injury, or difficult experience"
+        },
+        "sentences": [
+          {
+            "en": "She is recovering from a bad cold.",
+            "role": "basic",
+            "zh": "她正从重感冒中恢复。"
+          },
+          {
+            "en": "It took him several months to recover from the injury and return to work.",
+            "role": "ext",
+            "zh": "他花了几个月才从伤病中恢复并重返工作岗位。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈkʌvə frɒm/",
+      "us": "/rɪˈkʌvər frʌm/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "recovery efforts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "恢复工作；复苏努力",
+          "en": "actions taken to help something return to a normal or better condition after damage or difficulty"
+        },
+        "sentences": [
+          {
+            "en": "The recovery efforts began right after the storm.",
+            "role": "basic",
+            "zh": "暴风雨过后，恢复工作立即开始了。"
+          },
+          {
+            "en": "Local volunteers joined the recovery efforts to help families rebuild their homes.",
+            "role": "ext",
+            "zh": "当地志愿者加入了恢复工作，帮助家庭重建家园。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈkʌvəri ˈefəts/",
+      "us": "/rɪˈkʌvəri ˈefərts/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "recreation ground": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "公共游乐场；休闲运动场地",
+          "en": "an outdoor public area used for games, sports, or other leisure activities"
+        },
+        "sentences": [
+          {
+            "en": "The children played football on the recreation ground.",
+            "role": "basic",
+            "zh": "孩子们在公共游乐场上踢足球。"
+          },
+          {
+            "en": "The local council plans to improve the recreation ground with new benches and a playground.",
+            "role": "ext",
+            "zh": "当地议会计划通过增设长椅和游乐设施来改善这个公共休闲场地。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌrekriˈeɪʃn ɡraʊnd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "recreational drug": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "消遣性毒品（尤指人们社交或娱乐时服用的毒品）",
+          "en": "a drug taken for pleasure or social reasons rather than for medical purposes"
+        },
+        "sentences": [
+          {
+            "en": "Cannabis is often called a recreational drug.",
+            "role": "basic",
+            "zh": "大麻常被称为消遣性毒品。"
+          },
+          {
+            "en": "Some people use a recreational drug at parties without thinking about the health risks.",
+            "role": "ext",
+            "zh": "有些人在聚会上服用消遣性毒品，却不考虑健康风险。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌrekriˈeɪʃənəl drʌɡ/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "recreational drugs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "娱乐性药物（非医疗目的、为消遣而使用的药物，常指非法毒品）",
+          "en": "drugs taken for pleasure rather than medical purposes, often illegal drugs"
+        },
+        "sentences": [
+          {
+            "en": "Recreational drugs are illegal in many countries.",
+            "role": "basic",
+            "zh": "娱乐性药物在许多国家是非法的。"
+          },
+          {
+            "en": "The report warns that the use of recreational drugs among young people is rising.",
+            "role": "ext",
+            "zh": "该报告警告说，年轻人使用娱乐性药物的情况正在增加。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌrekriˈeɪʃənəl drʌɡz/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "recreational vehicle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "休闲车；房车（常缩写为 RV）",
+          "en": "a large vehicle equipped for living and traveling, often used for camping or holidays"
+        },
+        "sentences": [
+          {
+            "en": "They bought a recreational vehicle for their summer trip.",
+            "role": "basic",
+            "zh": "他们为夏季旅行买了一辆房车。"
+          },
+          {
+            "en": "A recreational vehicle can serve as both transportation and temporary accommodation during long journeys.",
+            "role": "ext",
+            "zh": "在长途旅行中，房车既可以作为交通工具，也可以作为临时住所。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌrekriˈeɪʃənəl ˈviːɪkl/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "recreational vehicles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "休闲车（如房车、露营车等用于旅行休闲的车辆）",
+          "en": "vehicles such as motorhomes or camper vans used for travel and leisure"
+        },
+        "sentences": [
+          {
+            "en": "Many families use recreational vehicles for summer holidays.",
+            "role": "basic",
+            "zh": "许多家庭在暑假使用休闲车。"
+          },
+          {
+            "en": "The campsite provides special parking areas for recreational vehicles, making it easier for travelers to stay overnight.",
+            "role": "ext",
+            "zh": "这个露营地设有休闲车专用停车区，方便旅行者过夜。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌrekriˈeɪʃənəl ˈviːɪklz/",
+      "us": "/ˌrekriˈeɪʃənəl ˈviːɪkəlz/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "recruitment consultant": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "招聘顾问",
+          "en": "a person who advises companies on finding and hiring employees"
+        },
+        "sentences": [
+          {
+            "en": "She works as a recruitment consultant in a small office.",
+            "role": "basic",
+            "zh": "她在一家小办公室担任招聘顾问。"
+          },
+          {
+            "en": "The recruitment consultant helped the company find suitable candidates for the new positions.",
+            "role": "ext",
+            "zh": "招聘顾问帮助公司为新职位找到了合适的候选人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈkruːtmənt kənˈsʌltənt/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "recruitment consultants": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "招聘顾问（复数）",
+          "en": "people or firms that advise employers on finding and hiring staff"
+        },
+        "sentences": [
+          {
+            "en": "The company hired recruitment consultants to find new staff.",
+            "role": "basic",
+            "zh": "这家公司聘请了招聘顾问来寻找新员工。"
+          },
+          {
+            "en": "Recruitment consultants often help employers write clearer job descriptions and screen applicants more efficiently.",
+            "role": "ext",
+            "zh": "招聘顾问常常帮助雇主撰写更清晰的职位描述，并更高效地筛选申请人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈkruːtmənt kənˈsʌltənts/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rectangle ride": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "矩形骑行；沿矩形路线骑行",
+          "en": "a ride that follows a rectangular route"
+        },
+        "sentences": [
+          {
+            "en": "We went on a rectangle ride around the park.",
+            "role": "basic",
+            "zh": "我们绕着公园进行了一次矩形路线骑行。"
+          },
+          {
+            "en": "The cycling club planned a rectangle ride through four streets to practice turning at right angles.",
+            "role": "ext",
+            "zh": "自行车俱乐部计划沿四条街道进行一次矩形路线骑行，以练习直角转弯。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈrektæŋɡl raɪd/",
+      "us": "/ˈrektæŋɡəl raɪd/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "recycle bags": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "回收袋子；回收利用袋子",
+          "en": "to collect and reuse bags, or bags that are collected for recycling"
+        },
+        "sentences": [
+          {
+            "en": "We recycle bags at the supermarket.",
+            "role": "basic",
+            "zh": "我们在超市回收袋子。"
+          },
+          {
+            "en": "The school asks students to recycle bags instead of throwing them away.",
+            "role": "ext",
+            "zh": "学校要求学生回收袋子，而不是把它们扔掉。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈsaɪkəl bæɡz/"
+    },
+    "topic": "environment",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "recycle bin": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "回收站；回收箱",
+          "en": "a bin or computer folder for things to be recycled or deleted"
+        },
+        "sentences": [
+          {
+            "en": "Please put the empty bottle in the recycle bin.",
+            "role": "basic",
+            "zh": "请把空瓶子放进回收箱。"
+          },
+          {
+            "en": "If you delete the file by mistake, you can still find it in the recycle bin.",
+            "role": "ext",
+            "zh": "如果你误删了文件，仍然可以在回收站里找到它。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈsaɪkl bɪn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "recycle bottles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "回收瓶子",
+          "en": "to collect used bottles so that they can be processed and used again"
+        },
+        "sentences": [
+          {
+            "en": "We recycle bottles at home.",
+            "role": "basic",
+            "zh": "我们在家里回收瓶子。"
+          },
+          {
+            "en": "The school asks students to recycle bottles instead of throwing them away.",
+            "role": "ext",
+            "zh": "学校要求学生回收瓶子，而不是把它们扔掉。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈsaɪkəl ˈbɒtlz/",
+      "us": "/rɪˈsaɪkəl ˈbɑːtlz/"
+    },
+    "topic": "environment",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "recycle bottles and cans": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "回收瓶罐",
+          "en": "to put bottles and cans into recycling so they can be reused"
+        },
+        "sentences": [
+          {
+            "en": "We recycle bottles and cans at home.",
+            "role": "basic",
+            "zh": "我们在家里回收瓶罐。"
+          },
+          {
+            "en": "The school asks students to recycle bottles and cans after lunch.",
+            "role": "ext",
+            "zh": "学校要求学生午饭后回收瓶罐。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈsaɪkl ˈbɒtlz ənd kænz/",
+      "us": "/rɪˈsaɪkl ˈbɑːtlz ənd kænz/"
+    },
+    "topic": "environment",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "recycle cans": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "回收易拉罐（或罐子）",
+          "en": "to collect used cans so that they can be processed and used again"
+        },
+        "sentences": [
+          {
+            "en": "We recycle cans at school every Friday.",
+            "role": "basic",
+            "zh": "我们每周五在学校回收易拉罐。"
+          },
+          {
+            "en": "The city encourages residents to recycle cans instead of throwing them in the rubbish.",
+            "role": "ext",
+            "zh": "市政府鼓励居民回收易拉罐，而不是把它们扔进垃圾里。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈsaɪkəl kænz/"
+    },
+    "topic": "environment",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "recycle glass": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "回收玻璃",
+          "en": "to collect and process used glass so that it can be made into new products"
+        },
+        "sentences": [
+          {
+            "en": "We recycle glass bottles at home.",
+            "role": "basic",
+            "zh": "我们在家里回收玻璃瓶。"
+          },
+          {
+            "en": "The city encourages residents to recycle glass instead of throwing it away.",
+            "role": "ext",
+            "zh": "该市鼓励居民回收玻璃，而不是把它扔掉。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈsaɪkəl ɡlɑːs/",
+      "us": "/rɪˈsaɪkəl ɡlæs/"
+    },
+    "topic": "environment",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "recycle paper": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "回收利用纸张",
+          "en": "to process used paper so that it can be used again"
+        },
+        "sentences": [
+          {
+            "en": "We recycle paper at school.",
+            "role": "basic",
+            "zh": "我们在学校回收利用纸张。"
+          },
+          {
+            "en": "The company recycles paper from its offices to reduce waste.",
+            "role": "ext",
+            "zh": "这家公司回收利用办公室的纸张以减少浪费。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌriːsaɪkl ˈpeɪpə(r)/",
+      "us": "/ˌriːsaɪkl ˈpeɪpər/"
+    },
+    "topic": "environment",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "recycle paper, cans and bottles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "回收纸张、易拉罐和瓶子",
+          "en": "to recycle paper, cans, and bottles"
+        },
+        "sentences": [
+          {
+            "en": "We recycle paper, cans and bottles at home.",
+            "role": "basic",
+            "zh": "我们在家里回收纸张、易拉罐和瓶子。"
+          },
+          {
+            "en": "The school asks students to recycle paper, cans and bottles in the green bins near the library.",
+            "role": "ext",
+            "zh": "学校要求学生把纸张、易拉罐和瓶子投放到图书馆附近的绿色回收箱里。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌriːˈsaɪkl ˈpeɪpə, kænz ənd ˈbɒtlz/",
+      "us": "/ˌriːˈsaɪkl ˈpeɪpər, kænz ənd ˈbɑːtlz/"
+    },
+    "topic": "environment",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "recycle plastic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "回收塑料",
+          "en": "to process plastic waste so it can be used again"
+        },
+        "sentences": [
+          {
+            "en": "We recycle plastic bottles at school.",
+            "role": "basic",
+            "zh": "我们在学校回收塑料瓶。"
+          },
+          {
+            "en": "The city encourages residents to recycle plastic instead of throwing it away.",
+            "role": "ext",
+            "zh": "这座城市鼓励居民回收塑料，而不是把它扔掉。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈsaɪkəl ˈplæstɪk/"
+    },
+    "topic": "environment",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "recycle plastic bags": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "回收塑料袋",
+          "en": "to collect and process plastic bags so they can be used again"
+        },
+        "sentences": [
+          {
+            "en": "We recycle plastic bags at the supermarket.",
+            "role": "basic",
+            "zh": "我们在超市回收塑料袋。"
+          },
+          {
+            "en": "The city encourages residents to recycle plastic bags instead of throwing them away.",
+            "role": "ext",
+            "zh": "该市鼓励居民回收塑料袋，而不是把它们扔掉。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/rɪˈsaɪkəl ˈplæstɪk bæɡz/"
+    },
+    "topic": "environment",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "recycle plastic bottles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "回收塑料瓶",
+          "en": "to collect and process used plastic bottles so they can be made into new products"
+        },
+        "sentences": [
+          {
+            "en": "We recycle plastic bottles at home.",
+            "role": "basic",
+            "zh": "我们在家里回收塑料瓶。"
+          },
+          {
+            "en": "The school encourages students to recycle plastic bottles instead of throwing them away.",
+            "role": "ext",
+            "zh": "学校鼓励学生回收塑料瓶，而不是把它们扔掉。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈsaɪkəl ˈplæstɪk ˈbɒtlz/",
+      "us": "/rɪˈsaɪkəl ˈplæstɪk ˈbɑtlz/"
+    },
+    "topic": "environment",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "recycled glass": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "回收玻璃；再生玻璃",
+          "en": "glass that has been collected and processed so it can be used again"
+        },
+        "sentences": [
+          {
+            "en": "This bottle is made of recycled glass.",
+            "role": "basic",
+            "zh": "这个瓶子是用回收玻璃制成的。"
+          },
+          {
+            "en": "The new library uses recycled glass in its windows to reduce waste.",
+            "role": "ext",
+            "zh": "新图书馆的窗户使用回收玻璃，以减少浪费。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌriːˈsaɪkld ɡlɑːs/",
+      "us": "/ˌriːˈsaɪkld ɡlæs/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "recycled materials": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "回收材料；再生材料：指经过回收处理后可再次使用的材料",
+          "en": "materials that have been processed so they can be used again"
+        },
+        "sentences": [
+          {
+            "en": "This bag is made from recycled materials.",
+            "role": "basic",
+            "zh": "这个包是用回收材料制成的。"
+          },
+          {
+            "en": "The company uses recycled materials to reduce waste and protect the environment.",
+            "role": "ext",
+            "zh": "这家公司使用回收材料来减少浪费并保护环境。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈsaɪk(ə)ld məˈtɪəriəlz/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "recycling bin": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "回收箱",
+          "en": "a bin for putting recyclable materials such as paper, plastic, or glass"
+        },
+        "sentences": [
+          {
+            "en": "Please put the empty bottle in the recycling bin.",
+            "role": "basic",
+            "zh": "请把空瓶子放进回收箱。"
+          },
+          {
+            "en": "The city has placed recycling bins next to every public rubbish bin to encourage people to sort their waste.",
+            "role": "ext",
+            "zh": "该市在每个公共垃圾桶旁都放置了回收箱，以鼓励人们分类垃圾。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌriːˈsaɪklɪŋ bɪn/"
+    },
+    "topic": "environment",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "recycling center": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "回收中心",
+          "en": "a place where recyclable materials are collected and processed"
+        },
+        "sentences": [
+          {
+            "en": "We take old newspapers to the recycling center.",
+            "role": "basic",
+            "zh": "我们把旧报纸送到回收中心。"
+          },
+          {
+            "en": "The city built a new recycling center to handle the growing amount of plastic waste.",
+            "role": "ext",
+            "zh": "该市新建了一个回收中心，以处理日益增多的塑料垃圾。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/rɪˈsaɪklɪŋ ˈsentə(r)/",
+      "us": "/rɪˈsaɪklɪŋ ˈsentər/"
+    },
+    "topic": "environment",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "recycling centre": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "回收中心",
+          "en": "a place where people can take materials such as paper, glass, and plastic to be recycled"
+        },
+        "sentences": [
+          {
+            "en": "We took the old newspapers to the recycling centre.",
+            "role": "basic",
+            "zh": "我们把旧报纸送到了回收中心。"
+          },
+          {
+            "en": "The new recycling centre accepts glass, plastic, and electronic waste, making it easier for residents to dispose of them responsibly.",
+            "role": "ext",
+            "zh": "新的回收中心接收玻璃、塑料和电子垃圾，使居民更容易负责任地处理这些废弃物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌriːˈsaɪklɪŋ ˈsentə/",
+      "us": "/ˌriːˈsaɪklɪŋ ˈsentər/"
+    },
+    "topic": "environment",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "recycling plant": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "回收工厂；资源回收处理厂",
+          "en": "a factory where waste materials are processed so they can be used again"
+        },
+        "sentences": [
+          {
+            "en": "The recycling plant is near the river.",
+            "role": "basic",
+            "zh": "这家回收工厂在河边。"
+          },
+          {
+            "en": "The city plans to build a new recycling plant to deal with the growing amount of plastic waste.",
+            "role": "ext",
+            "zh": "该市计划新建一座回收工厂，以处理日益增多的塑料垃圾。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌriːˈsaɪklɪŋ plɑːnt/",
+      "us": "/ˌriːˈsaɪklɪŋ plænt/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

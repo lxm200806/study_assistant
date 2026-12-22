@@ -1,0 +1,32 @@
+{
+  "pkt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "packet 的书面缩写（常用于菜谱、购物清单等，表示“包；小包”）",
+          "en": "written abbreviation for packet, used especially in recipes and shopping lists"
+        },
+        "sentences": [
+          {
+            "en": "Add one pkt of sugar to the bowl.",
+            "role": "basic",
+            "zh": "往碗里加一小包糖。"
+          },
+          {
+            "en": "The recipe calls for two pkts of yeast, but the shop only had one left.",
+            "role": "ext",
+            "zh": "这个食谱需要两小包酵母，但店里只剩一包了。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌpiː keɪ ˈtiː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

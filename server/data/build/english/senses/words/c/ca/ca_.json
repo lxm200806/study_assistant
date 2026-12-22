@@ -1,0 +1,51 @@
+{
+  "ca": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大约；约（circa）",
+          "en": "approximately; about (used especially before dates)"
+        },
+        "sentences": [
+          {
+            "en": "The museum was built ca 1900.",
+            "role": "basic",
+            "zh": "这座博物馆建于约1900年。"
+          },
+          {
+            "en": "The manuscript is dated ca 1450 and is kept in the city library.",
+            "role": "ext",
+            "zh": "这份手稿的年代约为1450年，现藏于市图书馆。"
+          }
+        ],
+        "pos": "abbr."
+      },
+      {
+        "meaning": {
+          "zh": "钙（元素符号 Ca）",
+          "en": "calcium (chemical symbol Ca)"
+        },
+        "sentences": [
+          {
+            "en": "Ca is the symbol for calcium.",
+            "role": "basic",
+            "zh": "Ca 是钙的元素符号。"
+          },
+          {
+            "en": "In the table, Ca stands for calcium, a mineral important for strong bones.",
+            "role": "ext",
+            "zh": "在表格中，Ca 代表钙，这是一种对强健骨骼很重要的矿物质。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsiː ˈeɪ/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

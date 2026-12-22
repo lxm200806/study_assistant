@@ -1,0 +1,416 @@
+{
+  "paw": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（动物的）爪子，脚掌",
+          "en": "the foot of an animal that has claws, especially a cat or dog"
+        },
+        "sentences": [
+          {
+            "en": "The cat washed its paw.",
+            "role": "basic",
+            "zh": "猫舔洗了自己的爪子。"
+          },
+          {
+            "en": "Urban wildlife may suffer paw injuries from broken glass and other waste left in public spaces.",
+            "role": "ext",
+            "zh": "城市野生动物可能因公共场所遗留的碎玻璃和其他垃圾而导致脚掌受伤。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pɔː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "pawed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用爪子抓（或碰）；paw 的过去式和过去分词",
+          "en": "past tense and past participle of paw: touched or scratched with a paw"
+        },
+        "sentences": [
+          {
+            "en": "The cat pawed at the door.",
+            "role": "basic",
+            "zh": "那只猫用爪子抓门。"
+          },
+          {
+            "en": "The excited puppy pawed at my leg, hoping for a treat.",
+            "role": "ext",
+            "zh": "那只兴奋的小狗用爪子扒我的腿，希望得到零食。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pɔːd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pawing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（用爪子）抓扒；刨",
+          "en": "scraping or touching something repeatedly with a paw"
+        },
+        "sentences": [
+          {
+            "en": "The dog is pawing at the door.",
+            "role": "basic",
+            "zh": "那只狗正在用爪子抓门。"
+          },
+          {
+            "en": "The horse kept pawing the ground nervously while waiting for its rider.",
+            "role": "ext",
+            "zh": "那匹马在等骑手时紧张地不停刨地。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pɔːɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pawn": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "典当，抵押",
+          "en": "to leave something with a pawnbroker in exchange for money"
+        },
+        "sentences": [
+          {
+            "en": "He had to pawn his watch to pay the rent.",
+            "role": "basic",
+            "zh": "他不得不把手表典当掉来付房租。"
+          },
+          {
+            "en": "She pawned her jewelry to cover the unexpected medical bills.",
+            "role": "ext",
+            "zh": "她典当了首饰来支付意外的医疗费用。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "（国际象棋中的）兵；被利用的人，棋子",
+          "en": "a chess piece of the smallest value; a person used by others for their own purposes"
+        },
+        "sentences": [
+          {
+            "en": "He moved a pawn forward one square.",
+            "role": "basic",
+            "zh": "他把一个兵向前走了一格。"
+          },
+          {
+            "en": "Workers should not become pawns in disputes between powerful companies.",
+            "role": "ext",
+            "zh": "劳动者不应成为大公司纠纷中被利用的棋子。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pɔːn/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "pawnbroker": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "当铺老板；典当商人",
+          "en": "a person who lends money in exchange for valuable items left as security"
+        },
+        "sentences": [
+          {
+            "en": "The pawnbroker gave him some money for his old watch.",
+            "role": "basic",
+            "zh": "当铺老板给了他一些钱，收下了他的旧手表。"
+          },
+          {
+            "en": "When the rent was due, she took her grandmother's ring to a pawnbroker and promised to buy it back later.",
+            "role": "ext",
+            "zh": "房租到期时，她把祖母的戒指拿到当铺，并答应以后赎回来。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpɔːnbrəʊkə/",
+      "us": "/ˈpɔːnbroʊkər/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pawnbrokers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "当铺老板；典当商（pawnbroker 的复数）",
+          "en": "people who run pawnshops and lend money in exchange for valuable items"
+        },
+        "sentences": [
+          {
+            "en": "The pawnbrokers on this street open early in the morning.",
+            "role": "basic",
+            "zh": "这条街上的当铺老板一大早就开门营业。"
+          },
+          {
+            "en": "Some pawnbrokers ask for identification before they accept an item as security for a loan.",
+            "role": "ext",
+            "zh": "一些典当商在接受物品作为贷款抵押前会要求出示身份证明。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpɔːnˌbrəʊkəz/",
+      "us": "/ˈpɔːnˌbroʊkərz/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pawned": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "典当；抵押；把……当作棋子或工具利用",
+          "en": "to leave something with a pawnbroker in exchange for money, or to use someone or something as a tool for one's own purposes"
+        },
+        "sentences": [
+          {
+            "en": "He pawned his watch to pay the rent.",
+            "role": "basic",
+            "zh": "他典当了手表来付房租。"
+          },
+          {
+            "en": "She pawned her old camera when she needed money for the trip.",
+            "role": "ext",
+            "zh": "她需要钱去旅行时，把旧相机典当了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pɔːnd/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pawning": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "典当；以…作抵押借款",
+          "en": "to leave something valuable with a pawnbroker in exchange for a loan"
+        },
+        "sentences": [
+          {
+            "en": "He is pawning his watch to pay the rent.",
+            "role": "basic",
+            "zh": "他正在典当手表来付房租。"
+          },
+          {
+            "en": "Pawning valuable items can provide quick cash, but it may also lead to long-term financial trouble.",
+            "role": "ext",
+            "zh": "典当贵重物品可以快速获得现金，但也可能导致长期的财务问题。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpɔːnɪŋ/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pawns": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "兵（国际象棋中的棋子）；pawn 的复数",
+          "en": "the plural of pawn: the smallest chess pieces, which move forward one square at a time"
+        },
+        "sentences": [
+          {
+            "en": "Each player starts the game with eight pawns.",
+            "role": "basic",
+            "zh": "每位棋手开局时都有八个兵。"
+          },
+          {
+            "en": "He moved his pawns forward to control the center of the board.",
+            "role": "ext",
+            "zh": "他推进自己的兵，以控制棋盘中央。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pɔːn/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pawnshop": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "当铺；典当行",
+          "en": "a shop where people can borrow money by leaving valuable items as security"
+        },
+        "sentences": [
+          {
+            "en": "He took his watch to a pawnshop to borrow some money.",
+            "role": "basic",
+            "zh": "他把手表拿到当铺去借了一些钱。"
+          },
+          {
+            "en": "The pawnshop on the corner offers short-term loans in exchange for valuable items.",
+            "role": "ext",
+            "zh": "街角的当铺提供短期贷款，条件是留下贵重物品作为抵押。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpɔːnʃɒp/",
+      "us": "/ˈpɔːnʃɑːp/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pawpaw": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "番木瓜；木瓜",
+          "en": "a tropical fruit with sweet orange flesh and many black seeds"
+        },
+        "sentences": [
+          {
+            "en": "I bought a ripe pawpaw at the market.",
+            "role": "basic",
+            "zh": "我在市场上买了一个熟番木瓜。"
+          },
+          {
+            "en": "The pawpaw was soft and sweet, so we ate it for breakfast.",
+            "role": "ext",
+            "zh": "这个番木瓜又软又甜，所以我们早餐时吃了它。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpɔːpɔː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pawpaws": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "泡泡果（北美一种可食用的水果）",
+          "en": "the edible fruit of a North American tree, also called the pawpaw"
+        },
+        "sentences": [
+          {
+            "en": "Pawpaws are sweet fruits that grow in North America.",
+            "role": "basic",
+            "zh": "泡泡果是生长在北美的一种甜水果。"
+          },
+          {
+            "en": "In late summer, local farmers sell ripe pawpaws at the market, and many people buy them to make desserts.",
+            "role": "ext",
+            "zh": "夏末时，当地农民会在市场上出售成熟的泡泡果，许多人买来做甜点。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpɔːpɔːz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "paws": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "爪子（paw 的复数）",
+          "en": "the feet of an animal with claws or pads"
+        },
+        "sentences": [
+          {
+            "en": "The cat has soft paws.",
+            "role": "basic",
+            "zh": "这只猫有柔软的爪子。"
+          },
+          {
+            "en": "The dog left muddy paw prints on the kitchen floor.",
+            "role": "ext",
+            "zh": "狗在厨房地板上留下了泥爪子印。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pɔːz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

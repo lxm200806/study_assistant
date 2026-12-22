@@ -1,0 +1,63 @@
+{
+  "inroads": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "进展；侵占（常用于 make inroads into/on）",
+          "en": "progress or an advance into a new area or situation; an intrusion"
+        },
+        "sentences": [
+          {
+            "en": "The company is making inroads into the Asian market.",
+            "role": "basic",
+            "zh": "这家公司正在打入亚洲市场。"
+          },
+          {
+            "en": "Despite strong competition, the new app has made significant inroads into the social media market.",
+            "role": "ext",
+            "zh": "尽管竞争激烈，这款新应用仍在社交媒体市场取得了显著进展。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɪnrəʊdz/",
+      "us": "/ˈɪnroʊdz/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inrush": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "涌入；涌入量",
+          "en": "a sudden flow or arrival of a large number of people or things"
+        },
+        "sentences": [
+          {
+            "en": "The inrush of cold air made the room feel chilly.",
+            "role": "basic",
+            "zh": "冷空气的涌入让房间变得很冷。"
+          },
+          {
+            "en": "Engineers installed a device to limit the inrush of current when the motor starts.",
+            "role": "ext",
+            "zh": "工程师安装了一个装置，用来限制电机启动时的电流涌入。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɪnrʌʃ/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

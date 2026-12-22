@@ -1,0 +1,32 @@
+{
+  "brt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "快速公交；快速公交系统",
+          "en": "bus rapid transit; a fast bus system with dedicated lanes and priority at traffic lights"
+        },
+        "sentences": [
+          {
+            "en": "The city has a new BRT line.",
+            "role": "basic",
+            "zh": "这座城市有一条新的快速公交线路。"
+          },
+          {
+            "en": "Because the BRT runs in its own lane, it can avoid much of the rush-hour traffic.",
+            "role": "ext",
+            "zh": "由于快速公交有专用车道，它可以避开大部分高峰时段的交通拥堵。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌbiː ɑːr ˈtiː/"
+    },
+    "topic": "city",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

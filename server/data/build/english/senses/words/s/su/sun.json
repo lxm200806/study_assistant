@@ -1,0 +1,2386 @@
+{
+  "sun": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "太阳，日",
+          "en": "the star in the sky that gives the earth light and heat"
+        },
+        "sentences": [
+          {
+            "en": "The sun is shining brightly today.",
+            "role": "basic",
+            "zh": "今天太阳明亮地照耀着。"
+          },
+          {
+            "en": "Energy from the sun can provide a renewable alternative to fossil fuels in regions with suitable conditions.",
+            "role": "ext",
+            "zh": "在条件适宜的地区，太阳能可以成为化石燃料的可再生替代能源。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sʌn/"
+    },
+    "topic": "nature",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "sun-baked": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被太阳晒得干硬的；晒干的",
+          "en": "dried and hardened by strong sunlight"
+        },
+        "sentences": [
+          {
+            "en": "The sun-baked ground was too hard to dig.",
+            "role": "basic",
+            "zh": "被太阳晒得干硬的地面太硬了，挖不动。"
+          },
+          {
+            "en": "After weeks without rain, the sun-baked fields cracked and the farmers struggled to plant new crops.",
+            "role": "ext",
+            "zh": "几周没有下雨后，被太阳晒得干硬的田地裂开了，农民们很难种下新作物。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌn.beɪkt/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sun-drenched": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阳光充足的；沐浴在阳光下的",
+          "en": "receiving a lot of bright sunlight; full of sunshine"
+        },
+        "sentences": [
+          {
+            "en": "We had lunch on a sun-drenched balcony.",
+            "role": "basic",
+            "zh": "我们在阳光充足的阳台上吃了午饭。"
+          },
+          {
+            "en": "The sun-drenched hills looked beautiful in the late afternoon light.",
+            "role": "ext",
+            "zh": "在傍晚的光线下，阳光充足的山丘看起来很美。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌn drentʃt/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sun-lit": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阳光照耀的；阳光照射的",
+          "en": "receiving or filled with sunlight"
+        },
+        "sentences": [
+          {
+            "en": "The sunlit room was warm and bright.",
+            "role": "basic",
+            "zh": "这间阳光充足的房间温暖又明亮。"
+          },
+          {
+            "en": "We walked along a sunlit path through the quiet park.",
+            "role": "ext",
+            "zh": "我们沿着一条阳光照耀的小路穿过安静的公园。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌnlɪt/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sun-tanned": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "晒得黝黑的；被太阳晒黑的",
+          "en": "having skin darkened by exposure to the sun"
+        },
+        "sentences": [
+          {
+            "en": "She came back from the beach sun-tanned and happy.",
+            "role": "basic",
+            "zh": "她从海滩回来，晒得黝黑，心情愉快。"
+          },
+          {
+            "en": "After a week of hiking in the mountains, he looked healthy and sun-tanned.",
+            "role": "ext",
+            "zh": "在山里徒步一周后，他看起来健康又晒得黝黑。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌn tænd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sun-up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "日出（时分）",
+          "en": "the time when the sun rises"
+        },
+        "sentences": [
+          {
+            "en": "We got up at sun-up to go fishing.",
+            "role": "basic",
+            "zh": "我们日出时就起床去钓鱼了。"
+          },
+          {
+            "en": "The farmers were already working in the fields by sun-up.",
+            "role": "ext",
+            "zh": "到日出时分，农民们已经在田里干活了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌnʌp/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sun.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "太阳",
+          "en": "the star that gives light and heat to the earth"
+        },
+        "sentences": [
+          {
+            "en": "The sun is very bright today.",
+            "role": "basic",
+            "zh": "今天太阳很亮。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sʌn/"
+    },
+    "topic": "nature",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sunbathe": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "晒太阳；沐日光浴",
+          "en": "to sit or lie in the sun, especially to get a tan"
+        },
+        "sentences": [
+          {
+            "en": "We spent the afternoon sunbathing on the beach.",
+            "role": "basic",
+            "zh": "我们下午在海滩上晒太阳。"
+          },
+          {
+            "en": "Doctors warn that sunbathing without protection can damage your skin.",
+            "role": "ext",
+            "zh": "医生警告说，不做防护地晒太阳会损伤皮肤。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌnbeɪð/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "book:mse-pet"
+  },
+  "sunbathed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "晒太阳；沐日光浴",
+          "en": "to sit or lie in the sun to get a tan or relax"
+        },
+        "sentences": [
+          {
+            "en": "We sunbathed on the beach all afternoon.",
+            "role": "basic",
+            "zh": "我们整个下午都在海滩上晒太阳。"
+          },
+          {
+            "en": "After a long week at work, she sunbathed by the pool to relax.",
+            "role": "ext",
+            "zh": "工作了一整周后，她在泳池边晒太阳放松。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌnbeɪðd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sunbather": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "日光浴者；做日光浴的人",
+          "en": "a person who lies in the sun to get a tan"
+        },
+        "sentences": [
+          {
+            "en": "The sunbather is lying on the beach.",
+            "role": "basic",
+            "zh": "那个做日光浴的人正躺在沙滩上。"
+          },
+          {
+            "en": "A sunbather should use sunscreen to protect their skin from the strong sun.",
+            "role": "ext",
+            "zh": "做日光浴的人应该使用防晒霜，保护皮肤免受强烈阳光伤害。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsʌnbeɪðə/",
+      "us": "/ˈsʌnbeɪðər/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sunbathers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "日光浴者；晒日光浴的人（sunbather 的复数）",
+          "en": "people who lie in the sun to get a tan"
+        },
+        "sentences": [
+          {
+            "en": "The sunbathers are lying on the beach.",
+            "role": "basic",
+            "zh": "日光浴者们正躺在海滩上。"
+          },
+          {
+            "en": "By noon, the beach was crowded with sunbathers enjoying the warm weather.",
+            "role": "ext",
+            "zh": "到中午时，海滩上挤满了享受温暖天气的日光浴者。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsʌnˌbeɪðəz/",
+      "us": "/ˈsʌnˌbeɪðərz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sunbathes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "晒日光浴；晒太阳",
+          "en": "to sit or lie in the sun to get a tan or enjoy the warmth"
+        },
+        "sentences": [
+          {
+            "en": "She sunbathes on the beach every summer.",
+            "role": "basic",
+            "zh": "她每年夏天都在海滩上晒日光浴。"
+          },
+          {
+            "en": "He sunbathes for only twenty minutes at a time because his skin burns easily.",
+            "role": "ext",
+            "zh": "他每次只晒二十分钟太阳，因为他的皮肤很容易晒伤。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌnbeɪðz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sunbathing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "日光浴",
+          "en": "the activity of lying in the sun to get a tan"
+        },
+        "sentences": [
+          {
+            "en": "Sunbathing is popular at the beach in summer.",
+            "role": "basic",
+            "zh": "夏天在海滩上日光浴很受欢迎。"
+          },
+          {
+            "en": "Doctors warn that too much sunbathing can damage your skin.",
+            "role": "ext",
+            "zh": "医生警告说，过度日光浴会损伤皮肤。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "沐日光浴（sunbathe 的现在分词）",
+          "en": "the present participle of sunbathe; lying in the sun to get a tan"
+        },
+        "sentences": [
+          {
+            "en": "She is sunbathing by the pool.",
+            "role": "basic",
+            "zh": "她正在泳池边沐日光浴。"
+          },
+          {
+            "en": "They spent the afternoon sunbathing on the grass in the park.",
+            "role": "ext",
+            "zh": "他们下午在公园的草地上沐日光浴。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌnbeɪðɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sunbeam": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阳光光束；一道日光",
+          "en": "a beam or ray of sunlight"
+        },
+        "sentences": [
+          {
+            "en": "A sunbeam came through the window and fell on the floor.",
+            "role": "basic",
+            "zh": "一道阳光透过窗户照在地板上。"
+          },
+          {
+            "en": "Dust particles danced in the sunbeam that slanted across the quiet room.",
+            "role": "ext",
+            "zh": "尘埃在斜射进安静房间的那道阳光中飞舞。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌnbiːm/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sunbeams": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阳光束；日光束",
+          "en": "rays of sunlight, especially when they shine through clouds or a window"
+        },
+        "sentences": [
+          {
+            "en": "Sunbeams came through the window.",
+            "role": "basic",
+            "zh": "阳光束透过窗户照了进来。"
+          },
+          {
+            "en": "After the storm, golden sunbeams broke through the clouds and lit up the wet street.",
+            "role": "ext",
+            "zh": "暴风雨过后，金色的阳光束穿透云层，照亮了湿漉漉的街道。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌnbiːmz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sunbed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（把皮肤晒成深褐色的）太阳灯日光浴床",
+          "en": "a bed with special lamps used to make the skin darker"
+        },
+        "sentences": [
+          {
+            "en": "She used a sunbed at the salon.",
+            "role": "basic",
+            "zh": "她在美容院用了日光浴床。"
+          },
+          {
+            "en": "Doctors warn that using a sunbed too often can damage your skin.",
+            "role": "ext",
+            "zh": "医生警告说，过于频繁地使用日光浴床会损伤皮肤。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsʌnbed/",
+      "us": "/ˈsʌnˌbed/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sunbeds": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "日光浴床（复数）",
+          "en": "beds or loungers used for sunbathing, especially tanning beds"
+        },
+        "sentences": [
+          {
+            "en": "The hotel has sunbeds by the pool.",
+            "role": "basic",
+            "zh": "这家酒店在泳池边设有日光浴床。"
+          },
+          {
+            "en": "Some health experts warn that sunbeds can increase the risk of skin cancer.",
+            "role": "ext",
+            "zh": "一些健康专家警告说，日光浴床可能会增加患皮肤癌的风险。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌnbedz/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sunbelt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阳光地带（尤指美国南部气候温暖、人口增长较快的地区）",
+          "en": "the Sunbelt; the warm southern region of the United States, especially one with rapid population and economic growth"
+        },
+        "sentences": [
+          {
+            "en": "Many people move to the Sunbelt for the warm weather.",
+            "role": "basic",
+            "zh": "许多人为了温暖的天气搬到阳光地带。"
+          },
+          {
+            "en": "The Sunbelt has attracted new businesses and workers because of its lower costs and mild climate.",
+            "role": "ext",
+            "zh": "由于成本较低、气候温和，阳光地带吸引了新的企业和工人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌnˌbelt/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sunblock": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "防晒霜；防晒油",
+          "en": "A cream or lotion that protects the skin from sunlight."
+        },
+        "sentences": [
+          {
+            "en": "Put some sunblock on your shoulders before swimming.",
+            "role": "basic",
+            "zh": "游泳前在肩膀上涂些防晒霜。"
+          },
+          {
+            "en": "Using sunblock alongside protective clothing can reduce skin damage during prolonged exposure to sunlight.",
+            "role": "ext",
+            "zh": "长时间暴露在阳光下时，涂抹防晒霜并穿戴防护衣物可以减少皮肤损伤。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsʌnblɒk/",
+      "us": "/ˈsʌnblɑːk/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "word-atlas"
+  },
+  "sunblocks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "防晒霜；防晒乳",
+          "en": "a cream or lotion that protects the skin from the sun"
+        },
+        "sentences": [
+          {
+            "en": "Put on some sunblock before you go to the beach.",
+            "role": "basic",
+            "zh": "去海滩前涂点防晒霜。"
+          },
+          {
+            "en": "The doctor advised him to use sunblock every day, even on cloudy days.",
+            "role": "ext",
+            "zh": "医生建议他每天使用防晒霜，即使是阴天也要用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsʌnblɒk/",
+      "us": "/ˈsʌnblɑːk/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sunburn": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "晒伤",
+          "en": "sore, red skin caused by too much time in the sun"
+        },
+        "sentences": [
+          {
+            "en": "Her sunburn hurt after the beach trip.",
+            "role": "basic",
+            "zh": "海滩旅行后，她的晒伤很疼。"
+          },
+          {
+            "en": "Public health campaigns should explain that preventing sunburn requires suitable clothing and shade as well as sunscreen.",
+            "role": "ext",
+            "zh": "公共卫生宣传应说明，预防晒伤不仅需要防晒霜，还需要合适的衣物和遮阴。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsʌnbɜːn/",
+      "us": "/ˈsʌnbɜːrn/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "sunburned": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "晒伤的；晒黑的",
+          "en": "red and sore from too much sun; tanned by the sun"
+        },
+        "sentences": [
+          {
+            "en": "His shoulders were sunburned after a day at the beach.",
+            "role": "basic",
+            "zh": "在海滩玩了一天后，他的肩膀晒伤了。"
+          },
+          {
+            "en": "She looked sunburned and tired when she came back from the hiking trip.",
+            "role": "ext",
+            "zh": "徒步旅行回来后，她看起来晒伤了，而且很疲惫。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsʌnbɜːnd/",
+      "us": "/ˈsʌnbɜːrnd/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sunburns": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "晒伤；日晒伤（sunburns 为复数形式）",
+          "en": "red, painful skin caused by too much exposure to the sun"
+        },
+        "sentences": [
+          {
+            "en": "He got sunburn after a long day at the beach.",
+            "role": "basic",
+            "zh": "他在海滩待了一整天后晒伤了。"
+          },
+          {
+            "en": "People with fair skin are more likely to get sunburns, so they should use sunscreen regularly.",
+            "role": "ext",
+            "zh": "皮肤白皙的人更容易晒伤，因此应该经常使用防晒霜。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsʌnbɜːn/",
+      "us": "/ˈsʌnbɜːrn/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sunburnt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "晒黑的；晒伤的",
+          "en": "made darker or sore by too much sun"
+        },
+        "sentences": [
+          {
+            "en": "His shoulders were sunburnt after a day at the beach.",
+            "role": "basic",
+            "zh": "在海滩待了一天后，他的肩膀晒伤了。"
+          },
+          {
+            "en": "She came back from the holiday with a sunburnt nose and peeling skin.",
+            "role": "ext",
+            "zh": "她度假回来时鼻子晒伤了，皮肤还在脱皮。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsʌnbɜːnt/",
+      "us": "/ˈsʌnbɜːrnt/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "sunburst": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "旭日形（图案、设计）",
+          "en": "a design or pattern shaped like a sun with rays spreading out"
+        },
+        "sentences": [
+          {
+            "en": "The quilt has a bright sunburst pattern in the center.",
+            "role": "basic",
+            "zh": "这条被子的中央有一个明亮的旭日形图案。"
+          },
+          {
+            "en": "The museum's ceiling features a golden sunburst design that draws visitors' attention.",
+            "role": "ext",
+            "zh": "博物馆的天花板饰有金色的旭日形设计，吸引了参观者的注意。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsʌnbɜːst/",
+      "us": "/ˈsʌnbɜːrst/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sunbursts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "放射状光芒图案；太阳光芒状装饰（sunburst 的复数）",
+          "en": "patterns or decorations shaped like rays spreading out from a central point, like the sun"
+        },
+        "sentences": [
+          {
+            "en": "The wallpaper is covered with bright yellow sunbursts.",
+            "role": "basic",
+            "zh": "墙纸上布满了明亮的黄色放射状光芒图案。"
+          },
+          {
+            "en": "The museum's ceiling features several gold sunbursts that draw visitors' eyes upward.",
+            "role": "ext",
+            "zh": "博物馆的天花板上有几个金色放射状光芒装饰，吸引参观者抬头观看。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsʌnbɜːsts/",
+      "us": "/ˈsʌnbɜːrsts/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "suncream": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "防晒霜",
+          "en": "A cream that protects the skin from the sun."
+        },
+        "sentences": [
+          {
+            "en": "I packed suncream and a hat for our afternoon walk.",
+            "role": "basic",
+            "zh": "我为下午的散步带好了防晒霜和帽子。"
+          },
+          {
+            "en": "Schools can encourage children to use suncream and seek shade during outdoor activities in sunny weather.",
+            "role": "ext",
+            "zh": "学校可以鼓励孩子们在晴天参加户外活动时涂防晒霜并注意遮阴。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌnkriːm/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "word-atlas"
+  },
+  "sundae": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "圣代冰激凌",
+          "en": "a dish of ice cream served with sauce, fruit, nuts, or other toppings"
+        },
+        "sentences": [
+          {
+            "en": "I ordered a chocolate sundae after dinner.",
+            "role": "basic",
+            "zh": "晚饭后我点了一份巧克力圣代。"
+          },
+          {
+            "en": "The café offers a strawberry sundae topped with whipped cream and nuts.",
+            "role": "ext",
+            "zh": "这家咖啡馆供应一款上面加有鲜奶油和坚果的草莓圣代。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌndeɪ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sundaes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "圣代冰淇淋",
+          "en": "a dish of ice cream served with toppings such as sauce, fruit, or nuts"
+        },
+        "sentences": [
+          {
+            "en": "I ordered a chocolate sundae after dinner.",
+            "role": "basic",
+            "zh": "晚饭后我点了一份巧克力圣代。"
+          },
+          {
+            "en": "The café offers several sundaes, including one topped with fresh strawberries and whipped cream.",
+            "role": "ext",
+            "zh": "这家咖啡馆提供好几种圣代，其中一款上面铺有新鲜草莓和打发奶油。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌndeɪ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sundarban": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "孙德尔本斯（孟加拉湾沿岸的红树林地区）",
+          "en": "the Sundarbans, a large mangrove forest region on the coast of the Bay of Bengal"
+        },
+        "sentences": [
+          {
+            "en": "The Sundarbans is famous for its mangrove forests.",
+            "role": "basic",
+            "zh": "孙德尔本斯以红树林闻名。"
+          },
+          {
+            "en": "Many people visit the Sundarbans to see its wildlife and learn about the local ecosystem.",
+            "role": "ext",
+            "zh": "许多人前往孙德尔本斯观赏野生动物，并了解当地的生态系统。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌndərbænz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sunday": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "星期日",
+          "en": "the day of the week after Saturday and before Monday"
+        },
+        "sentences": [
+          {
+            "en": "We usually have a big lunch together on Sunday.",
+            "role": "basic",
+            "zh": "我们通常在星期日一起做一顿丰盛的午餐。"
+          },
+          {
+            "en": "Opening public libraries on Sunday allows people with busy weekday schedules to access essential community services.",
+            "role": "ext",
+            "zh": "公共图书馆星期日开放，让工作日忙碌的人也能享用重要的社区服务。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌndeɪ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "sundays": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "每逢星期日；在星期日",
+          "en": "on every Sunday; each Sunday"
+        },
+        "sentences": [
+          {
+            "en": "We visit our grandparents on Sundays.",
+            "role": "basic",
+            "zh": "我们每逢星期日去看望祖父母。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌndeɪz/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sunder": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "分开；隔开；切断",
+          "en": "to separate or divide something, especially by force"
+        },
+        "sentences": [
+          {
+            "en": "The storm sundered the old tree.",
+            "role": "basic",
+            "zh": "暴风雨把那棵老树劈开了。"
+          },
+          {
+            "en": "The war sundered families that had lived together for generations.",
+            "role": "ext",
+            "zh": "战争使世代同住的家庭骨肉分离。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsʌndə(r)/",
+      "us": "/ˈsʌndər/"
+    },
+    "topic": "uncategorized",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sundered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使分裂；使分离；破坏",
+          "en": "to split apart or separate something, often violently or completely"
+        },
+        "sentences": [
+          {
+            "en": "The storm sundered the old bridge.",
+            "role": "basic",
+            "zh": "暴风雨把那座旧桥冲断了。"
+          },
+          {
+            "en": "The war sundered families and left many communities divided for years.",
+            "role": "ext",
+            "zh": "战争使许多家庭骨肉分离，也让不少社区多年处于分裂状态。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsʌndəd/",
+      "us": "/ˈsʌndərd/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sundering": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "分裂；分离；割裂",
+          "en": "the act or result of splitting or separating something into parts"
+        },
+        "sentences": [
+          {
+            "en": "The sundering of the old alliance surprised everyone.",
+            "role": "basic",
+            "zh": "旧联盟的分裂让所有人都感到意外。"
+          },
+          {
+            "en": "The war led to the sundering of families and communities across the region.",
+            "role": "ext",
+            "zh": "这场战争导致该地区许多家庭和社区四分五裂。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌndərɪŋ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sunders": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使分离；使分开；劈开（sunder 的第三人称单数形式）",
+          "en": "third-person singular of sunder: to separate or split apart, especially forcefully"
+        },
+        "sentences": [
+          {
+            "en": "The storm sunders the old tree into two pieces.",
+            "role": "basic",
+            "zh": "暴风雨把那棵老树劈成了两半。"
+          },
+          {
+            "en": "War sunders families and leaves deep wounds that take generations to heal.",
+            "role": "ext",
+            "zh": "战争使家庭离散，留下需要几代人才能愈合的深重伤痕。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsʌndəz/",
+      "us": "/ˈsʌndərz/"
+    },
+    "topic": "uncategorized",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sundial": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "日晷；日规",
+          "en": "a device that shows the time by using the shadow of a pointer cast by the sun"
+        },
+        "sentences": [
+          {
+            "en": "The sundial in the garden shows the time when the sun is shining.",
+            "role": "basic",
+            "zh": "花园里的日晷在阳光照射时显示时间。"
+          },
+          {
+            "en": "Before clocks became common, people used a sundial to tell the time on clear days.",
+            "role": "ext",
+            "zh": "在钟表普及之前，人们在晴天用日晷来判断时间。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌndaɪəl/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sundials": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "日晷",
+          "en": "a device that shows the time by using the shadow of a pointer cast by the sun"
+        },
+        "sentences": [
+          {
+            "en": "The garden has an old sundial in the middle.",
+            "role": "basic",
+            "zh": "花园中央有一个古老的日晷。"
+          },
+          {
+            "en": "Before clocks became common, people used sundials to tell the time on sunny days.",
+            "role": "ext",
+            "zh": "在钟表普及之前，人们在晴天用日晷来判断时间。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌndaɪəl/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sundog": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "幻日；假日（太阳两侧出现的亮斑，等于 parhelion）",
+          "en": "a bright spot appearing beside the sun, caused by sunlight refracting through ice crystals in the air"
+        },
+        "sentences": [
+          {
+            "en": "A sundog appeared beside the sun this morning.",
+            "role": "basic",
+            "zh": "今天早上太阳旁边出现了一个幻日。"
+          },
+          {
+            "en": "When the air is very cold and full of ice crystals, a sundog can shine on either side of the sun like a second, smaller sun.",
+            "role": "ext",
+            "zh": "当空气非常寒冷且充满冰晶时，幻日可能出现在太阳两侧，像第二个更小的太阳一样发亮。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsʌndɒɡ/",
+      "us": "/ˈsʌnˌdɔːɡ/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sundown": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "日落时分",
+          "en": "the time when the sun goes down and the sky becomes dark"
+        },
+        "sentences": [
+          {
+            "en": "We went home at sundown.",
+            "role": "basic",
+            "zh": "我们在日落时分回家了。"
+          },
+          {
+            "en": "The children were told to come inside before sundown.",
+            "role": "ext",
+            "zh": "孩子们被告知要在日落前进屋。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsʌndaʊn/",
+      "us": "/ˈsʌnˌdaʊn/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sundries": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "杂物；杂项；零碎物品",
+          "en": "small miscellaneous items or things of various kinds"
+        },
+        "sentences": [
+          {
+            "en": "The shop sells pens, paper, and other sundries.",
+            "role": "basic",
+            "zh": "这家店出售钢笔、纸张和其他杂物。"
+          },
+          {
+            "en": "Before the trip, she packed her clothes and a few sundries in a small bag.",
+            "role": "ext",
+            "zh": "出发前，她把衣服和一些零碎物品装进了一个小包里。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌndriz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sundry": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "各种各样的；杂项的",
+          "en": "of various kinds; several and diverse"
+        },
+        "sentences": [
+          {
+            "en": "He packed sundry small tools.",
+            "role": "basic",
+            "zh": "他打包了各种各样的小工具。"
+          },
+          {
+            "en": "The drawer was filled with sundry items such as old keys, buttons, and receipts.",
+            "role": "ext",
+            "zh": "抽屉里装满了各种杂七杂八的东西，比如旧钥匙、纽扣和收据。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌndri/"
+    },
+    "topic": "uncategorized",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "sunflower": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "向日葵",
+          "en": "a tall plant with a large yellow flower that turns to face the sun"
+        },
+        "sentences": [
+          {
+            "en": "The sunflower faces the sun.",
+            "role": "basic",
+            "zh": "向日葵朝着太阳。"
+          },
+          {
+            "en": "A field of sunflowers stretched as far as we could see.",
+            "role": "ext",
+            "zh": "一片向日葵田一直延伸到我们目力所及之处。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsʌnflaʊə/",
+      "us": "/ˈsʌnflaʊər/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "sunflowers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "向日葵（复数）",
+          "en": "plural of sunflower; tall plants with large yellow flowers"
+        },
+        "sentences": [
+          {
+            "en": "The sunflowers in the garden are very tall.",
+            "role": "basic",
+            "zh": "花园里的向日葵很高。"
+          },
+          {
+            "en": "In late summer, the field was full of bright sunflowers turning toward the sun.",
+            "role": "ext",
+            "zh": "夏末时，田野里满是明亮的向日葵，它们朝着太阳转动。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsʌnflaʊəz/",
+      "us": "/ˈsʌnflaʊərz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sung": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "唱歌；“sing”的过去分词",
+          "en": "past participle of sing"
+        },
+        "sentences": [
+          {
+            "en": "This song is sung by a famous singer.",
+            "role": "basic",
+            "zh": "这首歌由一位著名歌手演唱。"
+          },
+          {
+            "en": "The national anthem was sung before the match began.",
+            "role": "ext",
+            "zh": "比赛开始前奏唱了国歌。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sʌŋ/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sunglasses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "太阳镜；墨镜",
+          "en": "dark glasses that protect your eyes from the sun"
+        },
+        "sentences": [
+          {
+            "en": "Wear sunglasses on a sunny day.",
+            "role": "basic",
+            "zh": "晴天要戴太阳镜。"
+          },
+          {
+            "en": "Wearing sunglasses with adequate ultraviolet protection can reduce the risk of eye damage during outdoor activities.",
+            "role": "ext",
+            "zh": "在户外活动时，佩戴具有充分紫外线防护功能的太阳镜可以降低眼睛受损的风险。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsʌnɡlɑːsɪz/",
+      "us": "/ˈsʌnɡlæsɪz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "sunhat": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "遮阳帽",
+          "en": "a hat worn to protect the head and face from the sun"
+        },
+        "sentences": [
+          {
+            "en": "She wears a sunhat in the garden.",
+            "role": "basic",
+            "zh": "她在花园里戴着一顶遮阳帽。"
+          },
+          {
+            "en": "The wide-brimmed sunhat kept the sun off her face during the long walk.",
+            "role": "ext",
+            "zh": "在长途步行中，那顶宽檐遮阳帽挡住了照在她脸上的阳光。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌn.hæt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sunk": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "下沉；沉没（sink 的过去式和过去分词）",
+          "en": "past tense and past participle of sink; went down below the surface"
+        },
+        "sentences": [
+          {
+            "en": "The boat sunk slowly in the cold water.",
+            "role": "basic",
+            "zh": "那条船在冷水中慢慢沉没了。"
+          },
+          {
+            "en": "After the storm, the small fishing boat had sunk near the harbor.",
+            "role": "ext",
+            "zh": "暴风雨过后，那艘小渔船已经在港口附近沉没了。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "陷入麻烦的；没救的",
+          "en": "in serious trouble or beyond help"
+        },
+        "sentences": [
+          {
+            "en": "He felt sunk when he lost his job.",
+            "role": "basic",
+            "zh": "失业时他觉得自己陷入了困境。"
+          },
+          {
+            "en": "With no money and no plan, the company seemed sunk.",
+            "role": "ext",
+            "zh": "既没有资金也没有计划，这家公司似乎没救了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sʌŋk/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sunken": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "沉没的；沉在水下的",
+          "en": "having sunk below the surface of water"
+        },
+        "sentences": [
+          {
+            "en": "The sunken ship lies at the bottom of the sea.",
+            "role": "basic",
+            "zh": "那艘沉船躺在海底。"
+          },
+          {
+            "en": "Divers explored the sunken wreck carefully.",
+            "role": "ext",
+            "zh": "潜水员仔细探索了那艘沉船残骸。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "凹陷的；下陷的",
+          "en": "hollow and lower than the surrounding surface"
+        },
+        "sentences": [
+          {
+            "en": "He has sunken cheeks after his long illness.",
+            "role": "basic",
+            "zh": "久病之后，他的脸颊凹陷了。"
+          },
+          {
+            "en": "The old sofa had a sunken seat that was uncomfortable to sit on.",
+            "role": "ext",
+            "zh": "那张旧沙发的坐垫下陷了，坐上去很不舒服。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "沉没（sink 的过去分词）",
+          "en": "past participle of sink"
+        },
+        "sentences": [
+          {
+            "en": "The boat had sunken before help arrived.",
+            "role": "basic",
+            "zh": "救援到来之前，船已经沉没了。"
+          },
+          {
+            "en": "By the time the rescue team reached the area, the small fishing boat had already sunken.",
+            "role": "ext",
+            "zh": "救援队赶到该区域时，那艘小渔船已经沉没了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌŋkən/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sunless": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无阳光的；不见阳光的",
+          "en": "having no sunlight; not receiving sunlight"
+        },
+        "sentences": [
+          {
+            "en": "The sunless room felt cold and dark.",
+            "role": "basic",
+            "zh": "这个不见阳光的房间又冷又暗。"
+          },
+          {
+            "en": "After days of sunless weather, the garden began to look dull and tired.",
+            "role": "ext",
+            "zh": "连续几天没有阳光的天气过后，花园开始显得暗淡而缺乏生气。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌnləs/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sunlight": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "日光",
+          "en": "the natural light that comes from the sun"
+        },
+        "sentences": [
+          {
+            "en": "Warm sunlight came through the window and fell on my desk.",
+            "role": "basic",
+            "zh": "温暖的阳光透过窗户洒在我的书桌上。"
+          },
+          {
+            "en": "Designing classrooms to receive more natural sunlight may improve students' comfort and reduce electricity use.",
+            "role": "ext",
+            "zh": "让教室获得更多自然光的设计可能提高学生的舒适度，并减少用电。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌnlaɪt/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "sunlit": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阳光照耀的；被阳光照亮的",
+          "en": "receiving or filled with sunlight"
+        },
+        "sentences": [
+          {
+            "en": "The sunlit room was warm and bright.",
+            "role": "basic",
+            "zh": "这间阳光充足的房间温暖又明亮。"
+          },
+          {
+            "en": "We sat by the window and watched the sunlit leaves move in the wind.",
+            "role": "ext",
+            "zh": "我们坐在窗边，看着被阳光照亮的树叶在风中摇动。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌnlɪt/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sunned": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被阳光晒过的；晒黑的",
+          "en": "exposed to or darkened by the sun"
+        },
+        "sentences": [
+          {
+            "en": "His sunned face looked healthy and warm.",
+            "role": "basic",
+            "zh": "他被阳光晒过的脸看起来健康而温暖。"
+          },
+          {
+            "en": "After a week at the beach, she returned with sunned shoulders and a relaxed smile.",
+            "role": "ext",
+            "zh": "在海滩待了一周后，她带着晒黑的肩膀和轻松的笑容回来了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sʌnd/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sunnier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更晴朗的；阳光更充足的",
+          "en": "comparative of sunny: having more sunshine or being brighter and less cloudy"
+        },
+        "sentences": [
+          {
+            "en": "Tomorrow will be sunnier than today.",
+            "role": "basic",
+            "zh": "明天会比今天更晴朗。"
+          },
+          {
+            "en": "The south side of the house is sunnier, so the plants there grow faster.",
+            "role": "ext",
+            "zh": "房子的南侧阳光更充足，所以那里的植物长得更快。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsʌniə(r)/",
+      "us": "/ˈsʌniər/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sunniest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最晴朗的；阳光最充足的",
+          "en": "superlative of sunny: having the most sunshine or being the most cheerful"
+        },
+        "sentences": [
+          {
+            "en": "July is the sunniest month in this city.",
+            "role": "basic",
+            "zh": "七月是这个城市阳光最充足的月份。"
+          },
+          {
+            "en": "The sunniest room in the house is the one with the large south-facing window.",
+            "role": "ext",
+            "zh": "这栋房子里阳光最充足的房间是那间带大朝南窗户的房间。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌniɪst/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sunning": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "晒太阳；日光浴",
+          "en": "the activity of lying or sitting in the sun to get warm or relax"
+        },
+        "sentences": [
+          {
+            "en": "Sunning on the beach is a popular way to relax in summer.",
+            "role": "basic",
+            "zh": "夏天在海滩上晒太阳是一种很受欢迎的放松方式。"
+          },
+          {
+            "en": "After a long week at work, she spent Sunday sunning herself by the pool.",
+            "role": "ext",
+            "zh": "工作了一整周后，她周日都在泳池边晒太阳。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌnɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sunny": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阳光充足的；晴朗的",
+          "en": "with a lot of sunshine; bright and clear"
+        },
+        "sentences": [
+          {
+            "en": "Students study the word sunny in this book.",
+            "role": "basic",
+            "zh": "今天早上，我们在阳光充足的阳台上吃了早餐。"
+          },
+          {
+            "en": "Regions with sunny climates can generate substantial amounts of electricity through well-planned solar energy projects.",
+            "role": "ext",
+            "zh": "阳光充足的地区可以通过规划合理的太阳能项目产生大量电力。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌni/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "sunrise": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "日出",
+          "en": "the time in the morning when the sun starts to rise in the sky"
+        },
+        "sentences": [
+          {
+            "en": "We woke early to watch the sunrise.",
+            "role": "basic",
+            "zh": "我们早早醒来观看日出。"
+          },
+          {
+            "en": "Outdoor activities scheduled around sunrise allow tourists to enjoy cooler temperatures and observe local wildlife.",
+            "role": "ext",
+            "zh": "安排在日出前后的户外活动让游客能在较凉爽的气温下观赏当地野生动物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌnraɪz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "sunrises": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "日出；日出时分（sunrises 为复数形式）",
+          "en": "the time when the sun appears above the horizon in the morning; the plural form is sunrises"
+        },
+        "sentences": [
+          {
+            "en": "We watched the sunrise from the beach.",
+            "role": "basic",
+            "zh": "我们在海滩上看日出。"
+          },
+          {
+            "en": "The sunrises in winter are often later and colder than those in summer.",
+            "role": "ext",
+            "zh": "冬天的日出通常比夏天来得更晚，也更冷。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌnraɪz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sunroof": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（汽车车顶可开启的）天窗",
+          "en": "a panel in a car roof that can be opened to let in air and light"
+        },
+        "sentences": [
+          {
+            "en": "The car has a sunroof.",
+            "role": "basic",
+            "zh": "这辆车有一个天窗。"
+          },
+          {
+            "en": "On sunny days, she opens the sunroof to let fresh air into the car.",
+            "role": "ext",
+            "zh": "晴天时，她会打开天窗让新鲜空气进入车内。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌnruːf/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sunroofs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "天窗（sunroof 的复数形式，指汽车顶部可开启的窗）",
+          "en": "plural of sunroof: openings with glass or panels in the roof of a car that can be opened"
+        },
+        "sentences": [
+          {
+            "en": "Many new cars have sunroofs.",
+            "role": "basic",
+            "zh": "许多新车都有天窗。"
+          },
+          {
+            "en": "The dealer showed us two models with large sunroofs and heated seats.",
+            "role": "ext",
+            "zh": "经销商给我们展示了两款带大天窗和加热座椅的车型。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌnruːfs/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "suns": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "太阳（sun 的复数形式，指多个太阳或太阳的多个实例）",
+          "en": "the plural of sun; more than one sun or multiple instances of the sun"
+        },
+        "sentences": [
+          {
+            "en": "In the story, three suns shine in the sky.",
+            "role": "basic",
+            "zh": "在这个故事里，天空中有三个太阳照耀着。"
+          },
+          {
+            "en": "The science fiction film imagines a planet where two suns rise and set at different times.",
+            "role": "ext",
+            "zh": "这部科幻电影设想了一颗行星，那里有两个太阳在不同时间升起和落下。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sʌnz/"
+    },
+    "topic": "science",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sunscreen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "防晒霜；防晒乳",
+          "en": "a substance, usually a cream or lotion, that protects the skin from the sun"
+        },
+        "sentences": [
+          {
+            "en": "Put on sunscreen before you swim.",
+            "role": "basic",
+            "zh": "游泳前请先涂好防晒霜。"
+          },
+          {
+            "en": "Using sunscreen alongside protective clothing can reduce skin damage caused by prolonged exposure to sunlight.",
+            "role": "ext",
+            "zh": "使用防晒霜并穿着防护衣物，可以减少长时间日晒造成的皮肤损伤。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌnskriːn/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "sunscreens": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "防晒霜；防晒乳",
+          "en": "a cream or lotion that protects the skin from the sun"
+        },
+        "sentences": [
+          {
+            "en": "Put on sunscreen before you go to the beach.",
+            "role": "basic",
+            "zh": "去海滩前要涂防晒霜。"
+          },
+          {
+            "en": "The doctor advised her to use sunscreen every day, even on cloudy days.",
+            "role": "ext",
+            "zh": "医生建议她每天使用防晒霜，即使是阴天也要用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌnskriːn/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sunset": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "日落；傍晚",
+          "en": "the time when the sun goes down and night begins"
+        },
+        "sentences": [
+          {
+            "en": "We watched the sunset by the sea.",
+            "role": "basic",
+            "zh": "我们在海边看日落。"
+          },
+          {
+            "en": "Coastal destinations often attract tourists with spectacular sunset views, creating valuable opportunities for local businesses.",
+            "role": "ext",
+            "zh": "沿海目的地常以壮丽的落日景色吸引游客，为当地企业创造宝贵商机。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌnset/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "sunsets": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "日落；夕阳（sunset 的复数形式）",
+          "en": "the times when the sun goes down below the horizon, or the red and orange sky at those times"
+        },
+        "sentences": [
+          {
+            "en": "We watched the sunsets from the beach.",
+            "role": "basic",
+            "zh": "我们在海滩上看日落。"
+          },
+          {
+            "en": "The sunsets in this mountain village are so beautiful that visitors often stay outside until dark.",
+            "role": "ext",
+            "zh": "这个山村的日落非常美，游客常常在外面待到天黑。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌnset/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sunshade": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "遮阳伞；遮阳篷",
+          "en": "a device, such as a parasol or awning, used to block sunlight and provide shade"
+        },
+        "sentences": [
+          {
+            "en": "We opened the sunshade above our garden table.",
+            "role": "basic",
+            "zh": "我们撑开了花园桌子上方的遮阳伞。"
+          },
+          {
+            "en": "Installing a sunshade over each outdoor seating area can make public spaces more comfortable in summer.",
+            "role": "ext",
+            "zh": "在每处户外座椅区上方安装遮阳设施，可以让公共空间在夏季更加舒适。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌnʃeɪd/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "word-atlas"
+  },
+  "sunshine": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阳光",
+          "en": "light and warmth from the sun"
+        },
+        "sentences": [
+          {
+            "en": "We play outside in the sunshine.",
+            "role": "basic",
+            "zh": "我们在外面的阳光下玩耍。"
+          },
+          {
+            "en": "Access to parks and sunshine can improve residents' wellbeing, especially in densely populated urban areas.",
+            "role": "ext",
+            "zh": "能够享用公园和阳光可以改善居民的身心健康，在人口密集的城市地区尤其如此。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌnʃaɪn/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "sunspot": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "太阳黑子；雀斑",
+          "en": "a dark spot on the sun's surface; a small brown spot on the skin"
+        },
+        "sentences": [
+          {
+            "en": "A sunspot can be seen through a special telescope.",
+            "role": "basic",
+            "zh": "通过专用望远镜可以看到太阳黑子。"
+          },
+          {
+            "en": "Scientists study how a sunspot changes over time to learn more about the sun's activity.",
+            "role": "ext",
+            "zh": "科学家研究太阳黑子如何随时间变化，以更多地了解太阳活动。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsʌnspɒt/",
+      "us": "/ˈsʌnspɑːt/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sunspots": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "太阳黑子",
+          "en": "dark spots on the surface of the sun"
+        },
+        "sentences": [
+          {
+            "en": "Scientists can see sunspots through a special telescope.",
+            "role": "basic",
+            "zh": "科学家可以通过特殊的望远镜看到太阳黑子。"
+          },
+          {
+            "en": "The number of sunspots rises and falls over an eleven-year cycle, which can affect space weather.",
+            "role": "ext",
+            "zh": "太阳黑子的数量以十一年为周期增减，这可能会影响太空天气。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsʌnspɒt/",
+      "us": "/ˈsʌnspɑːt/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sunstroke": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "中暑；日射病",
+          "en": "an illness caused by too much heat and sun, especially from being in strong sunlight for too long"
+        },
+        "sentences": [
+          {
+            "en": "He got sunstroke after walking in the hot sun for hours.",
+            "role": "basic",
+            "zh": "他在烈日下走了几个小时后中暑了。"
+          },
+          {
+            "en": "The hikers were warned to drink plenty of water to avoid sunstroke during the heatwave.",
+            "role": "ext",
+            "zh": "徒步者被提醒在热浪期间多喝水，以免中暑。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsʌnstrəʊk/",
+      "us": "/ˈsʌnstroʊk/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "suntan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "晒黑的皮肤；晒成古铜色的肤色",
+          "en": "a brown skin colour caused by exposure to the sun"
+        },
+        "sentences": [
+          {
+            "en": "She came back from the beach with a nice suntan.",
+            "role": "basic",
+            "zh": "她从海滩回来时晒出了一身好看的古铜色皮肤。"
+          },
+          {
+            "en": "After two weeks in Spain, he had a deep suntan that lasted for months.",
+            "role": "ext",
+            "zh": "在西班牙待了两周后，他晒出了很深的古铜色皮肤，持续了好几个月。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌntæn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "suntanned": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "晒成褐色的；晒黑的",
+          "en": "having skin that has become brown from exposure to the sun"
+        },
+        "sentences": [
+          {
+            "en": "She came back from the beach with suntanned skin.",
+            "role": "basic",
+            "zh": "她从海滩回来时皮肤晒成了褐色。"
+          },
+          {
+            "en": "After two weeks of hiking in the mountains, he looked healthy and suntanned.",
+            "role": "ext",
+            "zh": "在山里徒步两周后，他看起来健康又晒黑了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌntænd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "suntans": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "晒黑的皮肤；晒黑（suntan 的复数形式）",
+          "en": "the plural of suntan; brown skin caused by exposure to the sun"
+        },
+        "sentences": [
+          {
+            "en": "Many people get suntans in summer.",
+            "role": "basic",
+            "zh": "许多人在夏天会晒黑。"
+          },
+          {
+            "en": "After a week at the beach, they came home with deep suntans.",
+            "role": "ext",
+            "zh": "在海滩待了一周后，他们带着一身深色的晒黑皮肤回家了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsʌntænz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sunward": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "朝向太阳的",
+          "en": "facing or moving toward the sun"
+        },
+        "sentences": [
+          {
+            "en": "The sunward side of the house is very warm.",
+            "role": "basic",
+            "zh": "房子朝向太阳的一侧非常暖和。"
+          },
+          {
+            "en": "As the spacecraft turned sunward, its solar panels caught the light.",
+            "role": "ext",
+            "zh": "当航天器转向太阳时，它的太阳能板捕捉到了光线。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsʌnwəd/",
+      "us": "/ˈsʌnwərd/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sunwards": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "朝着太阳；向太阳方向",
+          "en": "in the direction of the sun"
+        },
+        "sentences": [
+          {
+            "en": "The bird flew sunwards.",
+            "role": "basic",
+            "zh": "那只鸟朝着太阳的方向飞去。"
+          },
+          {
+            "en": "As the morning mist cleared, the hikers turned sunwards to keep warm.",
+            "role": "ext",
+            "zh": "晨雾散去时，徒步者们转向太阳的方向以取暖。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsʌnwədz/",
+      "us": "/ˈsʌnwərdz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

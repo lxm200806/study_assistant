@@ -1,0 +1,119 @@
+{
+  "in june": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在六月",
+          "en": "during the month of June"
+        },
+        "sentences": [
+          {
+            "en": "My birthday is in June.",
+            "role": "basic",
+            "zh": "我的生日在六月。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn dʒuːn/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "injured parties": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "受损害方；受害方",
+          "en": "people who have suffered harm or loss, especially those entitled to compensation"
+        },
+        "sentences": [
+          {
+            "en": "The court asked the injured parties to provide evidence of their losses.",
+            "role": "basic",
+            "zh": "法院要求受损害方提供损失证据。"
+          },
+          {
+            "en": "Under the new compensation scheme, injured parties can apply for financial support without going to court.",
+            "role": "ext",
+            "zh": "根据新的赔偿方案，受损害方无需诉诸法院即可申请经济支持。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɪndʒəd ˈpɑːtiz/",
+      "us": "/ˈɪndʒərd ˈpɑːrtiz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "injured party": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "受害人；受害方",
+          "en": "the person or group who has suffered harm or loss, especially in a legal case"
+        },
+        "sentences": [
+          {
+            "en": "The injured party asked the court for compensation.",
+            "role": "basic",
+            "zh": "受害方向法院要求赔偿。"
+          },
+          {
+            "en": "In the dispute, the injured party was entitled to seek legal advice before accepting any settlement.",
+            "role": "ext",
+            "zh": "在这起纠纷中，受害方有权在接受任何和解方案前寻求法律建议。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɪndʒəd ˈpɑːti/",
+      "us": "/ˈɪndʒərd ˈpɑːrti/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "injury time": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（足球比赛中的）伤停补时",
+          "en": "extra time added to the end of a football match to make up for time lost to injuries and other stoppages"
+        },
+        "sentences": [
+          {
+            "en": "The referee added three minutes of injury time.",
+            "role": "basic",
+            "zh": "裁判增加了三分钟伤停补时。"
+          },
+          {
+            "en": "They scored the winning goal deep into injury time, just before the final whistle.",
+            "role": "ext",
+            "zh": "他们在伤停补时快结束时、终场哨响前打进了制胜球。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɪndʒəri taɪm/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

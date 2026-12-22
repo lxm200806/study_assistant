@@ -1,0 +1,94 @@
+{
+  "inmate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "囚犯；（监狱等机构中的）被收容者",
+          "en": "a person kept in a prison or other institution"
+        },
+        "sentences": [
+          {
+            "en": "The inmate wrote to his family.",
+            "role": "basic",
+            "zh": "那名囚犯给家人写了信。"
+          },
+          {
+            "en": "Providing inmates with vocational training may improve their employment prospects and reduce the risk of reoffending.",
+            "role": "ext",
+            "zh": "为服刑人员提供职业培训可能改善其就业前景，降低再次犯罪的风险。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɪnmeɪt/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "inmates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "囚犯（inmate 的复数）",
+          "en": "people who are kept in a prison or other institution"
+        },
+        "sentences": [
+          {
+            "en": "The inmates live in small cells.",
+            "role": "basic",
+            "zh": "囚犯们住在小牢房里。"
+          },
+          {
+            "en": "The prison offers inmates classes so they can learn new skills.",
+            "role": "ext",
+            "zh": "监狱为囚犯提供课程，让他们能够学习新技能。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɪnmeɪts/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inmost": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最内部的；最深处的；内心深处的",
+          "en": "located farthest inside; most inward or deeply felt"
+        },
+        "sentences": [
+          {
+            "en": "She kept her inmost thoughts to herself.",
+            "role": "basic",
+            "zh": "她把内心深处的想法藏在心里。"
+          },
+          {
+            "en": "The inmost room of the old house was dark and quiet.",
+            "role": "ext",
+            "zh": "这座老房子最里面的房间又暗又安静。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɪnməʊst/",
+      "us": "/ˈɪnmoʊst/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

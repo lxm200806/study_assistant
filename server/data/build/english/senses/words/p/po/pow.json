@@ -1,0 +1,822 @@
+{
+  "pow": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "砰（表示打击或爆炸声的拟声词）",
+          "en": "used to represent the sound of a hit or an explosion"
+        },
+        "sentences": [
+          {
+            "en": "Pow! The ball hit the wall.",
+            "role": "basic",
+            "zh": "砰！球撞到了墙上。"
+          },
+          {
+            "en": "The boxer threw a punch, and pow, his opponent fell to the floor.",
+            "role": "ext",
+            "zh": "拳击手挥出一拳，砰的一声，对手倒在了地上。"
+          }
+        ],
+        "pos": "interj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/paʊ/"
+    },
+    "topic": "uncategorized",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pow-wow": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "帕瓦仪式（北美原住民的聚会或庆典）；碰头会，商讨会",
+          "en": "a gathering or ceremony of Native Americans; an informal meeting for discussion"
+        },
+        "sentences": [
+          {
+            "en": "The community held a pow-wow to celebrate their culture.",
+            "role": "basic",
+            "zh": "社区举行了一场帕瓦仪式来庆祝他们的文化。"
+          },
+          {
+            "en": "Before the project began, the team had a quick pow-wow to agree on the main tasks.",
+            "role": "ext",
+            "zh": "项目开始前，团队开了一个简短的碰头会，以确定主要任务。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpaʊ waʊ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pow-wows": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "北美原住民的传统聚会或仪式；会议，讨论会",
+          "en": "a traditional gathering or ceremony of Native North Americans; also a meeting or discussion"
+        },
+        "sentences": [
+          {
+            "en": "The tribe holds pow-wows every summer.",
+            "role": "basic",
+            "zh": "这个部落每年夏天都会举行传统聚会。"
+          },
+          {
+            "en": "The community pow-wows bring together families from several reservations to share music, dance, and food.",
+            "role": "ext",
+            "zh": "社区的传统聚会把来自几个保留地的家庭聚在一起，分享音乐、舞蹈和食物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpaʊ waʊz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "powder": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "粉末",
+          "en": "a loose, dry substance made of tiny pieces"
+        },
+        "sentences": [
+          {
+            "en": "White powder covered the kitchen table.",
+            "role": "basic",
+            "zh": "白色粉末覆盖了厨房桌子。"
+          },
+          {
+            "en": "Some manufacturers turn surplus fruit into powder to extend its shelf life and reduce food waste.",
+            "role": "ext",
+            "zh": "一些生产商将多余的水果制成果粉，以延长保质期并减少食物浪费。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpaʊdə/",
+      "us": "/ˈpaʊdər/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "powder-free": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无粉的；不含粉末的",
+          "en": "not containing or covered with powder"
+        },
+        "sentences": [
+          {
+            "en": "These powder-free gloves are easy to put on.",
+            "role": "basic",
+            "zh": "这些无粉手套很容易戴上。"
+          },
+          {
+            "en": "The hospital switched to powder-free gloves to reduce skin irritation among staff.",
+            "role": "ext",
+            "zh": "医院改用了无粉手套，以减少员工皮肤受刺激的情况。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌpaʊdəˈfriː/",
+      "us": "/ˌpaʊdərˈfriː/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "powdered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "粉状的；制成粉的；涂有粉的",
+          "en": "made into powder or covered with powder"
+        },
+        "sentences": [
+          {
+            "en": "She added powdered milk to the coffee.",
+            "role": "basic",
+            "zh": "她往咖啡里加了奶粉。"
+          },
+          {
+            "en": "The recipe calls for powdered sugar, not granulated sugar.",
+            "role": "ext",
+            "zh": "这个食谱需要糖粉，而不是砂糖。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "（powder 的过去式和过去分词）撒粉于；涂粉于",
+          "en": "past tense and past participle of powder; covered or sprinkled with powder"
+        },
+        "sentences": [
+          {
+            "en": "The baby was powdered after her bath.",
+            "role": "basic",
+            "zh": "宝宝洗完澡后被扑了爽身粉。"
+          },
+          {
+            "en": "The pastry was lightly powdered with sugar before serving.",
+            "role": "ext",
+            "zh": "上桌前，糕点被轻轻撒上了一层糖粉。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpaʊdəd/",
+      "us": "/ˈpaʊdərd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "powdering": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "撒粉；扑粉",
+          "en": "the act of putting powder on something or someone"
+        },
+        "sentences": [
+          {
+            "en": "The powdering of the cake takes only a minute.",
+            "role": "basic",
+            "zh": "给蛋糕撒粉只需要一分钟。"
+          },
+          {
+            "en": "After powdering her face, she checked her makeup in the mirror.",
+            "role": "ext",
+            "zh": "扑完粉后，她对着镜子检查了一下妆容。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpaʊdərɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "powders": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "粉末；粉状物",
+          "en": "a dry substance made of very small particles"
+        },
+        "sentences": [
+          {
+            "en": "The powder is white and very fine.",
+            "role": "basic",
+            "zh": "这种粉末是白色的，而且非常细。"
+          },
+          {
+            "en": "Mix the powder with warm water before drinking it.",
+            "role": "ext",
+            "zh": "喝之前先把粉末和温水混合。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpaʊdə(r)/",
+      "us": "/ˈpaʊdər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "powdery": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "粉状的；像粉末一样的",
+          "en": "like powder; covered with or consisting of fine powder"
+        },
+        "sentences": [
+          {
+            "en": "The snow was powdery and soft.",
+            "role": "basic",
+            "zh": "雪是粉状的，很松软。"
+          },
+          {
+            "en": "After the long dry summer, the soil in the garden had become powdery and difficult to plant in.",
+            "role": "ext",
+            "zh": "经过漫长干燥的夏天，花园里的土壤变得像粉末一样，很难种植。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpaʊdəri/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "power": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电力；电能",
+          "en": "the energy, especially electricity, that makes lights, machines, etc. work"
+        },
+        "sentences": [
+          {
+            "en": "The power is off in our house.",
+            "role": "basic",
+            "zh": "我们家停电了。"
+          },
+          {
+            "en": "Solar panels can power rural schools while reducing their dependence on expensive and unreliable fuel supplies.",
+            "role": "ext",
+            "zh": "太阳能板可以为乡村学校供电，同时减少其对昂贵且不稳定的燃料供应的依赖。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpaʊə/",
+      "us": "/ˈpaʊər/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "power-free": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无需用电的；无电源的",
+          "en": "operating without electricity or an external power source"
+        },
+        "sentences": [
+          {
+            "en": "This power-free radio works with a hand crank.",
+            "role": "basic",
+            "zh": "这台无需用电的收音机用手摇柄就能工作。"
+          },
+          {
+            "en": "The power-free lamp is useful during a blackout.",
+            "role": "ext",
+            "zh": "这种无电源灯在停电时很有用。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpaʊəˌfriː/",
+      "us": "/ˈpaʊərˌfriː/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "power-sharing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "权力分享；分权共治",
+          "en": "an arrangement in which different groups share political power"
+        },
+        "sentences": [
+          {
+            "en": "The two parties agreed to power-sharing after the election.",
+            "role": "basic",
+            "zh": "选举后，两党同意实行权力分享。"
+          },
+          {
+            "en": "The peace agreement called for power-sharing between the central government and regional leaders.",
+            "role": "ext",
+            "zh": "和平协议要求中央政府与地区领导人之间实行权力分享。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpaʊə ʃeərɪŋ/",
+      "us": "/ˈpaʊər ʃerɪŋ/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "powerboat": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "快艇；汽艇；摩托艇",
+          "en": "a small, fast boat powered by an engine"
+        },
+        "sentences": [
+          {
+            "en": "They took a powerboat across the lake.",
+            "role": "basic",
+            "zh": "他们乘快艇横渡了湖面。"
+          },
+          {
+            "en": "The coast guard warned powerboat owners to stay near the harbor during the storm.",
+            "role": "ext",
+            "zh": "海岸警卫队警告快艇船主在暴风雨期间留在港口附近。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpaʊəbəʊt/",
+      "us": "/ˈpaʊərboʊt/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "powerboats": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "动力艇（复数）",
+          "en": "motorboats; boats powered by an engine"
+        },
+        "sentences": [
+          {
+            "en": "Several powerboats are parked at the dock.",
+            "role": "basic",
+            "zh": "几艘动力艇停在码头边。"
+          },
+          {
+            "en": "The harbor was crowded with powerboats returning from the race.",
+            "role": "ext",
+            "zh": "港口挤满了比赛归来的动力艇。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpaʊəbəʊts/",
+      "us": "/ˈpaʊɚboʊts/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "powered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "由……驱动的；由……供电的",
+          "en": "driven or supplied with power by a particular source"
+        },
+        "sentences": [
+          {
+            "en": "This is a battery-powered toy car.",
+            "role": "basic",
+            "zh": "这是一辆电池驱动的玩具车。"
+          },
+          {
+            "en": "The new factory is powered entirely by solar energy, which reduces its electricity costs.",
+            "role": "ext",
+            "zh": "这家新工厂完全由太阳能供电，这降低了它的电费。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpaʊəd/",
+      "us": "/ˈpaʊərd/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "powerful": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "强有力的；强大的；有影响力的",
+          "en": "having great strength, force, or influence"
+        },
+        "sentences": [
+          {
+            "en": "A powerful wind blew the trees.",
+            "role": "basic",
+            "zh": "一阵强风吹动了树木。"
+          },
+          {
+            "en": "Powerful companies should take greater responsibility for reducing the environmental damage caused by their operations.",
+            "role": "ext",
+            "zh": "有影响力的企业应承担更大责任，减少其经营活动造成的环境破坏。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpaʊəfl/",
+      "us": "/ˈpaʊərfl/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "powerfully": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "强大地；强烈地；有力地",
+          "en": "in a strong or forceful way"
+        },
+        "sentences": [
+          {
+            "en": "The wind blew powerfully all night.",
+            "role": "basic",
+            "zh": "风整夜猛烈地吹着。"
+          },
+          {
+            "en": "Her speech powerfully persuaded the audience to support the project.",
+            "role": "ext",
+            "zh": "她的演讲有力地说服了听众支持这个项目。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpaʊəfəli/",
+      "us": "/ˈpaʊərfəli/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "powerhouse": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "强国；实力雄厚的机构；精力充沛的人",
+          "en": "a country, organization, or person with great power, influence, or energy"
+        },
+        "sentences": [
+          {
+            "en": "She is a powerhouse in the local business community.",
+            "role": "basic",
+            "zh": "她是当地商界一位很有影响力的人物。"
+          },
+          {
+            "en": "The country has become an economic powerhouse in the region.",
+            "role": "ext",
+            "zh": "这个国家已成为该地区的经济强国。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpaʊəhaʊs/",
+      "us": "/ˈpaʊərhaʊs/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "powerhouses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发电站；精力充沛的人；强大的机构或团体",
+          "en": "power stations; people with great energy or ability; very strong organizations or groups"
+        },
+        "sentences": [
+          {
+            "en": "The country has built several new powerhouses to supply more electricity.",
+            "role": "basic",
+            "zh": "这个国家新建了几座发电站来提供更多电力。"
+          },
+          {
+            "en": "These two universities are powerhouses in medical research and attract top scientists from around the world.",
+            "role": "ext",
+            "zh": "这两所大学是医学研究领域的强大机构，吸引了世界各地的顶尖科学家。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpaʊəhaʊsɪz/",
+      "us": "/ˈpaʊərhaʊsɪz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "powering": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "为……供电；驱动；使有力量",
+          "en": "supplying power to something; driving or energizing something"
+        },
+        "sentences": [
+          {
+            "en": "The new solar panels are powering the school.",
+            "role": "basic",
+            "zh": "新的太阳能板正在为这所学校供电。"
+          },
+          {
+            "en": "Wind turbines are powering thousands of homes across the region.",
+            "role": "ext",
+            "zh": "风力涡轮机正在为该地区数千户家庭供电。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpaʊərɪŋ/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "powerless": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无能为力的；无影响力的",
+          "en": "unable to do anything to change or control a situation"
+        },
+        "sentences": [
+          {
+            "en": "I felt powerless when I lost my keys.",
+            "role": "basic",
+            "zh": "我丢了钥匙时感到无能为力。"
+          },
+          {
+            "en": "Many residents felt powerless to stop the factory from polluting the river.",
+            "role": "ext",
+            "zh": "许多居民感到无力阻止工厂污染河流。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpaʊələs/",
+      "us": "/ˈpaʊərləs/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "powerlessness": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无力感；无能为力",
+          "en": "the feeling or state of having no power or control"
+        },
+        "sentences": [
+          {
+            "en": "She felt a deep sense of powerlessness when she could not help her friend.",
+            "role": "basic",
+            "zh": "当她无法帮助朋友时，她感到深深的无力感。"
+          },
+          {
+            "en": "The workers' powerlessness in the face of the new rules led to growing frustration.",
+            "role": "ext",
+            "zh": "面对新规定，工人们的无能为力导致了日益增长的不满。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpaʊələsnəs/",
+      "us": "/ˈpaʊərləsnəs/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "powers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "力量；权力；能力；授权；政权；幂（数学中的乘方）",
+          "en": "strength or ability; authority or control; official permission; a political authority; a number multiplied by itself a specified number of times"
+        },
+        "sentences": [
+          {
+            "en": "The teacher has the power to change the rules.",
+            "role": "basic",
+            "zh": "老师有权修改规则。"
+          },
+          {
+            "en": "The new law gives local governments more powers to protect the environment.",
+            "role": "ext",
+            "zh": "这项新法律赋予地方政府更多保护环境的权力。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpaʊəz/",
+      "us": "/ˈpaʊərz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pows": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "砰（拟声词，表示爆炸或撞击声）",
+          "en": "a sound like a gunshot or explosion"
+        },
+        "sentences": [
+          {
+            "en": "The balloon went pows when it popped.",
+            "role": "basic",
+            "zh": "气球爆开时发出“砰”的一声。"
+          },
+          {
+            "en": "The fireworks made loud pows that echoed across the lake.",
+            "role": "ext",
+            "zh": "烟花发出响亮的“砰”声，在湖面上回荡。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/paʊz/"
+    },
+    "topic": "uncategorized",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "powwow": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（北美原住民的）仪式性集会；碰头会，讨论会",
+          "en": "a ceremonial gathering of Native Americans; an informal meeting or discussion"
+        },
+        "sentences": [
+          {
+            "en": "The tribe held a powwow to celebrate the harvest.",
+            "role": "basic",
+            "zh": "这个部落举行了一场仪式性集会来庆祝丰收。"
+          },
+          {
+            "en": "Before the project began, the team held a quick powwow to agree on the main goals.",
+            "role": "ext",
+            "zh": "项目开始前，团队开了一个简短的碰头会，以就主要目标达成一致。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpaʊwaʊ/",
+      "us": "/ˈpaʊˌwaʊ/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "powwows": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "帕瓦仪式（美洲原住民的一种聚会、舞蹈和庆祝活动）；powwow 的复数",
+          "en": "Native American gatherings featuring dancing, singing, and celebration; plural of powwow"
+        },
+        "sentences": [
+          {
+            "en": "Many families go to powwows to watch the dancing.",
+            "role": "basic",
+            "zh": "许多家庭去参加帕瓦仪式观看舞蹈。"
+          },
+          {
+            "en": "The annual powwows bring together Native American communities from across the region to share music, food, and traditions.",
+            "role": "ext",
+            "zh": "一年一度的帕瓦仪式把该地区各地的美洲原住民社区聚集在一起，分享音乐、食物和传统。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpaʊwaʊz/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

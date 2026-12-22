@@ -1,0 +1,62 @@
+{
+  "kb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "千字节（计算机存储容量单位，缩写为 KB）",
+          "en": "kilobyte, a unit of computer memory or data size"
+        },
+        "sentences": [
+          {
+            "en": "This photo is about 500 KB.",
+            "role": "basic",
+            "zh": "这张照片大约有500千字节。"
+          },
+          {
+            "en": "Please make sure the attachment is under 2 MB, not just a few KB.",
+            "role": "ext",
+            "zh": "请确保附件小于2兆字节，而不只是几千字节。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌkeɪ ˈbiː/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "kbps": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "千比特每秒（网络传输速率单位）",
+          "en": "kilobits per second, a unit of data transfer rate"
+        },
+        "sentences": [
+          {
+            "en": "The download speed is only 500 kbps.",
+            "role": "basic",
+            "zh": "下载速度只有每秒500千比特。"
+          },
+          {
+            "en": "At 128 kbps, the audio stream sounds clear enough for a phone call.",
+            "role": "ext",
+            "zh": "在每秒128千比特的速率下，音频流对于电话通话来说已经足够清晰。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌkeɪ biː piː ˈes/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

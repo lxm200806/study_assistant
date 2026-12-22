@@ -1,0 +1,92 @@
+{
+  "e-zine": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电子杂志；网络杂志",
+          "en": "a magazine published online or sent by email"
+        },
+        "sentences": [
+          {
+            "en": "She reads an e-zine about cooking every week.",
+            "role": "basic",
+            "zh": "她每周读一本关于烹饪的电子杂志。"
+          },
+          {
+            "en": "The school's e-zine features articles written by students and is sent to parents by email.",
+            "role": "ext",
+            "zh": "学校的电子杂志刊登学生撰写的文章，并通过电子邮件发送给家长。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈiːziːn/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "e-zines": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电子杂志（electronic magazine 的缩写，通常指在网上发布和阅读的杂志）",
+          "en": "an electronic magazine, usually published and read online"
+        },
+        "sentences": [
+          {
+            "en": "She reads an e-zine about cooking every week.",
+            "role": "basic",
+            "zh": "她每周都读一本关于烹饪的电子杂志。"
+          },
+          {
+            "en": "Many small publishers now release e-zines instead of printed magazines because they are cheaper to distribute.",
+            "role": "ext",
+            "zh": "许多小型出版商现在发布电子杂志而不是纸质杂志，因为电子杂志的发行成本更低。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈiːziːn/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ezine": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电子杂志",
+          "en": "a magazine published and read online or by email"
+        },
+        "sentences": [
+          {
+            "en": "I read a free ezine about cooking every week.",
+            "role": "basic",
+            "zh": "我每周读一本免费的烹饪电子杂志。"
+          },
+          {
+            "en": "The company sends its monthly ezine to subscribers who want updates on new products.",
+            "role": "ext",
+            "zh": "这家公司每月向希望了解新产品动态的订阅者发送电子杂志。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈiːziːn/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

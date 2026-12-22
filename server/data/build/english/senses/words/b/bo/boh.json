@@ -1,0 +1,95 @@
+{
+  "bohemian": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "波希米亚风格的；不拘于传统的；放荡不羁的",
+          "en": "having an unconventional, artistic, and free-spirited style"
+        },
+        "sentences": [
+          {
+            "en": "She likes bohemian clothes and long skirts.",
+            "role": "basic",
+            "zh": "她喜欢波希米亚风格的衣服和长裙。"
+          },
+          {
+            "en": "The small café has a bohemian atmosphere, with old paintings and soft music.",
+            "role": "ext",
+            "zh": "这家小咖啡馆有一种波希米亚式的氛围，挂着旧画，放着轻柔的音乐。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bəʊˈhiːmiən/",
+      "us": "/boʊˈhiːmiən/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bohemians": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "波西米亚人（尤指19世纪欧洲追求自由、反传统生活方式的艺术家、作家等）",
+          "en": "people, especially artists and writers, who live in an unconventional way and reject conventional social rules"
+        },
+        "sentences": [
+          {
+            "en": "The bohemians lived in small rooms and spent their money on art and music.",
+            "role": "basic",
+            "zh": "这些波西米亚人住在小房间里，把钱花在艺术和音乐上。"
+          },
+          {
+            "en": "In the nineteenth century, many bohemians gathered in Paris cafés to discuss art, politics, and new ideas.",
+            "role": "ext",
+            "zh": "在19世纪，许多波西米亚人聚集在巴黎的咖啡馆里讨论艺术、政治和新思想。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bəʊˈhiːmiənz/",
+      "us": "/boʊˈhiːmiənz/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boho": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "波希米亚风格的；波希米亚式的",
+          "en": "in a relaxed, artistic style associated with Bohemian fashion or lifestyle"
+        },
+        "sentences": [
+          {
+            "en": "She likes boho clothes and long skirts.",
+            "role": "basic",
+            "zh": "她喜欢波希米亚风格的衣服和长裙。"
+          },
+          {
+            "en": "The café has a boho feel, with plants, old books and soft music.",
+            "role": "ext",
+            "zh": "这家咖啡馆有一种波希米亚风格的感觉，摆着植物、旧书，还放着轻柔的音乐。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊhəʊ/",
+      "us": "/ˈboʊhoʊ/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

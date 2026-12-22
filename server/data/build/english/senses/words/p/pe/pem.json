@@ -1,0 +1,32 @@
+{
+  "pemmican": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "干肉饼，肉糜饼（最初为美洲土著的食品）",
+          "en": "a food made from dried meat, fat, and sometimes berries, originally made by Indigenous peoples of North America"
+        },
+        "sentences": [
+          {
+            "en": "Pemmican is a food made from dried meat and fat.",
+            "role": "basic",
+            "zh": "干肉饼是一种用干肉和脂肪制成的食物。"
+          },
+          {
+            "en": "Before the long journey, the travelers packed pemmican because it was light and could be kept for months.",
+            "role": "ext",
+            "zh": "长途旅行前，旅行者带上了干肉饼，因为它很轻，而且可以保存数月。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpemɪkæn/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

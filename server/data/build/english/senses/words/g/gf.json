@@ -1,0 +1,33 @@
+{
+  "gfr": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "肾小球滤过率",
+          "en": "glomerular filtration rate; a measure of how well the kidneys filter blood"
+        },
+        "sentences": [
+          {
+            "en": "The doctor checked his GFR to see how well his kidneys were working.",
+            "role": "basic",
+            "zh": "医生检查了他的肾小球滤过率，以了解他的肾脏工作情况。"
+          },
+          {
+            "en": "A low GFR may indicate reduced kidney function, so further tests are often needed.",
+            "role": "ext",
+            "zh": "肾小球滤过率偏低可能表明肾功能下降，因此通常需要进一步检查。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌdʒiː ef ˈɑː/",
+      "us": "/ˌdʒiː ef ˈɑːr/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

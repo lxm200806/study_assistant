@@ -1,0 +1,32 @@
+{
+  "bps": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "比特/秒（计算机数据传输速度的计量单位）",
+          "en": "bits per second, a unit for measuring the speed of data transfer"
+        },
+        "sentences": [
+          {
+            "en": "The old modem can only send data at 56 bps.",
+            "role": "basic",
+            "zh": "这个旧调制解调器只能以每秒56比特的速度发送数据。"
+          },
+          {
+            "en": "Engineers measured the network's throughput in bps to compare its performance under heavy load.",
+            "role": "ext",
+            "zh": "工程师们以比特/秒为单位测量网络吞吐量，以比较其在重负载下的性能。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌbiː piː ˈes/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

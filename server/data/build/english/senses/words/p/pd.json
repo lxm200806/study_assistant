@@ -1,0 +1,122 @@
+{
+  "pd": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "缩写；常见于“程序开发（Program Development）”等语境",
+          "en": "abbreviation; commonly used for 'Program Development' and similar terms"
+        },
+        "sentences": [
+          {
+            "en": "The note says 'PD' at the top.",
+            "role": "basic",
+            "zh": "便条顶部写着“PD”。"
+          },
+          {
+            "en": "In this team, PD often refers to program development.",
+            "role": "ext",
+            "zh": "在这个团队里，PD 常指程序开发。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌpiː ˈdiː/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pda": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "个人数字助理；掌上电脑",
+          "en": "personal digital assistant; a small handheld device used for storing information and organizing tasks"
+        },
+        "sentences": [
+          {
+            "en": "My father still keeps his old PDA in a drawer.",
+            "role": "basic",
+            "zh": "我父亲仍把他的旧掌上电脑放在抽屉里。"
+          },
+          {
+            "en": "Before smartphones became common, many businesspeople relied on a PDA to check schedules and contacts.",
+            "role": "ext",
+            "zh": "在智能手机普及之前，许多商务人士依靠掌上电脑查看日程和联系人。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌpiː diː ˈeɪ/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pdas": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "个人数字助理（掌上电脑等便携式电子设备）",
+          "en": "a small handheld electronic device used for storing information and managing tasks"
+        },
+        "sentences": [
+          {
+            "en": "My father still keeps his old PDA in a drawer.",
+            "role": "basic",
+            "zh": "我父亲仍把他的旧掌上电脑放在抽屉里。"
+          },
+          {
+            "en": "Before smartphones became common, many businesspeople relied on a PDA to check their schedules and contacts.",
+            "role": "ext",
+            "zh": "在智能手机普及之前，许多商务人士依靠掌上电脑查看日程和联系人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌpiː diː ˈeɪ/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pdf": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "PDF 文件格式；便携式文档格式",
+          "en": "a file format for documents that can be viewed on different devices"
+        },
+        "sentences": [
+          {
+            "en": "Please send me the report as a PDF.",
+            "role": "basic",
+            "zh": "请把报告以 PDF 格式发给我。"
+          },
+          {
+            "en": "The teacher uploaded a PDF of the reading material to the class website.",
+            "role": "ext",
+            "zh": "老师把阅读材料的 PDF 文件上传到了班级网站。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌpiː diː ˈef/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "p & p": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "邮政和包裹（Post and Parcel）",
+          "en": "post and parcel (a postal and parcel service)"
+        },
+        "sentences": [
+          {
+            "en": "The shop offers p & p for small items.",
+            "role": "basic",
+            "zh": "这家店为小件商品提供邮政和包裹服务。"
+          },
+          {
+            "en": "Customers can choose p & p at checkout if they want their order delivered by post.",
+            "role": "ext",
+            "zh": "如果顾客希望订单通过邮寄送达，可以在结账时选择邮政和包裹服务。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌpiː ənd ˈpiː/",
+      "us": "/ˌpiː ænd ˈpiː/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "p, p": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "英语字母表中的第十六个字母，可写作大写 P 或小写 p",
+          "en": "the sixteenth letter of the English alphabet, written as P or p"
+        },
+        "sentences": [
+          {
+            "en": "The word “pen” begins with the letter p.",
+            "role": "basic",
+            "zh": "单词“pen”以字母 p 开头。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/piː/"
+    },
+    "topic": "education",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

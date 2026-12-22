@@ -1,0 +1,64 @@
+{
+  "sclera": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "巩膜；眼白",
+          "en": "the white outer layer of the eyeball"
+        },
+        "sentences": [
+          {
+            "en": "The doctor looked at the sclera of my eye.",
+            "role": "basic",
+            "zh": "医生检查了我眼睛的巩膜。"
+          },
+          {
+            "en": "Inflammation of the sclera can make the white of the eye look red and painful.",
+            "role": "ext",
+            "zh": "巩膜发炎会使眼白看起来发红并伴有疼痛。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsklɪərə/",
+      "us": "/ˈsklerə/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sclerosis": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "硬化；硬化症",
+          "en": "Abnormal hardening of tissue within the body."
+        },
+        "sentences": [
+          {
+            "en": "The specialist explained that sclerosis involves hardening of body tissue.",
+            "role": "basic",
+            "zh": "专科医生解释说，硬化涉及身体组织变硬。"
+          },
+          {
+            "en": "Multiple sclerosis affects the central nervous system, and its symptoms can vary considerably between individuals.",
+            "role": "ext",
+            "zh": "多发性硬化症影响中枢神经系统，其症状可能因人而异。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/skləˈrəʊsɪs/",
+      "us": "/skləˈroʊsɪs/"
+    },
+    "topic": "health",
+    "level": "C2",
+    "origin": "word-atlas"
+  }
+}

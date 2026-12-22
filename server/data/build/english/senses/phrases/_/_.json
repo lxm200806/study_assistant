@@ -1,0 +1,2462 @@
+{
+  "'at' symbol": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "@ 符号",
+          "en": "the symbol @, used in email addresses and online handles"
+        },
+        "sentences": [
+          {
+            "en": "Please type the 'at' symbol between your name and the website name.",
+            "role": "basic",
+            "zh": "请在你的名字和网站名称之间输入 @ 符号。"
+          },
+          {
+            "en": "If you forget the 'at' symbol, the email address will not be accepted.",
+            "role": "ext",
+            "zh": "如果你忘记输入 @ 符号，这个电子邮件地址就不会被接受。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/æt ˈsɪmbəl/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "'d better": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最好（做某事）；应该（做某事）",
+          "en": "used to say that it is advisable or best to do something"
+        },
+        "sentences": [
+          {
+            "en": "You'd better take an umbrella.",
+            "role": "basic",
+            "zh": "你最好带把伞。"
+          },
+          {
+            "en": "We'd better leave now if we want to catch the last bus.",
+            "role": "ext",
+            "zh": "如果我们想赶上末班车，最好现在就走。"
+          }
+        ],
+        "pos": "modal v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/d ˈbetə(r)/",
+      "us": "/d ˈbetər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "'d like": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "想要；愿意（would like 的缩写形式）",
+          "en": "used as the short form of 'would like' to say what someone wants or wants to do"
+        },
+        "sentences": [
+          {
+            "en": "I'd like a cup of tea, please.",
+            "role": "basic",
+            "zh": "请给我一杯茶。"
+          },
+          {
+            "en": "We'd like to visit the museum this weekend if it isn't too crowded.",
+            "role": "ext",
+            "zh": "如果人不太多，我们想这个周末去参观博物馆。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/d laɪk/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "'d like to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "想要；愿意（用于礼貌地表达愿望或请求）",
+          "en": "used to politely say what you want or would like to do"
+        },
+        "sentences": [
+          {
+            "en": "I'd like to have a cup of tea.",
+            "role": "basic",
+            "zh": "我想要一杯茶。"
+          },
+          {
+            "en": "We'd like to thank everyone who helped us prepare for the event.",
+            "role": "ext",
+            "zh": "我们想感谢所有帮助我们筹备这次活动的人。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/d laɪk tuː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "'d rather": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "宁愿；更愿意（would rather 的缩写形式）",
+          "en": "would rather; used to say that you prefer one thing or action to another"
+        },
+        "sentences": [
+          {
+            "en": "I'd rather stay at home tonight.",
+            "role": "basic",
+            "zh": "今晚我宁愿待在家里。"
+          },
+          {
+            "en": "She'd rather take the train than drive in heavy traffic.",
+            "role": "ext",
+            "zh": "她宁愿坐火车，也不愿在拥堵的交通中开车。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/d ˈrɑːðə(r)/"
+    },
+    "topic": "thinking",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "'to-do' list": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "待办事项清单",
+          "en": "a list of tasks or things that need to be done"
+        },
+        "sentences": [
+          {
+            "en": "I wrote a to-do list for today.",
+            "role": "basic",
+            "zh": "我为今天写了一份待办事项清单。"
+          },
+          {
+            "en": "Before starting work, she checked her to-do list and marked the most urgent task.",
+            "role": "ext",
+            "zh": "开始工作前，她查看了待办事项清单，并标出了最紧急的任务。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/təˈduː lɪst/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "( be) made of ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "由……制成；由……组成",
+          "en": "to be formed or composed of a particular material or substance"
+        },
+        "sentences": [
+          {
+            "en": "This table is made of wood.",
+            "role": "basic",
+            "zh": "这张桌子是木头做的。"
+          },
+          {
+            "en": "The bridge is made of steel and concrete, so it can support heavy traffic.",
+            "role": "ext",
+            "zh": "这座桥由钢和混凝土建成，因此能够承受繁重的交通。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ˈmeɪd əv/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "(be) covered with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被…覆盖；覆盖着…",
+          "en": "having something spread over the surface or top"
+        },
+        "sentences": [
+          {
+            "en": "The table is covered with a white cloth.",
+            "role": "basic",
+            "zh": "桌子上铺着一块白布。"
+          },
+          {
+            "en": "After the storm, the road was covered with fallen leaves and branches.",
+            "role": "ext",
+            "zh": "暴风雨过后，路上满是落叶和树枝。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈkʌvəd wɪð/",
+      "us": "/bi ˈkʌvərd wɪð/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "(be) deep in thought": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "陷入沉思的；深思的",
+          "en": "thinking deeply and not paying attention to what is happening around you"
+        },
+        "sentences": [
+          {
+            "en": "She was deep in thought and did not hear me.",
+            "role": "basic",
+            "zh": "她陷入沉思，没有听见我说话。"
+          },
+          {
+            "en": "He sat by the window, deep in thought, trying to decide what to do next.",
+            "role": "ext",
+            "zh": "他坐在窗边陷入沉思，努力决定下一步该做什么。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː ˈdiːp ɪn θɔːt/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "(be) excited about sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对某事感到兴奋；对某事很期待",
+          "en": "to feel happy and enthusiastic about something"
+        },
+        "sentences": [
+          {
+            "en": "The children are excited about the school trip.",
+            "role": "basic",
+            "zh": "孩子们对学校旅行感到很兴奋。"
+          },
+          {
+            "en": "She is excited about starting her new job next month.",
+            "role": "ext",
+            "zh": "她对下个月开始新工作感到很兴奋。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bɪ ɪkˈsaɪtɪd əˈbaʊt/",
+      "us": "/bi ɪkˈsaɪtɪd əˈbaʊt/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "(be) given to something": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "倾向于（做）某事；习惯于某事",
+          "en": "inclined or accustomed to doing something, often something habitual or undesirable"
+        },
+        "sentences": [
+          {
+            "en": "He is given to telling long stories.",
+            "role": "basic",
+            "zh": "他喜欢讲长篇故事。"
+          },
+          {
+            "en": "After years of working alone, she was given to long silences during meetings.",
+            "role": "ext",
+            "zh": "多年独自工作后，她在会议上常常长时间沉默。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈɡɪvn tuː ˈsʌmθɪŋ/",
+      "us": "/bi ˈɡɪvən tuː ˈsʌmθɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "(be) known as sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被称为……；以……著称",
+          "en": "to be called or recognized as something"
+        },
+        "sentences": [
+          {
+            "en": "This city is known as the City of Bridges.",
+            "role": "basic",
+            "zh": "这座城市被称为“桥城”。"
+          },
+          {
+            "en": "The region is known as one of the best places in the country for growing tea.",
+            "role": "ext",
+            "zh": "该地区以全国最佳茶叶种植地之一而闻名。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː nəʊn æz ˈsʌmθɪŋ/",
+      "us": "/biː noʊn æz ˈsʌmθɪŋ/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "(be) made up of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "由……组成；由……构成",
+          "en": "to consist of or be formed from particular parts or members"
+        },
+        "sentences": [
+          {
+            "en": "The team is made up of five students.",
+            "role": "basic",
+            "zh": "这个团队由五名学生组成。"
+          },
+          {
+            "en": "The committee is made up of representatives from several local organizations.",
+            "role": "ext",
+            "zh": "该委员会由来自几个地方组织的代表组成。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈmeɪd ʌp ɒv/",
+      "us": "/biː ˈmeɪd ʌp əv/"
+    },
+    "topic": "uncategorized",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "(comic) strip": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "连环漫画",
+          "en": "a series of short comic drawings telling a story, usually published in a newspaper or magazine"
+        },
+        "sentences": [
+          {
+            "en": "My little brother reads a comic strip every morning.",
+            "role": "basic",
+            "zh": "我弟弟每天早上都看一则连环漫画。"
+          },
+          {
+            "en": "The newspaper has published the same comic strip for over thirty years, and readers still look forward to it.",
+            "role": "ext",
+            "zh": "这家报纸连载同一则连环漫画已超过三十年，读者仍然很期待它。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkɒmɪk strɪp/",
+      "us": "/ˈkɑːmɪk strɪp/"
+    },
+    "topic": "media",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "(every) now and then": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "偶尔；有时",
+          "en": "sometimes, but not regularly"
+        },
+        "sentences": [
+          {
+            "en": "I go to the cinema now and then.",
+            "role": "basic",
+            "zh": "我偶尔去看电影。"
+          },
+          {
+            "en": "Every now and then, she stops working and looks out of the window to clear her mind.",
+            "role": "ext",
+            "zh": "她时不时会停下工作，望向窗外，让头脑清醒一下。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/naʊ ənd ðen/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "(one) hundred": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（一）百",
+          "en": "the number 100; one hundred"
+        },
+        "sentences": [
+          {
+            "en": "There are one hundred students in the hall.",
+            "role": "basic",
+            "zh": "大厅里有一百名学生。"
+          }
+        ],
+        "pos": "num."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/wʌn ˈhʌndrɪd/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "(stand) in one's way": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "挡某人的路；妨碍某人",
+          "en": "to block someone or prevent someone from doing something"
+        },
+        "sentences": [
+          {
+            "en": "Please don't stand in my way.",
+            "role": "basic",
+            "zh": "请不要挡我的路。"
+          },
+          {
+            "en": "If you really want to study abroad, don't let fear stand in your way.",
+            "role": "ext",
+            "zh": "如果你真的想出国留学，就不要让恐惧妨碍你。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/stænd ɪn wʌnz weɪ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "(the) great wall": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "长城",
+          "en": "a long ancient wall in northern China, built to protect the country"
+        },
+        "sentences": [
+          {
+            "en": "We visited the Great Wall last summer.",
+            "role": "basic",
+            "zh": "去年夏天我们参观了长城。"
+          },
+          {
+            "en": "The Great Wall stretches across mountains and deserts in northern China, attracting millions of visitors every year.",
+            "role": "ext",
+            "zh": "长城绵延穿过中国北部的山脉和沙漠，每年吸引数百万游客。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ðə ˌɡreɪt ˈwɔːl/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "(the) moon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "月亮；月球",
+          "en": "the natural satellite that moves around the earth and is seen in the sky at night"
+        },
+        "sentences": [
+          {
+            "en": "The moon is very bright tonight.",
+            "role": "basic",
+            "zh": "今晚的月亮很亮。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ðə muːn/",
+      "us": "/ðə mun/"
+    },
+    "topic": "nature",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "... is better than ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "……比……好；……优于……",
+          "en": "used to say that one thing is of higher quality or more desirable than another"
+        },
+        "sentences": [
+          {
+            "en": "Fresh fruit is better than candy for your health.",
+            "role": "basic",
+            "zh": "新鲜水果对你的健康比糖果好。"
+          },
+          {
+            "en": "For many students, studying in a quiet library is better than working at home.",
+            "role": "ext",
+            "zh": "对许多学生来说，在安静的图书馆学习比在家学习更好。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪz ˈbetə ðæn/",
+      "us": "/ɪz ˈbetər ðæn/"
+    },
+    "topic": "thinking",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "... is ready.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "……准备好了。",
+          "en": "used to say that someone or something is ready"
+        },
+        "sentences": [
+          {
+            "en": "The dinner is ready.",
+            "role": "basic",
+            "zh": "晚饭准备好了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪz ˈredi/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "... is too much": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "某事太过分了；某事让人受不了",
+          "en": "used to say that something is too much to bear or is excessive"
+        },
+        "sentences": [
+          {
+            "en": "This noise is too much for me.",
+            "role": "basic",
+            "zh": "这噪音让我受不了。"
+          },
+          {
+            "en": "Working two jobs and studying at night is too much for most people.",
+            "role": "ext",
+            "zh": "打两份工还晚上学习，对大多数人来说太过分了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪz tuː mʌtʃ/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "... plus / minus ... is": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "……加/减……等于……",
+          "en": "used to state the result of adding or subtracting numbers"
+        },
+        "sentences": [
+          {
+            "en": "Five plus three is eight.",
+            "role": "basic",
+            "zh": "五加三等于八。"
+          },
+          {
+            "en": "Ten minus four is six.",
+            "role": "basic",
+            "zh": "十减四等于六。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/plʌs ˈmaɪnəs ɪz/"
+    },
+    "topic": "education",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "... times as long as ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "……是……的几倍长；长度是……的……倍",
+          "en": "used to say that something is a specified number of times longer than something else"
+        },
+        "sentences": [
+          {
+            "en": "This rope is three times as long as that one.",
+            "role": "basic",
+            "zh": "这根绳子是那根绳子的三倍长。"
+          },
+          {
+            "en": "The new bridge is nearly twice as long as the old one, so it can carry much more traffic.",
+            "role": "ext",
+            "zh": "新桥几乎是旧桥的两倍长，因此能承载多得多的交通流量。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtaɪmz æz lɒŋ æz/",
+      "us": "/ˈtaɪmz æz lɔŋ æz/"
+    },
+    "topic": "uncategorized",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "... wants to ... so ... would also be a nice choice.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "……想要……，所以……也会是个不错的选择。",
+          "en": "A sentence pattern used to say that because someone wants something, another option would also be a good choice."
+        },
+        "sentences": [
+          {
+            "en": "Tom wants to learn Chinese, so a Chinese class would also be a nice choice.",
+            "role": "basic",
+            "zh": "汤姆想学中文，所以中文课也会是个不错的选择。"
+          },
+          {
+            "en": "My sister wants to study abroad next year, so a language course in the summer would also be a nice choice for her.",
+            "role": "ext",
+            "zh": "我姐姐明年想出国留学，所以暑期语言课程对她来说也会是个不错的选择。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/wɒnts tuː ... səʊ ... wʊd ˈɔːlsəʊ bi ə naɪs tʃɔɪs/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "... years old": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "……岁",
+          "en": "used after a number to say how old someone or something is"
+        },
+        "sentences": [
+          {
+            "en": "My sister is eight years old.",
+            "role": "basic",
+            "zh": "我妹妹八岁。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/jɪəz əʊld/",
+      "us": "/jɪrz oʊld/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "..for you.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "给你；为你",
+          "en": "intended for you or done to benefit you"
+        },
+        "sentences": [
+          {
+            "en": "This gift is for you.",
+            "role": "basic",
+            "zh": "这个礼物是给你的。"
+          }
+        ],
+        "pos": "prep."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/fɔː(r) juː/",
+      "us": "/fɔːr juː/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "10 pieces to the box": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "每盒10件（装）",
+          "en": "ten items per box"
+        },
+        "sentences": [
+          {
+            "en": "These pencils are 10 pieces to the box.",
+            "role": "basic",
+            "zh": "这些铅笔每盒10支。"
+          },
+          {
+            "en": "The supplier changed the packaging to 10 pieces to the box, which made storage easier.",
+            "role": "ext",
+            "zh": "供应商把包装改成了每盒10件，这让储存更方便了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ten ˈpiːsɪz tə ðə bɒks/",
+      "us": "/ten ˈpiːsɪz tə ðə bɑks/"
+    },
+    "topic": "economy",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "10 things you need to know about losing weight": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《关于减肥你应该知道的十件事》（纪录片标题）",
+          "en": "the title of a documentary about weight loss"
+        },
+        "sentences": [
+          {
+            "en": "I watched 10 things you need to know about losing weight last night.",
+            "role": "basic",
+            "zh": "我昨晚看了《关于减肥你应该知道的十件事》。"
+          },
+          {
+            "en": "My doctor recommended 10 things you need to know about losing weight because it explains the science in a simple way.",
+            "role": "ext",
+            "zh": "我的医生推荐了《关于减肥你应该知道的十件事》，因为它用简单的方式解释了其中的科学原理。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ten θɪŋz juː niːd tə nəʊ əˈbaʊt ˈluːzɪŋ weɪt/",
+      "us": "/ten θɪŋz juː niːd tu noʊ əˈbaʊt ˈluːzɪŋ weɪt/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "100-meter race": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "100米赛跑",
+          "en": "a race in which runners cover a distance of 100 meters"
+        },
+        "sentences": [
+          {
+            "en": "She won the 100-meter race at school.",
+            "role": "basic",
+            "zh": "她在学校的100米赛跑中获胜了。"
+          },
+          {
+            "en": "After months of training, he broke his personal record in the 100-meter race.",
+            "role": "ext",
+            "zh": "经过几个月的训练，他在100米赛跑中打破了自己的个人纪录。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/wʌn ˈhʌndrəd ˈmiːtə(r) reɪs/",
+      "us": "/wʌn ˈhʌndrəd ˈmiːtər reɪs/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "100-metre hurdles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "100米跨栏（田径项目）",
+          "en": "a track-and-field race in which runners jump over hurdles over a distance of 100 metres"
+        },
+        "sentences": [
+          {
+            "en": "She won the 100-metre hurdles at the school sports meet.",
+            "role": "basic",
+            "zh": "她在学校运动会上赢得了100米跨栏比赛。"
+          },
+          {
+            "en": "The athlete trained for months to improve her speed and rhythm in the 100-metre hurdles.",
+            "role": "ext",
+            "zh": "这名运动员训练了数月，以提高自己在100米跨栏中的速度和节奏。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/wʌn ˈhʌndrəd ˈmiːtə ˈhɜːdlz/",
+      "us": "/wʌn ˈhʌndrəd ˈmiːtər ˈhɝːdlz/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "10:00 am": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "上午十点",
+          "en": "ten o'clock in the morning"
+        },
+        "sentences": [
+          {
+            "en": "The meeting starts at 10:00 am.",
+            "role": "basic",
+            "zh": "会议上午十点开始。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/tɛn əˈɛm/",
+      "us": "/tɛn eɪˈɛm/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "11:30 am": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "上午十一点半",
+          "en": "half past eleven in the morning"
+        },
+        "sentences": [
+          {
+            "en": "The meeting starts at 11:30 am.",
+            "role": "basic",
+            "zh": "会议上午十一点半开始。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪˈlevən ˌθɜːti ˌeɪ ˈem/",
+      "us": "/ɪˈlevən ˌθɜːrti ˌeɪ ˈem/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "11:45 a.m": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "上午11点45分",
+          "en": "the time 11:45 in the morning"
+        },
+        "sentences": [
+          {
+            "en": "The meeting starts at 11:45 a.m.",
+            "role": "basic",
+            "zh": "会议上午11点45分开始。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪˈlevən ˈfɔːti faɪv ˌeɪ ˈem/",
+      "us": "/ɪˈlevən ˈfɔːrti faɪv ˌeɪ ˈem/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "12 lines to the page": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "每页有12行",
+          "en": "with twelve lines on each page"
+        },
+        "sentences": [
+          {
+            "en": "This notebook has 12 lines to the page.",
+            "role": "basic",
+            "zh": "这个笔记本每页有12行。"
+          },
+          {
+            "en": "The teacher asked us to use paper with 12 lines to the page for the writing exercise.",
+            "role": "ext",
+            "zh": "老师要求我们写作练习时使用每页有12行的纸。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/twelv laɪnz tu ðə peɪdʒ/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "12 o'clock": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "十二点；十二点钟",
+          "en": "twelve o'clock; the time when the clock shows twelve"
+        },
+        "sentences": [
+          {
+            "en": "The meeting starts at 12 o'clock.",
+            "role": "basic",
+            "zh": "会议在十二点开始。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌtwelv əˈklɒk/",
+      "us": "/ˌtwelv əˈklɑːk/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "16000-volt power line": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "16000伏电力线",
+          "en": "a power line carrying 16,000 volts of electricity"
+        },
+        "sentences": [
+          {
+            "en": "The workers stayed away from the 16000-volt power line.",
+            "role": "basic",
+            "zh": "工人们远离了那条16000伏电力线。"
+          },
+          {
+            "en": "Before the storm, engineers checked the 16000-volt power line for damage.",
+            "role": "ext",
+            "zh": "暴风雨来临前，工程师检查了那条16000伏电力线是否有损坏。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌsɪksˈtiːn ˈθaʊz(ə)nd vəʊlt ˈpaʊə(r) laɪn/",
+      "us": "/ˌsɪksˈtiːn ˈθaʊzənd voʊlt ˈpaʊər laɪn/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "1950s electric guitar": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "20世纪50年代的电吉他",
+          "en": "an electric guitar from or typical of the 1950s"
+        },
+        "sentences": [
+          {
+            "en": "This is a 1950s electric guitar.",
+            "role": "basic",
+            "zh": "这是一把20世纪50年代的电吉他。"
+          },
+          {
+            "en": "The museum displays a 1950s electric guitar that helped shape early rock music.",
+            "role": "ext",
+            "zh": "博物馆展出了一把20世纪50年代的电吉他，它曾对早期摇滚乐的形成产生影响。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌnaɪntiːn ˈfɪftiz ɪˈlektrɪk ɡɪˈtɑː/",
+      "us": "/ˌnaɪntiːn ˈfɪftiz ɪˈlektrɪk ɡɪˈtɑːr/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "1:20 a.m": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "凌晨1点20分",
+          "en": "twenty minutes past one in the morning"
+        },
+        "sentences": [
+          {
+            "en": "The train leaves at 1:20 a.m.",
+            "role": "basic",
+            "zh": "火车在凌晨1点20分出发。"
+          },
+          {
+            "en": "Because the last bus had already gone, she didn't get home until 1:20 a.m.",
+            "role": "ext",
+            "zh": "因为末班车已经开走了，她直到凌晨1点20分才到家。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌwʌn ˈtwenti eɪ ˈem/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "1st floor": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一楼（英式英语指地面层；美式英语指地面层上面的一层）",
+          "en": "the floor of a building at ground level (British English) or the floor above ground level (American English)"
+        },
+        "sentences": [
+          {
+            "en": "The library is on the 1st floor.",
+            "role": "basic",
+            "zh": "图书馆在一楼。"
+          },
+          {
+            "en": "In British English, the 1st floor is the ground floor, but in American English it is the floor above it.",
+            "role": "ext",
+            "zh": "在英式英语中，1st floor 指地面层；但在美式英语中，它指地面层上面的一层。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌfɜːst ˈflɔː(r)/",
+      "us": "/ˌfɜːrst ˈflɔːr/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "200 grams salt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "200 克盐",
+          "en": "a quantity of salt weighing 200 grams"
+        },
+        "sentences": [
+          {
+            "en": "The recipe calls for 200 grams salt.",
+            "role": "basic",
+            "zh": "这个食谱需要 200 克盐。"
+          },
+          {
+            "en": "Before making the pickles, she weighed out exactly 200 grams salt and set it aside.",
+            "role": "ext",
+            "zh": "做腌菜之前，她称出正好 200 克盐放在一边。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌtuː ˈhʌndrəd ɡræmz ˈsɔːlt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "2001: a space odyssey": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《2001太空漫游》（科幻小说及电影名）",
+          "en": "the title of a science-fiction novel and film by Arthur C. Clarke and Stanley Kubrick"
+        },
+        "sentences": [
+          {
+            "en": "2001: A Space Odyssey is a famous science-fiction film.",
+            "role": "basic",
+            "zh": "《2001太空漫游》是一部著名的科幻电影。"
+          },
+          {
+            "en": "Many critics consider 2001: A Space Odyssey one of the most influential films ever made.",
+            "role": "ext",
+            "zh": "许多评论家认为《2001太空漫游》是有史以来最具影响力的电影之一。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌtuː θaʊzənd ən ˈwʌn ə ˈspeɪs ˈɒdəsi/",
+      "us": "/ˌtuː θaʊzənd ən ˈwʌn ə ˈspeɪs ˈɑːdəsi/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "2022 beijing winter olympics": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "2022年北京冬奥会",
+          "en": "the Winter Olympic Games held in Beijing in 2022"
+        },
+        "sentences": [
+          {
+            "en": "The 2022 Beijing Winter Olympics took place in February.",
+            "role": "basic",
+            "zh": "2022年北京冬奥会在二月举行。"
+          },
+          {
+            "en": "Many athletes trained for years to compete in the 2022 Beijing Winter Olympics.",
+            "role": "ext",
+            "zh": "许多运动员训练多年，以参加2022年北京冬奥会。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌtwenti ˌtwenti ˈtuː ˌbeɪˈdʒɪŋ ˈwɪntə ˈəʊlɪmps/",
+      "us": "/ˌtwenti ˌtwenti ˈtuː ˌbeɪˈdʒɪŋ ˈwɪntər ˈoʊlɪmps/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "2500-horsepower engine": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "2500马力的发动机",
+          "en": "an engine with a power output of 2,500 horsepower"
+        },
+        "sentences": [
+          {
+            "en": "The new car has a 2500-horsepower engine.",
+            "role": "basic",
+            "zh": "这辆新车有一台2500马力的发动机。"
+          },
+          {
+            "en": "Engineers tested the 2500-horsepower engine under extreme conditions before it was approved for production.",
+            "role": "ext",
+            "zh": "工程师们在批准投产前对这台2500马力的发动机进行了极端条件下的测试。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌtuː ˈθaʊznd faɪv ˈhɔːspaʊə(r) ˈendʒɪn/",
+      "us": "/ˌtuː ˈθaʊznd faɪv ˈhɔːrspaʊər ˈendʒɪn/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "2:30 pm": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "下午两点半",
+          "en": "half past two in the afternoon"
+        },
+        "sentences": [
+          {
+            "en": "The meeting starts at 2:30 pm.",
+            "role": "basic",
+            "zh": "会议下午两点半开始。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌtuː ˈθɜːti ˌpiː ˈem/",
+      "us": "/ˌtuː ˈθɝːti ˌpiː ˈem/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "2nd floor": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "二楼（英式英语中通常指地面以上第二层；美式英语中常指地面以上第一层）",
+          "en": "the second floor of a building (in British English usually the floor above the ground floor; in American English often the floor above the ground floor)"
+        },
+        "sentences": [
+          {
+            "en": "The library is on the 2nd floor.",
+            "role": "basic",
+            "zh": "图书馆在二楼。"
+          },
+          {
+            "en": "Please take the lift to the 2nd floor and turn left at the reception desk.",
+            "role": "ext",
+            "zh": "请乘电梯到二楼，在接待台处左转。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsekənd flɔː(r)/",
+      "us": "/ˈsekənd flɔːr/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "3-d printed food": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "3D 打印食物",
+          "en": "food made by a 3D printer"
+        },
+        "sentences": [
+          {
+            "en": "The restaurant serves 3D printed food.",
+            "role": "basic",
+            "zh": "这家餐厅供应 3D 打印食物。"
+          },
+          {
+            "en": "Some chefs believe 3D printed food could help people with special diets.",
+            "role": "ext",
+            "zh": "一些厨师认为，3D 打印食物可能帮助有特殊饮食需求的人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌθriː ˈdiː ˈprɪntɪd fuːd/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "3-d printing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "3-D打印；三维打印",
+          "en": "the process of making a solid object from a digital model by adding material layer by layer"
+        },
+        "sentences": [
+          {
+            "en": "3-D printing can make small plastic toys.",
+            "role": "basic",
+            "zh": "3-D打印可以制作小型塑料玩具。"
+          },
+          {
+            "en": "The school bought a 3-D printer so students could learn about 3-D printing.",
+            "role": "ext",
+            "zh": "学校买了一台3-D打印机，让学生学习3-D打印。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌθriː ˈdiː ˈprɪntɪŋ/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "30 minutes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "30分钟",
+          "en": "a period of thirty minutes"
+        },
+        "sentences": [
+          {
+            "en": "The bus ride takes 30 minutes.",
+            "role": "basic",
+            "zh": "坐公交车需要30分钟。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈθɜːti ˈmɪnɪts/",
+      "us": "/ˈθɜːrti ˈmɪnɪts/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "30% off": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "减价30%（即打七折）",
+          "en": "reduced in price by 30 percent"
+        },
+        "sentences": [
+          {
+            "en": "This jacket is 30% off today.",
+            "role": "basic",
+            "zh": "这件夹克今天减价30%。"
+          },
+          {
+            "en": "The store is offering 30% off all winter coats this weekend.",
+            "role": "ext",
+            "zh": "这家商店本周末所有冬季外套都减价30%。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈθɜːti pəˈsent ɒf/",
+      "us": "/ˈθɝːti pɚˈsɛnt ɔːf/"
+    },
+    "topic": "economy",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "3:00 pm": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "下午三点",
+          "en": "three o'clock in the afternoon"
+        },
+        "sentences": [
+          {
+            "en": "The meeting starts at 3:00 pm.",
+            "role": "basic",
+            "zh": "会议下午三点开始。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌθriː piː ˈem/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "3d film": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "立体电影；3D电影",
+          "en": "a film that uses special technology to make images look three-dimensional"
+        },
+        "sentences": [
+          {
+            "en": "We watched a 3D film at the cinema last night.",
+            "role": "basic",
+            "zh": "我们昨晚在电影院看了一部3D电影。"
+          },
+          {
+            "en": "The new 3D film uses special glasses to make the action feel more real.",
+            "role": "ext",
+            "zh": "这部新的3D电影使用特殊眼镜，让动作场面显得更真实。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌθriː ˈdiː fɪlm/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "3d printer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "3D打印机",
+          "en": "a machine that makes a solid object from a digital design by adding material in layers"
+        },
+        "sentences": [
+          {
+            "en": "Our school has a new 3D printer.",
+            "role": "basic",
+            "zh": "我们学校有一台新的3D打印机。"
+          },
+          {
+            "en": "The engineer used a 3D printer to make a small model of the bridge before building the real one.",
+            "role": "ext",
+            "zh": "工程师在建造真正的桥之前，用3D打印机制作了一个小模型。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌθriː ˈdiː ˈprɪntə/",
+      "us": "/ˌθriː ˈdiː ˈprɪntər/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "3d simulation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "三维仿真；3D模拟",
+          "en": "a computer-based simulation of a real or imagined situation in three dimensions"
+        },
+        "sentences": [
+          {
+            "en": "The students used a 3D simulation to see how a bridge works.",
+            "role": "basic",
+            "zh": "学生们用三维仿真来观察桥梁是如何工作的。"
+          },
+          {
+            "en": "Engineers ran a 3D simulation to test the new car design before building a real model.",
+            "role": "ext",
+            "zh": "工程师们在制作真实模型之前运行了三维仿真，以测试新的汽车设计。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌθriː ˈdiː sɪmjuˈleɪʃn/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "3rd floor": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "三楼（英式英语中通常指地面以上第三层；美式英语中通常指地面以上第二层）",
+          "en": "the third floor of a building (in British English usually the level three floors above the ground floor; in American English usually the level two floors above the ground floor)"
+        },
+        "sentences": [
+          {
+            "en": "The library is on the 3rd floor.",
+            "role": "basic",
+            "zh": "图书馆在三楼。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/θɜːd flɔː(r)/",
+      "us": "/θɜːrd flɔːr/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "4 hours": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "四小时",
+          "en": "a period of four hours"
+        },
+        "sentences": [
+          {
+            "en": "The trip takes 4 hours by train.",
+            "role": "basic",
+            "zh": "乘火车这趟行程需要4小时。"
+          },
+          {
+            "en": "After working for 4 hours without a break, she finally stopped for lunch.",
+            "role": "ext",
+            "zh": "连续工作了4小时没有休息后，她终于停下来吃午饭。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌfɔːr ˈaʊəz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "4-h million trees project": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "4-H百万棵树计划（美国4-H青少年组织发起的植树环保项目）",
+          "en": "a tree-planting environmental project organized by 4-H youth groups in the United States"
+        },
+        "sentences": [
+          {
+            "en": "The 4-H Million Trees Project asks young people to plant trees in their communities.",
+            "role": "basic",
+            "zh": "4-H百万棵树计划号召年轻人在自己的社区植树。"
+          },
+          {
+            "en": "Through the 4-H Million Trees Project, students have learned how planting trees can help protect the environment.",
+            "role": "ext",
+            "zh": "通过4-H百万棵树计划，学生们了解了植树如何有助于保护环境。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌfɔːr eɪtʃ ˈmɪljən ˈtriːz ˈprɒdʒekt/",
+      "us": "/ˌfɔːr eɪtʃ ˈmɪljən ˈtriːz ˈprɑːdʒekt/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "40 hq container": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "40英尺加高柜（40英尺高柜集装箱）",
+          "en": "a 40-foot high-cube shipping container"
+        },
+        "sentences": [
+          {
+            "en": "The workers loaded the goods into a 40 hq container.",
+            "role": "basic",
+            "zh": "工人们把货物装进了一个40英尺加高柜。"
+          },
+          {
+            "en": "Because the cargo was bulky, the company decided to ship it in a 40 hq container instead of a standard one.",
+            "role": "ext",
+            "zh": "由于货物体积较大，公司决定用40英尺加高柜而不是标准柜来运输。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɔːti ˌeɪtʃ ˈkjuː kənˈteɪnə/",
+      "us": "/ˈfɔːrti ˌeɪtʃ ˈkjuː kənˈteɪnər/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "40 minutes away": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有40分钟的路程；距离40分钟",
+          "en": "at a distance of 40 minutes' travel"
+        },
+        "sentences": [
+          {
+            "en": "The station is 40 minutes away by bus.",
+            "role": "basic",
+            "zh": "车站坐公交车有40分钟的路程。"
+          },
+          {
+            "en": "Because the hospital is 40 minutes away, the family decided to leave early in case of traffic.",
+            "role": "ext",
+            "zh": "因为医院有40分钟的路程，这家人决定早点出发，以防堵车。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈfɔːti ˈmɪnɪts əˈweɪ/",
+      "us": "/ˈfɔːrti ˈmɪnɪts əˈweɪ/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "4g mobile coverage": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "4G移动网络覆盖",
+          "en": "the availability of 4G mobile network service in an area"
+        },
+        "sentences": [
+          {
+            "en": "There is no 4G mobile coverage in this village.",
+            "role": "basic",
+            "zh": "这个村子里没有4G移动网络覆盖。"
+          },
+          {
+            "en": "The company plans to improve 4G mobile coverage in rural areas by the end of next year.",
+            "role": "ext",
+            "zh": "该公司计划在明年年底前改善农村地区的4G移动网络覆盖。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌfɔːˈdʒiː ˈməʊbaɪl ˈkʌvərɪdʒ/",
+      "us": "/ˌfɔːrˈdʒiː ˈmoʊbəl ˈkʌvərɪdʒ/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "4x100-metre relay": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "4×100米接力赛",
+          "en": "a relay race in which four runners each run 100 metres"
+        },
+        "sentences": [
+          {
+            "en": "Our school team won the 4x100-metre relay.",
+            "role": "basic",
+            "zh": "我们校队赢得了4×100米接力赛。"
+          },
+          {
+            "en": "The 4x100-metre relay was the last event of the afternoon, and the crowd cheered loudly as the final runner crossed the line.",
+            "role": "ext",
+            "zh": "4×100米接力赛是下午的最后一项比赛，最后一名选手冲过终点线时，观众大声欢呼。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌfɔː baɪ wʌn ˈhʌndrəd ˈmiːtə ˈriːleɪ/",
+      "us": "/ˌfɔːr baɪ wʌn ˈhʌndrəd ˈmiːtər ˈriːleɪ/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "5 layer cardboard box": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "五层纸板箱；五层瓦楞纸箱",
+          "en": "a cardboard box made of five layers of corrugated board"
+        },
+        "sentences": [
+          {
+            "en": "We packed the books in a five-layer cardboard box.",
+            "role": "basic",
+            "zh": "我们把书装进了一个五层纸板箱。"
+          },
+          {
+            "en": "Because the goods were fragile, the seller used a five-layer cardboard box to protect them during shipping.",
+            "role": "ext",
+            "zh": "由于货物易碎，卖家使用五层纸板箱在运输过程中保护它们。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌfaɪv ˈleɪə(r) ˈkɑːdbɔːd ˈbɒks/",
+      "us": "/ˌfaɪv ˈleɪər ˈkɑːrdbɔːrd ˈbɑːks/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "5 o'clock": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "5点钟",
+          "en": "five o'clock; the time of day that is five hours after midnight or noon"
+        },
+        "sentences": [
+          {
+            "en": "The meeting starts at 5 o'clock.",
+            "role": "basic",
+            "zh": "会议在5点钟开始。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/faɪv əˈklɒk/",
+      "us": "/faɪv əˈklɑːk/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "5:30 pm": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "下午五点半",
+          "en": "half past five in the afternoon"
+        },
+        "sentences": [
+          {
+            "en": "The meeting starts at 5:30 pm.",
+            "role": "basic",
+            "zh": "会议下午五点半开始。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌfaɪv ˈθɜːti ˌpiː ˈem/",
+      "us": "/ˌfaɪv ˈθɝːti ˌpiː ˈem/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "6 o'clock": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "6点钟",
+          "en": "six o'clock; the time that is six hours after midnight or noon"
+        },
+        "sentences": [
+          {
+            "en": "The meeting starts at 6 o'clock.",
+            "role": "basic",
+            "zh": "会议在6点钟开始。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɪks əˈklɒk/",
+      "us": "/sɪks əˈklɑːk/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "60-metre race": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "60米赛跑",
+          "en": "a running race over a distance of 60 metres"
+        },
+        "sentences": [
+          {
+            "en": "She won the 60-metre race at school.",
+            "role": "basic",
+            "zh": "她在学校的60米赛跑中获胜。"
+          },
+          {
+            "en": "The 60-metre race was over so quickly that the crowd barely had time to cheer.",
+            "role": "ext",
+            "zh": "60米赛跑结束得太快了，观众几乎来不及欢呼。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsɪksti ˈmiːtə reɪs/",
+      "us": "/ˈsɪksti ˈmiːtər reɪs/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "6:00 p.m": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "下午6点",
+          "en": "six o'clock in the evening"
+        },
+        "sentences": [
+          {
+            "en": "The meeting starts at 6:00 p.m.",
+            "role": "basic",
+            "zh": "会议下午6点开始。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sɪks piː em/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "6:15 a.m": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "上午6点15分",
+          "en": "six fifteen in the morning"
+        },
+        "sentences": [
+          {
+            "en": "The train leaves at 6:15 a.m.",
+            "role": "basic",
+            "zh": "火车早上6点15分出发。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsɪks ˈfɪftiːn ˌeɪ ˈem/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "7 o'clock": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "七点钟",
+          "en": "seven o'clock; the time of day that is seven hours after midnight or noon"
+        },
+        "sentences": [
+          {
+            "en": "The meeting starts at 7 o'clock.",
+            "role": "basic",
+            "zh": "会议七点钟开始。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌsevn əˈklɒk/",
+      "us": "/ˌsevn əˈklɑːk/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "798 art zone": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（北京）798 艺术区",
+          "en": "a well-known art district in Beijing, China, known for galleries, studios, and cultural events"
+        },
+        "sentences": [
+          {
+            "en": "We visited the 798 Art Zone on Sunday.",
+            "role": "basic",
+            "zh": "我们星期天参观了798艺术区。"
+          },
+          {
+            "en": "The 798 Art Zone has become a popular place for young artists to show their work.",
+            "role": "ext",
+            "zh": "798艺术区已成为年轻艺术家展示作品的热门场所。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌsevən naɪnti ˈeɪt ɑːt zəʊn/",
+      "us": "/ˌsevən naɪnti ˈeɪt ɑːrt zoʊn/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "7:00 am": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "早上七点",
+          "en": "seven o'clock in the morning"
+        },
+        "sentences": [
+          {
+            "en": "The bus leaves at 7:00 am.",
+            "role": "basic",
+            "zh": "公交车早上七点出发。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsevən eɪ ˈem/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "7:30 a.m": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "早上7:30",
+          "en": "seven thirty in the morning"
+        },
+        "sentences": [
+          {
+            "en": "The bus leaves at 7:30 a.m.",
+            "role": "basic",
+            "zh": "公交车早上7:30出发。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌsevən ˈθɜːti ˌeɪ ˈem/",
+      "us": "/ˌsevən ˈθɜːrti ˌeɪ ˈem/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "8 items or less": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "8件物品或以下",
+          "en": "a limit of no more than eight items, especially at a store checkout"
+        },
+        "sentences": [
+          {
+            "en": "This checkout lane is for 8 items or less.",
+            "role": "basic",
+            "zh": "这条结账通道供携带8件物品或以下的顾客使用。"
+          },
+          {
+            "en": "The sign above the express lane says '8 items or less', so please don't bring a full cart here.",
+            "role": "ext",
+            "zh": "快速通道上方的牌子写着“8件物品或以下”，所以请不要推着满满一购物车来这里。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/eɪt ˈaɪtəmz ɔː lɛs/",
+      "us": "/eɪt ˈaɪtəmz ɔːr lɛs/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "8:00 pm": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "晚上八点",
+          "en": "eight o'clock in the evening"
+        },
+        "sentences": [
+          {
+            "en": "The meeting starts at 8:00 pm.",
+            "role": "basic",
+            "zh": "会议晚上八点开始。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌeɪt əˈklɒk ˌpiː ˈem/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "9:30 am": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "上午九点半",
+          "en": "half past nine in the morning"
+        },
+        "sentences": [
+          {
+            "en": "The meeting starts at 9:30 am.",
+            "role": "basic",
+            "zh": "会议上午九点半开始。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌnaɪn ˈθɜːti eɪ ˈem/",
+      "us": "/ˌnaɪn ˈθɜːrti eɪ ˈem/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "à la": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "按照……的方式；以……的风格",
+          "en": "in the style or manner of"
+        },
+        "sentences": [
+          {
+            "en": "She cooked the fish à la Chinese style.",
+            "role": "basic",
+            "zh": "她按照中式风格烹饪了这条鱼。"
+          },
+          {
+            "en": "The restaurant serves classic dishes à la the owner's grandmother.",
+            "role": "ext",
+            "zh": "这家餐厅按照老板祖母的风格供应经典菜肴。"
+          }
+        ],
+        "pos": "prep."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɑː lɑː/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "à la carte": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "按菜单单点（而非套餐）的；单点计价的",
+          "en": "ordered as individual dishes from a menu rather than as a fixed set meal"
+        },
+        "sentences": [
+          {
+            "en": "We ordered à la carte at the restaurant.",
+            "role": "basic",
+            "zh": "我们在餐厅里按菜单单点菜。"
+          },
+          {
+            "en": "The hotel offers both a set menu and an à la carte option for dinner.",
+            "role": "ext",
+            "zh": "这家酒店晚餐既提供套餐，也提供单点选择。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɑː lɑː ˈkɑːt/",
+      "us": "/ɑː lɑː ˈkɑːrt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "“i can't dreamer within”": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我无法在……之内做梦；我无法在内心做梦",
+          "en": "I am unable to dream within (a place or within myself)"
+        },
+        "sentences": [
+          {
+            "en": "I can't dream within this noisy room.",
+            "role": "basic",
+            "zh": "我在这个吵闹的房间里没法做梦。"
+          },
+          {
+            "en": "After the long journey, I can't dream within the crowded hostel, so I sit by the window and watch the city lights.",
+            "role": "ext",
+            "zh": "长途旅行之后，我在拥挤的旅舍里没法做梦，于是坐在窗边看城市的灯光。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪ kɑːnt driːm wɪˈðɪn/",
+      "us": "/aɪ kænt driːm wɪˈðɪn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "“march of the volunteers”": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "《义勇军进行曲》（中华人民共和国国歌）",
+          "en": "the national anthem of the People's Republic of China"
+        },
+        "sentences": [
+          {
+            "en": "The band played \"March of the Volunteers\" at the ceremony.",
+            "role": "basic",
+            "zh": "乐队在仪式上演奏了《义勇军进行曲》。"
+          },
+          {
+            "en": "When \"March of the Volunteers\" began to play, everyone stood up and sang along.",
+            "role": "ext",
+            "zh": "当《义勇军进行曲》响起时，大家都起立并跟着唱。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/mɑːtʃ əv ðə ˌvɒlənˈtɪəz/",
+      "us": "/mɑːrtʃ əv ðə ˌvɑːlənˈtɪrz/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "“one earth one family”": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "同一个地球，同一个家园（强调人类同住一个地球、应像一家人一样团结）",
+          "en": "used to say that all people share one planet and should act like one family"
+        },
+        "sentences": [
+          {
+            "en": "One Earth, one family: we should protect our planet together.",
+            "role": "basic",
+            "zh": "同一个地球，同一个家园：我们应该共同保护我们的星球。"
+          },
+          {
+            "en": "The slogan “One Earth, one family” reminds us that environmental problems affect everyone, no matter where we live.",
+            "role": "ext",
+            "zh": "“同一个地球，同一个家园”这一口号提醒我们，无论住在哪里，环境问题都会影响每一个人。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/wʌn ɜːθ wʌn ˈfæməli/",
+      "us": "/wʌn ɜːrθ wʌn ˈfæməli/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "（at）first hand": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "第一手地；亲自",
+          "en": "directly from the original source or by personal experience"
+        },
+        "sentences": [
+          {
+            "en": "She learned about the accident at first hand.",
+            "role": "basic",
+            "zh": "她亲自了解了这起事故的情况。"
+          },
+          {
+            "en": "The reporter wanted to see the damage at first hand before writing the story.",
+            "role": "ext",
+            "zh": "记者在写报道前想亲眼看看损坏情况。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌfɜːst ˈhænd/",
+      "us": "/ˌfɜːrst ˈhænd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "（beijing opera）facial make-up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（京剧）脸谱；京剧面部化妆",
+          "en": "the traditional painted facial make-up used in Beijing Opera to show a character's role and personality"
+        },
+        "sentences": [
+          {
+            "en": "The actor's Beijing Opera facial make-up is red and black.",
+            "role": "basic",
+            "zh": "这位演员的京剧脸谱是红黑两色的。"
+          },
+          {
+            "en": "In Beijing Opera facial make-up, different colors often suggest different qualities of a character.",
+            "role": "ext",
+            "zh": "在京剧脸谱中，不同的颜色常常暗示人物不同的性格品质。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌbeɪˈdʒɪŋ ˈɒpərə ˈfeɪʃəl ˈmeɪkʌp/",
+      "us": "/ˌbeɪˈdʒɪŋ ˈɑːpərə ˈfeɪʃəl ˈmeɪkʌp/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "（be） covered with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "覆盖着；被……覆盖",
+          "en": "to have something spread over the surface of something"
+        },
+        "sentences": [
+          {
+            "en": "The table is covered with a white cloth.",
+            "role": "basic",
+            "zh": "桌子上铺着一块白布。"
+          },
+          {
+            "en": "After the storm, the road was covered with fallen leaves.",
+            "role": "ext",
+            "zh": "暴风雨过后，路上铺满了落叶。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː ˈkʌvəd wɪð/",
+      "us": "/biː ˈkʌvərd wɪð/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "（be） made up of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "由……组成；由……构成",
+          "en": "to consist of or be formed from particular parts or people"
+        },
+        "sentences": [
+          {
+            "en": "The team is made up of five students.",
+            "role": "basic",
+            "zh": "这个团队由五名学生组成。"
+          },
+          {
+            "en": "The committee is made up of representatives from several local organizations.",
+            "role": "ext",
+            "zh": "该委员会由来自几个地方组织的代表组成。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/biː meɪd ʌp ɒv/",
+      "us": "/biː meɪd ʌp əv/"
+    },
+    "topic": "uncategorized",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

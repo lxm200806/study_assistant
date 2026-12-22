@@ -1,0 +1,64 @@
+{
+  "ufo": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不明飞行物；飞碟",
+          "en": "unidentified flying object; an object seen in the sky that cannot be identified"
+        },
+        "sentences": [
+          {
+            "en": "The boy said he saw a UFO in the sky.",
+            "role": "basic",
+            "zh": "那个男孩说他在天空中看到了一个不明飞行物。"
+          },
+          {
+            "en": "Although many UFO sightings have been explained, some people still believe they are real.",
+            "role": "ext",
+            "zh": "尽管许多不明飞行物的目击事件已经得到解释，仍有一些人相信它们是真的。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌjuːefˈəʊ/",
+      "us": "/ˌjuːefˈoʊ/"
+    },
+    "topic": "science",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ufos": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不明飞行物（UFO 的复数）",
+          "en": "unidentified flying objects; plural of UFO"
+        },
+        "sentences": [
+          {
+            "en": "Some people believe that UFOs come from other planets.",
+            "role": "basic",
+            "zh": "有些人相信不明飞行物来自其他星球。"
+          },
+          {
+            "en": "The documentary examines several reported UFOs sightings and asks whether they can be explained scientifically.",
+            "role": "ext",
+            "zh": "这部纪录片考察了几起被报道的不明飞行物目击事件，并探讨它们能否得到科学解释。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌjuː ef ˈəʊz/",
+      "us": "/ˌjuː ef ˈoʊz/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

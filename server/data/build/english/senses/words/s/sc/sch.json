@@ -1,0 +1,2599 @@
+{
+  "schedule": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "日程安排；时刻表",
+          "en": "a plan of things to do and the times they will be done"
+        },
+        "sentences": [
+          {
+            "en": "My schedule is full this week.",
+            "role": "basic",
+            "zh": "我这周的日程排得很满。"
+          },
+          {
+            "en": "Universities should schedule examinations carefully to give students sufficient time for revision and recovery between assessments.",
+            "role": "ext",
+            "zh": "大学应合理安排考试，让学生在各项考核之间有足够的复习和休息时间。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃedjuːl/",
+      "us": "/ˈskedʒuːl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "scheduled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "预定的；安排好的；按时间表进行的",
+          "en": "planned or arranged to happen at a particular time"
+        },
+        "sentences": [
+          {
+            "en": "The meeting is scheduled for Monday morning.",
+            "role": "basic",
+            "zh": "会议预定在周一上午举行。"
+          },
+          {
+            "en": "Because of the heavy rain, the scheduled outdoor concert was moved indoors at the last minute.",
+            "role": "ext",
+            "zh": "由于大雨，原定的户外音乐会临时改到了室内举行。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃedjuːld/",
+      "us": "/ˈskedʒuːld/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schedules": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "时间表；计划表；日程安排（schedule 的复数）",
+          "en": "plans that show the times when things are intended to happen"
+        },
+        "sentences": [
+          {
+            "en": "Our school schedules are on the wall.",
+            "role": "basic",
+            "zh": "我们学校的作息时间表贴在墙上。"
+          },
+          {
+            "en": "The manager compared the two work schedules to avoid overlapping shifts.",
+            "role": "ext",
+            "zh": "经理比较了两份工作日程，以避免班次重叠。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃedjuːlz/",
+      "us": "/ˈskedʒuːlz/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "scheduling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "调度；时间安排",
+          "en": "the act or process of arranging times or plans for events, tasks, or people"
+        },
+        "sentences": [
+          {
+            "en": "Good scheduling helps us finish our work on time.",
+            "role": "basic",
+            "zh": "良好的时间安排有助于我们按时完成工作。"
+          },
+          {
+            "en": "The manager is responsible for scheduling meetings and shifts for the whole team.",
+            "role": "ext",
+            "zh": "经理负责为整个团队安排会议和轮班。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃedjuːlɪŋ/",
+      "us": "/ˈskedʒuːlɪŋ/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schema": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "纲要，概要；图式，模式",
+          "en": "a plan or outline of a theory or idea; a mental framework for organizing information"
+        },
+        "sentences": [
+          {
+            "en": "The teacher drew a simple schema on the board to show the main ideas.",
+            "role": "basic",
+            "zh": "老师在黑板上画了一个简单的纲要，展示主要观点。"
+          },
+          {
+            "en": "Psychologists believe that children develop a mental schema for animals before they can name many species.",
+            "role": "ext",
+            "zh": "心理学家认为，儿童在能说出许多物种名称之前，就已经形成了关于动物的心理图式。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈskiːmə/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schemas": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "图式；认知框架（schema 的复数）",
+          "en": "plural of schema: mental frameworks or patterns used to organize and understand information"
+        },
+        "sentences": [
+          {
+            "en": "Children develop schemas as they learn about the world.",
+            "role": "basic",
+            "zh": "儿童在认识世界的过程中会形成图式。"
+          },
+          {
+            "en": "The researchers compared the participants' schemas before and after the training.",
+            "role": "ext",
+            "zh": "研究人员比较了参与者在培训前后的认知图式。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈskiːməz/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schemata": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "图式；模式；纲要（schema 的复数）",
+          "en": "plural of schema: organized patterns or frameworks of knowledge, thought, or structure"
+        },
+        "sentences": [
+          {
+            "en": "Children develop schemata as they learn about the world.",
+            "role": "basic",
+            "zh": "儿童在认识世界的过程中会形成图式。"
+          },
+          {
+            "en": "The researchers compared the schemata used by experts and beginners when solving the problem.",
+            "role": "ext",
+            "zh": "研究人员比较了专家和新手在解决问题时所使用的图式。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈskiːmətə/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schematic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "略图的；简表的；示意图的",
+          "en": "showing the main parts or features of something in a simple, diagram-like way"
+        },
+        "sentences": [
+          {
+            "en": "The teacher drew a schematic map of the school on the board.",
+            "role": "basic",
+            "zh": "老师在黑板上画了一张学校的示意图。"
+          },
+          {
+            "en": "The manual includes a schematic diagram that shows how the parts are connected.",
+            "role": "ext",
+            "zh": "手册中有一张示意图，展示了各部件是如何连接的。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/skiːˈmætɪk/",
+      "us": "/skiˈmætɪk, skɪ-/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schematically": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "示意地；图解地；以示意图方式",
+          "en": "in a simplified or diagrammatic way, showing the main parts or structure rather than details"
+        },
+        "sentences": [
+          {
+            "en": "The teacher drew the machine schematically on the board.",
+            "role": "basic",
+            "zh": "老师在黑板上用示意图画出了这台机器。"
+          },
+          {
+            "en": "The report presents the new transport network schematically, so readers can quickly understand how the main routes connect.",
+            "role": "ext",
+            "zh": "这份报告以示意图方式呈现了新的交通网络，使读者能快速理解主要路线如何连接。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌskiːˈmætɪkli/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schematize": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用图表表示；将……概括为图式",
+          "en": "to represent or arrange something in the form of a diagram or simplified scheme"
+        },
+        "sentences": [
+          {
+            "en": "The teacher schematized the main steps of the experiment on the board.",
+            "role": "basic",
+            "zh": "老师在黑板上用图表概括了实验的主要步骤。"
+          },
+          {
+            "en": "To make the complex process easier to understand, the report schematizes it into three clear stages.",
+            "role": "ext",
+            "zh": "为了让复杂的过程更容易理解，报告将其概括为三个清晰的阶段。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈskiːmətaɪz/"
+    },
+    "topic": "education",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "scheme": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "计划；方案",
+          "en": "a plan or arrangement for achieving a particular aim"
+        },
+        "sentences": [
+          {
+            "en": "The city has a scheme to plant more trees.",
+            "role": "basic",
+            "zh": "该城市有一个种植更多树木的计划。"
+          },
+          {
+            "en": "The government introduced a new scheme to help young people find jobs.",
+            "role": "ext",
+            "zh": "政府推出了一项帮助年轻人找工作的新方案。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/skiːm/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "schemed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "密谋；策划（scheme 的过去式和过去分词）",
+          "en": "past tense and past participle of scheme; planned or plotted, often secretly"
+        },
+        "sentences": [
+          {
+            "en": "They schemed to get more money.",
+            "role": "basic",
+            "zh": "他们密谋弄到更多的钱。"
+          },
+          {
+            "en": "The two managers schemed to take control of the company while the owner was away.",
+            "role": "ext",
+            "zh": "老板不在时，两位经理密谋夺取公司的控制权。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/skiːmd/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schemer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "搞阴谋的人；施诡计的人",
+          "en": "a person who secretly makes plans to gain an advantage, often in a dishonest way"
+        },
+        "sentences": [
+          {
+            "en": "He is a clever schemer who always has a plan.",
+            "role": "basic",
+            "zh": "他是个精明的阴谋家，总是有打算。"
+          },
+          {
+            "en": "The schemer tried to win the manager's trust by spreading false rumors about his colleagues.",
+            "role": "ext",
+            "zh": "那个搞阴谋的人试图通过散布关于同事的谣言来赢得经理的信任。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈskiːmə(r)/",
+      "us": "/ˈskiːmər/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schemers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阴谋家；工于心计的人（schemers 为 schemer 的复数）",
+          "en": "people who make secret or dishonest plans to gain an advantage"
+        },
+        "sentences": [
+          {
+            "en": "The schemers tried to take control of the company.",
+            "role": "basic",
+            "zh": "那些阴谋家试图控制这家公司。"
+          },
+          {
+            "en": "After the scandal, the schemers who had manipulated the vote were forced to resign.",
+            "role": "ext",
+            "zh": "丑闻曝光后，那些操纵投票的阴谋家被迫辞职。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈskiːməz/",
+      "us": "/ˈskiːmərz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schemes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "计划；方案；阴谋",
+          "en": "a plan or arrangement, especially one intended to achieve a particular purpose; also a secret or dishonest plan"
+        },
+        "sentences": [
+          {
+            "en": "The school has a new scheme to help students read more.",
+            "role": "basic",
+            "zh": "学校有一个帮助学生多读书的新方案。"
+          },
+          {
+            "en": "The government introduced a recycling scheme to reduce waste in large cities.",
+            "role": "ext",
+            "zh": "政府推出了一项回收计划，以减少大城市的垃圾。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/skiːm/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "scheming": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "善于算计的；爱耍心计的；阴谋的",
+          "en": "often planning secretly to gain an advantage, especially in a dishonest way"
+        },
+        "sentences": [
+          {
+            "en": "He is a scheming man who always tries to get what he wants.",
+            "role": "basic",
+            "zh": "他是个爱耍心计的人，总是想方设法得到自己想要的东西。"
+          },
+          {
+            "en": "The scheming manager pretended to support the plan while secretly working against it.",
+            "role": "ext",
+            "zh": "那个工于心计的经理假装支持这项计划，暗中却加以阻挠。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈskiːmɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "scherzo": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "谐谑曲（一种轻快、诙谐的器乐曲）",
+          "en": "a light, playful piece of music, often part of a larger work"
+        },
+        "sentences": [
+          {
+            "en": "The orchestra played a lively scherzo.",
+            "role": "basic",
+            "zh": "管弦乐队演奏了一首活泼的谐谑曲。"
+          },
+          {
+            "en": "The composer's scherzo contrasts sharply with the slow movement that follows it.",
+            "role": "ext",
+            "zh": "这位作曲家的谐谑曲与随后缓慢的乐章形成了鲜明对比。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈskeətsəʊ/",
+      "us": "/ˈskertsoʊ/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "scherzos": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "谐谑曲（一种轻快、幽默或戏谑的音乐体裁；scherzo 的复数）",
+          "en": "plural of scherzo: a light, playful or humorous musical piece, often part of a larger work"
+        },
+        "sentences": [
+          {
+            "en": "The orchestra played two scherzos in the concert.",
+            "role": "basic",
+            "zh": "管弦乐队在音乐会上演奏了两首谐谑曲。"
+          },
+          {
+            "en": "The composer's scherzos are known for their sudden changes of mood and lively rhythms.",
+            "role": "ext",
+            "zh": "这位作曲家的谐谑曲以情绪突变和活泼的节奏而闻名。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈskeətsəʊz/",
+      "us": "/ˈskertsoʊz/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schilling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "先令（奥地利旧货币单位）",
+          "en": "the former basic unit of currency in Austria"
+        },
+        "sentences": [
+          {
+            "en": "The old coin is a schilling from Austria.",
+            "role": "basic",
+            "zh": "这枚旧硬币是奥地利的一先令。"
+          },
+          {
+            "en": "Before the euro was introduced, prices in Austria were often given in schillings.",
+            "role": "ext",
+            "zh": "在欧元引入之前，奥地利的物价常以先令标示。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃɪlɪŋ/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schindler": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "辛德勒（姓氏）",
+          "en": "Schindler, a surname"
+        },
+        "sentences": [
+          {
+            "en": "Mr. Schindler is our new neighbor.",
+            "role": "basic",
+            "zh": "辛德勒先生是我们的新邻居。"
+          },
+          {
+            "en": "The documentary tells the story of Oskar Schindler, who saved many Jewish workers during the Holocaust.",
+            "role": "ext",
+            "zh": "这部纪录片讲述了奥斯卡·辛德勒的故事，他在大屠杀期间拯救了许多犹太工人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃɪndlə/",
+      "us": "/ˈʃɪndlər/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schism": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "分裂；分立（尤指宗教或政治组织的分裂）",
+          "en": "a division or split, especially within a religious or political group"
+        },
+        "sentences": [
+          {
+            "en": "The disagreement caused a schism in the church.",
+            "role": "basic",
+            "zh": "这场分歧导致教会发生了分裂。"
+          },
+          {
+            "en": "The schism between the two factions deepened after the leader's resignation.",
+            "role": "ext",
+            "zh": "领导人辞职后，两个派系之间的分裂进一步加深。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈskɪzəm/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schisms": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "分裂；分歧（尤指组织或宗教团体内部）",
+          "en": "a division or disagreement within a group, especially a religious or political organization"
+        },
+        "sentences": [
+          {
+            "en": "The argument caused a schism in the club.",
+            "role": "basic",
+            "zh": "这场争论在俱乐部内部造成了分裂。"
+          },
+          {
+            "en": "The church split into two groups after a bitter schism over its leadership.",
+            "role": "ext",
+            "zh": "围绕领导权的激烈分歧之后，该教会分裂成了两个团体。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈskɪzəm/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schizo-phrenics": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "精神分裂症患者（复数）",
+          "en": "people who have schizophrenia"
+        },
+        "sentences": [
+          {
+            "en": "The hospital provides care for schizophrenics.",
+            "role": "basic",
+            "zh": "这家医院为精神分裂症患者提供照护。"
+          },
+          {
+            "en": "Some schizophrenics need long-term support to live independently.",
+            "role": "ext",
+            "zh": "一些精神分裂症患者需要长期支持才能独立生活。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌskɪtsəˈfrenɪks/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schizoid": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（人）孤僻冷漠的，情感疏离的；类精神分裂型的",
+          "en": "describing a person who is emotionally detached, cold, or withdrawn; relating to schizoid personality traits"
+        },
+        "sentences": [
+          {
+            "en": "He seemed schizoid and rarely talked to his neighbors.",
+            "role": "basic",
+            "zh": "他显得孤僻冷漠，很少和邻居说话。"
+          },
+          {
+            "en": "The novel portrays a schizoid character who feels disconnected from everyone around him.",
+            "role": "ext",
+            "zh": "这部小说刻画了一个情感疏离、与周围所有人都格格不入的人物。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈskɪtsɔɪd/",
+      "us": "/ˈskɪtˌsɔɪd/"
+    },
+    "topic": "health",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schizophrenia": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "精神分裂症",
+          "en": "a serious mental illness in which a person may lose touch with reality, have false beliefs, or hear voices"
+        },
+        "sentences": [
+          {
+            "en": "Schizophrenia is a serious mental illness.",
+            "role": "basic",
+            "zh": "精神分裂症是一种严重的精神疾病。"
+          },
+          {
+            "en": "Doctors say that early treatment can help people with schizophrenia manage their symptoms.",
+            "role": "ext",
+            "zh": "医生说，早期治疗可以帮助精神分裂症患者控制症状。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌskɪtsəˈfriːniə/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schizophrenic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "精神分裂症的；患精神分裂症的",
+          "en": "relating to schizophrenia or suffering from it"
+        },
+        "sentences": [
+          {
+            "en": "The film shows a schizophrenic man.",
+            "role": "basic",
+            "zh": "这部电影展现了一个患有精神分裂症的男子。"
+          },
+          {
+            "en": "Doctors are studying schizophrenic symptoms in young adults.",
+            "role": "ext",
+            "zh": "医生正在研究年轻成年人的精神分裂症症状。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "精神分裂症患者",
+          "en": "a person who has schizophrenia"
+        },
+        "sentences": [
+          {
+            "en": "The clinic provides support for schizophrenics.",
+            "role": "ext",
+            "zh": "这家诊所为精神分裂症患者提供支持。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌskɪtsəˈfrenɪk/"
+    },
+    "topic": "health",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "schlep": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "费力地携带或搬运；拖曳；艰难地前往",
+          "en": "to carry or move something heavy or awkward with effort; to travel with difficulty"
+        },
+        "sentences": [
+          {
+            "en": "I had to schlep my heavy suitcase up the stairs.",
+            "role": "basic",
+            "zh": "我不得不费力地把沉重的手提箱拖上楼。"
+          },
+          {
+            "en": "Every morning she schleps across town to her new job.",
+            "role": "ext",
+            "zh": "每天早上她都要费劲地穿过城区去新工作地点。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "蠢货；笨蛋；笨手笨脚的人",
+          "en": "a foolish or clumsy person"
+        },
+        "sentences": [
+          {
+            "en": "Don't be such a schlep—just ask for help.",
+            "role": "basic",
+            "zh": "别这么笨手笨脚的——直接请人帮忙吧。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʃlep/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schlepped": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（非正式）费力地搬运；拖着走；慢腾腾地走",
+          "en": "to carry or move something heavy with difficulty; to walk slowly and with effort"
+        },
+        "sentences": [
+          {
+            "en": "She schlepped her heavy suitcase up the stairs.",
+            "role": "basic",
+            "zh": "她费力地把沉重的手提箱拖上了楼梯。"
+          },
+          {
+            "en": "After the meeting, we schlepped all the boxes across the parking lot in the rain.",
+            "role": "ext",
+            "zh": "会议结束后，我们冒雨把所有箱子费力地搬过了停车场。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʃlep/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schlepping": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拖着沉重的东西费力地走；不情愿地搬运或做费劲的事",
+          "en": "carrying something heavy with difficulty; doing a tiring or unpleasant task reluctantly"
+        },
+        "sentences": [
+          {
+            "en": "She is schlepping her heavy suitcase up the stairs.",
+            "role": "basic",
+            "zh": "她正费力地把沉重的手提箱拖上楼梯。"
+          },
+          {
+            "en": "After schlepping all the boxes from the car to the third floor, he was too tired to unpack.",
+            "role": "ext",
+            "zh": "把所有箱子从车里拖到三楼后，他累得没力气拆包了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃlepɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schleps": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拖沓地走；费力地移动",
+          "en": "to walk or move slowly and heavily, often with little energy"
+        },
+        "sentences": [
+          {
+            "en": "He schleps his heavy bag up the stairs every morning.",
+            "role": "basic",
+            "zh": "他每天早上都费力地把沉重的包拖上楼。"
+          },
+          {
+            "en": "After the long meeting, everyone schleps back to the office feeling tired and hungry.",
+            "role": "ext",
+            "zh": "漫长的会议结束后，大家都拖着疲惫又饥饿的身子回到办公室。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʃleps/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schlock": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（电影、流行歌曲或书籍等的）低俗品，庸俗品",
+          "en": "cheap, low-quality entertainment or art, especially films, music, or books"
+        },
+        "sentences": [
+          {
+            "en": "The movie is just schlock, but it is fun to watch.",
+            "role": "basic",
+            "zh": "这部电影只是低俗之作，但看着挺有趣。"
+          },
+          {
+            "en": "Critics dismissed the novel as schlock, yet readers bought millions of copies.",
+            "role": "ext",
+            "zh": "评论家把这部小说贬为庸俗之作，但读者却买了几百万本。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ʃlɒk/",
+      "us": "/ʃlɑk/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schmaltz": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（戏剧、电影或书籍中）过分感伤，煽情",
+          "en": "excessive sentimentality, especially in a film, book, or piece of music"
+        },
+        "sentences": [
+          {
+            "en": "The movie is full of schmaltz and makes everyone cry.",
+            "role": "basic",
+            "zh": "这部电影充满煽情桥段，让每个人都哭了。"
+          },
+          {
+            "en": "Critics dismissed the novel as pure schmaltz, but readers loved its emotional warmth.",
+            "role": "ext",
+            "zh": "评论家认为这部小说纯粹是煽情之作，但读者却喜爱它带来的情感温暖。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ʃmɔːlts/",
+      "us": "/ʃmɑːlts/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schmaltzy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "过分甜腻的；煽情的；做作的",
+          "en": "excessively sentimental or sweet in an artificial way"
+        },
+        "sentences": [
+          {
+            "en": "The movie's ending was too schmaltzy for me.",
+            "role": "basic",
+            "zh": "这部电影的结尾对我来说太煽情了。"
+          },
+          {
+            "en": "Critics dismissed the novel as schmaltzy, but many readers found its emotional scenes genuinely moving.",
+            "role": "ext",
+            "zh": "评论家认为这部小说过于煽情，但许多读者觉得其中的情感场景确实感人。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃmɒltzi/",
+      "us": "/ˈʃmɑːltsi/"
+    },
+    "topic": "arts",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schmooze": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "闲谈；闲聊（尤指为建立关系或谋取好处）",
+          "en": "to talk informally with someone, especially to build a relationship or gain an advantage"
+        },
+        "sentences": [
+          {
+            "en": "She likes to schmooze with her neighbors.",
+            "role": "basic",
+            "zh": "她喜欢和邻居们闲聊。"
+          },
+          {
+            "en": "At the conference, he spent the whole evening schmoozing with potential clients.",
+            "role": "ext",
+            "zh": "在会议上，他整晚都在和潜在客户闲聊拉关系。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʃmuːz/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schmoozed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "闲聊；攀谈（尤指为建立社交或商业关系）",
+          "en": "to talk in a friendly, informal way, especially to gain social or business advantage"
+        },
+        "sentences": [
+          {
+            "en": "She schmoozed with the guests at the party.",
+            "role": "basic",
+            "zh": "她在聚会上和客人们闲聊攀谈。"
+          },
+          {
+            "en": "At the conference, he schmoozed with potential clients during the coffee break.",
+            "role": "ext",
+            "zh": "在会议上，他利用茶歇时间和潜在客户攀谈。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈskuːmzd/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schmoozes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "闲谈；聊天（非正式，尤指为了建立商业或社交关系）",
+          "en": "to talk informally with people, especially in order to build business or social relationships"
+        },
+        "sentences": [
+          {
+            "en": "She schmoozes with clients at every company party.",
+            "role": "basic",
+            "zh": "她在每次公司聚会上都和客户闲聊。"
+          },
+          {
+            "en": "Before the conference, he schmoozes with potential investors over coffee, hoping to leave a good impression.",
+            "role": "ext",
+            "zh": "会议开始前，他一边喝咖啡一边和潜在投资者闲聊，希望留下好印象。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃmuːzɪz/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schmoozing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "闲聊；套近乎（尤指为建立关系或谋取好处而进行的交谈）",
+          "en": "the act of talking in a friendly, informal way, especially to gain advantage or build relationships"
+        },
+        "sentences": [
+          {
+            "en": "He spent the evening schmoozing with his new colleagues.",
+            "role": "basic",
+            "zh": "他整晚都在和新同事闲聊套近乎。"
+          },
+          {
+            "en": "Successful salespeople often rely on schmoozing at conferences to build useful contacts.",
+            "role": "ext",
+            "zh": "成功的销售人员常常依靠在会议上与人闲聊来建立有用的人脉。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈʃmuːzɪŋ/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schnapps": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指用马铃薯或水果酿制的）烈酒",
+          "en": "a strong alcoholic drink, especially one made from potatoes or fruit"
+        },
+        "sentences": [
+          {
+            "en": "He drank a small glass of schnapps after dinner.",
+            "role": "basic",
+            "zh": "晚饭后他喝了一小杯烈酒。"
+          },
+          {
+            "en": "In some European countries, schnapps is often served chilled as a digestif.",
+            "role": "ext",
+            "zh": "在一些欧洲国家，烈酒常被冰镇后作为餐后酒饮用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ʃnæps/",
+      "us": "/ʃnɑːps/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "scholar": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "学者",
+          "en": "a person who studies a subject deeply and has expert knowledge of it"
+        },
+        "sentences": [
+          {
+            "en": "The scholar spent years studying old books.",
+            "role": "basic",
+            "zh": "这位学者花了多年时间研究古书。"
+          },
+          {
+            "en": "Scholars increasingly argue that access to early education can reduce social inequality over the long term.",
+            "role": "ext",
+            "zh": "越来越多学者认为，获得早期教育的机会能够长期减少社会不平等。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈskɒlə(r)/",
+      "us": "/ˈskɑːlər/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "scholarly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "学术性的；学者派头的",
+          "en": "relating to serious academic study, or typical of a scholar"
+        },
+        "sentences": [
+          {
+            "en": "She wrote a scholarly article about ancient China.",
+            "role": "basic",
+            "zh": "她写了一篇关于古代中国的学术文章。"
+          },
+          {
+            "en": "The professor's scholarly approach to the topic impressed the students.",
+            "role": "ext",
+            "zh": "教授对这个课题的严谨学术态度给学生留下了深刻印象。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈskɒləli/",
+      "us": "/ˈskɑːlərli/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "scholars": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "学者（scholar 的复数）",
+          "en": "people who study a subject deeply, especially at a university"
+        },
+        "sentences": [
+          {
+            "en": "The scholars are reading old books in the library.",
+            "role": "basic",
+            "zh": "这些学者正在图书馆里读古书。"
+          },
+          {
+            "en": "Several scholars from different countries met to discuss the history of the city.",
+            "role": "ext",
+            "zh": "几位来自不同国家的学者聚在一起讨论这座城市的历史。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈskɒləz/",
+      "us": "/ˈskɑːlərz/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "scholarship": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "奖学金",
+          "en": "money awarded to help pay for education"
+        },
+        "sentences": [
+          {
+            "en": "She won a scholarship to study music.",
+            "role": "basic",
+            "zh": "她获得了一笔奖学金去学习音乐。"
+          },
+          {
+            "en": "Universities should offer more scholarships to talented applicants from families with limited financial resources.",
+            "role": "ext",
+            "zh": "大学应为经济条件有限的家庭中有才华的申请者提供更多奖学金。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈskɒləʃɪp/",
+      "us": "/ˈskɑːlərʃɪp/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "scholarships": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "奖学金（scholarship 的复数）",
+          "en": "money given to a student to help pay for their education"
+        },
+        "sentences": [
+          {
+            "en": "Many students apply for scholarships to pay for college.",
+            "role": "basic",
+            "zh": "许多学生申请奖学金来支付大学费用。"
+          },
+          {
+            "en": "She received two scholarships, which covered most of her tuition and living costs.",
+            "role": "ext",
+            "zh": "她获得了两项奖学金，足以支付大部分学费和生活费。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈskɒləʃɪp/",
+      "us": "/ˈskɑːlərʃɪp/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "scholastic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "学校的；学业的；学术的",
+          "en": "relating to schools, education, or academic study"
+        },
+        "sentences": [
+          {
+            "en": "Scholastic activities help students learn outside the classroom.",
+            "role": "basic",
+            "zh": "学校活动帮助学生在课堂之外学习。"
+          },
+          {
+            "en": "Her scholastic performance improved after she joined a study group.",
+            "role": "ext",
+            "zh": "加入学习小组后，她的学业表现有所提高。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/skəˈlæstɪk/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "scholastically": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在学业上；学术上",
+          "en": "in a way that relates to school or academic study"
+        },
+        "sentences": [
+          {
+            "en": "She is doing well scholastically.",
+            "role": "basic",
+            "zh": "她在学业上表现很好。"
+          },
+          {
+            "en": "Although he struggled socially at first, he soon began to succeed scholastically.",
+            "role": "ext",
+            "zh": "尽管他起初在社交方面有些困难，但很快就在学业上取得了成功。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/skəˈlæstɪkli/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "school": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "学校",
+          "en": "a place where children go to learn"
+        },
+        "sentences": [
+          {
+            "en": "Our school has a big yard.",
+            "role": "basic",
+            "zh": "我们学校有一个大院子。"
+          },
+          {
+            "en": "Every school should provide opportunities for students to develop practical skills alongside their academic knowledge.",
+            "role": "ext",
+            "zh": "每所学校都应提供机会，让学生在学习学科知识的同时培养实践技能。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/skuːl/"
+    },
+    "topic": "education",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "school-leaver": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "离校生（尤指刚完成学业、准备就业或继续升学的中学毕业生）",
+          "en": "a young person who has just left school, especially after finishing secondary education"
+        },
+        "sentences": [
+          {
+            "en": "As a school-leaver, Tom is looking for his first job.",
+            "role": "basic",
+            "zh": "作为一名刚离校的毕业生，汤姆正在找他的第一份工作。"
+          },
+          {
+            "en": "Many school-leavers choose to take a gap year before starting university or work.",
+            "role": "ext",
+            "zh": "许多中学毕业生选择在升大学或工作前休学一年。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈskuːl liːvə(r)/",
+      "us": "/ˈskuːl liːvər/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schoolbag": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "书包",
+          "en": "a bag used for carrying books and other things to school"
+        },
+        "sentences": [
+          {
+            "en": "My schoolbag is heavy.",
+            "role": "basic",
+            "zh": "我的书包很重。"
+          },
+          {
+            "en": "She put her notebook and pencils into her schoolbag before leaving home.",
+            "role": "ext",
+            "zh": "她出门前把笔记本和铅笔放进了书包里。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈskuːlbæɡ/",
+      "us": "/ˈskuːlˌbæɡ/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "schoolbags": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "书包",
+          "en": "a bag used for carrying books and school supplies"
+        },
+        "sentences": [
+          {
+            "en": "My schoolbag is blue.",
+            "role": "basic",
+            "zh": "我的书包是蓝色的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈskuːlbæɡ/"
+    },
+    "topic": "education",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schoolbook": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "教科书；课本",
+          "en": "a book used for studying a subject at school"
+        },
+        "sentences": [
+          {
+            "en": "I left my schoolbook at home.",
+            "role": "basic",
+            "zh": "我把课本忘在家里了。"
+          },
+          {
+            "en": "The teacher asked us to open our schoolbooks to page ten.",
+            "role": "ext",
+            "zh": "老师让我们把课本翻到第十页。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈskuːlbʊk/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schoolbooks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "教科书；课本（schoolbook 的复数）",
+          "en": "books used for studying at school"
+        },
+        "sentences": [
+          {
+            "en": "The students put their schoolbooks in their bags.",
+            "role": "basic",
+            "zh": "学生们把课本放进书包里。"
+          },
+          {
+            "en": "Before the new term began, the school asked parents to buy the required schoolbooks.",
+            "role": "ext",
+            "zh": "新学期开始前，学校要求家长购买所需的课本。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈskuːlbʊks/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schoolboy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "男学生",
+          "en": "a boy who attends school"
+        },
+        "sentences": [
+          {
+            "en": "The schoolboy is reading a book.",
+            "role": "basic",
+            "zh": "那个男学生正在读书。"
+          },
+          {
+            "en": "A schoolboy in a blue uniform helped the old man carry his bag.",
+            "role": "ext",
+            "zh": "一个穿蓝色校服的男学生帮那位老人提包。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈskuːlbɔɪ/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schoolboys": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "男生们，男学生（schoolboy 的复数）",
+          "en": "boys who attend school; male students"
+        },
+        "sentences": [
+          {
+            "en": "The schoolboys are playing football in the playground.",
+            "role": "basic",
+            "zh": "男生们正在操场上踢足球。"
+          },
+          {
+            "en": "A group of schoolboys waited at the bus stop, talking loudly about the match.",
+            "role": "ext",
+            "zh": "一群男学生在公交站等着，大声谈论着那场比赛。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈskuːlbɔɪz/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schoolchild": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "学童；小学生",
+          "en": "a child who attends school"
+        },
+        "sentences": [
+          {
+            "en": "Every schoolchild must wear a uniform.",
+            "role": "basic",
+            "zh": "每个学童都必须穿校服。"
+          },
+          {
+            "en": "The program aims to improve literacy among schoolchildren in rural areas.",
+            "role": "ext",
+            "zh": "该项目旨在提高农村地区学童的读写能力。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈskuːltʃaɪld/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "book:mse-ket"
+  },
+  "schoolchildren": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "学童；中小学生（schoolchild 的复数）",
+          "en": "children who attend school"
+        },
+        "sentences": [
+          {
+            "en": "The schoolchildren are waiting for the bus.",
+            "role": "basic",
+            "zh": "这些学童正在等公交车。"
+          },
+          {
+            "en": "Every morning, hundreds of schoolchildren walk along this road to get to class.",
+            "role": "ext",
+            "zh": "每天早上，数百名中小学生沿着这条路步行去上课。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈskuːltʃɪldrən/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schooldays": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "学生时代；上学时期",
+          "en": "the period of time when someone is at school"
+        },
+        "sentences": [
+          {
+            "en": "My schooldays were happy and busy.",
+            "role": "basic",
+            "zh": "我的学生时代快乐而忙碌。"
+          },
+          {
+            "en": "She often talks about her schooldays with her old classmates.",
+            "role": "ext",
+            "zh": "她经常和老同学谈起自己的学生时代。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈskuːldeɪz/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schooled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "受过教育的；受过训练的",
+          "en": "having been educated or trained in a particular way or subject"
+        },
+        "sentences": [
+          {
+            "en": "She was schooled at home by her parents.",
+            "role": "basic",
+            "zh": "她在家由父母教育。"
+          },
+          {
+            "en": "Having been schooled in classical music, he found jazz surprisingly difficult to play.",
+            "role": "ext",
+            "zh": "由于受过古典音乐训练，他发现爵士乐演奏起来出奇地难。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "教育；训练（school 的过去式和过去分词）",
+          "en": "past tense and past participle of school; to educate or train someone"
+        },
+        "sentences": [
+          {
+            "en": "The coach schooled the young players in basic teamwork.",
+            "role": "basic",
+            "zh": "教练训练年轻球员基本的团队合作。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/skuːld/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schoolgirl": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "女学生",
+          "en": "a girl who attends school"
+        },
+        "sentences": [
+          {
+            "en": "The schoolgirl is reading a book.",
+            "role": "basic",
+            "zh": "这个女学生正在读书。"
+          },
+          {
+            "en": "A schoolgirl in a blue uniform helped the old man carry his bag.",
+            "role": "ext",
+            "zh": "一名穿蓝色校服的女学生帮那位老人提包。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈskuːlɡɜːl/",
+      "us": "/ˈskuːlɡɜːrl/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schoolgirls": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "女学生（schoolgirl 的复数）",
+          "en": "girls who attend school"
+        },
+        "sentences": [
+          {
+            "en": "The schoolgirls are walking to school together.",
+            "role": "basic",
+            "zh": "这些女学生正一起步行去学校。"
+          },
+          {
+            "en": "Several schoolgirls from the local high school volunteered to help at the community library.",
+            "role": "ext",
+            "zh": "当地高中的几名女学生自愿到社区图书馆帮忙。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈskuːlɡɜːlz/",
+      "us": "/ˈskuːlɡɜːrlz/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schoolhouse": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指旧时乡村学校的）校舍；校舍",
+          "en": "a building used as a school, especially a small one in the past"
+        },
+        "sentences": [
+          {
+            "en": "The old schoolhouse stands at the end of the road.",
+            "role": "basic",
+            "zh": "那座旧校舍坐落在路的尽头。"
+          },
+          {
+            "en": "The village schoolhouse, built in 1920, has been turned into a small museum.",
+            "role": "ext",
+            "zh": "这座建于1920年的乡村校舍已被改造成一座小型博物馆。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈskuːlhaʊs/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schoolhouses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "校舍；学校建筑（schoolhouse 的复数形式）",
+          "en": "school buildings, especially small or old ones used for teaching"
+        },
+        "sentences": [
+          {
+            "en": "The village has two old schoolhouses.",
+            "role": "basic",
+            "zh": "这个村子有两座旧校舍。"
+          },
+          {
+            "en": "Many rural schoolhouses have been turned into community centers.",
+            "role": "ext",
+            "zh": "许多乡村校舍已被改造成社区中心。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈskuːlhaʊzɪz/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schooling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "学校教育",
+          "en": "Education received at school."
+        },
+        "sentences": [
+          {
+            "en": "My grandmother finished her schooling in a small village.",
+            "role": "basic",
+            "zh": "我祖母在一个小村庄完成了学业。"
+          },
+          {
+            "en": "Providing free schooling can reduce inequality by giving children from disadvantaged backgrounds better opportunities.",
+            "role": "ext",
+            "zh": "提供免费学校教育能为弱势家庭的儿童创造更好的机会，从而减少不平等。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈskuːlɪŋ/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "word-atlas"
+  },
+  "schoolmaster": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "男校长；男教师",
+          "en": "a male schoolteacher or headteacher, especially in the past"
+        },
+        "sentences": [
+          {
+            "en": "The schoolmaster taught us English.",
+            "role": "basic",
+            "zh": "这位男教师教我们英语。"
+          },
+          {
+            "en": "In the old story, the strict schoolmaster was respected by everyone in the village.",
+            "role": "ext",
+            "zh": "在那个古老的故事里，严厉的男校长受到村里每个人的尊敬。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈskuːlmɑːstə(r)/",
+      "us": "/ˈskuːlmæstər/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schoolmasters": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "男校长；男教师（schoolmaster 的复数）",
+          "en": "male schoolteachers or headmasters (plural of schoolmaster)"
+        },
+        "sentences": [
+          {
+            "en": "The schoolmasters met in the hall to discuss the new rules.",
+            "role": "basic",
+            "zh": "男校长们在礼堂开会讨论新规定。"
+          },
+          {
+            "en": "In the past, schoolmasters were often strict and expected students to be silent in class.",
+            "role": "ext",
+            "zh": "过去，男教师们往往很严格，要求学生上课时保持安静。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈskuːlmɑːstəz/",
+      "us": "/ˈskuːlmæstərz/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schoolmate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "同学；校友",
+          "en": "a person who attends or attended the same school as you"
+        },
+        "sentences": [
+          {
+            "en": "My schoolmate helped me with my homework.",
+            "role": "basic",
+            "zh": "我的同学帮我做了作业。"
+          },
+          {
+            "en": "She met an old schoolmate at the reunion and they talked for hours.",
+            "role": "ext",
+            "zh": "她在聚会上遇到了一位老同学，他们聊了好几个小时。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈskuːlmeɪt/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "schoolmates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "同学（schoolmate 的复数）",
+          "en": "people who attend or attended the same school as you"
+        },
+        "sentences": [
+          {
+            "en": "My schoolmates are very friendly.",
+            "role": "basic",
+            "zh": "我的同学们很友好。"
+          },
+          {
+            "en": "After the reunion, I realized how much my old schoolmates had changed.",
+            "role": "ext",
+            "zh": "聚会之后，我意识到老同学们变化有多大。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈskuːlmeɪt/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schoolmistress": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（中、小学的）女教师",
+          "en": "a female teacher, especially at a school"
+        },
+        "sentences": [
+          {
+            "en": "Our schoolmistress is very kind to the children.",
+            "role": "basic",
+            "zh": "我们的女老师对孩子们很和蔼。"
+          },
+          {
+            "en": "The old schoolmistress had taught in the village for over thirty years.",
+            "role": "ext",
+            "zh": "这位年长的女教师已经在村里教了三十多年书。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈskuːlmɪstrəs/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schoolmistresses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "女校长（schoolmistress 的复数形式，尤指旧时中小学女校长）",
+          "en": "plural of schoolmistress: women who were head teachers, especially in the past"
+        },
+        "sentences": [
+          {
+            "en": "The schoolmistresses met in the office after class.",
+            "role": "basic",
+            "zh": "女校长们下课后在办公室见面。"
+          },
+          {
+            "en": "In the old novel, two schoolmistresses ran a small school for girls.",
+            "role": "ext",
+            "zh": "在那部旧小说里，两位女校长经营着一所女子小学校。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈskuːlmɪstrəsɪz/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schoolroom": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指小学校里唯一的）教室",
+          "en": "a classroom, especially the only classroom in a small school"
+        },
+        "sentences": [
+          {
+            "en": "The schoolroom was small but very clean.",
+            "role": "basic",
+            "zh": "这间教室很小，但非常干净。"
+          },
+          {
+            "en": "After the bell rang, the children hurried back into the schoolroom and took their seats.",
+            "role": "ext",
+            "zh": "铃声响过后，孩子们急忙回到教室，坐到自己的座位上。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈskuːlruːm/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schoolrooms": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "教室（schoolroom 的复数）",
+          "en": "rooms in a school where classes are taught; classrooms"
+        },
+        "sentences": [
+          {
+            "en": "The schoolrooms are clean and bright.",
+            "role": "basic",
+            "zh": "这些教室干净又明亮。"
+          },
+          {
+            "en": "During the summer holiday, workers repaired several schoolrooms before the new term began.",
+            "role": "ext",
+            "zh": "暑假期间，工人们在开学前修缮了几间教室。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈskuːlruːm/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schools": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "学校（school 的复数）；学院；学派；鱼群",
+          "en": "plural of school: places where children are educated; also colleges, groups of thinkers, or groups of fish"
+        },
+        "sentences": [
+          {
+            "en": "There are three schools in our town.",
+            "role": "basic",
+            "zh": "我们镇上有三所学校。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/skuːlz/"
+    },
+    "topic": "education",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schoolteacher": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（中、小学）教师",
+          "en": "a teacher who works in a school, especially a primary or secondary school"
+        },
+        "sentences": [
+          {
+            "en": "My aunt is a schoolteacher.",
+            "role": "basic",
+            "zh": "我姑姑是一名中小学教师。"
+          },
+          {
+            "en": "As a schoolteacher, she spends much of her evening preparing lessons for the next day.",
+            "role": "ext",
+            "zh": "作为一名中小学教师，她晚上大部分时间都在为第二天备课。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈskuːltiːtʃə(r)/",
+      "us": "/ˈskuːltiːtʃər/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schoolteachers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "学校教师（schoolteacher 的复数形式）",
+          "en": "teachers who work in schools (plural of schoolteacher)"
+        },
+        "sentences": [
+          {
+            "en": "The schoolteachers are very kind to the children.",
+            "role": "basic",
+            "zh": "这些学校教师对孩子们非常和蔼。"
+          },
+          {
+            "en": "Many schoolteachers in the area have asked for more training to help students with special needs.",
+            "role": "ext",
+            "zh": "该地区的许多学校教师要求接受更多培训，以帮助有特殊需求的学生。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈskuːlˌtiːtʃəz/",
+      "us": "/ˈskuːlˌtiːtʃərz/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schoolwork": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "功课；学业",
+          "en": "work that is done in schools or as homework"
+        },
+        "sentences": [
+          {
+            "en": "Finish your schoolwork before you play.",
+            "role": "basic",
+            "zh": "玩之前先把功课做完。"
+          },
+          {
+            "en": "She spends two hours every evening on her schoolwork.",
+            "role": "ext",
+            "zh": "她每天晚上花两个小时做功课。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈskuːlwɜːk/",
+      "us": "/ˈskuːlwɜːrk/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "schoolyard": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "校园；学校操场",
+          "en": "the outdoor area around or belonging to a school, especially where students play"
+        },
+        "sentences": [
+          {
+            "en": "The children are playing in the schoolyard.",
+            "role": "basic",
+            "zh": "孩子们正在学校操场上玩耍。"
+          },
+          {
+            "en": "After the bell rang, students hurried across the schoolyard to their classrooms.",
+            "role": "ext",
+            "zh": "铃声响后，学生们匆匆穿过校园赶往教室。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈskuːljɑːd/",
+      "us": "/ˈskuːljɑːrd/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schoolyards": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "校园操场（复数）",
+          "en": "the outdoor areas of schools where students play or gather"
+        },
+        "sentences": [
+          {
+            "en": "The schoolyards are clean after the students finish cleaning.",
+            "role": "basic",
+            "zh": "学生们打扫完后，校园操场很干净。"
+          },
+          {
+            "en": "Many schoolyards in the city have been redesigned to include gardens and safe play areas.",
+            "role": "ext",
+            "zh": "城市里的许多校园操场已被重新设计，加入了花园和安全的游乐区域。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈskuːljɑːdz/",
+      "us": "/ˈskuːljɑːrdz/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schooner": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "纵帆船；雪利酒杯；大啤酒杯",
+          "en": "a sailing ship with two or more masts and fore-and-aft sails; a tall glass for sherry; a large beer glass"
+        },
+        "sentences": [
+          {
+            "en": "The old schooner sailed slowly into the harbor.",
+            "role": "basic",
+            "zh": "那艘旧纵帆船缓缓驶入港口。"
+          },
+          {
+            "en": "After the storm, the crew repaired the schooner's sails before continuing their voyage.",
+            "role": "ext",
+            "zh": "风暴过后，船员们修补了纵帆船的帆，然后继续航行。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈskuːnə(r)/",
+      "us": "/ˈskuːnɚ/"
+    },
+    "topic": "travel",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schooners": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "纵帆船（通常有两根或以上桅杆）",
+          "en": "a sailing ship with sails set along the length of its masts, usually having two or more masts"
+        },
+        "sentences": [
+          {
+            "en": "The harbor was full of old schooners.",
+            "role": "basic",
+            "zh": "港口里停满了古老的纵帆船。"
+          },
+          {
+            "en": "Before steamships became common, schooners carried goods along the coast.",
+            "role": "ext",
+            "zh": "在蒸汽船普及之前，纵帆船沿着海岸运送货物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈskuːnəz/",
+      "us": "/ˈskuːnərz/"
+    },
+    "topic": "travel",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schopenhauer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "叔本华（德国哲学家）",
+          "en": "Arthur Schopenhauer, a German philosopher known for his pessimistic philosophy"
+        },
+        "sentences": [
+          {
+            "en": "Schopenhauer was a German philosopher.",
+            "role": "basic",
+            "zh": "叔本华是一位德国哲学家。"
+          },
+          {
+            "en": "In his essay, the student argued that Schopenhauer's view of human desire still offers a useful way to think about modern consumer culture.",
+            "role": "ext",
+            "zh": "在这篇文章中，这名学生认为，叔本华关于人类欲望的观点仍能为思考现代消费文化提供有用的视角。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃəʊpənhaʊə/",
+      "us": "/ˈʃoʊpənhaʊər/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schtick": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（表演者的）招牌滑稽动作；噱头",
+          "en": "a performer's characteristic comic routine or gimmick"
+        },
+        "sentences": [
+          {
+            "en": "The comedian's schtick always makes the audience laugh.",
+            "role": "basic",
+            "zh": "这位喜剧演员的招牌滑稽表演总能让观众发笑。"
+          },
+          {
+            "en": "Although his schtick feels a little old-fashioned, it still works well with a live audience.",
+            "role": "ext",
+            "zh": "尽管他的招牌噱头有点过时，但在现场观众面前仍然很奏效。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʃtɪk/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schticks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（表演中的）固定套路；拿手噱头",
+          "en": "a repeated comic routine or characteristic trick used by a performer"
+        },
+        "sentences": [
+          {
+            "en": "The comedian's shtick makes the audience laugh every time.",
+            "role": "basic",
+            "zh": "这位喜剧演员的拿手噱头每次都能让观众发笑。"
+          },
+          {
+            "en": "After years on stage, his shtick began to feel predictable, so he decided to rewrite his act.",
+            "role": "ext",
+            "zh": "在舞台上表演多年后，他的固定套路开始显得可预测，于是他决定重写自己的节目。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʃtɪk/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schubert": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "舒伯特（奥地利作曲家）",
+          "en": "Schubert, an Austrian composer"
+        },
+        "sentences": [
+          {
+            "en": "Schubert wrote many beautiful songs.",
+            "role": "basic",
+            "zh": "舒伯特创作了许多优美的歌曲。"
+          },
+          {
+            "en": "Many music students study Schubert's songs to understand his style.",
+            "role": "ext",
+            "zh": "许多音乐学生学习舒伯特的歌曲，以理解他的风格。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃuːbət/",
+      "us": "/ˈʃubərt/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schwa": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "非重读央元音；混元音",
+          "en": "a vowel sound in the middle of the mouth, often used for unstressed syllables in English"
+        },
+        "sentences": [
+          {
+            "en": "The word \"about\" begins with a schwa.",
+            "role": "basic",
+            "zh": "单词“about”以非重读央元音开头。"
+          },
+          {
+            "en": "In many English words, an unstressed vowel is pronounced as a schwa, which can make spelling harder for learners.",
+            "role": "ext",
+            "zh": "在许多英语单词中，非重读元音会读作非重读央元音，这会让学习者觉得拼写更难。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʃwɑː/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "schwas": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "schwa 的复数；非重读音节中的中性元音（央元音）",
+          "en": "plural of schwa: the neutral vowel sound in an unstressed syllable"
+        },
+        "sentences": [
+          {
+            "en": "Many English words contain schwas in their unstressed syllables.",
+            "role": "basic",
+            "zh": "许多英语单词的非重读音节中含有中性元音。"
+          },
+          {
+            "en": "In rapid speech, schwas often replace fuller vowel sounds, making the pronunciation less distinct.",
+            "role": "ext",
+            "zh": "在快速语流中，中性元音常替代较完整的元音，使发音变得不那么清晰。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʃwɒz/",
+      "us": "/ˈʃwɑːz/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

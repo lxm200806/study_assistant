@@ -1,0 +1,93 @@
+{
+  "haul in": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拉入；拉进；拖入",
+          "en": "to pull or drag something into a place"
+        },
+        "sentences": [
+          {
+            "en": "The fishermen hauled in the heavy net.",
+            "role": "basic",
+            "zh": "渔民们把沉重的渔网拉了上来。"
+          },
+          {
+            "en": "After a long struggle, the crew finally hauled in the anchor and set sail.",
+            "role": "ext",
+            "zh": "经过一番努力，船员们终于把锚拉了上来，然后起航了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/hɔːl ɪn/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "haul out": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拖出；把（船）拖上岸",
+          "en": "to pull or drag something out, especially a boat out of the water"
+        },
+        "sentences": [
+          {
+            "en": "The workers hauled out the heavy box.",
+            "role": "basic",
+            "zh": "工人们把那个重箱子拖了出来。"
+          },
+          {
+            "en": "After the storm, the fishermen hauled out their boat and checked it for damage.",
+            "role": "ext",
+            "zh": "暴风雨过后，渔民们把船拖上岸，检查它有没有损坏。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/hɔːl aʊt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "haute couture": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "高级时装设计与制作；高级时装",
+          "en": "the design and production of expensive, made-to-measure clothes by leading fashion houses"
+        },
+        "sentences": [
+          {
+            "en": "She works in haute couture in Paris.",
+            "role": "basic",
+            "zh": "她在巴黎从事高级时装工作。"
+          },
+          {
+            "en": "The exhibition traces the history of haute couture from the nineteenth century to the present.",
+            "role": "ext",
+            "zh": "该展览追溯了高级时装从19世纪至今的历史。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌəʊt kuˈtjʊə(r)/",
+      "us": "/ˌoʊt kuˈtʊr/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

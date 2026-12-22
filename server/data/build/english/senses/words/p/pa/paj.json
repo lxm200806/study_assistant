@@ -1,0 +1,65 @@
+{
+  "pajama": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "睡衣（常作复数 pajamas）",
+          "en": "a loose piece of clothing worn for sleeping, usually as a pair of top and trousers"
+        },
+        "sentences": [
+          {
+            "en": "I wear my pajamas to bed every night.",
+            "role": "basic",
+            "zh": "我每天晚上都穿着睡衣睡觉。"
+          },
+          {
+            "en": "After a long flight, she changed into her pajamas and went straight to sleep.",
+            "role": "ext",
+            "zh": "长途飞行后，她换上睡衣就直接睡了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/pəˈdʒɑːmə/",
+      "us": "/pəˈdʒæmə/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pajamas": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "睡衣（尤指成套的宽松睡衣裤）",
+          "en": "loose clothes worn for sleeping, especially a set of top and trousers"
+        },
+        "sentences": [
+          {
+            "en": "I put on my pajamas at night.",
+            "role": "basic",
+            "zh": "我晚上穿上睡衣。"
+          },
+          {
+            "en": "She packed a pair of pajamas for the hotel stay.",
+            "role": "ext",
+            "zh": "她为住酒店带了一套睡衣。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/pəˈdʒɑːməz/",
+      "us": "/pəˈdʒæməz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  }
+}

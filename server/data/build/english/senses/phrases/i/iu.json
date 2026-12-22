@@ -1,0 +1,94 @@
+{
+  "i understand your worries, but ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我理解你的担心，但是……",
+          "en": "used to acknowledge someone's concern before introducing a different view or point"
+        },
+        "sentences": [
+          {
+            "en": "I understand your worries, but we still need to make a decision today.",
+            "role": "basic",
+            "zh": "我理解你的担心，但我们今天还是需要做出决定。"
+          },
+          {
+            "en": "I understand your worries, but if we delay the project any longer, we may lose the client.",
+            "role": "ext",
+            "zh": "我理解你的担心，但如果我们再拖延这个项目，可能会失去这位客户。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪ ˌʌndəˈstænd jɔː ˈwʌriz, bʌt/",
+      "us": "/aɪ ˌʌndərˈstænd jʊr ˈwɜːriz, bʌt/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i understand.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我明白。",
+          "en": "used to say that you understand what someone has said or explained"
+        },
+        "sentences": [
+          {
+            "en": "I understand. You need more time.",
+            "role": "basic",
+            "zh": "我明白。你需要更多时间。"
+          },
+          {
+            "en": "I understand why you were upset, but we still need to talk about what happened.",
+            "role": "ext",
+            "zh": "我明白你为什么难过，但我们还是需要谈谈发生了什么。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪ ˌʌndəˈstænd/",
+      "us": "/aɪ ˌʌndərˈstænd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "iucn red list of threatened species": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "世界自然保护联盟濒危物种红色名录",
+          "en": "a global list maintained by the IUCN that assesses the extinction risk of species"
+        },
+        "sentences": [
+          {
+            "en": "The IUCN Red List of Threatened Species includes many animals and plants.",
+            "role": "basic",
+            "zh": "世界自然保护联盟濒危物种红色名录收录了许多动物和植物。"
+          },
+          {
+            "en": "Scientists use the IUCN Red List of Threatened Species to decide which species need urgent protection.",
+            "role": "ext",
+            "zh": "科学家利用世界自然保护联盟濒危物种红色名录来判断哪些物种需要紧急保护。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌaɪ juː siː ˈen red lɪst əv ˈθretnd ˈspiːʃiːz/"
+    },
+    "topic": "environment",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

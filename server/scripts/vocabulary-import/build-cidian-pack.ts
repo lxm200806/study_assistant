@@ -4,11 +4,19 @@ import {
   ENGLISH_BUILD,
   ENGLISH_RUNTIME,
   ENGLISH_SENSES_BUILD,
-  ENGLISH_SENSES_RUNTIME
+  ENGLISH_SENSES_RUNTIME,
+  ENGLISH_SYLLABLES_BUILD,
+  ENGLISH_SYLLABLES_RUNTIME
 } from '../../src/data/paths'
 import { bookTestUnitsSourcePath, listBookSourceFiles } from '../../src/data/vocabulary/book-layout'
 import {
+  clearSyllableCache,
+  loadSourceSyllables,
+  syllableShardKey
+} from '../../src/data/vocabulary/syllables'
+import {
   clearSensesCache,
+  listShardFiles,
   loadSourceSenses,
   saveRuntimeShards,
   senseShardKey,
@@ -67,10 +75,11 @@ function syncRuntimeCompanions(): void {
 const RUNTIME_SENSES_README = `# 英文运行时词典发布包
 
 本目录由 \`cd server && npm run cidian:build\` 自动生成，禁止手工修改。
-完整词典源在 \`server/data/build/english/senses/\`。
+完整词典源在 \`server/data/build/english/senses/\`，按 words / phrases / letters 分类维护。
 
 - 只包含词书维护源与 heteronyms 实际引用的词条。
-- 生成时使用紧凑 JSON，\`kind\` 在读取时由拼写规则计算。
+- 运行时保持按首字母的扁平分片，词义读取仍是 O(1) 查表。
+- 词性写法归一，\`kind\` 在读取时由拼写规则计算，不存盘。
 - 服务端通过 \`loadGlobalSenses()\` / \`lookupSense()\` / \`loadSenseHeads()\` 读取本目录。
 - 修改源词典、词书源或引用关系后，运行 \`npm run english:build\` 重建。
 `
@@ -79,15 +88,106 @@ function writeRuntimeSensesReadme(): void {
   fs.writeFileSync(path.join(ENGLISH_SENSES_RUNTIME, 'README.md'), RUNTIME_SENSES_README)
 }
 
+function syncRuntimePhonics(): void {
+  const sourceDir = path.join(ENGLISH_SENSES_BUILD, 'phonics')
+  const targetDir = path.join(ENGLISH_RUNTIME, 'phonics')
+  const phonemesFile = path.join(sourceDir, 'phonemes.json')
+  const combinationsFile = path.join(sourceDir, 'letter-combinations.json')
+  if (!fs.existsSync(phonemesFile) || !fs.existsSync(combinationsFile)) {
+    throw new Error('缺少自然拼读源文件: ' + sourceDir)
+  }
+  const phonemes = JSON.parse(fs.readFileSync(phonemesFile, 'utf-8')) as Record<string, unknown>
+  const combinations = JSON.parse(fs.readFileSync(combinationsFile, 'utf-8')) as Record<string, unknown>
+  fs.rmSync(targetDir, { recursive: true, force: true })
+  fs.mkdirSync(targetDir, { recursive: true })
+  for (const name of ['phonemes.json', 'letter-combinations.json']) {
+    fs.copyFileSync(path.join(sourceDir, name), path.join(targetDir, name))
+  }
+  fs.writeFileSync(
+    path.join(targetDir, 'README.md'),
+    '# 英文自然拼读运行时数据\n\n' +
+      '本目录由 `cd server && npm run cidian:build` 自动生成，禁止手工修改。\n' +
+      '源文件在 `server/data/build/english/senses/phonics/`。\n\n' +
+      '- `phonemes.json`：全部音素/发音单元及音频路径、字母组合、示例词。\n' +
+      '- `letter-combinations.json`：全部字母组合及对应音素、音频路径、示例词。\n' +
+      '- `manifest.json`：条目数量和生成信息。\n'
+  )
+  fs.writeFileSync(
+    path.join(targetDir, 'manifest.json'),
+    `${JSON.stringify(
+      {
+        schema: 1,
+        generatedBy: 'npm run cidian:build',
+        phonemeCount: Object.keys(phonemes).length,
+        letterCombinationCount: Object.keys(combinations).length,
+        files: ['phonemes.json', 'letter-combinations.json']
+      },
+      null,
+      2
+    )}\n`
+  )
+}
+
+function syncRuntimeSyllables(): { words: number; phrases: number; files: number } {
+  const sourceDir = ENGLISH_SYLLABLES_BUILD
+  if (!fs.existsSync(sourceDir)) throw new Error('缺少音节维护源: ' + sourceDir)
+  const entries = loadSourceSyllables(sourceDir)
+  const groups = new Map<string, Map<string, { syllables: string; phonetic: string }>>()
+  let wordCount = 0
+  let phraseCount = 0
+  for (const entry of entries.values()) {
+    if (/\s/.test(entry.word)) phraseCount += 1
+    else wordCount += 1
+    const shard = syllableShardKey(entry.word)
+    let group = groups.get(shard)
+    if (!group) {
+      group = new Map()
+      groups.set(shard, group)
+    }
+    group.set(entry.word, { syllables: entry.syllables, phonetic: entry.phonetic })
+  }
+  const targetDir = ENGLISH_SYLLABLES_RUNTIME
+  fs.rmSync(targetDir, { recursive: true, force: true })
+  fs.mkdirSync(targetDir, { recursive: true })
+  for (const shard of [...groups.keys()].sort()) {
+    const rows = [...groups.get(shard)!.entries()]
+      .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
+    fs.writeFileSync(
+      path.join(targetDir, `${shard}.json`),
+      `${JSON.stringify(Object.fromEntries(rows))}\n`
+    )
+  }
+  fs.writeFileSync(
+    path.join(targetDir, 'manifest.json'),
+    `${JSON.stringify(
+      {
+        schema: 1,
+        generatedBy: 'npm run cidian:build',
+        wordCount,
+        phraseCount,
+        shardCount: groups.size
+      },
+      null,
+      2
+    )}\n`
+  )
+  fs.writeFileSync(
+    path.join(targetDir, 'README.md'),
+    '# 英语音节运行时数据\n\n' +
+      '本目录由 `cd server && npm run cidian:build` 自动生成，禁止手工修改。\n' +
+      '人工维护源在 `server/data/build/english/syllables/{words,phrases}/`，每行：词条<TAB>音节拆分<TAB>音标。\n' +
+      '服务端的 `lookupWordEnrichment()` 会优先读取这里覆盖音节。\n'
+  )
+  clearSyllableCache()
+  return { words: wordCount, phrases: phraseCount, files: groups.size }
+}
+
 function dirStats(dir: string): { files: number; bytes: number } {
   if (!fs.existsSync(dir)) return { files: 0, bytes: 0 }
-  let files = 0
+  const shardFiles = listShardFiles(dir)
   let bytes = 0
-  for (const name of fs.readdirSync(dir).filter(item => /^[a-z_]\.json$/i.test(item))) {
-    files += 1
-    bytes += fs.statSync(path.join(dir, name)).size
-  }
-  return { files, bytes }
+  for (const file of shardFiles) bytes += fs.statSync(file).size
+  return { files: shardFiles.length, bytes }
 }
 
 function main(): void {
@@ -131,6 +231,8 @@ function main(): void {
   clearSensesCache()
   syncRuntimeCompanions()
   writeRuntimeSensesReadme()
+  syncRuntimePhonics()
+  const syllableStats = syncRuntimeSyllables()
 
   const src = dirStats(ENGLISH_SENSES_BUILD)
   const out = dirStats(ENGLISH_SENSES_RUNTIME)
@@ -145,6 +247,12 @@ function main(): void {
     ENGLISH_SENSES_RUNTIME
   )
   console.log('发布完成:', kept, '/', sourceCount, '条')
+  console.log(
+    '音节拆分:',
+    syllableStats.words + ' 词 /',
+    syllableStats.phrases + ' 词组 /',
+    syllableStats.files + ' 片'
+  )
 }
 
 main()

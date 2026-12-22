@@ -1,0 +1,126 @@
+{
+  "lots and lots of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "很多很多；大量的",
+          "en": "a very large number or amount of something"
+        },
+        "sentences": [
+          {
+            "en": "There are lots and lots of books in the library.",
+            "role": "basic",
+            "zh": "图书馆里有很多很多书。"
+          },
+          {
+            "en": "She has lots and lots of friends because she is always kind and helpful.",
+            "role": "ext",
+            "zh": "她有很多很多朋友，因为她总是友善又乐于助人。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/lɒts ənd lɒts ɒv/",
+      "us": "/lɑts ənd lɑts ʌv/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "lots and lots of bears": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "很多很多熊",
+          "en": "a very large number of bears"
+        },
+        "sentences": [
+          {
+            "en": "The story is about lots and lots of bears in a forest.",
+            "role": "basic",
+            "zh": "这个故事讲的是森林里有很多很多熊。"
+          },
+          {
+            "en": "When we visited the wildlife park, we saw lots and lots of bears near the river.",
+            "role": "ext",
+            "zh": "我们参观野生动物园时，在河边看到了很多很多熊。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/lɒts ənd lɒts əv beəz/",
+      "us": "/lɑːts ənd lɑːts əv berz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "lots of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "许多；大量",
+          "en": "a large amount or number of something"
+        },
+        "sentences": [
+          {
+            "en": "There are lots of books on the shelf.",
+            "role": "basic",
+            "zh": "书架上有许多书。"
+          },
+          {
+            "en": "She spends lots of time practicing the piano every day.",
+            "role": "ext",
+            "zh": "她每天花大量时间练习钢琴。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/lɒts ɒv/",
+      "us": "/lɑːts əv/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:pep-g5a-legacy"
+  },
+  "lotus position": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（冥想或瑜伽中的）跏趺坐（姿），莲花坐（姿）",
+          "en": "a cross-legged sitting posture used in meditation and yoga, with each foot resting on the opposite thigh"
+        },
+        "sentences": [
+          {
+            "en": "She sat in the lotus position and closed her eyes.",
+            "role": "basic",
+            "zh": "她以莲花坐姿坐好，闭上了眼睛。"
+          },
+          {
+            "en": "During the yoga class, the instructor asked us to hold the lotus position for several minutes while breathing slowly.",
+            "role": "ext",
+            "zh": "瑜伽课上，教练让我们保持莲花坐姿几分钟，同时缓慢呼吸。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈləʊtəs pəˈzɪʃən/",
+      "us": "/ˈloʊtəs pəˈzɪʃən/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

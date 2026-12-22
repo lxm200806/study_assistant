@@ -1,0 +1,63 @@
+{
+  "deuce": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "(网球比赛中双方各得 40 分时的)局末平分（之后一方须连得两分方可获胜）",
+          "en": "a situation in tennis when both players have scored 40 points, and one player must win two more points to win the game"
+        },
+        "sentences": [
+          {
+            "en": "The score is deuce, so the game is not over yet.",
+            "role": "basic",
+            "zh": "比分是局末平分，所以这一局还没有结束。"
+          },
+          {
+            "en": "After saving two break points, she reached deuce and eventually won the game.",
+            "role": "ext",
+            "zh": "挽救两个破发点后，她将比分追至局末平分，并最终赢下这一局。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/djuːs/",
+      "us": "/duːs/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "deuces": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（扑克牌中的）两张二",
+          "en": "two cards of rank two, especially in poker"
+        },
+        "sentences": [
+          {
+            "en": "He showed his deuces and won the hand.",
+            "role": "basic",
+            "zh": "他亮出两张二，赢了这一局。"
+          },
+          {
+            "en": "Holding a pair of deuces, she decided to raise the bet.",
+            "role": "ext",
+            "zh": "她手里拿着一对二，决定加注。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈduːsɪz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

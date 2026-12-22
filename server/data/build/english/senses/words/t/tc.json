@@ -1,0 +1,122 @@
+{
+  "t-cell": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "T 细胞（一种白细胞）",
+          "en": "a type of white blood cell that helps the body fight infection"
+        },
+        "sentences": [
+          {
+            "en": "A T-cell helps the body fight infection.",
+            "role": "basic",
+            "zh": "T 细胞帮助身体抵抗感染。"
+          },
+          {
+            "en": "Doctors study T-cell activity to understand how the immune system responds to disease.",
+            "role": "ext",
+            "zh": "医生研究 T 细胞的活性，以了解免疫系统如何对疾病作出反应。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtiː sel/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "t-cells": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "T细胞（免疫系统中的一类白细胞）",
+          "en": "a type of white blood cell that helps the body fight infection"
+        },
+        "sentences": [
+          {
+            "en": "T cells help the body fight infection.",
+            "role": "basic",
+            "zh": "T细胞帮助身体抵抗感染。"
+          },
+          {
+            "en": "Scientists are studying how T cells recognize and attack harmful cells.",
+            "role": "ext",
+            "zh": "科学家正在研究T细胞如何识别并攻击有害细胞。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtiː selz/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tchaikovsky": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "柴可夫斯基（俄国作曲家）",
+          "en": "Tchaikovsky, a Russian composer"
+        },
+        "sentences": [
+          {
+            "en": "Tchaikovsky wrote many famous pieces of music.",
+            "role": "basic",
+            "zh": "柴可夫斯基创作了许多著名的音乐作品。"
+          },
+          {
+            "en": "Many people around the world enjoy listening to Tchaikovsky's music.",
+            "role": "ext",
+            "zh": "世界各地许多人喜欢听柴可夫斯基的音乐。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/tʃaɪˈkɒfski/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tcm": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "中医（Traditional Chinese Medicine）",
+          "en": "traditional Chinese medicine"
+        },
+        "sentences": [
+          {
+            "en": "TCM is short for traditional Chinese medicine.",
+            "role": "basic",
+            "zh": "TCM 是传统中医的缩写。"
+          },
+          {
+            "en": "Many patients in China use TCM alongside modern medicine.",
+            "role": "ext",
+            "zh": "在中国，许多患者会同时使用中医和现代医学。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌtiː siː ˈem/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,981 @@
+{
+  "co-worker": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "同事；共同工作者",
+          "en": "a person who works with you, especially in the same company or office"
+        },
+        "sentences": [
+          {
+            "en": "My co-worker is very friendly.",
+            "role": "basic",
+            "zh": "我的同事很友好。"
+          },
+          {
+            "en": "I asked a co-worker to help me finish the report before the deadline.",
+            "role": "ext",
+            "zh": "我请一位同事帮我在截止日期前完成报告。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkəʊˌwɜːkə(r)/",
+      "us": "/ˈkoʊˌwɜːrkər/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "co-workers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "同事",
+          "en": "people who work with you, especially in the same organization"
+        },
+        "sentences": [
+          {
+            "en": "My co-workers are very friendly.",
+            "role": "basic",
+            "zh": "我的同事们非常友好。"
+          },
+          {
+            "en": "She often has lunch with her co-workers to talk about work and life.",
+            "role": "ext",
+            "zh": "她经常和同事们一起吃午饭，聊聊工作和生活。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkəʊˌwɜːkəz/",
+      "us": "/ˈkoʊˌwɜːrkərz/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "co-written": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "合著的；共同撰写的（co-write 的过去分词）",
+          "en": "written jointly by two or more people"
+        },
+        "sentences": [
+          {
+            "en": "The book was co-written by two teachers.",
+            "role": "basic",
+            "zh": "这本书由两位老师合著。"
+          },
+          {
+            "en": "The report, co-written by experts from several countries, was published last month.",
+            "role": "ext",
+            "zh": "这份由多国专家共同撰写的报告于上个月发表。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌkəʊˈrɪtn/",
+      "us": "/ˌkoʊˈrɪtn/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cow": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "奶牛，母牛",
+          "en": "a large farm animal that gives milk"
+        },
+        "sentences": [
+          {
+            "en": "The cow eats grass on the farm.",
+            "role": "basic",
+            "zh": "奶牛在农场里吃草。"
+          },
+          {
+            "en": "Improving the diet of dairy cows can increase milk production while supporting animal health.",
+            "role": "ext",
+            "zh": "改善奶牛的饮食可以在促进动物健康的同时提高产奶量。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kaʊ/"
+    },
+    "topic": "nature",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "coward": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "懦夫；胆小鬼",
+          "en": "someone who is too afraid to do what is right or expected"
+        },
+        "sentences": [
+          {
+            "en": "Do not call him a coward for being afraid.",
+            "role": "basic",
+            "zh": "不要因为他害怕就叫他懦夫。"
+          },
+          {
+            "en": "Calling someone a coward may discourage them from discussing their fears or seeking appropriate support.",
+            "role": "ext",
+            "zh": "称某人为胆小鬼，可能会使其不愿谈论自己的恐惧或寻求适当支持。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkaʊəd/",
+      "us": "/ˈkaʊərd/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "cowardice": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "懦弱；胆小",
+          "en": "the quality of being too afraid to do something dangerous or difficult"
+        },
+        "sentences": [
+          {
+            "en": "His cowardice stopped him from speaking the truth.",
+            "role": "basic",
+            "zh": "他的懦弱使他不敢说出真相。"
+          },
+          {
+            "en": "The manager criticized the team's cowardice in avoiding a difficult decision.",
+            "role": "ext",
+            "zh": "经理批评团队因懦弱而回避一个艰难的决定。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkaʊədɪs/",
+      "us": "/ˈkaʊərdɪs/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cowardly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "胆小的；懦弱的",
+          "en": "lacking courage; easily frightened"
+        },
+        "sentences": [
+          {
+            "en": "The cowardly boy ran away when he saw the dog.",
+            "role": "basic",
+            "zh": "那个胆小的男孩看到狗就跑开了。"
+          },
+          {
+            "en": "It was cowardly of him to blame his teammate instead of admitting his own mistake.",
+            "role": "ext",
+            "zh": "他不承认自己的错误，反而责怪队友，这种行为很懦弱。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkaʊədli/",
+      "us": "/ˈkaʊərdli/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cowards": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "懦夫；胆小鬼",
+          "en": "a person who is easily frightened and lacks courage"
+        },
+        "sentences": [
+          {
+            "en": "He called me a coward because I was afraid to jump.",
+            "role": "basic",
+            "zh": "他叫我胆小鬼，因为我不敢跳。"
+          },
+          {
+            "en": "She refused to be a coward and spoke up for her friend.",
+            "role": "ext",
+            "zh": "她拒绝做懦夫，为朋友挺身而出。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkaʊəd/",
+      "us": "/ˈkaʊərd/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cowbell": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "牛颈铃；牛铃",
+          "en": "a bell hung around a cow's neck, or a similar bell used as a musical instrument"
+        },
+        "sentences": [
+          {
+            "en": "The cow wore a cowbell around its neck.",
+            "role": "basic",
+            "zh": "那头牛的脖子上挂着一个牛铃。"
+          },
+          {
+            "en": "As the herd moved down the hill, the sound of each cowbell echoed across the valley.",
+            "role": "ext",
+            "zh": "牛群下山时，每个牛铃的声音在山谷中回荡。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkaʊbel/",
+      "us": "/ˈkaʊˌbel/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cowbells": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "牛铃；挂在牛脖子上的铃铛",
+          "en": "a bell hung around a cow's neck"
+        },
+        "sentences": [
+          {
+            "en": "The cowbell rang as the cow walked across the field.",
+            "role": "basic",
+            "zh": "牛走过田野时，牛铃响了起来。"
+          },
+          {
+            "en": "In the mountain village, the sound of cowbells could be heard from early morning until sunset.",
+            "role": "ext",
+            "zh": "在山村里，从清晨到日落都能听到牛铃声。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkaʊbel/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cowboy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "牛仔（尤指美国西部的骑马牧牛人）",
+          "en": "a man who rides a horse and takes care of cattle, especially in the western US"
+        },
+        "sentences": [
+          {
+            "en": "The cowboy rides across the field.",
+            "role": "basic",
+            "zh": "牛仔骑马穿过田野。"
+          },
+          {
+            "en": "In old Western films, the cowboy often wears a hat and boots.",
+            "role": "ext",
+            "zh": "在老西部电影里，牛仔通常戴着帽子、穿着靴子。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkaʊbɔɪ/"
+    },
+    "topic": "history",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "cowboys": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "牛仔（cowboy 的复数）；美国西部骑马放牧的人",
+          "en": "plural of cowboy: men who ride horses and look after cattle, especially in the American West"
+        },
+        "sentences": [
+          {
+            "en": "The cowboys rode across the field on their horses.",
+            "role": "basic",
+            "zh": "牛仔们骑着马穿过田野。"
+          },
+          {
+            "en": "In the old western films, cowboys often fought against bandits to protect the town.",
+            "role": "ext",
+            "zh": "在老式西部电影里，牛仔常常与强盗搏斗以保护小镇。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkaʊbɔɪz/"
+    },
+    "topic": "history",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cowed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被吓住的；畏缩的；驯服的",
+          "en": "frightened into being quiet or obedient, especially by threats or authority"
+        },
+        "sentences": [
+          {
+            "en": "The cowed dog hid behind its owner.",
+            "role": "basic",
+            "zh": "那只被吓住的狗躲在主人身后。"
+          },
+          {
+            "en": "After years of harsh criticism, the staff were too cowed to question the manager's decisions.",
+            "role": "ext",
+            "zh": "经过多年严厉批评，员工们被吓得不敢质疑经理的决定。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkaʊd/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cower": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "畏缩；蜷缩；因恐惧而退缩",
+          "en": "to move back or crouch down because of fear"
+        },
+        "sentences": [
+          {
+            "en": "The little dog cowered under the table during the storm.",
+            "role": "basic",
+            "zh": "暴风雨时，小狗吓得蜷缩在桌子下面。"
+          },
+          {
+            "en": "When the manager raised his voice, the new employee cowered in his chair and said nothing.",
+            "role": "ext",
+            "zh": "经理提高嗓门时，新员工在椅子上畏缩着，一句话也没说。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkaʊə(r)/",
+      "us": "/ˈkaʊər/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cowered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蜷缩；畏缩",
+          "en": "to move back or bend down because of fear"
+        },
+        "sentences": [
+          {
+            "en": "The little dog cowered under the table when it heard the thunder.",
+            "role": "basic",
+            "zh": "小狗听到雷声时蜷缩在桌子下面。"
+          },
+          {
+            "en": "When the manager raised his voice, the new employee cowered in his chair and said nothing.",
+            "role": "ext",
+            "zh": "经理提高嗓门时，新员工畏缩在椅子上，一言不发。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkaʊə(r)/",
+      "us": "/ˈkaʊər/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cowering": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "畏缩；蜷缩（cower 的现在分词）",
+          "en": "present participle of cower: to crouch or shrink back in fear"
+        },
+        "sentences": [
+          {
+            "en": "The little dog was cowering under the table.",
+            "role": "basic",
+            "zh": "那只小狗正畏缩在桌子下面。"
+          },
+          {
+            "en": "Cowering behind the door, the boy waited for the storm to pass.",
+            "role": "ext",
+            "zh": "男孩蜷缩在门后，等待暴风雨过去。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkaʊərɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cowers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "畏缩；蜷缩",
+          "en": "to move back or crouch down because of fear"
+        },
+        "sentences": [
+          {
+            "en": "The little dog cowers when it hears thunder.",
+            "role": "basic",
+            "zh": "小狗听到雷声就畏缩起来。"
+          },
+          {
+            "en": "He cowers in the corner whenever his boss raises his voice.",
+            "role": "ext",
+            "zh": "每当老板提高嗓门，他就缩在角落里。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkaʊə(r)/",
+      "us": "/ˈkaʊər/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cowgirl": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "女牛仔",
+          "en": "a woman who works with cattle and horses, especially on a ranch"
+        },
+        "sentences": [
+          {
+            "en": "The cowgirl rode her horse across the field.",
+            "role": "basic",
+            "zh": "那位女牛仔骑马穿过田野。"
+          },
+          {
+            "en": "After years of working on the ranch, she became a skilled cowgirl who could handle cattle and horses with confidence.",
+            "role": "ext",
+            "zh": "在牧场工作多年后，她成了一名熟练的女牛仔，能够自信地照看牛群和马匹。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkaʊɡɜːl/",
+      "us": "/ˈkaʊɡɜːrl/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cowhide": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "牛皮；牛皮革",
+          "en": "the hide of a cow, or leather made from it"
+        },
+        "sentences": [
+          {
+            "en": "This bag is made of cowhide.",
+            "role": "basic",
+            "zh": "这个包是用牛皮做的。"
+          },
+          {
+            "en": "The craftsman cut the cowhide carefully before sewing the boots.",
+            "role": "ext",
+            "zh": "工匠在缝制靴子前仔细地裁剪牛皮。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkaʊhaɪd/",
+      "us": "/ˈkaʊˌhaɪd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cowing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "恐吓；吓住（cow 的现在分词/动名词）",
+          "en": "the present participle or gerund of cow, meaning to frighten or intimidate someone into doing something"
+        },
+        "sentences": [
+          {
+            "en": "The loud dog was cowing the small child.",
+            "role": "basic",
+            "zh": "那只大声叫的狗把小孩吓住了。"
+          },
+          {
+            "en": "By cowing his opponents with threats, he managed to win the vote.",
+            "role": "ext",
+            "zh": "他通过威胁恐吓对手，成功赢得了投票。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkaʊɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cowl": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指修道士戴的）大兜帽，风帽",
+          "en": "a large hood, especially one worn by a monk"
+        },
+        "sentences": [
+          {
+            "en": "The monk wore a long brown cowl.",
+            "role": "basic",
+            "zh": "那位修士戴着一顶长长的棕色兜帽。"
+          },
+          {
+            "en": "In the old painting, a figure in a dark cowl stands quietly in the corner.",
+            "role": "ext",
+            "zh": "在那幅古画中，一个戴着深色兜帽的人静静地站在角落里。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kaʊl/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cowls": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（修道士穿的）带兜帽长袍；烟囱罩",
+          "en": "a long hooded robe worn by monks; a cover or hood over a chimney"
+        },
+        "sentences": [
+          {
+            "en": "The monks wore simple cowls.",
+            "role": "basic",
+            "zh": "修道士们穿着简朴的带兜帽长袍。"
+          },
+          {
+            "en": "The old church still has several stone cowls on its roof.",
+            "role": "ext",
+            "zh": "这座古老的教堂屋顶上仍有几个石制烟囱罩。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kaʊlz/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "coworker": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "同事",
+          "en": "a person who works with you, especially at the same company or in the same office"
+        },
+        "sentences": [
+          {
+            "en": "My coworker helped me finish the report.",
+            "role": "basic",
+            "zh": "我的同事帮我完成了报告。"
+          },
+          {
+            "en": "After the meeting, I asked a coworker to review my presentation before I sent it to the manager.",
+            "role": "ext",
+            "zh": "会议结束后，我请一位同事在我把演示文稿发给经理之前帮忙审阅。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkəʊˌwɜːkə/",
+      "us": "/ˈkoʊˌwɜːrkər/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cowpat": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "牛粪团；牛粪块",
+          "en": "a flat, round mass of cow dung"
+        },
+        "sentences": [
+          {
+            "en": "The farmer stepped over a cowpat in the field.",
+            "role": "basic",
+            "zh": "农夫在田里跨过了一团牛粪。"
+          },
+          {
+            "en": "After the rain, the cowpat softened and began to break apart.",
+            "role": "ext",
+            "zh": "雨后，那团牛粪变软并开始散开。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkaʊpæt/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cowpats": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "牛粪块；牛粪饼（常指晒干后成块的牛粪）",
+          "en": "dried cakes or lumps of cow dung"
+        },
+        "sentences": [
+          {
+            "en": "The farmer collected cowpats from the field.",
+            "role": "basic",
+            "zh": "农民从田里收集牛粪块。"
+          },
+          {
+            "en": "In some rural areas, dried cowpats are still used as fuel.",
+            "role": "ext",
+            "zh": "在一些农村地区，晒干的牛粪饼仍被用作燃料。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkaʊpæts/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cowpox": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "牛痘（牛的一种病毒性皮肤病，也可指由此引起的较轻人类感染）",
+          "en": "a viral disease of cattle that can also cause a mild infection in humans"
+        },
+        "sentences": [
+          {
+            "en": "Cowpox is a disease that mainly affects cattle.",
+            "role": "basic",
+            "zh": "牛痘是一种主要影响牛的疾病。"
+          },
+          {
+            "en": "Historically, cowpox played an important role in the development of the smallpox vaccine.",
+            "role": "ext",
+            "zh": "历史上，牛痘在天花疫苗的研发中发挥了重要作用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkaʊpɒks/",
+      "us": "/ˈkaʊpɑːks/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cowrie": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "宝贝科贝壳；玛瑙贝",
+          "en": "a small, glossy sea shell of the cowrie family, often used as money or ornament in some cultures"
+        },
+        "sentences": [
+          {
+            "en": "She found a small cowrie on the beach.",
+            "role": "basic",
+            "zh": "她在海滩上发现了一枚小玛瑙贝。"
+          },
+          {
+            "en": "In some Pacific cultures, cowrie shells were once used as money.",
+            "role": "ext",
+            "zh": "在一些太平洋文化中，玛瑙贝曾一度被用作货币。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkaʊri/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cows": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "奶牛；母牛（cow 的复数）",
+          "en": "female cattle kept for milk; plural of cow"
+        },
+        "sentences": [
+          {
+            "en": "The cows are eating grass in the field.",
+            "role": "basic",
+            "zh": "奶牛正在田里吃草。"
+          },
+          {
+            "en": "Every morning, the farmer milks the cows before sunrise.",
+            "role": "ext",
+            "zh": "每天早晨，农民在日出前给奶牛挤奶。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kaʊz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cowshed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "牛棚；牛舍",
+          "en": "a building where cows are kept"
+        },
+        "sentences": [
+          {
+            "en": "The cows are in the cowshed.",
+            "role": "basic",
+            "zh": "奶牛在牛棚里。"
+          },
+          {
+            "en": "Every morning, the farmer opens the cowshed door and lets the cows out into the field.",
+            "role": "ext",
+            "zh": "每天早上，农夫打开牛棚的门，把奶牛放到田里。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkaʊʃed/",
+      "us": "/ˈkaʊˌʃed/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cowsheds": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "牛棚；牛舍（cowshed 的复数）",
+          "en": "buildings where cows are kept (plural of cowshed)"
+        },
+        "sentences": [
+          {
+            "en": "The cowsheds are behind the farmhouse.",
+            "role": "basic",
+            "zh": "牛棚在农舍后面。"
+          },
+          {
+            "en": "The farmer cleaned the cowsheds early in the morning before the cows came back.",
+            "role": "ext",
+            "zh": "农夫一大早在奶牛回来之前就清理了牛棚。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkaʊʃedz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cowslip": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "黄花九轮草；野生报春花",
+          "en": "a wild plant with yellow flowers that grows in Europe"
+        },
+        "sentences": [
+          {
+            "en": "A cowslip grew beside the path.",
+            "role": "basic",
+            "zh": "小路旁长着一株黄花九轮草。"
+          },
+          {
+            "en": "In early spring, the meadow was dotted with cowslips and other wildflowers.",
+            "role": "ext",
+            "zh": "早春时节，草地上点缀着黄花九轮草和其他野花。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkaʊslɪp/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cowslips": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "黄花九轮草（报春花属植物）",
+          "en": "a wild plant with yellow flowers that grows in grassy fields in spring"
+        },
+        "sentences": [
+          {
+            "en": "Cowslips grow in the grassy field behind our house.",
+            "role": "basic",
+            "zh": "黄花九轮草长在我们房子后面的草地上。"
+          },
+          {
+            "en": "In early spring, the meadow was dotted with yellow cowslips, attracting bees and other insects.",
+            "role": "ext",
+            "zh": "早春时节，草地上点缀着黄色的黄花九轮草，吸引着蜜蜂和其他昆虫。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkaʊslɪps/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

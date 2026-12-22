@@ -1,0 +1,64 @@
+{
+  "mafia": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "黑手党；黑帮；秘密犯罪团伙",
+          "en": "a secret criminal organization, especially one involved in organized crime"
+        },
+        "sentences": [
+          {
+            "en": "The police are investigating the mafia.",
+            "role": "basic",
+            "zh": "警方正在调查这个黑手党。"
+          },
+          {
+            "en": "The film tells the story of a young man who joins the mafia and later tries to leave it.",
+            "role": "ext",
+            "zh": "这部电影讲述了一个年轻人加入黑手党、后来试图脱离的故事。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmæfiə/",
+      "us": "/ˈmɑːfiə/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mafias": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "黑手党；黑帮（mafia 的复数）",
+          "en": "plural of mafia; organized criminal groups, especially the Mafia"
+        },
+        "sentences": [
+          {
+            "en": "The police are investigating several mafias in the city.",
+            "role": "basic",
+            "zh": "警方正在调查这座城市里的几个黑帮。"
+          },
+          {
+            "en": "International cooperation has become essential in the fight against mafias that operate across borders.",
+            "role": "ext",
+            "zh": "在打击跨国活动的黑手党组织方面，国际合作已变得至关重要。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmæfiəz/",
+      "us": "/ˈmɑːfiəz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

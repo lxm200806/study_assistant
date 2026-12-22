@@ -1,0 +1,64 @@
+{
+  "ngo": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "非政府组织（Non-Governmental Organization）",
+          "en": "a non-governmental organization; an organization that is not part of the government"
+        },
+        "sentences": [
+          {
+            "en": "She works for an NGO that helps children.",
+            "role": "basic",
+            "zh": "她在一家帮助儿童的非政府组织工作。"
+          },
+          {
+            "en": "The NGO provides clean water to villages in need.",
+            "role": "ext",
+            "zh": "这家非政府组织为有需要的村庄提供清洁用水。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌenˈdʒiːˈəʊ/",
+      "us": "/ˌenˈdʒiːˈoʊ/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ngos": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "非政府组织（NGO 的复数）",
+          "en": "non-governmental organizations; independent organizations that are not part of a government"
+        },
+        "sentences": [
+          {
+            "en": "Many NGOs help children get an education.",
+            "role": "basic",
+            "zh": "许多非政府组织帮助儿童接受教育。"
+          },
+          {
+            "en": "Several NGOs are working together to provide clean water in rural areas.",
+            "role": "ext",
+            "zh": "几个非政府组织正在合作，为农村地区提供清洁用水。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌen dʒiː ˈəʊz/",
+      "us": "/ˌen dʒiː ˈoʊz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

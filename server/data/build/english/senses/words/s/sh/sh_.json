@@ -1,0 +1,27 @@
+{
+  "sh": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "嘘（用于让人安静）",
+          "en": "used to tell someone to be quiet"
+        },
+        "sentences": [
+          {
+            "en": "Sh! The baby is sleeping.",
+            "role": "basic",
+            "zh": "嘘！宝宝在睡觉。"
+          }
+        ],
+        "pos": "int."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʃ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

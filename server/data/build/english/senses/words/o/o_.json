@@ -1,0 +1,85 @@
+{
+  "o,": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "字母O；零；未指定的量或事物",
+          "en": "the letter O; zero; an unspecified amount or thing"
+        },
+        "sentences": [
+          {
+            "en": "The word \"open\" begins with the letter O.",
+            "role": "basic",
+            "zh": "单词“open”以字母O开头。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əʊ/",
+      "us": "/oʊ/"
+    },
+    "topic": "education",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oʼ": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "哦（表示惊讶、喜悦或疼痛等）",
+          "en": "used to express surprise, joy, pain, etc."
+        },
+        "sentences": [
+          {
+            "en": "O', that hurts!",
+            "role": "basic",
+            "zh": "哦，好疼！"
+          }
+        ],
+        "pos": "interj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əʊ/",
+      "us": "/oʊ/"
+    },
+    "topic": "emotion",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "o’": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "of 的缩略形式，常见于 o’clock 等固定表达，也用于诗歌或方言",
+          "en": "a shortened form of 'of', used especially in fixed expressions such as o’clock and in poetry or dialect"
+        },
+        "sentences": [
+          {
+            "en": "The meeting starts at three o’clock.",
+            "role": "basic",
+            "zh": "会议三点开始。"
+          },
+          {
+            "en": "In old songs, writers often use o’ instead of of to fit the rhythm.",
+            "role": "ext",
+            "zh": "在古老的歌曲中，作者常用 o’ 代替 of 来配合节奏。"
+          }
+        ],
+        "pos": "prep."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əʊ/",
+      "us": "/oʊ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

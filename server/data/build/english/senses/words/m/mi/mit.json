@@ -1,0 +1,508 @@
+{
+  "mite": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "螨；小虫",
+          "en": "a very small creature, especially one that lives on plants, animals, or in dust"
+        },
+        "sentences": [
+          {
+            "en": "A mite is too small to see clearly without a microscope.",
+            "role": "basic",
+            "zh": "螨虫太小了，不用显微镜很难看清。"
+          },
+          {
+            "en": "Dust mites can cause allergic reactions in some people, especially in bedrooms.",
+            "role": "ext",
+            "zh": "尘螨可能会让一些人产生过敏反应，尤其是在卧室里。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "（非正式）一点儿；稍许",
+          "en": "a little; slightly (informal)"
+        },
+        "sentences": [
+          {
+            "en": "I'm a mite tired after the long walk.",
+            "role": "basic",
+            "zh": "走了很长的路后，我有点儿累。"
+          },
+          {
+            "en": "The soup is a mite too salty for my taste.",
+            "role": "ext",
+            "zh": "这汤对我来说稍微有点咸。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/maɪt/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "miter": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "斜接；斜角接合",
+          "en": "a joint made by cutting two pieces at an angle so they fit together"
+        },
+        "sentences": [
+          {
+            "en": "The carpenter made a miter joint for the picture frame.",
+            "role": "basic",
+            "zh": "木匠为画框做了一个斜接接头。"
+          },
+          {
+            "en": "A precise miter joint gives the corners of the wooden box a neat, professional finish.",
+            "role": "ext",
+            "zh": "精确的斜接接头能让木盒的边角看起来整齐而专业。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmaɪtə/",
+      "us": "/ˈmaɪtɚ/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mites": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "螨；螨虫（mite 的复数）",
+          "en": "very small creatures that live on plants, animals, or in dust, often causing itching or allergies"
+        },
+        "sentences": [
+          {
+            "en": "Dust mites can make some people sneeze.",
+            "role": "basic",
+            "zh": "尘螨会让一些人打喷嚏。"
+          },
+          {
+            "en": "The doctor said the rash was probably caused by mites from the old mattress.",
+            "role": "ext",
+            "zh": "医生说皮疹很可能是旧床垫上的螨虫引起的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/maɪts/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mitigate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "减轻，缓和（危害、影响等）",
+          "en": "to make something less harmful, serious, or severe"
+        },
+        "sentences": [
+          {
+            "en": "Trees can mitigate the summer heat.",
+            "role": "basic",
+            "zh": "树木可以减轻夏季的酷热。"
+          },
+          {
+            "en": "Planting trees in urban areas can mitigate the effects of extreme heat and improve residents' quality of life.",
+            "role": "ext",
+            "zh": "在城市地区植树可以减轻酷热的影响，并改善居民的生活质量。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmɪtɪɡeɪt/"
+    },
+    "topic": "environment",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "mitigated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "减轻；缓和；使缓解",
+          "en": "made something less severe, harmful, or painful"
+        },
+        "sentences": [
+          {
+            "en": "The medicine mitigated her headache.",
+            "role": "basic",
+            "zh": "这种药减轻了她的头痛。"
+          },
+          {
+            "en": "The new safety rules mitigated the risk of accidents in the factory.",
+            "role": "ext",
+            "zh": "新的安全规定降低了工厂发生事故的风险。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmɪtɪɡeɪt/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mitigates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "减轻，缓和（不良影响或严重程度）",
+          "en": "to make something bad less severe or harmful"
+        },
+        "sentences": [
+          {
+            "en": "This medicine mitigates the pain.",
+            "role": "basic",
+            "zh": "这种药能减轻疼痛。"
+          },
+          {
+            "en": "The new policy mitigates the effects of rising prices on low-income families.",
+            "role": "ext",
+            "zh": "新政策减轻了物价上涨对低收入家庭的影响。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmɪtɪɡeɪts/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mitigating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "减轻的；缓和的；使情况不那么严重的",
+          "en": "making something less severe or harmful"
+        },
+        "sentences": [
+          {
+            "en": "The company took mitigating measures to reduce the damage.",
+            "role": "basic",
+            "zh": "公司采取了减轻损害的措施。"
+          },
+          {
+            "en": "The judge considered the mitigating circumstances before deciding on the sentence.",
+            "role": "ext",
+            "zh": "法官在决定判决前考虑了减轻情节。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmɪtɪɡeɪtɪŋ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mitigation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "减轻；缓解；缓和",
+          "en": "the act of making something less serious, harmful, or severe"
+        },
+        "sentences": [
+          {
+            "en": "The city is working on flood mitigation.",
+            "role": "basic",
+            "zh": "这座城市正在开展防洪减灾工作。"
+          },
+          {
+            "en": "Effective mitigation of climate change requires cooperation between governments and businesses.",
+            "role": "ext",
+            "zh": "有效缓解气候变化需要政府与企业之间的合作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌmɪtɪˈɡeɪʃn/"
+    },
+    "topic": "environment",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mitochondrial": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "线粒体的",
+          "en": "relating to or involving mitochondria"
+        },
+        "sentences": [
+          {
+            "en": "Mitochondrial DNA is passed from mother to child.",
+            "role": "basic",
+            "zh": "线粒体DNA由母亲传给孩子。"
+          },
+          {
+            "en": "Scientists are studying mitochondrial damage to understand how some diseases develop.",
+            "role": "ext",
+            "zh": "科学家正在研究线粒体损伤，以了解某些疾病是如何发生的。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌmaɪtəʊˈkɒndrɪəl/",
+      "us": "/ˌmaɪtoʊˈkɑːndrɪəl/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mitochondrion": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "线粒体",
+          "en": "a small structure in a cell that produces energy for the cell"
+        },
+        "sentences": [
+          {
+            "en": "A mitochondrion is a small part of a cell that makes energy.",
+            "role": "basic",
+            "zh": "线粒体是细胞中制造能量的一个小结构。"
+          },
+          {
+            "en": "Scientists study how each mitochondrion in a muscle cell responds to exercise.",
+            "role": "ext",
+            "zh": "科学家研究肌肉细胞中的每个线粒体如何对运动作出反应。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌmaɪtəʊˈkɒndriən/",
+      "us": "/ˌmaɪtoʊˈkɑndriən/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mitra": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "米特拉（常见于南亚的姓氏或名字）",
+          "en": "Mitra, a surname or given name common in South Asia"
+        },
+        "sentences": [
+          {
+            "en": "Mitra is a common surname in South Asia.",
+            "role": "basic",
+            "zh": "米特拉是南亚常见的姓氏。"
+          },
+          {
+            "en": "The author, Priya Mitra, will give a talk at the university next week.",
+            "role": "ext",
+            "zh": "作者普里娅·米特拉下周将在大学做讲座。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmiːtrə/"
+    },
+    "topic": "society",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mitre": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "主教冠；（木工等的）斜接",
+          "en": "a tall pointed hat worn by a bishop; a joint made by cutting two pieces at an angle so they fit together"
+        },
+        "sentences": [
+          {
+            "en": "The bishop wore a tall mitre during the ceremony.",
+            "role": "basic",
+            "zh": "主教在仪式上戴着一顶高高的主教冠。"
+          },
+          {
+            "en": "The carpenter used a mitre joint to connect the two pieces of wood neatly.",
+            "role": "ext",
+            "zh": "木匠用斜接把两块木头整齐地连接起来。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmaɪtə(r)/",
+      "us": "/ˈmaɪtər/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mitt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "连指手套；棒球手套",
+          "en": "a glove that covers the hand and fingers, often a mitten or a baseball glove"
+        },
+        "sentences": [
+          {
+            "en": "The catcher put on a thick mitt.",
+            "role": "basic",
+            "zh": "捕手戴上了一只厚实的棒球手套。"
+          },
+          {
+            "en": "She pulled on her woolen mitts before going out into the snow.",
+            "role": "ext",
+            "zh": "她出门走进雪地前戴上了羊毛连指手套。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/mɪt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "mitten": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "连指手套",
+          "en": "A glove with one part for the fingers and one for the thumb."
+        },
+        "sentences": [
+          {
+            "en": "She dropped a woollen mitten beside the snowy path.",
+            "role": "basic",
+            "zh": "她把一只羊毛连指手套掉在了积雪的小路旁。"
+          },
+          {
+            "en": "In cold climates, insulated mittens help outdoor workers maintain hand warmth during prolonged exposure to low temperatures.",
+            "role": "ext",
+            "zh": "在寒冷地区，保温连指手套能帮助长时间处于低温环境的户外工作者保持双手温暖。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmɪtən/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "mittens": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "连指手套（拇指与其他四指分开，其余四指并在一起的手套）",
+          "en": "gloves with one separate section for the thumb and one for the other four fingers"
+        },
+        "sentences": [
+          {
+            "en": "I wear warm mittens when it snows.",
+            "role": "basic",
+            "zh": "下雪时我戴暖和的连指手套。"
+          },
+          {
+            "en": "She knitted a pair of wool mittens for her grandson before winter arrived.",
+            "role": "ext",
+            "zh": "冬天到来之前，她给孙子织了一副羊毛连指手套。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmɪtənz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mitts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "连指手套；棒球手套（mitt 的复数形式）",
+          "en": "plural of mitt: gloves with no separate fingers, or baseball gloves"
+        },
+        "sentences": [
+          {
+            "en": "Put on your mitts before you go outside.",
+            "role": "basic",
+            "zh": "出门前戴上你的连指手套。"
+          },
+          {
+            "en": "The children wore warm mitts while playing in the snow.",
+            "role": "ext",
+            "zh": "孩子们在雪地里玩的时候戴着暖和的连指手套。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/mɪts/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

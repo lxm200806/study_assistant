@@ -1,0 +1,93 @@
+{
+  "e-pen pal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电子笔友",
+          "en": "a person you exchange messages with online, especially to practice a language or make friends"
+        },
+        "sentences": [
+          {
+            "en": "My e-pen pal lives in Canada, and we write to each other every week.",
+            "role": "basic",
+            "zh": "我的电子笔友住在加拿大，我们每周互相写信。"
+          },
+          {
+            "en": "Through her e-pen pal, she learned a lot about daily life in another country.",
+            "role": "ext",
+            "zh": "通过她的电子笔友，她了解了很多另一个国家的日常生活。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈiː pen pæl/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "epsom salts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "泻盐（硫酸镁，常用作泻药或用于泡澡）",
+          "en": "a white crystalline salt (magnesium sulfate) used as a laxative or in bath salts"
+        },
+        "sentences": [
+          {
+            "en": "You can buy epsom salts at most pharmacies.",
+            "role": "basic",
+            "zh": "你可以在大多数药店买到泻盐。"
+          },
+          {
+            "en": "She added a handful of epsom salts to the warm bath to soothe her sore muscles.",
+            "role": "ext",
+            "zh": "她在温水浴中加入了一把泻盐来缓解肌肉酸痛。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌepsəm ˈsɔːlts/",
+      "us": "/ˌepsəm ˈsɑːlts/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "eptesicus fuscus": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大棕蝠",
+          "en": "a large brown bat native to North America"
+        },
+        "sentences": [
+          {
+            "en": "The Eptesicus fuscus is a common bat in North America.",
+            "role": "basic",
+            "zh": "大棕蝠是北美洲常见的一种蝙蝠。"
+          },
+          {
+            "en": "Researchers found that Eptesicus fuscus often roosts in buildings during winter.",
+            "role": "ext",
+            "zh": "研究人员发现，大棕蝠在冬季常栖息于建筑物中。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɛpˈtiːsɪkəs ˈfʌskəs/"
+    },
+    "topic": "nature",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

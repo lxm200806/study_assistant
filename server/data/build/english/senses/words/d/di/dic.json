@@ -1,0 +1,1107 @@
+{
+  "dice": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "切丁；把……切成小方块",
+          "en": "to cut food into small cubes"
+        },
+        "sentences": [
+          {
+            "en": "Please dice the onions into small cubes.",
+            "role": "basic",
+            "zh": "请把洋葱切成小方块。"
+          },
+          {
+            "en": "Dice the carrots and potatoes before adding them to the soup.",
+            "role": "ext",
+            "zh": "把胡萝卜和土豆切丁后再加入汤里。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/daɪs/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "diced": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "切成丁的；切碎的",
+          "en": "cut into small cubes"
+        },
+        "sentences": [
+          {
+            "en": "Add the diced carrots to the soup.",
+            "role": "basic",
+            "zh": "把切成丁的胡萝卜加入汤中。"
+          },
+          {
+            "en": "The recipe calls for two cups of diced tomatoes and a little salt.",
+            "role": "ext",
+            "zh": "这个食谱需要两杯切成丁的西红柿和少许盐。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/daɪst/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dices": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "把（食物）切成小方块；切丁",
+          "en": "to cut food into small cubes"
+        },
+        "sentences": [
+          {
+            "en": "She dices the potatoes before cooking them.",
+            "role": "basic",
+            "zh": "她在烹饪前把土豆切成小方块。"
+          },
+          {
+            "en": "The chef dices the vegetables quickly and adds them to the hot pan.",
+            "role": "ext",
+            "zh": "厨师迅速把蔬菜切成小丁，然后放进热锅里。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdaɪsɪz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dicey": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "冒险的；有危险的；不大确定的",
+          "en": "risky or uncertain; possibly dangerous"
+        },
+        "sentences": [
+          {
+            "en": "The road was dicey after the heavy rain.",
+            "role": "basic",
+            "zh": "大雨过后，那条路很危险。"
+          },
+          {
+            "en": "Investing all your savings in one company is a dicey move.",
+            "role": "ext",
+            "zh": "把所有积蓄都投到一家公司是有风险的做法。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdaɪsi/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dichotomies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "二分法；对立（dichotomy 的复数）",
+          "en": "plural of dichotomy: a division into two sharply contrasting groups or ideas"
+        },
+        "sentences": [
+          {
+            "en": "The teacher explained that dichotomies like good and bad can be too simple.",
+            "role": "basic",
+            "zh": "老师解释说，像好与坏这样的二分法可能过于简单。"
+          },
+          {
+            "en": "In the debate, the speaker warned against creating false dichotomies between economic growth and environmental protection.",
+            "role": "ext",
+            "zh": "在辩论中，演讲者警告不要在经济增长与环境保护之间制造虚假的对立。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/daɪˈkɒtəmiz/",
+      "us": "/daɪˈkɑːtəmiz/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dichotomy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "二分法；对立（的两部分）",
+          "en": "a division into two sharply contrasting or opposite parts"
+        },
+        "sentences": [
+          {
+            "en": "There is a dichotomy between theory and practice.",
+            "role": "basic",
+            "zh": "理论与实践之间存在对立。"
+          },
+          {
+            "en": "The novel explores the dichotomy between good and evil.",
+            "role": "ext",
+            "zh": "这部小说探讨了善与恶的二分法。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/daɪˈkɒtəmi/",
+      "us": "/daɪˈkɑːtəmi/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "dichroic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "二色性的；呈现两种颜色的",
+          "en": "showing two different colours, especially when viewed from different angles or in different light"
+        },
+        "sentences": [
+          {
+            "en": "The dichroic glass looks blue from one side and green from the other.",
+            "role": "basic",
+            "zh": "这种二色玻璃从一边看是蓝色，从另一边看是绿色。"
+          },
+          {
+            "en": "The museum's new exhibition features dichroic glass sculptures that change colour as visitors walk around them.",
+            "role": "ext",
+            "zh": "博物馆的新展览展出了二色玻璃雕塑，参观者走动时，这些雕塑会变换颜色。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/daɪˈkrəʊɪk/",
+      "us": "/daɪˈkroʊɪk/"
+    },
+    "topic": "science",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dicier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更危险的；更不可靠的（dicey 的比较级）",
+          "en": "more risky or less reliable; comparative of dicey"
+        },
+        "sentences": [
+          {
+            "en": "The road was dicier after the rain.",
+            "role": "basic",
+            "zh": "下雨后，这条路更危险了。"
+          },
+          {
+            "en": "Investing in that small company became dicier once its main client left.",
+            "role": "ext",
+            "zh": "主要客户离开后，投资那家小公司变得更加不可靠了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈdaɪsiə(r)/",
+      "us": "/ˈdaɪsiər/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "diciest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最棘手的；最复杂的；最微妙的",
+          "en": "most uncertain, risky, or difficult to deal with"
+        },
+        "sentences": [
+          {
+            "en": "That was the diciest part of the trip.",
+            "role": "basic",
+            "zh": "那是这次旅行中最棘手的一部分。"
+          },
+          {
+            "en": "Choosing a new manager was the diciest decision the team had to make this year.",
+            "role": "ext",
+            "zh": "任命新经理是团队今年必须做出的最棘手的决定。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdaɪsiɪst/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dicing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "切丁；切成小方块",
+          "en": "the act of cutting something into small cubes"
+        },
+        "sentences": [
+          {
+            "en": "Dicing onions makes them cook faster.",
+            "role": "basic",
+            "zh": "把洋葱切丁能让它熟得更快。"
+          },
+          {
+            "en": "The recipe starts with dicing the carrots and potatoes into small, even pieces.",
+            "role": "ext",
+            "zh": "这道菜谱的第一步是把胡萝卜和土豆切成大小均匀的小丁。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdaɪsɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dick": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阴茎；男性生殖器（粗俗俚语）",
+          "en": "a penis (vulgar slang)"
+        },
+        "sentences": [
+          {
+            "en": "The word \"dick\" is a vulgar slang term for a penis.",
+            "role": "basic",
+            "zh": "“dick”是一个指阴茎的粗俗俚语词。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪk/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dickens": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "狄更斯（英国作家查尔斯·狄更斯）",
+          "en": "Charles Dickens, the famous English novelist"
+        },
+        "sentences": [
+          {
+            "en": "Dickens wrote many famous novels.",
+            "role": "basic",
+            "zh": "狄更斯写了许多著名的小说。"
+          },
+          {
+            "en": "Many students in China read Dickens in English classes.",
+            "role": "ext",
+            "zh": "许多中国学生在英语课上读狄更斯的作品。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪkɪnz/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dicker": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "讨价还价；议价",
+          "en": "to argue or negotiate about a price, especially in order to reach an agreement"
+        },
+        "sentences": [
+          {
+            "en": "They dickered over the price of the old car for an hour.",
+            "role": "basic",
+            "zh": "他们为那辆旧车的价格讨价还价了一个小时。"
+          },
+          {
+            "en": "After dickering with the seller for several minutes, she finally got a lower price.",
+            "role": "ext",
+            "zh": "和卖家讨价还价几分钟后，她终于把价格压低了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈdɪkə(r)/",
+      "us": "/ˈdɪkɚ/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dickered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "讨价还价；就价格或条件反复商议",
+          "en": "to argue or negotiate about a price or conditions"
+        },
+        "sentences": [
+          {
+            "en": "They dickered over the price of the old car.",
+            "role": "basic",
+            "zh": "他们就那辆旧车的价格讨价还价。"
+          },
+          {
+            "en": "The two companies dickered for weeks before finally signing the contract.",
+            "role": "ext",
+            "zh": "两家公司讨价还价了好几周，最后才签署合同。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈdɪkə/",
+      "us": "/ˈdɪkər/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dickering": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "讨价还价；反复议价",
+          "en": "the activity of arguing or bargaining repeatedly over a price or terms"
+        },
+        "sentences": [
+          {
+            "en": "After an hour of dickering, they finally agreed on a price.",
+            "role": "basic",
+            "zh": "讨价还价一个小时后，他们终于就价格达成了一致。"
+          },
+          {
+            "en": "The long dickering over the contract terms delayed the project by several weeks.",
+            "role": "ext",
+            "zh": "围绕合同条款的长时间讨价还价使项目推迟了好几周。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪkərɪŋ/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dickers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "侦探；私家侦探（dick 的复数）",
+          "en": "detectives, especially private detectives (plural of dick)"
+        },
+        "sentences": [
+          {
+            "en": "The two dickers watched the house all night.",
+            "role": "basic",
+            "zh": "那两个私家侦探整夜监视着那栋房子。"
+          },
+          {
+            "en": "In the old film, a pair of dickers follow a suspect through the rainy streets.",
+            "role": "ext",
+            "zh": "在那部老电影里，两个私家侦探在雨中的街道上跟踪一名嫌疑人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈdɪkəz/",
+      "us": "/ˈdɪkərz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dickhead": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "笨蛋；蠢货（粗俗俚语，含侮辱性）",
+          "en": "a stupid or annoying person (vulgar slang, offensive)"
+        },
+        "sentences": [
+          {
+            "en": "Don't be a dickhead; just listen to me.",
+            "role": "basic",
+            "zh": "别犯傻了，听我说。"
+          },
+          {
+            "en": "He called his teammate a dickhead after losing the match.",
+            "role": "ext",
+            "zh": "输掉比赛后，他骂队友是个蠢货。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪkhed/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dickheads": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "混蛋；蠢货（粗俗贬义，指人）",
+          "en": "a rude, offensive word for stupid or unpleasant people"
+        },
+        "sentences": [
+          {
+            "en": "Those dickheads are making too much noise.",
+            "role": "basic",
+            "zh": "那些混蛋太吵了。"
+          },
+          {
+            "en": "He called the drivers who cut him off dickheads, even though he knew it was rude.",
+            "role": "ext",
+            "zh": "他骂那些超他车的司机是混蛋，尽管他知道这样很粗鲁。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪkhedz/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dickon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "迪康（男子名）",
+          "en": "Dickon, a male given name"
+        },
+        "sentences": [
+          {
+            "en": "Dickon is my new friend.",
+            "role": "basic",
+            "zh": "迪康是我的新朋友。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪkən/"
+    },
+    "topic": "uncategorized",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dicks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阴茎（粗俗俚语，dick 的复数形式）",
+          "en": "penises (vulgar slang; plural of dick)"
+        },
+        "sentences": [
+          {
+            "en": "The word \"dicks\" is a vulgar plural form and should not be used in polite conversation.",
+            "role": "basic",
+            "zh": "“dicks”是一个粗俗的复数形式，不应在礼貌交谈中使用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪks/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dicta": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "格言；权威性言论（dictum 的复数）",
+          "en": "plural of dictum: authoritative statements or sayings"
+        },
+        "sentences": [
+          {
+            "en": "The book collects many famous dicta from great thinkers.",
+            "role": "basic",
+            "zh": "这本书收录了许多伟大思想家的著名格言。"
+          },
+          {
+            "en": "Although the judge's dicta were not essential to the ruling, lawyers still studied them closely.",
+            "role": "ext",
+            "zh": "尽管法官的这些附带意见对裁决并非必要，律师们仍然仔细研究了它们。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪktə/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dictate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "支配；决定",
+          "en": "to control or influence something"
+        },
+        "sentences": [
+          {
+            "en": "The rules dictate what we wear.",
+            "role": "basic",
+            "zh": "规则决定了我们穿什么。"
+          },
+          {
+            "en": "Financial pressures often dictate which courses universities offer, potentially limiting opportunities in less profitable subjects.",
+            "role": "ext",
+            "zh": "财务压力往往决定大学开设哪些课程，可能限制收益较低学科的学习机会。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪkˈteɪt/",
+      "us": "/ˈdɪkteɪt/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "dictated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "口述的；口授的；由他人指示的",
+          "en": "spoken or given by someone else to be written down or followed"
+        },
+        "sentences": [
+          {
+            "en": "The dictated letter was typed by the secretary.",
+            "role": "basic",
+            "zh": "这封口述的信由秘书打了出来。"
+          },
+          {
+            "en": "The report was dictated by the manager and later edited by the team.",
+            "role": "ext",
+            "zh": "这份报告由经理口述，随后由团队编辑。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪkˈteɪtɪd/",
+      "us": "/ˈdɪkteɪtɪd/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dictates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "命令；规定；决定；口述",
+          "en": "to order or require something; to determine something; to say words for someone to write down"
+        },
+        "sentences": [
+          {
+            "en": "The teacher dictates a short sentence to the class.",
+            "role": "basic",
+            "zh": "老师向全班口述一个短句。"
+          },
+          {
+            "en": "Common sense dictates that we should check the facts before sharing the story.",
+            "role": "ext",
+            "zh": "常识告诉我们，在分享这个故事之前应该核实事实。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪkteɪts/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dictating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "口述；指示；听写（dictate 的现在分词/动名词）",
+          "en": "the present participle or gerund of dictate: saying words for someone to write down, or giving orders"
+        },
+        "sentences": [
+          {
+            "en": "She is dictating a letter to her assistant.",
+            "role": "basic",
+            "zh": "她正在向助手口述一封信。"
+          },
+          {
+            "en": "The manager kept dictating instructions while the team took notes.",
+            "role": "ext",
+            "zh": "经理不断口述指示，团队成员则记下笔记。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪkˈteɪtɪŋ/",
+      "us": "/ˈdɪkteɪtɪŋ/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dictation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "听写；口述",
+          "en": "the act of saying words for someone to write down, or a test in which students write down words that are read aloud"
+        },
+        "sentences": [
+          {
+            "en": "The teacher gave us a dictation in English class.",
+            "role": "basic",
+            "zh": "老师在英语课上给我们做了一次听写。"
+          },
+          {
+            "en": "She improved her spelling by doing dictation exercises every day.",
+            "role": "ext",
+            "zh": "她每天做听写练习来提高拼写能力。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪkˈteɪʃn/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "dictator": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "独裁者；专制统治者",
+          "en": "a ruler who has total power over a country, often gained and kept by force"
+        },
+        "sentences": [
+          {
+            "en": "The dictator ruled the country for over twenty years.",
+            "role": "basic",
+            "zh": "那个独裁者统治这个国家二十多年。"
+          },
+          {
+            "en": "The novel describes how a dictator uses fear and propaganda to control the people.",
+            "role": "ext",
+            "zh": "这部小说描写了一个独裁者如何利用恐惧和宣传来控制人民。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪkˈteɪtə(r)/",
+      "us": "/ˈdɪkteɪtər/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "book:cet4"
+  },
+  "dictatorial": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "独裁的；专制的；专横的；喜欢发号施令的",
+          "en": "relating to a dictator or dictatorship; behaving in an autocratic and domineering way"
+        },
+        "sentences": [
+          {
+            "en": "The country was ruled by a dictatorial government for many years.",
+            "role": "basic",
+            "zh": "这个国家多年来由一个独裁政府统治。"
+          },
+          {
+            "en": "Her dictatorial manner made it difficult for colleagues to share their ideas.",
+            "role": "ext",
+            "zh": "她专横的态度让同事们很难分享自己的想法。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdɪktəˈtɔːriəl/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dictators": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "独裁者",
+          "en": "a ruler who has complete power, often gained and kept by force"
+        },
+        "sentences": [
+          {
+            "en": "The country was ruled by a dictator for many years.",
+            "role": "basic",
+            "zh": "这个国家被一位独裁者统治了很多年。"
+          },
+          {
+            "en": "After the dictator lost power, people began to demand free elections.",
+            "role": "ext",
+            "zh": "独裁者失去权力后，人们开始要求自由选举。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪkˈteɪtə(r)/",
+      "us": "/ˈdɪkteɪtər/"
+    },
+    "topic": "government",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dictatorship": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "独裁统治；独裁政府；专政",
+          "en": "a form of government in which one person or a small group has total power, often without the consent of the people"
+        },
+        "sentences": [
+          {
+            "en": "The country lived under a dictatorship for many years.",
+            "role": "basic",
+            "zh": "这个国家在独裁统治下生活了很多年。"
+          },
+          {
+            "en": "Critics argue that the new law could gradually turn the country into a dictatorship.",
+            "role": "ext",
+            "zh": "批评者认为，这项新法律可能会逐渐把这个国家变成独裁国家。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪkˈteɪtəʃɪp/",
+      "us": "/dɪkˈteɪtərʃɪp/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dictatorships": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "独裁统治；独裁政权（dictatorship 的复数）",
+          "en": "governments or countries ruled by a dictator, or the state of being ruled in this way"
+        },
+        "sentences": [
+          {
+            "en": "Many people suffered under dictatorships in the last century.",
+            "role": "basic",
+            "zh": "上个世纪，许多人在独裁统治下受苦。"
+          },
+          {
+            "en": "Historians often compare how dictatorships control the media and limit personal freedom.",
+            "role": "ext",
+            "zh": "历史学家常常比较独裁政权如何控制媒体并限制个人自由。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪkˈteɪtəʃɪps/",
+      "us": "/dɪkˈteɪtərʃɪps/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "diction": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "措辞；用词（风格）",
+          "en": "The choice and style of words used in speech or writing."
+        },
+        "sentences": [
+          {
+            "en": "Her formal diction sounded strange at our relaxed picnic.",
+            "role": "basic",
+            "zh": "在我们轻松的野餐聚会上，她正式的措辞听起来很不协调。"
+          },
+          {
+            "en": "Writers often adapt their diction to make complex scientific ideas accessible to a wider audience.",
+            "role": "ext",
+            "zh": "作者常会调整措辞，让更广泛的读者能够理解复杂的科学概念。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪkʃən/"
+    },
+    "topic": "arts",
+    "level": "C1",
+    "origin": "word-atlas"
+  },
+  "diction-aries": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "词典；字典（dictionary 的复数）",
+          "en": "plural of dictionary; books or digital resources that list words and explain their meanings"
+        },
+        "sentences": [
+          {
+            "en": "There are two dictionaries on the desk.",
+            "role": "basic",
+            "zh": "书桌上有两本词典。"
+          },
+          {
+            "en": "Students often use online dictionaries to check unfamiliar words while reading.",
+            "role": "ext",
+            "zh": "学生阅读时经常使用在线词典查阅不熟悉的单词。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈdɪkʃənriz/",
+      "us": "/ˈdɪkʃəneriz/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dictionary": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "词典，字典",
+          "en": "a book or electronic resource that lists words and gives their meanings, pronunciations, etc."
+        },
+        "sentences": [
+          {
+            "en": "Look up the word in the dictionary.",
+            "role": "basic",
+            "zh": "在词典里查一下这个词。"
+          },
+          {
+            "en": "Using a bilingual dictionary can help language learners understand unfamiliar vocabulary without relying entirely on their teachers.",
+            "role": "ext",
+            "zh": "使用双语词典能帮助语言学习者理解陌生词汇，而不必完全依赖教师。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈdɪkʃənri/",
+      "us": "/ˈdɪkʃəneri/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "dictum": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "名言；格言；箴言",
+          "en": "a short statement that expresses a general truth or principle"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather often repeated the dictum that honesty is the best policy.",
+            "role": "basic",
+            "zh": "我祖父经常重复那句格言：诚实为上策。"
+          },
+          {
+            "en": "The professor began his lecture with a well-known dictum from an ancient philosopher, then explained how it still applies today.",
+            "role": "ext",
+            "zh": "教授以一位古代哲学家的著名箴言开始讲座，然后解释了它为何至今仍然适用。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "正式声明；权威意见",
+          "en": "a formal or authoritative statement"
+        },
+        "sentences": [
+          {
+            "en": "The court's dictum was quoted in many newspapers.",
+            "role": "basic",
+            "zh": "法院的正式声明被许多报纸引用。"
+          },
+          {
+            "en": "Although the judge's dictum did not change the final ruling, lawyers still studied it carefully for future cases.",
+            "role": "ext",
+            "zh": "尽管法官的正式意见并未改变最终裁决，律师们仍仔细研究它，以备将来案件之需。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪktəm/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "dictums": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "格言；训令；断语",
+          "en": "a short statement that expresses a general truth or rule; a formal pronouncement"
+        },
+        "sentences": [
+          {
+            "en": "The teacher wrote a famous dictum on the board.",
+            "role": "basic",
+            "zh": "老师在黑板上写了一句著名的格言。"
+          },
+          {
+            "en": "His dictum that honesty is the best policy guided him throughout his career.",
+            "role": "ext",
+            "zh": "他“诚实为上策”的格言指引了他整个职业生涯。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪktəm/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "hazelnut spread": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "榛子酱",
+          "en": "a sweet spread made from hazelnuts, often also containing cocoa"
+        },
+        "sentences": [
+          {
+            "en": "I like hazelnut spread on my toast.",
+            "role": "basic",
+            "zh": "我喜欢在吐司上抹榛子酱。"
+          },
+          {
+            "en": "The bakery sells fresh bread and a homemade hazelnut spread.",
+            "role": "ext",
+            "zh": "这家面包店出售新鲜面包和自制榛子酱。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈheɪzəlˌnʌt spred/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

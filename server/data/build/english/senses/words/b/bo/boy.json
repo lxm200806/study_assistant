@@ -1,0 +1,396 @@
+{
+  "boy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "男孩",
+          "en": "a young male person"
+        },
+        "sentences": [
+          {
+            "en": "The boy is holding a small dog carefully.",
+            "role": "basic",
+            "zh": "那个男孩小心地抱着小狗。"
+          },
+          {
+            "en": "Every boy and girl should have equal access to education, regardless of their family's income.",
+            "role": "ext",
+            "zh": "无论家庭收入如何，每个男孩和女孩都应享有平等的受教育机会。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bɔɪ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "boya": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "伯牙（春秋战国时期楚国人，以琴艺高超著称）",
+          "en": "Boya, a legendary musician of ancient China known for his mastery of the qin"
+        },
+        "sentences": [
+          {
+            "en": "Boya was a famous musician in ancient China.",
+            "role": "basic",
+            "zh": "伯牙是中国古代一位著名的音乐家。"
+          },
+          {
+            "en": "The story of Boya and his friend Zhong Ziqi is often told to show the value of true understanding.",
+            "role": "ext",
+            "zh": "伯牙与好友钟子期的故事常被用来体现真正理解的可贵。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbɔːjɑː/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boycott": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "抵制；联合拒绝购买或参与",
+          "en": "To refuse to buy, use, or take part in something as a protest."
+        },
+        "sentences": [
+          {
+            "en": "Local shoppers decided to boycott the store because of its unfair wages.",
+            "role": "basic",
+            "zh": "当地购物者因工资待遇不公而决定抵制这家商店。"
+          },
+          {
+            "en": "A consumer boycott can pressure companies to improve working conditions throughout their international supply chains.",
+            "role": "ext",
+            "zh": "消费者抵制行动能向企业施压，促使其改善整个国际供应链中的工作条件。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "抵制行动",
+          "en": "An act of refusing to buy, use, or take part in something as a protest."
+        },
+        "sentences": [
+          {
+            "en": "The boycott lasted for months and seriously affected the company's sales.",
+            "role": "basic",
+            "zh": "这场抵制持续了数月，严重影响了该公司的销售。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɔɪkɒt/",
+      "us": "/ˈbɔɪkɑːt/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "boycotted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "抵制（boycott 的过去式和过去分词）",
+          "en": "past tense and past participle of boycott; refused to buy from, use, or take part in something as a protest"
+        },
+        "sentences": [
+          {
+            "en": "Many people boycotted the store because of its unfair prices.",
+            "role": "basic",
+            "zh": "许多人因为这家商店价格不公平而抵制它。"
+          },
+          {
+            "en": "The company was boycotted by consumers after the scandal became public.",
+            "role": "ext",
+            "zh": "丑闻曝光后，这家公司遭到了消费者的抵制。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɔɪkɒtɪd/",
+      "us": "/ˈbɔɪkɑːtɪd/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boycotting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "联合抵制；拒绝购买（或参与）",
+          "en": "refusing to buy, use, or take part in something as a protest"
+        },
+        "sentences": [
+          {
+            "en": "The students are boycotting the school shop because of its high prices.",
+            "role": "basic",
+            "zh": "学生们因为学校商店价格太高而联合抵制它。"
+          },
+          {
+            "en": "By boycotting products from companies that pollute rivers, consumers can put real pressure on them to change.",
+            "role": "ext",
+            "zh": "通过抵制污染河流的公司的产品，消费者可以真正迫使这些公司做出改变。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɔɪkɒtɪŋ/",
+      "us": "/ˈbɔɪkɑːtɪŋ/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boycotts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "联合抵制（boycott 的复数形式）",
+          "en": "acts of refusing to buy from or deal with a person, company, or country as a protest"
+        },
+        "sentences": [
+          {
+            "en": "The students organized boycotts of the shops that sold unhealthy food.",
+            "role": "basic",
+            "zh": "学生们组织了对出售不健康食品的商店的联合抵制。"
+          },
+          {
+            "en": "Several consumer boycotts forced the company to change its environmental policy.",
+            "role": "ext",
+            "zh": "几场消费者联合抵制迫使该公司改变了其环境政策。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "联合抵制（boycott 的第三人称单数形式）",
+          "en": "refuses to buy from or deal with someone or something as a protest"
+        },
+        "sentences": [
+          {
+            "en": "She boycotts products made by companies that test on animals.",
+            "role": "basic",
+            "zh": "她抵制那些进行动物实验的公司生产的产品。"
+          },
+          {
+            "en": "The group boycotts the annual conference because it refuses to address the workers' concerns.",
+            "role": "ext",
+            "zh": "该组织抵制这次年度会议，因为它拒绝回应工人的关切。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɔɪkɒts/",
+      "us": "/ˈbɔɪkɑːts/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boyfriend": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "男朋友",
+          "en": "a man that someone is having a romantic relationship with"
+        },
+        "sentences": [
+          {
+            "en": "She introduced her boyfriend to her parents.",
+            "role": "basic",
+            "zh": "她把男朋友介绍给了父母。"
+          },
+          {
+            "en": "He has been her boyfriend since they met at university.",
+            "role": "ext",
+            "zh": "自从他们在大学相识以来，他就一直是她的男朋友。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbɔɪfrend/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "book:mse-ket"
+  },
+  "boyfriends": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "男朋友们（boyfriend 的复数）",
+          "en": "more than one boyfriend; the plural of boyfriend"
+        },
+        "sentences": [
+          {
+            "en": "She has two boyfriends.",
+            "role": "basic",
+            "zh": "她有两个男朋友。"
+          },
+          {
+            "en": "The two boyfriends met at the party and talked for a long time.",
+            "role": "ext",
+            "zh": "这两个男朋友在聚会上见面，聊了很久。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbɔɪfrendz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boyhood": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "少年时代；童年",
+          "en": "the period of a male's life when he is a boy"
+        },
+        "sentences": [
+          {
+            "en": "He often talks about his boyhood in a small village.",
+            "role": "basic",
+            "zh": "他经常谈起自己在一个小村庄度过的少年时代。"
+          },
+          {
+            "en": "The photographs from his boyhood remind him of long summer days spent fishing with his grandfather.",
+            "role": "ext",
+            "zh": "他少年时代的照片让他想起和祖父一起钓鱼的那些漫长夏日。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbɔɪhʊd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boyish": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（外貌或举止）男孩子气的，稚气的；（女子）长得像男孩子的，假小子的",
+          "en": "having the appearance or behavior of a boy; (of a woman or girl) looking or behaving like a boy"
+        },
+        "sentences": [
+          {
+            "en": "He still has a boyish smile.",
+            "role": "basic",
+            "zh": "他仍然带着男孩子气的笑容。"
+          },
+          {
+            "en": "Her short hair and boyish clothes made her look younger than she was.",
+            "role": "ext",
+            "zh": "她的短发和男孩子气的穿着让她看起来比实际年龄小。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbɔɪɪʃ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boyishly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "像男孩一样地；男孩气地",
+          "en": "in a way that is typical of a boy, especially in appearance or behavior"
+        },
+        "sentences": [
+          {
+            "en": "He smiled boyishly when he saw the new bicycle.",
+            "role": "basic",
+            "zh": "看到那辆新自行车时，他像男孩一样地笑了。"
+          },
+          {
+            "en": "Although he was in his forties, he still grinned boyishly whenever his team won.",
+            "role": "ext",
+            "zh": "尽管他已经四十多岁，但每当他的球队获胜时，他仍然会露出男孩般灿烂的笑容。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbɔɪɪʃli/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boys": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "男孩们（boy 的复数）",
+          "en": "plural of boy; more than one boy"
+        },
+        "sentences": [
+          {
+            "en": "The boys are playing football in the park.",
+            "role": "basic",
+            "zh": "男孩们正在公园里踢足球。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bɔɪz/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

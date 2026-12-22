@@ -1,0 +1,155 @@
+{
+  "oesophagus": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "食管；食道",
+          "en": "the tube that carries food from the throat to the stomach"
+        },
+        "sentences": [
+          {
+            "en": "Food passes through the oesophagus on its way to the stomach.",
+            "role": "basic",
+            "zh": "食物在前往胃的途中会经过食管。"
+          },
+          {
+            "en": "The doctor explained that acid reflux happens when stomach acid moves back up the oesophagus.",
+            "role": "ext",
+            "zh": "医生解释说，胃酸反流是指胃酸倒流回食管。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/iˈsɒfəɡəs/",
+      "us": "/ɪˈsɑːfəɡəs/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oesophaguses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "食管",
+          "en": "the tube that carries food from the mouth to the stomach"
+        },
+        "sentences": [
+          {
+            "en": "The oesophagus is part of the digestive system.",
+            "role": "basic",
+            "zh": "食管是消化系统的一部分。"
+          },
+          {
+            "en": "Doctors use a small camera to examine the oesophagus when a patient has difficulty swallowing.",
+            "role": "ext",
+            "zh": "当患者吞咽困难时，医生会用小型摄像头检查食管。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪˈsɒfəɡəs/",
+      "us": "/ɪˈsɑːfəɡəs/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oestrogen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "雌激素",
+          "en": "a hormone that controls female sexual development and the menstrual cycle"
+        },
+        "sentences": [
+          {
+            "en": "Oestrogen is an important hormone in women.",
+            "role": "basic",
+            "zh": "雌激素是女性体内一种重要的激素。"
+          },
+          {
+            "en": "During menopause, oestrogen levels fall, which can cause hot flushes and other symptoms.",
+            "role": "ext",
+            "zh": "更年期期间，雌激素水平下降，这可能导致潮热和其他症状。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈiːstrədʒən/",
+      "us": "/ˈestrədʒən/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oʼer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（诗歌或古旧用法）在……之上；越过；遍及（over 的缩略形式）",
+          "en": "a poetic or archaic shortened form of 'over', meaning above, across, or throughout"
+        },
+        "sentences": [
+          {
+            "en": "The bird flew o'er the lake.",
+            "role": "basic",
+            "zh": "那只鸟飞过湖面。"
+          },
+          {
+            "en": "The old song tells of a bridge o'er the river where lovers once met.",
+            "role": "ext",
+            "zh": "这首老歌讲述了一座横跨河面的桥，恋人们曾在那里相会。"
+          }
+        ],
+        "pos": "prep."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔːr/"
+    },
+    "topic": "arts",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "o’er": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（旧式或诗歌用语）在…之上；越过",
+          "en": "over (old-fashioned or poetic)"
+        },
+        "sentences": [
+          {
+            "en": "The bird flew o’er the lake.",
+            "role": "basic",
+            "zh": "那只鸟飞过湖面。"
+          },
+          {
+            "en": "In the old poem, the moon shines o’er the quiet hills.",
+            "role": "ext",
+            "zh": "在那首古老的诗中，月亮照耀着宁静的山丘。"
+          }
+        ],
+        "pos": "prep."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔːr/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

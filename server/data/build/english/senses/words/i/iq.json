@@ -1,0 +1,92 @@
+{
+  "iq": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "智商；“Intelligence Quotient”的缩写",
+          "en": "a number used to measure a person's intelligence; abbreviation for Intelligence Quotient"
+        },
+        "sentences": [
+          {
+            "en": "The test gives each child an IQ score.",
+            "role": "basic",
+            "zh": "这项测试会给每个孩子一个智商分数。"
+          },
+          {
+            "en": "Although her IQ score was high, she believed that hard work mattered just as much.",
+            "role": "ext",
+            "zh": "尽管她的智商分数很高，她仍认为努力同样重要。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌaɪ ˈkjuː/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "iqbal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "伊克巴尔（常见南亚人名，亦指巴基斯坦诗人穆罕默德·伊克巴尔）",
+          "en": "Iqbal, a common South Asian personal name, also referring to the Pakistani poet Muhammad Iqbal"
+        },
+        "sentences": [
+          {
+            "en": "Iqbal is a common name in South Asia.",
+            "role": "basic",
+            "zh": "伊克巴尔是南亚常见的名字。"
+          },
+          {
+            "en": "The poet Muhammad Iqbal is widely read in Pakistan.",
+            "role": "ext",
+            "zh": "诗人穆罕默德·伊克巴尔在巴基斯坦拥有广泛读者。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɪkbəl/"
+    },
+    "topic": "uncategorized",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "iqs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "智商（IQ 的复数形式，用于衡量个人智力水平）",
+          "en": "the plural of IQ, a measure of a person's intelligence"
+        },
+        "sentences": [
+          {
+            "en": "The test compares students' IQs.",
+            "role": "basic",
+            "zh": "这项测试比较学生的智商。"
+          },
+          {
+            "en": "Researchers found that children's IQs can change over time.",
+            "role": "ext",
+            "zh": "研究人员发现，儿童的智商可能会随时间变化。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌaɪ ˈkjuːz/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

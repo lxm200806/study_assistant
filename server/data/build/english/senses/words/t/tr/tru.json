@@ -1,0 +1,2351 @@
+{
+  "truancy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "逃学；旷课",
+          "en": "the act of staying away from school without permission"
+        },
+        "sentences": [
+          {
+            "en": "The school is trying to reduce truancy.",
+            "role": "basic",
+            "zh": "学校正在努力减少逃学现象。"
+          },
+          {
+            "en": "Repeated truancy can seriously affect a student's grades and future opportunities.",
+            "role": "ext",
+            "zh": "反复逃学会严重影响学生的成绩和未来的机会。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtruːənsi/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "truant": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "逃学者",
+          "en": "A pupil who stays away from school without permission"
+        },
+        "sentences": [
+          {
+            "en": "The teacher found two truants hiding behind the playground.",
+            "role": "basic",
+            "zh": "老师发现两个逃学的学生躲在操场后面。"
+          },
+          {
+            "en": "Schools should support persistent truants by addressing bullying and family difficulties rather than relying solely on punishment.",
+            "role": "ext",
+            "zh": "学校应通过解决欺凌和家庭困难来帮助经常逃学的学生，而不是只依靠惩罚。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtruːənt/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "word-atlas"
+  },
+  "truanted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "逃学；旷课（truant 的过去式和过去分词）",
+          "en": "past tense and past participle of truant: stayed away from school without permission"
+        },
+        "sentences": [
+          {
+            "en": "He truanted from school last Friday.",
+            "role": "basic",
+            "zh": "他上周五逃学了。"
+          },
+          {
+            "en": "The boy truanted several times because he was afraid of being bullied.",
+            "role": "ext",
+            "zh": "这个男孩因为害怕被欺负而逃学了好几次。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtruːntɪd/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "truanting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "逃学；旷课（truant 的现在分词/动名词）",
+          "en": "the present participle or gerund of truant: staying away from school without permission"
+        },
+        "sentences": [
+          {
+            "en": "He was truanting from school again.",
+            "role": "basic",
+            "zh": "他又在逃学了。"
+          },
+          {
+            "en": "The school contacted his parents after noticing that he had been truanting for several days.",
+            "role": "ext",
+            "zh": "学校发现他连续几天旷课后联系了他的父母。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtruːəntɪŋ/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "truants": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "逃学者；旷课者",
+          "en": "a student who stays away from school without permission"
+        },
+        "sentences": [
+          {
+            "en": "The teacher called the parents of the truants.",
+            "role": "basic",
+            "zh": "老师给那些旷课学生的家长打了电话。"
+          },
+          {
+            "en": "The school has introduced a new system to identify truants early and offer them support.",
+            "role": "ext",
+            "zh": "学校推出了一套新制度，以便及早发现旷课学生并为他们提供帮助。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtruːənt/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "truce": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "停战；休战协议",
+          "en": "An agreement to stop fighting or arguing for a time"
+        },
+        "sentences": [
+          {
+            "en": "After arguing all morning, the neighbours called a truce.",
+            "role": "basic",
+            "zh": "争吵了一上午后，邻居们暂时休战了。"
+          },
+          {
+            "en": "A temporary truce can allow aid workers to deliver essential supplies to communities affected by conflict.",
+            "role": "ext",
+            "zh": "临时停战可以让援助人员向受冲突影响的社区运送必需物资。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/truːs/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "word-atlas"
+  },
+  "truces": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "停战协定；休战（truce 的复数形式）",
+          "en": "plural of truce: agreements to stop fighting for a period of time"
+        },
+        "sentences": [
+          {
+            "en": "The two sides agreed to several truces during the war.",
+            "role": "basic",
+            "zh": "战争期间，双方同意了几次休战。"
+          },
+          {
+            "en": "Although the truces were signed, neither side fully trusted the other.",
+            "role": "ext",
+            "zh": "尽管签署了停战协定，双方都没有完全信任对方。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/truːs/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "truck": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "卡车",
+          "en": "a large vehicle that carries heavy things"
+        },
+        "sentences": [
+          {
+            "en": "The truck carries many boxes.",
+            "role": "basic",
+            "zh": "这辆卡车运载着许多箱子。"
+          },
+          {
+            "en": "Transporting goods by truck offers flexibility, but rail freight can reduce emissions over longer distances.",
+            "role": "ext",
+            "zh": "用卡车运输货物较为灵活，但长途铁路货运能减少排放。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/trʌk/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "trucked": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用卡车运输（truck 的过去式和过去分词）",
+          "en": "past tense and past participle of truck: transported by truck"
+        },
+        "sentences": [
+          {
+            "en": "The goods were trucked to the port yesterday.",
+            "role": "basic",
+            "zh": "这些货物昨天被用卡车运到了港口。"
+          },
+          {
+            "en": "Fresh vegetables are trucked from nearby farms to supermarkets every morning.",
+            "role": "ext",
+            "zh": "新鲜蔬菜每天早上从附近的农场用卡车运到超市。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/trʌkt/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trucker": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "卡车司机",
+          "en": "a person whose job is driving a truck"
+        },
+        "sentences": [
+          {
+            "en": "The trucker drives a big truck every day.",
+            "role": "basic",
+            "zh": "这位卡车司机每天开一辆大卡车。"
+          },
+          {
+            "en": "After a long night on the road, the trucker stopped at a small café to rest and check his route.",
+            "role": "ext",
+            "zh": "在公路上开了一整夜后，这位卡车司机在一家小咖啡馆停下来休息并查看路线。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtrʌkə(r)/",
+      "us": "/ˈtrʌkər/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "truckers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "卡车司机（复数）",
+          "en": "people who drive trucks as their job"
+        },
+        "sentences": [
+          {
+            "en": "The truckers stopped at a small restaurant for lunch.",
+            "role": "basic",
+            "zh": "卡车司机们在一家小餐馆停下来吃午饭。"
+          },
+          {
+            "en": "Many truckers say they spend long hours on the road and rarely see their families.",
+            "role": "ext",
+            "zh": "许多卡车司机说他们长时间在路上奔波，很少见到家人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtrʌkəz/",
+      "us": "/ˈtrʌkərz/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trucking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "货车运输；货车运输业",
+          "en": "the business or activity of transporting goods by truck"
+        },
+        "sentences": [
+          {
+            "en": "Trucking is an important part of the economy.",
+            "role": "basic",
+            "zh": "货车运输是经济的重要组成部分。"
+          },
+          {
+            "en": "The company has been in the trucking business for over thirty years.",
+            "role": "ext",
+            "zh": "这家公司从事货车运输业已有三十多年。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtrʌkɪŋ/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "truckload": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一卡车的量；货车荷载",
+          "en": "the amount that a truck can carry; a large quantity"
+        },
+        "sentences": [
+          {
+            "en": "They bought a truckload of sand for the garden.",
+            "role": "basic",
+            "zh": "他们为花园买了一卡车的沙子。"
+          },
+          {
+            "en": "The company received a truckload of new equipment before the factory reopened.",
+            "role": "ext",
+            "zh": "工厂重新开工前，公司收到了一卡车新设备。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtrʌkləʊd/",
+      "us": "/ˈtrʌkloʊd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "truckloads": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大量；许多（truckload 的复数）",
+          "en": "a very large amount or number of something"
+        },
+        "sentences": [
+          {
+            "en": "The store received truckloads of fresh fruit this morning.",
+            "role": "basic",
+            "zh": "这家商店今天早上收到了大量新鲜水果。"
+          },
+          {
+            "en": "After the concert, volunteers collected truckloads of rubbish from the park.",
+            "role": "ext",
+            "zh": "音乐会结束后，志愿者们从公园里收集了大量垃圾。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtrʌkləʊdz/",
+      "us": "/ˈtrʌkloʊdz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trucks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "卡车（truck 的复数形式）",
+          "en": "the plural form of truck; large vehicles used for carrying goods"
+        },
+        "sentences": [
+          {
+            "en": "The trucks are parked near the factory.",
+            "role": "basic",
+            "zh": "这些卡车停在工厂附近。"
+          },
+          {
+            "en": "Several trucks were waiting at the border while officials checked their documents.",
+            "role": "ext",
+            "zh": "几辆卡车在边境等候，官员们正在检查它们的文件。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/trʌks/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "truculence": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "凶猛；好斗；凶狠",
+          "en": "the quality of being aggressively hostile or fierce"
+        },
+        "sentences": [
+          {
+            "en": "His truculence made the other players nervous.",
+            "role": "basic",
+            "zh": "他的好斗让其他球员感到紧张。"
+          },
+          {
+            "en": "The manager's truculence during the meeting discouraged anyone from offering a different opinion.",
+            "role": "ext",
+            "zh": "经理在会议上的凶狠态度使大家不敢提出不同意见。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtrʌkjələns/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "truculent": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "好斗的；凶猛的；寻衅的",
+          "en": "eager to argue or fight; aggressively hostile"
+        },
+        "sentences": [
+          {
+            "en": "The truculent man shouted at everyone in the shop.",
+            "role": "basic",
+            "zh": "那个好斗的男人在店里对每个人大喊大叫。"
+          },
+          {
+            "en": "His truculent tone made the negotiation much harder than it needed to be.",
+            "role": "ext",
+            "zh": "他咄咄逼人的语气让这场谈判变得比原本困难得多。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtrʌkjələnt/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trudge": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "缓慢或吃力地走；跋涉",
+          "en": "to walk slowly and with heavy steps, especially because you are tired or the ground is difficult"
+        },
+        "sentences": [
+          {
+            "en": "We trudged through the snow for an hour.",
+            "role": "basic",
+            "zh": "我们在雪地里艰难地走了一个小时。"
+          },
+          {
+            "en": "After a long day at work, she trudged up the stairs to her apartment.",
+            "role": "ext",
+            "zh": "工作了一整天后，她拖着沉重的步伐爬上楼梯回到公寓。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "长途跋涉；沉重的步伐",
+          "en": "a long, tiring walk, or the sound of heavy steps"
+        },
+        "sentences": [
+          {
+            "en": "The trudge to the village took two hours.",
+            "role": "basic",
+            "zh": "走到那个村子花了两个小时，十分辛苦。"
+          },
+          {
+            "en": "The final trudge up the hill left everyone exhausted.",
+            "role": "ext",
+            "zh": "最后那段艰难的上山路程让所有人都筋疲力尽。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/trʌdʒ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trudged": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "步履艰难地走；拖着沉重的脚步走",
+          "en": "to walk slowly and with heavy steps, especially because of tiredness or difficulty"
+        },
+        "sentences": [
+          {
+            "en": "We trudged through the snow to get home.",
+            "role": "basic",
+            "zh": "我们艰难地穿过雪地回家。"
+          },
+          {
+            "en": "After the long hike, the tired students trudged back to the campsite.",
+            "role": "ext",
+            "zh": "长途徒步之后，疲惫的学生们拖着沉重的脚步回到营地。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/trʌdʒ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trudges": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "步履艰难地走；拖着沉重的脚步走",
+          "en": "to walk slowly and with heavy steps, especially because you are tired or carrying something heavy"
+        },
+        "sentences": [
+          {
+            "en": "He trudges to school every morning with a heavy bag.",
+            "role": "basic",
+            "zh": "他每天早上背着沉重的书包艰难地走去学校。"
+          },
+          {
+            "en": "After a long day of hiking, she trudges up the last hill, too tired to speak.",
+            "role": "ext",
+            "zh": "徒步了一整天后，她拖着沉重的脚步爬上最后一座小山，累得说不出话来。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtrʌdʒɪz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trudging": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "艰难地行走；拖着沉重的步子走",
+          "en": "to walk slowly and with heavy steps, especially because of tiredness or difficulty"
+        },
+        "sentences": [
+          {
+            "en": "He was trudging through the snow with a heavy bag.",
+            "role": "basic",
+            "zh": "他背着一个沉重的包，在雪地里艰难地走着。"
+          },
+          {
+            "en": "After the long hike, we kept trudging along the muddy path, too tired to talk.",
+            "role": "ext",
+            "zh": "长途徒步之后，我们沿着泥泞的小路继续艰难前行，累得说不出话来。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/trʌdʒɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trudy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "特鲁迪（女子名）",
+          "en": "a female given name"
+        },
+        "sentences": [
+          {
+            "en": "Trudy is my new neighbor.",
+            "role": "basic",
+            "zh": "特鲁迪是我的新邻居。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtruːdi/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "true": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "真实的；正确的",
+          "en": "real and correct, not a lie"
+        },
+        "sentences": [
+          {
+            "en": "The story about the dog is true.",
+            "role": "basic",
+            "zh": "关于那只狗的故事是真的。"
+          },
+          {
+            "en": "Students must assess whether online claims are true before using them as evidence in academic essays.",
+            "role": "ext",
+            "zh": "学生在将网上的说法用作学术论文的论据之前，必须评估其是否属实。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/truː/"
+    },
+    "topic": "thinking",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "true-blue": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "忠贞不渝的；坚定不移的；忠实可靠的",
+          "en": "completely loyal and faithful, especially to a person, group, or belief"
+        },
+        "sentences": [
+          {
+            "en": "She is a true-blue friend who always helps me.",
+            "role": "basic",
+            "zh": "她是一位总是帮助我的忠实朋友。"
+          },
+          {
+            "en": "Despite the pressure, he remained a true-blue supporter of the team.",
+            "role": "ext",
+            "zh": "尽管面临压力，他仍然是这支球队坚定不移的支持者。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌtruː ˈbluː/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "true-to-life": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "逼真的；写实的；贴近现实生活的",
+          "en": "realistic and closely resembling real life"
+        },
+        "sentences": [
+          {
+            "en": "The film tells a true-to-life story about a poor family.",
+            "role": "basic",
+            "zh": "这部电影讲述了一个关于贫困家庭的写实故事。"
+          },
+          {
+            "en": "Her true-to-life performance made the audience feel as if they were watching real events.",
+            "role": "ext",
+            "zh": "她逼真的表演让观众觉得仿佛在看真实发生的事。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌtruː təˈlaɪf/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "truer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更真实的；更符合事实的",
+          "en": "more true; more accurate or closer to the facts"
+        },
+        "sentences": [
+          {
+            "en": "This story is truer than the one he told yesterday.",
+            "role": "basic",
+            "zh": "这个故事比他昨天讲的那个更真实。"
+          },
+          {
+            "en": "After hearing both sides, I realized her account was truer to what had actually happened.",
+            "role": "ext",
+            "zh": "听完双方的说法后，我意识到她的叙述更符合实际发生的情况。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtruːə/",
+      "us": "/ˈtruːər/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "truest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最真的；最真实的（true 的最高级）",
+          "en": "superlative of true; most true or most genuine"
+        },
+        "sentences": [
+          {
+            "en": "This is the truest story I have ever heard.",
+            "role": "basic",
+            "zh": "这是我听过的最真实的故事。"
+          },
+          {
+            "en": "Her smile was the truest sign that she was happy.",
+            "role": "ext",
+            "zh": "她的微笑是她快乐的最真实迹象。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/truːɪst/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "truffle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "松露（一种生长在地下的食用菌）",
+          "en": "a type of edible fungus that grows underground"
+        },
+        "sentences": [
+          {
+            "en": "The chef added fresh truffle to the pasta.",
+            "role": "basic",
+            "zh": "厨师在意大利面里加了新鲜松露。"
+          },
+          {
+            "en": "Because truffles are rare and hard to find, they can be extremely expensive.",
+            "role": "ext",
+            "zh": "由于松露稀有且难以找到，它们可能极其昂贵。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "松露巧克力（通常为圆形、带朗姆酒味的巧克力软糖）",
+          "en": "a round chocolate sweet, often flavored with rum"
+        },
+        "sentences": [
+          {
+            "en": "She gave me a box of chocolate truffles.",
+            "role": "basic",
+            "zh": "她送了我一盒松露巧克力。"
+          },
+          {
+            "en": "The shop sells handmade truffles with different fillings, such as coffee and orange.",
+            "role": "ext",
+            "zh": "这家店出售手工松露巧克力，有咖啡、橙子等不同夹心。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtrʌfl/",
+      "us": "/ˈtrʌfəl/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "truffles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "松露（一种生长在地下的珍贵食用菌）",
+          "en": "a rare, expensive fungus that grows underground and is used as food"
+        },
+        "sentences": [
+          {
+            "en": "Truffles are very expensive.",
+            "role": "basic",
+            "zh": "松露非常昂贵。"
+          },
+          {
+            "en": "The chef shaved fresh truffles over the pasta just before serving.",
+            "role": "ext",
+            "zh": "厨师在上菜前把新鲜松露刨成薄片撒在意大利面上。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtrʌflz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trug": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（装园艺工具、花卉、植物等的）浅底篮",
+          "en": "a shallow basket used for carrying garden tools, flowers, or plants"
+        },
+        "sentences": [
+          {
+            "en": "She put the flowers in a trug.",
+            "role": "basic",
+            "zh": "她把花放进了一个浅底篮里。"
+          },
+          {
+            "en": "The gardener carried a wooden trug filled with fresh vegetables.",
+            "role": "ext",
+            "zh": "园丁提着一个装满新鲜蔬菜的木制浅底篮。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/trʌg/",
+      "us": "/trʌɡ/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trugs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "浅而宽的篮子（常用于园艺或盛放农产品）",
+          "en": "a shallow, wide basket, often used for gardening or carrying produce"
+        },
+        "sentences": [
+          {
+            "en": "She put the fresh vegetables in a trug.",
+            "role": "basic",
+            "zh": "她把新鲜蔬菜放进一个浅篮子里。"
+          },
+          {
+            "en": "The gardener carried two trugs filled with apples across the field.",
+            "role": "ext",
+            "zh": "园丁提着两个装满苹果的浅篮子穿过田野。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/trʌɡz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "truism": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不言自明的道理；陈词滥调",
+          "en": "a statement that is obviously true and therefore not very interesting or useful"
+        },
+        "sentences": [
+          {
+            "en": "It is a truism that time is money.",
+            "role": "basic",
+            "zh": "时间就是金钱，这是一句不言自明的老话。"
+          },
+          {
+            "en": "Although it sounds like a truism, the idea that regular exercise improves health is supported by a great deal of evidence.",
+            "role": "ext",
+            "zh": "尽管“经常锻炼有益健康”听起来像是不言自明的老生常谈，但这一观点有大量证据支持。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtruːɪzəm/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "truisms": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自明之理；不言而喻的话；陈词滥调",
+          "en": "a statement that is obviously true, often one that is too obvious to be interesting"
+        },
+        "sentences": [
+          {
+            "en": "It is a truism that people need water to live.",
+            "role": "basic",
+            "zh": "人需要水才能生存，这是不言而喻的道理。"
+          },
+          {
+            "en": "The speech was full of truisms about hard work and success, but it offered no practical advice.",
+            "role": "ext",
+            "zh": "这篇演讲满是关于努力和成功的陈词滥调，却没有提供任何实用建议。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtruːɪzəm/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "truly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "真正地；确实",
+          "en": "Really or genuinely, rather than only apparently"
+        },
+        "sentences": [
+          {
+            "en": "She is truly happy with her new job.",
+            "role": "basic",
+            "zh": "她对新工作感到真正开心。"
+          },
+          {
+            "en": "A truly inclusive education system must address the needs of students from different social backgrounds.",
+            "role": "ext",
+            "zh": "真正包容的教育体系必须满足不同社会背景学生的需求。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtruːli/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "trump": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "王牌；（牌戏中的）王牌",
+          "en": "a playing card of the highest value in a particular game; a card that beats cards of other suits"
+        },
+        "sentences": [
+          {
+            "en": "He played his trump and won the game.",
+            "role": "basic",
+            "zh": "他打出王牌，赢了这一局。"
+          },
+          {
+            "en": "In this card game, hearts are trump, so a heart can beat any other suit.",
+            "role": "ext",
+            "zh": "在这个纸牌游戏中，红桃是王牌，所以红桃可以压过其他花色。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "出王牌；胜过，压过",
+          "en": "to play a trump card; to beat or surpass something"
+        },
+        "sentences": [
+          {
+            "en": "She trumped my ace with a heart.",
+            "role": "basic",
+            "zh": "她用一张红桃王牌压过了我的A。"
+          },
+          {
+            "en": "The company hopes its new design will trump all its competitors.",
+            "role": "ext",
+            "zh": "这家公司希望它的新设计能胜过所有竞争对手。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/trʌmp/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trumped": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "胜过，打败（尤指在政治语境中）",
+          "en": "to defeat or surpass someone or something, especially in a political context"
+        },
+        "sentences": [
+          {
+            "en": "Her team trumped the other side in the final debate.",
+            "role": "basic",
+            "zh": "她的团队在最后一场辩论中胜过了对方。"
+          },
+          {
+            "en": "The new policy trumped the old rules and changed how the city managed its parks.",
+            "role": "ext",
+            "zh": "新政策取代了旧规定，改变了这座城市管理公园的方式。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/trʌmpt/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trumped-up": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（罪名等）捏造的，编造的，莫须有的",
+          "en": "falsely invented or made up, especially to accuse someone unfairly"
+        },
+        "sentences": [
+          {
+            "en": "The man was arrested on a trumped-up charge.",
+            "role": "basic",
+            "zh": "那名男子因一项捏造的罪名被捕。"
+          },
+          {
+            "en": "The lawyer argued that the evidence was based on a trumped-up story and should not be trusted.",
+            "role": "ext",
+            "zh": "律师辩称，这些证据基于一个编造的故事，不应被采信。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌtrʌmpt ˈʌp/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trumpet": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小号，喇叭",
+          "en": "A brass musical instrument with three valves and a bright sound."
+        },
+        "sentences": [
+          {
+            "en": "The musician raised the trumpet and played a cheerful tune.",
+            "role": "basic",
+            "zh": "那位乐手举起小号，吹奏了一支欢快的曲子。"
+          },
+          {
+            "en": "Learning the trumpet in a school orchestra can improve students' concentration and ability to cooperate with others.",
+            "role": "ext",
+            "zh": "在学校管弦乐队学习小号可以提升学生的专注力及与他人合作的能力。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "鼓吹，宣扬",
+          "en": "To proclaim or promote something loudly or widely."
+        },
+        "sentences": [
+          {
+            "en": "The company trumpeted its new product in every advertisement.",
+            "role": "basic",
+            "zh": "这家公司在每则广告中大肆宣扬其新产品。"
+          },
+          {
+            "en": "Critics accused the government of trumpeting minor successes while ignoring serious problems.",
+            "role": "ext",
+            "zh": "批评者指责政府鼓吹微小的成功，却忽视严重的问题。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtrʌmpɪt/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "trumpeted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大肆宣扬；吹嘘；吹喇叭",
+          "en": "to announce or praise something loudly and publicly; to play a trumpet"
+        },
+        "sentences": [
+          {
+            "en": "The company trumpeted its new product on every website.",
+            "role": "basic",
+            "zh": "这家公司在各个网站上大肆宣传它的新产品。"
+          },
+          {
+            "en": "Although the government trumpeted the reform as a great success, many citizens remained skeptical.",
+            "role": "ext",
+            "zh": "尽管政府大肆宣扬这项改革取得了巨大成功，许多市民仍持怀疑态度。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtrʌmpɪtɪd/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trumpeter": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小号手；小号吹奏者",
+          "en": "a person who plays the trumpet"
+        },
+        "sentences": [
+          {
+            "en": "The trumpeter played a short song for the children.",
+            "role": "basic",
+            "zh": "这位小号手为孩子们吹奏了一首短曲。"
+          },
+          {
+            "en": "After years of practice, she became the lead trumpeter in the city orchestra.",
+            "role": "ext",
+            "zh": "经过多年练习，她成为市管弦乐团的首席小号手。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtrʌmpɪtə(r)/",
+      "us": "/ˈtrʌmpɪtɚ/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trumpeters": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小号手；吹小号的人（trumpeter 的复数）",
+          "en": "people who play the trumpet"
+        },
+        "sentences": [
+          {
+            "en": "The trumpeters played a short song at the party.",
+            "role": "basic",
+            "zh": "小号手们在聚会上演奏了一首短曲。"
+          },
+          {
+            "en": "Two trumpeters from the city orchestra joined the street band for the festival.",
+            "role": "ext",
+            "zh": "市交响乐团的两名小号手加入了街头乐队，参加节日演出。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtrʌmpɪtəz/",
+      "us": "/ˈtrʌmpɪtərz/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trumpeting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "吹喇叭声；喇叭声",
+          "en": "the sound of a trumpet being played"
+        },
+        "sentences": [
+          {
+            "en": "We heard the trumpeting of a trumpet from the hall.",
+            "role": "basic",
+            "zh": "我们听到大厅里传来吹喇叭的声音。"
+          },
+          {
+            "en": "The trumpeting from the band grew louder as the parade approached the square.",
+            "role": "ext",
+            "zh": "随着游行队伍接近广场，乐队的喇叭声越来越大。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtrʌmpɪtɪŋ/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trumpets": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小号（复数）",
+          "en": "plural of trumpet; brass musical instruments with a flared bell and three valves"
+        },
+        "sentences": [
+          {
+            "en": "The band has two trumpets.",
+            "role": "basic",
+            "zh": "乐队有两支小号。"
+          },
+          {
+            "en": "The trumpets sounded loudly as the parade began.",
+            "role": "ext",
+            "zh": "游行开始时，小号声响亮地吹奏起来。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtrʌmpɪts/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trumping": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "胜过；压倒；优于（trump 的现在分词）",
+          "en": "defeating or surpassing someone or something, especially by using an advantage or stronger position"
+        },
+        "sentences": [
+          {
+            "en": "Her experience is trumping his in this competition.",
+            "role": "basic",
+            "zh": "在这场比赛中，她的经验胜过他的。"
+          },
+          {
+            "en": "The company's new strategy is trumping its rivals by focusing on customer service.",
+            "role": "ext",
+            "zh": "这家公司的新策略通过专注于客户服务而胜过竞争对手。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtrʌmpɪŋ/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trumps": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "胜过，优于（trump 的第三人称单数形式）",
+          "en": "to be better than or more important than something else"
+        },
+        "sentences": [
+          {
+            "en": "In this game, a king trumps a queen.",
+            "role": "basic",
+            "zh": "在这个游戏里，K 胜过 Q。"
+          },
+          {
+            "en": "For many people, a good night's sleep trumps any amount of coffee.",
+            "role": "ext",
+            "zh": "对很多人来说，一夜好眠胜过喝再多咖啡。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "王牌（trump 的复数形式）",
+          "en": "the cards in a card game that have the highest value"
+        },
+        "sentences": [
+          {
+            "en": "He played his trumps and won the game.",
+            "role": "basic",
+            "zh": "他打出王牌，赢了这局。"
+          },
+          {
+            "en": "She kept her trumps until the last round, then took the trick.",
+            "role": "ext",
+            "zh": "她把王牌留到最后一轮，然后赢了这一墩。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/trʌmps/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "truncate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "截短；修剪；删节",
+          "en": "to shorten something by cutting off part of it"
+        },
+        "sentences": [
+          {
+            "en": "The editor had to truncate the article to fit the page.",
+            "role": "basic",
+            "zh": "编辑不得不删节这篇文章以适合版面。"
+          },
+          {
+            "en": "The software will truncate long file names so they fit the display.",
+            "role": "ext",
+            "zh": "该软件会截短过长的文件名，使其适合显示。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "（叶、羽毛等）截形的；截短的",
+          "en": "having a shortened or cut-off end, as of a leaf or feather"
+        },
+        "sentences": [
+          {
+            "en": "The plant has truncate leaves with flat tips.",
+            "role": "basic",
+            "zh": "这种植物有末端平截的叶子。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/trʌŋˈkeɪt/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "truncated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被截短的；删节的；缩短的",
+          "en": "shortened by cutting off part of the original"
+        },
+        "sentences": [
+          {
+            "en": "The truncated version of the article is much shorter.",
+            "role": "basic",
+            "zh": "这篇文章的删节版短得多。"
+          },
+          {
+            "en": "Because the file was truncated during the transfer, the last few lines were missing.",
+            "role": "ext",
+            "zh": "由于文件在传输过程中被截断，最后几行丢失了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtrʌŋkeɪtɪd/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "truncheon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "警棍",
+          "en": "a short thick stick carried by police officers as a weapon"
+        },
+        "sentences": [
+          {
+            "en": "The police officer carried a truncheon.",
+            "role": "basic",
+            "zh": "那名警察带着一根警棍。"
+          },
+          {
+            "en": "During the protest, officers were seen holding truncheons as they tried to control the crowd.",
+            "role": "ext",
+            "zh": "抗议期间，有人看到警察手持警棍，试图控制人群。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtrʌntʃən/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "truncheons": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "警棍（truncheon 的复数形式）",
+          "en": "short thick sticks carried by police officers, especially for controlling crowds"
+        },
+        "sentences": [
+          {
+            "en": "The police officers carried truncheons.",
+            "role": "basic",
+            "zh": "警察带着警棍。"
+          },
+          {
+            "en": "During the protest, officers held truncheons and stood in a line.",
+            "role": "ext",
+            "zh": "抗议期间，警察手持警棍站成一排。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtrʌntʃən/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trundle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（使带轮的重物）缓慢滚动；缓慢移动；迈着沉重的步子走",
+          "en": "to move slowly and heavily, especially by rolling something on wheels"
+        },
+        "sentences": [
+          {
+            "en": "The old cart trundled slowly down the road.",
+            "role": "basic",
+            "zh": "那辆旧车沿着路缓缓前行。"
+          },
+          {
+            "en": "He trundled his heavy suitcase through the crowded station.",
+            "role": "ext",
+            "zh": "他拖着沉重的行李箱，缓慢地穿过拥挤的车站。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtrʌndl/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trundled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（使）隆隆地滚动；（使）费力地移动",
+          "en": "to move slowly and heavily, often making a low rolling sound"
+        },
+        "sentences": [
+          {
+            "en": "The old cart trundled down the road.",
+            "role": "basic",
+            "zh": "那辆旧车沿着路隆隆地滚下去。"
+          },
+          {
+            "en": "A heavy suitcase trundled across the station floor as the traveler hurried toward the train.",
+            "role": "ext",
+            "zh": "旅客匆忙赶往火车时，一只沉重的行李箱在车站地面上隆隆地滚过。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtrʌndl/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trundles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（使）缓慢而沉重地移动；滚动",
+          "en": "to move slowly and heavily, especially by rolling"
+        },
+        "sentences": [
+          {
+            "en": "The old cart trundles slowly down the road.",
+            "role": "basic",
+            "zh": "那辆旧马车沿着路缓慢地向前走。"
+          },
+          {
+            "en": "Every morning, a heavy delivery truck trundles past our quiet street on its way to the market.",
+            "role": "ext",
+            "zh": "每天早上，一辆沉重的送货卡车都会缓慢驶过我们安静的街道，前往市场。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtrʌndl/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trundling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（使）缓慢而笨重地移动；滚动着前进",
+          "en": "moving slowly and heavily, especially on wheels"
+        },
+        "sentences": [
+          {
+            "en": "A heavy cart was trundling along the road.",
+            "role": "basic",
+            "zh": "一辆沉重的马车正沿着路缓慢地滚动前行。"
+          },
+          {
+            "en": "The old bus kept trundling down the narrow country road, stopping at every small village.",
+            "role": "ext",
+            "zh": "那辆旧公交车沿着狭窄的乡间小路缓慢颠簸前行，在每个小村庄都停下来。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtrʌndlɪŋ/",
+      "us": "/ˈtrʌndəlɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trunk": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "后备箱",
+          "en": "the space at the back of a car, for storing things"
+        },
+        "sentences": [
+          {
+            "en": "Put the bags in the trunk.",
+            "role": "basic",
+            "zh": "把袋子放到后备箱里。"
+          },
+          {
+            "en": "Damage to a tree's trunk can reduce its ability to transport water and nutrients.",
+            "role": "ext",
+            "zh": "树干受损会削弱树木输送水分和养分的能力。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/trʌŋk/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "trunks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（trunk 的复数）象鼻；树干；大箱子；男式游泳裤",
+          "en": "plural of trunk: elephants' long noses; tree trunks; large boxes; men's swimming trunks"
+        },
+        "sentences": [
+          {
+            "en": "The elephants waved their trunks in the air.",
+            "role": "basic",
+            "zh": "大象在空中挥动它们的象鼻。"
+          },
+          {
+            "en": "He packed his clothes into two old trunks before moving abroad.",
+            "role": "ext",
+            "zh": "出国前，他把衣服装进了两个旧箱子里。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/trʌŋks/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "truss": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "扎紧；捆紧；（烹调前）把（鸡等的）腿和翅膀扎紧",
+          "en": "to tie or fasten something tightly, especially with rope or string; to tie the legs and wings of a bird before cooking"
+        },
+        "sentences": [
+          {
+            "en": "The farmer trussed the hay with a strong rope.",
+            "role": "basic",
+            "zh": "农夫用一根结实的绳子把干草捆紧。"
+          },
+          {
+            "en": "Before roasting, she trussed the chicken so that it would cook evenly.",
+            "role": "ext",
+            "zh": "烤制之前，她把鸡的腿和翅膀扎紧，以便受热均匀。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "（治疗疝气用的）疝带",
+          "en": "a support worn around the body to hold a hernia in place"
+        },
+        "sentences": [
+          {
+            "en": "The doctor recommended a truss to support the hernia.",
+            "role": "basic",
+            "zh": "医生建议使用疝带支撑疝气部位。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/trʌs/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trussed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被捆扎的；被绑住的；（鸟等）捆扎好准备烹调的",
+          "en": "tied up tightly with rope or string; (of a bird or animal) tied up ready for cooking"
+        },
+        "sentences": [
+          {
+            "en": "The thief was trussed up with rope and left in the corner.",
+            "role": "basic",
+            "zh": "小偷被绳子捆住，丢在角落里。"
+          },
+          {
+            "en": "The turkey was trussed and ready for the oven.",
+            "role": "ext",
+            "zh": "火鸡已被捆扎好，准备放进烤箱。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/trʌst/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trusses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "桁架；横梁（truss 的复数形式）",
+          "en": "plural of truss: frameworks of beams or bars used to support a roof, bridge, etc."
+        },
+        "sentences": [
+          {
+            "en": "The old bridge is supported by steel trusses.",
+            "role": "basic",
+            "zh": "这座旧桥由钢桁架支撑。"
+          },
+          {
+            "en": "Engineers inspected the roof trusses carefully before the storm arrived.",
+            "role": "ext",
+            "zh": "工程师们在暴风雨来临前仔细检查了屋顶桁架。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtrʌsɪz/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trussing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "捆扎；支撑结构；桁架结构",
+          "en": "the act of tying something tightly, or a framework of beams used for support"
+        },
+        "sentences": [
+          {
+            "en": "The trussing keeps the roof beams in place.",
+            "role": "basic",
+            "zh": "这些支撑结构使屋顶梁保持固定。"
+          },
+          {
+            "en": "Before cooking, the chef checked the trussing of the chicken to make sure it would hold its shape.",
+            "role": "ext",
+            "zh": "烹饪前，厨师检查了鸡的捆扎情况，以确保它能保持形状。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtrʌsɪŋ/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trust": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "信任；相信",
+          "en": "to believe that someone is honest and reliable"
+        },
+        "sentences": [
+          {
+            "en": "I trust my best friend a lot.",
+            "role": "basic",
+            "zh": "我非常信任我最好的朋友。"
+          },
+          {
+            "en": "Public trust in scientific advice depends partly on how clearly researchers communicate uncertainty and evidence.",
+            "role": "ext",
+            "zh": "公众对科学建议的信任，部分取决于研究人员能否清晰地说明不确定性和证据。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/trʌst/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "trusted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "值得信任的；可信赖的",
+          "en": "able to be relied on because of honesty or reliability"
+        },
+        "sentences": [
+          {
+            "en": "She is a trusted friend.",
+            "role": "basic",
+            "zh": "她是一位值得信赖的朋友。"
+          },
+          {
+            "en": "The company only shares sensitive information with trusted partners.",
+            "role": "ext",
+            "zh": "这家公司只与值得信赖的合作伙伴分享敏感信息。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtrʌstɪd/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trustee": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "受托人；托管人（受委托管理财产或资金的人）",
+          "en": "a person or organization legally responsible for managing money or property for someone else"
+        },
+        "sentences": [
+          {
+            "en": "The trustee manages the fund.",
+            "role": "basic",
+            "zh": "受托人管理这笔基金。"
+          },
+          {
+            "en": "As a trustee of the charity, she must act in the best interests of its beneficiaries.",
+            "role": "ext",
+            "zh": "作为该慈善机构的受托人，她必须以其受益人的最大利益行事。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/trʌˈstiː/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "trustees": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "受托人；理事会成员（复数）",
+          "en": "people who are legally responsible for managing money or property for others, or members of a board of trustees"
+        },
+        "sentences": [
+          {
+            "en": "The trustees meet every month to discuss the school's money.",
+            "role": "basic",
+            "zh": "受托人每月开会讨论学校的资金问题。"
+          },
+          {
+            "en": "The charity's trustees are legally responsible for making sure its funds are used properly.",
+            "role": "ext",
+            "zh": "该慈善机构的受托人在法律上负责确保其资金得到妥善使用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌtrʌsˈtiːz/",
+      "us": "/ˌtrʌsˈtiz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trusting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "信任的；容易相信他人的",
+          "en": "willing to believe that other people are honest and reliable"
+        },
+        "sentences": [
+          {
+            "en": "She is a trusting child and believes what people tell her.",
+            "role": "basic",
+            "zh": "她是个容易相信别人的孩子，别人说什么她都信。"
+          },
+          {
+            "en": "Being too trusting can sometimes make it easier for others to take advantage of you.",
+            "role": "ext",
+            "zh": "过于轻信他人有时会让人更容易利用你。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "信任；相信（trust 的现在分词形式）",
+          "en": "the present participle of trust; believing that someone or something is honest or reliable"
+        },
+        "sentences": [
+          {
+            "en": "He is trusting his friend to keep the secret.",
+            "role": "basic",
+            "zh": "他相信朋友会保守秘密。"
+          },
+          {
+            "en": "By trusting the local guide, the visitors were able to find a safer route through the mountains.",
+            "role": "ext",
+            "zh": "通过信任当地向导，游客们找到了一条更安全的山路。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtrʌstɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trusts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "信任；相信（trust 的第三人称单数形式）",
+          "en": "third-person singular present of trust; to believe that someone is honest or reliable"
+        },
+        "sentences": [
+          {
+            "en": "She trusts her best friend.",
+            "role": "basic",
+            "zh": "她信任她最好的朋友。"
+          },
+          {
+            "en": "He trusts the doctor's advice and follows it carefully.",
+            "role": "ext",
+            "zh": "他相信医生的建议，并认真照做。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/trʌsts/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trustworthiness": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "可信赖；可靠性",
+          "en": "the quality of being able to be trusted"
+        },
+        "sentences": [
+          {
+            "en": "Her trustworthiness made her a good choice for the job.",
+            "role": "basic",
+            "zh": "她的可信赖使她成为这份工作的合适人选。"
+          },
+          {
+            "en": "Before lending money to a new business partner, the manager checked his trustworthiness carefully.",
+            "role": "ext",
+            "zh": "在借钱给新商业伙伴之前，经理仔细核查了他的可信度。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtrʌstwɜːðinəs/",
+      "us": "/ˈtrʌstwɜːrðinəs/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trustworthy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "值得信赖的；可靠的",
+          "en": "able to be trusted to be honest, reliable, or do what is right"
+        },
+        "sentences": [
+          {
+            "en": "She is a trustworthy and honest friend.",
+            "role": "basic",
+            "zh": "她是一个值得信赖且诚实的朋友。"
+          },
+          {
+            "en": "Before hiring a babysitter, parents should make sure the person is trustworthy.",
+            "role": "ext",
+            "zh": "在雇用保姆之前，父母应确保这个人值得信赖。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈtrʌstwɜːði/",
+      "us": "/ˈtrʌstwɜːrði/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "trusty": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "可靠的；可信赖的",
+          "en": "reliable and able to be trusted, especially over a long time"
+        },
+        "sentences": [
+          {
+            "en": "My trusty old bike still gets me to school every day.",
+            "role": "basic",
+            "zh": "我那辆可靠的老自行车每天仍能载我去学校。"
+          },
+          {
+            "en": "After years of use, the trusty toolbox was still the first thing he reached for whenever a repair was needed.",
+            "role": "ext",
+            "zh": "用了多年之后，那个可靠的工具箱仍是他需要修理东西时最先拿起的物件。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtrʌsti/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "truth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "真相；事实",
+          "en": "the actual facts or information about something"
+        },
+        "sentences": [
+          {
+            "en": "Please tell the truth about the broken cup.",
+            "role": "basic",
+            "zh": "请告诉我杯子打碎的真相。"
+          },
+          {
+            "en": "Journalists should seek the truth rather than publish stories that simply attract public attention.",
+            "role": "ext",
+            "zh": "记者应当寻求真相，而不是发表仅仅吸引公众注意的报道。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/truːθ/"
+    },
+    "topic": "society",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "truthful": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "诚实的；如实的",
+          "en": "Telling the truth or accurately describing what happened."
+        },
+        "sentences": [
+          {
+            "en": "Please be truthful about how the vase broke.",
+            "role": "basic",
+            "zh": "请如实说说花瓶是怎么打碎的。"
+          },
+          {
+            "en": "Truthful reporting helps citizens understand public issues and make informed decisions about their communities.",
+            "role": "ext",
+            "zh": "如实报道有助于公民理解公共议题，并就社区事务作出明智决定。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtruːθfəl/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "word-atlas"
+  },
+  "truthfully": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "诚实地；如实地",
+          "en": "in a way that is honest and does not hide the truth"
+        },
+        "sentences": [
+          {
+            "en": "Please answer truthfully.",
+            "role": "basic",
+            "zh": "请如实回答。"
+          },
+          {
+            "en": "She truthfully told the police what she had seen that night.",
+            "role": "ext",
+            "zh": "她如实告诉了警察那天晚上看到的情况。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtruːθfəli/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "truthfulness": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "诚实；真诚；真实性",
+          "en": "the quality of being honest and telling the truth"
+        },
+        "sentences": [
+          {
+            "en": "Her truthfulness made everyone trust her.",
+            "role": "basic",
+            "zh": "她的诚实让每个人都信任她。"
+          },
+          {
+            "en": "The judge praised the witness for the truthfulness of his account.",
+            "role": "ext",
+            "zh": "法官称赞证人的陈述真实可信。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtruːθfəlnəs/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "truths": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "真理；真相；事实（truth 的复数）",
+          "en": "plural of truth: facts or statements that are true; truths can also mean general principles that are true"
+        },
+        "sentences": [
+          {
+            "en": "These are simple truths about life.",
+            "role": "basic",
+            "zh": "这些是关于生活的简单事实。"
+          },
+          {
+            "en": "The book explores some uncomfortable truths about modern society.",
+            "role": "ext",
+            "zh": "这本书探讨了现代社会一些令人不安的真相。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/truːθs/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

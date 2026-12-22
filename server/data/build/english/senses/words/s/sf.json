@@ -1,0 +1,62 @@
+{
+  "sf": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "科幻（science fiction 的缩写）",
+          "en": "short for science fiction"
+        },
+        "sentences": [
+          {
+            "en": "I like reading sf stories.",
+            "role": "basic",
+            "zh": "我喜欢读科幻故事。"
+          },
+          {
+            "en": "The bookstore has a large section devoted to sf and fantasy.",
+            "role": "ext",
+            "zh": "这家书店有一个很大的区域专门摆放科幻和奇幻作品。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌes ˈef/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sfx": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "音效（sound effects 的缩写）",
+          "en": "short for sound effects; sounds added to a film, video, or game"
+        },
+        "sentences": [
+          {
+            "en": "The video uses sfx to make the storm sound real.",
+            "role": "basic",
+            "zh": "这个视频用音效让暴风雨听起来很真实。"
+          },
+          {
+            "en": "During post-production, the team added sfx to the action scene to make it more exciting.",
+            "role": "ext",
+            "zh": "在后期制作中，团队给动作场景添加了音效，使其更加刺激。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌes ef ˈeks/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

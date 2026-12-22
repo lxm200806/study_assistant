@@ -1,0 +1,82 @@
+{
+  "pry": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "打听，探听（私事）",
+          "en": "to try to find out about other people's private affairs"
+        },
+        "sentences": [
+          {
+            "en": "Do not pry into her private letters.",
+            "role": "basic",
+            "zh": "不要打探她的私人信件。"
+          },
+          {
+            "en": "Employers should respect personal boundaries rather than pry into matters unrelated to an employee's professional responsibilities.",
+            "role": "ext",
+            "zh": "雇主应尊重个人界限，而不是打探与员工工作职责无关的事情。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "撬开，撬动",
+          "en": "to open or move something with force, especially using a tool"
+        },
+        "sentences": [
+          {
+            "en": "He used a screwdriver to pry open the lid.",
+            "role": "basic",
+            "zh": "他用螺丝刀撬开了盖子。"
+          },
+          {
+            "en": "The rescuers had to pry the door off its hinges to reach the trapped passengers.",
+            "role": "ext",
+            "zh": "救援人员不得不把门从铰链上撬开，才能接触到被困乘客。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/praɪ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "prying": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "窥探的，爱打听的",
+          "en": "too interested in other people's private affairs"
+        },
+        "sentences": [
+          {
+            "en": "She closed the curtains to stop prying eyes.",
+            "role": "basic",
+            "zh": "她拉上窗帘，挡住窥探的目光。"
+          },
+          {
+            "en": "The journalist was criticized for asking prying questions about the actor's family.",
+            "role": "ext",
+            "zh": "这名记者因打听那位演员的家庭隐私而受到批评。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpraɪɪŋ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "hd-dvd": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "高清DVD（一种已淘汰的高容量光盘格式）",
+          "en": "a discontinued high-capacity optical disc format for high-definition video"
+        },
+        "sentences": [
+          {
+            "en": "HD DVD was a disc format for high-definition movies.",
+            "role": "basic",
+            "zh": "HD DVD 是一种用于高清电影的光盘格式。"
+          },
+          {
+            "en": "Although HD DVD once competed with Blu-ray, it was eventually discontinued.",
+            "role": "ext",
+            "zh": "尽管 HD DVD 曾与蓝光竞争，但最终还是被淘汰了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌeɪtʃ diː ˌdiː viː ˈdiː/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hdtv": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "高清晰度电视",
+          "en": "high-definition television; a television system or set that shows pictures with much greater detail than standard television"
+        },
+        "sentences": [
+          {
+            "en": "Our new HDTV has a very clear picture.",
+            "role": "basic",
+            "zh": "我们的新高清电视画面非常清晰。"
+          },
+          {
+            "en": "Many sports fans prefer to watch matches on HDTV because they can see the action more clearly.",
+            "role": "ext",
+            "zh": "许多体育迷更喜欢用高清电视看比赛，因为他们能更清楚地看到比赛动作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌeɪtʃ diː tiː ˈviː/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

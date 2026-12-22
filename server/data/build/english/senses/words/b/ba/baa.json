@@ -1,0 +1,102 @@
+{
+  "baa": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "羊叫声；咩",
+          "en": "the sound a sheep makes"
+        },
+        "sentences": [
+          {
+            "en": "The sheep made a loud baa.",
+            "role": "basic",
+            "zh": "那只羊大声地咩了一声。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "发出羊叫声；咩咩叫",
+          "en": "to make the sound of a sheep"
+        },
+        "sentences": [
+          {
+            "en": "The little sheep baaed softly.",
+            "role": "basic",
+            "zh": "小羊轻轻地咩咩叫。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bɑː/"
+    },
+    "topic": "nature",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "baah": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（羊）咩咩叫",
+          "en": "to make the sound of a sheep"
+        },
+        "sentences": [
+          {
+            "en": "The sheep baah softly in the field.",
+            "role": "basic",
+            "zh": "羊在田野里轻轻地咩咩叫。"
+          },
+          {
+            "en": "When the farmer opened the gate, the lambs began to baah and ran toward their mother.",
+            "role": "ext",
+            "zh": "农夫打开门时，小羊开始咩咩叫，朝它们的妈妈跑去。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bɑː/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "baamba": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "巴安巴人（乌干达的一个族群）",
+          "en": "a member of the Baamba people of Uganda"
+        },
+        "sentences": [
+          {
+            "en": "The Baamba live in western Uganda.",
+            "role": "basic",
+            "zh": "巴安巴人生活在乌干达西部。"
+          },
+          {
+            "en": "The Baamba have their own language and cultural traditions.",
+            "role": "ext",
+            "zh": "巴安巴人有自己的语言和文化传统。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbæmbə/",
+      "us": "/ˈbɑːmbə/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

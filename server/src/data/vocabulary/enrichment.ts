@@ -1,6 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { ENGLISH_RUNTIME } from '../paths'
+import { clearSyllableCache, lookupSyllableOverride } from './syllables'
 
 /**
  * 词条扩展数据（自定义结构，字段名与任何外部词库无关）。
@@ -131,12 +132,25 @@ function loadShard(shard: string): Record<string, WordEnrichment> {
 
 export function clearWordEnrichmentCache(): void {
   shardCache.clear()
+  clearSyllableCache()
 }
 
 export function lookupWordEnrichment(word: string): WordEnrichment | undefined {
   const key = normalizeWord(word)
   if (!key) return undefined
-  return loadShard(enrichmentShardKey(key))[key]
+  const base = loadShard(enrichmentShardKey(key))[key]
+  const manual = lookupSyllableOverride(key)
+  if (!manual) return base
+  const baseSyllables = base?.syllables
+  return {
+    ...(base || {}),
+    syllables: {
+      ...(baseSyllables || {}),
+      spelling: manual.syllables,
+      uk: manual.phonetic,
+      us: baseSyllables?.us || manual.phonetic
+    }
+  }
 }
 
 export function toWordEnrichmentView(entry: WordEnrichment | undefined): WordEnrichmentView | null {

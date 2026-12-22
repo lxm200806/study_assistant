@@ -1,0 +1,32 @@
+{
+  "hawaii islands": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "夏威夷群岛",
+          "en": "the group of islands that forms the US state of Hawaii"
+        },
+        "sentences": [
+          {
+            "en": "The Hawaii Islands are in the Pacific Ocean.",
+            "role": "basic",
+            "zh": "夏威夷群岛位于太平洋。"
+          },
+          {
+            "en": "Many visitors travel to the Hawaii Islands to enjoy the beaches and warm weather.",
+            "role": "ext",
+            "zh": "许多游客前往夏威夷群岛，享受海滩和温暖的天气。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/həˈwaɪi ˈaɪləndz/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

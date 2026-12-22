@@ -1,0 +1,184 @@
+{
+  "disk": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "磁盘，磁碟片",
+          "en": "a device that stores computer data on a circular surface"
+        },
+        "sentences": [
+          {
+            "en": "My laptop's disk is almost full of vacation photos.",
+            "role": "basic",
+            "zh": "我的笔记本电脑磁盘里几乎存满了度假照片。"
+          },
+          {
+            "en": "Regular backups protect important research data against accidental deletion and unexpected disk failure in university computer systems.",
+            "role": "ext",
+            "zh": "定期备份可保护重要研究数据，避免其因误删或大学计算机系统的突发磁盘故障而丢失。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪsk/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "diskette": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "软盘（同 floppy disk）",
+          "en": "a small, flexible magnetic disk used to store computer data; a floppy disk"
+        },
+        "sentences": [
+          {
+            "en": "This old computer still uses a diskette.",
+            "role": "basic",
+            "zh": "这台旧电脑仍然使用软盘。"
+          },
+          {
+            "en": "Before cloud storage became common, people often saved important documents on a diskette.",
+            "role": "ext",
+            "zh": "在云存储普及之前，人们经常把重要文件保存在软盘上。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dɪsˈket/",
+      "us": "/dɪˈsket/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "diskettes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "软盘；磁盘片",
+          "en": "a small, thin magnetic disk used for storing computer data"
+        },
+        "sentences": [
+          {
+            "en": "He saved the file on a diskette.",
+            "role": "basic",
+            "zh": "他把文件保存在一张软盘上。"
+          },
+          {
+            "en": "Before cloud storage became common, students often carried their assignments on diskettes.",
+            "role": "ext",
+            "zh": "在云存储普及之前，学生们常常把作业存在软盘上随身携带。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪˈsket/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "diskman": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "便携式 CD 播放器（Discman 的常见拼写变体）",
+          "en": "a portable CD player, especially one of the Discman type"
+        },
+        "sentences": [
+          {
+            "en": "He listened to music on his diskman on the bus.",
+            "role": "basic",
+            "zh": "他在公交车上用便携式 CD 播放器听音乐。"
+          },
+          {
+            "en": "Before smartphones became common, many students carried a diskman to listen to music between classes.",
+            "role": "ext",
+            "zh": "在智能手机普及之前，许多学生课间会带着便携式 CD 播放器听音乐。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈdɪskmæn/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "disks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "磁盘（disk 的复数）",
+          "en": "plural of disk; flat circular objects, especially computer storage disks"
+        },
+        "sentences": [
+          {
+            "en": "The shop sells blank disks for computers.",
+            "role": "basic",
+            "zh": "这家店出售电脑用的空白磁盘。"
+          },
+          {
+            "en": "Before cloud storage became common, people often kept important files on disks.",
+            "role": "ext",
+            "zh": "在云存储普及之前，人们常把重要文件保存在磁盘上。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪsks/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "disk（disc）": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "磁盘；盘",
+          "en": "a flat, round object used for storing data, or a flat circular object"
+        },
+        "sentences": [
+          {
+            "en": "I saved the file on a disk.",
+            "role": "basic",
+            "zh": "我把文件保存在一张磁盘上。"
+          },
+          {
+            "en": "The computer cannot read the disk because it is damaged.",
+            "role": "ext",
+            "zh": "这台电脑读不了这张磁盘，因为它坏了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dɪsk/"
+    },
+    "topic": "technology",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

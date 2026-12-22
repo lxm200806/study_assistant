@@ -1,0 +1,95 @@
+{
+  "lodge a claim": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "提出索赔；提出权利要求",
+          "en": "to formally make a claim, especially for money or compensation"
+        },
+        "sentences": [
+          {
+            "en": "She lodged a claim with the insurance company.",
+            "role": "basic",
+            "zh": "她向保险公司提出了索赔。"
+          },
+          {
+            "en": "After the flight was cancelled, he lodged a claim for compensation and kept all the receipts as evidence.",
+            "role": "ext",
+            "zh": "航班取消后，他提出了赔偿申请，并保留了所有收据作为证据。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈlɒdʒ ə ˈkleɪm/",
+      "us": "/ˈlɑːdʒ ə ˈkleɪm/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "lodging house": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "寄宿公寓；出租屋（通常指提供住宿、有时含膳食的廉价住所）",
+          "en": "a house where rooms are rented to people, often at low cost"
+        },
+        "sentences": [
+          {
+            "en": "They stayed in a small lodging house near the station.",
+            "role": "basic",
+            "zh": "他们住在车站附近的一家小寄宿公寓里。"
+          },
+          {
+            "en": "After losing his job, he moved into a lodging house where rent was paid weekly.",
+            "role": "ext",
+            "zh": "失业后，他搬进了一家按周付租的寄宿公寓。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈlɒdʒɪŋ haʊs/",
+      "us": "/ˈlɑːdʒɪŋ haʊs/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "lodging houses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "寄宿公寓；出租房屋（通常指提供住宿、有时含膳食的廉价住所）",
+          "en": "houses or buildings where rooms are rented to people, often for a short period and at low cost"
+        },
+        "sentences": [
+          {
+            "en": "Many workers lived in lodging houses near the factory.",
+            "role": "basic",
+            "zh": "许多工人住在工厂附近的寄宿公寓里。"
+          },
+          {
+            "en": "The city has strict rules for lodging houses that rent rooms to travelers.",
+            "role": "ext",
+            "zh": "该市对向旅客出租房间的寄宿公寓有严格规定。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈlɒdʒɪŋ haʊsɪz/",
+      "us": "/ˈlɑːdʒɪŋ haʊsɪz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

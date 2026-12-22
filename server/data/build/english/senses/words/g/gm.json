@@ -1,0 +1,184 @@
+{
+  "gm": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "克（gram 的缩写）",
+          "en": "abbreviation for gram"
+        },
+        "sentences": [
+          {
+            "en": "Add 5 gm of salt to the soup.",
+            "role": "basic",
+            "zh": "往汤里加5克盐。"
+          },
+          {
+            "en": "The label says each tablet contains 250 gm of the active ingredient.",
+            "role": "ext",
+            "zh": "标签上写着每片含250毫克有效成分。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɡræm/"
+    },
+    "topic": "science",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "gm-free": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不含转基因成分的",
+          "en": "not containing genetically modified ingredients or organisms"
+        },
+        "sentences": [
+          {
+            "en": "This bread is GM-free.",
+            "role": "basic",
+            "zh": "这种面包不含转基因成分。"
+          },
+          {
+            "en": "The supermarket has a separate section for GM-free products.",
+            "role": "ext",
+            "zh": "这家超市设有专门区域出售非转基因产品。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdʒiː ˈem ˌfriː/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "gmo": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "转基因生物",
+          "en": "a genetically modified organism, especially a plant or animal whose genes have been changed by scientists"
+        },
+        "sentences": [
+          {
+            "en": "This corn is a GMO.",
+            "role": "basic",
+            "zh": "这种玉米是转基因生物。"
+          },
+          {
+            "en": "Some shoppers check food labels carefully to see whether a product contains a GMO.",
+            "role": "ext",
+            "zh": "一些购物者会仔细查看食品标签，确认产品是否含有转基因生物成分。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌdʒiː em ˈəʊ/",
+      "us": "/ˌdʒiː em ˈoʊ/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "gmos": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "转基因生物（Genetically Modified Organisms 的缩写）",
+          "en": "genetically modified organisms; living things whose genetic material has been changed by scientists"
+        },
+        "sentences": [
+          {
+            "en": "Some people worry about GMOs in their food.",
+            "role": "basic",
+            "zh": "有些人担心食物中的转基因生物。"
+          },
+          {
+            "en": "The government requires clear labels on products that contain GMOs.",
+            "role": "ext",
+            "zh": "政府要求含有转基因生物的产品必须清楚标注。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌdʒiː em ˈəʊz/",
+      "us": "/ˌdʒiː em ˈoʊz/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "gms": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "谷歌移动服务（Google Mobile Services）",
+          "en": "Google Mobile Services, a set of Google apps and services on Android devices"
+        },
+        "sentences": [
+          {
+            "en": "This phone does not have GMS.",
+            "role": "basic",
+            "zh": "这部手机没有谷歌移动服务。"
+          },
+          {
+            "en": "Some apps will not work properly if GMS is missing from the device.",
+            "role": "ext",
+            "zh": "如果设备缺少谷歌移动服务，一些应用将无法正常运行。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdʒiː em ˈes/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "gmt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "格林尼治标准时间",
+          "en": "Greenwich Mean Time, the standard time at the Greenwich meridian, used as a time reference"
+        },
+        "sentences": [
+          {
+            "en": "GMT is five hours ahead of New York time in winter.",
+            "role": "basic",
+            "zh": "冬季格林尼治标准时间比纽约时间早五个小时。"
+          },
+          {
+            "en": "The meeting is scheduled for 14:00 GMT, so participants in different time zones should check their local time.",
+            "role": "ext",
+            "zh": "会议定于格林尼治标准时间14:00举行，因此不同时区的参会者应核对当地时间。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdʒiː em ˈtiː/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

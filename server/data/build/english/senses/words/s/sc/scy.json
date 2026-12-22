@@ -1,0 +1,160 @@
+{
+  "scythe": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "长柄大镰刀",
+          "en": "a long-handled tool with a curved blade, used for cutting grass or crops"
+        },
+        "sentences": [
+          {
+            "en": "The farmer used a scythe to cut the tall grass.",
+            "role": "basic",
+            "zh": "农夫用长柄大镰刀割高草。"
+          },
+          {
+            "en": "Before machines were common, workers spent hours swinging a scythe across the fields.",
+            "role": "ext",
+            "zh": "在机器普及之前，工人们要花好几个小时挥动长柄大镰刀收割田地。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "用长柄大镰刀割",
+          "en": "to cut grass or crops with a scythe"
+        },
+        "sentences": [
+          {
+            "en": "They scythe the wheat by hand.",
+            "role": "basic",
+            "zh": "他们用手工割小麦。"
+          },
+          {
+            "en": "The old man scythed the overgrown grass along the path before the visitors arrived.",
+            "role": "ext",
+            "zh": "来访者到达之前，老人用长柄大镰刀割掉了小路旁疯长的草。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/saɪð/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "scythed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用镰刀割（草、谷物等）；scythe 的过去式和过去分词",
+          "en": "past tense and past participle of scythe: to cut grass or grain with a scythe"
+        },
+        "sentences": [
+          {
+            "en": "The farmer scythed the tall grass in the field.",
+            "role": "basic",
+            "zh": "农夫用镰刀割掉了田里的高草。"
+          },
+          {
+            "en": "By noon, they had scythed most of the wheat before the rain came.",
+            "role": "ext",
+            "zh": "到中午时，他们已在雨来之前用镰刀割完了大部分小麦。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "用镰刀割过的；呈镰刀状弯曲的",
+          "en": "cut with a scythe; or shaped like a scythe"
+        },
+        "sentences": [
+          {
+            "en": "The scythed field looked clean and flat.",
+            "role": "basic",
+            "zh": "用镰刀割过的田地看起来干净又平整。"
+          },
+          {
+            "en": "The bird has long, scythed wings that help it glide over the water.",
+            "role": "ext",
+            "zh": "这种鸟有长而呈镰刀状的翅膀，帮助它滑翔于水面之上。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsaɪðd/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "scythes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "镰刀（scythe 的复数形式）",
+          "en": "plural of scythe: long curved blades with handles, used for cutting grass or crops"
+        },
+        "sentences": [
+          {
+            "en": "The farmer hung two scythes on the wall.",
+            "role": "basic",
+            "zh": "农民把两把镰刀挂在墙上。"
+          },
+          {
+            "en": "Before the harvest, the workers sharpened their scythes and checked the handles.",
+            "role": "ext",
+            "zh": "收割前，工人们磨快了镰刀并检查了刀柄。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/saɪðz/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "scything": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用镰刀割（草或庄稼）",
+          "en": "cutting grass or crops with a scythe"
+        },
+        "sentences": [
+          {
+            "en": "The farmer is scything the tall grass in the field.",
+            "role": "basic",
+            "zh": "农夫正在田里用镰刀割高草。"
+          },
+          {
+            "en": "By noon, the workers had been scything the wheat for hours under the hot sun.",
+            "role": "ext",
+            "zh": "到中午时，工人们已经在烈日下割了几个小时的小麦。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsaɪðɪŋ/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "udder": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（牛、羊等的）乳房",
+          "en": "the bag-like organ on a cow, sheep, etc. that produces milk"
+        },
+        "sentences": [
+          {
+            "en": "The cow has a large udder.",
+            "role": "basic",
+            "zh": "这头母牛的乳房很大。"
+          },
+          {
+            "en": "Before milking, the farmer checked the cow's udder for any signs of infection.",
+            "role": "ext",
+            "zh": "挤奶前，农夫检查了母牛的乳房是否有感染迹象。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʌdə(r)/",
+      "us": "/ˈʌdɚ/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "udders": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（母牛等动物的）乳房，用于产奶",
+          "en": "the bag-like organ on a female cow or other animal that produces milk"
+        },
+        "sentences": [
+          {
+            "en": "The cow has a large udder.",
+            "role": "basic",
+            "zh": "这头母牛的乳房很大。"
+          },
+          {
+            "en": "The farmer checked the cow's udder before milking.",
+            "role": "ext",
+            "zh": "挤奶前，农夫检查了母牛的乳房。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈʌdə(r)/",
+      "us": "/ˈʌdər/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "udon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乌冬面",
+          "en": "thick white Japanese noodles made from wheat flour"
+        },
+        "sentences": [
+          {
+            "en": "I ordered a bowl of udon for lunch.",
+            "role": "basic",
+            "zh": "我午餐点了一碗乌冬面。"
+          },
+          {
+            "en": "On cold evenings, a hot bowl of udon with vegetables is a comforting and inexpensive meal.",
+            "role": "ext",
+            "zh": "在寒冷的夜晚，一碗加了蔬菜的热乌冬面是一顿既暖心又便宜的饭。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈuːdɒn/",
+      "us": "/ˈuːdɑn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "enzyme": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "酶",
+          "en": "a protein that speeds up chemical reactions in living things"
+        },
+        "sentences": [
+          {
+            "en": "This enzyme helps digest milk.",
+            "role": "basic",
+            "zh": "这种酶有助于消化牛奶。"
+          },
+          {
+            "en": "Enzymes in saliva begin to break down food before you swallow it.",
+            "role": "ext",
+            "zh": "唾液中的酶在你吞咽食物之前就开始分解食物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈenzaɪm/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "enzymes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "酶（能加速体内化学反应的蛋白质）",
+          "en": "a protein that speeds up chemical reactions in living things"
+        },
+        "sentences": [
+          {
+            "en": "Enzymes help our bodies digest food.",
+            "role": "basic",
+            "zh": "酶帮助我们的身体消化食物。"
+          },
+          {
+            "en": "Some enzymes work best at a particular temperature, so extreme heat can stop them from functioning properly.",
+            "role": "ext",
+            "zh": "有些酶在特定温度下工作效果最好，因此极端高温会使它们无法正常发挥作用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈenzaɪm/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

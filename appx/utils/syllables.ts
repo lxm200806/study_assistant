@@ -16,17 +16,18 @@ function isLetterOrDigit(char: string): boolean {
 }
 
 /**
- * 用音节拼写（如 ha-ppy、hard-work-ing）拆分展示词形。
+ * 用音节拼写（如 ha·ppy、hard·work·ing）拆分展示词形；兼容旧数据的 `-` 分隔。
  * 尽量保留原词的大小写与连字符/撇号；音节数对不上时回退为整词。
  */
 export function splitWordSyllables(display: string, syllableSpelling?: string | null): string[] {
   const text = String(display ?? '').trim()
   if (!text) return []
   const source = String(syllableSpelling ?? '').trim()
-  if (!source || !source.includes('-')) return [text]
+  const separator = source.includes('·') ? '·' : '-'
+  if (!source || !source.includes(separator)) return [text]
 
   const counts = source
-    .split('-')
+    .split(separator)
     .map(part => part.replace(/[^A-Za-z0-9]/g, '').length)
     .filter(count => count > 0)
   if (counts.length <= 1) return [text]

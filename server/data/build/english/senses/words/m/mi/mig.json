@@ -1,0 +1,613 @@
+{
+  "might": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "可能，也许（表示某事有可能发生）",
+          "en": "used to say that something is possible"
+        },
+        "sentences": [
+          {
+            "en": "It might rain this afternoon.",
+            "role": "basic",
+            "zh": "今天下午可能会下雨。"
+          },
+          {
+            "en": "She might have missed the train, so let's wait a little longer.",
+            "role": "ext",
+            "zh": "她可能没赶上火车，所以我们再等一会儿吧。"
+          }
+        ],
+        "pos": "modal v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/maɪt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "mightier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更强大的，更有力量的",
+          "en": "more powerful or stronger than another"
+        },
+        "sentences": [
+          {
+            "en": "The new king was mightier than his father.",
+            "role": "basic",
+            "zh": "新国王比他父亲更强大。"
+          },
+          {
+            "en": "Although the storm was mightier than expected, the old bridge remained standing.",
+            "role": "ext",
+            "zh": "尽管暴风雨比预期更猛烈，那座老桥依然屹立不倒。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmaɪtiə(r)/",
+      "us": "/ˈmaɪtiər/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mightiest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最强大的；最有力的",
+          "en": "most powerful or strongest"
+        },
+        "sentences": [
+          {
+            "en": "The lion is the mightiest animal in this area.",
+            "role": "basic",
+            "zh": "狮子是这个地区最强大的动物。"
+          },
+          {
+            "en": "Even the mightiest companies can fail if they ignore new technology.",
+            "role": "ext",
+            "zh": "即使是实力最强的公司，如果忽视新技术也可能失败。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmaɪtiɪst/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mightily": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有力地；强力地；非常",
+          "en": "with great strength or force; very much"
+        },
+        "sentences": [
+          {
+            "en": "He pushed the heavy door mightily.",
+            "role": "basic",
+            "zh": "他用力推那扇沉重的门。"
+          },
+          {
+            "en": "The team worked mightily to finish the project before the deadline.",
+            "role": "ext",
+            "zh": "团队全力以赴，争取在截止日期前完成项目。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmaɪtɪli/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mightnt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "mightn't 是 might not 的缩写形式，意为“可能不”",
+          "en": "short form of 'might not', used to say that something may not happen or may not be true"
+        },
+        "sentences": [
+          {
+            "en": "She mightn't come to the party tonight.",
+            "role": "basic",
+            "zh": "她今晚可能不会来参加聚会。"
+          },
+          {
+            "en": "The plan mightn't work as well as we hope, so we should prepare another option.",
+            "role": "ext",
+            "zh": "这个计划可能不会像我们希望的那样奏效，所以我们应该准备另一个方案。"
+          }
+        ],
+        "pos": "modal v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmaɪtnt/"
+    },
+    "topic": "thinking",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mightn’t": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "可能不（might not 的缩略形式）",
+          "en": "short form of 'might not', used to say that something may not happen or be true"
+        },
+        "sentences": [
+          {
+            "en": "She mightn’t come to the party tonight.",
+            "role": "basic",
+            "zh": "她今晚可能不来参加聚会。"
+          },
+          {
+            "en": "The plan mightn’t work as well as we hope, so we should prepare another option.",
+            "role": "ext",
+            "zh": "这个计划可能不如我们希望的那样奏效，所以我们应该准备另一个方案。"
+          }
+        ],
+        "pos": "modal v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmaɪtnt/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mightve": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "might have 的缩写形式，表示可能已经做了某事",
+          "en": "contraction of 'might have', used to say that something possibly happened or was possibly done"
+        },
+        "sentences": [
+          {
+            "en": "She might've left her keys at home.",
+            "role": "basic",
+            "zh": "她可能把钥匙落在家里了。"
+          },
+          {
+            "en": "If you'd told me earlier, I might've been able to help.",
+            "role": "ext",
+            "zh": "如果你早点告诉我，我可能就能帮上忙了。"
+          }
+        ],
+        "pos": "modal v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmaɪtəv/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mighty": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "强大的；巨大的",
+          "en": "very strong and powerful; very large"
+        },
+        "sentences": [
+          {
+            "en": "A mighty river runs through the valley.",
+            "role": "basic",
+            "zh": "一条大河穿过山谷。"
+          },
+          {
+            "en": "Although mighty rivers provide valuable renewable energy, building large dams can seriously disrupt surrounding ecosystems.",
+            "role": "ext",
+            "zh": "尽管大河能提供宝贵的可再生能源，修建大型水坝仍可能严重扰乱周边生态系统。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmaɪti/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "might’ve": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "可能已经（是）；might have 的口语缩略形式",
+          "en": "short form of 'might have', used in speech"
+        },
+        "sentences": [
+          {
+            "en": "She might’ve missed the bus.",
+            "role": "basic",
+            "zh": "她可能已经错过公交车了。"
+          },
+          {
+            "en": "If you’d told me earlier, I might’ve been able to help.",
+            "role": "ext",
+            "zh": "如果你早点告诉我，我可能就能帮上忙了。"
+          }
+        ],
+        "pos": "modal v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmaɪtəv/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "migraine": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "偏头痛",
+          "en": "a severe headache, often on one side of the head, sometimes with nausea and sensitivity to light"
+        },
+        "sentences": [
+          {
+            "en": "She has a migraine and needs to rest in a dark room.",
+            "role": "basic",
+            "zh": "她偏头痛发作，需要在暗房间里休息。"
+          },
+          {
+            "en": "Stress and lack of sleep can trigger a migraine, so he keeps a diary of his symptoms.",
+            "role": "ext",
+            "zh": "压力和睡眠不足可能诱发偏头痛，因此他记录自己的症状。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmiːɡreɪn/",
+      "us": "/ˈmaɪɡreɪn/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "migraines": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "偏头痛（migraine 的复数）",
+          "en": "severe headaches, often with nausea and sensitivity to light"
+        },
+        "sentences": [
+          {
+            "en": "She often gets migraines when she is tired.",
+            "role": "basic",
+            "zh": "她累的时候经常偏头痛。"
+          },
+          {
+            "en": "Stress and lack of sleep can trigger migraines in some people.",
+            "role": "ext",
+            "zh": "压力和睡眠不足可能会让一些人偏头痛发作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmaɪɡreɪnz/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "migrant": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "移民；迁徙者（为工作或更好生活而迁移的人或动物）",
+          "en": "a person or animal that moves from one place to another, especially to find work or better living conditions"
+        },
+        "sentences": [
+          {
+            "en": "The migrant found work in the city.",
+            "role": "basic",
+            "zh": "这名移民在城市里找到了工作。"
+          },
+          {
+            "en": "Many migrants travel long distances each year to find seasonal work.",
+            "role": "ext",
+            "zh": "许多移民每年长途跋涉去寻找季节性工作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmaɪɡrənt/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "migrants": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "移民；外来务工人员；迁徙者",
+          "en": "people who move from one country or region to another, often to find work or a better life"
+        },
+        "sentences": [
+          {
+            "en": "Many migrants come to this city to find work.",
+            "role": "basic",
+            "zh": "许多移民来到这座城市找工作。"
+          },
+          {
+            "en": "The government has promised to improve housing and language support for migrants settling in the region.",
+            "role": "ext",
+            "zh": "政府承诺改善在该地区定居的移民的住房和语言支持。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmaɪɡrənts/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "migrate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "迁移；迁徙",
+          "en": "to move from one place to another, especially regularly or in large groups, often because of the seasons or for work"
+        },
+        "sentences": [
+          {
+            "en": "These birds migrate south every winter.",
+            "role": "basic",
+            "zh": "这些鸟每年冬天向南迁徙。"
+          },
+          {
+            "en": "Many young adults migrate to urban areas because employment opportunities are often limited in rural communities.",
+            "role": "ext",
+            "zh": "许多年轻人迁往城市地区，因为农村社区的就业机会往往有限。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/maɪˈɡreɪt/",
+      "us": "/ˈmaɪɡreɪt/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "migrated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "迁移；移居；（动物）迁徙",
+          "en": "moved from one place or country to another, especially to live or work there; (of animals) traveled to another region with the seasons"
+        },
+        "sentences": [
+          {
+            "en": "My grandparents migrated to the city many years ago.",
+            "role": "basic",
+            "zh": "我的祖父母很多年前迁到了城市。"
+          },
+          {
+            "en": "Thousands of birds migrated south before the cold winter arrived.",
+            "role": "ext",
+            "zh": "成千上万只鸟在寒冬到来之前迁徙到了南方。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/maɪˈɡreɪtɪd/",
+      "us": "/ˈmaɪɡreɪtɪd/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "migrates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "迁移；移动；随季节而迁徙",
+          "en": "to move from one place to another, especially regularly or seasonally"
+        },
+        "sentences": [
+          {
+            "en": "Every autumn, this bird migrates south.",
+            "role": "basic",
+            "zh": "每年秋天，这种鸟都会向南迁徙。"
+          },
+          {
+            "en": "As winter approaches, the herd migrates to warmer areas in search of food.",
+            "role": "ext",
+            "zh": "随着冬天临近，兽群迁徙到更温暖的地区寻找食物。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmaɪɡreɪts/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "migrating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "迁移；迁徙；移居（migrate 的现在分词/动名词）",
+          "en": "moving from one place to another, especially regularly or seasonally"
+        },
+        "sentences": [
+          {
+            "en": "The birds are migrating south for the winter.",
+            "role": "basic",
+            "zh": "这些鸟正在向南迁徙过冬。"
+          },
+          {
+            "en": "Many young people are migrating to big cities in search of better jobs.",
+            "role": "ext",
+            "zh": "许多年轻人正迁往大城市寻找更好的工作。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmaɪɡreɪtɪŋ/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "migration": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "迁移；移居",
+          "en": "The movement of people or animals from one place to another, especially to live or settle there."
+        },
+        "sentences": [
+          {
+            "en": "The migration of workers to big cities has changed the local economy.",
+            "role": "basic",
+            "zh": "工人向大城市的迁移改变了当地经济。"
+          },
+          {
+            "en": "We watched the birds during their annual autumn migration.",
+            "role": "ext",
+            "zh": "我们观察了正在进行一年一度秋季迁徙的鸟儿。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/maɪˈɡreɪʃən/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "migrations": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "迁移，迁徙；迁移的数据（migration 的复数）",
+          "en": "plural of migration: movements of people or animals from one place to another; also data migrations"
+        },
+        "sentences": [
+          {
+            "en": "Many bird migrations happen in autumn.",
+            "role": "basic",
+            "zh": "许多鸟类的迁徙发生在秋天。"
+          },
+          {
+            "en": "The company completed two data migrations without losing any records.",
+            "role": "ext",
+            "zh": "公司完成了两次数据迁移，没有丢失任何记录。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/maɪˈɡreɪʃənz/",
+      "us": "/maɪˈɡreɪʃnz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "migratory": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "迁徙的；迁移的",
+          "en": "Moving between regions regularly, often with the seasons."
+        },
+        "sentences": [
+          {
+            "en": "Migratory birds gather by the lake every spring.",
+            "role": "basic",
+            "zh": "每年春天，候鸟都会聚集在湖边。"
+          },
+          {
+            "en": "Protecting wetlands along migratory routes is essential because many bird species depend on these habitats for food and rest.",
+            "role": "ext",
+            "zh": "保护迁徙路线沿途的湿地至关重要，因为许多鸟类依靠这些栖息地觅食和休息。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/maɪˈɡreɪtəri/",
+      "us": "/maɪˈɡreɪtɔːri/"
+    },
+    "topic": "nature",
+    "level": "C1",
+    "origin": "word-atlas"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "j.k.rowling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "J. K. 罗琳（英国作家，《哈利·波特》系列作者）",
+          "en": "J. K. Rowling, the British author of the Harry Potter series"
+        },
+        "sentences": [
+          {
+            "en": "J. K. Rowling wrote the Harry Potter books.",
+            "role": "basic",
+            "zh": "J. K. 罗琳写了《哈利·波特》系列图书。"
+          },
+          {
+            "en": "Many young readers became interested in fantasy novels after discovering the works of J. K. Rowling.",
+            "role": "ext",
+            "zh": "许多年轻读者在接触到 J. K. 罗琳的作品后，对奇幻小说产生了兴趣。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dʒeɪ keɪ ˈraʊlɪŋ/",
+      "us": "/dʒeɪ keɪ ˈroʊlɪŋ/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

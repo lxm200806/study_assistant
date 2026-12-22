@@ -1,0 +1,63 @@
+{
+  "be": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "是；存在；成为",
+          "en": "to exist, to have a quality, or to equal"
+        },
+        "sentences": [
+          {
+            "en": "I want to be a teacher.",
+            "role": "basic",
+            "zh": "我想成为一名教师。"
+          },
+          {
+            "en": "She is very kind to everyone.",
+            "role": "ext",
+            "zh": "她对每个人都很友善。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/biː/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "be-": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "前缀，表示“使成为”“在……周围/旁边”等",
+          "en": "prefix meaning 'to make or become' or 'around, about'"
+        },
+        "sentences": [
+          {
+            "en": "The prefix be- can turn a noun into a verb, as in 'befriend'.",
+            "role": "basic",
+            "zh": "前缀 be- 可以把名词变成动词，例如 befriend。"
+          },
+          {
+            "en": "In words like 'beside' and 'behind', be- suggests position around or near something.",
+            "role": "ext",
+            "zh": "在 beside 和 behind 这类词中，be- 表示在……旁边或附近的位置。"
+          }
+        ],
+        "pos": "prefix"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bɪ/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

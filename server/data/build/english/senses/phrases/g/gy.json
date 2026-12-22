@@ -1,0 +1,125 @@
+{
+  "gyeongbokgung palace": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "景福宫（韩国首尔的一座朝鲜王朝宫殿）",
+          "en": "a royal palace of the Joseon Dynasty in Seoul, South Korea"
+        },
+        "sentences": [
+          {
+            "en": "We visited Gyeongbokgung Palace on our trip to Seoul.",
+            "role": "basic",
+            "zh": "我们在首尔旅行时参观了景福宫。"
+          },
+          {
+            "en": "Every morning, visitors can watch the changing of the guard ceremony at Gyeongbokgung Palace.",
+            "role": "ext",
+            "zh": "每天早晨，游客可以在景福宫观看换岗仪式。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌkjʌŋbɒkˈkʊŋ ˈpælɪs/",
+      "us": "/ˌkjʌŋbɑːkˈkʊŋ ˈpælɪs/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "gym class": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "体育课，体操课",
+          "en": "a school lesson in which students do physical exercise or sports"
+        },
+        "sentences": [
+          {
+            "en": "We have gym class on Tuesday afternoon.",
+            "role": "basic",
+            "zh": "我们星期二下午有体育课。"
+          },
+          {
+            "en": "Because it was raining heavily, the teacher moved gym class indoors and taught us some simple stretching exercises.",
+            "role": "ext",
+            "zh": "因为雨下得很大，老师把体育课移到了室内，并教了我们一些简单的伸展运动。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/dʒɪm klɑːs/",
+      "us": "/dʒɪm klæs/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "gym equipment": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "健身器材",
+          "en": "equipment used for exercise or training in a gym"
+        },
+        "sentences": [
+          {
+            "en": "The gym equipment is clean and easy to use.",
+            "role": "basic",
+            "zh": "这些健身器材干净且易于使用。"
+          },
+          {
+            "en": "Before using any gym equipment, ask a staff member to show you how it works.",
+            "role": "ext",
+            "zh": "使用任何健身器材之前，请让工作人员示范一下如何使用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/dʒɪm ɪˈkwɪpmənt/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "gypsy moth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "舞毒蛾；海绵蛾：一种会危害树木的蛾类",
+          "en": "a type of moth whose caterpillars damage trees"
+        },
+        "sentences": [
+          {
+            "en": "A gypsy moth landed on the tree trunk.",
+            "role": "basic",
+            "zh": "一只舞毒蛾落在了树干上。"
+          },
+          {
+            "en": "Forest managers monitor gypsy moth populations to protect trees from serious damage.",
+            "role": "ext",
+            "zh": "森林管理人员监测舞毒蛾的数量，以保护树木免受严重损害。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈdʒɪpsi mɒθ/",
+      "us": "/ˈdʒɪpsi mɔːθ/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

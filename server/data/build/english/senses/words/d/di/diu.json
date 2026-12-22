@@ -1,0 +1,94 @@
+{
+  "diuretic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "利尿剂",
+          "en": "a drug or substance that makes the body produce more urine"
+        },
+        "sentences": [
+          {
+            "en": "The doctor gave him a diuretic to reduce the swelling in his legs.",
+            "role": "basic",
+            "zh": "医生给他开了一种利尿剂，以减轻他腿部的肿胀。"
+          },
+          {
+            "en": "Because diuretics can lower blood pressure, patients taking them are often advised to have their electrolyte levels checked regularly.",
+            "role": "ext",
+            "zh": "由于利尿剂可能降低血压，服用这类药物的患者通常被建议定期检查电解质水平。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌdaɪjuˈretɪk/",
+      "us": "/ˌdaɪəˈretɪk/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "diuretics": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "利尿剂",
+          "en": "drugs that make the body produce more urine"
+        },
+        "sentences": [
+          {
+            "en": "The doctor prescribed diuretics to help reduce the swelling in her legs.",
+            "role": "basic",
+            "zh": "医生开了利尿剂来帮助减轻她腿部的肿胀。"
+          },
+          {
+            "en": "Because diuretics can lower blood pressure and cause dehydration, patients taking them are often advised to have their electrolyte levels checked regularly.",
+            "role": "ext",
+            "zh": "由于利尿剂可能降低血压并导致脱水，服用这类药物的患者通常被建议定期检查电解质水平。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdaɪjʊˈretɪks/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "diurnal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "日间活动的；昼行性的",
+          "en": "active or occurring during the day"
+        },
+        "sentences": [
+          {
+            "en": "Owls are not diurnal animals.",
+            "role": "basic",
+            "zh": "猫头鹰不是昼行性动物。"
+          },
+          {
+            "en": "Many diurnal birds sing most actively at dawn.",
+            "role": "ext",
+            "zh": "许多昼行性鸟类在黎明时鸣叫最活跃。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/daɪˈɜːn(ə)l/",
+      "us": "/daɪˈɜːrn(ə)l/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

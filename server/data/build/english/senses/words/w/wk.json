@@ -1,0 +1,62 @@
+{
+  "wk": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "week的书面缩略",
+          "en": "written abbreviation for week"
+        },
+        "sentences": [
+          {
+            "en": "The meeting is in two wks.",
+            "role": "basic",
+            "zh": "会议在两周后举行。"
+          },
+          {
+            "en": "Please submit your report within three wks of the training.",
+            "role": "ext",
+            "zh": "请在培训结束后三周内提交报告。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdʌbəljuːˈkeɪ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "wks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "周（weeks 的缩写）",
+          "en": "abbreviation for weeks"
+        },
+        "sentences": [
+          {
+            "en": "The course lasts 6 wks.",
+            "role": "basic",
+            "zh": "这门课程持续6周。"
+          },
+          {
+            "en": "Please submit the report within 2 wks of the meeting.",
+            "role": "ext",
+            "zh": "请在会议结束后两周内提交报告。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌdʌbljuː ˈkeɪz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

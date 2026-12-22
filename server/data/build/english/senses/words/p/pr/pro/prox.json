@@ -1,0 +1,189 @@
+{
+  "proxies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "proxy 的复数形式；代理人，代表；代理服务器",
+          "en": "plural of proxy: people authorized to act for others, or servers that relay network requests"
+        },
+        "sentences": [
+          {
+            "en": "The company uses proxies to protect its network.",
+            "role": "basic",
+            "zh": "这家公司使用代理服务器来保护其网络。"
+          },
+          {
+            "en": "In the meeting, the two proxies spoke on behalf of the absent shareholders.",
+            "role": "ext",
+            "zh": "在会上，两位代理人代表缺席的股东发言。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈprɒksɪz/",
+      "us": "/ˈproʊksɪz/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "proximal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "近端的；靠近身体中心或附着点的",
+          "en": "closer to the center of the body or to the point of attachment"
+        },
+        "sentences": [
+          {
+            "en": "The proximal part of the arm is near the shoulder.",
+            "role": "basic",
+            "zh": "手臂的近端靠近肩膀。"
+          },
+          {
+            "en": "In anatomy, the proximal end of a bone is the end closest to the body's center.",
+            "role": "ext",
+            "zh": "在解剖学中，骨的近端是离身体中心最近的一端。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈprɒksɪməl/",
+      "us": "/ˈprɑksɪməl/"
+    },
+    "topic": "science",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "proximate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最接近的；直接的",
+          "en": "nearest in relation or time; direct"
+        },
+        "sentences": [
+          {
+            "en": "The proximate cause of the accident was a broken brake.",
+            "role": "basic",
+            "zh": "这起事故的直接原因是刹车失灵。"
+          },
+          {
+            "en": "Although the proximate cause was a power failure, poor maintenance was the underlying problem.",
+            "role": "ext",
+            "zh": "虽然直接原因是停电，但维护不善才是根本问题。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈprɒksɪmət/",
+      "us": "/ˈprɑːksɪmət/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "proximately": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "近似地；大约地",
+          "en": "approximately; nearly"
+        },
+        "sentences": [
+          {
+            "en": "The journey takes proximately two hours.",
+            "role": "basic",
+            "zh": "这段旅程大约需要两小时。"
+          },
+          {
+            "en": "Proximately 60% of the students passed the exam.",
+            "role": "ext",
+            "zh": "大约60%的学生通过了考试。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈprɒksɪmətli/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "book:cet6"
+  },
+  "proximity": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "接近；邻近",
+          "en": "nearness in space or time"
+        },
+        "sentences": [
+          {
+            "en": "The school is in proximity to shops.",
+            "role": "basic",
+            "zh": "这所学校靠近商店。"
+          },
+          {
+            "en": "Living in close proximity to busy roads may increase residents' exposure to noise and air pollution.",
+            "role": "ext",
+            "zh": "住在繁忙道路附近可能使居民更多地接触噪声和空气污染。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/prɒkˈsɪməti/",
+      "us": "/prɑːkˈsɪməti/"
+    },
+    "topic": "uncategorized",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "proxy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "代理人；代表；替代指标",
+          "en": "a person authorized to act for another, or something used to represent another thing"
+        },
+        "sentences": [
+          {
+            "en": "She voted by proxy while abroad.",
+            "role": "basic",
+            "zh": "她在国外期间通过代理人投票。"
+          },
+          {
+            "en": "Researchers sometimes use household income as a proxy for living standards, although it provides an incomplete picture.",
+            "role": "ext",
+            "zh": "研究人员有时用家庭收入作为生活水平的替代指标，尽管它无法反映全貌。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈprɒksi/",
+      "us": "/ˈprɑːksi/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  }
+}

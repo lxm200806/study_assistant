@@ -1,0 +1,87 @@
+{
+  "cc": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "字母 C 的小写形式",
+          "en": "the lowercase form of the letter C"
+        },
+        "sentences": [
+          {
+            "en": "The word \"cat\" begins with the letter cc.",
+            "role": "basic",
+            "zh": "单词“cat”以小写字母 cc 开头。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/siː/"
+    },
+    "topic": "education",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ccib": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "中国进出口商品检验局（缩写）",
+          "en": "abbreviation for China Commodity Inspection Bureau"
+        },
+        "sentences": [
+          {
+            "en": "CCIB is the short name of the China Commodity Inspection Bureau.",
+            "role": "basic",
+            "zh": "CCIB 是中国进出口商品检验局的缩写。"
+          },
+          {
+            "en": "Before the goods were shipped, the company sent the documents to CCIB for inspection.",
+            "role": "ext",
+            "zh": "货物装运前，公司把文件送交中国进出口商品检验局检验。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsiː siː aɪ ˈbiː/"
+    },
+    "topic": "government",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cctv": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "闭路电视（closed-circuit television 的缩写）",
+          "en": "closed-circuit television; a system that sends television signals to monitors for security or monitoring"
+        },
+        "sentences": [
+          {
+            "en": "The building uses CCTV to monitor the entrance.",
+            "role": "basic",
+            "zh": "这栋大楼使用闭路电视监控入口。"
+          },
+          {
+            "en": "Police reviewed the CCTV footage to identify the suspect.",
+            "role": "ext",
+            "zh": "警方查看了闭路电视录像以确认嫌疑人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsiː siː tiː ˈviː/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "seed:jt-g5a"
+  }
+}

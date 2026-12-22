@@ -1,0 +1,92 @@
+{
+  "rn": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "注册护士（Registered Nurse 的缩写）",
+          "en": "abbreviation for registered nurse, a nurse who is officially qualified to provide patient care"
+        },
+        "sentences": [
+          {
+            "en": "My aunt is an RN at a local hospital.",
+            "role": "basic",
+            "zh": "我姑姑是当地医院的一名注册护士。"
+          },
+          {
+            "en": "After earning her nursing degree, she became an RN and began working in the emergency department.",
+            "role": "ext",
+            "zh": "取得护理学位后，她成为了一名注册护士，并开始在急诊科工作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɑːr ˈen/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rna": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "核糖核酸（一种存在于生物细胞内的核酸）",
+          "en": "ribonucleic acid, a nucleic acid found in living cells"
+        },
+        "sentences": [
+          {
+            "en": "RNA is important for making proteins in cells.",
+            "role": "basic",
+            "zh": "RNA 对细胞制造蛋白质很重要。"
+          },
+          {
+            "en": "Scientists studied how RNA helps cells respond to changes in their environment.",
+            "role": "ext",
+            "zh": "科学家研究了 RNA 如何帮助细胞对环境变化作出反应。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɑːr en ˈeɪ/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rnas": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "核糖核酸（RNA）的复数形式",
+          "en": "plural of RNA; ribonucleic acids"
+        },
+        "sentences": [
+          {
+            "en": "RNAs carry genetic information in many viruses.",
+            "role": "basic",
+            "zh": "许多病毒中的 RNA 携带遗传信息。"
+          },
+          {
+            "en": "Scientists are studying how different RNAs control gene expression in human cells.",
+            "role": "ext",
+            "zh": "科学家正在研究不同的 RNA 如何调控人类细胞中的基因表达。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɑːr en ˈeɪz/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

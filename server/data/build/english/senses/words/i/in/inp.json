@@ -1,0 +1,233 @@
+{
+  "in-patient": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "住院病人",
+          "en": "a patient who stays in a hospital while receiving treatment"
+        },
+        "sentences": [
+          {
+            "en": "The in-patient stayed in the hospital for three days.",
+            "role": "basic",
+            "zh": "这位住院病人住了三天院。"
+          },
+          {
+            "en": "The hospital has a separate ward for in-patients who need long-term care.",
+            "role": "ext",
+            "zh": "这家医院为需要长期护理的住院病人设有单独的病房。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɪnpeɪʃnt/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in-patients": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "住院病人（in-patient 的复数）",
+          "en": "patients who stay in a hospital for treatment"
+        },
+        "sentences": [
+          {
+            "en": "The hospital has many in-patients this week.",
+            "role": "basic",
+            "zh": "这家医院本周有很多住院病人。"
+          },
+          {
+            "en": "Nurses check on the in-patients every morning before the doctors begin their rounds.",
+            "role": "ext",
+            "zh": "每天早上医生查房前，护士都会查看住院病人的情况。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɪnˌpeɪʃənts/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inpatient": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "住院病人",
+          "en": "a patient who stays in a hospital for treatment"
+        },
+        "sentences": [
+          {
+            "en": "The inpatient is resting in his room.",
+            "role": "basic",
+            "zh": "这位住院病人正在病房里休息。"
+          },
+          {
+            "en": "The hospital has a separate ward for inpatients who need long-term care.",
+            "role": "ext",
+            "zh": "这家医院为需要长期护理的住院病人设有单独病区。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "住院的",
+          "en": "relating to treatment that requires staying in a hospital"
+        },
+        "sentences": [
+          {
+            "en": "She received inpatient care after the operation.",
+            "role": "basic",
+            "zh": "手术后她接受了住院护理。"
+          },
+          {
+            "en": "Inpatient services are often more expensive than outpatient services.",
+            "role": "ext",
+            "zh": "住院服务通常比门诊服务更昂贵。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɪnpeɪʃnt/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "input": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "意见；建议；反馈",
+          "en": "ideas, advice, or feedback that someone gives to help improve something"
+        },
+        "sentences": [
+          {
+            "en": "The teacher asked for input from the class.",
+            "role": "basic",
+            "zh": "老师征求了全班同学的意见。"
+          },
+          {
+            "en": "Community input can help planners design public spaces that better reflect local needs.",
+            "role": "ext",
+            "zh": "居民的意见可以帮助规划者设计出更符合当地需求的公共空间。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɪnpʊt/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "input/output": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "输入输出；输入输出信息或设备",
+          "en": "the process or equipment for sending data into and out of a computer or system"
+        },
+        "sentences": [
+          {
+            "en": "The computer has several input/output ports.",
+            "role": "basic",
+            "zh": "这台计算机有几个输入输出端口。"
+          },
+          {
+            "en": "Engineers tested the input/output system to make sure data moved correctly between the devices.",
+            "role": "ext",
+            "zh": "工程师测试了输入输出系统，以确保数据在设备之间正确传输。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɪnpʊt ˈaʊtpʊt/",
+      "us": "/ˈɪnˌpʊt ˈaʊtˌpʊt/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inputs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "输入；投入（input 的复数）",
+          "en": "things put into a system, process, or activity; plural of input"
+        },
+        "sentences": [
+          {
+            "en": "The computer needs two inputs to start the program.",
+            "role": "basic",
+            "zh": "计算机需要两个输入才能启动程序。"
+          },
+          {
+            "en": "Farmers must consider the cost of inputs such as seeds and fertilizer before planting.",
+            "role": "ext",
+            "zh": "农民在种植前必须考虑种子和化肥等投入的成本。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɪnpʊts/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "inputting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "输入（input 的现在分词形式）",
+          "en": "the present participle of input; entering data or information into a computer or system"
+        },
+        "sentences": [
+          {
+            "en": "She is inputting the numbers into the computer.",
+            "role": "basic",
+            "zh": "她正在把数字输入电脑。"
+          },
+          {
+            "en": "Inputting customer details correctly is essential for keeping the records accurate.",
+            "role": "ext",
+            "zh": "正确输入客户信息对于保持记录准确至关重要。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɪnpʊtɪŋ/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "c.o.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "首席运营官（Chief Operating Officer）",
+          "en": "Chief Operating Officer; a senior executive responsible for the day-to-day operations of a company"
+        },
+        "sentences": [
+          {
+            "en": "The c.o. is in charge of the company's daily operations.",
+            "role": "basic",
+            "zh": "首席运营官负责公司的日常运营。"
+          },
+          {
+            "en": "After the meeting, the c.o. sent a short report to all department managers.",
+            "role": "ext",
+            "zh": "会议结束后，首席运营官向所有部门经理发送了一份简短报告。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌsiː ˈəʊ/",
+      "us": "/ˌsiː ˈoʊ/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "c/o": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（写在信封地址前）由……转交",
+          "en": "used before an address to mean 'care of' someone"
+        },
+        "sentences": [
+          {
+            "en": "Please send the letter to Mr. Li c/o Wang Fang.",
+            "role": "basic",
+            "zh": "请把信寄给王芳转交李先生。"
+          },
+          {
+            "en": "The package was addressed to the company c/o the reception desk.",
+            "role": "ext",
+            "zh": "包裹寄给该公司，由前台转交。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsiː ˈəʊ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "co": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "公司（company 的缩写）",
+          "en": "abbreviation for company"
+        },
+        "sentences": [
+          {
+            "en": "The sign says “Smith & Co.”, which means Smith and Company.",
+            "role": "basic",
+            "zh": "牌子上写着“Smith & Co.”，意思是史密斯公司。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəʊ/",
+      "us": "/koʊ/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "co-": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（用于构成动词或名词）表示“和…一起”、“共同”、“联合”；（用于构成名词）表示“共事者”、“伙伴”、“副”",
+          "en": "used to form verbs or nouns meaning 'together with', 'jointly', or 'mutually'; used to form nouns meaning 'a person who shares in an activity' or 'deputy'"
+        },
+        "sentences": [
+          {
+            "en": "The two companies agreed to co-operate on the project.",
+            "role": "basic",
+            "zh": "这两家公司同意在该项目上合作。"
+          },
+          {
+            "en": "She was appointed co-chair of the committee to help lead its work.",
+            "role": "ext",
+            "zh": "她被任命为委员会联合主席，协助领导委员会的工作。"
+          }
+        ],
+        "pos": "prefix"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəʊ/",
+      "us": "/koʊ/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "co2": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "二氧化碳",
+          "en": "a gas made of carbon and oxygen, produced by burning and breathing"
+        },
+        "sentences": [
+          {
+            "en": "Plants take in CO2 from the air.",
+            "role": "basic",
+            "zh": "植物从空气中吸收二氧化碳。"
+          },
+          {
+            "en": "The report says that CO2 levels in the atmosphere have risen sharply over the past century.",
+            "role": "ext",
+            "zh": "报告称，过去一个世纪大气中的二氧化碳水平急剧上升。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌsiː əʊ ˈtuː/",
+      "us": "/ˌsiː oʊ ˈtuː/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

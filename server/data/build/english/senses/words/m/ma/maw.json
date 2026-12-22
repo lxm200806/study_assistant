@@ -1,0 +1,92 @@
+{
+  "maw": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（动物或人的）大嘴；吞噬一切的大口或大洞",
+          "en": "a large mouth, especially of an animal, or a wide opening that seems to swallow everything"
+        },
+        "sentences": [
+          {
+            "en": "The lion opened its maw and roared.",
+            "role": "basic",
+            "zh": "狮子张开大嘴咆哮起来。"
+          },
+          {
+            "en": "The cave entrance looked like a dark maw ready to swallow the travelers.",
+            "role": "ext",
+            "zh": "洞口看起来像一个黑暗的大口，仿佛随时要吞没旅人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/mɔː/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mawkish": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "多愁善感的；矫情的；令人反感的",
+          "en": "too emotional or sentimental in a way that seems silly or unpleasant"
+        },
+        "sentences": [
+          {
+            "en": "The film's ending was too mawkish for my taste.",
+            "role": "basic",
+            "zh": "这部电影的结尾对我来说太矫情了。"
+          },
+          {
+            "en": "Critics dismissed the novel as mawkish, arguing that its tearful scenes felt forced rather than moving.",
+            "role": "ext",
+            "zh": "评论家认为这部小说过于多愁善感，称其催泪场景显得生硬而非感人。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmɔːkɪʃ/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maws": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指猛兽的）嘴，颚",
+          "en": "the mouth or jaws of a fierce animal"
+        },
+        "sentences": [
+          {
+            "en": "The lion opened its maws and roared.",
+            "role": "basic",
+            "zh": "狮子张开大嘴吼叫。"
+          },
+          {
+            "en": "In the story, the monster's maws were wide enough to swallow a boat.",
+            "role": "ext",
+            "zh": "故事里，那只怪物的嘴大得足以吞下一艘船。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/mɔːz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

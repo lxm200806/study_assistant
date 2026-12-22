@@ -1,0 +1,124 @@
+{
+  "ink pad": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "印泥；墨垫",
+          "en": "a pad soaked with ink, used for inking a stamp"
+        },
+        "sentences": [
+          {
+            "en": "The teacher put the ink pad on the desk.",
+            "role": "basic",
+            "zh": "老师把印泥放在桌子上。"
+          },
+          {
+            "en": "Before stamping the form, press the seal firmly onto the ink pad so the mark is clear.",
+            "role": "ext",
+            "zh": "在表格上盖章前，先把印章在印泥上用力按一下，这样印迹才清楚。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɪŋk pæd/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ink painting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "水墨画",
+          "en": "a painting made with ink, especially traditional Chinese ink painting"
+        },
+        "sentences": [
+          {
+            "en": "She likes ink painting very much.",
+            "role": "basic",
+            "zh": "她非常喜欢水墨画。"
+          },
+          {
+            "en": "The museum is showing a collection of ink paintings from different periods.",
+            "role": "ext",
+            "zh": "这家博物馆正在展出一批不同时期的水墨画作品。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪŋk ˈpeɪntɪŋ/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ink stone": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "砚台",
+          "en": "a stone slab used for grinding ink in traditional Chinese calligraphy and painting"
+        },
+        "sentences": [
+          {
+            "en": "He put the ink stone on the desk before writing.",
+            "role": "basic",
+            "zh": "他写字前把砚台放在书桌上。"
+          },
+          {
+            "en": "The calligrapher carefully ground the ink on the ink stone before starting the piece.",
+            "role": "ext",
+            "zh": "书法家在开始创作前，仔细地在砚台上研墨。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɪŋk stəʊn/",
+      "us": "/ˈɪŋk stoʊn/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ink-wash painting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "水墨画",
+          "en": "a traditional Chinese painting style that uses ink and water on paper or silk, often with soft washes and expressive brushwork"
+        },
+        "sentences": [
+          {
+            "en": "This ink-wash painting shows mountains and mist.",
+            "role": "basic",
+            "zh": "这幅水墨画描绘了山峦和薄雾。"
+          },
+          {
+            "en": "The museum is holding an exhibition of ink-wash paintings from the Ming dynasty.",
+            "role": "ext",
+            "zh": "博物馆正在举办一场明代水墨画展览。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɪŋk wɒʃ ˈpeɪntɪŋ/",
+      "us": "/ˌɪŋk wɑːʃ ˈpeɪntɪŋ/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

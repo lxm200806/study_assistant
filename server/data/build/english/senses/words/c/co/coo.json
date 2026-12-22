@@ -1,0 +1,2280 @@
+{
+  "co-op": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "合作社；合作性机构",
+          "en": "an organization owned and run jointly by its members, who share the benefits"
+        },
+        "sentences": [
+          {
+            "en": "My mother buys vegetables from a local co-op.",
+            "role": "basic",
+            "zh": "我妈妈从当地的一家合作社买蔬菜。"
+          },
+          {
+            "en": "The housing co-op lets residents share the cost of repairs and make decisions together.",
+            "role": "ext",
+            "zh": "这家住房合作社让居民共同分担维修费用并一起做决定。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkəʊɒp/",
+      "us": "/ˈkoʊɑːp/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "co-operate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "合作；协作",
+          "en": "to work together with someone to achieve a shared goal"
+        },
+        "sentences": [
+          {
+            "en": "The two teams co-operated to finish the project on time.",
+            "role": "basic",
+            "zh": "两个团队合作按时完成了项目。"
+          },
+          {
+            "en": "Local businesses co-operated with the city council to improve public transport.",
+            "role": "ext",
+            "zh": "当地企业与市议会合作改善公共交通。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəʊˈɒpəreɪt/",
+      "us": "/koʊˈɑːpəreɪt/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "co-operates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "合作；协作（co-operates 是 co-operate 的第三人称单数形式）",
+          "en": "to work together with someone to achieve a shared goal; third-person singular form of co-operate"
+        },
+        "sentences": [
+          {
+            "en": "She co-operates with her classmates on the project.",
+            "role": "basic",
+            "zh": "她在项目中与同学们合作。"
+          },
+          {
+            "en": "The local government co-operates closely with charities to provide shelter for homeless people.",
+            "role": "ext",
+            "zh": "当地政府与慈善机构密切合作，为无家可归者提供住所。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəʊˈɒpəreɪts/",
+      "us": "/koʊˈɑːpəreɪts/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "co-operation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "合作；协作",
+          "en": "the act of working together with others to achieve a shared goal"
+        },
+        "sentences": [
+          {
+            "en": "The two teams worked in co-operation to finish the project on time.",
+            "role": "basic",
+            "zh": "两个团队合作按时完成了这个项目。"
+          },
+          {
+            "en": "Successful co-operation between local schools and businesses can give students valuable work experience.",
+            "role": "ext",
+            "zh": "当地学校与企业之间的成功合作可以让学生获得宝贵的工作经验。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəʊˌɒpəˈreɪʃən/",
+      "us": "/koʊˌɑːpəˈreɪʃən/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "co-operative": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "合作的；有合作意向的",
+          "en": "willing to work together with others; involving cooperation"
+        },
+        "sentences": [
+          {
+            "en": "The children were very co-operative during the game.",
+            "role": "basic",
+            "zh": "孩子们在游戏中非常配合。"
+          },
+          {
+            "en": "The staff were co-operative and helped us solve the problem quickly.",
+            "role": "ext",
+            "zh": "工作人员很配合，帮助我们迅速解决了问题。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "合作社；合作机构",
+          "en": "an organization owned and run jointly by its members"
+        },
+        "sentences": [
+          {
+            "en": "She buys her vegetables from a local co-operative.",
+            "role": "basic",
+            "zh": "她从当地的一家合作社购买蔬菜。"
+          },
+          {
+            "en": "The farmers set up a co-operative to sell their products at fair prices.",
+            "role": "ext",
+            "zh": "农民们成立了一个合作社，以公平的价格销售他们的产品。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəʊˈɒpərətɪv/",
+      "us": "/koʊˈɑːpərətɪv/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "co-operatively": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "合作地；协作地",
+          "en": "in a way that involves working together with others"
+        },
+        "sentences": [
+          {
+            "en": "The children worked co-operatively to build a sandcastle.",
+            "role": "basic",
+            "zh": "孩子们合作堆了一座沙堡。"
+          },
+          {
+            "en": "The two departments co-operatively developed a new system to reduce waiting times.",
+            "role": "ext",
+            "zh": "两个部门协作开发了一套新系统，以减少等待时间。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəʊˈɒpərətɪvli/",
+      "us": "/koʊˈɑːpərətɪvli/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "co-operatives": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "合作社（复数）",
+          "en": "organizations owned and run jointly by their members, who share the benefits"
+        },
+        "sentences": [
+          {
+            "en": "The farmers formed co-operatives to sell their vegetables together.",
+            "role": "basic",
+            "zh": "农民们成立了合作社，一起销售蔬菜。"
+          },
+          {
+            "en": "In many rural areas, co-operatives help small producers get fair prices and access to wider markets.",
+            "role": "ext",
+            "zh": "在许多农村地区，合作社帮助小生产者获得公平的价格并进入更广阔的市场。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəʊˈɒpərətɪvz/",
+      "us": "/koʊˈɑːpərətɪvz/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "co-ops": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "合作社（复数形式），合作企业",
+          "en": "cooperative organizations or businesses owned and run jointly by their members"
+        },
+        "sentences": [
+          {
+            "en": "The town has several co-ops that sell local food.",
+            "role": "basic",
+            "zh": "这个镇上有几家销售本地食品的合作社。"
+          },
+          {
+            "en": "Many farmers joined co-ops to share equipment and reduce costs.",
+            "role": "ext",
+            "zh": "许多农民加入了合作社，以共享设备并降低成本。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkəʊɒps/",
+      "us": "/ˈkoʊɑːps/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "co-opt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拉拢；笼络；指派；指定；借鉴，吸取（口号、政策等）",
+          "en": "to bring someone into a group by persuasion or appointment, or to adopt and use an idea, slogan, or policy"
+        },
+        "sentences": [
+          {
+            "en": "The company co-opted two local experts to help with the project.",
+            "role": "basic",
+            "zh": "公司拉拢了两位当地专家来协助这个项目。"
+          },
+          {
+            "en": "Critics argued that the government had co-opted the protest movement's language to make its new policy seem more popular.",
+            "role": "ext",
+            "zh": "批评者认为，政府借鉴了抗议运动的措辞，使新政策显得更受欢迎。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəʊˈɒpt/",
+      "us": "/koʊˈɑːpt/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "co-opts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拉拢（某人）支持；吸收（某人）加入；征用",
+          "en": "to persuade someone to support or join you, often for your own purposes; to take something for your own use"
+        },
+        "sentences": [
+          {
+            "en": "The leader tried to co-opt his critics into the new committee.",
+            "role": "basic",
+            "zh": "这位领导人试图把批评者拉拢进新委员会。"
+          },
+          {
+            "en": "By offering them a role in the project, the company hoped to co-opt local residents and avoid further protests.",
+            "role": "ext",
+            "zh": "通过让当地居民参与项目，公司希望拉拢他们并避免更多抗议。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəʊˈɒpt/",
+      "us": "/koʊˈɑːpt/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "co-ordinate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使……协调；协调",
+          "en": "to make different people or things work together effectively"
+        },
+        "sentences": [
+          {
+            "en": "She co-ordinated the meeting for the team.",
+            "role": "basic",
+            "zh": "她为团队协调了这次会议。"
+          },
+          {
+            "en": "The manager co-ordinated the work of several departments to finish the project on time.",
+            "role": "ext",
+            "zh": "经理协调了多个部门的工作，以便按时完成项目。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəʊˈɔːdɪneɪt/",
+      "us": "/koʊˈɔːrdɪneɪt/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "co-ordinated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "协同的；协调的；同步的",
+          "en": "organized so that different parts work together effectively"
+        },
+        "sentences": [
+          {
+            "en": "The team made a co-ordinated effort to finish the project on time.",
+            "role": "basic",
+            "zh": "团队齐心协力，按时完成了项目。"
+          },
+          {
+            "en": "The rescue operation was highly co-ordinated, with police, firefighters and medical staff working side by side.",
+            "role": "ext",
+            "zh": "这次救援行动高度协同，警察、消防员和医护人员并肩工作。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəʊˈɔːdɪneɪtɪd/",
+      "us": "/koʊˈɔːrdɪneɪtɪd/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "co-ordinates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "坐标",
+          "en": "a pair or set of numbers that shows the position of a point on a map or graph"
+        },
+        "sentences": [
+          {
+            "en": "The map shows the coordinates of the island.",
+            "role": "basic",
+            "zh": "这张地图标出了该岛的坐标。"
+          },
+          {
+            "en": "Before the rescue team set off, they recorded the coordinates of the damaged bridge so that they could find it again in the dark.",
+            "role": "ext",
+            "zh": "救援队出发前记录了受损桥梁的坐标，以便天黑后还能再次找到它。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəʊˈɔːdɪnəts/",
+      "us": "/koʊˈɔːrdɪnəts/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "co-ordination": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "协调；（身体部位的）协调能力",
+          "en": "the organization of people or activities so that they work together effectively; the ability to control your body's movements smoothly"
+        },
+        "sentences": [
+          {
+            "en": "Good co-ordination between the two teams made the project a success.",
+            "role": "basic",
+            "zh": "两个团队之间的良好协调使这个项目取得了成功。"
+          },
+          {
+            "en": "Dancing regularly can improve your co-ordination and balance.",
+            "role": "ext",
+            "zh": "经常跳舞可以改善你的协调能力和平衡感。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəʊˌɔːdɪˈneɪʃn/",
+      "us": "/koʊˌɔːrdɪˈneɪʃn/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "co-ordinator": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "协调者；协调员",
+          "en": "a person who organizes and coordinates activities or people"
+        },
+        "sentences": [
+          {
+            "en": "She is the co-ordinator of the school project.",
+            "role": "basic",
+            "zh": "她是这个学校项目的协调员。"
+          },
+          {
+            "en": "As the event co-ordinator, he had to make sure every team worked together smoothly.",
+            "role": "ext",
+            "zh": "作为活动协调员，他必须确保每个团队都能顺利合作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəʊˈɔːdɪneɪtə/",
+      "us": "/koʊˈɔːrdəneɪtər/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "co-ordinators": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "协调者；组织者",
+          "en": "people who organize and coordinate activities or groups"
+        },
+        "sentences": [
+          {
+            "en": "The co-ordinators met to plan the school event.",
+            "role": "basic",
+            "zh": "协调者们开会策划学校活动。"
+          },
+          {
+            "en": "As co-ordinators of the project, they had to balance the needs of several departments.",
+            "role": "ext",
+            "zh": "作为该项目的协调者，他们必须平衡几个部门的需求。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəʊˈɔːdɪneɪtəz/",
+      "us": "/koʊˈɔːrdəneɪtərz/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "coo": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（鸽子等）咕咕地叫；低声软语地说",
+          "en": "to make the soft low sound of a pigeon or dove; to speak in a soft, gentle voice"
+        },
+        "sentences": [
+          {
+            "en": "The pigeon cooed softly on the roof.",
+            "role": "basic",
+            "zh": "鸽子在屋顶上轻轻地咕咕叫。"
+          },
+          {
+            "en": "She cooed over the sleeping baby in a gentle voice.",
+            "role": "ext",
+            "zh": "她轻声细语地对着熟睡的婴儿说话。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "咕咕声；鸽子等的叫声",
+          "en": "the soft low sound made by a pigeon or dove"
+        },
+        "sentences": [
+          {
+            "en": "We heard the coo of a dove in the garden.",
+            "role": "basic",
+            "zh": "我们听到花园里有一只鸽子的咕咕声。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kuː/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cooed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（鸽子等）咕咕叫；（婴儿）发出咕咕声；（人）轻柔地低声说",
+          "en": "to make the soft low sound of a pigeon or dove; (of a baby) to make soft cooing sounds; (of a person) to speak softly and gently"
+        },
+        "sentences": [
+          {
+            "en": "The baby cooed softly in her mother's arms.",
+            "role": "basic",
+            "zh": "婴儿在妈妈怀里轻轻地发出咕咕声。"
+          },
+          {
+            "en": "The pigeons cooed on the roof as the sun rose.",
+            "role": "ext",
+            "zh": "太阳升起时，鸽子在屋顶上咕咕地叫。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kuːd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cooing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（鸽子等的）咕咕叫声",
+          "en": "the soft, low sound made by a dove or pigeon"
+        },
+        "sentences": [
+          {
+            "en": "We heard the cooing of a dove in the garden.",
+            "role": "basic",
+            "zh": "我们听到花园里有一只鸽子在咕咕叫。"
+          },
+          {
+            "en": "The gentle cooing from the trees made the quiet morning feel even more peaceful.",
+            "role": "ext",
+            "zh": "树上轻柔的咕咕声让宁静的早晨显得更加平和。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkuːɪŋ/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cook": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "做饭；烹饪",
+          "en": "to make food ready to eat by heating it"
+        },
+        "sentences": [
+          {
+            "en": "Dad and I cook dinner together.",
+            "role": "basic",
+            "zh": "爸爸和我一起做晚饭。"
+          },
+          {
+            "en": "Teaching children to cook simple meals can encourage healthier eating habits and greater independence later in life.",
+            "role": "ext",
+            "zh": "教孩子做简单饭菜，可以培养更健康的饮食习惯，让他们日后更加独立。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kʊk/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "cookbook": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "食谱；烹饪书",
+          "en": "a book containing recipes and instructions for cooking"
+        },
+        "sentences": [
+          {
+            "en": "I bought a new cookbook yesterday.",
+            "role": "basic",
+            "zh": "我昨天买了一本新食谱。"
+          },
+          {
+            "en": "She followed the cookbook carefully and made a delicious dinner for her family.",
+            "role": "ext",
+            "zh": "她仔细照着食谱做了一顿美味的家庭晚餐。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkʊkbʊk/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cookbooks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "烹饪书；食谱书（cookbook 的复数）",
+          "en": "books containing recipes and instructions for cooking"
+        },
+        "sentences": [
+          {
+            "en": "She keeps her cookbooks on a shelf in the kitchen.",
+            "role": "basic",
+            "zh": "她把烹饪书放在厨房的一个架子上。"
+          },
+          {
+            "en": "Before trying the new dish, he compared several cookbooks to see which method was simplest.",
+            "role": "ext",
+            "zh": "在尝试这道新菜之前，他比较了几本烹饪书，想看看哪种做法最简单。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkʊk.bʊk/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cooked": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "煮熟的；烹饪过的",
+          "en": "having been prepared by cooking"
+        },
+        "sentences": [
+          {
+            "en": "The cooked rice is still warm.",
+            "role": "basic",
+            "zh": "煮熟的米饭还是温的。"
+          },
+          {
+            "en": "Make sure the chicken is fully cooked before you serve it.",
+            "role": "ext",
+            "zh": "上菜前要确保鸡肉完全煮熟。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kʊkt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cooker": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "炊具；炉灶",
+          "en": "a device or appliance used for cooking food"
+        },
+        "sentences": [
+          {
+            "en": "She bought a new rice cooker yesterday.",
+            "role": "basic",
+            "zh": "她昨天买了一个新的电饭煲。"
+          },
+          {
+            "en": "Replacing an inefficient cooker with a modern appliance can reduce household energy consumption over time.",
+            "role": "ext",
+            "zh": "用现代设备替换低效炉灶，长远来看可以减少家庭能源消耗。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkʊkə/",
+      "us": "/ˈkʊkər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "cookers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "炊具；炉灶（cooker 的复数）",
+          "en": "plural of cooker: appliances or utensils used for cooking"
+        },
+        "sentences": [
+          {
+            "en": "The shop sells cookers and other kitchen tools.",
+            "role": "basic",
+            "zh": "这家店出售炊具和其他厨房工具。"
+          },
+          {
+            "en": "Modern cookers often have timers and safety features that make cooking easier.",
+            "role": "ext",
+            "zh": "现代炉灶通常配有定时器和安全功能，使烹饪更方便。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkʊkəz/",
+      "us": "/ˈkʊkərz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cookery": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "烹饪术；烹饪",
+          "en": "the art or practice of cooking"
+        },
+        "sentences": [
+          {
+            "en": "She is taking a course in cookery.",
+            "role": "basic",
+            "zh": "她正在上烹饪课。"
+          },
+          {
+            "en": "The school offers cookery classes for beginners.",
+            "role": "ext",
+            "zh": "这所学校为初学者开设烹饪课程。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkʊkəri/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "book:mse-pet"
+  },
+  "cookie": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "饼干；曲奇",
+          "en": "a small, sweet baked food, often round and flat"
+        },
+        "sentences": [
+          {
+            "en": "There is one chocolate cookie left in the jar.",
+            "role": "basic",
+            "zh": "罐子里还剩一块巧克力曲奇。"
+          },
+          {
+            "en": "Websites often use cookies to remember user preferences, but some also track browsing behaviour.",
+            "role": "ext",
+            "zh": "网站常用cookie记住用户偏好，但有些也会追踪浏览行为。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkʊki/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "cookies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "曲奇；饼干（cookie 的复数）",
+          "en": "small sweet biscuits; plural of cookie"
+        },
+        "sentences": [
+          {
+            "en": "My sister baked some cookies for the party.",
+            "role": "basic",
+            "zh": "我姐姐为聚会烤了一些曲奇。"
+          },
+          {
+            "en": "The bakery sells fresh cookies every morning, and they often sell out before noon.",
+            "role": "ext",
+            "zh": "这家面包店每天早上都卖新鲜曲奇，常常不到中午就卖完了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkʊkiz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cooking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "烹饪；烹调",
+          "en": "The activity of preparing food by heating it."
+        },
+        "sentences": [
+          {
+            "en": "My brother does the cooking while I wash dishes.",
+            "role": "basic",
+            "zh": "我哥哥做饭，我洗碗。"
+          },
+          {
+            "en": "Teaching basic cooking skills at school can help young people develop healthier eating habits.",
+            "role": "ext",
+            "zh": "在学校教授基本烹饪技能，有助于年轻人养成更健康的饮食习惯。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkʊkɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "cookout": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "户外烧烤聚会",
+          "en": "an outdoor meal where food is cooked over a fire or grill"
+        },
+        "sentences": [
+          {
+            "en": "We had a cookout in the park on Saturday.",
+            "role": "basic",
+            "zh": "我们周六在公园里办了一场户外烧烤聚会。"
+          },
+          {
+            "en": "The neighbors brought salads and drinks to the cookout, and everyone stayed until the sun went down.",
+            "role": "ext",
+            "zh": "邻居们带了沙拉和饮料来参加烧烤聚会，大家一直待到太阳落山。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkʊkaʊt/",
+      "us": "/ˈkʊkˌaʊt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cookouts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "户外烧烤聚会（cookout 的复数）",
+          "en": "outdoor meals or parties where food is cooked over a fire or grill"
+        },
+        "sentences": [
+          {
+            "en": "We often have cookouts in the park in summer.",
+            "role": "basic",
+            "zh": "夏天我们经常在公园里举行户外烧烤聚会。"
+          },
+          {
+            "en": "The neighborhood cookouts bring families together and give everyone a chance to relax and talk.",
+            "role": "ext",
+            "zh": "社区烧烤聚会把各家各户聚在一起，让大家有机会放松和聊天。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkʊkaʊts/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cooks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "厨师（cook 的复数）",
+          "en": "plural of cook; people who prepare food"
+        },
+        "sentences": [
+          {
+            "en": "The cooks are busy in the kitchen.",
+            "role": "basic",
+            "zh": "厨师们在厨房里忙碌。"
+          },
+          {
+            "en": "Several cooks worked together to prepare dinner for the guests.",
+            "role": "ext",
+            "zh": "几位厨师一起为客人准备晚餐。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "烹调；做饭（cook 的第三人称单数）",
+          "en": "third-person singular of cook; prepares food by heating it"
+        },
+        "sentences": [
+          {
+            "en": "My mother cooks dinner every evening.",
+            "role": "basic",
+            "zh": "我妈妈每天晚上做晚饭。"
+          },
+          {
+            "en": "He cooks simple meals when he is too tired to go out.",
+            "role": "ext",
+            "zh": "他太累不想出门时，就做些简单的饭菜。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kʊks/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cooktop": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "炉灶面；灶台",
+          "en": "the flat top surface of a stove where pots and pans are placed for cooking"
+        },
+        "sentences": [
+          {
+            "en": "Please wipe the cooktop after cooking.",
+            "role": "basic",
+            "zh": "做完饭后请擦一下灶台。"
+          },
+          {
+            "en": "The new kitchen has a glass cooktop that is easy to clean.",
+            "role": "ext",
+            "zh": "新厨房有一个容易清洁的玻璃灶台。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkʊk.tɒp/",
+      "us": "/ˈkʊk.tɑːp/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cooktops": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "灶台；炉灶面",
+          "en": "the flat top surface of a stove on which pots and pans are heated"
+        },
+        "sentences": [
+          {
+            "en": "Please wipe the cooktop after cooking.",
+            "role": "basic",
+            "zh": "做完饭后请擦一下灶台。"
+          },
+          {
+            "en": "The new kitchen has a glass cooktop that is easy to clean.",
+            "role": "ext",
+            "zh": "新厨房有一个容易清洁的玻璃灶台。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkʊkˌtɒp/",
+      "us": "/ˈkʊkˌtɑːp/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cookware": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "烹饪用具；炊具",
+          "en": "pots, pans, and other utensils used for cooking"
+        },
+        "sentences": [
+          {
+            "en": "We bought new cookware for the kitchen.",
+            "role": "basic",
+            "zh": "我们为厨房买了新的炊具。"
+          },
+          {
+            "en": "The store sells cookware made of stainless steel and cast iron.",
+            "role": "ext",
+            "zh": "这家店出售不锈钢和铸铁制成的炊具。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkʊkweə(r)/",
+      "us": "/ˈkʊkwer/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cool": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "凉爽的；凉的",
+          "en": "a little cold in a pleasant way"
+        },
+        "sentences": [
+          {
+            "en": "The water in the pool is cool.",
+            "role": "basic",
+            "zh": "游泳池里的水很凉爽。"
+          },
+          {
+            "en": "A cool breeze came through the open kitchen window.",
+            "role": "ext",
+            "zh": "一阵凉爽的微风从敞开的厨房窗户吹了进来。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kuːl/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "cool-headed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "冷静的，沉着的",
+          "en": "able to stay calm and think clearly, especially in a difficult or stressful situation"
+        },
+        "sentences": [
+          {
+            "en": "She stayed cool-headed during the argument.",
+            "role": "basic",
+            "zh": "她在争论中保持了冷静。"
+          },
+          {
+            "en": "A cool-headed manager can make better decisions when a project suddenly runs into trouble.",
+            "role": "ext",
+            "zh": "当项目突然遇到麻烦时，冷静沉着的经理能做出更好的决定。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌkuːl ˈhedɪd/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "coolant": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "冷却液；冷却剂",
+          "en": "a liquid used to keep an engine or machine from getting too hot"
+        },
+        "sentences": [
+          {
+            "en": "The mechanic checked the coolant level in the car.",
+            "role": "basic",
+            "zh": "修理工检查了汽车的冷却液液位。"
+          },
+          {
+            "en": "If the coolant runs low, the engine may overheat during a long drive.",
+            "role": "ext",
+            "zh": "如果冷却液不足，发动机在长途行驶时可能会过热。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkuːlənt/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "coolants": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "冷却剂（coolant 的复数）",
+          "en": "substances used to cool engines, machines, or other equipment"
+        },
+        "sentences": [
+          {
+            "en": "The factory uses coolants to keep the machines from getting too hot.",
+            "role": "basic",
+            "zh": "这家工厂使用冷却剂来防止机器过热。"
+          },
+          {
+            "en": "Different coolants are chosen for different engines because each has its own temperature and safety requirements.",
+            "role": "ext",
+            "zh": "不同的发动机会选用不同的冷却剂，因为每种发动机都有各自的温度和安全要求。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkuːlənts/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cooled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "冷却的；变凉的",
+          "en": "having become cooler or cold"
+        },
+        "sentences": [
+          {
+            "en": "The soup is cooled now, so you can eat it.",
+            "role": "basic",
+            "zh": "汤现在已经凉了，你可以喝了。"
+          },
+          {
+            "en": "After the engine had cooled, the mechanic checked the oil level.",
+            "role": "ext",
+            "zh": "发动机冷却后，机械师检查了机油液位。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kuːld/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cooler": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "冷藏箱；冷却器",
+          "en": "a container or device that keeps things cool or makes them cooler"
+        },
+        "sentences": [
+          {
+            "en": "We put the drinks in a cooler for the picnic.",
+            "role": "basic",
+            "zh": "我们把饮料放进冷藏箱里带去野餐。"
+          },
+          {
+            "en": "The office cooler provides cold water for everyone.",
+            "role": "ext",
+            "zh": "办公室的饮水机为大家提供冷水。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "更凉的；更凉爽的",
+          "en": "comparative of cool; more cool"
+        },
+        "sentences": [
+          {
+            "en": "This room is cooler than the kitchen.",
+            "role": "basic",
+            "zh": "这个房间比厨房凉快。"
+          },
+          {
+            "en": "The weather became cooler after the rain.",
+            "role": "ext",
+            "zh": "雨后天气变得更凉爽了。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkuːlə(r)/",
+      "us": "/ˈkuːlər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "coolers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "冷却器；冷藏箱（cooler 的复数）",
+          "en": "devices or containers that keep things cool"
+        },
+        "sentences": [
+          {
+            "en": "We packed the drinks in two coolers for the picnic.",
+            "role": "basic",
+            "zh": "我们把饮料装进两个冷藏箱带去野餐。"
+          },
+          {
+            "en": "The factory uses large coolers to lower the temperature of the machines.",
+            "role": "ext",
+            "zh": "这家工厂使用大型冷却器来降低机器的温度。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkuːləz/",
+      "us": "/ˈkuːlərz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "coolest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最酷的；最棒的",
+          "en": "superlative of cool; the most impressive, fashionable, or attractive"
+        },
+        "sentences": [
+          {
+            "en": "This is the coolest bike in our school.",
+            "role": "basic",
+            "zh": "这是我们学校里最酷的自行车。"
+          },
+          {
+            "en": "Of all the ideas we discussed, hers was the coolest and the easiest to carry out.",
+            "role": "ext",
+            "zh": "在我们讨论过的所有想法中，她的想法最酷，也最容易实施。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkuːlɪst/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cooling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "冷却；降温",
+          "en": "the process of becoming cooler or making something cooler"
+        },
+        "sentences": [
+          {
+            "en": "The cooling of the soup took about an hour.",
+            "role": "basic",
+            "zh": "汤冷却大约花了一个小时。"
+          },
+          {
+            "en": "Rapid cooling after exercise can help reduce muscle soreness.",
+            "role": "ext",
+            "zh": "运动后快速降温有助于减轻肌肉酸痛。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkuːlɪŋ/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "coolly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "冷静地；沉着地；冷淡地",
+          "en": "in a calm, controlled, or unfriendly way"
+        },
+        "sentences": [
+          {
+            "en": "She answered the question coolly.",
+            "role": "basic",
+            "zh": "她冷静地回答了这个问题。"
+          },
+          {
+            "en": "He looked at the unexpected visitor coolly and asked what she wanted.",
+            "role": "ext",
+            "zh": "他冷淡地看着这位不速之客，问她有什么事。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkuːlli/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "coolness": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "凉爽；冷静；酷劲",
+          "en": "the quality of being cool in temperature, calm in manner, or stylishly attractive"
+        },
+        "sentences": [
+          {
+            "en": "The coolness of the room made us feel comfortable.",
+            "role": "basic",
+            "zh": "房间的凉爽让我们感到很舒服。"
+          },
+          {
+            "en": "She answered the angry customer with remarkable coolness.",
+            "role": "ext",
+            "zh": "她以非凡的冷静回应了那位愤怒的顾客。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈkuːlnəs/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cools": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（使）变凉；冷却",
+          "en": "to become or make something less warm"
+        },
+        "sentences": [
+          {
+            "en": "The soup cools quickly in winter.",
+            "role": "basic",
+            "zh": "冬天汤凉得很快。"
+          },
+          {
+            "en": "As the evening air cools, more people come out to walk in the park.",
+            "role": "ext",
+            "zh": "随着傍晚空气变凉，更多人出来在公园散步。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kuːlz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "coon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "浣熊（raccoon 的非正式说法，主要用于美式英语）",
+          "en": "an informal American English word for a raccoon"
+        },
+        "sentences": [
+          {
+            "en": "A coon was looking for food near the river.",
+            "role": "basic",
+            "zh": "一只浣熊正在河边找食物。"
+          },
+          {
+            "en": "The campers were warned not to leave food out, because coons often come looking for it at night.",
+            "role": "ext",
+            "zh": "露营者被告知不要把食物留在外面，因为浣熊夜里常会来找吃的。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "对黑人的种族侮辱性称呼（极具冒犯性，应避免使用）",
+          "en": "a highly offensive racial slur for a Black person; avoid using it"
+        },
+        "sentences": [
+          {
+            "en": "The word \"coon\" is a racial slur and should never be used.",
+            "role": "basic",
+            "zh": "“coon”一词是种族侮辱语，绝不应使用。"
+          },
+          {
+            "en": "In class, the teacher explained why this offensive term is unacceptable in any context.",
+            "role": "ext",
+            "zh": "课堂上，老师解释了为什么这个冒犯性词语在任何语境下都不可接受。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kuːn/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "coons": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "浣熊（北美常见动物）；注意：该词在美式英语中也可作对黑人的冒犯性称呼，应避免使用",
+          "en": "a raccoon, a North American animal with a black mask-like marking around its eyes; also a highly offensive term for a Black person in US English, which should be avoided"
+        },
+        "sentences": [
+          {
+            "en": "A coon climbed the tree at night.",
+            "role": "basic",
+            "zh": "一只浣熊夜里爬上了树。"
+          },
+          {
+            "en": "The word “coon” can be deeply offensive when used about a person, so learners should avoid it.",
+            "role": "ext",
+            "zh": "“coon”一词用于指人时可能极具冒犯性，学习者应避免使用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kuːn/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "coop": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "笼子",
+          "en": "a cage for chickens or small animals"
+        },
+        "sentences": [
+          {
+            "en": "The hens sleep in a wooden coop.",
+            "role": "basic",
+            "zh": "母鸡睡在一个木制鸡笼里。"
+          },
+          {
+            "en": "The farmer cleaned the coop every morning.",
+            "role": "ext",
+            "zh": "农夫每天早上清理鸡笼。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kuːp/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "cooper": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "箍桶匠；修桶工匠",
+          "en": "a person who makes or repairs barrels and casks"
+        },
+        "sentences": [
+          {
+            "en": "The cooper made a new barrel for the village.",
+            "role": "basic",
+            "zh": "这位箍桶匠为村子做了一个新木桶。"
+          },
+          {
+            "en": "Before plastic containers became common, a skilled cooper was essential to any town that stored wine or beer in wooden casks.",
+            "role": "ext",
+            "zh": "在塑料容器普及之前，对于任何用木桶储存葡萄酒或啤酒的城镇来说，技艺娴熟的箍桶匠都不可或缺。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "箍桶；制桶",
+          "en": "to make or repair barrels and casks"
+        },
+        "sentences": [
+          {
+            "en": "He learned to cooper in his father's workshop.",
+            "role": "basic",
+            "zh": "他在父亲的作坊里学会了箍桶。"
+          },
+          {
+            "en": "The apprentices spent years learning to cooper, shaping staves and fitting iron hoops by hand.",
+            "role": "ext",
+            "zh": "学徒们花了数年时间学习制桶，亲手加工桶板并安装铁箍。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkuːpə(r)/",
+      "us": "/ˈkuːpər/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cooperate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "合作；协作",
+          "en": "to work together with someone or something to achieve a shared aim"
+        },
+        "sentences": [
+          {
+            "en": "The two classes cooperate on the project.",
+            "role": "basic",
+            "zh": "两个班级在这个项目上合作。"
+          },
+          {
+            "en": "Countries must cooperate on climate policy because pollution crosses borders and affects communities far from its source.",
+            "role": "ext",
+            "zh": "各国必须在气候政策上合作，因为污染会跨越国界，影响远离污染源的社区。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəʊˈɒpəreɪt/",
+      "us": "/koʊˈɑːpəreɪt/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "cooperated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "合作；协作",
+          "en": "to work together with someone to achieve a shared goal"
+        },
+        "sentences": [
+          {
+            "en": "The two teams cooperated to finish the project on time.",
+            "role": "basic",
+            "zh": "两个团队合作按时完成了项目。"
+          },
+          {
+            "en": "Although the two companies had different goals, they cooperated closely during the research and shared their results openly.",
+            "role": "ext",
+            "zh": "尽管两家公司的目标不同，但它们在研究期间密切合作，并公开分享了成果。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəʊˈɒpəreɪt/",
+      "us": "/koʊˈɑːpəreɪt/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cooperating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "合作；配合",
+          "en": "working together or helping by doing what is requested"
+        },
+        "sentences": [
+          {
+            "en": "The neighbours are cooperating to repair the shared fence.",
+            "role": "basic",
+            "zh": "邻居们正合作修理共用的围栏。"
+          },
+          {
+            "en": "By cooperating on clean energy research, countries can reduce costs and accelerate the development of sustainable technologies.",
+            "role": "ext",
+            "zh": "各国通过合作开展清洁能源研究，可以降低成本并加快可持续技术的发展。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəʊˈɒpəreɪtɪŋ/",
+      "us": "/koʊˈɑːpəreɪtɪŋ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "word-atlas"
+  },
+  "cooperation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "合作；协作",
+          "en": "the act of working together towards a shared goal"
+        },
+        "sentences": [
+          {
+            "en": "Cleaning the shared kitchen requires cooperation from everyone.",
+            "role": "basic",
+            "zh": "清洁共用厨房需要大家的配合。"
+          },
+          {
+            "en": "International cooperation is essential for addressing environmental problems that extend beyond the borders of individual countries.",
+            "role": "ext",
+            "zh": "应对跨越单个国家边界的环境问题，国际合作至关重要。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəʊˌɒpəˈreɪʃən/",
+      "us": "/koʊˌɑːpəˈreɪʃən/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "word-atlas"
+  },
+  "cooperative": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乐于合作的；合作的",
+          "en": "willing to help others or work together"
+        },
+        "sentences": [
+          {
+            "en": "Everyone was cooperative when we rearranged the shared kitchen.",
+            "role": "basic",
+            "zh": "我们重新布置共用厨房时，大家都很配合。"
+          },
+          {
+            "en": "Cooperative learning can help students develop communication skills while taking shared responsibility for completing a task.",
+            "role": "ext",
+            "zh": "合作学习可以帮助学生培养沟通技能，同时共同承担完成任务的责任。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəʊˈɒpərətɪv/",
+      "us": "/koʊˈɑːpərətɪv/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "cooperatively": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "合作地；协作地",
+          "en": "in a way that involves working together with others"
+        },
+        "sentences": [
+          {
+            "en": "The children worked cooperatively to build a sandcastle.",
+            "role": "basic",
+            "zh": "孩子们合作堆了一座沙堡。"
+          },
+          {
+            "en": "The two departments cooperatively developed a plan to reduce waste.",
+            "role": "ext",
+            "zh": "两个部门合作制定了一项减少浪费的计划。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəʊˈɒpərətɪvli/",
+      "us": "/koʊˈɑːpərətɪvli/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "coopers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "桶匠（复数）；制桶工人",
+          "en": "people who make or repair barrels and casks"
+        },
+        "sentences": [
+          {
+            "en": "The coopers made strong wooden barrels for the wine.",
+            "role": "basic",
+            "zh": "桶匠们为葡萄酒制作了结实的木桶。"
+          },
+          {
+            "en": "In the old port town, skilled coopers worked in small workshops near the harbor.",
+            "role": "ext",
+            "zh": "在那个古老的港口小镇，技艺娴熟的桶匠们在港口附近的小作坊里工作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈkuːpəz/",
+      "us": "/ˈkuːpərz/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "coops": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "合作社；鸡笼；小隔间（coop 的复数）",
+          "en": "plural of coop: cooperative organizations, cages for poultry, or small enclosed spaces"
+        },
+        "sentences": [
+          {
+            "en": "The farmers built two coops for their chickens.",
+            "role": "basic",
+            "zh": "农民们为他们的鸡建了两个鸡笼。"
+          },
+          {
+            "en": "Local food coops often sell vegetables grown by nearby farmers.",
+            "role": "ext",
+            "zh": "当地的食品合作社经常出售附近农民种植的蔬菜。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kuːps/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "coopted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拉拢；吸收（某人）加入（尤指为自身目的）",
+          "en": "to take someone into a group or activity, often for one's own purposes"
+        },
+        "sentences": [
+          {
+            "en": "The new manager coopted two young workers into his team.",
+            "role": "basic",
+            "zh": "新经理把两名年轻员工拉进了自己的团队。"
+          },
+          {
+            "en": "Critics argued that the committee had been coopted by business interests and no longer represented ordinary citizens.",
+            "role": "ext",
+            "zh": "批评者认为，该委员会已被商业利益集团拉拢，不再代表普通民众。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəʊˈɒptɪd/",
+      "us": "/koʊˈɑːptɪd/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "coopting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拉拢；吸收；收编；篡夺",
+          "en": "the present participle of co-opt: to bring someone into a group or use an idea for one's own purposes, often without their full agreement"
+        },
+        "sentences": [
+          {
+            "en": "The company is coopting local experts to help with the project.",
+            "role": "basic",
+            "zh": "这家公司正在拉拢当地专家来协助这个项目。"
+          },
+          {
+            "en": "By coopting critics into the committee, the mayor weakened their opposition.",
+            "role": "ext",
+            "zh": "市长通过把批评者吸收进委员会，削弱了他们的反对力量。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəʊˈɒptɪŋ/",
+      "us": "/koʊˈɑːptɪŋ/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "coordinate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "协调；组织",
+          "en": "to organize an activity or group so that people or parts work together effectively"
+        },
+        "sentences": [
+          {
+            "en": "Teachers coordinate the school sports day.",
+            "role": "basic",
+            "zh": "老师们协调学校的运动会。"
+          },
+          {
+            "en": "The committee coordinates efforts among local charities to provide disaster relief.",
+            "role": "ext",
+            "zh": "委员会协调当地慈善机构之间的工作，以提供救灾援助。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəʊˈɔːdɪneɪt/",
+      "us": "/koʊˈɔːrdɪneɪt/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "coordinated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "协调的；协作的；同步的",
+          "en": "organized so that different parts work together effectively"
+        },
+        "sentences": [
+          {
+            "en": "The team made a coordinated effort to finish the project.",
+            "role": "basic",
+            "zh": "团队齐心协力完成了这个项目。"
+          },
+          {
+            "en": "The rescue operation was highly coordinated, with each group knowing exactly what to do.",
+            "role": "ext",
+            "zh": "这次救援行动高度协调，每个小组都清楚自己该做什么。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəʊˈɔːdɪneɪtɪd/",
+      "us": "/koʊˈɔːrdɪneɪtɪd/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "coordinates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "坐标；（相配的）套装",
+          "en": "numbers that show a position on a map or graph; matching clothes worn together"
+        },
+        "sentences": [
+          {
+            "en": "The coordinates show where the ship is.",
+            "role": "basic",
+            "zh": "这些坐标显示船的位置。"
+          },
+          {
+            "en": "She wore a blue coordinates set to the interview.",
+            "role": "ext",
+            "zh": "她穿着一套蓝色套装去面试。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəʊˈɔːdɪneɪts/",
+      "us": "/koʊˈɔːrdɪneɪts/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "coordinating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "协调的；起协调作用的",
+          "en": "making different parts or activities work together effectively"
+        },
+        "sentences": [
+          {
+            "en": "She is the coordinating manager for the project.",
+            "role": "basic",
+            "zh": "她是这个项目的协调经理。"
+          },
+          {
+            "en": "The coordinating committee meets every Friday to review progress across departments.",
+            "role": "ext",
+            "zh": "协调委员会每周五开会，审查各部门的进展。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "协调（coordinate 的现在分词）",
+          "en": "the present participle of coordinate; organizing people or activities so they work together"
+        },
+        "sentences": [
+          {
+            "en": "He is coordinating the volunteers at the event.",
+            "role": "basic",
+            "zh": "他正在活动中协调志愿者。"
+          },
+          {
+            "en": "By coordinating their efforts, the two teams finished the task ahead of schedule.",
+            "role": "ext",
+            "zh": "通过协调双方的努力，两个团队提前完成了任务。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəʊˈɔːdɪneɪtɪŋ/",
+      "us": "/koʊˈɔːrdɪneɪtɪŋ/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "coordination": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "协调；配合",
+          "en": "The act of organizing people or activities so that they work together effectively"
+        },
+        "sentences": [
+          {
+            "en": "Moving this sofa upstairs will take some coordination.",
+            "role": "basic",
+            "zh": "把这张沙发搬上楼需要大家配合一下。"
+          },
+          {
+            "en": "Effective coordination between schools and health services can improve support for children with additional needs.",
+            "role": "ext",
+            "zh": "学校与医疗卫生服务机构之间的有效协调，能改善对有额外需求儿童的支持。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəʊˌɔːdɪˈneɪʃən/",
+      "us": "/koʊˌɔːrdɪˈneɪʃən/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "coordinator": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "协调者；协调员",
+          "en": "a person who organizes people or activities so that they work together effectively"
+        },
+        "sentences": [
+          {
+            "en": "The coordinator helped the team plan the event.",
+            "role": "basic",
+            "zh": "协调员帮助团队策划了这次活动。"
+          },
+          {
+            "en": "As project coordinator, she keeps everyone informed and makes sure deadlines are met.",
+            "role": "ext",
+            "zh": "作为项目协调员，她确保大家及时了解情况，并保证按时完成各项任务。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/kəʊˈɔːdɪneɪtə(r)/",
+      "us": "/koʊˈɔːrdɪneɪtər/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "coos": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（鸽子等）咕咕叫；发出咕咕声",
+          "en": "to make the soft, low sound that a pigeon or dove makes"
+        },
+        "sentences": [
+          {
+            "en": "The pigeon coos softly on the roof.",
+            "role": "basic",
+            "zh": "鸽子在屋顶上轻轻地咕咕叫。"
+          },
+          {
+            "en": "Every morning, the doves coo outside my window and wake me up.",
+            "role": "ext",
+            "zh": "每天早上，鸽子都在我窗外咕咕叫，把我叫醒。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kuː/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "coot": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "骨顶鸡；白骨顶",
+          "en": "a black waterbird with a white forehead and bill"
+        },
+        "sentences": [
+          {
+            "en": "A coot is swimming on the lake.",
+            "role": "basic",
+            "zh": "一只骨顶鸡正在湖上游泳。"
+          },
+          {
+            "en": "We saw several coots near the reeds, their white bills standing out against the dark water.",
+            "role": "ext",
+            "zh": "我们在芦苇附近看到了几只骨顶鸡，它们白色的喙在深色水面上格外显眼。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kuːt/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "coots": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "骨顶鸡，白骨顶（一种水鸟）",
+          "en": "a water bird with a black body and a white forehead and bill"
+        },
+        "sentences": [
+          {
+            "en": "We saw several coots swimming on the lake.",
+            "role": "basic",
+            "zh": "我们看到几只骨顶鸡在湖里游。"
+          },
+          {
+            "en": "In winter, coots gather in large flocks on the quiet river.",
+            "role": "ext",
+            "zh": "冬天，骨顶鸡成群聚集在平静的河面上。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/kuːts/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

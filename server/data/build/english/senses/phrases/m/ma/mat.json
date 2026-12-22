@@ -1,0 +1,879 @@
+{
+  "match a with b": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "将A与B匹配；把A和B配对",
+          "en": "to pair or connect A with B because they are suitable for each other"
+        },
+        "sentences": [
+          {
+            "en": "Please match each word with its picture.",
+            "role": "basic",
+            "zh": "请把每个单词和对应的图片配对。"
+          },
+          {
+            "en": "The teacher asked us to match the questions with the correct answers before we discussed them in groups.",
+            "role": "ext",
+            "zh": "老师让我们先把问题和正确答案配对，然后再分组讨论。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/mætʃ eɪ wɪð biː/",
+      "us": "/mætʃ eɪ wɪð bi/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "match box": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "火柴盒",
+          "en": "a small box for holding matches"
+        },
+        "sentences": [
+          {
+            "en": "There is a matchbox on the table.",
+            "role": "basic",
+            "zh": "桌子上有一个火柴盒。"
+          },
+          {
+            "en": "She kept the old matchbox because it reminded her of her grandfather's shop.",
+            "role": "ext",
+            "zh": "她留着那个旧火柴盒，因为它让她想起祖父的商店。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmætʃbɒks/",
+      "us": "/ˈmætʃbɑːks/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "match in": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "与……相配；与……匹配",
+          "en": "to be similar to or suitable for something; to correspond with something"
+        },
+        "sentences": [
+          {
+            "en": "The curtains match in color with the sofa.",
+            "role": "basic",
+            "zh": "窗帘的颜色和沙发相配。"
+          },
+          {
+            "en": "The two teams match in skill, so the game should be close.",
+            "role": "ext",
+            "zh": "两支队伍实力相当，所以比赛应该会很激烈。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/mætʃ ɪn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "match play": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "比洞赛（高尔夫等运动中按各洞胜负计分的比赛方式）",
+          "en": "a form of golf or similar competition in which the winner is decided by the number of holes or rounds won rather than by total strokes"
+        },
+        "sentences": [
+          {
+            "en": "They played match play at the golf club yesterday.",
+            "role": "basic",
+            "zh": "他们昨天在高尔夫俱乐部打了比洞赛。"
+          },
+          {
+            "en": "In match play, winning a hole matters more than keeping a low total score.",
+            "role": "ext",
+            "zh": "在比洞赛中，赢下一洞比保持较低的总杆数更重要。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/mætʃ pleɪ/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "match point": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（网球等比赛中）赛点，决胜分",
+          "en": "the final point that a player needs to win a match"
+        },
+        "sentences": [
+          {
+            "en": "She won the match point and the game.",
+            "role": "basic",
+            "zh": "她赢下赛点，赢得了比赛。"
+          },
+          {
+            "en": "After saving three match points, he finally won the set in a tiebreak.",
+            "role": "ext",
+            "zh": "在挽救了三个赛点之后，他终于在抢七中赢下了这一盘。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/mætʃ pɔɪnt/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "match points": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "赛点（网球等比赛中再得一分即可赢得该局或整场比赛的得分机会）",
+          "en": "points in tennis or a similar game that, if won, would win the game or match"
+        },
+        "sentences": [
+          {
+            "en": "She saved two match points and won the game.",
+            "role": "basic",
+            "zh": "她挽救了两个赛点，并赢下了这一局。"
+          },
+          {
+            "en": "With three match points in hand, the player stayed calm and finished the match with a powerful serve.",
+            "role": "ext",
+            "zh": "手握三个赛点时，这名球员保持冷静，以一记有力的发球结束了比赛。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmætʃ pɔɪnts/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "match up to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "与……相符；比得上；达到（预期或标准）",
+          "en": "to be as good as, equal to, or consistent with something expected or required"
+        },
+        "sentences": [
+          {
+            "en": "The new phone doesn't match up to the old one in battery life.",
+            "role": "basic",
+            "zh": "这部新手机在电池续航方面比不上旧手机。"
+          },
+          {
+            "en": "The hotel's service didn't match up to the high standards promised in its advertisement.",
+            "role": "ext",
+            "zh": "这家酒店的服务没有达到其广告中承诺的高标准。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/mætʃ ʌp tuː/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "match up with": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "与……匹配；与……相符",
+          "en": "to be equal to or consistent with something; to correspond to something"
+        },
+        "sentences": [
+          {
+            "en": "The new curtains match up with the sofa.",
+            "role": "basic",
+            "zh": "新窗帘和沙发很相配。"
+          },
+          {
+            "en": "The witness's description did not match up with the evidence found at the scene.",
+            "role": "ext",
+            "zh": "证人的描述与现场发现的证据不符。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/mætʃ ʌp wɪð/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "match with ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "与…相匹配；使…与…相配",
+          "en": "to be suitable for or correspond to something; to pair something with something else"
+        },
+        "sentences": [
+          {
+            "en": "The blue curtains match with the sofa.",
+            "role": "basic",
+            "zh": "蓝色窗帘和沙发很相配。"
+          },
+          {
+            "en": "Teachers often match students with partners who have different strengths.",
+            "role": "ext",
+            "zh": "老师常常把学生和优势不同的伙伴配成一组。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/mætʃ wɪð/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "material culture": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "物质文化；物质文明",
+          "en": "the physical objects, tools, buildings, and other things that a society makes and uses, considered as part of its culture"
+        },
+        "sentences": [
+          {
+            "en": "The museum shows the material culture of ancient China.",
+            "role": "basic",
+            "zh": "这家博物馆展示了中国古代的物质文化。"
+          },
+          {
+            "en": "By studying pottery and tools, historians can learn how material culture reflects everyday life in past societies.",
+            "role": "ext",
+            "zh": "通过研究陶器和工具，历史学家可以了解物质文化如何反映过去社会的日常生活。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/məˈtɪəriəl ˈkʌltʃə(r)/",
+      "us": "/məˈtɪriəl ˈkʌltʃər/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "material possessions": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "物质财富；物质财产",
+          "en": "physical things that a person owns, such as cars, furniture, and electronics"
+        },
+        "sentences": [
+          {
+            "en": "She cares more about her family than about material possessions.",
+            "role": "basic",
+            "zh": "比起物质财产，她更关心家人。"
+          },
+          {
+            "en": "After the flood, many families lost all their material possessions and had to start over.",
+            "role": "ext",
+            "zh": "洪水过后，许多家庭失去了所有物质财产，不得不重新开始。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/məˈtɪəriəl pəˈzeʃənz/",
+      "us": "/məˈtɪriəl pəˈzeʃənz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "material requirements planning": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "物料需求计划（根据生产计划计算所需物料及时间的计划方法）",
+          "en": "a planning method that calculates the materials and quantities needed for production and when they are required"
+        },
+        "sentences": [
+          {
+            "en": "Material requirements planning helps the factory know what materials to buy.",
+            "role": "basic",
+            "zh": "物料需求计划帮助工厂了解需要购买哪些物料。"
+          },
+          {
+            "en": "By using material requirements planning, the company reduced both stock shortages and excess inventory.",
+            "role": "ext",
+            "zh": "通过使用物料需求计划，公司减少了库存短缺和库存积压。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/məˈtɪərɪəl rɪˈkwaɪəmənts ˈplænɪŋ/",
+      "us": "/məˈtɪriəl rɪˈkwaɪərmənts ˈplænɪŋ/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "material wealth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "物质财富",
+          "en": "wealth in the form of money, property, and possessions"
+        },
+        "sentences": [
+          {
+            "en": "Some people care more about material wealth than happiness.",
+            "role": "basic",
+            "zh": "有些人更看重物质财富而不是幸福。"
+          },
+          {
+            "en": "Although he had great material wealth, he often felt lonely and unsatisfied.",
+            "role": "ext",
+            "zh": "尽管他拥有大量物质财富，却常常感到孤独和不满足。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/məˈtɪəriəl welθ/",
+      "us": "/məˈtɪriəl welθ/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "materials handling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "物料搬运",
+          "en": "the movement, storage, and handling of materials in a warehouse, factory, or similar setting"
+        },
+        "sentences": [
+          {
+            "en": "Materials handling is an important part of warehouse work.",
+            "role": "basic",
+            "zh": "物料搬运是仓库工作中的重要部分。"
+          },
+          {
+            "en": "The company invested in new equipment to make materials handling safer and faster.",
+            "role": "ext",
+            "zh": "公司投资购买了新设备，使物料搬运更安全、更快捷。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/məˈtɪəriəlz ˈhændlɪŋ/",
+      "us": "/məˈtɪriəlz ˈhændlɪŋ/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maternity leave": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "产假；母亲因生育而获得的带薪或不带薪休假",
+          "en": "a period of paid or unpaid leave from work for a mother around the birth of a child"
+        },
+        "sentences": [
+          {
+            "en": "She is on maternity leave until June.",
+            "role": "basic",
+            "zh": "她休产假到六月。"
+          },
+          {
+            "en": "The company offers six months of paid maternity leave, which many employees consider a valuable benefit.",
+            "role": "ext",
+            "zh": "公司提供六个月的带薪产假，许多员工认为这是一项很有价值的福利。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/məˈtɜːnəti liːv/",
+      "us": "/məˈtɜːrnəti liːv/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "math class": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "数学课",
+          "en": "a lesson in mathematics"
+        },
+        "sentences": [
+          {
+            "en": "We have math class at nine every morning.",
+            "role": "basic",
+            "zh": "我们每天早上九点上数学课。"
+          },
+          {
+            "en": "Because she missed math class on Monday, she borrowed her classmate's notes to catch up.",
+            "role": "ext",
+            "zh": "因为周一缺了数学课，她借了同学的笔记来补上进度。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/mæθ klɑːs/",
+      "us": "/mæθ klæs/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "math club": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "数学社团",
+          "en": "a school or community club for students interested in mathematics"
+        },
+        "sentences": [
+          {
+            "en": "She joined the math club at her school.",
+            "role": "basic",
+            "zh": "她加入了学校的数学社团。"
+          },
+          {
+            "en": "The math club meets every Thursday to solve challenging problems together.",
+            "role": "ext",
+            "zh": "数学社团每周四聚会，一起解决有挑战性的题目。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/mæθ klʌb/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "math test": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "数学考试",
+          "en": "a test that assesses knowledge or skills in mathematics"
+        },
+        "sentences": [
+          {
+            "en": "We have a math test tomorrow.",
+            "role": "basic",
+            "zh": "我们明天有一场数学考试。"
+          },
+          {
+            "en": "She studied hard for the math test and felt confident when she walked into the classroom.",
+            "role": "ext",
+            "zh": "她为数学考试努力复习，走进教室时感到很自信。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/mæθ test/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maths book": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "数学书；数学课本",
+          "en": "a book used for studying or teaching mathematics"
+        },
+        "sentences": [
+          {
+            "en": "I put my maths book in my schoolbag.",
+            "role": "basic",
+            "zh": "我把数学书放进了书包里。"
+          },
+          {
+            "en": "She opened her maths book and began to review the chapter on fractions.",
+            "role": "ext",
+            "zh": "她打开数学书，开始复习分数那一章。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/mæθs bʊk/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maths concept": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "数学概念",
+          "en": "a concept used in mathematics"
+        },
+        "sentences": [
+          {
+            "en": "A fraction is a basic maths concept.",
+            "role": "basic",
+            "zh": "分数是一个基本的数学概念。"
+          },
+          {
+            "en": "The teacher used a real-life example to explain this maths concept to the class.",
+            "role": "ext",
+            "zh": "老师用现实生活中的例子向全班解释这个数学概念。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmæθs ˈkɒnsept/",
+      "us": "/ˈmæθs ˈkɑːnsept/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maths homework": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "数学作业",
+          "en": "schoolwork in mathematics assigned to students"
+        },
+        "sentences": [
+          {
+            "en": "I have maths homework tonight.",
+            "role": "basic",
+            "zh": "我今晚有数学作业。"
+          },
+          {
+            "en": "She finished her maths homework before dinner so she could relax afterward.",
+            "role": "ext",
+            "zh": "她在晚饭前完成了数学作业，这样之后就能放松一下。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/mæθs ˈhəʊmwɜːk/",
+      "us": "/mæθs ˈhoʊmwɜːrk/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "maths teacher": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "数学老师",
+          "en": "a teacher who teaches mathematics"
+        },
+        "sentences": [
+          {
+            "en": "Our maths teacher is very kind.",
+            "role": "basic",
+            "zh": "我们的数学老师非常和蔼。"
+          },
+          {
+            "en": "The maths teacher explained the problem clearly, so everyone understood it.",
+            "role": "ext",
+            "zh": "数学老师把这道题讲得很清楚，所以大家都听懂了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmæθs ˈtiːtʃə(r)/",
+      "us": "/ˈmæθs ˈtiːtʃər/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "matrix management": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "矩阵管理（员工同时向职能经理和项目经理汇报的管理方式）",
+          "en": "a management structure in which employees report to both a functional manager and a project manager"
+        },
+        "sentences": [
+          {
+            "en": "Our company uses matrix management for new projects.",
+            "role": "basic",
+            "zh": "我们公司在新项目中采用矩阵管理。"
+          },
+          {
+            "en": "Matrix management can improve cooperation, but it may also make decision-making slower when employees have two managers.",
+            "role": "ext",
+            "zh": "矩阵管理可以促进合作，但当员工有两位经理时，也可能使决策变慢。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmeɪtrɪks ˈmænɪdʒmənt/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "matt damon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "马特·达蒙（美国演员、编剧）",
+          "en": "Matt Damon, an American actor and screenwriter"
+        },
+        "sentences": [
+          {
+            "en": "Matt Damon is a famous American actor.",
+            "role": "basic",
+            "zh": "马特·达蒙是一位著名的美国演员。"
+          },
+          {
+            "en": "Many viewers first noticed Matt Damon in the film Good Will Hunting, which he also co-wrote.",
+            "role": "ext",
+            "zh": "许多观众最早是在电影《心灵捕手》中注意到马特·达蒙的，他还参与了该片的编剧。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/mæt ˈdeɪmən/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "matt thomas": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "马特·托马斯（人名）",
+          "en": "a personal name, Matt Thomas"
+        },
+        "sentences": [
+          {
+            "en": "Matt Thomas is my new neighbor.",
+            "role": "basic",
+            "zh": "马特·托马斯是我的新邻居。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/mæt ˈtɒməs/",
+      "us": "/mæt ˈtɑːməs/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "matter to sb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "对某人重要",
+          "en": "to be important to someone"
+        },
+        "sentences": [
+          {
+            "en": "Your health matters to me.",
+            "role": "basic",
+            "zh": "你的健康对我很重要。"
+          },
+          {
+            "en": "It matters to her that her friends listen when she has a problem.",
+            "role": "ext",
+            "zh": "她遇到问题时，朋友们愿意倾听，这对她很重要。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmætə tu ˈsʌmbədi/",
+      "us": "/ˈmætər tu ˈsʌmbədi/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "matthew cuthbert": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "马修·卡斯伯特（《绿山墙的安妮》中的人物）",
+          "en": "Matthew Cuthbert, a character in the novel Anne of Green Gables"
+        },
+        "sentences": [
+          {
+            "en": "Matthew Cuthbert is a kind man in Anne of Green Gables.",
+            "role": "basic",
+            "zh": "马修·卡斯伯特是《绿山墙的安妮》中一位善良的男士。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmæθjuː ˈkʌθbət/",
+      "us": "/ˈmæθjuː ˈkʌθbərt/"
+    },
+    "topic": "arts",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mature student": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（离校数年后重返校园的）大龄学生",
+          "en": "an adult student who returns to study after a break from education"
+        },
+        "sentences": [
+          {
+            "en": "She is a mature student at the local college.",
+            "role": "basic",
+            "zh": "她是当地学院的一名大龄学生。"
+          },
+          {
+            "en": "As a mature student with two children, he found it hard to balance family life and coursework.",
+            "role": "ext",
+            "zh": "作为一名有两个孩子的大龄学生，他发现很难平衡家庭生活和课业。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/məˈtʃʊə ˈstjuːdənt/",
+      "us": "/məˈtʃʊr ˈstuːdənt/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mature students": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "成年学生，大龄学生（通常指入学时年龄较大的学生）",
+          "en": "adult students, especially those who begin university or college at an older age than usual"
+        },
+        "sentences": [
+          {
+            "en": "Mature students often bring work experience to the classroom.",
+            "role": "basic",
+            "zh": "成年学生常常把工作经验带进课堂。"
+          },
+          {
+            "en": "The university offers flexible evening classes so that mature students with families can study for a degree.",
+            "role": "ext",
+            "zh": "这所大学提供灵活的晚间课程，让有家庭的成年学生也能攻读学位。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/məˈtʃʊə ˈstjuːdənts/",
+      "us": "/məˈtʃʊr ˈstuːdənts/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

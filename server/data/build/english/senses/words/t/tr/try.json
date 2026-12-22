@@ -1,0 +1,202 @@
+{
+  "try": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "尝试；试图",
+          "en": "to make an effort to do something, especially when it may not succeed"
+        },
+        "sentences": [
+          {
+            "en": "Please try this new game.",
+            "role": "basic",
+            "zh": "请试试这个新游戏。"
+          },
+          {
+            "en": "Schools should try different teaching methods to meet the needs of students with varying abilities.",
+            "role": "ext",
+            "zh": "学校应尝试不同的教学方法，以满足能力各异的学生的需求。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/traɪ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "trying": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "令人厌烦的；难对付的",
+          "en": "annoying or difficult to deal with"
+        },
+        "sentences": [
+          {
+            "en": "The long wait was very trying.",
+            "role": "basic",
+            "zh": "漫长的等待非常令人厌烦。"
+          },
+          {
+            "en": "Living with a noisy neighbor can be a trying experience.",
+            "role": "ext",
+            "zh": "和一个吵闹的邻居住在一起可能是一段令人烦恼的经历。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "尝试；试图（try 的现在分词）",
+          "en": "the present participle of try; making an effort to do something"
+        },
+        "sentences": [
+          {
+            "en": "She is trying to learn English.",
+            "role": "basic",
+            "zh": "她正在努力学英语。"
+          },
+          {
+            "en": "He kept trying until he finally solved the problem.",
+            "role": "ext",
+            "zh": "他不断尝试，直到最终解决了这个问题。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtraɪɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tryout": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "选拔赛；试演；试用",
+          "en": "a test or competition to see whether someone is suitable for a team, role, or job"
+        },
+        "sentences": [
+          {
+            "en": "She went to the tryout for the school basketball team.",
+            "role": "basic",
+            "zh": "她参加了学校篮球队的选拔赛。"
+          },
+          {
+            "en": "The new software is still in tryout, so the company is collecting feedback from users.",
+            "role": "ext",
+            "zh": "这款新软件仍在试用阶段，因此公司正在收集用户反馈。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtraɪaʊt/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tryouts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "选拔赛；试演（tryout 的复数形式）",
+          "en": "tests or competitions to choose players or performers for a team or show"
+        },
+        "sentences": [
+          {
+            "en": "The basketball tryouts are on Friday.",
+            "role": "basic",
+            "zh": "篮球选拔赛在星期五举行。"
+          },
+          {
+            "en": "She practiced every day before the school play tryouts.",
+            "role": "ext",
+            "zh": "在学校话剧试演之前，她每天都练习。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈtraɪaʊts/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "tryst": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "幽会；约会（尤指秘密约会）",
+          "en": "a secret meeting between lovers"
+        },
+        "sentences": [
+          {
+            "en": "They met at the old bridge for a secret tryst.",
+            "role": "basic",
+            "zh": "他们在旧桥上秘密幽会。"
+          },
+          {
+            "en": "The novel describes a midnight tryst between two lovers who had been separated for years.",
+            "role": "ext",
+            "zh": "这部小说描写了两位分别多年的恋人午夜幽会的情景。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/trɪst/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "trysts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "幽会；私会（尤指情人之间的秘密约会）",
+          "en": "a secret meeting between lovers"
+        },
+        "sentences": [
+          {
+            "en": "They met for a secret tryst in the park.",
+            "role": "basic",
+            "zh": "他们在公园里秘密幽会。"
+          },
+          {
+            "en": "The novel describes a forbidden tryst between two young lovers.",
+            "role": "ext",
+            "zh": "这部小说描写了两个年轻恋人之间的一次禁忌幽会。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/trɪst/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

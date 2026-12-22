@@ -1,0 +1,62 @@
+{
+  "html": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "超文本标记语言（用于创建网页）",
+          "en": "Hypertext Markup Language, the standard language used to create web pages"
+        },
+        "sentences": [
+          {
+            "en": "HTML is used to make web pages.",
+            "role": "basic",
+            "zh": "HTML 用于制作网页。"
+          },
+          {
+            "en": "The developer wrote the page in HTML and then added CSS for styling.",
+            "role": "ext",
+            "zh": "开发者用 HTML 编写了页面，然后添加 CSS 来设置样式。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌeɪtʃ tiː em ˈel/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "http": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "超文本传输协议（用于在互联网上传输网页等内容的协议）",
+          "en": "Hypertext Transfer Protocol, the protocol used to send web pages and other content over the internet"
+        },
+        "sentences": [
+          {
+            "en": "The address starts with http.",
+            "role": "basic",
+            "zh": "这个地址以 http 开头。"
+          },
+          {
+            "en": "When you open a website, your browser usually uses HTTP to request the page from the server.",
+            "role": "ext",
+            "zh": "当你打开一个网站时，浏览器通常使用 HTTP 向服务器请求该页面。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌeɪtʃ tiː tiː ˈpiː/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "sutra": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "佛经；经典（尤指佛教经典）",
+          "en": "a Buddhist sacred text or scripture"
+        },
+        "sentences": [
+          {
+            "en": "The monk read a sutra aloud in the temple.",
+            "role": "basic",
+            "zh": "那位僧人在寺庙里大声诵读一部佛经。"
+          },
+          {
+            "en": "Scholars compared several versions of the ancient sutra to understand how its wording had changed over time.",
+            "role": "ext",
+            "zh": "学者们比较了这部古老佛经的几个版本，以了解其措辞如何随时间发生变化。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsuːtrə/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "suture": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "缝线；缝合处",
+          "en": "a stitch or thread used to close a wound, or the line where tissue is sewn together"
+        },
+        "sentences": [
+          {
+            "en": "The doctor removed the suture after a week.",
+            "role": "basic",
+            "zh": "一周后，医生拆除了缝线。"
+          },
+          {
+            "en": "The surgeon checked the suture carefully to make sure the wound was healing properly.",
+            "role": "ext",
+            "zh": "外科医生仔细检查了缝合处，以确保伤口愈合良好。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "缝合（伤口）",
+          "en": "to join the edges of a wound or tissue with stitches"
+        },
+        "sentences": [
+          {
+            "en": "The nurse sutured the cut on his arm.",
+            "role": "basic",
+            "zh": "护士缝合了他手臂上的伤口。"
+          },
+          {
+            "en": "After cleaning the wound, the doctor sutured it with fine thread to reduce scarring.",
+            "role": "ext",
+            "zh": "清理伤口后，医生用细线将其缝合，以减少疤痕。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsuːtʃə(r)/",
+      "us": "/ˈsuːtʃər/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sutures": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "缝合线，缝线（尤指外科手术用的）",
+          "en": "threads used to sew up a wound or cut, especially in surgery"
+        },
+        "sentences": [
+          {
+            "en": "The doctor used sutures to close the wound.",
+            "role": "basic",
+            "zh": "医生用缝线缝合了伤口。"
+          },
+          {
+            "en": "After the operation, the nurse checked the sutures and told him to keep the area dry.",
+            "role": "ext",
+            "zh": "手术后，护士检查了缝线，并告诉他保持该部位干燥。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsuːtʃəz/",
+      "us": "/ˈsuːtʃərz/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

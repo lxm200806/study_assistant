@@ -1,0 +1,63 @@
+{
+  "pekinese": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "北京狗；狮子狗",
+          "en": "a small dog with a flat face and long, silky hair, originally from China"
+        },
+        "sentences": [
+          {
+            "en": "My aunt has a Pekinese named Coco.",
+            "role": "basic",
+            "zh": "我姑姑有一只叫可可的北京狗。"
+          },
+          {
+            "en": "The Pekinese sat quietly by the window while the family had dinner.",
+            "role": "ext",
+            "zh": "一家人吃晚饭时，那只北京狗安静地坐在窗边。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌpiːkɪˈniːz/",
+      "us": "/ˌpiːkəˈniːz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pekineses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "北京犬（一种中国犬种，也叫狮子狗）",
+          "en": "a small dog breed from China with long hair and a flat face"
+        },
+        "sentences": [
+          {
+            "en": "My aunt keeps two pekineses at home.",
+            "role": "basic",
+            "zh": "我姑姑家里养了两只北京犬。"
+          },
+          {
+            "en": "Pekineses are popular as pets because they are small and affectionate.",
+            "role": "ext",
+            "zh": "北京犬因为体型小、性情亲昵而常被当作宠物饲养。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌpiːkɪˈniːz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

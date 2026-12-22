@@ -1,0 +1,95 @@
+{
+  "pew": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "教堂长椅",
+          "en": "a long wooden seat in a church"
+        },
+        "sentences": [
+          {
+            "en": "They sat in the front pew.",
+            "role": "basic",
+            "zh": "他们坐在前排的教堂长椅上。"
+          },
+          {
+            "en": "The old pews creaked as the congregation stood up to sing.",
+            "role": "ext",
+            "zh": "会众起身唱歌时，那些旧长椅吱吱作响。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/pju:/",
+      "us": "/pju/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "pews": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（教堂里的）长椅（pew 的复数）",
+          "en": "long wooden benches in a church where people sit"
+        },
+        "sentences": [
+          {
+            "en": "The old church has wooden pews.",
+            "role": "basic",
+            "zh": "这座老教堂里有木制长椅。"
+          },
+          {
+            "en": "After the service, the children ran between the empty pews.",
+            "role": "ext",
+            "zh": "礼拜结束后，孩子们在空着的长椅之间跑来跑去。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/pjuːz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pewter": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "白镴（锡铅合金）",
+          "en": "a grey metal alloy made mainly of tin and lead"
+        },
+        "sentences": [
+          {
+            "en": "This old cup is made of pewter.",
+            "role": "basic",
+            "zh": "这个旧杯子是白镴做的。"
+          },
+          {
+            "en": "The museum displays a collection of pewter plates and mugs from the eighteenth century.",
+            "role": "ext",
+            "zh": "博物馆展出了一批十八世纪的白镴盘子和杯子。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpjuːtə(r)/",
+      "us": "/ˈpjuːtər/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

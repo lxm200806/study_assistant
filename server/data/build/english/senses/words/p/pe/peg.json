@@ -1,0 +1,153 @@
+{
+  "peg": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "挂钩；短桩；固定钉",
+          "en": "a small pin or post used to hang or secure things"
+        },
+        "sentences": [
+          {
+            "en": "Hang your wet coat on the peg by the door.",
+            "role": "basic",
+            "zh": "把你的湿外套挂在门边的挂钩上。"
+          },
+          {
+            "en": "Some governments peg their currencies to a major foreign currency to reduce exchange rate uncertainty.",
+            "role": "ext",
+            "zh": "一些政府将本国货币与某种主要外币挂钩，以降低汇率的不确定性。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/peɡ/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "pegasus": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "珀伽索斯（希腊神话中的双翼神马）；飞马座（北天星座之一）",
+          "en": "Pegasus, the winged horse in Greek mythology; also the northern constellation named after it"
+        },
+        "sentences": [
+          {
+            "en": "In the story, Pegasus is a horse with wings.",
+            "role": "basic",
+            "zh": "在这个故事里，珀伽索斯是一匹有翅膀的马。"
+          },
+          {
+            "en": "The constellation Pegasus is visible in the autumn sky in the Northern Hemisphere.",
+            "role": "ext",
+            "zh": "在北半球的秋季夜空中可以看到飞马座。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpeɡəsəs/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pegged": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用木钉固定；钉住；限制；限定",
+          "en": "fastened with a peg; fixed or limited at a particular level"
+        },
+        "sentences": [
+          {
+            "en": "The tent was pegged to the ground.",
+            "role": "basic",
+            "zh": "帐篷被木钉固定在地上。"
+          },
+          {
+            "en": "The country's currency is pegged to the US dollar.",
+            "role": "ext",
+            "zh": "该国货币与美元挂钩。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/peɡd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pegging": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用夹子夹住；固定；钉住",
+          "en": "the act of fastening or fixing something with a peg or pegs"
+        },
+        "sentences": [
+          {
+            "en": "Pegging the tent to the ground took only a few minutes.",
+            "role": "basic",
+            "zh": "把帐篷固定在地上只花了几分钟。"
+          },
+          {
+            "en": "The pegging of the tent was not strong enough, so the wind blew it down.",
+            "role": "ext",
+            "zh": "帐篷固定得不够牢，所以风把它吹倒了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈpeɡɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pegs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（晾衣用的）夹子；木钉；小塞子",
+          "en": "small wooden or plastic clips used for holding clothes on a line, or small pins/plugs"
+        },
+        "sentences": [
+          {
+            "en": "She used pegs to hang the wet clothes on the line.",
+            "role": "basic",
+            "zh": "她用夹子把湿衣服夹在晾衣绳上。"
+          },
+          {
+            "en": "The tent was held down with strong pegs because the wind was getting stronger.",
+            "role": "ext",
+            "zh": "因为风越来越大，帐篷用结实的木钉固定住了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/peɡz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

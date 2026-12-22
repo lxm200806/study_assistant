@@ -1,0 +1,386 @@
+{
+  "ax": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "斧头",
+          "en": "a tool with a heavy blade for chopping wood"
+        },
+        "sentences": [
+          {
+            "en": "Dad chops wood with an ax.",
+            "role": "basic",
+            "zh": "爸爸用斧头劈柴。"
+          },
+          {
+            "en": "The campers packed an ax for cutting firewood.",
+            "role": "ext",
+            "zh": "露营者带了一把斧头用来砍柴。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/æks/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "axe": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "斧头",
+          "en": "a heavy tool used to chop wood"
+        },
+        "sentences": [
+          {
+            "en": "The woodcutter swung a heavy axe.",
+            "role": "basic",
+            "zh": "伐木工挥动一把重斧头。"
+          },
+          {
+            "en": "He used an axe to split the logs into firewood.",
+            "role": "ext",
+            "zh": "他用斧头把原木劈成柴火。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/æks/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "axed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "削减；砍掉（尤指裁员或取消项目）",
+          "en": "to reduce or remove something, especially jobs or projects"
+        },
+        "sentences": [
+          {
+            "en": "The company axed 200 jobs last month.",
+            "role": "basic",
+            "zh": "公司上个月裁掉了200个工作岗位。"
+          },
+          {
+            "en": "The city axed the plan to build a new library because of budget cuts.",
+            "role": "ext",
+            "zh": "由于预算削减，该市取消了修建新图书馆的计划。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ækst/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "axes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "斧头（axe 的复数）",
+          "en": "plural of axe: tools with a heavy blade for chopping wood"
+        },
+        "sentences": [
+          {
+            "en": "The workers used axes to cut the wood.",
+            "role": "basic",
+            "zh": "工人们用斧头砍木头。"
+          },
+          {
+            "en": "Two sharp axes were hanging on the wall of the old shed.",
+            "role": "ext",
+            "zh": "旧棚屋的墙上挂着两把锋利的斧头。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "轴（axis 的复数）",
+          "en": "plural of axis: imaginary lines around which something turns or is arranged"
+        },
+        "sentences": [
+          {
+            "en": "The graph has two axes: one horizontal and one vertical.",
+            "role": "basic",
+            "zh": "这个图表有两条轴：一条水平轴和一条垂直轴。"
+          },
+          {
+            "en": "In the experiment, the data were plotted along the x and y axes.",
+            "role": "ext",
+            "zh": "在实验中，数据沿着 x 轴和 y 轴绘制。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈæksiːz/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "axial": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "轴的；轴向的",
+          "en": "relating to an axis or extending along it"
+        },
+        "sentences": [
+          {
+            "en": "The mechanic checked the shaft for excessive axial movement.",
+            "role": "basic",
+            "zh": "机械师检查了轴是否存在过大的轴向移动。"
+          },
+          {
+            "en": "Changes in the Earth's axial tilt influence how solar energy is distributed across the planet.",
+            "role": "ext",
+            "zh": "地球自转轴倾角的变化会影响太阳能在全球的分布。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈæksiəl/"
+    },
+    "topic": "science",
+    "level": "C2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "axing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "裁员；削减（资金、项目等）",
+          "en": "the act of removing or reducing jobs, funding, projects, etc."
+        },
+        "sentences": [
+          {
+            "en": "The company is axing 200 jobs this year.",
+            "role": "basic",
+            "zh": "这家公司今年将裁减200个工作岗位。"
+          },
+          {
+            "en": "After the budget review, the council announced it was axing several local transport projects.",
+            "role": "ext",
+            "zh": "预算审查后，市议会宣布将削减几个本地交通项目。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈæksɪŋ/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "axiom": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "公理；原理",
+          "en": "a statement accepted as true without proof, especially as a basis for reasoning"
+        },
+        "sentences": [
+          {
+            "en": "The teacher explained that an axiom is a basic rule we accept as true.",
+            "role": "basic",
+            "zh": "老师解释说，公理是我们接受为真的基本规则。"
+          },
+          {
+            "en": "In geometry, the axiom that two points determine a line is used to build further proofs.",
+            "role": "ext",
+            "zh": "在几何学中，“两点确定一条直线”这一公理被用来构建进一步的证明。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈæksiəm/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "axiomatic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自明的；不言而喻的；公理的",
+          "en": "so obvious or generally accepted that it does not need proof; relating to an axiom"
+        },
+        "sentences": [
+          {
+            "en": "It is axiomatic that all people need clean water.",
+            "role": "basic",
+            "zh": "人人都需要干净的水，这是不言而喻的。"
+          },
+          {
+            "en": "In this field, it is axiomatic that careful observation comes before any conclusion.",
+            "role": "ext",
+            "zh": "在这个领域，先仔细观察再下结论是不言而喻的原则。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌæksiəˈmætɪk/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "axioms": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "公理；自明之理",
+          "en": "a statement or principle accepted as true without proof, especially as a starting point in reasoning"
+        },
+        "sentences": [
+          {
+            "en": "The teacher explained that an axiom is a basic rule we accept without proof.",
+            "role": "basic",
+            "zh": "老师解释说，公理是我们无需证明就接受的基本规则。"
+          },
+          {
+            "en": "In geometry, several theorems can be proved by starting from a small set of axioms.",
+            "role": "ext",
+            "zh": "在几何学中，可以从一小组公理出发证明若干定理。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈæksiəmz/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "axis": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "轴；轴线（物体旋转所围绕的直线）",
+          "en": "an imaginary or real line through the center of an object, around which it turns"
+        },
+        "sentences": [
+          {
+            "en": "The earth turns on its axis.",
+            "role": "basic",
+            "zh": "地球绕其轴自转。"
+          },
+          {
+            "en": "The horizontal axis represents time, while the vertical axis shows changes in average household energy consumption.",
+            "role": "ext",
+            "zh": "横坐标轴表示时间，纵坐标轴显示家庭平均能源消耗的变化。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈæksɪs/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "axle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "车轴；轮轴",
+          "en": "a rod or shaft on which a wheel turns"
+        },
+        "sentences": [
+          {
+            "en": "The wheel is attached to the axle.",
+            "role": "basic",
+            "zh": "车轮安装在车轴上。"
+          },
+          {
+            "en": "A broken axle can cause a serious accident.",
+            "role": "ext",
+            "zh": "车轴断裂可能导致严重事故。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈæksl/",
+      "us": "/ˈæksəl/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "book:cet6"
+  },
+  "axles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "车轴；轮轴",
+          "en": "a rod or bar on which a wheel turns"
+        },
+        "sentences": [
+          {
+            "en": "The truck has two axles.",
+            "role": "basic",
+            "zh": "这辆卡车有两根车轴。"
+          },
+          {
+            "en": "The mechanic checked the front axle for damage after the long trip.",
+            "role": "ext",
+            "zh": "长途旅行后，机械师检查了前轴是否有损坏。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈæksl/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

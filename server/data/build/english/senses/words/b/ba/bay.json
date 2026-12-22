@@ -1,0 +1,322 @@
+{
+  "bay": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "海湾",
+          "en": "a part of a coast where the land curves inwards"
+        },
+        "sentences": [
+          {
+            "en": "The village sits beside a blue bay.",
+            "role": "basic",
+            "zh": "村庄坐落在一个蓝色的海湾旁。"
+          },
+          {
+            "en": "Coastal development around the bay must be carefully managed to protect marine habitats and local livelihoods.",
+            "role": "ext",
+            "zh": "必须谨慎管理海湾周边的沿海开发，以保护海洋栖息地和当地居民的生计。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/beɪ/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "bayed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（狗等）长声吠叫；嗥叫",
+          "en": "to make a long, deep barking or howling sound, especially of a dog"
+        },
+        "sentences": [
+          {
+            "en": "The dog bayed loudly at the moon.",
+            "role": "basic",
+            "zh": "那只狗对着月亮大声长吠。"
+          },
+          {
+            "en": "As the hunters approached, the hounds bayed in the distance, their deep voices echoing through the woods.",
+            "role": "ext",
+            "zh": "猎人们靠近时，猎犬在远处长声吠叫，低沉的声音在树林中回荡。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/beɪd/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "baying": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（狗等的）长声吠叫；嚎叫",
+          "en": "the long, loud barking or howling of dogs or other animals"
+        },
+        "sentences": [
+          {
+            "en": "The baying of the dogs woke everyone in the village.",
+            "role": "basic",
+            "zh": "狗的长声吠叫吵醒了村里的所有人。"
+          },
+          {
+            "en": "We could hear the baying of hounds as the hunters moved through the woods.",
+            "role": "ext",
+            "zh": "猎人们穿过树林时，我们能听到猎犬的长声吠叫。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbeɪɪŋ/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bayonet": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "刺刀",
+          "en": "a long knife fixed to the end of a rifle"
+        },
+        "sentences": [
+          {
+            "en": "The soldier fixed a bayonet to his rifle.",
+            "role": "basic",
+            "zh": "士兵把刺刀装到了步枪上。"
+          },
+          {
+            "en": "The museum displays a bayonet from the nineteenth century.",
+            "role": "ext",
+            "zh": "博物馆展出了一把十九世纪的刺刀。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "用刺刀刺",
+          "en": "to stab someone with a bayonet"
+        },
+        "sentences": [
+          {
+            "en": "The enemy tried to bayonet the guard.",
+            "role": "basic",
+            "zh": "敌人试图用刺刀刺那名卫兵。"
+          },
+          {
+            "en": "In the film, the soldiers bayoneted the enemy in close combat.",
+            "role": "ext",
+            "zh": "在电影中，士兵们在近身战斗中用刺刀刺向敌人。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbeɪənət/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bayoneted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用刺刀刺（或刺伤）；bayonet 的过去式和过去分词",
+          "en": "past tense and past participle of bayonet; stabbed or wounded with a bayonet"
+        },
+        "sentences": [
+          {
+            "en": "The soldier bayoneted the enemy in the battle.",
+            "role": "basic",
+            "zh": "那名士兵在战斗中刺伤了敌人。"
+          },
+          {
+            "en": "According to the report, several prisoners were bayoneted during the attack.",
+            "role": "ext",
+            "zh": "据报道，几名囚犯在袭击中被刺刀刺伤。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbeɪənətɪd/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bayoneting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用刺刀刺；刺刀拼杀",
+          "en": "stabbing or fighting with a bayonet"
+        },
+        "sentences": [
+          {
+            "en": "The soldiers were bayoneting the enemy in the trench.",
+            "role": "basic",
+            "zh": "士兵们正在战壕里用刺刀刺向敌人。"
+          },
+          {
+            "en": "After hours of bayoneting in close combat, the exhausted troops finally withdrew from the hill.",
+            "role": "ext",
+            "zh": "经过数小时近距离的刺刀拼杀，疲惫的部队最终从山丘上撤退了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbeɪənətɪŋ/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bayonets": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "刺刀（bayonet 的复数）",
+          "en": "short blades fixed to the end of rifles for fighting"
+        },
+        "sentences": [
+          {
+            "en": "The soldiers fixed their bayonets before the attack.",
+            "role": "basic",
+            "zh": "士兵们在进攻前装上了刺刀。"
+          },
+          {
+            "en": "In the museum, a row of old bayonets is displayed behind glass.",
+            "role": "ext",
+            "zh": "博物馆里，一排旧刺刀陈列在玻璃后面。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbeɪənət/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bayou": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（美国南部、尤指路易斯安那州的）长沼，牛轭湖",
+          "en": "a slow-moving river or marshy lake in the southern US, especially Louisiana"
+        },
+        "sentences": [
+          {
+            "en": "A small boat moved slowly along the bayou.",
+            "role": "basic",
+            "zh": "一条小船沿着长沼缓缓移动。"
+          },
+          {
+            "en": "The old house stood beside a quiet bayou, where cypress trees grew in the dark water.",
+            "role": "ext",
+            "zh": "那座老房子坐落在一片安静的长沼旁，柏树生长在深色的水中。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbaɪuː/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bayous": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指美国南部的）沼泽湾，河湾",
+          "en": "a slow-moving, marshy river or inlet, especially in the southern United States"
+        },
+        "sentences": [
+          {
+            "en": "The bayous are full of fish and birds.",
+            "role": "basic",
+            "zh": "这些沼泽湾里有很多鱼和鸟。"
+          },
+          {
+            "en": "Many families in Louisiana live near the bayous and depend on them for fishing and transport.",
+            "role": "ext",
+            "zh": "路易斯安那州的许多家庭住在沼泽湾附近，依靠它们捕鱼和出行。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈbeɪ.uːz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bays": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "海湾（bay 的复数）",
+          "en": "plural of bay: areas of sea partly surrounded by land"
+        },
+        "sentences": [
+          {
+            "en": "The map shows several small bays along the coast.",
+            "role": "basic",
+            "zh": "地图上显示了海岸沿线的几个小海湾。"
+          },
+          {
+            "en": "Fishing boats sheltered in the quiet bays during the storm.",
+            "role": "ext",
+            "zh": "暴风雨期间，渔船躲进了平静的海湾里。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/beɪz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,579 @@
+{
+  "movable": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "可移动的；活动的",
+          "en": "able to be moved or changed in position"
+        },
+        "sentences": [
+          {
+            "en": "This chair is movable, so we can put it in the garden.",
+            "role": "basic",
+            "zh": "这把椅子是可移动的，所以我们可以把它放到花园里。"
+          },
+          {
+            "en": "The museum uses movable walls to create different exhibition spaces.",
+            "role": "ext",
+            "zh": "博物馆使用可移动的墙壁来打造不同的展览空间。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "动产；可移动的东西",
+          "en": "a movable object or piece of property"
+        },
+        "sentences": [
+          {
+            "en": "The law treats furniture as movable property.",
+            "role": "basic",
+            "zh": "法律将家具视为动产。"
+          },
+          {
+            "en": "In the contract, the company listed all its movables, including machines and vehicles.",
+            "role": "ext",
+            "zh": "在合同中，公司列出了其所有动产，包括机器和车辆。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmuːvəbl/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "move": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "移动；搬动",
+          "en": "to change position or go from one place to another"
+        },
+        "sentences": [
+          {
+            "en": "Please move your chair back.",
+            "role": "basic",
+            "zh": "请把你的椅子往后挪一挪。"
+          },
+          {
+            "en": "The company plans to move its headquarters to a smaller city to reduce costs.",
+            "role": "ext",
+            "zh": "公司计划将总部迁往较小的城市以降低成本。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/muːv/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "move-and-freeze": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "“移动与冻结”游戏（类似木头人游戏：音乐或口令响起时移动，停止时保持不动）",
+          "en": "a children's game in which players move around while music or a signal plays and must freeze in place when it stops"
+        },
+        "sentences": [
+          {
+            "en": "The children played move-and-freeze in the park.",
+            "role": "basic",
+            "zh": "孩子们在公园里玩“移动与冻结”游戏。"
+          },
+          {
+            "en": "During the move-and-freeze game, anyone who moves after the music stops is out.",
+            "role": "ext",
+            "zh": "在“移动与冻结”游戏中，音乐停止后还动的人就出局。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌmuːv ənd ˈfriːz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "moveable": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "可移动的；活动的",
+          "en": "able to be moved easily; not fixed in place"
+        },
+        "sentences": [
+          {
+            "en": "This moveable chair is easy to carry.",
+            "role": "basic",
+            "zh": "这把可移动的椅子很容易搬动。"
+          },
+          {
+            "en": "The classroom has moveable desks, so teachers can rearrange them for group work.",
+            "role": "ext",
+            "zh": "这间教室配有可移动的课桌，因此老师可以重新摆放它们以便开展小组活动。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "动产；可移动的东西",
+          "en": "a movable object or piece of property"
+        },
+        "sentences": [
+          {
+            "en": "The law treats furniture as moveable property.",
+            "role": "basic",
+            "zh": "法律将家具视为动产。"
+          },
+          {
+            "en": "In the contract, moveables such as equipment and vehicles are listed separately from the building.",
+            "role": "ext",
+            "zh": "在合同中，设备和车辆等动产与建筑物分开列出。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmuːvəbəl/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "moved": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "感动的；受感动的",
+          "en": "feeling or showing strong emotion, especially sadness or sympathy"
+        },
+        "sentences": [
+          {
+            "en": "She was deeply moved by the story.",
+            "role": "basic",
+            "zh": "她被这个故事深深感动了。"
+          },
+          {
+            "en": "The audience was clearly moved by the young singer's performance.",
+            "role": "ext",
+            "zh": "观众显然被这位年轻歌手的表演打动了。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "移动；感动（move 的过去式和过去分词）",
+          "en": "past tense and past participle of move; changed position or caused someone to feel emotion"
+        },
+        "sentences": [
+          {
+            "en": "They moved to a new house last month.",
+            "role": "basic",
+            "zh": "他们上个月搬到了新房子。"
+          },
+          {
+            "en": "The heavy box was moved to the corner to make room for the table.",
+            "role": "ext",
+            "zh": "那个重箱子被移到角落里，好给桌子腾出地方。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/muːvd/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "movement": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "运动；移动；活动",
+          "en": "the act or process of moving, or a group of people working together to advance a cause"
+        },
+        "sentences": [
+          {
+            "en": "I see movement behind the trees.",
+            "role": "basic",
+            "zh": "我看到树后有东西在动。"
+          },
+          {
+            "en": "The environmental movement has encouraged governments to adopt stronger policies on waste reduction and renewable energy.",
+            "role": "ext",
+            "zh": "环保运动推动各国政府在减少废物和发展可再生能源方面采取更有力的政策。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmuːvmənt/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "movements": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "运动；移动；活动；乐章；动议（movement 的复数）",
+          "en": "plural of movement: acts or processes of moving; organized activities or campaigns; parts of a musical work; formal proposals"
+        },
+        "sentences": [
+          {
+            "en": "The dancer's movements were slow and graceful.",
+            "role": "basic",
+            "zh": "这位舞者的动作缓慢而优雅。"
+          },
+          {
+            "en": "Environmental movements have pushed governments to take climate change more seriously.",
+            "role": "ext",
+            "zh": "环保运动促使各国政府更加认真地对待气候变化。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmuːvmənts/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "mover": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "搬家工人；搬家公司",
+          "en": "A person or company whose job is to move furniture and belongings to a new home or office."
+        },
+        "sentences": [
+          {
+            "en": "The movers carefully carried our sofa down the stairs.",
+            "role": "basic",
+            "zh": "搬家工人小心地把我们的沙发搬下楼。"
+          },
+          {
+            "en": "We hired professional movers to pack and transport everything to the new apartment.",
+            "role": "ext",
+            "zh": "我们雇了专业搬家工人把所有东西打包并运到新公寓。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "推动者；发起人",
+          "en": "A person or organization that causes something to happen or makes progress possible."
+        },
+        "sentences": [
+          {
+            "en": "Local businesses were prime movers in the campaign to improve public spaces and attract visitors.",
+            "role": "ext",
+            "zh": "当地企业是改善公共空间、吸引游客这一活动的主要推动者。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmuːvə/",
+      "us": "/ˈmuːvər/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "word-atlas"
+  },
+  "movers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "搬家的人；搬运工；搬家公司人员",
+          "en": "people or workers who move furniture and belongings, especially when someone moves to a new home"
+        },
+        "sentences": [
+          {
+            "en": "The movers carried the boxes into the new house.",
+            "role": "basic",
+            "zh": "搬运工把箱子搬进了新房子。"
+          },
+          {
+            "en": "We hired professional movers to help us move to a larger apartment.",
+            "role": "ext",
+            "zh": "我们雇了专业搬运工，帮我们搬到更大的公寓。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmuːvəz/",
+      "us": "/ˈmoʊvərz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "moves": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "移动；行动；步骤；棋步；调动（move 的复数）",
+          "en": "plural of move: acts of moving, actions, steps, turns in a game, or transfers"
+        },
+        "sentences": [
+          {
+            "en": "The cat makes small moves when it sleeps.",
+            "role": "basic",
+            "zh": "猫睡觉时会轻轻动几下。"
+          },
+          {
+            "en": "Her quick moves on the chessboard surprised her opponent.",
+            "role": "ext",
+            "zh": "她在棋盘上的快速走法让对手吃了一惊。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/muːvz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "movie": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电影",
+          "en": "a film that tells a story and is shown in a cinema or on television"
+        },
+        "sentences": [
+          {
+            "en": "We watch a movie on Friday.",
+            "role": "basic",
+            "zh": "我们周五看一部电影。"
+          },
+          {
+            "en": "Movies can introduce audiences to unfamiliar cultures, although they sometimes reinforce stereotypes rather than challenge them.",
+            "role": "ext",
+            "zh": "电影可以向观众介绍陌生文化，不过有时也会强化刻板印象，而非打破它们。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmuːvi/"
+    },
+    "topic": "arts",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "moviegoer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "常看电影的人；影迷",
+          "en": "a person who often goes to the cinema or watches films"
+        },
+        "sentences": [
+          {
+            "en": "My uncle is a moviegoer who goes to the cinema every weekend.",
+            "role": "basic",
+            "zh": "我叔叔是个影迷，每个周末都去电影院。"
+          },
+          {
+            "en": "As a regular moviegoer, she keeps a list of films she wants to see at the local cinema.",
+            "role": "ext",
+            "zh": "作为一名常看电影的人，她列了一份想在当地电影院观看的电影清单。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmuːviɡəʊə(r)/",
+      "us": "/ˈmuːviɡoʊər/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "moviegoers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电影观众；常看电影的人",
+          "en": "people who go to the cinema to watch films"
+        },
+        "sentences": [
+          {
+            "en": "Many moviegoers arrived early to get good seats.",
+            "role": "basic",
+            "zh": "许多电影观众早早到场，以便占到好座位。"
+          },
+          {
+            "en": "The new science-fiction film has attracted moviegoers of all ages across the country.",
+            "role": "ext",
+            "zh": "这部新的科幻电影吸引了全国各个年龄段的电影观众。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈmuːviˌɡəʊəz/",
+      "us": "/ˈmuːviˌɡoʊərz/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "movies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "电影院；电影（movie 的复数）",
+          "en": "cinemas, or films as a form of entertainment"
+        },
+        "sentences": [
+          {
+            "en": "We often go to the movies on Friday nights.",
+            "role": "basic",
+            "zh": "我们经常在周五晚上去看电影。"
+          },
+          {
+            "en": "The movies have become more expensive since the new cinema opened downtown.",
+            "role": "ext",
+            "zh": "自从市中心的新电影院开业以来，看电影变得更贵了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmuːviz/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "moving": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "感人的；动人的",
+          "en": "causing strong feelings of sadness or sympathy"
+        },
+        "sentences": [
+          {
+            "en": "The film was very moving.",
+            "role": "basic",
+            "zh": "这部电影非常感人。"
+          },
+          {
+            "en": "Her speech about her childhood was so moving that many people in the audience cried.",
+            "role": "ext",
+            "zh": "她关于童年的演讲非常感人，许多观众都哭了。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "移动；搬家（move 的现在分词）",
+          "en": "the present participle of move; changing position or home"
+        },
+        "sentences": [
+          {
+            "en": "They are moving to a new house next week.",
+            "role": "basic",
+            "zh": "他们下周要搬到新房子去。"
+          },
+          {
+            "en": "The family is moving to another city because of the father's new job.",
+            "role": "ext",
+            "zh": "由于父亲的新工作，这家人要搬到另一个城市。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmuːvɪŋ/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "movingly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "动人地；感人地",
+          "en": "in a way that causes strong feelings of sadness, sympathy, or emotion"
+        },
+        "sentences": [
+          {
+            "en": "She spoke movingly about her childhood.",
+            "role": "basic",
+            "zh": "她动情地谈起了自己的童年。"
+          },
+          {
+            "en": "The film ends movingly, with the family finally reunited after years apart.",
+            "role": "ext",
+            "zh": "这部电影的结尾很感人，一家人分离多年后终于团聚。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈmuːvɪŋli/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

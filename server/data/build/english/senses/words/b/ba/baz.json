@@ -1,0 +1,125 @@
+{
+  "bazaar": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "集市；市场（尤指中东、南亚等地的传统市场）",
+          "en": "a market with many small shops or stalls, especially in the Middle East or South Asia"
+        },
+        "sentences": [
+          {
+            "en": "We bought fragrant spices at the crowded bazaar.",
+            "role": "basic",
+            "zh": "我们在拥挤的集市上买了香气浓郁的香料。"
+          },
+          {
+            "en": "Traditional bazaars can attract tourists while providing local craftspeople with opportunities to sell their products directly.",
+            "role": "ext",
+            "zh": "传统集市既能吸引游客，也为当地手艺人提供直接销售产品的机会。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bəˈzɑː/",
+      "us": "/bəˈzɑːr/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "bazaars": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "市集；集市（bazaar 的复数形式，尤指中东、南亚等地的传统市场）",
+          "en": "plural of bazaar: markets, especially traditional markets in the Middle East or South Asia"
+        },
+        "sentences": [
+          {
+            "en": "The old city has many bazaars where people buy spices and clothes.",
+            "role": "basic",
+            "zh": "这座老城有许多集市，人们在那里买香料和衣服。"
+          },
+          {
+            "en": "During the festival, the narrow streets were crowded with bazaars selling handmade carpets and local food.",
+            "role": "ext",
+            "zh": "节日期间，狭窄的街道上挤满了出售手工地毯和当地食物的集市。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bəˈzɑːz/",
+      "us": "/bəˈzɑːrz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bazooka": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "巴祖卡火箭筒；火箭筒",
+          "en": "a portable rocket launcher used against tanks and other targets"
+        },
+        "sentences": [
+          {
+            "en": "The soldier carried a bazooka on his shoulder.",
+            "role": "basic",
+            "zh": "那名士兵肩上扛着一具火箭筒。"
+          },
+          {
+            "en": "In the museum, visitors can see an old bazooka displayed beside photographs from the war.",
+            "role": "ext",
+            "zh": "在博物馆里，参观者可以看到一具旧火箭筒陈列在战争照片旁边。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bəˈzuːkə/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bazookas": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "火箭筒（bazooka 的复数形式）",
+          "en": "plural of bazooka: a portable rocket launcher used against tanks and other targets"
+        },
+        "sentences": [
+          {
+            "en": "The soldiers carried bazookas during the battle.",
+            "role": "basic",
+            "zh": "士兵们在战斗中携带了火箭筒。"
+          },
+          {
+            "en": "In the museum, visitors can see old bazookas used in the war.",
+            "role": "ext",
+            "zh": "在博物馆里，参观者可以看到战争中用过的旧火箭筒。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/bəˈzuːkə/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

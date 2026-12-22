@@ -1,0 +1,33 @@
+{
+  "the zuider zee": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "须德海（荷兰北部原内海，现为艾瑟尔湖）",
+          "en": "the former inland sea in the northern Netherlands, now largely enclosed as the IJsselmeer"
+        },
+        "sentences": [
+          {
+            "en": "The Zuider Zee was once a large inland sea in the Netherlands.",
+            "role": "basic",
+            "zh": "须德海曾是荷兰的一片大型内海。"
+          },
+          {
+            "en": "After the construction of the Afsluitdijk, the Zuider Zee was separated from the North Sea and later became the IJsselmeer.",
+            "role": "ext",
+            "zh": "阿夫鲁戴克大堤建成后，须德海与北海隔开，后来成为艾瑟尔湖。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ðə ˈzaɪdə ziː/",
+      "us": "/ðə ˈzaɪdər ziː/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

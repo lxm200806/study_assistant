@@ -1,0 +1,930 @@
+{
+  "sex": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "性别；性",
+          "en": "Biological classification based on reproductive and other physical characteristics; sexual activity."
+        },
+        "sentences": [
+          {
+            "en": "The vet checked the sex of our new kitten.",
+            "role": "basic",
+            "zh": "兽医检查了我们新养的小猫的性别。"
+          },
+          {
+            "en": "Researchers examined whether biological sex influenced participants' responses to the treatment in the clinical study.",
+            "role": "ext",
+            "zh": "研究人员在临床研究中考察了生理性别是否影响参与者对治疗的反应。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sɛks/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "sexed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有性别的；按性别区分的",
+          "en": "having a sex; divided or distinguished by sex"
+        },
+        "sentences": [
+          {
+            "en": "The school has sexed classes for some subjects.",
+            "role": "basic",
+            "zh": "这所学校的一些科目按性别分班。"
+          },
+          {
+            "en": "The survey collected sexed data to compare the experiences of men and women.",
+            "role": "ext",
+            "zh": "这项调查收集了按性别区分的数据，以比较男性和女性的经历。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sekst/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sexes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "两性；性别（sex 的复数）",
+          "en": "the two sexes; plural of sex"
+        },
+        "sentences": [
+          {
+            "en": "The school has students of both sexes.",
+            "role": "basic",
+            "zh": "这所学校有男女两性学生。"
+          },
+          {
+            "en": "The survey compares the opinions of both sexes on working from home.",
+            "role": "ext",
+            "zh": "这项调查比较了两性对居家办公的看法。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseksɪz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sexier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更性感的；更有吸引力的",
+          "en": "more sexually attractive or appealing"
+        },
+        "sentences": [
+          {
+            "en": "She thinks this dress is sexier than the black one.",
+            "role": "basic",
+            "zh": "她觉得这条裙子比那条黑色的更性感。"
+          },
+          {
+            "en": "The advertisement uses a sexier image to attract younger customers.",
+            "role": "ext",
+            "zh": "这则广告用更性感的形象来吸引年轻顾客。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈseksiə(r)/",
+      "us": "/ˈseksiər/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sexiest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最性感的",
+          "en": "most sexually attractive"
+        },
+        "sentences": [
+          {
+            "en": "She was voted the sexiest woman in the magazine.",
+            "role": "basic",
+            "zh": "她被该杂志评为最性感的女人。"
+          },
+          {
+            "en": "The advertisement was criticized for calling the actor the sexiest man alive.",
+            "role": "ext",
+            "zh": "这则广告因称这位演员为“在世最性感男人”而受到批评。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseksiɪst/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sexily": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "性感地；妩媚地",
+          "en": "in a sexually attractive way"
+        },
+        "sentences": [
+          {
+            "en": "She smiled sexily at the camera.",
+            "role": "basic",
+            "zh": "她对着镜头性感地微笑。"
+          },
+          {
+            "en": "The singer moved sexily across the stage, drawing cheers from the crowd.",
+            "role": "ext",
+            "zh": "那位歌手性感地在舞台上移动，引来观众的欢呼。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseksɪli/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sexiness": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "性感；性魅力",
+          "en": "the quality of being sexually attractive"
+        },
+        "sentences": [
+          {
+            "en": "The advertisement was criticized for its sexiness.",
+            "role": "basic",
+            "zh": "这则广告因其性感元素而受到批评。"
+          },
+          {
+            "en": "Some people think the film relies too much on sexiness instead of a strong story.",
+            "role": "ext",
+            "zh": "有些人认为这部电影过于依赖性感元素，而不是一个有力的故事。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseksinəs/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sexing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "性别鉴定；鉴定性别",
+          "en": "the act or process of determining the sex of an animal, plant, or person"
+        },
+        "sentences": [
+          {
+            "en": "Sexing young birds can be difficult.",
+            "role": "basic",
+            "zh": "鉴定幼鸟的性别可能很困难。"
+          },
+          {
+            "en": "The farmer learned sexing techniques to separate male and female chicks.",
+            "role": "ext",
+            "zh": "这位农民学习了性别鉴定技术，以便区分公雏和母雏。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseksɪŋ/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sexism": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "性别歧视（尤指对女性的歧视）",
+          "en": "prejudice or discrimination based on a person's sex, especially against women"
+        },
+        "sentences": [
+          {
+            "en": "Sexism in the workplace is still a serious problem.",
+            "role": "basic",
+            "zh": "职场中的性别歧视仍然是一个严重问题。"
+          },
+          {
+            "en": "The law aims to eliminate sexism in hiring and promotion.",
+            "role": "ext",
+            "zh": "该法律旨在消除招聘和晋升中的性别歧视。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseksɪzəm/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "book:cet4"
+  },
+  "sexist": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "性别歧视者",
+          "en": "a person who treats someone unfairly because of their sex"
+        },
+        "sentences": [
+          {
+            "en": "He is a sexist who thinks women cannot be good leaders.",
+            "role": "basic",
+            "zh": "他是个性别歧视者，认为女性不能成为好领导。"
+          },
+          {
+            "en": "The company was criticized for promoting a known sexist to a senior position.",
+            "role": "ext",
+            "zh": "这家公司因提拔一名众所周知的性别歧视者担任高级职位而受到批评。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "性别歧视的；（尤指对女性）性别歧视者的",
+          "en": "showing unfair treatment of someone because of their sex"
+        },
+        "sentences": [
+          {
+            "en": "That sexist joke made everyone uncomfortable.",
+            "role": "basic",
+            "zh": "那个性别歧视的笑话让所有人都感到不舒服。"
+          },
+          {
+            "en": "The report found that sexist attitudes were still common in some workplaces.",
+            "role": "ext",
+            "zh": "该报告发现，性别歧视态度在一些工作场所仍然很普遍。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseksɪst/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sexists": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "性别歧视者（复数）",
+          "en": "people who treat others unfairly because of their sex"
+        },
+        "sentences": [
+          {
+            "en": "Sexists often make unfair comments about women at work.",
+            "role": "basic",
+            "zh": "性别歧视者常常在工作中对女性发表不公平的言论。"
+          },
+          {
+            "en": "The company introduced new rules to stop sexists from making offensive jokes in the office.",
+            "role": "ext",
+            "zh": "公司出台了新规定，防止性别歧视者在办公室开冒犯性的玩笑。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseksɪsts/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sexless": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无性行为的；缺乏性吸引力的；无性别的",
+          "en": "without sexual activity or sexual desire; lacking sexual appeal; not having a sex"
+        },
+        "sentences": [
+          {
+            "en": "They have a sexless marriage.",
+            "role": "basic",
+            "zh": "他们的婚姻没有性生活。"
+          },
+          {
+            "en": "The novel describes a sexless relationship between two lonely people.",
+            "role": "ext",
+            "zh": "这部小说描写了两个孤独的人之间一段没有性的关系。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseksləs/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sexologist": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "性学家；性学研究者",
+          "en": "a person who studies human sexuality and sexual behavior"
+        },
+        "sentences": [
+          {
+            "en": "The sexologist gave a talk about healthy relationships.",
+            "role": "basic",
+            "zh": "这位性学家做了一场关于健康关系的讲座。"
+          },
+          {
+            "en": "As a sexologist, she often works with doctors and counselors to help patients understand their concerns.",
+            "role": "ext",
+            "zh": "作为一名性学家，她经常与医生和咨询师合作，帮助患者理解他们的困扰。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sekˈsɒlədʒɪst/",
+      "us": "/sekˈsɑːlədʒɪst/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sexologists": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "性学家（sexologist 的复数）",
+          "en": "people who study human sexuality and sexual behavior"
+        },
+        "sentences": [
+          {
+            "en": "Sexologists study human sexual behavior.",
+            "role": "basic",
+            "zh": "性学家研究人类的性行为。"
+          },
+          {
+            "en": "Several sexologists were invited to discuss the new sex education program on television.",
+            "role": "ext",
+            "zh": "几位性学家受邀在电视上讨论新的性教育项目。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sekˈsɒlədʒɪsts/",
+      "us": "/sekˈsɑːlədʒɪsts/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sexpot": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "性感迷人的人（尤指女性）",
+          "en": "a sexually attractive person, especially a woman"
+        },
+        "sentences": [
+          {
+            "en": "The movie star was called a sexpot by the press.",
+            "role": "basic",
+            "zh": "这位电影明星被媒体称为性感尤物。"
+          },
+          {
+            "en": "Although the tabloids often portrayed her as a sexpot, she preferred to be known for her acting talent.",
+            "role": "ext",
+            "zh": "尽管小报常把她描绘成性感尤物，她更希望人们因她的演技而记住她。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsekspɒt/",
+      "us": "/ˈsekspɑːt/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sexpots": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "性感尤物；性感迷人的人（常含贬义或物化意味）",
+          "en": "a sexually attractive person, especially a woman, often used in a disapproving or objectifying way"
+        },
+        "sentences": [
+          {
+            "en": "The film was criticized for presenting its female characters as sexpots.",
+            "role": "basic",
+            "zh": "这部电影因把女性角色塑造成性感尤物而受到批评。"
+          },
+          {
+            "en": "Although the tabloids often portrayed her as a sexpot, she insisted that her acting talent mattered more than her image.",
+            "role": "ext",
+            "zh": "尽管小报常把她描绘成性感尤物，她仍坚持认为自己的演技比形象更重要。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsekspɒts/",
+      "us": "/ˈsekspɑːts/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sextant": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "六分仪（用于测量天体高度以确定位置的仪器）",
+          "en": "an instrument used to measure the angle of the sun or stars above the horizon to determine position"
+        },
+        "sentences": [
+          {
+            "en": "The sailor used a sextant to find the ship's position.",
+            "role": "basic",
+            "zh": "水手用六分仪确定船的位置。"
+          },
+          {
+            "en": "Before modern navigation systems, sailors relied on a sextant to measure the angle of the sun or stars above the horizon.",
+            "role": "ext",
+            "zh": "在现代导航系统出现之前，水手依靠六分仪测量太阳或星星在地平线以上的角度。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsekstənt/"
+    },
+    "topic": "travel",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sextants": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "六分仪（用于测量天体高度以确定船只或飞机位置的仪器）",
+          "en": "an instrument used to measure the angle of the sun or stars above the horizon, especially for navigation at sea"
+        },
+        "sentences": [
+          {
+            "en": "The sailor used a sextant to find the ship's position.",
+            "role": "basic",
+            "zh": "水手用六分仪确定船只的位置。"
+          },
+          {
+            "en": "Before modern GPS systems, navigators relied on a sextant and accurate charts to cross the ocean.",
+            "role": "ext",
+            "zh": "在现代GPS系统出现之前，航海者依靠六分仪和精确的海图横渡大洋。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsekstənt/"
+    },
+    "topic": "travel",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sextet": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "六重奏乐队；六重唱组合；六重奏乐曲；六重唱乐曲",
+          "en": "a group of six musicians or singers, or a piece of music written for six performers"
+        },
+        "sentences": [
+          {
+            "en": "The sextet played a short piece at the concert.",
+            "role": "basic",
+            "zh": "这个六重奏乐队在音乐会上演奏了一首短曲。"
+          },
+          {
+            "en": "Her new sextet for strings and piano was praised for its lively rhythms.",
+            "role": "ext",
+            "zh": "她新创作的弦乐与钢琴六重奏因节奏活泼而受到称赞。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/seksˈtet/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sextets": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "六重奏；六人组；六行诗节",
+          "en": "a group of six musicians or singers, a piece of music for six performers, or a stanza of six lines"
+        },
+        "sentences": [
+          {
+            "en": "The sextet played a short piece at the concert.",
+            "role": "basic",
+            "zh": "这个六重奏在音乐会上演奏了一首短曲。"
+          },
+          {
+            "en": "The poem is divided into three sextets, each with its own rhyme scheme.",
+            "role": "ext",
+            "zh": "这首诗分为三个六行诗节，每个诗节都有自己的押韵方式。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsekstet/",
+      "us": "/sekˈstet/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sexting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发送色情短信或图像",
+          "en": "the act of sending sexually explicit messages or images, especially by phone"
+        },
+        "sentences": [
+          {
+            "en": "Sexting can be dangerous for young people.",
+            "role": "basic",
+            "zh": "发送色情短信对年轻人来说可能很危险。"
+          },
+          {
+            "en": "The school held a talk about sexting and online safety.",
+            "role": "ext",
+            "zh": "学校举办了一场关于发送色情短信和网络安全的讲座。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsekstɪŋ/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sextuplicate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一式六份；六份副本",
+          "en": "one of six identical copies of a document"
+        },
+        "sentences": [
+          {
+            "en": "Please make a sextuplicate of this form.",
+            "role": "basic",
+            "zh": "请把这张表格做成一式六份。"
+          },
+          {
+            "en": "The clerk filed the sextuplicate in a separate folder for the committee.",
+            "role": "ext",
+            "zh": "职员把一式六份中的一份单独归档，供委员会使用。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/seksˈtjuːplɪkət/",
+      "us": "/seksˈtuːplɪkət/"
+    },
+    "topic": "work",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sexual": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "与性有关的",
+          "en": "Relating to sex or physical attraction between people."
+        },
+        "sentences": [
+          {
+            "en": "The clinic offers confidential advice about sexual health.",
+            "role": "basic",
+            "zh": "这家诊所提供保密的性健康咨询。"
+          },
+          {
+            "en": "Schools can provide age-appropriate sexual health education to help young people make informed decisions.",
+            "role": "ext",
+            "zh": "学校可以提供适龄的性健康教育，帮助年轻人作出明智决定。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsekʃuəl/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "sexuality": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "性欲；性兴趣；性取向",
+          "en": "a person's sexual feelings, desires, or sexual orientation"
+        },
+        "sentences": [
+          {
+            "en": "Sexuality is a private and personal matter.",
+            "role": "basic",
+            "zh": "性取向是私人的事情。"
+          },
+          {
+            "en": "The course explores how sexuality is represented in modern literature.",
+            "role": "ext",
+            "zh": "这门课程探讨现代文学中如何表现性取向。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsekʃuˈæləti/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sexualize": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使带有性色彩；使性化",
+          "en": "to make something sexual in character or to treat it in a sexual way"
+        },
+        "sentences": [
+          {
+            "en": "Some people think the advertisement sexualizes young women.",
+            "role": "basic",
+            "zh": "有些人认为这则广告把年轻女性性化了。"
+          },
+          {
+            "en": "Critics argue that the film sexualizes violence and makes it seem attractive to teenagers.",
+            "role": "ext",
+            "zh": "批评者认为这部电影将暴力性化，使其对青少年显得有吸引力。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsekʃuəlaɪz/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sexualized": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "性化的；带有性暗示的",
+          "en": "made sexual in character or content; given sexual connotations"
+        },
+        "sentences": [
+          {
+            "en": "The advertisement was criticized for being too sexualized.",
+            "role": "basic",
+            "zh": "这则广告因过于性化而受到批评。"
+          },
+          {
+            "en": "Parents worry that sexualized images in the media may influence teenagers' attitudes toward relationships.",
+            "role": "ext",
+            "zh": "家长担心媒体中的性化形象可能影响青少年对两性关系的看法。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsekʃuəlaɪzd/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sexualizes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使性化；使带有性意味",
+          "en": "to make something sexual in character or to treat someone in a sexual way"
+        },
+        "sentences": [
+          {
+            "en": "The advertisement sexualizes young models.",
+            "role": "basic",
+            "zh": "这则广告把年轻模特性化了。"
+          },
+          {
+            "en": "Critics argue that the film sexualizes violence and sends a harmful message to teenagers.",
+            "role": "ext",
+            "zh": "批评者认为这部电影将暴力性化，并向青少年传递了有害信息。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsekʃuəlaɪzɪz/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sexualizing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使性化；使带有性意味",
+          "en": "to make something sexual or give it a sexual character"
+        },
+        "sentences": [
+          {
+            "en": "Some people worry that the show is sexualizing young characters.",
+            "role": "basic",
+            "zh": "有些人担心这个节目正在把年轻角色性化。"
+          },
+          {
+            "en": "Critics argue that advertising often sexualizes women to sell products.",
+            "role": "ext",
+            "zh": "批评者认为，广告常常通过将女性性化来推销产品。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsekʃuəlaɪzɪŋ/"
+    },
+    "topic": "media",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sexually": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "性方面地；与性有关地",
+          "en": "in a way that relates to sex or sexual activity"
+        },
+        "sentences": [
+          {
+            "en": "The school teaches students to be sexually healthy and responsible.",
+            "role": "basic",
+            "zh": "学校教育学生保持性健康并对此负责。"
+          },
+          {
+            "en": "Many young people feel uncomfortable discussing sexually transmitted infections with their parents.",
+            "role": "ext",
+            "zh": "许多年轻人觉得和父母讨论性传播感染很不自在。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsekʃuəli/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sexy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "性感的；引起性欲的",
+          "en": "sexually attractive or exciting"
+        },
+        "sentences": [
+          {
+            "en": "She wore a sexy red dress to the party.",
+            "role": "basic",
+            "zh": "她穿了一条性感的红色连衣裙去参加聚会。"
+          },
+          {
+            "en": "The advertisement was criticized for using sexy images to sell the product.",
+            "role": "ext",
+            "zh": "这则广告因使用性感形象来推销产品而受到批评。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseksi/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

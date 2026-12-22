@@ -1,0 +1,334 @@
+{
+  "enjoin": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "命令；吩咐；（法官）禁止，严禁",
+          "en": "to order someone to do something; (of a court) to forbid something"
+        },
+        "sentences": [
+          {
+            "en": "The judge enjoined the company from selling the product.",
+            "role": "basic",
+            "zh": "法官禁止该公司销售该产品。"
+          },
+          {
+            "en": "The court enjoined the newspaper from publishing the confidential documents until the trial was over.",
+            "role": "ext",
+            "zh": "法院禁止该报在审判结束前刊登这些机密文件。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈdʒɔɪn/"
+    },
+    "topic": "government",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "enjoined": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "命令，责令；禁止（法律用语）",
+          "en": "to order or strongly advise someone to do something; (law) to prohibit an action by an official order"
+        },
+        "sentences": [
+          {
+            "en": "The judge enjoined the company from selling the product.",
+            "role": "basic",
+            "zh": "法官责令该公司停止销售该产品。"
+          },
+          {
+            "en": "The court enjoined the workers from continuing the strike until the dispute was settled.",
+            "role": "ext",
+            "zh": "法院责令工人在纠纷解决前停止继续罢工。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈdʒɔɪnd/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "enjoining": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "命令；告诫；责令（enjoin 的现在分词）",
+          "en": "present participle of enjoin: to order or strongly advise someone to do or not do something"
+        },
+        "sentences": [
+          {
+            "en": "The teacher is enjoining the students to be quiet.",
+            "role": "basic",
+            "zh": "老师正在告诫学生们保持安静。"
+          },
+          {
+            "en": "The court issued an order enjoining the company from selling the product.",
+            "role": "ext",
+            "zh": "法院发布命令，责令该公司停止销售该产品。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈdʒɔɪnɪŋ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "enjoins": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "命令；吩咐；告诫",
+          "en": "to order or strongly advise someone to do something"
+        },
+        "sentences": [
+          {
+            "en": "The teacher enjoins us to be quiet in the library.",
+            "role": "basic",
+            "zh": "老师吩咐我们在图书馆里保持安静。"
+          },
+          {
+            "en": "The court enjoined the company from selling the product until the case was decided.",
+            "role": "ext",
+            "zh": "法院禁止该公司在案件裁决前销售该产品。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈdʒɔɪn/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "enjoy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "喜欢；享受",
+          "en": "to get pleasure from something"
+        },
+        "sentences": [
+          {
+            "en": "We enjoy the school trip.",
+            "role": "basic",
+            "zh": "我们喜欢晚饭后在河边散步。"
+          },
+          {
+            "en": "Residents enjoy better health when their neighbourhoods provide safe walking routes and accessible green spaces.",
+            "role": "ext",
+            "zh": "社区提供安全的步行路线和便利的绿地时，居民的健康状况会更好。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈdʒɔɪ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "enjoyable": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "令人愉快的；有乐趣的",
+          "en": "Giving pleasure or enjoyment; pleasant."
+        },
+        "sentences": [
+          {
+            "en": "The cooking class was very enjoyable, especially when we made fresh pasta.",
+            "role": "basic",
+            "zh": "这堂烹饪课很有趣，尤其是我们制作新鲜意面的时候。"
+          },
+          {
+            "en": "Making physical activity enjoyable can encourage children to develop healthy habits that continue into adulthood.",
+            "role": "ext",
+            "zh": "让体育活动充满乐趣，可以鼓励儿童养成延续至成年的健康习惯。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈdʒɔɪəbl/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "enjoyably": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "愉快地；令人愉快地",
+          "en": "in a pleasant or enjoyable way"
+        },
+        "sentences": [
+          {
+            "en": "We spent an enjoyably quiet afternoon at home.",
+            "role": "basic",
+            "zh": "我们在家度过了一个愉快而安静的下午。"
+          },
+          {
+            "en": "The novel is enjoyably light, yet it still makes readers think.",
+            "role": "ext",
+            "zh": "这本小说读起来轻松愉快，但仍能引发读者思考。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈdʒɔɪəbli/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "enjoyed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "享受；喜爱（enjoy 的过去式和过去分词）",
+          "en": "past tense and past participle of enjoy: to get pleasure from something"
+        },
+        "sentences": [
+          {
+            "en": "She enjoyed the movie very much.",
+            "role": "basic",
+            "zh": "她非常喜欢那部电影。"
+          },
+          {
+            "en": "We enjoyed ourselves at the party last night.",
+            "role": "ext",
+            "zh": "我们昨晚在聚会上玩得很开心。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈdʒɔɪd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g6b"
+  },
+  "enjoying": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "享受，欣赏（enjoy 的现在分词/动名词形式）",
+          "en": "the present participle or gerund of enjoy; taking pleasure in something"
+        },
+        "sentences": [
+          {
+            "en": "She is enjoying her lunch.",
+            "role": "basic",
+            "zh": "她正在享用午餐。"
+          },
+          {
+            "en": "After a long week at work, he is enjoying a quiet evening at home.",
+            "role": "ext",
+            "zh": "工作了一整周后，他正在家里享受一个安静的夜晚。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈdʒɔɪɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "enjoyment": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "享受；乐趣",
+          "en": "The pleasure you get from doing or experiencing something"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather gets great enjoyment from feeding the birds.",
+            "role": "basic",
+            "zh": "我祖父从喂鸟中获得了很大的乐趣。"
+          },
+          {
+            "en": "Schools should encourage reading for enjoyment rather than focusing exclusively on examination performance.",
+            "role": "ext",
+            "zh": "学校应鼓励学生享受阅读的乐趣，而不是只关注考试成绩。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈdʒɔɪmənt/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "word-atlas"
+  },
+  "enjoys": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "喜欢；享受；欣赏",
+          "en": "to get pleasure from something"
+        },
+        "sentences": [
+          {
+            "en": "She enjoys reading before bed.",
+            "role": "basic",
+            "zh": "她喜欢睡前读书。"
+          },
+          {
+            "en": "Although the work is demanding, he enjoys the challenge and the chance to learn new skills.",
+            "role": "ext",
+            "zh": "尽管这份工作要求很高，但他享受其中的挑战和学习新技能的机会。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪnˈdʒɔɪ/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

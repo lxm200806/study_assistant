@@ -1,0 +1,64 @@
+{
+  "eon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "极漫长的时期；万古；千万年",
+          "en": "an extremely long period of time, often millions or billions of years"
+        },
+        "sentences": [
+          {
+            "en": "Dinosaurs lived on Earth for an eon before humans appeared.",
+            "role": "basic",
+            "zh": "在人类出现之前，恐龙在地球上生活了极漫长的时期。"
+          },
+          {
+            "en": "Geologists study rock layers that formed over an eon to understand the planet's history.",
+            "role": "ext",
+            "zh": "地质学家研究历经漫长岁月形成的岩层，以了解地球的历史。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈiːən/",
+      "us": "/ˈiːɑːn/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "eons": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "极漫长的时间；无数年代（eon 的复数）",
+          "en": "extremely long periods of time; ages"
+        },
+        "sentences": [
+          {
+            "en": "It took eons for the river to cut through the rock.",
+            "role": "basic",
+            "zh": "这条河花了极漫长的时间才切开岩石。"
+          },
+          {
+            "en": "Scientists say the fossils are eons old, dating back to a time long before humans existed.",
+            "role": "ext",
+            "zh": "科学家说这些化石有无数年代之久，可追溯到人类出现很久以前。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈiːənz/",
+      "us": "/ˈiːɑːnz/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

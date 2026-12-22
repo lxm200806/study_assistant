@@ -1,0 +1,114 @@
+{
+  "pakistan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "巴基斯坦（南亚国家名）",
+          "en": "a country in South Asia"
+        },
+        "sentences": [
+          {
+            "en": "Pakistan is a country in South Asia.",
+            "role": "basic",
+            "zh": "巴基斯坦是南亚的一个国家。"
+          },
+          {
+            "en": "She moved to Pakistan for a year to work on a water project.",
+            "role": "ext",
+            "zh": "她搬到巴基斯坦工作了一年，参与一个水资源项目。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌpɑːkɪˈstɑːn/",
+      "us": "/ˈpækɪstæn/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pakistani": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "巴基斯坦人",
+          "en": "a person from Pakistan"
+        },
+        "sentences": [
+          {
+            "en": "My neighbor is Pakistani.",
+            "role": "basic",
+            "zh": "我的邻居是巴基斯坦人。"
+          },
+          {
+            "en": "Many Pakistani students study at this university.",
+            "role": "ext",
+            "zh": "许多巴基斯坦学生在这所大学学习。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "巴基斯坦的；巴基斯坦人的",
+          "en": "relating to Pakistan or its people"
+        },
+        "sentences": [
+          {
+            "en": "This is a Pakistani restaurant.",
+            "role": "basic",
+            "zh": "这是一家巴基斯坦餐厅。"
+          },
+          {
+            "en": "The festival celebrates Pakistani music and food.",
+            "role": "ext",
+            "zh": "这个节日庆祝巴基斯坦音乐和美食。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌpɑːkɪˈstɑːni/",
+      "us": "/ˌpækɪˈstæni/"
+    },
+    "topic": "society",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pakistanis": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "巴基斯坦人（复数）",
+          "en": "people from Pakistan; the plural of Pakistani"
+        },
+        "sentences": [
+          {
+            "en": "Many Pakistanis live in this city.",
+            "role": "basic",
+            "zh": "许多巴基斯坦人住在这座城市。"
+          },
+          {
+            "en": "The festival attracted Pakistanis from several nearby towns.",
+            "role": "ext",
+            "zh": "这个节日吸引了好几个附近城镇的巴基斯坦人。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌpɑːkɪˈstɑːniz/",
+      "us": "/ˌpækɪˈstæniz/"
+    },
+    "topic": "society",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

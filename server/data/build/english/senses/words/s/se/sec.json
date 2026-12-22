@@ -1,0 +1,2419 @@
+{
+  "sec": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "秒；“second”的缩写",
+          "en": "abbreviation for second, a unit of time"
+        },
+        "sentences": [
+          {
+            "en": "The race took 12 sec.",
+            "role": "basic",
+            "zh": "这场比赛用了12秒。"
+          },
+          {
+            "en": "Please wait a few sec while the file finishes loading.",
+            "role": "ext",
+            "zh": "文件加载完成前请稍等几秒。"
+          }
+        ],
+        "pos": "abbr."
+      },
+      {
+        "meaning": {
+          "zh": "（法）无甜味的；微微发酸的",
+          "en": "dry, not sweet; slightly sour, especially of wine"
+        },
+        "sentences": [
+          {
+            "en": "This wine is sec, not sweet.",
+            "role": "basic",
+            "zh": "这款葡萄酒是无甜味的，不甜。"
+          },
+          {
+            "en": "The restaurant serves a crisp, sec white wine that pairs well with fish.",
+            "role": "ext",
+            "zh": "这家餐厅供应一款清爽、无甜味的白葡萄酒，很适合搭配鱼。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sek/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "secateurs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "整枝剪；修枝剪",
+          "en": "a pair of strong scissors used for cutting plants and branches"
+        },
+        "sentences": [
+          {
+            "en": "I use secateurs to cut the roses.",
+            "role": "basic",
+            "zh": "我用修枝剪剪玫瑰。"
+          },
+          {
+            "en": "Before pruning the hedge, make sure your secateurs are sharp and clean.",
+            "role": "ext",
+            "zh": "修剪树篱前，请确保你的修枝剪锋利且干净。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌsekəˈtɜːz/",
+      "us": "/ˌsekəˈtɜːrz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "secede": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "退出（组织、国家等）；脱离",
+          "en": "to formally withdraw from a political or other organization, especially a state or country"
+        },
+        "sentences": [
+          {
+            "en": "The region voted to secede from the country.",
+            "role": "basic",
+            "zh": "该地区投票决定脱离这个国家。"
+          },
+          {
+            "en": "Several southern states threatened to secede from the Union before the war began.",
+            "role": "ext",
+            "zh": "战争爆发前，南方几个州威胁要脱离联邦。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sɪˈsiːd/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "seceded": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "脱离；退出（组织、国家等）",
+          "en": "to formally withdraw from a political or other organization"
+        },
+        "sentences": [
+          {
+            "en": "The region voted to secede from the country.",
+            "role": "basic",
+            "zh": "该地区投票决定脱离这个国家。"
+          },
+          {
+            "en": "After years of tension, the southern states decided to secede from the union.",
+            "role": "ext",
+            "zh": "经过多年的紧张局势，南方各州决定脱离联邦。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sɪˈsiːd/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "secedes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "脱离（尤指国家、地区或组织从更大的政治实体中分离出去）",
+          "en": "to withdraw formally from a political union, federation, or organization"
+        },
+        "sentences": [
+          {
+            "en": "The southern states decided to secede from the union.",
+            "role": "basic",
+            "zh": "南方各州决定脱离联邦。"
+          },
+          {
+            "en": "After years of political tension, the region voted to secede, a move that was immediately rejected by the central government.",
+            "role": "ext",
+            "zh": "经过多年的政治紧张局势，该地区投票决定脱离，但这一举动立即遭到中央政府的拒绝。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sɪˈsiːd/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "seceding": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "脱离；退出（尤指从国家、组织或联盟中正式分离）",
+          "en": "leaving or withdrawing formally from a country, organization, or alliance"
+        },
+        "sentences": [
+          {
+            "en": "The region is seceding from the country.",
+            "role": "basic",
+            "zh": "该地区正在脱离这个国家。"
+          },
+          {
+            "en": "After years of tension, the province announced that it was seceding from the union.",
+            "role": "ext",
+            "zh": "经过多年的紧张局势，该省宣布将脱离这个联盟。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sɪˈsiːdɪŋ/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "secession": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（从国家、组织或联盟中的）退出，脱离，分离",
+          "en": "the act of formally withdrawing from a country, organization, or alliance"
+        },
+        "sentences": [
+          {
+            "en": "The region's secession from the country caused a long political crisis.",
+            "role": "basic",
+            "zh": "该地区从国家脱离引发了一场长期的政治危机。"
+          },
+          {
+            "en": "Historians still debate whether the secession of the southern states could have been prevented through negotiation.",
+            "role": "ext",
+            "zh": "历史学家仍在争论，南方各州的脱离是否本可以通过谈判避免。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɪˈseʃn/",
+      "us": "/sɪˈseʃən/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "secessionist": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "分离主义者；主张脱离（国家、组织等）的人",
+          "en": "a person who supports the withdrawal of a region or group from a larger political or social unit"
+        },
+        "sentences": [
+          {
+            "en": "The secessionist wants his region to leave the country.",
+            "role": "basic",
+            "zh": "这名分离主义者希望他的地区脱离这个国家。"
+          },
+          {
+            "en": "During the debate, the secessionist argued that his region should have the right to decide its own future.",
+            "role": "ext",
+            "zh": "在辩论中，这名分离主义者主张他的地区应有权决定自己的未来。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sɪˈseʃənɪst/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "secessionists": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "分离主义者；主张脱离者（secessionist 的复数）",
+          "en": "people who support withdrawing from a larger political or social group, especially a state or country"
+        },
+        "sentences": [
+          {
+            "en": "The secessionists wanted their region to leave the country.",
+            "role": "basic",
+            "zh": "分离主义者希望他们的地区脱离这个国家。"
+          },
+          {
+            "en": "During the debate, the secessionists argued that their region had the right to govern itself.",
+            "role": "ext",
+            "zh": "在辩论中，分离主义者主张他们的地区有权自治。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sɪˈseʃənɪsts/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "seclude": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使隔绝；使隐居",
+          "en": "To keep someone or something away from other people or from public view."
+        },
+        "sentences": [
+          {
+            "en": "She secluded herself in the cottage to finish painting.",
+            "role": "basic",
+            "zh": "她独自待在小屋里，不受打扰地完成绘画。"
+          },
+          {
+            "en": "Some writers seclude themselves in remote locations to avoid distractions and concentrate on their work.",
+            "role": "ext",
+            "zh": "一些作家隐居在偏远地区，以免受到干扰，专心创作。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sɪˈkluːd/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "word-atlas"
+  },
+  "secluded": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "僻静的；隐蔽的",
+          "en": "private and quiet, away from people and busy places"
+        },
+        "sentences": [
+          {
+            "en": "We found a secluded beach behind the cliffs.",
+            "role": "basic",
+            "zh": "我们在悬崖后面找到了一片僻静的海滩。"
+          },
+          {
+            "en": "Although secluded rural homes offer privacy, their residents may struggle to access healthcare and public transport.",
+            "role": "ext",
+            "zh": "虽然偏远的乡村住宅能提供私密空间，但居民可能难以获得医疗服务和使用公共交通。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sɪˈkluːdɪd/"
+    },
+    "topic": "nature",
+    "level": "C1",
+    "origin": "word-atlas"
+  },
+  "seclusion": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "隔绝；隐居；独处",
+          "en": "the state of being alone and away from other people"
+        },
+        "sentences": [
+          {
+            "en": "He lives in seclusion in a small village.",
+            "role": "basic",
+            "zh": "他隐居在一个小村庄里。"
+          },
+          {
+            "en": "After years of seclusion, the writer finally agreed to give an interview.",
+            "role": "ext",
+            "zh": "隐居多年后，这位作家终于同意接受采访。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sɪˈkluːʒn/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "second": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "第二的；第二个的",
+          "en": "coming after the first in order or time"
+        },
+        "sentences": [
+          {
+            "en": "She is second in the race.",
+            "role": "basic",
+            "zh": "她在比赛中获得第二名。"
+          },
+          {
+            "en": "Learning a second language can broaden career opportunities and help students understand perspectives from other cultures.",
+            "role": "ext",
+            "zh": "学习第二语言可以拓宽职业机会，并帮助学生理解其他文化的观点。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsekənd/"
+    },
+    "topic": "education",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "second-class": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "二等的；次等的；地位较低的",
+          "en": "of a lower rank or quality than the best; not first-class"
+        },
+        "sentences": [
+          {
+            "en": "We bought second-class tickets for the train.",
+            "role": "basic",
+            "zh": "我们买了火车的二等座票。"
+          },
+          {
+            "en": "The hotel was clean but second-class compared with the one we stayed in last year.",
+            "role": "ext",
+            "zh": "这家酒店很干净，但和我们去年住的那家相比只能算次等。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌsekənd ˈklɑːs/",
+      "us": "/ˌsekənd ˈklæs/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "second-degree": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（犯罪）二等的，情节较轻的；（烧伤）二度的，中度的",
+          "en": "of a less serious level, especially of a crime; of the second degree, especially of a burn"
+        },
+        "sentences": [
+          {
+            "en": "The doctor said it was a second-degree burn.",
+            "role": "basic",
+            "zh": "医生说这是二度烧伤。"
+          },
+          {
+            "en": "He was charged with second-degree murder after the police investigation.",
+            "role": "ext",
+            "zh": "警方调查后，他被控二级谋杀罪。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsekənd dɪˈɡriː/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "second-guess": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "事后质疑；对……事后批评",
+          "en": "to criticize or question a decision or action after it has been made, especially when the outcome is known"
+        },
+        "sentences": [
+          {
+            "en": "Don't second-guess yourself after you make a choice.",
+            "role": "basic",
+            "zh": "做出选择后，不要事后质疑自己。"
+          },
+          {
+            "en": "It is easy to second-guess the manager's decision now that we know the result.",
+            "role": "ext",
+            "zh": "既然我们已经知道结果，就很容易事后质疑经理的决定。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "猜测；预测",
+          "en": "to try to guess or predict what someone will do or what will happen"
+        },
+        "sentences": [
+          {
+            "en": "It is hard to second-guess what the weather will be like tomorrow.",
+            "role": "basic",
+            "zh": "很难预测明天的天气会怎么样。"
+          },
+          {
+            "en": "The coach refused to second-guess the referee's decision during the match.",
+            "role": "ext",
+            "zh": "教练拒绝在比赛中猜测裁判的决定。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsekəndˈɡes/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "second-guessed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "事后批评；怀疑；猜测",
+          "en": "to criticize or question a decision after it has been made, or to try to guess what someone will do"
+        },
+        "sentences": [
+          {
+            "en": "Don't second-guess yourself after you make a decision.",
+            "role": "basic",
+            "zh": "做出决定后，不要总是怀疑自己。"
+          },
+          {
+            "en": "The coach was second-guessed by fans after the team lost the final.",
+            "role": "ext",
+            "zh": "球队输掉决赛后，球迷们对教练的决定提出了质疑。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsekəndˈɡes/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "second-guesses": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "事后质疑；对……反复怀疑或重新评估",
+          "en": "to question or reconsider a decision or action after it has been made"
+        },
+        "sentences": [
+          {
+            "en": "Don't second-guess yourself so much.",
+            "role": "basic",
+            "zh": "别总是这么怀疑自己。"
+          },
+          {
+            "en": "After the meeting, she began to second-guess her decision to stay silent.",
+            "role": "ext",
+            "zh": "会议结束后，她开始反复怀疑自己保持沉默的决定。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsekənd ˈɡes/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "second-guessing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "事后猜测；反复怀疑或重新考虑（已作出的决定）",
+          "en": "the act of doubting or reconsidering a decision after it has been made"
+        },
+        "sentences": [
+          {
+            "en": "Too much second-guessing can make it hard to decide.",
+            "role": "basic",
+            "zh": "过多的反复怀疑会让人难以做决定。"
+          },
+          {
+            "en": "After the meeting, there was a lot of second-guessing about whether we had chosen the right plan.",
+            "role": "ext",
+            "zh": "会议结束后，大家纷纷事后怀疑我们是否选对了方案。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsekənd ˈɡesɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "second-hand": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "二手的；用过的",
+          "en": "previously owned or used by someone else"
+        },
+        "sentences": [
+          {
+            "en": "I bought a second-hand bike for commuting to school.",
+            "role": "basic",
+            "zh": "我买了一辆二手自行车骑车上学。"
+          },
+          {
+            "en": "Buying second-hand furniture can reduce household spending and prevent usable goods from ending up in landfill.",
+            "role": "ext",
+            "zh": "购买二手家具能减少家庭开支，并避免尚可使用的物品最终被填埋。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsekənd ˈhænd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "second-in-command": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "副指挥；二把手",
+          "en": "the person who is next in rank to the leader and can take charge when the leader is absent"
+        },
+        "sentences": [
+          {
+            "en": "She is the second-in-command of the team.",
+            "role": "basic",
+            "zh": "她是这个团队的二把手。"
+          },
+          {
+            "en": "When the captain was away, his second-in-command made all the decisions.",
+            "role": "ext",
+            "zh": "队长不在时，由他的副手做出所有决定。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌsekənd ɪn kəˈmɑːnd/",
+      "us": "/ˌsekənd ɪn kəˈmænd/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "second-rate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "二流的；平庸的",
+          "en": "of poor or mediocre quality; not among the best"
+        },
+        "sentences": [
+          {
+            "en": "The hotel was cheap, but the service was second-rate.",
+            "role": "basic",
+            "zh": "这家酒店很便宜，但服务是二流的。"
+          },
+          {
+            "en": "Customers soon noticed that the company's second-rate products were not worth the price.",
+            "role": "ext",
+            "zh": "顾客很快发现，这家公司的二流产品不值这个价。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsekənd ˈreɪt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "secondary": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "次要的；从属的",
+          "en": "less important than something else; second in rank or importance"
+        },
+        "sentences": [
+          {
+            "en": "Cost is a secondary concern after safety.",
+            "role": "basic",
+            "zh": "安全之后，成本是次要的考虑因素。"
+          },
+          {
+            "en": "Access to quality secondary education can improve employment prospects for young people in rural communities.",
+            "role": "ext",
+            "zh": "获得优质中等教育的机会可以改善农村年轻人的就业前景。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsekəndri/",
+      "us": "/ˈsekənderi/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "seconded": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "附议；支持（某人的提议或动议）",
+          "en": "supported a proposal or motion made by someone else"
+        },
+        "sentences": [
+          {
+            "en": "I seconded the idea at the meeting.",
+            "role": "basic",
+            "zh": "我在会上附议了这个想法。"
+          },
+          {
+            "en": "Her proposal was seconded by two colleagues before the committee voted on it.",
+            "role": "ext",
+            "zh": "在委员会投票之前，她的提议得到了两位同事的附议。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsekəndɪd/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "seconder": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "附议者；赞同者",
+          "en": "a person who formally supports a proposal or nomination"
+        },
+        "sentences": [
+          {
+            "en": "Tom was the seconder for the new club rule.",
+            "role": "basic",
+            "zh": "汤姆是新俱乐部规则的附议者。"
+          },
+          {
+            "en": "Every proposal needs a proposer and a seconder before the committee can discuss it.",
+            "role": "ext",
+            "zh": "每项提案都需要一名提议者和一名附议者，委员会才能进行讨论。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsekəndə(r)/",
+      "us": "/ˈsekəndər/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "seconders": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "附议者；支持者（尤指在正式提议中支持提名或动议的人）",
+          "en": "a person who formally supports a proposal or nomination"
+        },
+        "sentences": [
+          {
+            "en": "She was the seconder for his nomination.",
+            "role": "basic",
+            "zh": "她是他的提名的附议者。"
+          },
+          {
+            "en": "Every motion needs a proposer and a seconder before the committee can discuss it.",
+            "role": "ext",
+            "zh": "每项动议都需要有提议者和附议者，委员会才能进行讨论。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsekəndə(r)/",
+      "us": "/ˈsekəndər/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "secondhand": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "二手的，用过的",
+          "en": "Previously owned or used by someone else."
+        },
+        "sentences": [
+          {
+            "en": "I bought a secondhand bike from my neighbor.",
+            "role": "basic",
+            "zh": "我从邻居那里买了一辆二手自行车。"
+          },
+          {
+            "en": "Buying secondhand furniture can reduce household spending and limit the environmental impact of producing new goods.",
+            "role": "ext",
+            "zh": "购买二手家具可以减少家庭开支，并降低生产新商品对环境的影响。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsekəndˈhænd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "seconding": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "支持（某人的意见或行动），附议",
+          "en": "supporting a person's opinion or action, especially in a formal discussion"
+        },
+        "sentences": [
+          {
+            "en": "She is seconding his proposal at the meeting.",
+            "role": "basic",
+            "zh": "她正在会上附议他的提议。"
+          },
+          {
+            "en": "By seconding the motion, the committee member made it clear that she supported the plan.",
+            "role": "ext",
+            "zh": "通过附议这项动议，该委员会成员明确表示她支持这个计划。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsekəndɪŋ/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "secondly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "其次；第二",
+          "en": "Used to introduce the second point in a list or argument."
+        },
+        "sentences": [
+          {
+            "en": "Firstly, the flat is affordable; secondly, it has a balcony.",
+            "role": "basic",
+            "zh": "首先，这套公寓租金实惠；其次，它还有阳台。"
+          },
+          {
+            "en": "Secondly, expanding public transport could reduce traffic congestion and improve access to employment opportunities.",
+            "role": "ext",
+            "zh": "其次，扩大公共交通覆盖范围可以缓解交通拥堵，并让人们更方便地获得就业机会。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsekəndli/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "word-atlas"
+  },
+  "secondment": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "临时调任；暂调",
+          "en": "a temporary transfer of an employee to another department or organization"
+        },
+        "sentences": [
+          {
+            "en": "She is on secondment to the London office for six months.",
+            "role": "basic",
+            "zh": "她被临时调往伦敦办公室工作六个月。"
+          },
+          {
+            "en": "The secondment gave him valuable experience in project management before he returned to his original team.",
+            "role": "ext",
+            "zh": "这次临时调任让他在回到原团队之前积累了宝贵的项目管理经验。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɪˈkɒndmənt/",
+      "us": "/sɪˈkɑːndmənt/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "secondments": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "借调；临时调任（指暂时将某人从其原职位调至另一职位或组织）",
+          "en": "temporary assignments of employees to another position or organization"
+        },
+        "sentences": [
+          {
+            "en": "The company has two secondments to its London office this year.",
+            "role": "basic",
+            "zh": "公司今年有两次借调到伦敦办公室的安排。"
+          },
+          {
+            "en": "Several secondments were arranged so that staff could gain experience in different departments.",
+            "role": "ext",
+            "zh": "公司安排了几次借调，让员工能在不同部门积累经验。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsekəndmənts/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "seconds": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "秒（second 的复数形式）",
+          "en": "plural of second; units of time, each equal to one sixtieth of a minute"
+        },
+        "sentences": [
+          {
+            "en": "The race took only ten seconds.",
+            "role": "basic",
+            "zh": "这场比赛只用了十秒钟。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsekəndz/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "secrecy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "保密状态；秘密状态",
+          "en": "the state or quality of being secret"
+        },
+        "sentences": [
+          {
+            "en": "The plan was prepared in complete secrecy.",
+            "role": "basic",
+            "zh": "这个计划是在完全保密的情况下制定的。"
+          },
+          {
+            "en": "The government has been criticized for the excessive secrecy surrounding its decision-making process.",
+            "role": "ext",
+            "zh": "政府因决策过程过度保密而受到批评。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsiːkrəsi/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "secret": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "秘密；机密",
+          "en": "information kept hidden from others"
+        },
+        "sentences": [
+          {
+            "en": "Please keep my secret safe.",
+            "role": "basic",
+            "zh": "请保守我的秘密。"
+          },
+          {
+            "en": "Governments must balance the need to keep information secret with the public's right to know.",
+            "role": "ext",
+            "zh": "政府必须在信息保密的需要与公众的知情权之间取得平衡。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsiːkrət/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "secretarial": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "秘书的；文秘工作的",
+          "en": "relating to the work of a secretary"
+        },
+        "sentences": [
+          {
+            "en": "She took a secretarial course after high school.",
+            "role": "basic",
+            "zh": "高中毕业后，她参加了一门文秘课程。"
+          },
+          {
+            "en": "The company is looking for someone with strong secretarial skills and good computer knowledge.",
+            "role": "ext",
+            "zh": "这家公司正在寻找一位文秘技能扎实、电脑知识丰富的人。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌsekrəˈteəriəl/",
+      "us": "/ˌsekrəˈteriəl/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "secretariat": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "秘书处；行政办事机构",
+          "en": "An office managing administrative work for a large organisation."
+        },
+        "sentences": [
+          {
+            "en": "Please contact the secretariat to confirm your meeting time.",
+            "role": "basic",
+            "zh": "请联系秘书处确认你的会议时间。"
+          },
+          {
+            "en": "The secretariat coordinates international meetings and ensures that all member countries receive relevant information.",
+            "role": "ext",
+            "zh": "秘书处协调国际会议，并确保所有成员国收到相关信息。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌsekrəˈteəriət/",
+      "us": "/ˌsekrəˈteriət/"
+    },
+    "topic": "government",
+    "level": "C1",
+    "origin": "word-atlas"
+  },
+  "secretariats": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "秘书处（secretariat 的复数形式）",
+          "en": "the plural of secretariat; administrative offices or staff, especially of an international organization"
+        },
+        "sentences": [
+          {
+            "en": "The two secretariats work in the same building.",
+            "role": "basic",
+            "zh": "这两个秘书处在同一栋楼里办公。"
+          },
+          {
+            "en": "Representatives from several secretariats met to coordinate their response to the regional crisis.",
+            "role": "ext",
+            "zh": "来自几个秘书处的代表会面，协调应对该地区危机的行动。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌsekrəˈteəriəts/",
+      "us": "/ˌsekrəˈteriəts/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "secretaries": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "秘书们（secretary 的复数形式）",
+          "en": "plural of secretary; people employed to handle correspondence, records, and routine office work"
+        },
+        "sentences": [
+          {
+            "en": "The secretaries answer the phone and arrange meetings.",
+            "role": "basic",
+            "zh": "秘书们接电话并安排会议。"
+          },
+          {
+            "en": "The company's secretaries were praised for keeping the office running smoothly during the busy season.",
+            "role": "ext",
+            "zh": "公司秘书们因在繁忙季节保持办公室运转顺畅而受到表扬。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsekrətriz/",
+      "us": "/ˈsekrəteriz/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "secretaries-general": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "秘书长们（secretary-general 的复数）",
+          "en": "plural of secretary-general; the chief administrative officers of certain organizations"
+        },
+        "sentences": [
+          {
+            "en": "The secretaries-general met to discuss the plan.",
+            "role": "basic",
+            "zh": "秘书长们开会讨论这项计划。"
+          },
+          {
+            "en": "Several former secretaries-general attended the ceremony and shared their experiences.",
+            "role": "ext",
+            "zh": "几位前秘书长出席了仪式并分享了他们的经历。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌsekrətri ˈdʒenrəlz/",
+      "us": "/ˌsekrəteri ˈdʒenrəlz/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "secretary": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "秘书",
+          "en": "a person employed to do office work, such as typing, filing, and answering phones"
+        },
+        "sentences": [
+          {
+            "en": "The secretary answered the phone.",
+            "role": "basic",
+            "zh": "秘书接了电话。"
+          },
+          {
+            "en": "A school secretary often provides essential support by coordinating appointments and communicating with parents throughout the day.",
+            "role": "ext",
+            "zh": "学校秘书常常通过安排会面及全天与家长沟通，提供不可或缺的支持。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsekrətri/",
+      "us": "/ˈsekrəteri/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "secretary-general": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（国际组织的）秘书长；总书记；总干事",
+          "en": "the chief administrative officer of an international organization"
+        },
+        "sentences": [
+          {
+            "en": "The secretary-general spoke to reporters after the meeting.",
+            "role": "basic",
+            "zh": "秘书长在会议结束后对记者发表了讲话。"
+          },
+          {
+            "en": "The secretary-general urged member states to cooperate on climate change.",
+            "role": "ext",
+            "zh": "秘书长敦促成员国在气候变化问题上开展合作。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌsekrətri ˈdʒenrəl/",
+      "us": "/ˌsekrəteri ˈdʒenrəl/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "secrete": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "分泌；隐藏",
+          "en": "to produce and release a liquid or substance; to hide something"
+        },
+        "sentences": [
+          {
+            "en": "The glands secrete a thick liquid.",
+            "role": "basic",
+            "zh": "这些腺体分泌一种黏稠的液体。"
+          },
+          {
+            "en": "Some animals secrete a substance that helps them defend themselves.",
+            "role": "ext",
+            "zh": "有些动物会分泌一种有助于自卫的物质。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sɪˈkriːt/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "secreted": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "分泌（secrete 的过去式和过去分词）",
+          "en": "past tense and past participle of secrete; produced and released by a gland or cell"
+        },
+        "sentences": [
+          {
+            "en": "The gland secreted a small amount of oil.",
+            "role": "basic",
+            "zh": "这个腺体分泌了少量油脂。"
+          },
+          {
+            "en": "When the insect was attacked, it secreted a sticky liquid that trapped its enemies.",
+            "role": "ext",
+            "zh": "这种昆虫受到攻击时会分泌一种黏稠液体，把敌人困住。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sɪˈkriːtɪd/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "secretes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "分泌（secrete 的第三人称单数形式）",
+          "en": "third-person singular present of secrete; to produce and release a substance from a cell or gland"
+        },
+        "sentences": [
+          {
+            "en": "The gland secretes a small amount of oil.",
+            "role": "basic",
+            "zh": "这个腺体分泌少量油脂。"
+          },
+          {
+            "en": "When the body is under stress, it secretes hormones that can affect sleep and appetite.",
+            "role": "ext",
+            "zh": "当身体处于压力之下时，它会分泌可能影响睡眠和食欲的激素。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sɪˈkriːts/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "secreting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "分泌（secrete 的现在分词）",
+          "en": "producing and releasing a substance, especially from a cell or gland"
+        },
+        "sentences": [
+          {
+            "en": "The gland is secreting a thick fluid.",
+            "role": "basic",
+            "zh": "这个腺体正在分泌一种黏稠的液体。"
+          },
+          {
+            "en": "Some plants protect themselves by secreting a sticky substance that traps insects.",
+            "role": "ext",
+            "zh": "有些植物通过分泌黏性物质来困住昆虫，从而保护自己。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sɪˈkriːtɪŋ/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "secretion": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "分泌；分泌物",
+          "en": "the process of producing and releasing a substance from a cell or gland; a substance produced in this way"
+        },
+        "sentences": [
+          {
+            "en": "The gland's secretion helps keep the skin moist.",
+            "role": "basic",
+            "zh": "这种腺体的分泌物有助于保持皮肤湿润。"
+          },
+          {
+            "en": "Scientists measured the secretion of hormones in the blood to study how stress affects the body.",
+            "role": "ext",
+            "zh": "科学家测量了血液中激素的分泌量，以研究压力如何影响身体。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sɪˈkriːʃn/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "secretions": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "分泌物（secretions 为 secretion 的复数形式）",
+          "en": "substances produced and released by a gland or cell"
+        },
+        "sentences": [
+          {
+            "en": "The doctor examined the secretions from the wound.",
+            "role": "basic",
+            "zh": "医生检查了伤口处的分泌物。"
+          },
+          {
+            "en": "Certain glands release secretions that help protect the skin from infection.",
+            "role": "ext",
+            "zh": "某些腺体会释放分泌物，帮助保护皮肤免受感染。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɪˈkriːʃ(ə)nz/",
+      "us": "/sɪˈkriːʃnz/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "secretive": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "遮遮掩掩的；守口如瓶的",
+          "en": "tending to keep things secret and not tell others"
+        },
+        "sentences": [
+          {
+            "en": "He is very secretive about his plans.",
+            "role": "basic",
+            "zh": "他对自己的计划守口如瓶。"
+          },
+          {
+            "en": "The company has been unusually secretive about the new product, refusing to answer questions from journalists.",
+            "role": "ext",
+            "zh": "这家公司对新产品异常保密，拒绝回答记者的提问。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsiːkrətɪv/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "secretively": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "秘密地；偷偷地；私下地",
+          "en": "in a way that is secret or intended to keep something hidden"
+        },
+        "sentences": [
+          {
+            "en": "She secretively put the letter in her bag.",
+            "role": "basic",
+            "zh": "她偷偷地把信放进了包里。"
+          },
+          {
+            "en": "He secretively checked his phone under the table during the meeting.",
+            "role": "ext",
+            "zh": "开会时，他在桌子底下偷偷查看手机。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsiːkrətɪvli/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "secretiveness": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "隐秘性；守口如瓶；秘而不宣",
+          "en": "the quality or habit of keeping things secret and not telling others"
+        },
+        "sentences": [
+          {
+            "en": "His secretiveness made it hard for his friends to know what he was thinking.",
+            "role": "basic",
+            "zh": "他守口如瓶，朋友们很难知道他在想什么。"
+          },
+          {
+            "en": "The secretiveness surrounding the negotiations only increased public suspicion.",
+            "role": "ext",
+            "zh": "围绕谈判的秘而不宣只会加剧公众的怀疑。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsiːkrətɪvnəs/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "secretly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "秘密地；暗中；暗自",
+          "en": "in a way that is not known or seen by others; without others knowing"
+        },
+        "sentences": [
+          {
+            "en": "She secretly bought a gift for her mother.",
+            "role": "basic",
+            "zh": "她偷偷给妈妈买了一份礼物。"
+          },
+          {
+            "en": "He secretly hoped that the meeting would be cancelled.",
+            "role": "ext",
+            "zh": "他暗自希望会议会被取消。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsiːkrətli/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "secrets": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "秘密；机密（secret 的复数）",
+          "en": "things that are kept hidden or not told to others"
+        },
+        "sentences": [
+          {
+            "en": "She never tells other people's secrets.",
+            "role": "basic",
+            "zh": "她从不告诉别人别人的秘密。"
+          },
+          {
+            "en": "The company keeps its business secrets carefully protected.",
+            "role": "ext",
+            "zh": "这家公司小心保护其商业机密。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsiːkrɪts/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "secs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "秒（second 的缩写复数形式，常用于口语或非正式文本）",
+          "en": "seconds (abbreviation of 'seconds', used especially in informal writing or speech)"
+        },
+        "sentences": [
+          {
+            "en": "Wait ten secs before you open the door.",
+            "role": "basic",
+            "zh": "等十秒钟再开门。"
+          },
+          {
+            "en": "The timer counts down the last five secs, and then the alarm goes off.",
+            "role": "ext",
+            "zh": "计时器倒数最后五秒，然后闹钟响起。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sek/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sect": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "派别；宗派",
+          "en": "a group that has separated from a larger religious or political group"
+        },
+        "sentences": [
+          {
+            "en": "This small sect has only a few hundred members.",
+            "role": "basic",
+            "zh": "这个小宗派只有几百名成员。"
+          },
+          {
+            "en": "The new religious sect attracted followers from several neighboring towns.",
+            "role": "ext",
+            "zh": "这个新宗教宗派吸引了周边几个城镇的信众。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sekt/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sectarian": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "宗派的；教派的；派系性的",
+          "en": "relating to religious or political groups and their differences, often in a way that causes conflict"
+        },
+        "sentences": [
+          {
+            "en": "The school does not allow sectarian teaching.",
+            "role": "basic",
+            "zh": "这所学校不允许宗派性教学。"
+          },
+          {
+            "en": "The newspaper was criticized for using sectarian language when reporting the conflict.",
+            "role": "ext",
+            "zh": "这家报纸因在报道冲突时使用宗派性语言而受到批评。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sekˈteəriən/",
+      "us": "/sekˈteriən/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sectarianism": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "宗派主义；教派主义；党派偏见",
+          "en": "strong support for one religious or political group that causes hostility toward other groups"
+        },
+        "sentences": [
+          {
+            "en": "Sectarianism can make people distrust those from other groups.",
+            "role": "basic",
+            "zh": "宗派主义会让人不信任其他群体的人。"
+          },
+          {
+            "en": "The school teaches students to reject sectarianism and respect different beliefs.",
+            "role": "ext",
+            "zh": "这所学校教导学生摒弃宗派主义，尊重不同的信仰。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sekˈteəriənɪzəm/",
+      "us": "/sekˈteriənɪzəm/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "section": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "部分；章节；区域",
+          "en": "one of the parts that something is divided into, such as a book, place, or group"
+        },
+        "sentences": [
+          {
+            "en": "Read this section of the book.",
+            "role": "basic",
+            "zh": "请阅读这本书的这一部分。"
+          },
+          {
+            "en": "The final section of the report examines how urban design can encourage healthier lifestyles.",
+            "role": "ext",
+            "zh": "报告的最后一部分探讨了城市设计如何促进更健康的生活方式。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsekʃn/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "sectional": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "组合式的；分段的（家具等由多个部分拼合而成）",
+          "en": "Made of separate sections that can be joined together, especially furniture"
+        },
+        "sentences": [
+          {
+            "en": "We rearranged our sectional sofa to face the window.",
+            "role": "basic",
+            "zh": "我们重新摆放了组合沙发，让它朝向窗户。"
+          },
+          {
+            "en": "A sectional bookcase can be extended as your collection grows.",
+            "role": "ext",
+            "zh": "组合式书架可以随着藏书增多而扩展。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "群体的；局部的；派系的（只代表某一部分人而非整体）",
+          "en": "Relating to a particular group or part of society rather than the whole"
+        },
+        "sentences": [
+          {
+            "en": "Governments should balance sectional interests with the broader needs of society when designing public policies.",
+            "role": "ext",
+            "zh": "政府制定公共政策时，应平衡特定群体的利益与社会的整体需求。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsekʃənl/",
+      "us": "/ˈsekʃənəl/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "word-atlas"
+  },
+  "sectioned": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "分成若干部分的；分段的",
+          "en": "divided into separate parts or sections"
+        },
+        "sentences": [
+          {
+            "en": "The report is sectioned into three clear parts.",
+            "role": "basic",
+            "zh": "这份报告被分成三个清晰的部分。"
+          },
+          {
+            "en": "The garden was sectioned off with low hedges so that each area had its own purpose.",
+            "role": "ext",
+            "zh": "花园用低矮的树篱分隔成几个区域，使每个区域各有用途。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsekʃənd/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sectioning": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "分段；分节；划分",
+          "en": "the act or process of dividing something into sections"
+        },
+        "sentences": [
+          {
+            "en": "The sectioning of the report makes it easier to read.",
+            "role": "basic",
+            "zh": "把报告分段使它更容易阅读。"
+          },
+          {
+            "en": "Careful sectioning of the data helped the team identify the main trends.",
+            "role": "ext",
+            "zh": "对数据进行仔细分段帮助团队找出了主要趋势。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsekʃənɪŋ/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sections": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "部分；章节；段落；截面",
+          "en": "parts of something; chapters or paragraphs; cross-sections"
+        },
+        "sentences": [
+          {
+            "en": "The book is divided into three sections.",
+            "role": "basic",
+            "zh": "这本书分为三个部分。"
+          },
+          {
+            "en": "Please read the first two sections before the class discussion.",
+            "role": "ext",
+            "zh": "请在课堂讨论前阅读前两个部分。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsekʃənz/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sector": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "行业；部门；领域",
+          "en": "A particular part of an economy or area of activity."
+        },
+        "sentences": [
+          {
+            "en": "My sister works in the banking sector now.",
+            "role": "basic",
+            "zh": "我姐姐现在在银行业工作。"
+          },
+          {
+            "en": "Investment in the renewable energy sector can create jobs while reducing dependence on imported fossil fuels.",
+            "role": "ext",
+            "zh": "投资可再生能源行业可以创造就业，同时减少对进口化石燃料的依赖。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsektə(r)/",
+      "us": "/ˈsektər/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "sectoral": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不同行业的；某一经济部门的",
+          "en": "relating to a particular sector or to different sectors, especially of an economy"
+        },
+        "sentences": [
+          {
+            "en": "The report compares sectoral growth in farming and tourism.",
+            "role": "basic",
+            "zh": "这份报告比较了农业和旅游业的部门增长。"
+          },
+          {
+            "en": "Sectoral policies can affect wages differently across industries.",
+            "role": "ext",
+            "zh": "部门政策可能会对不同行业的工资产生不同影响。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsektərəl/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sectors": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "部门；行业；领域；扇区；扇形",
+          "en": "a part of an economy, society, or area of activity; a part of a circle between two radii"
+        },
+        "sentences": [
+          {
+            "en": "The service sector is growing quickly.",
+            "role": "basic",
+            "zh": "服务业正在快速发展。"
+          },
+          {
+            "en": "The government plans to invest more in the education sector.",
+            "role": "ext",
+            "zh": "政府计划向教育部门投入更多资金。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsektə(r)/",
+      "us": "/ˈsektər/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sects": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "教派；宗派（sect 的复数）",
+          "en": "groups within a religion that have their own beliefs or practices"
+        },
+        "sentences": [
+          {
+            "en": "Different sects have different beliefs.",
+            "role": "basic",
+            "zh": "不同的教派有不同的信仰。"
+          },
+          {
+            "en": "The town is home to several religious sects that live peacefully side by side.",
+            "role": "ext",
+            "zh": "这个镇上住着几个宗教教派，它们和平共处。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/sekt/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "secular": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "世俗的；非宗教的",
+          "en": "not connected with religion; not religious"
+        },
+        "sentences": [
+          {
+            "en": "They prefer a secular school system.",
+            "role": "basic",
+            "zh": "他们更喜欢世俗的学校体系。"
+          },
+          {
+            "en": "The country has a secular constitution that treats all religions equally.",
+            "role": "ext",
+            "zh": "该国有一部世俗宪法，平等对待所有宗教。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsekjələ(r)/",
+      "us": "/ˈsekjələr/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "secularism": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "世俗主义；现世主义",
+          "en": "the belief that religion should not influence public life or government"
+        },
+        "sentences": [
+          {
+            "en": "Secularism means keeping religion separate from government.",
+            "role": "basic",
+            "zh": "世俗主义意味着让宗教与政府分开。"
+          },
+          {
+            "en": "In many countries, secularism is seen as a way to protect both religious freedom and public institutions.",
+            "role": "ext",
+            "zh": "在许多国家，世俗主义被视为保护宗教自由和公共机构的一种方式。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsekjələrɪzəm/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "secularist": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "世俗主义者；主张政教分离的人",
+          "en": "a person who supports secularism, especially the separation of religion from government and public life"
+        },
+        "sentences": [
+          {
+            "en": "He is a secularist who believes religion should not control the government.",
+            "role": "basic",
+            "zh": "他是一名世俗主义者，认为宗教不应控制政府。"
+          },
+          {
+            "en": "As a committed secularist, she argued that public schools should remain neutral toward all religions.",
+            "role": "ext",
+            "zh": "作为一名坚定的世俗主义者，她主张公立学校应对所有宗教保持中立。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsekjələrɪst/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "secularists": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "世俗主义者（复数）",
+          "en": "people who believe that religion should not play a central role in public life or government"
+        },
+        "sentences": [
+          {
+            "en": "The secularists want religion to stay out of government.",
+            "role": "basic",
+            "zh": "世俗主义者希望宗教不要介入政府事务。"
+          },
+          {
+            "en": "During the debate, secularists argued that public schools should remain neutral about religion.",
+            "role": "ext",
+            "zh": "在辩论中，世俗主义者主张公立学校应在宗教问题上保持中立。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsekjələrɪsts/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "secularized": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "世俗化的；脱离宗教控制的",
+          "en": "having become less influenced by religion; made secular"
+        },
+        "sentences": [
+          {
+            "en": "The country has a secularized school system.",
+            "role": "basic",
+            "zh": "这个国家有一套世俗化的学校体系。"
+          },
+          {
+            "en": "After decades of reform, the once religious holiday became a largely secularized public event.",
+            "role": "ext",
+            "zh": "经过几十年的改革，这个曾经带有宗教色彩的节日在很大程度上变成了世俗化的公共活动。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsekjələraɪzd/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "secure": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "安心的；安全的；稳固的",
+          "en": "feeling safe and free from worry; safe and protected; firmly fixed"
+        },
+        "sentences": [
+          {
+            "en": "The child felt secure with her parents.",
+            "role": "basic",
+            "zh": "那个孩子和父母在一起感到很安心。"
+          },
+          {
+            "en": "Governments should ensure that citizens have secure access to clean water during periods of drought.",
+            "role": "ext",
+            "zh": "政府应确保公民在干旱期间能可靠地获得清洁用水。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "获得；确保；使安全",
+          "en": "to obtain something, especially with effort; to make something safe or certain"
+        },
+        "sentences": [
+          {
+            "en": "She secured a job at a local bank.",
+            "role": "basic",
+            "zh": "她在当地一家银行获得了一份工作。"
+          },
+          {
+            "en": "The company secured a large contract with a foreign partner.",
+            "role": "ext",
+            "zh": "该公司与一家外国合作伙伴签订了一份大合同。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɪˈkjʊə/",
+      "us": "/sɪˈkjʊr/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "secured": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "安全的；有保证的；受保护的",
+          "en": "safe from danger or risk; guaranteed or protected"
+        },
+        "sentences": [
+          {
+            "en": "The door is secured with a strong lock.",
+            "role": "basic",
+            "zh": "这扇门用一把结实的锁锁好了。"
+          },
+          {
+            "en": "After months of negotiation, the company finally secured a long-term contract with its biggest client.",
+            "role": "ext",
+            "zh": "经过数月谈判，这家公司终于与最大客户签订了一份长期合同。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɪˈkjʊəd/",
+      "us": "/sɪˈkjʊrd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "securely": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "安全地；牢固地；安心地",
+          "en": "in a safe or protected way; in a way that is firmly fixed or free from worry"
+        },
+        "sentences": [
+          {
+            "en": "Please keep your passport securely in your bag.",
+            "role": "basic",
+            "zh": "请把你的护照安全地放在包里。"
+          },
+          {
+            "en": "The door was securely locked before we left the house.",
+            "role": "ext",
+            "zh": "我们离开房子前，门被牢牢锁好了。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɪˈkjʊəli/",
+      "us": "/sɪˈkjʊrli/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "secures": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "确保；保护；使安全",
+          "en": "to make something safe or certain"
+        },
+        "sentences": [
+          {
+            "en": "The new lock secures the door.",
+            "role": "basic",
+            "zh": "这把新锁把门锁牢了。"
+          },
+          {
+            "en": "The company secures its data with strong passwords.",
+            "role": "ext",
+            "zh": "这家公司用强密码保护其数据。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɪˈkjʊə/",
+      "us": "/sɪˈkjʊr/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "securing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "确保；保障；保护；获得",
+          "en": "making something safe or certain; obtaining something"
+        },
+        "sentences": [
+          {
+            "en": "She is securing the door before leaving.",
+            "role": "basic",
+            "zh": "她离开前正在把门锁好。"
+          },
+          {
+            "en": "The company is securing new funding to expand its research team.",
+            "role": "ext",
+            "zh": "这家公司正在争取新的资金，以扩大其研究团队。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɪˈkjʊərɪŋ/",
+      "us": "/sɪˈkjʊrɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "securities": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "证券（股票、债券等可交易金融工具）",
+          "en": "financial instruments such as stocks and bonds that can be bought and sold"
+        },
+        "sentences": [
+          {
+            "en": "He bought some securities last year.",
+            "role": "basic",
+            "zh": "他去年买了一些证券。"
+          },
+          {
+            "en": "The company issued new securities to raise money for its expansion.",
+            "role": "ext",
+            "zh": "该公司发行了新证券，为其扩张筹集资金。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɪˈkjʊərətiz/",
+      "us": "/sɪˈkjʊrətiz/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "security": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "安全；保障",
+          "en": "the protection of people or property"
+        },
+        "sentences": [
+          {
+            "en": "Airport security checked our bags.",
+            "role": "basic",
+            "zh": "我们安装了更坚固的锁，以加强家中的安全防护。"
+          },
+          {
+            "en": "Organisations must strengthen data security to protect personal information as more services move online.",
+            "role": "ext",
+            "zh": "随着更多服务转移到线上，各机构必须加强数据安全，以保护个人信息。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɪˈkjʊərəti/",
+      "us": "/sɪˈkjʊrəti/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  }
+}

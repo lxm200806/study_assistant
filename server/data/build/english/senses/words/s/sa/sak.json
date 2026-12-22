@@ -1,0 +1,94 @@
+{
+  "sake": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "利益；好处；目的",
+          "en": "benefit, interest, or purpose"
+        },
+        "sentences": [
+          {
+            "en": "He stayed for the sake of his family.",
+            "role": "basic",
+            "zh": "为了家人，他留了下来。"
+          },
+          {
+            "en": "Governments should protect natural habitats for the sake of future generations rather than prioritising short-term profits.",
+            "role": "ext",
+            "zh": "政府应为子孙后代保护自然栖息地，而不是优先考虑短期利润。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/seɪk/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "sakes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（用于 for ...'s sake 等短语中，加强语气）看在……的份上；天哪",
+          "en": "used in phrases such as 'for ...'s sake' to add emphasis or express annoyance"
+        },
+        "sentences": [
+          {
+            "en": "For goodness' sakes, be quiet!",
+            "role": "basic",
+            "zh": "看在上帝的份上，安静点！"
+          },
+          {
+            "en": "For heaven's sakes, stop arguing and listen to each other.",
+            "role": "ext",
+            "zh": "天哪，别吵了，听听对方怎么说吧。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/seɪks/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "saké": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "清酒（日本传统米酒）",
+          "en": "a Japanese alcoholic drink made from rice"
+        },
+        "sentences": [
+          {
+            "en": "He drank a small cup of saké with dinner.",
+            "role": "basic",
+            "zh": "他晚餐时喝了一小杯清酒。"
+          },
+          {
+            "en": "The restaurant serves warm saké in small ceramic cups, which many visitors enjoy trying.",
+            "role": "ext",
+            "zh": "这家餐厅用小陶瓷杯供应温热的清酒，许多游客喜欢尝试。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/sɑːˈkeɪ/",
+      "us": "/səˈkeɪ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

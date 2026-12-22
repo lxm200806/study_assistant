@@ -1,0 +1,238 @@
+{
+  "hog": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "猪；贪婪的人",
+          "en": "a pig, especially a castrated male pig; a greedy person"
+        },
+        "sentences": [
+          {
+            "en": "The farmer keeps a hog in the barn.",
+            "role": "basic",
+            "zh": "农夫在谷仓里养了一头猪。"
+          },
+          {
+            "en": "He ate like a hog at the party and took the last piece of cake.",
+            "role": "ext",
+            "zh": "他在聚会上像猪一样大吃，还拿走了最后一块蛋糕。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "攫取；独占",
+          "en": "to take or keep something for oneself greedily or selfishly"
+        },
+        "sentences": [
+          {
+            "en": "Don't hog the bathroom in the morning.",
+            "role": "basic",
+            "zh": "早上不要独占浴室。"
+          },
+          {
+            "en": "The company tried to hog the market by buying up all its competitors.",
+            "role": "ext",
+            "zh": "这家公司试图通过收购所有竞争对手来独占市场。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/hɒɡ/",
+      "us": "/hɔːɡ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hogged": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "霸占；独占（hog 的过去式和过去分词）",
+          "en": "past tense and past participle of hog; took or kept more than a fair share of something"
+        },
+        "sentences": [
+          {
+            "en": "He hogged the bathroom for an hour.",
+            "role": "basic",
+            "zh": "他霸占浴室一个小时。"
+          },
+          {
+            "en": "During the meeting, she hogged the conversation and barely let anyone else speak.",
+            "role": "ext",
+            "zh": "会议期间，她霸占了发言机会，几乎不让别人说话。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/hɒɡd/",
+      "us": "/hɔːɡd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hogging": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "占用，独占，霸占（hog 的现在分词/动名词）",
+          "en": "taking or keeping more than a fair share of something, especially space, time, or attention"
+        },
+        "sentences": [
+          {
+            "en": "He is hogging the bathroom again.",
+            "role": "basic",
+            "zh": "他又在霸占浴室了。"
+          },
+          {
+            "en": "Stop hogging the conversation and let others speak.",
+            "role": "ext",
+            "zh": "别一直霸占着谈话，让别人也说几句。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhɒɡɪŋ/",
+      "us": "/ˈhɔːɡɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hogmanay": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "苏格兰（及爱尔兰等地）的除夕夜；新年庆祝活动",
+          "en": "New Year's Eve in Scotland and some other places, and the celebrations on that night"
+        },
+        "sentences": [
+          {
+            "en": "Hogmanay is a big celebration in Scotland.",
+            "role": "basic",
+            "zh": "在苏格兰，除夕夜是一个盛大的庆祝活动。"
+          },
+          {
+            "en": "Many families in Edinburgh stay up late on Hogmanay to welcome the new year.",
+            "role": "ext",
+            "zh": "爱丁堡的许多家庭在除夕夜熬夜迎接新年。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhɒɡməneɪ/",
+      "us": "/ˈhɑːɡməneɪ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hogs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "猪（复数形式），尤指用于食用的猪",
+          "en": "plural of hog; pigs, especially those raised for meat"
+        },
+        "sentences": [
+          {
+            "en": "The farmer keeps hogs in a large pen.",
+            "role": "basic",
+            "zh": "农夫把猪养在一个大猪圈里。"
+          },
+          {
+            "en": "After the storm, several hogs escaped from the farm and wandered onto the road.",
+            "role": "ext",
+            "zh": "暴风雨过后，几头猪从农场逃了出来，跑到了路上。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/hɒɡz/",
+      "us": "/hɔːɡz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hogshead": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大桶；液量单位（约63加仑）",
+          "en": "a large barrel, or a unit of liquid volume equal to about 63 gallons"
+        },
+        "sentences": [
+          {
+            "en": "The old hogshead stood in the corner of the cellar.",
+            "role": "basic",
+            "zh": "那个旧大桶立在地窖的角落里。"
+          },
+          {
+            "en": "In the past, wine was often stored in a hogshead before being bottled.",
+            "role": "ext",
+            "zh": "过去，葡萄酒在装瓶前常被储存在大桶里。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhɒɡzhed/",
+      "us": "/ˈhɔːɡzhed/"
+    },
+    "topic": "daily",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hogwash": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "废话；胡说八道",
+          "en": "nonsense; foolish or untrue talk"
+        },
+        "sentences": [
+          {
+            "en": "That story is just hogwash.",
+            "role": "basic",
+            "zh": "那个故事纯属胡说八道。"
+          },
+          {
+            "en": "The report's claim that the new policy would solve every problem is hogwash; it ignores the real causes of the crisis.",
+            "role": "ext",
+            "zh": "那份报告声称新政策能解决所有问题，这纯属胡说；它忽视了危机的真正原因。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhɒɡwɒʃ/",
+      "us": "/ˈhɔːɡwɑːʃ/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

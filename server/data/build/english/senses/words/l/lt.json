@@ -1,0 +1,81 @@
+{
+  "lt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "中尉；副职（lieutenant 的缩写）",
+          "en": "abbreviation for lieutenant"
+        },
+        "sentences": [
+          {
+            "en": "Lt. Brown will lead the team.",
+            "role": "basic",
+            "zh": "布朗中尉将带领这个团队。"
+          },
+          {
+            "en": "The report was signed by Lt. Chen after the meeting.",
+            "role": "ext",
+            "zh": "会议结束后，这份报告由陈中尉签署。"
+          }
+        ],
+        "pos": "abbr."
+      },
+      {
+        "meaning": {
+          "zh": "轻的；轻量级（light 的缩写）",
+          "en": "abbreviation for light; lightweight"
+        },
+        "sentences": [
+          {
+            "en": "This is an lt version of the bag.",
+            "role": "basic",
+            "zh": "这是这款包的轻量版。"
+          },
+          {
+            "en": "The lt model is easier to carry on long trips.",
+            "role": "ext",
+            "zh": "轻量型号在长途旅行中更容易携带。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌelˈtiː/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ltd": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有限公司（Limited 的缩写，用于公司名称后）",
+          "en": "abbreviation for Limited, used after the name of a company"
+        },
+        "sentences": [
+          {
+            "en": "He works for a small company called Green Leaf Ltd.",
+            "role": "basic",
+            "zh": "他在一家名为 Green Leaf Ltd. 的小公司工作。"
+          },
+          {
+            "en": "The contract must be signed by a representative of Smith & Co. Ltd.",
+            "role": "ext",
+            "zh": "这份合同必须由 Smith & Co. Ltd. 的代表签署。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌel tiː ˈdiː/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

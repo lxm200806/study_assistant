@@ -1,0 +1,446 @@
+{
+  "hazard": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "危险；隐患",
+          "en": "a thing that can be dangerous or cause damage"
+        },
+        "sentences": [
+          {
+            "en": "Ice on the road is a serious hazard.",
+            "role": "basic",
+            "zh": "路上的冰是一个严重的危险。"
+          },
+          {
+            "en": "Poorly stored industrial chemicals pose a serious health hazard to workers and residents in nearby communities.",
+            "role": "ext",
+            "zh": "储存不当的工业化学品会对工人及附近社区居民造成严重的健康威胁。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæzəd/",
+      "us": "/ˈhæzərd/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "hazarded": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "冒险说出；冒失地提出；冒险做",
+          "en": "to say or do something risky or uncertain"
+        },
+        "sentences": [
+          {
+            "en": "He hazarded a guess about the answer.",
+            "role": "basic",
+            "zh": "他冒险猜了一下答案。"
+          },
+          {
+            "en": "She hazarded that the meeting would be cancelled because of the storm.",
+            "role": "ext",
+            "zh": "她冒失地猜测会议会因为暴风雨而取消。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæzəd/",
+      "us": "/ˈhæzɚd/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hazarding": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "冒险做（某事）；冒……的风险",
+          "en": "taking a risk by doing or saying something"
+        },
+        "sentences": [
+          {
+            "en": "He is hazarding his savings on a new business.",
+            "role": "basic",
+            "zh": "他正拿自己的积蓄冒险投资一家新企业。"
+          },
+          {
+            "en": "Without more evidence, hazarding a guess about the cause would be irresponsible.",
+            "role": "ext",
+            "zh": "在没有更多证据的情况下，贸然猜测原因是不负责任的。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæzədɪŋ/",
+      "us": "/ˈhæzərdɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hazardous": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "危险的；有害的",
+          "en": "likely to cause harm, damage, or danger"
+        },
+        "sentences": [
+          {
+            "en": "Workers must wear gloves when handling hazardous chemicals.",
+            "role": "basic",
+            "zh": "工人在处理危险化学品时必须戴手套。"
+          },
+          {
+            "en": "The factory was fined for dumping hazardous waste into the river.",
+            "role": "ext",
+            "zh": "这家工厂因向河中倾倒有害废物而被罚款。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæzədəs/",
+      "us": "/ˈhæzərdəs/"
+    },
+    "topic": "environment",
+    "level": "B2",
+    "origin": "book:cet6"
+  },
+  "hazards": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "危险；危害物；隐患",
+          "en": "things that are dangerous or likely to cause harm"
+        },
+        "sentences": [
+          {
+            "en": "Wet floors are hazards in the kitchen.",
+            "role": "basic",
+            "zh": "湿滑的地面是厨房里的隐患。"
+          },
+          {
+            "en": "Workers must be trained to recognize potential hazards before they start the job.",
+            "role": "ext",
+            "zh": "工人在开始工作前必须接受培训，以识别潜在的危险。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæzədz/",
+      "us": "/ˈhæzərdz/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "haze": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "薄雾；霾",
+          "en": "a thin mist or polluted air that makes it difficult to see clearly"
+        },
+        "sentences": [
+          {
+            "en": "A light haze covered the hills this morning.",
+            "role": "basic",
+            "zh": "今天早上薄雾笼罩着山丘。"
+          },
+          {
+            "en": "The city was hidden in a thick haze, so drivers had to slow down.",
+            "role": "ext",
+            "zh": "城市笼罩在浓霾中，因此司机不得不减速。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "使模糊；使笼罩在薄雾中",
+          "en": "to make something unclear or covered with a thin mist"
+        },
+        "sentences": [
+          {
+            "en": "Tears hazed her eyes.",
+            "role": "basic",
+            "zh": "泪水使她的眼睛模糊了。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/heɪz/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hazel": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "榛色的；（眼睛）浅褐色的",
+          "en": "of a light brown or yellowish-brown color, especially of eyes"
+        },
+        "sentences": [
+          {
+            "en": "She has hazel eyes.",
+            "role": "basic",
+            "zh": "她有一双浅褐色的眼睛。"
+          },
+          {
+            "en": "The hazel color of his eyes seemed to change in the sunlight.",
+            "role": "ext",
+            "zh": "他眼睛的浅褐色在阳光下似乎会变化。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈheɪzl/",
+      "us": "/ˈhezəl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "hazelnut": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "榛子；榛实",
+          "en": "the small round nut of a hazel tree, often eaten as food"
+        },
+        "sentences": [
+          {
+            "en": "She put a hazelnut in her mouth.",
+            "role": "basic",
+            "zh": "她把一颗榛子放进嘴里。"
+          },
+          {
+            "en": "The chocolate cake is topped with crushed hazelnuts and a little sea salt.",
+            "role": "ext",
+            "zh": "这款巧克力蛋糕上面撒有碎榛子和少许海盐。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈheɪzlnʌt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hazelnuts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "榛子（榛树的坚果）",
+          "en": "the nuts of a hazel tree, eaten as food"
+        },
+        "sentences": [
+          {
+            "en": "I like eating hazelnuts as a snack.",
+            "role": "basic",
+            "zh": "我喜欢把榛子当零食吃。"
+          },
+          {
+            "en": "She chopped some hazelnuts and sprinkled them over the chocolate cake.",
+            "role": "ext",
+            "zh": "她切碎了一些榛子，撒在巧克力蛋糕上。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈheɪzlˌnʌt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hazels": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "榛树；榛子（hazel 的复数）",
+          "en": "hazel trees or their nuts (plural of hazel)"
+        },
+        "sentences": [
+          {
+            "en": "There are many hazels along the path.",
+            "role": "basic",
+            "zh": "小路旁有许多榛树。"
+          },
+          {
+            "en": "In autumn, the hazels in the garden are full of nuts.",
+            "role": "ext",
+            "zh": "秋天，花园里的榛树结满了榛子。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈheɪzəlz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hazes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "薄雾；雾霭；朦胧",
+          "en": "a thin mist or the state of being unclear because of mist, smoke, or heat"
+        },
+        "sentences": [
+          {
+            "en": "A light haze covered the hills in the morning.",
+            "role": "basic",
+            "zh": "早晨，薄雾笼罩着山丘。"
+          },
+          {
+            "en": "The city skyline was barely visible through the haze caused by the heat.",
+            "role": "ext",
+            "zh": "由于高温形成的雾霭，城市天际线几乎看不清。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/heɪz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hazier": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "更朦胧的；更模糊的",
+          "en": "more hazy; less clear or less distinct"
+        },
+        "sentences": [
+          {
+            "en": "The view from the hill was hazier this morning.",
+            "role": "basic",
+            "zh": "今天早上从山上看到的景色更朦胧了。"
+          },
+          {
+            "en": "As the fog thickened, the distant buildings became even hazier.",
+            "role": "ext",
+            "zh": "随着雾气变浓，远处的建筑变得更加朦胧。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈheɪziə(r)/",
+      "us": "/ˈheɪziər/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "haziest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最朦胧的；最模糊的",
+          "en": "most unclear or indistinct, especially because of haze or lack of detail"
+        },
+        "sentences": [
+          {
+            "en": "The mountain was haziest in the early morning.",
+            "role": "basic",
+            "zh": "清晨时那座山最朦胧。"
+          },
+          {
+            "en": "Of all the photos, this one is the haziest, so it is hard to tell who is in it.",
+            "role": "ext",
+            "zh": "在所有照片中，这张最模糊，所以很难看出里面是谁。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈheɪziɪst/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hazy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "雾蒙蒙的；朦胧的",
+          "en": "not clear because of mist, smoke, or heat in the air"
+        },
+        "sentences": [
+          {
+            "en": "The distant hills look hazy.",
+            "role": "basic",
+            "zh": "远处的群山看起来雾蒙蒙的。"
+          },
+          {
+            "en": "The city skyline was hazy in the summer heat.",
+            "role": "ext",
+            "zh": "夏日炎热中，城市的天际线显得朦胧不清。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈheɪzi/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "i.e": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "即；也就是（用于进一步解释或说明前文）",
+          "en": "used to introduce a more precise explanation of what has just been said"
+        },
+        "sentences": [
+          {
+            "en": "The shop is open every day, i.e. Monday to Sunday.",
+            "role": "basic",
+            "zh": "这家商店每天都营业，即周一到周日。"
+          },
+          {
+            "en": "The course is designed for beginners, i.e. people with little or no experience of the subject.",
+            "role": "ext",
+            "zh": "这门课程是为初学者设计的，也就是对该学科几乎没有或完全没有经验的人。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌaɪ ˈiː/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ied": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "简易爆炸装置（improvised explosive device 的缩写）",
+          "en": "an improvised explosive device; a bomb made from readily available materials"
+        },
+        "sentences": [
+          {
+            "en": "The soldiers found an IED on the road.",
+            "role": "basic",
+            "zh": "士兵们在路上发现了一个简易爆炸装置。"
+          },
+          {
+            "en": "Experts warned that the IED could be triggered remotely, so the area was cleared immediately.",
+            "role": "ext",
+            "zh": "专家警告说这个简易爆炸装置可能被远程引爆，因此该区域立即被清空。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌaɪ iː ˈdiː/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ieds": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "简易爆炸装置（improvised explosive device 的复数缩写）",
+          "en": "plural abbreviation for improvised explosive devices"
+        },
+        "sentences": [
+          {
+            "en": "The soldiers found several IEDs near the road.",
+            "role": "basic",
+            "zh": "士兵们在道路附近发现了几个简易爆炸装置。"
+          },
+          {
+            "en": "Experts say that IEDs can be made from everyday materials, which makes them especially dangerous.",
+            "role": "ext",
+            "zh": "专家表示，简易爆炸装置可以用日常材料制成，这使它们尤其危险。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈaɪˌdiːz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ielts": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "雅思考试；国际英语语言测试系统",
+          "en": "International English Language Testing System, an English proficiency test"
+        },
+        "sentences": [
+          {
+            "en": "She is preparing for the IELTS exam.",
+            "role": "basic",
+            "zh": "她正在准备雅思考试。"
+          },
+          {
+            "en": "Many universities require international students to achieve a certain IELTS score before admission.",
+            "role": "ext",
+            "zh": "许多大学要求国际学生在录取前达到一定的雅思成绩。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈaɪelts/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

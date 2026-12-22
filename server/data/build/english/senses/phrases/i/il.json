@@ -1,0 +1,981 @@
+{
+  "i like": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我喜欢……",
+          "en": "used to say that you enjoy or approve of someone or something"
+        },
+        "sentences": [
+          {
+            "en": "I like apples.",
+            "role": "basic",
+            "zh": "我喜欢苹果。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪ laɪk/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i like ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我喜欢……",
+          "en": "used to say that you enjoy or approve of someone or something"
+        },
+        "sentences": [
+          {
+            "en": "I like apples.",
+            "role": "basic",
+            "zh": "我喜欢苹果。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪ laɪk/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i like ... (and ...)": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我喜欢……（和……）",
+          "en": "used to say that you like something, and sometimes also another thing"
+        },
+        "sentences": [
+          {
+            "en": "I like apples and bananas.",
+            "role": "basic",
+            "zh": "我喜欢苹果和香蕉。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪ laɪk ... (ænd ...)/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i like ... and ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我喜欢……和……",
+          "en": "used to say that you like two or more things"
+        },
+        "sentences": [
+          {
+            "en": "I like apples and bananas.",
+            "role": "basic",
+            "zh": "我喜欢苹果和香蕉。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪ laɪk ... ənd .../",
+      "us": "/aɪ laɪk ... ænd .../"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i like ... because ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我喜欢……，因为……",
+          "en": "used to say what you like and give the reason for it"
+        },
+        "sentences": [
+          {
+            "en": "I like apples because they are sweet.",
+            "role": "basic",
+            "zh": "我喜欢苹果，因为它们很甜。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪ laɪk ... bɪˈkɒz .../",
+      "us": "/aɪ laɪk ... bɪˈkɔːz .../"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i like ... best.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我最喜欢……",
+          "en": "used to say that someone likes a particular thing or person more than any other"
+        },
+        "sentences": [
+          {
+            "en": "I like apples best.",
+            "role": "basic",
+            "zh": "我最喜欢苹果。"
+          },
+          {
+            "en": "Among all the seasons, I like autumn best because the weather is cool and the leaves are beautiful.",
+            "role": "ext",
+            "zh": "在所有季节中，我最喜欢秋天，因为天气凉爽，树叶也很美。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪ laɪk ... best/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i like ... the most": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我最喜欢……",
+          "en": "used to say that someone or something is your favorite among a group"
+        },
+        "sentences": [
+          {
+            "en": "I like apples the most.",
+            "role": "basic",
+            "zh": "我最喜欢苹果。"
+          },
+          {
+            "en": "Among all the seasons, I like autumn the most because the weather is cool and the leaves are beautiful.",
+            "role": "ext",
+            "zh": "在所有季节中，我最喜欢秋天，因为天气凉爽，树叶也很美。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪ laɪk ðə məʊst/",
+      "us": "/aɪ laɪk ðə moʊst/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i like ... the most.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我最喜欢……",
+          "en": "used to say that someone or something is your favorite among a group"
+        },
+        "sentences": [
+          {
+            "en": "I like apples the most.",
+            "role": "basic",
+            "zh": "我最喜欢苹果。"
+          },
+          {
+            "en": "Among all the seasons, I like autumn the most because the weather is cool and the leaves are beautiful.",
+            "role": "ext",
+            "zh": "在所有季节中，我最喜欢秋天，因为天气凉爽，树叶也很美。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪ laɪk ðə məʊst/",
+      "us": "/aɪ laɪk ðə moʊst/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i like apple juice": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我喜欢苹果汁。",
+          "en": "a sentence expressing that the speaker likes apple juice"
+        },
+        "sentences": [
+          {
+            "en": "I like apple juice with breakfast.",
+            "role": "basic",
+            "zh": "我早餐时喜欢喝苹果汁。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪ laɪk ˈæpl dʒuːs/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i like both": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我两个都喜欢",
+          "en": "used to say that you like both of two things or people"
+        },
+        "sentences": [
+          {
+            "en": "I like both apples and oranges.",
+            "role": "basic",
+            "zh": "苹果和橙子我都喜欢。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪ laɪk bəʊθ/",
+      "us": "/aɪ laɪk boʊθ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i like green.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我喜欢绿色。",
+          "en": "A sentence expressing that the speaker likes the color green."
+        },
+        "sentences": [
+          {
+            "en": "I like green.",
+            "role": "basic",
+            "zh": "我喜欢绿色。"
+          }
+        ],
+        "pos": "sentence"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪ laɪk ɡriːn/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i like her": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我喜欢她。",
+          "en": "I like her; used to say that the speaker likes a female person."
+        },
+        "sentences": [
+          {
+            "en": "I like her because she is kind.",
+            "role": "basic",
+            "zh": "我喜欢她，因为她很善良。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪ ˈlaɪk ˈhɜː/",
+      "us": "/aɪ ˈlaɪk ˈhɚ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i like him": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我喜欢他。",
+          "en": "I like him; a sentence expressing affection or approval toward a male person."
+        },
+        "sentences": [
+          {
+            "en": "I like him because he is kind.",
+            "role": "basic",
+            "zh": "我喜欢他，因为他很善良。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪ laɪk hɪm/"
+    },
+    "topic": "emotion",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i like playing go and making models.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "下围棋",
+          "en": "to play the board game Go"
+        },
+        "sentences": [
+          {
+            "en": "My grandfather likes to play go in the park.",
+            "role": "basic",
+            "zh": "我爷爷喜欢在公园里下围棋。"
+          },
+          {
+            "en": "After dinner, the two friends often play go and talk about their week.",
+            "role": "ext",
+            "zh": "晚饭后，这两个朋友经常一边下围棋一边聊他们这一周的事。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/pleɪ ɡəʊ/",
+      "us": "/pleɪ ɡoʊ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i like playing the piano.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我喜欢弹钢琴。",
+          "en": "I enjoy playing the piano."
+        },
+        "sentences": [
+          {
+            "en": "I like playing the piano after dinner.",
+            "role": "basic",
+            "zh": "我喜欢晚饭后弹钢琴。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪ laɪk ˈpleɪɪŋ ðə piˈænəʊ/",
+      "us": "/aɪ laɪk ˈpleɪɪŋ ðə piˈænoʊ/"
+    },
+    "topic": "arts",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i like that doll": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我喜欢那个娃娃。",
+          "en": "I like that doll."
+        },
+        "sentences": [
+          {
+            "en": "I like that doll.",
+            "role": "basic",
+            "zh": "我喜欢那个娃娃。"
+          }
+        ],
+        "pos": "sentence"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪ laɪk ðæt dɒl/",
+      "us": "/aɪ laɪk ðæt dɔːl/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i like the most": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我最喜欢……",
+          "en": "used to say that someone or something is the one you like best"
+        },
+        "sentences": [
+          {
+            "en": "This is the song I like the most.",
+            "role": "basic",
+            "zh": "这是我最喜欢的那首歌。"
+          },
+          {
+            "en": "Among all the places we visited, the small seaside town is the one I like the most.",
+            "role": "ext",
+            "zh": "在我们去过的所有地方中，我最喜欢那个海边小镇。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪ laɪk ðə məʊst/",
+      "us": "/aɪ laɪk ðə moʊst/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i like these toy planes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我喜欢这些玩具飞机。",
+          "en": "I like these toy planes."
+        },
+        "sentences": [
+          {
+            "en": "I like these toy planes because they are small and colorful.",
+            "role": "basic",
+            "zh": "我喜欢这些玩具飞机，因为它们又小又色彩鲜艳。"
+          }
+        ],
+        "pos": "sentence"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪ laɪk ðiːz tɔɪ pleɪnz/",
+      "us": "/aɪ laɪk ðiz tɔɪ pleɪnz/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i like this doll": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我喜欢这个娃娃。",
+          "en": "I like this doll."
+        },
+        "sentences": [
+          {
+            "en": "I like this doll.",
+            "role": "basic",
+            "zh": "我喜欢这个娃娃。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪ laɪk ðɪs dɒl/",
+      "us": "/aɪ laɪk ðɪs dɑːl/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i like those toy planes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我喜欢那些玩具飞机",
+          "en": "I like those toy planes."
+        },
+        "sentences": [
+          {
+            "en": "I like those toy planes in the shop window.",
+            "role": "basic",
+            "zh": "我喜欢商店橱窗里的那些玩具飞机。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪ laɪk ðəʊz tɔɪ pleɪnz/",
+      "us": "/aɪ laɪk ðoʊz tɔɪ pleɪnz/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i like to learn words in chunks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用语块学习单词",
+          "en": "to learn vocabulary in chunks, i.e. as groups of words that commonly occur together"
+        },
+        "sentences": [
+          {
+            "en": "I learn words in chunks, not one by one.",
+            "role": "basic",
+            "zh": "我按语块学习单词，而不是一个一个地学。"
+          },
+          {
+            "en": "Many learners find it easier to learn words in chunks because they remember how the words are used together.",
+            "role": "ext",
+            "zh": "许多学习者发现按语块学习单词更容易，因为他们能记住这些词是如何一起使用的。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/lɜːn wɜːdz ɪn tʃʌŋks/",
+      "us": "/lɜːrn wɜːrdz ɪn tʃʌŋks/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i like very much": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我非常喜欢它",
+          "en": "used to say that you like something very much"
+        },
+        "sentences": [
+          {
+            "en": "I like it very much.",
+            "role": "basic",
+            "zh": "我非常喜欢它。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪ laɪk ɪt ˈveri mʌtʃ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i live in red hills on long road": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我住在长街上的红山社区。",
+          "en": "I live in Red Hills on Long Road."
+        },
+        "sentences": [
+          {
+            "en": "I live in Red Hills on Long Road.",
+            "role": "basic",
+            "zh": "我住在长街上的红山社区。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪ lɪv ɪn red hɪlz ɒn lɒŋ rəʊd/",
+      "us": "/aɪ lɪv ɪn red hɪlz ɑːn lɔːŋ roʊd/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i look forward to our next meeting.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "期待我们下次见面。",
+          "en": "used to say that you are looking forward to meeting someone again"
+        },
+        "sentences": [
+          {
+            "en": "I look forward to our next meeting.",
+            "role": "basic",
+            "zh": "我期待我们下次见面。"
+          },
+          {
+            "en": "Thank you for your help today; I look forward to our next meeting to discuss the plan in more detail.",
+            "role": "ext",
+            "zh": "感谢你今天的帮助；我期待我们下次见面时更详细地讨论这个计划。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪ lʊk ˈfɔːwəd tuː ˈaʊə nekst ˈmiːtɪŋ/",
+      "us": "/aɪ lʊk ˈfɔːrwərd tuː ˈaʊər nekst ˈmiːtɪŋ/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i love my mother.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我爱我的妈妈。",
+          "en": "I love my mother."
+        },
+        "sentences": [
+          {
+            "en": "I love my mother very much.",
+            "role": "basic",
+            "zh": "我非常爱我的妈妈。"
+          }
+        ],
+        "pos": "sentence"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪ lʌv maɪ ˈmʌðər/"
+    },
+    "topic": "emotion",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'll go to sichuan.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我要去四川。",
+          "en": "I will go to Sichuan."
+        },
+        "sentences": [
+          {
+            "en": "I'll go to Sichuan next week.",
+            "role": "basic",
+            "zh": "我下周要去四川。"
+          },
+          {
+            "en": "If the weather is good, I'll go to Sichuan with my family during the holiday.",
+            "role": "ext",
+            "zh": "如果天气好，假期我会和家人一起去四川。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪl ɡəʊ tə ˈsɪtʃwɑːn/",
+      "us": "/aɪl ɡoʊ tə ˈsɪtʃwɑːn/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'll need warm clothes, such as": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我需要保暖的衣服，比如……",
+          "en": "I will need warm clothing, for example ..."
+        },
+        "sentences": [
+          {
+            "en": "I'll need warm clothes, such as a coat and a scarf, for the trip.",
+            "role": "basic",
+            "zh": "这次旅行我需要保暖的衣服，比如外套和围巾。"
+          },
+          {
+            "en": "Since the mountain gets cold at night, I'll need warm clothes, such as a fleece and gloves, even in summer.",
+            "role": "ext",
+            "zh": "因为山上夜里会变冷，所以即使是夏天，我也需要保暖的衣服，比如抓绒衣和手套。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪl niːd wɔːm kləʊðz sʌtʃ æz/",
+      "us": "/aɪl niːd wɔːrm kloʊðz sʌtʃ æz/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i'll take it": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我买了；我要这个。",
+          "en": "used to say that you agree to buy or accept something"
+        },
+        "sentences": [
+          {
+            "en": "The jacket fits well, so I'll take it.",
+            "role": "basic",
+            "zh": "这件夹克很合身，所以我买了。"
+          },
+          {
+            "en": "After comparing the two models, I'll take it because it is cheaper and easier to use.",
+            "role": "ext",
+            "zh": "比较了两款型号后，我要这一款，因为它更便宜也更好用。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪl teɪk ɪt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ill at ease": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "心神不宁；不自在；局促不安",
+          "en": "feeling nervous, uncomfortable, or awkward in a situation"
+        },
+        "sentences": [
+          {
+            "en": "She felt ill at ease at the party.",
+            "role": "basic",
+            "zh": "她在聚会上感到不自在。"
+          },
+          {
+            "en": "He was ill at ease during the interview because he had not prepared well.",
+            "role": "ext",
+            "zh": "由于准备不充分，他在面试时感到局促不安。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɪl æt ˈiːz/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ill effects": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不良后果；恶果",
+          "en": "harmful or negative results caused by something"
+        },
+        "sentences": [
+          {
+            "en": "Too much sugar can have ill effects on your health.",
+            "role": "basic",
+            "zh": "吃太多糖可能对你的健康产生不良影响。"
+          },
+          {
+            "en": "The report warns that air pollution may have serious ill effects on children's development.",
+            "role": "ext",
+            "zh": "该报告警告说，空气污染可能对儿童的发育产生严重的不良影响。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪl ɪˈfekts/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ill health": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "健康不佳；身体不好",
+          "en": "the state of being in poor health, especially over a period of time"
+        },
+        "sentences": [
+          {
+            "en": "He retired early because of ill health.",
+            "role": "basic",
+            "zh": "他因健康不佳而提前退休。"
+          },
+          {
+            "en": "Years of ill health left her unable to work full-time, so she moved to a quieter town near her family.",
+            "role": "ext",
+            "zh": "多年的健康不佳使她无法全职工作，因此她搬到了家人附近一个更安静的小镇。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɪl ˈhelθ/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ill treat": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "虐待；苛待",
+          "en": "to treat someone or something badly or cruelly"
+        },
+        "sentences": [
+          {
+            "en": "The man was arrested for ill-treating his dog.",
+            "role": "basic",
+            "zh": "那名男子因虐待自己的狗而被逮捕。"
+          },
+          {
+            "en": "Workers who ill-treat elderly patients should be reported immediately.",
+            "role": "ext",
+            "zh": "虐待老年病人的工作人员应当立即被举报。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɪl ˈtriːt/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ill will": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "恶意；敌意；怨恨",
+          "en": "a feeling of dislike or hostility toward someone"
+        },
+        "sentences": [
+          {
+            "en": "She holds no ill will toward her old classmates.",
+            "role": "basic",
+            "zh": "她对老同学没有恶意。"
+          },
+          {
+            "en": "Despite the disagreement, both sides insisted there was no ill will between them.",
+            "role": "ext",
+            "zh": "尽管存在分歧，双方仍坚称彼此之间没有敌意。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɪl ˈwɪl/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ill wind": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "坏事；不幸的事（常指可能带来好结果的坏事）",
+          "en": "an unfortunate event or situation, often one that may bring some good result"
+        },
+        "sentences": [
+          {
+            "en": "Losing that job was an ill wind, but it led her to a better one.",
+            "role": "basic",
+            "zh": "失去那份工作是一件不幸的事，但它让她找到了一份更好的工作。"
+          },
+          {
+            "en": "The storm was an ill wind for the farmers, yet it brought much-needed rain to the dry fields.",
+            "role": "ext",
+            "zh": "这场暴风雨对农民来说是不幸的事，但它给干旱的田地带来了急需的雨水。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɪl ˈwɪnd/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ill-gotten gains": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "非法所得；不义之财",
+          "en": "money or property obtained illegally or dishonestly"
+        },
+        "sentences": [
+          {
+            "en": "The police found the thief's ill-gotten gains in his house.",
+            "role": "basic",
+            "zh": "警察在小偷家里找到了他的非法所得。"
+          },
+          {
+            "en": "The court ordered the businessman to return all his ill-gotten gains to the victims.",
+            "role": "ext",
+            "zh": "法院命令这名商人将所有不义之财归还给受害者。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɪlˈɡɒtn ˈɡeɪnz/",
+      "us": "/ˌɪlˈɡɑːtn ˈɡeɪnz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "hod": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（建筑工地上运砖用的）砖斗",
+          "en": "a container with a handle, used by builders for carrying bricks or mortar"
+        },
+        "sentences": [
+          {
+            "en": "The builder carried bricks in a hod.",
+            "role": "basic",
+            "zh": "建筑工人用砖斗运砖。"
+          },
+          {
+            "en": "He set the hod down beside the wall and wiped his hands.",
+            "role": "ext",
+            "zh": "他把砖斗放在墙边，擦了擦手。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/hɒd/",
+      "us": "/hɑd/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hodgepodge": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "混杂物；杂烩",
+          "en": "a confused mixture of different things"
+        },
+        "sentences": [
+          {
+            "en": "The drawer was a hodgepodge of old keys and coins.",
+            "role": "basic",
+            "zh": "抽屉里乱七八糟地放着旧钥匙和硬币。"
+          },
+          {
+            "en": "The museum’s collection is a hodgepodge of paintings, tools, and toys from different periods.",
+            "role": "ext",
+            "zh": "这家博物馆的藏品是不同时期的绘画、工具和玩具的大杂烩。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhɒdʒpɒdʒ/",
+      "us": "/ˈhɑːdʒpɑːdʒ/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hods": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（建筑工人用来搬运砖块或砂浆的）斗，筐（hod 的复数）",
+          "en": "troughs or boxes with a handle, used by builders for carrying bricks or mortar (plural of hod)"
+        },
+        "sentences": [
+          {
+            "en": "The workers carried bricks in hods.",
+            "role": "basic",
+            "zh": "工人们用斗搬运砖块。"
+          },
+          {
+            "en": "After the mortar was mixed, the builders filled their hods and climbed the scaffolding.",
+            "role": "ext",
+            "zh": "砂浆搅拌好后，建筑工人把斗装满，然后爬上脚手架。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/hɒdz/",
+      "us": "/hɑːdz/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

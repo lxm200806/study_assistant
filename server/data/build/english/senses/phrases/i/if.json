@@ -1,0 +1,702 @@
+{
+  "i ... from ... to ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我通常从……到……（做某事）",
+          "en": "used to say that I usually do something between two times or points"
+        },
+        "sentences": [
+          {
+            "en": "I work from nine to five every day.",
+            "role": "basic",
+            "zh": "我每天从九点工作到五点。"
+          },
+          {
+            "en": "I usually study from Monday to Friday, but I take a break at the weekend.",
+            "role": "ext",
+            "zh": "我通常从周一到周五学习，但周末会休息一下。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪ frəm tə/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i failed my test": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我考试不及格",
+          "en": "I did not pass my test."
+        },
+        "sentences": [
+          {
+            "en": "I failed my test, so I will study harder next time.",
+            "role": "basic",
+            "zh": "我考试不及格，所以下次我会更努力学习。"
+          },
+          {
+            "en": "I failed my test even though I had reviewed the material carefully.",
+            "role": "ext",
+            "zh": "尽管我认真复习了材料，我还是考试不及格。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪ feɪld maɪ test/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i feel ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我感觉……；我觉得……",
+          "en": "used to say what you feel, think, or sense"
+        },
+        "sentences": [
+          {
+            "en": "I feel happy today.",
+            "role": "basic",
+            "zh": "我今天感觉很开心。"
+          },
+          {
+            "en": "I feel that we should talk about this problem before it gets worse.",
+            "role": "ext",
+            "zh": "我觉得我们应该在问题变得更糟之前谈谈这件事。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪ fiːl/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i feel better now": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我现在感觉好多了",
+          "en": "used to say that you feel better than before"
+        },
+        "sentences": [
+          {
+            "en": "I feel better now, thank you.",
+            "role": "basic",
+            "zh": "我现在感觉好多了，谢谢你。"
+          },
+          {
+            "en": "After a good night's sleep, I feel better now and can go back to work.",
+            "role": "ext",
+            "zh": "睡了一夜好觉后，我现在感觉好多了，可以回去上班了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪ fiːl ˈbetə(r) naʊ/",
+      "us": "/aɪ fiːl ˈbetər naʊ/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i feel when you": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "当你……时，我觉得……（用于表达在对方做某事时的感受）",
+          "en": "used to say how you feel when someone does something"
+        },
+        "sentences": [
+          {
+            "en": "I feel happy when you smile.",
+            "role": "basic",
+            "zh": "当你微笑时，我感到很开心。"
+          },
+          {
+            "en": "I feel nervous when you drive too fast, so please slow down.",
+            "role": "ext",
+            "zh": "你开车太快时我会感到紧张，所以请慢一点。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪ fiːl wen juː/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i find it useful to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我发现……很有用",
+          "en": "used to say that you think doing something is helpful or useful"
+        },
+        "sentences": [
+          {
+            "en": "I find it useful to keep a small notebook in my bag.",
+            "role": "basic",
+            "zh": "我发现包里放一个小笔记本很有用。"
+          },
+          {
+            "en": "When I start a new project, I find it useful to write down my goals before making a plan.",
+            "role": "ext",
+            "zh": "开始一个新项目时，我发现先写下目标再制定计划很有用。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪ faɪnd ɪt ˈjuːsfʊl tuː/",
+      "us": "/aɪ faɪnd ɪt ˈjuːsfəl tuː/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i forgot my homework": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "我忘了带/做作业",
+          "en": "a sentence meaning that the speaker forgot their homework (to bring it or do it)"
+        },
+        "sentences": [
+          {
+            "en": "I forgot my homework at home.",
+            "role": "basic",
+            "zh": "我把作业忘在家里了。"
+          },
+          {
+            "en": "I forgot my homework, so I had to explain it to my teacher before class.",
+            "role": "ext",
+            "zh": "我忘了做作业，所以上课前不得不向老师解释。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/aɪ fəˈɡɒt maɪ ˈhəʊmwɜːk/",
+      "us": "/aɪ fərˈɡɑt maɪ ˈhoʊmwɜrk/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "i from to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "从……到……",
+          "en": "used to show the starting and ending points of a range, journey, or period"
+        },
+        "sentences": [
+          {
+            "en": "The shop is open from nine to five.",
+            "role": "basic",
+            "zh": "这家商店从九点营业到五点。"
+          }
+        ],
+        "pos": "prep."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/frəm ... tə .../"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "if ... do not appeal to you，you may well try ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "如果……不合你的胃口，你完全可以试试……",
+          "en": "used to suggest that if something is not attractive or suitable for someone, they can try something else"
+        },
+        "sentences": [
+          {
+            "en": "If this book does not appeal to you, you may well try another one.",
+            "role": "basic",
+            "zh": "如果这本书不合你的胃口，你完全可以试试另一本。"
+          },
+          {
+            "en": "If the first course does not appeal to you, you may well try the soup instead.",
+            "role": "ext",
+            "zh": "如果第一道菜不合你的胃口，你完全可以改试这道汤。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪf ... duː nɒt əˈpiːl tə juː, juː meɪ wel traɪ .../"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "if it is convenient": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "如果方便的话",
+          "en": "used to politely ask someone to do something if it is easy or suitable for them"
+        },
+        "sentences": [
+          {
+            "en": "Please call me if it is convenient.",
+            "role": "basic",
+            "zh": "如果方便的话，请给我打电话。"
+          },
+          {
+            "en": "If it is convenient, could we move the meeting to Thursday afternoon?",
+            "role": "ext",
+            "zh": "如果方便的话，我们能把会议改到周四下午吗？"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪf ɪt ɪz kənˈviːniənt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "if it is necessary": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "如果有必要",
+          "en": "if it is needed or required"
+        },
+        "sentences": [
+          {
+            "en": "You can call me if it is necessary.",
+            "role": "basic",
+            "zh": "如果有必要，你可以给我打电话。"
+          },
+          {
+            "en": "The teacher said we could stay after class if it is necessary to finish the project.",
+            "role": "ext",
+            "zh": "老师说，如果为了完成项目有必要的话，我们可以课后留下来。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪf ɪt ɪz ˈnesəsəri/",
+      "us": "/ɪf ɪt ɪz ˈnesəseri/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "if it is possible": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "如果可能的话；如有可能",
+          "en": "used to say that something should be done if it can be done"
+        },
+        "sentences": [
+          {
+            "en": "Please call me tonight if it is possible.",
+            "role": "basic",
+            "zh": "如果可能的话，请今晚给我打电话。"
+          },
+          {
+            "en": "If it is possible, we would like to move the meeting to Friday afternoon.",
+            "role": "ext",
+            "zh": "如果可能的话，我们希望把会议改到周五下午。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪf ɪt ɪz ˈpɒsəbl/",
+      "us": "/ɪf ɪt ɪz ˈpɑːsəbl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "if necessary": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "如有必要；如果需要的话",
+          "en": "used to say that something can or should be done only when it is needed"
+        },
+        "sentences": [
+          {
+            "en": "You can call me if necessary.",
+            "role": "basic",
+            "zh": "如有必要，你可以给我打电话。"
+          },
+          {
+            "en": "Please bring your passport, and if necessary, a copy of your hotel booking.",
+            "role": "ext",
+            "zh": "请带上护照，如有必要，再带一份酒店预订确认单。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪf ˈnesəsəri/",
+      "us": "/ɪf ˈnesəseri/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "if not": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "如果不；若非",
+          "en": "used to introduce a condition that must be met; if not"
+        },
+        "sentences": [
+          {
+            "en": "If not, we will try again tomorrow.",
+            "role": "basic",
+            "zh": "如果不这样，我们明天再试一次。"
+          },
+          {
+            "en": "You should finish the report today; if not, tell your manager before you leave.",
+            "role": "ext",
+            "zh": "你今天应该完成报告；如果不能，请在离开前告诉经理。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪf nɒt/",
+      "us": "/ɪf nɑːt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "if only": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "但愿；要是……就好了；只要",
+          "en": "used to express a wish, often about something impossible or unlikely; also used to mean 'as long as'"
+        },
+        "sentences": [
+          {
+            "en": "If only I had more time to read.",
+            "role": "basic",
+            "zh": "要是我有更多时间读书就好了。"
+          },
+          {
+            "en": "If only we had left earlier, we wouldn't have missed the train.",
+            "role": "ext",
+            "zh": "要是我们早点出发，就不会错过火车了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪf ˈəʊnli/",
+      "us": "/ɪf ˈoʊnli/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "if possible": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "如果可能的话；如有可能",
+          "en": "used to say that something should be done if it can be done"
+        },
+        "sentences": [
+          {
+            "en": "Please call me back today if possible.",
+            "role": "basic",
+            "zh": "如果可能的话，请今天给我回电话。"
+          },
+          {
+            "en": "If possible, we should finish the report before Friday so that everyone has time to review it.",
+            "role": "ext",
+            "zh": "如果可能的话，我们应该在周五前完成报告，这样大家就有时间审阅。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪf ˈpɒsəb(ə)l/",
+      "us": "/ɪf ˈpɑːsəb(ə)l/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "if time permits": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "如果时间允许",
+          "en": "if there is enough time"
+        },
+        "sentences": [
+          {
+            "en": "We can visit the museum if time permits.",
+            "role": "basic",
+            "zh": "如果时间允许，我们可以去参观博物馆。"
+          },
+          {
+            "en": "If time permits, I'd like to ask a few more questions before the meeting ends.",
+            "role": "ext",
+            "zh": "如果时间允许，我想在会议结束前再问几个问题。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪf taɪm pəˈmɪts/",
+      "us": "/ɪf taɪm pərˈmɪts/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "if weather permits": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "如果天气允许",
+          "en": "if the weather is suitable or good enough"
+        },
+        "sentences": [
+          {
+            "en": "We will have a picnic if weather permits.",
+            "role": "basic",
+            "zh": "如果天气允许，我们就去野餐。"
+          },
+          {
+            "en": "The outdoor concert will go ahead as planned if weather permits, but organizers may move it indoors.",
+            "role": "ext",
+            "zh": "如果天气允许，户外音乐会将按计划举行，但组织者可能会将其移至室内。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪf ˈweðə pəˈmɪts/",
+      "us": "/ɪf ˈweðər pərˈmɪts/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "if you ask me": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "如果你问我；在我看来",
+          "en": "used to give your personal opinion"
+        },
+        "sentences": [
+          {
+            "en": "If you ask me, this movie is boring.",
+            "role": "basic",
+            "zh": "如果你问我，这部电影很无聊。"
+          },
+          {
+            "en": "If you ask me, the company should listen to its customers more carefully.",
+            "role": "ext",
+            "zh": "如果你问我，这家公司应该更认真地倾听顾客的意见。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪf juː ɑːsk miː/",
+      "us": "/ɪf ju æsk mi/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "if you ask me, i'd say ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "如果你问我的话，我会说……（用于表达个人看法）",
+          "en": "used to introduce your personal opinion"
+        },
+        "sentences": [
+          {
+            "en": "If you ask me, I'd say this movie is too long.",
+            "role": "basic",
+            "zh": "如果你问我的话，我会说这部电影太长了。"
+          },
+          {
+            "en": "If you ask me, I'd say we should wait until next week before making a decision.",
+            "role": "ext",
+            "zh": "如果你问我的话，我会说我们应该等到下周再做决定。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪf juː ˈɑːsk miː, aɪd seɪ/",
+      "us": "/ɪf ju ˈæsk mi, aɪd seɪ/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "if you happen to": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "如果你碰巧……；如果你恰好……",
+          "en": "used to introduce a condition that depends on chance or coincidence"
+        },
+        "sentences": [
+          {
+            "en": "If you happen to see Tom, please tell him to call me.",
+            "role": "basic",
+            "zh": "如果你碰巧见到汤姆，请让他给我打电话。"
+          },
+          {
+            "en": "If you happen to be in Shanghai next week, I'd be happy to show you around the city.",
+            "role": "ext",
+            "zh": "如果你下周碰巧在上海，我很乐意带你逛逛这座城市。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪf juː ˈhæpən tuː/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "if you say so": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "如果你这么说的话（表示勉强同意或保留意见）",
+          "en": "used to accept what someone says without fully agreeing with it"
+        },
+        "sentences": [
+          {
+            "en": "“It's the best film this year.” “If you say so.”",
+            "role": "basic",
+            "zh": "“这是今年最好的电影。”“如果你这么说的话。”"
+          },
+          {
+            "en": "He insisted the plan would work, and I just said, “If you say so,” because I didn't want to argue.",
+            "role": "ext",
+            "zh": "他坚持说这个计划会成功，我只说了句“如果你这么说的话”，因为我不想争论。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪf juː seɪ səʊ/",
+      "us": "/ɪf juː seɪ soʊ/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "if you want": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "如果你想要；如果你愿意",
+          "en": "used to say that something is optional or to offer a choice"
+        },
+        "sentences": [
+          {
+            "en": "You can sit here if you want.",
+            "role": "basic",
+            "zh": "如果你愿意，可以坐在这里。"
+          },
+          {
+            "en": "If you want, we can meet after work and talk about the plan.",
+            "role": "ext",
+            "zh": "如果你愿意，我们下班后可以见面谈谈这个计划。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɪf juː wɒnt/",
+      "us": "/ɪf ju wɑːnt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

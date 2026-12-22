@@ -1,0 +1,33 @@
+{
+  "bovine": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "牛的；与牛有关的；像牛一样迟钝的",
+          "en": "relating to cattle; slow or dull like a cow"
+        },
+        "sentences": [
+          {
+            "en": "The farmer checked the bovine animals in the field.",
+            "role": "basic",
+            "zh": "农夫检查了田里的牛。"
+          },
+          {
+            "en": "His bovine reaction to the urgent news surprised everyone in the office.",
+            "role": "ext",
+            "zh": "他对这条紧急消息的迟钝反应让办公室里的每个人都很惊讶。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊvaɪn/",
+      "us": "/ˈboʊvaɪn/"
+    },
+    "topic": "nature",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,350 @@
+{
+  "hack": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "非法侵入（计算机系统）",
+          "en": "to gain unauthorized access to a computer system"
+        },
+        "sentences": [
+          {
+            "en": "Someone tried to hack into the company's database.",
+            "role": "basic",
+            "zh": "有人试图非法侵入公司的数据库。"
+          },
+          {
+            "en": "The hacker used a sophisticated method to hack the government website.",
+            "role": "ext",
+            "zh": "黑客使用了一种复杂的方法攻击了政府网站。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/hæk/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "book:cet6"
+  },
+  "hacked": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被黑客入侵的；遭黑客攻击的",
+          "en": "having been illegally accessed or attacked by a hacker"
+        },
+        "sentences": [
+          {
+            "en": "My email account was hacked last week.",
+            "role": "basic",
+            "zh": "我的电子邮箱上周被黑客入侵了。"
+          },
+          {
+            "en": "The company warned customers that its website had been hacked and personal data might have been stolen.",
+            "role": "ext",
+            "zh": "该公司警告客户，其网站遭到黑客攻击，个人数据可能已被窃取。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/hækt/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hacker": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "黑客（非法侵入计算机系统的人）",
+          "en": "a person who illegally gains access to computer systems"
+        },
+        "sentences": [
+          {
+            "en": "A hacker tried to break into the system.",
+            "role": "basic",
+            "zh": "一名黑客试图侵入该系统。"
+          },
+          {
+            "en": "The company hired a security expert to protect its network from hackers.",
+            "role": "ext",
+            "zh": "该公司聘请了一名安全专家来保护其网络免受黑客攻击。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhækə(r)/",
+      "us": "/ˈhækər/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "hackers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "黑客（复数）",
+          "en": "people who use computers to gain unauthorized access to systems or data"
+        },
+        "sentences": [
+          {
+            "en": "Hackers sometimes try to steal passwords from computers.",
+            "role": "basic",
+            "zh": "黑客有时会试图从电脑中窃取密码。"
+          },
+          {
+            "en": "The company hired security experts to protect its network from hackers.",
+            "role": "ext",
+            "zh": "这家公司聘请了安全专家来保护其网络免受黑客攻击。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhækəz/",
+      "us": "/ˈhækərz/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hacking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "黑客行为；非法侵入计算机系统",
+          "en": "the activity of illegally accessing computer systems or networks"
+        },
+        "sentences": [
+          {
+            "en": "Hacking is illegal in many countries.",
+            "role": "basic",
+            "zh": "黑客行为在许多国家是违法的。"
+          },
+          {
+            "en": "The company strengthened its security after a serious hacking incident.",
+            "role": "ext",
+            "zh": "在一次严重的黑客入侵事件后，公司加强了安全措施。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhækɪŋ/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hackles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（动物颈背部的）竖毛；引申指怒气、敌意（常用于 raise sb's hackles）",
+          "en": "the hairs on the back of an animal's neck that stand up when it is angry or frightened; (figurative) feelings of anger or hostility, especially in the phrase raise sb's hackles"
+        },
+        "sentences": [
+          {
+            "en": "The dog's hackles rose when it saw the stranger.",
+            "role": "basic",
+            "zh": "那只狗看到陌生人时颈背上的毛竖了起来。"
+          },
+          {
+            "en": "His rude remarks raised my hackles immediately.",
+            "role": "ext",
+            "zh": "他粗鲁的言论立刻激起了我的怒气。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæklz/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hackney": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "哈克尼马（一种供骑乘或拉车的马）",
+          "en": "a horse kept for riding or pulling a carriage"
+        },
+        "sentences": [
+          {
+            "en": "The farmer kept a hackney for riding.",
+            "role": "basic",
+            "zh": "这位农民养了一匹供骑乘的哈克尼马。"
+          },
+          {
+            "en": "In the old painting, a hackney pulls a small carriage along a country road.",
+            "role": "ext",
+            "zh": "在那幅旧画中，一匹哈克尼马沿着乡间小路拉着一辆小马车。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhækni/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hackneyed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "陈腐的；陈词滥调的",
+          "en": "overused and therefore no longer interesting or effective"
+        },
+        "sentences": [
+          {
+            "en": "The essay is full of hackneyed phrases.",
+            "role": "basic",
+            "zh": "这篇文章满是陈词滥调。"
+          },
+          {
+            "en": "Although the plot is hackneyed, the actors make the film enjoyable.",
+            "role": "ext",
+            "zh": "尽管情节老套，演员们的表演仍让这部电影很好看。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæknid/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hacks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "巧妙的方法；技巧（hack 的复数）",
+          "en": "clever or useful tricks or methods, especially for doing something more easily"
+        },
+        "sentences": [
+          {
+            "en": "These simple hacks can save you a lot of time.",
+            "role": "basic",
+            "zh": "这些简单的小技巧能帮你节省很多时间。"
+          },
+          {
+            "en": "She shared some useful hacks for keeping her desk tidy during busy weeks.",
+            "role": "ext",
+            "zh": "她分享了一些实用的小技巧，帮助自己在忙碌的几周里保持桌面整洁。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "黑客（hack 的复数）",
+          "en": "people who illegally access computer systems"
+        },
+        "sentences": [
+          {
+            "en": "The company hired experts to stop hacks from stealing data.",
+            "role": "basic",
+            "zh": "公司聘请专家阻止黑客窃取数据。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/hæks/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hacksaw": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "钢锯",
+          "en": "a saw with a narrow blade held in a frame, used for cutting metal"
+        },
+        "sentences": [
+          {
+            "en": "He used a hacksaw to cut the metal pipe.",
+            "role": "basic",
+            "zh": "他用钢锯锯断了金属管。"
+          },
+          {
+            "en": "Before installing the new shelf, she borrowed a hacksaw from her neighbor to shorten the metal rod.",
+            "role": "ext",
+            "zh": "安装新架子之前，她向邻居借了一把钢锯来截短金属杆。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhæksɔː/",
+      "us": "/ˈhækˌsɔː/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hacksaws": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "钢锯（一种带细齿的手锯，用于锯断金属等坚硬材料）",
+          "en": "a hand saw with a fine-toothed blade, used for cutting metal or other hard materials"
+        },
+        "sentences": [
+          {
+            "en": "He used a hacksaw to cut the metal pipe.",
+            "role": "basic",
+            "zh": "他用钢锯锯断了金属管。"
+          },
+          {
+            "en": "Before installing the new shelf, she borrowed a hacksaw from her neighbor to shorten the steel rod.",
+            "role": "ext",
+            "zh": "安装新架子之前，她向邻居借了一把钢锯来截短钢杆。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhæksɔː/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "in": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在…里，在…内",
+          "en": "inside or within something"
+        },
+        "sentences": [
+          {
+            "en": "Your keys are in the bowl by the door.",
+            "role": "basic",
+            "zh": "你的钥匙在门边的碗里。"
+          },
+          {
+            "en": "Investment in public libraries can help reduce educational inequality and strengthen connections within local communities.",
+            "role": "ext",
+            "zh": "对公共图书馆的投资有助于减少教育不平等，并加强当地社区内部的联系。"
+          }
+        ],
+        "pos": "prep."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "in-": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（加在某些词前构成反义词）表示“不”，“无”，“非”",
+          "en": "used before some words to mean 'not' or 'without'"
+        },
+        "sentences": [
+          {
+            "en": "The word 'incomplete' begins with the prefix in-.",
+            "role": "basic",
+            "zh": "单词 incomplete 以否定前缀 in- 开头。"
+          },
+          {
+            "en": "Adding in- to 'expensive' gives 'inexpensive', which means not costing much.",
+            "role": "ext",
+            "zh": "在 expensive 前加 in- 得到 inexpensive，意思是“不贵的”。"
+          }
+        ],
+        "pos": "prefix"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "in.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "英寸（缩写）",
+          "en": "inch (abbreviation)"
+        },
+        "sentences": [
+          {
+            "en": "The screen is 6 in. wide.",
+            "role": "basic",
+            "zh": "这个屏幕宽6英寸。"
+          },
+          {
+            "en": "Please cut the board to 12 in. long.",
+            "role": "ext",
+            "zh": "请把这块板切成12英寸长。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɪn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

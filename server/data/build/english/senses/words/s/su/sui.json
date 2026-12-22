@@ -1,0 +1,606 @@
+{
+  "suicidal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有自杀倾向的；想自杀的；自取灭亡的；有致命危险的",
+          "en": "likely to attempt suicide; likely to cause one's own destruction; extremely dangerous"
+        },
+        "sentences": [
+          {
+            "en": "The doctor asked if he had ever felt suicidal.",
+            "role": "basic",
+            "zh": "医生问他是否曾经有过自杀的念头。"
+          },
+          {
+            "en": "Driving at that speed on a wet road is suicidal.",
+            "role": "ext",
+            "zh": "在湿滑的路面上以那种速度开车是自寻死路。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsuːɪˈsaɪdl/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "suicide": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自杀",
+          "en": "the act of killing oneself deliberately"
+        },
+        "sentences": [
+          {
+            "en": "The film deals with the theme of suicide.",
+            "role": "basic",
+            "zh": "这部电影涉及自杀这一主题。"
+          },
+          {
+            "en": "Suicide prevention requires accessible mental health services, supportive communities, and responsible reporting in the media.",
+            "role": "ext",
+            "zh": "自杀预防需要便捷可及的心理健康服务、相互支持的社区以及负责任的媒体报道。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsuːɪsaɪd/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "suicides": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "自杀；自杀行为",
+          "en": "the act of killing oneself intentionally"
+        },
+        "sentences": [
+          {
+            "en": "The school held a talk about suicide prevention.",
+            "role": "basic",
+            "zh": "学校举办了一场关于预防自杀的讲座。"
+          },
+          {
+            "en": "Experts say that open conversation can help reduce the risk of suicide among young people.",
+            "role": "ext",
+            "zh": "专家表示，坦诚的交流有助于降低年轻人自杀的风险。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsuːɪsaɪd/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "suing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "起诉；控告（sue 的现在分词/动名词形式）",
+          "en": "the present participle or gerund of 'sue', meaning to take legal action against someone"
+        },
+        "sentences": [
+          {
+            "en": "She is suing the company for unfair dismissal.",
+            "role": "basic",
+            "zh": "她正在起诉这家公司不公平解雇。"
+          },
+          {
+            "en": "After months of failed negotiations, the residents are suing the developer over the damage to their homes.",
+            "role": "ext",
+            "zh": "经过数月谈判失败后，居民们正就房屋受损一事起诉开发商。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsuːɪŋ/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "suit": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "一套衣服（通常指西装）",
+          "en": "a set of clothes made of the same material, usually a jacket and trousers"
+        },
+        "sentences": [
+          {
+            "en": "Dad wears a dark suit to work.",
+            "role": "basic",
+            "zh": "爸爸穿深色西装去上班。"
+          },
+          {
+            "en": "Flexible working hours suit employees who need to balance professional responsibilities with family commitments.",
+            "role": "ext",
+            "zh": "弹性工作时间适合需要兼顾工作职责与家庭责任的员工。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/suːt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "suitability": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "适合性；适宜性",
+          "en": "the quality of being suitable for a particular purpose or person"
+        },
+        "sentences": [
+          {
+            "en": "The suitability of the room for a small meeting was clear.",
+            "role": "basic",
+            "zh": "这个房间适合开小会，这一点很明显。"
+          },
+          {
+            "en": "Before hiring the candidate, the manager assessed her suitability for the role.",
+            "role": "ext",
+            "zh": "在录用这位候选人之前，经理评估了她是否适合这个职位。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsuːtəˈbɪləti/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "suitable": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "合适的",
+          "en": "having the qualities that are right or needed"
+        },
+        "sentences": [
+          {
+            "en": "This coat is suitable for winter.",
+            "role": "basic",
+            "zh": "这件外套适合冬天穿。"
+          },
+          {
+            "en": "Cities should provide suitable housing for older residents, with easy access to healthcare and public transport.",
+            "role": "ext",
+            "zh": "城市应为老年居民提供合适的住房，方便他们就医和乘坐公共交通。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsuːtəbl/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "suitably": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "合适地；适宜地",
+          "en": "in a way that is appropriate or suitable for a particular purpose or situation"
+        },
+        "sentences": [
+          {
+            "en": "Please dress suitably for the job interview.",
+            "role": "basic",
+            "zh": "请为求职面试穿着得体。"
+          },
+          {
+            "en": "The room was suitably decorated for the wedding reception.",
+            "role": "ext",
+            "zh": "这个房间为婚宴做了恰当的装饰。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsuːtəbli/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "suitcase": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "手提箱",
+          "en": "a case used for carrying clothes while traveling"
+        },
+        "sentences": [
+          {
+            "en": "Pack your clothes in the suitcase.",
+            "role": "basic",
+            "zh": "把你的衣服装进手提箱里。"
+          },
+          {
+            "en": "Travellers can reduce transport emissions by packing a lighter suitcase and choosing public transport whenever possible.",
+            "role": "ext",
+            "zh": "旅客可以通过减轻行李箱的重量，并尽量选择公共交通来减少交通排放。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsuːtkeɪs/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "suitcases": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "行李箱（suitcase 的复数）",
+          "en": "cases with a handle used for carrying clothes and other things when travelling"
+        },
+        "sentences": [
+          {
+            "en": "We packed our suitcases the night before the trip.",
+            "role": "basic",
+            "zh": "我们在出发前一晚把行李箱收拾好了。"
+          },
+          {
+            "en": "The airline lost my suitcase, so I had to buy some clothes at the airport.",
+            "role": "ext",
+            "zh": "航空公司弄丢了我的行李箱，所以我只好在机场买了一些衣服。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsuːtkeɪs/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "suite": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "套房（尤指酒店套房）",
+          "en": "a set of connected rooms, especially in a hotel"
+        },
+        "sentences": [
+          {
+            "en": "They booked a suite at the large hotel.",
+            "role": "basic",
+            "zh": "他们在那家大酒店订了一间套房。"
+          },
+          {
+            "en": "The university provides a software suite that enables students to analyse data and prepare research presentations.",
+            "role": "ext",
+            "zh": "该大学提供一套软件，帮助学生分析数据并制作研究报告演示文稿。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/swiːt/"
+    },
+    "topic": "travel",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "suited": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "适合的；合适的；相配的",
+          "en": "right or suitable for a particular purpose, person, or situation"
+        },
+        "sentences": [
+          {
+            "en": "This job is suited to someone who likes working with children.",
+            "role": "basic",
+            "zh": "这份工作适合喜欢和孩子打交道的人。"
+          },
+          {
+            "en": "The course is well suited to students who want to improve their writing skills.",
+            "role": "ext",
+            "zh": "这门课程很适合想提高写作能力的学生。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "适合；相配（suit 的过去式和过去分词）",
+          "en": "past tense and past participle of suit; to be right for someone or something"
+        },
+        "sentences": [
+          {
+            "en": "The red tie suited him very well.",
+            "role": "basic",
+            "zh": "那条红领带很适合他。"
+          },
+          {
+            "en": "The quiet hotel suited the couple who wanted a peaceful holiday.",
+            "role": "ext",
+            "zh": "这家安静的酒店很适合这对想要安静假期的夫妇。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsuːtɪd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "suites": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "套房；一套家具；组曲",
+          "en": "a set of rooms, furniture, or musical pieces"
+        },
+        "sentences": [
+          {
+            "en": "They stayed in a hotel suite with a big window.",
+            "role": "basic",
+            "zh": "他们住在一间有大窗户的酒店套房里。"
+          },
+          {
+            "en": "The hotel offers a luxury suite with a view of the sea.",
+            "role": "ext",
+            "zh": "这家酒店提供一间可看海景的豪华套房。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/swiːt/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "suiting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "西装面料；套装布料",
+          "en": "fabric used for making suits"
+        },
+        "sentences": [
+          {
+            "en": "This shop sells suiting for men's jackets.",
+            "role": "basic",
+            "zh": "这家店出售做男士夹克的西装面料。"
+          },
+          {
+            "en": "The tailor chose a dark wool suiting that would hold its shape well.",
+            "role": "ext",
+            "zh": "裁缝选了一种深色羊毛西装面料，这种面料能很好地保持形状。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsuːtɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "suitings": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "西装面料；套装布料（suiting 的复数形式）",
+          "en": "fabrics used for making suits, or types of such fabric"
+        },
+        "sentences": [
+          {
+            "en": "The shop sells suitings for men's jackets and trousers.",
+            "role": "basic",
+            "zh": "这家店出售用于男士夹克和长裤的西装面料。"
+          },
+          {
+            "en": "The tailor compared several wool suitings before choosing one for the customer's new suit.",
+            "role": "ext",
+            "zh": "裁缝比较了几种羊毛西装面料，然后才为顾客的新西装选定一种。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsuːtɪŋz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "suitor": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "求婚者；追求者",
+          "en": "a man who is trying to marry a woman"
+        },
+        "sentences": [
+          {
+            "en": "Her suitor brought her flowers every week.",
+            "role": "basic",
+            "zh": "她的追求者每周都给她送花。"
+          },
+          {
+            "en": "The young woman had several suitors, but she was not ready to marry.",
+            "role": "ext",
+            "zh": "这位年轻女子有好几个求婚者，但她还没准备好结婚。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "有意收购另一公司的公司（或机构）",
+          "en": "a company or organization that wants to buy another company"
+        },
+        "sentences": [
+          {
+            "en": "The company rejected the suitor's offer.",
+            "role": "basic",
+            "zh": "这家公司拒绝了收购方的报价。"
+          },
+          {
+            "en": "After months of talks, the board finally accepted the suitor's bid.",
+            "role": "ext",
+            "zh": "经过数月的谈判，董事会最终接受了收购方的出价。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsuːtə(r)/",
+      "us": "/ˈsuːtər/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "suitors": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "求婚者；追求者",
+          "en": "a person who wants to marry someone, especially a man asking for a woman's hand in marriage"
+        },
+        "sentences": [
+          {
+            "en": "The young woman had several suitors, but she chose to marry none of them.",
+            "role": "basic",
+            "zh": "这位年轻女子有好几个求婚者，但她一个也没嫁。"
+          },
+          {
+            "en": "In the novel, the heroine's suitors compete for her attention, each hoping to win her heart.",
+            "role": "ext",
+            "zh": "在这部小说中，女主人公的追求者们争相吸引她的注意，每个人都希望赢得她的芳心。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsuːtə(r)/",
+      "us": "/ˈsuːtər/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "suits": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "套装；西装（suit 的复数）",
+          "en": "sets of clothes worn together, especially a jacket and trousers or a jacket and skirt"
+        },
+        "sentences": [
+          {
+            "en": "He has two dark suits for work.",
+            "role": "basic",
+            "zh": "他有两套深色西装上班穿。"
+          },
+          {
+            "en": "The hotel staff all wear smart suits.",
+            "role": "ext",
+            "zh": "这家酒店的员工都穿整洁的套装。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "适合；对……合适（suit 的第三人称单数）",
+          "en": "is right or convenient for someone or something"
+        },
+        "sentences": [
+          {
+            "en": "This color suits you.",
+            "role": "basic",
+            "zh": "这个颜色很适合你。"
+          },
+          {
+            "en": "The early morning flight suits her because she has a meeting at nine.",
+            "role": "ext",
+            "zh": "早班飞机适合她，因为她九点有个会议。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/suːts/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

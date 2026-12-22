@@ -1,0 +1,843 @@
+{
+  "unmade": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "未做好的；未整理的",
+          "en": "not made, prepared, or tidied"
+        },
+        "sentences": [
+          {
+            "en": "The bed was still unmade when I left the room.",
+            "role": "basic",
+            "zh": "我离开房间时，床还没整理。"
+          },
+          {
+            "en": "After a long night, the kitchen was left unmade and the dishes were still in the sink.",
+            "role": "ext",
+            "zh": "忙了一整夜后，厨房没收拾，碗碟还堆在水槽里。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "撤销；破坏（unmake 的过去式和过去分词）",
+          "en": "past tense and past participle of unmake; to undo or destroy"
+        },
+        "sentences": [
+          {
+            "en": "The decision was unmade after the meeting.",
+            "role": "basic",
+            "zh": "会议结束后，这个决定被撤销了。"
+          },
+          {
+            "en": "Years of careful work can be unmade by a single careless mistake.",
+            "role": "ext",
+            "zh": "多年的精心工作可能因一个粗心的错误而毁于一旦。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌʌnˈmeɪd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "unmake": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使毁掉；使瓦解；撤销（已形成的事物）",
+          "en": "to destroy, undo, or reverse something that has been made or established"
+        },
+        "sentences": [
+          {
+            "en": "The storm could unmake years of careful work.",
+            "role": "basic",
+            "zh": "这场风暴可能毁掉多年的精心工作。"
+          },
+          {
+            "en": "A single careless decision can unmake the trust that took years to build.",
+            "role": "ext",
+            "zh": "一个草率的决定就可能瓦解多年建立起来的信任。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʌnˈmeɪk/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "unman": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使失去男子气概；使怯懦",
+          "en": "to deprive of manly qualities or courage; to make weak or cowardly"
+        },
+        "sentences": [
+          {
+            "en": "The harsh words seemed to unman him.",
+            "role": "basic",
+            "zh": "那些严厉的话似乎使他失去了勇气。"
+          },
+          {
+            "en": "Years of failure had not unmanned the old soldier, who still faced every challenge with quiet resolve.",
+            "role": "ext",
+            "zh": "多年的失败并没有使这位老兵失去勇气，他仍然以沉着的决心面对每一个挑战。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʌnˈmæn/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "unmanageable": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "难管理的；难以控制的",
+          "en": "difficult to control or deal with"
+        },
+        "sentences": [
+          {
+            "en": "The new puppy was unmanageable at first.",
+            "role": "basic",
+            "zh": "这只新来的小狗起初很难管。"
+          },
+          {
+            "en": "The project became unmanageable after the team lost two key members.",
+            "role": "ext",
+            "zh": "团队失去两名关键成员后，这个项目变得难以掌控。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ʌnˈmænɪdʒəbl/",
+      "us": "/ʌnˈmænɪdʒəbəl/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "unmanly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无男子气概的；怯懦的",
+          "en": "not having qualities traditionally considered characteristic of a man, such as courage or strength"
+        },
+        "sentences": [
+          {
+            "en": "He thought it was unmanly to cry.",
+            "role": "basic",
+            "zh": "他认为哭是没有男子气概的表现。"
+          },
+          {
+            "en": "Some people still regard asking for help as unmanly, which can make it harder for men to seek support.",
+            "role": "ext",
+            "zh": "有些人仍然认为寻求帮助是缺乏男子气概的表现，这会让男性更难获得支持。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʌnˈmænli/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "unmanned": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无人驾驶的；无人操纵的",
+          "en": "operated or controlled without a person on board"
+        },
+        "sentences": [
+          {
+            "en": "The unmanned boat moved slowly across the lake.",
+            "role": "basic",
+            "zh": "那艘无人驾驶的小船缓缓驶过湖面。"
+          },
+          {
+            "en": "Engineers are testing an unmanned aircraft that can inspect power lines in remote areas.",
+            "role": "ext",
+            "zh": "工程师们正在测试一种无人驾驶飞行器，它可以检查偏远地区的电力线路。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌʌnˈmænd/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "unmarked": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "没有标记的；未做记号的；无污渍的；（比赛中）无人防守的",
+          "en": "not having a mark, sign, or stain; (in sports) not being defended"
+        },
+        "sentences": [
+          {
+            "en": "The box was unmarked, so we did not know what was inside.",
+            "role": "basic",
+            "zh": "这个箱子没有标记，所以我们不知道里面是什么。"
+          },
+          {
+            "en": "The player was left unmarked near the goal and scored easily.",
+            "role": "ext",
+            "zh": "那名球员在球门附近无人防守，轻松得分。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ʌnˈmɑːkt/",
+      "us": "/ʌnˈmɑːrkt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "unmarried": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "未婚的；没有结婚的",
+          "en": "not married"
+        },
+        "sentences": [
+          {
+            "en": "She is still unmarried and lives with her parents.",
+            "role": "basic",
+            "zh": "她仍然未婚，和父母住在一起。"
+          },
+          {
+            "en": "The survey shows that more unmarried adults are choosing to live alone in big cities.",
+            "role": "ext",
+            "zh": "调查显示，越来越多未婚成年人选择在大城市独居。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌʌnˈmærid/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "unmask": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "揭露；揭发；使暴露",
+          "en": "to reveal the true identity or nature of someone or something"
+        },
+        "sentences": [
+          {
+            "en": "The reporter helped unmask the corrupt official.",
+            "role": "basic",
+            "zh": "这名记者帮助揭露了那名腐败官员。"
+          },
+          {
+            "en": "The investigation eventually unmasked the company's illegal practices.",
+            "role": "ext",
+            "zh": "调查最终揭露了这家公司的非法行为。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌʌnˈmɑːsk/",
+      "us": "/ˌʌnˈmæsk/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "unmasked": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "揭下面具的；被揭露的",
+          "en": "having the mask removed; exposed or revealed"
+        },
+        "sentences": [
+          {
+            "en": "The unmasked man smiled at the children.",
+            "role": "basic",
+            "zh": "那个摘下面具的男人对孩子们微笑。"
+          },
+          {
+            "en": "After the investigation, the unmasked fraudster was forced to return the money.",
+            "role": "ext",
+            "zh": "调查之后，被揭露的诈骗犯被迫退还了钱款。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ʌnˈmɑːskt/",
+      "us": "/ʌnˈmæskt/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "unmasking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "揭露；揭穿；暴露（尤指揭露某人真实身份或真相）",
+          "en": "the act of revealing someone's true identity or exposing the truth about something"
+        },
+        "sentences": [
+          {
+            "en": "The unmasking of the thief surprised everyone in the village.",
+            "role": "basic",
+            "zh": "小偷被揭穿身份让村里的每个人都大吃一惊。"
+          },
+          {
+            "en": "The journalist's unmasking of the company's illegal practices led to a public investigation.",
+            "role": "ext",
+            "zh": "记者揭露了该公司的非法行为，从而引发了公开调查。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ʌnˈmɑːskɪŋ/",
+      "us": "/ʌnˈmæskɪŋ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "unmasks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "揭露；揭穿；去掉…的伪装",
+          "en": "to reveal the true identity or nature of someone or something"
+        },
+        "sentences": [
+          {
+            "en": "The report unmasks the company's secret plan.",
+            "role": "basic",
+            "zh": "这份报告揭露了公司的秘密计划。"
+          },
+          {
+            "en": "The investigation unmasked a network of corrupt officials.",
+            "role": "ext",
+            "zh": "这项调查揭穿了一个腐败官员网络。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ʌnˈmɑːsks/",
+      "us": "/ʌnˈmæsks/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "unmatched": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无敌的；无比的；无与伦比的",
+          "en": "better than all others; having no equal"
+        },
+        "sentences": [
+          {
+            "en": "Her skill at chess is unmatched in our school.",
+            "role": "basic",
+            "zh": "她的国际象棋水平在我们学校无人能及。"
+          },
+          {
+            "en": "The team's record this season remains unmatched by any other club in the league.",
+            "role": "ext",
+            "zh": "这支球队本赛季的战绩在联赛中仍是其他俱乐部无法企及的。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌʌnˈmætʃt/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "unmentionable": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不愿提及的；羞于提起的",
+          "en": "too embarrassing, offensive, or unpleasant to talk about"
+        },
+        "sentences": [
+          {
+            "en": "The family never discussed the unmentionable subject at dinner.",
+            "role": "basic",
+            "zh": "这家人吃晚饭时从不谈论那个不愿提及的话题。"
+          },
+          {
+            "en": "In many workplaces, mental health was once treated as an unmentionable issue, but attitudes are slowly changing.",
+            "role": "ext",
+            "zh": "在许多工作场所，心理健康曾被视为一个羞于提起的问题，但人们的态度正在慢慢改变。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ʌnˈmenʃənəbl/",
+      "us": "/ʌnˈmenʃənəbəl/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "unmentioned": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "未提及的；未被提到的",
+          "en": "not mentioned or referred to"
+        },
+        "sentences": [
+          {
+            "en": "The problem was unmentioned in the report.",
+            "role": "basic",
+            "zh": "这个问题在报告中没有被提及。"
+          },
+          {
+            "en": "Although the cost was left unmentioned during the meeting, everyone knew it would affect the final decision.",
+            "role": "ext",
+            "zh": "尽管会上没有提到成本问题，但每个人都知道它会影响最终决定。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌʌnˈmenʃənd/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "unmercifully": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "残忍地；不慈悲地；毫不留情地",
+          "en": "in a cruel or harsh way, without mercy"
+        },
+        "sentences": [
+          {
+            "en": "The coach criticized the player unmercifully.",
+            "role": "basic",
+            "zh": "教练毫不留情地批评了那名球员。"
+          },
+          {
+            "en": "The winter wind blew unmercifully across the empty streets, making it hard for anyone to stay outside for long.",
+            "role": "ext",
+            "zh": "冬天的风毫不留情地吹过空荡荡的街道，让人很难在外面待太久。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ʌnˈmɜːsɪfəli/",
+      "us": "/ʌnˈmɜːrsɪfəli/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "unmet": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "未能满足的；未达到的",
+          "en": "not satisfied or achieved"
+        },
+        "sentences": [
+          {
+            "en": "The patient's need for sleep remained unmet.",
+            "role": "basic",
+            "zh": "这位患者对睡眠的需求仍未得到满足。"
+          },
+          {
+            "en": "Despite the new policy, many basic needs in rural areas are still unmet.",
+            "role": "ext",
+            "zh": "尽管出台了新政策，农村地区的许多基本需求仍未得到满足。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌʌnˈmet/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "unmetered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不按用量计费的；不限量的",
+          "en": "not charged according to the amount used; unlimited"
+        },
+        "sentences": [
+          {
+            "en": "The hotel offers unmetered internet access.",
+            "role": "basic",
+            "zh": "这家酒店提供不限量的网络接入。"
+          },
+          {
+            "en": "Customers on this plan enjoy unmetered data, so they do not worry about extra charges.",
+            "role": "ext",
+            "zh": "选择这个套餐的客户可以享受不限量数据，因此不必担心额外费用。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ʌnˈmiːtəd/",
+      "us": "/ʌnˈmiːtərd/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "unmindful": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "漫不经心的；不留心的；不注意的",
+          "en": "not paying attention to or not aware of something"
+        },
+        "sentences": [
+          {
+            "en": "He was unmindful of the time and missed the last bus.",
+            "role": "basic",
+            "zh": "他没注意时间，错过了末班车。"
+          },
+          {
+            "en": "Unmindful of the warning signs, the hikers continued along the narrow path.",
+            "role": "ext",
+            "zh": "徒步者们没有留意警示标志，继续沿着狭窄的小路前行。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʌnˈmaɪndfəl/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "unmissable": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不容错过的；非常值得看的",
+          "en": "so good or important that you should not miss it"
+        },
+        "sentences": [
+          {
+            "en": "This is an unmissable film.",
+            "role": "basic",
+            "zh": "这是一部不容错过的电影。"
+          },
+          {
+            "en": "The festival is an unmissable event for anyone who loves live music.",
+            "role": "ext",
+            "zh": "对于任何热爱现场音乐的人来说，这个音乐节都是不容错过的活动。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʌnˈmɪsəbl/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "unmistakable": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不会弄错的；确定无疑的；明显的",
+          "en": "impossible to mistake or doubt; clearly recognizable"
+        },
+        "sentences": [
+          {
+            "en": "There was an unmistakable smell of coffee in the room.",
+            "role": "basic",
+            "zh": "房间里有一股 unmistakable 的咖啡味。"
+          },
+          {
+            "en": "Her unmistakable voice made the song easy to recognize.",
+            "role": "ext",
+            "zh": "她那 unmistakable 的声音让这首歌很容易被认出来。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌʌnmɪˈsteɪkəbl/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "unmistakably": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "毫无疑问地；明显地",
+          "en": "in a way that is clearly and obviously true or recognizable"
+        },
+        "sentences": [
+          {
+            "en": "Her voice was unmistakably her mother's.",
+            "role": "basic",
+            "zh": "她的声音毫无疑问是她母亲的。"
+          },
+          {
+            "en": "The painting is unmistakably the work of a skilled artist.",
+            "role": "ext",
+            "zh": "这幅画毫无疑问出自一位技艺娴熟的艺术家之手。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌʌnmɪˈsteɪkəbli/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "unmitigated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（坏事）完全的，十足的，彻底的",
+          "en": "complete and total, especially of something bad"
+        },
+        "sentences": [
+          {
+            "en": "The trip was an unmitigated disaster.",
+            "role": "basic",
+            "zh": "这次旅行完全是一场灾难。"
+          },
+          {
+            "en": "His refusal to apologize was an unmitigated insult to the whole team.",
+            "role": "ext",
+            "zh": "他拒绝道歉，对整个团队来说完全是侮辱。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʌnˈmɪtɪɡeɪtɪd/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "unmolested": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不受干扰的；未受侵扰的",
+          "en": "not disturbed, attacked, or interfered with"
+        },
+        "sentences": [
+          {
+            "en": "The small village remained unmolested for many years.",
+            "role": "basic",
+            "zh": "这个小村庄多年来一直未受侵扰。"
+          },
+          {
+            "en": "The rare birds can nest unmolested in this protected area.",
+            "role": "ext",
+            "zh": "这些珍稀鸟类可以在这片保护区内不受干扰地筑巢。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌʌnməˈlestɪd/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "unmotivated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "缺乏动力的；没有积极性的",
+          "en": "not having the desire or energy to do something"
+        },
+        "sentences": [
+          {
+            "en": "He feels unmotivated at work.",
+            "role": "basic",
+            "zh": "他在工作中感到缺乏动力。"
+          },
+          {
+            "en": "After several weeks without clear goals, the team became increasingly unmotivated and stopped sharing new ideas.",
+            "role": "ext",
+            "zh": "几周没有明确目标之后，团队越来越缺乏积极性，也不再分享新想法。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌʌnˈməʊtɪveɪtɪd/",
+      "us": "/ˌʌnˈmoʊtɪveɪtɪd/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "unmoved": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无动于衷的；不受感动的；坚定的",
+          "en": "not feeling or showing emotion, sympathy, or a change of opinion"
+        },
+        "sentences": [
+          {
+            "en": "She remained unmoved by his apology.",
+            "role": "basic",
+            "zh": "他的道歉没有让她动容。"
+          },
+          {
+            "en": "Although the audience was deeply moved by the film, he sat unmoved throughout it.",
+            "role": "ext",
+            "zh": "尽管观众被这部电影深深打动，他却从头到尾无动于衷。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌʌnˈmuːvd/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "unmusical": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "难听的；不悦耳的；不懂音乐的；乐感差的",
+          "en": "not pleasant to listen to; not skilled in or sensitive to music"
+        },
+        "sentences": [
+          {
+            "en": "His singing voice is unmusical.",
+            "role": "basic",
+            "zh": "他的歌声很难听。"
+          },
+          {
+            "en": "Although she loves listening to concerts, she admits that she is completely unmusical and cannot carry a tune.",
+            "role": "ext",
+            "zh": "尽管她喜欢听音乐会，但她承认自己完全没有乐感，唱歌总是跑调。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌʌnˈmjuːzɪkl/",
+      "us": "/ʌnˈmjuːzɪkəl/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

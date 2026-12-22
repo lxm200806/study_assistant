@@ -1,0 +1,93 @@
+{
+  "u.n": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "联合国（United Nations 的缩写）",
+          "en": "abbreviation for United Nations"
+        },
+        "sentences": [
+          {
+            "en": "The U.N. works to keep peace around the world.",
+            "role": "basic",
+            "zh": "联合国致力于维护世界和平。"
+          },
+          {
+            "en": "Many countries sent representatives to the U.N. meeting to discuss climate change.",
+            "role": "ext",
+            "zh": "许多国家派代表参加联合国会议，讨论气候变化问题。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌjuː ˈen/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "un": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "联合国（United Nations 的缩写）",
+          "en": "the United Nations"
+        },
+        "sentences": [
+          {
+            "en": "The UN works to keep peace around the world.",
+            "role": "basic",
+            "zh": "联合国致力于维护世界和平。"
+          },
+          {
+            "en": "Many countries sent representatives to the UN meeting in New York.",
+            "role": "ext",
+            "zh": "许多国家派代表参加了在纽约举行的联合国会议。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌjuː ˈen/"
+    },
+    "topic": "society",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "un-": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不；无；非（构成否定或相反意义的词）",
+          "en": "not; the opposite of"
+        },
+        "sentences": [
+          {
+            "en": "The word \"unhappy\" begins with un-.",
+            "role": "basic",
+            "zh": "单词“unhappy”以 un- 开头。"
+          },
+          {
+            "en": "Adding un- to \"fair\" gives \"unfair\", which means not fair.",
+            "role": "ext",
+            "zh": "在“fair”前加 un- 得到“unfair”，意思是“不公平的”。"
+          }
+        ],
+        "pos": "prefix"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ʌn/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

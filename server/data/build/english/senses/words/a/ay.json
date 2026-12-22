@@ -1,0 +1,174 @@
+{
+  "ayatollah": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阿亚图拉（伊斯兰教什叶派的宗教领袖）",
+          "en": "a high-ranking religious leader in Shia Islam"
+        },
+        "sentences": [
+          {
+            "en": "The ayatollah spoke to the crowd after the prayer.",
+            "role": "basic",
+            "zh": "祈祷结束后，这位阿亚图拉向人群讲话。"
+          },
+          {
+            "en": "Many people traveled to the city to hear the ayatollah's sermon.",
+            "role": "ext",
+            "zh": "许多人前往这座城市聆听这位阿亚图拉的布道。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌaɪəˈtɒlə/",
+      "us": "/ˌaɪəˈtoʊlə/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ayatollahs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阿亚图拉们（伊斯兰教什叶派高级宗教领袖的尊称，ayatollah 的复数形式）",
+          "en": "plural of ayatollah: senior Shiite Muslim religious leaders"
+        },
+        "sentences": [
+          {
+            "en": "The ayatollahs are respected religious leaders in Shiite Islam.",
+            "role": "basic",
+            "zh": "阿亚图拉们是什叶派伊斯兰教中受人尊敬的宗教领袖。"
+          },
+          {
+            "en": "Several ayatollahs issued statements calling for calm after the protests.",
+            "role": "ext",
+            "zh": "抗议活动发生后，几位阿亚图拉发表声明，呼吁保持冷静。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɑːjəˈtɒləz/",
+      "us": "/ˌɑːjəˈtɑːləz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "aye": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "是；对；同意（用于英国英语方言或正式表决中）",
+          "en": "yes; used especially in British English dialects or in formal voting"
+        },
+        "sentences": [
+          {
+            "en": "Aye, that's right.",
+            "role": "basic",
+            "zh": "是的，没错。"
+          },
+          {
+            "en": "When the chairman asked whether the members agreed, most of them answered \"aye\".",
+            "role": "ext",
+            "zh": "当主席询问成员们是否同意时，他们中大多数人回答“赞成”。"
+          }
+        ],
+        "pos": "interj."
+      },
+      {
+        "meaning": {
+          "zh": "赞成票；投赞成票的人",
+          "en": "a vote in favor; a person who votes in favor"
+        },
+        "sentences": [
+          {
+            "en": "There were ten ayes and three noes.",
+            "role": "basic",
+            "zh": "有十票赞成，三票反对。"
+          },
+          {
+            "en": "The final count showed 120 ayes and 45 noes, so the proposal passed.",
+            "role": "ext",
+            "zh": "最终计票显示120票赞成、45票反对，因此提案获得通过。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/aɪ/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ayes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "赞成票；赞成者（aye 的复数）",
+          "en": "plural of aye: votes or people in favor"
+        },
+        "sentences": [
+          {
+            "en": "The ayes have it, so the plan is approved.",
+            "role": "basic",
+            "zh": "赞成票占多数，所以该计划通过了。"
+          },
+          {
+            "en": "After a short debate, the chair asked for the ayes and nays.",
+            "role": "ext",
+            "zh": "简短辩论后，主席要求统计赞成票和反对票。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈeɪz/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ayurvedic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "阿育吠陀的（一种起源于印度的传统医学体系）",
+          "en": "relating to Ayurveda, a traditional system of medicine from India"
+        },
+        "sentences": [
+          {
+            "en": "She uses ayurvedic medicine for minor health problems.",
+            "role": "basic",
+            "zh": "她用小病小痛时使用阿育吠陀药物。"
+          },
+          {
+            "en": "The clinic offers ayurvedic treatments that focus on diet, sleep, and herbal remedies.",
+            "role": "ext",
+            "zh": "这家诊所提供阿育吠陀疗法，重点关注饮食、睡眠和草药疗法。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɑːjʊərˈvedɪk/",
+      "us": "/ˌɑːjʊrˈvedɪk/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "sgml": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "标准通用标记语言（一种用于定义标记语言的国际标准）",
+          "en": "Standard Generalized Markup Language, an international standard for defining markup languages"
+        },
+        "sentences": [
+          {
+            "en": "SGML is a standard for describing the structure of documents.",
+            "role": "basic",
+            "zh": "SGML 是一种描述文档结构的标准。"
+          },
+          {
+            "en": "Although HTML is widely used today, it was originally developed using SGML rules.",
+            "role": "ext",
+            "zh": "尽管 HTML 如今被广泛使用，但它最初是依据 SGML 规则开发的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌes dʒiː em ˈel/"
+    },
+    "topic": "technology",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "sgt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "军士；警佐（sergeant 的书面缩写，用作头衔）",
+          "en": "written abbreviation for sergeant, used as a title"
+        },
+        "sentences": [
+          {
+            "en": "Sgt. Brown is in charge of the team.",
+            "role": "basic",
+            "zh": "布朗军士负责这个小组。"
+          },
+          {
+            "en": "The report was signed by Sgt. Miller after the morning patrol.",
+            "role": "ext",
+            "zh": "这份报告由米勒警佐在早间巡逻后签署。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌes dʒiː ˈtiː/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

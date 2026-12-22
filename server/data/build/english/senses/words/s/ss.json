@@ -1,0 +1,127 @@
+{
+  "s's": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "字母 s 的所有格形式，用于以 s 结尾的人名或名词后表示所属关系",
+          "en": "the possessive form of the letter s, used after a name or noun ending in s to show possession"
+        },
+        "sentences": [
+          {
+            "en": "This is James's book.",
+            "role": "basic",
+            "zh": "这是詹姆斯的书。"
+          },
+          {
+            "en": "The boss's office is on the second floor.",
+            "role": "ext",
+            "zh": "老板的办公室在二楼。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈesɪz/",
+      "us": "/ˈesəz/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ss": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "字母 S（大写 S 或小写 s）",
+          "en": "the letter S or s"
+        },
+        "sentences": [
+          {
+            "en": "The word \"sun\" starts with the letter S.",
+            "role": "basic",
+            "zh": "单词“sun”以字母 S 开头。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/es/"
+    },
+    "topic": "education",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ssh": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "安全外壳协议（Secure Shell 的缩写，用于安全远程登录和文件传输）",
+          "en": "Secure Shell, a network protocol used for secure remote login and file transfer"
+        },
+        "sentences": [
+          {
+            "en": "SSH lets you log in to a remote computer securely.",
+            "role": "basic",
+            "zh": "SSH 可以让你安全地登录远程计算机。"
+          },
+          {
+            "en": "The administrator used SSH to transfer the backup files to the server.",
+            "role": "ext",
+            "zh": "管理员使用 SSH 将备份文件传输到服务器。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌes es ˈeɪtʃ/"
+    },
+    "topic": "technology",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "s’s": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "名词所有格后缀，表示“……的”",
+          "en": "a suffix added to a noun to show possession or relationship"
+        },
+        "sentences": [
+          {
+            "en": "This is my sister's bag.",
+            "role": "basic",
+            "zh": "这是我姐姐的包。"
+          }
+        ],
+        "pos": "suffix"
+      },
+      {
+        "meaning": {
+          "zh": "is 或 has 的缩写形式",
+          "en": "a contraction of 'is' or 'has'"
+        },
+        "sentences": [
+          {
+            "en": "She's my friend.",
+            "role": "basic",
+            "zh": "她是我的朋友。"
+          }
+        ],
+        "pos": "contraction"
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/s/"
+    },
+    "topic": "education",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

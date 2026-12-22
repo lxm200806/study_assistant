@@ -1,0 +1,62 @@
+{
+  "suv": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "运动型多用途车（Sports Utility Vehicle）",
+          "en": "a large vehicle designed for carrying passengers and goods, often with four-wheel drive"
+        },
+        "sentences": [
+          {
+            "en": "They bought a new SUV for family trips.",
+            "role": "basic",
+            "zh": "他们买了一辆新的SUV用于家庭旅行。"
+          },
+          {
+            "en": "Because the road was muddy, we took the SUV instead of the small car.",
+            "role": "ext",
+            "zh": "因为道路泥泞，我们开了SUV而不是小汽车。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌes juː ˈviː/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "suvs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "运动型多用途汽车（SUV 的复数）",
+          "en": "sport utility vehicles; SUVs"
+        },
+        "sentences": [
+          {
+            "en": "Many families in the city drive SUVs.",
+            "role": "basic",
+            "zh": "这座城市里许多家庭开运动型多用途汽车。"
+          },
+          {
+            "en": "Because SUVs are larger and heavier, they often use more fuel than small cars.",
+            "role": "ext",
+            "zh": "由于运动型多用途汽车更大更重，它们通常比小型汽车耗油更多。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌes juː ˈviːz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

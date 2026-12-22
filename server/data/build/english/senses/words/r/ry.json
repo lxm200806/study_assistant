@@ -1,0 +1,58 @@
+{
+  "ryan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "瑞安（男子名）",
+          "en": "a male given name"
+        },
+        "sentences": [
+          {
+            "en": "Ryan is my new classmate.",
+            "role": "basic",
+            "zh": "瑞安是我的新同学。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈraɪən/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "rye": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "黑麦；黑麦粒",
+          "en": "a type of grain used to make flour and bread"
+        },
+        "sentences": [
+          {
+            "en": "This bread is made from rye.",
+            "role": "basic",
+            "zh": "这种面包是用黑麦做的。"
+          },
+          {
+            "en": "Farmers in this region often grow rye because it can survive cold winters.",
+            "role": "ext",
+            "zh": "这个地区的农民常种黑麦，因为它能熬过寒冷的冬天。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/raɪ/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  }
+}

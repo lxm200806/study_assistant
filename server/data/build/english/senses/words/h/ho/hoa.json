@@ -1,0 +1,640 @@
+{
+  "hoar-frost": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "白霜；霜",
+          "en": "a thin white layer of ice crystals that forms on cold surfaces, especially at night"
+        },
+        "sentences": [
+          {
+            "en": "The grass was covered with hoar-frost this morning.",
+            "role": "basic",
+            "zh": "今天早上草地上覆盖着一层白霜。"
+          },
+          {
+            "en": "As the sun rose, the hoar-frost on the roof began to melt and shine.",
+            "role": "ext",
+            "zh": "太阳升起时，屋顶上的白霜开始融化并闪闪发亮。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhɔː frɒst/",
+      "us": "/ˈhɔːr frɔːst/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hoard": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "囤积；贮藏",
+          "en": "to collect and store a large amount of something, often secretly"
+        },
+        "sentences": [
+          {
+            "en": "Squirrels hoard nuts for winter.",
+            "role": "basic",
+            "zh": "松鼠为过冬囤积坚果。"
+          },
+          {
+            "en": "During the crisis, some people began to hoard food and medicine.",
+            "role": "ext",
+            "zh": "危机期间，一些人开始囤积食物和药品。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/hɔːd/",
+      "us": "/hɔːrd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "hoarded": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "囤积的；贮藏的（hoard 的过去分词/过去式形式）",
+          "en": "stored or collected secretly in large amounts"
+        },
+        "sentences": [
+          {
+            "en": "The old man had hoarded many boxes of newspapers in his room.",
+            "role": "basic",
+            "zh": "那位老人在房间里囤积了许多箱报纸。"
+          },
+          {
+            "en": "During the shortage, people who had hoarded supplies were criticized for not sharing them.",
+            "role": "ext",
+            "zh": "物资短缺期间，囤积物资的人因不愿分享而受到批评。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhɔːdɪd/",
+      "us": "/ˈhoʊrdɪd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hoarder": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "囤积者；有囤积癖的人",
+          "en": "a person who collects and keeps too many things and finds it hard to throw them away"
+        },
+        "sentences": [
+          {
+            "en": "My uncle is a hoarder who never throws anything away.",
+            "role": "basic",
+            "zh": "我叔叔是个囤积者，什么都不肯扔。"
+          },
+          {
+            "en": "The council sent a specialist to help the hoarder clear the crowded rooms safely.",
+            "role": "ext",
+            "zh": "市政委员会派了一名专家，帮助这位囤积者安全地清理拥挤的房间。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhɔːdə(r)/",
+      "us": "/ˈhɔːrdər/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hoarders": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "囤积者；大量囤积物品的人",
+          "en": "a person who collects and keeps large amounts of things, often more than they need"
+        },
+        "sentences": [
+          {
+            "en": "Hoarders often find it hard to throw things away.",
+            "role": "basic",
+            "zh": "囤积者常常觉得很难把东西扔掉。"
+          },
+          {
+            "en": "Some hoarders keep old newspapers and boxes for years because they believe they might need them someday.",
+            "role": "ext",
+            "zh": "有些囤积者会把旧报纸和箱子保留多年，因为他们觉得将来可能会用得上。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhɔːdə(r)/",
+      "us": "/ˈhɔːrdər/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hoarding": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "囤积；囤积行为",
+          "en": "the act of collecting and storing a large amount of something, often secretly or for future use"
+        },
+        "sentences": [
+          {
+            "en": "Hoarding food can be a problem if it goes bad.",
+            "role": "basic",
+            "zh": "囤积食物如果变质了，可能会成为问题。"
+          },
+          {
+            "en": "During the crisis, hoarding of basic supplies made it harder for others to buy what they needed.",
+            "role": "ext",
+            "zh": "危机期间，囤积基本物资使其他人更难买到所需物品。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhɔːdɪŋ/",
+      "us": "/ˈhɔːrdɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hoardings": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指路边的）广告牌（hoarding 的复数）",
+          "en": "large boards, especially beside roads, used for displaying advertisements"
+        },
+        "sentences": [
+          {
+            "en": "There are many hoardings along the road.",
+            "role": "basic",
+            "zh": "路边有很多广告牌。"
+          },
+          {
+            "en": "The company put up new hoardings around the building site to advertise its products.",
+            "role": "ext",
+            "zh": "这家公司在建筑工地周围竖起了新的广告牌来宣传产品。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhɔːdɪŋz/",
+      "us": "/ˈhɔːrdɪŋz/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hoards": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "贮藏物；囤积的财富或贵重物品（hoard 的复数）",
+          "en": "large amounts of something valuable that are stored or hidden away"
+        },
+        "sentences": [
+          {
+            "en": "The old man kept hoards of coins in his house.",
+            "role": "basic",
+            "zh": "那位老人在家里存放着大量硬币。"
+          },
+          {
+            "en": "During the crisis, people built up hoards of food and medicine.",
+            "role": "ext",
+            "zh": "危机期间，人们囤积了大量食物和药品。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/hɔːdz/",
+      "us": "/hɔːrdz/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hoarfrost": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "白霜",
+          "en": "a thin white layer of ice crystals that forms on cold surfaces, especially at night"
+        },
+        "sentences": [
+          {
+            "en": "The grass was covered with hoarfrost this morning.",
+            "role": "basic",
+            "zh": "今天早上草地上覆盖着一层白霜。"
+          },
+          {
+            "en": "As the sun rose, the hoarfrost on the fence began to melt and sparkle.",
+            "role": "ext",
+            "zh": "太阳升起时，篱笆上的白霜开始融化并闪闪发光。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhɔːfrɒst/",
+      "us": "/ˈhɔːrfrɔːst/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hoarse": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "嘶哑的；声音粗糙的",
+          "en": "having a rough voice, often because of a sore throat or shouting"
+        },
+        "sentences": [
+          {
+            "en": "A cold made her voice hoarse.",
+            "role": "basic",
+            "zh": "感冒使她的声音变得嘶哑。"
+          },
+          {
+            "en": "After cheering at the match all afternoon, he was hoarse for two days.",
+            "role": "ext",
+            "zh": "在比赛中欢呼了一下午后，他嗓子哑了两天。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/hɔːs/",
+      "us": "/hɔːrs/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "hoarsely": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "嘶哑地；沙哑地",
+          "en": "in a rough, harsh voice, especially because of a sore throat or strong emotion"
+        },
+        "sentences": [
+          {
+            "en": "He spoke hoarsely because he had a bad cold.",
+            "role": "basic",
+            "zh": "他因为重感冒，说话声音嘶哑。"
+          },
+          {
+            "en": "After shouting for help for nearly an hour, she could only whisper hoarsely.",
+            "role": "ext",
+            "zh": "呼救将近一个小时后，她只能沙哑地低声说话。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhɔːsli/",
+      "us": "/ˈhɔːrsli/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hoarseness": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "嘶哑；声音沙哑",
+          "en": "the condition of having a rough or harsh voice, often caused by illness or strain"
+        },
+        "sentences": [
+          {
+            "en": "Hoarseness can make it hard to speak clearly.",
+            "role": "basic",
+            "zh": "声音嘶哑会让人难以清楚说话。"
+          },
+          {
+            "en": "After shouting at the concert, she suffered from hoarseness for several days.",
+            "role": "ext",
+            "zh": "在音乐会上大喊之后，她声音嘶哑了好几天。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhɔːsnəs/",
+      "us": "/ˈhɔːrsnəs/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hoarser": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（声音）更嘶哑的；更沙哑的",
+          "en": "more hoarse; having a rougher or more strained voice than before"
+        },
+        "sentences": [
+          {
+            "en": "After shouting at the game, his voice became hoarser.",
+            "role": "basic",
+            "zh": "比赛时大喊之后，他的声音变得更嘶哑了。"
+          },
+          {
+            "en": "By the end of the long lecture, the teacher's voice grew hoarser and hoarser, so she had to pause for water.",
+            "role": "ext",
+            "zh": "那场长时间的讲座结束时，老师的声音越来越嘶哑，只好停下来喝水。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhɔːsə(r)/",
+      "us": "/ˈhɔːrsər/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hoarsest": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最嘶哑的（hoarse 的最高级）",
+          "en": "superlative of hoarse; having the most harsh, rough voice or sound"
+        },
+        "sentences": [
+          {
+            "en": "After shouting at the match, his voice was the hoarsest it had ever been.",
+            "role": "basic",
+            "zh": "在比赛上大喊之后，他的声音比以往任何时候都更嘶哑。"
+          },
+          {
+            "en": "Of all the singers on stage, the one who had been ill sounded the hoarsest, yet the audience still cheered.",
+            "role": "ext",
+            "zh": "舞台上所有歌手中，那位生过病的歌手声音最嘶哑，但观众仍然欢呼。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhɔːsɪst/",
+      "us": "/ˈhɔːrsɪst/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hoary": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "灰白的；须发斑白的",
+          "en": "grey or white, especially because of age; having grey or white hair"
+        },
+        "sentences": [
+          {
+            "en": "The old man had a hoary beard.",
+            "role": "basic",
+            "zh": "那位老人留着灰白的胡子。"
+          },
+          {
+            "en": "The hoary old sailor told stories of storms and distant islands.",
+            "role": "ext",
+            "zh": "那位须发斑白的老水手讲述着风暴和遥远岛屿的故事。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈhɔːri/"
+    },
+    "topic": "daily",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hoatzin": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "麝雉（一种生活在南美洲的鸟）",
+          "en": "a tropical bird of South America with a crest and a strong smell"
+        },
+        "sentences": [
+          {
+            "en": "The hoatzin lives near rivers in South America.",
+            "role": "basic",
+            "zh": "麝雉生活在南美洲的河流附近。"
+          },
+          {
+            "en": "Young hoatzins use claws on their wings to climb branches and avoid predators.",
+            "role": "ext",
+            "zh": "幼年麝雉会用翅膀上的爪子攀爬树枝，以躲避捕食者。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈwɑːtsɪn/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hoax": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "骗局；恶作剧",
+          "en": "a trick or false story intended to deceive people"
+        },
+        "sentences": [
+          {
+            "en": "The story about the monster was a hoax.",
+            "role": "basic",
+            "zh": "那个关于怪物的故事是个骗局。"
+          },
+          {
+            "en": "Police warned that the online hoax could trick people into giving away their bank details.",
+            "role": "ext",
+            "zh": "警方警告说，这个网络骗局可能会诱骗人们泄露银行信息。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "愚弄；欺骗",
+          "en": "to deceive someone by making them believe something false"
+        },
+        "sentences": [
+          {
+            "en": "They hoaxed the whole town with a fake news report.",
+            "role": "basic",
+            "zh": "他们用一则假新闻报道愚弄了整个镇子。"
+          },
+          {
+            "en": "The caller tried to hoax the elderly woman by pretending to be her grandson.",
+            "role": "ext",
+            "zh": "打电话的人假装是那位老妇人的孙子，试图欺骗她。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/həʊks/",
+      "us": "/hoʊks/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hoaxer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "恶作剧者；骗子",
+          "en": "a person who tricks people by making them believe something false"
+        },
+        "sentences": [
+          {
+            "en": "The hoaxer sent a fake message to the whole class.",
+            "role": "basic",
+            "zh": "那个恶作剧者给全班发了一条假消息。"
+          },
+          {
+            "en": "Police warned that the hoaxer could face serious charges for spreading false information online.",
+            "role": "ext",
+            "zh": "警方警告说，这名骗子可能因在网上传播虚假信息而面临严重指控。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhəʊksə(r)/",
+      "us": "/ˈhoʊksər/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hoaxers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "恶作剧者；造谣者；骗局制造者",
+          "en": "people who play tricks or create hoaxes to deceive others"
+        },
+        "sentences": [
+          {
+            "en": "The hoaxers sent a fake email to the whole school.",
+            "role": "basic",
+            "zh": "那些恶作剧者给全校发了一封假邮件。"
+          },
+          {
+            "en": "Police are trying to find the hoaxers who made the false bomb threat.",
+            "role": "ext",
+            "zh": "警方正在努力寻找制造虚假炸弹威胁的恶作剧者。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhəʊksəz/",
+      "us": "/ˈhoʊksərz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hoaxes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "骗局；恶作剧；假消息",
+          "en": "a trick or false story intended to deceive people"
+        },
+        "sentences": [
+          {
+            "en": "The story about the giant snake was one of many hoaxes online.",
+            "role": "basic",
+            "zh": "关于巨蛇的故事是网上众多骗局之一。"
+          },
+          {
+            "en": "Officials warned that hoaxes about the missing child could waste police time and upset the family.",
+            "role": "ext",
+            "zh": "官员警告说，关于失踪儿童的假消息可能浪费警方时间并让家属不安。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/həʊks/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

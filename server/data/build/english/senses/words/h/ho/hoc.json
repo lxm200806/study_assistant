@@ -1,0 +1,177 @@
+{
+  "hock": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指猪的）腿肉；跗关节",
+          "en": "the joint in the middle of an animal's back leg; a cut of meat from an animal's leg, especially a pig's"
+        },
+        "sentences": [
+          {
+            "en": "She bought a hock of pork for dinner.",
+            "role": "basic",
+            "zh": "她买了一块猪腿肉做晚饭。"
+          },
+          {
+            "en": "The horse injured its hock during the race.",
+            "role": "ext",
+            "zh": "那匹马在比赛中伤了跗关节。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "负债的；欠债的",
+          "en": "in debt; owing money"
+        },
+        "sentences": [
+          {
+            "en": "He is hock to the bank for a large sum.",
+            "role": "basic",
+            "zh": "他欠银行一大笔钱。"
+          },
+          {
+            "en": "After the failed business, the family was deeply hock to several lenders.",
+            "role": "ext",
+            "zh": "生意失败后，这家人欠了好几个放贷人很多钱。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/hɒk/",
+      "us": "/hɑk/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hockey": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "曲棍球；冰球",
+          "en": "a team game played with curved sticks and a ball or puck"
+        },
+        "sentences": [
+          {
+            "en": "They play hockey on the ice.",
+            "role": "basic",
+            "zh": "他们在冰上打冰球。"
+          },
+          {
+            "en": "Making hockey facilities more accessible could encourage greater participation in team sports among young people.",
+            "role": "ext",
+            "zh": "让曲棍球设施更便于使用，可以鼓励更多年轻人参加团队运动。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhɒki/",
+      "us": "/ˈhɑːki/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "hocks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（动物，尤指马的）跗关节；踝关节",
+          "en": "the joint between the lower leg and the foot in an animal, especially a horse"
+        },
+        "sentences": [
+          {
+            "en": "The horse hurt one of its hocks.",
+            "role": "basic",
+            "zh": "这匹马伤了一处跗关节。"
+          },
+          {
+            "en": "The vet examined the horse's hocks carefully before the race.",
+            "role": "ext",
+            "zh": "兽医在比赛前仔细检查了这匹马的跗关节。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/hɒks/",
+      "us": "/hɑːks/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hocky": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "曲棍球",
+          "en": "a team sport played on ice or grass in which players use curved sticks to hit a ball or puck"
+        },
+        "sentences": [
+          {
+            "en": "My brother plays hockey after school.",
+            "role": "basic",
+            "zh": "我哥哥放学后打曲棍球。"
+          },
+          {
+            "en": "The hockey team practiced passing the puck for an hour before the match.",
+            "role": "ext",
+            "zh": "这支曲棍球队在比赛前练习了一个小时的传球。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈhɒki/",
+      "us": "/ˈhɑːki/"
+    },
+    "topic": "sport",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "hocus-pocus": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "故弄玄虚的话；骗人的把戏",
+          "en": "words or actions intended to trick people or make something seem mysterious"
+        },
+        "sentences": [
+          {
+            "en": "The magician's hocus-pocus amazed the children.",
+            "role": "basic",
+            "zh": "魔术师的花招让孩子们惊叹不已。"
+          },
+          {
+            "en": "The salesman's hocus-pocus convinced few customers, and most of them asked for real evidence.",
+            "role": "ext",
+            "zh": "那个推销员的骗人把戏没能说服多少顾客，大多数人要求拿出真凭实据。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌhəʊkəs ˈpəʊkəs/",
+      "us": "/ˌhoʊkəs ˈpoʊkəs/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

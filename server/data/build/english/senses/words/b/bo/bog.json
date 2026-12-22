@@ -1,0 +1,607 @@
+{
+  "bog": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "沼泽；泥塘",
+          "en": "an area of soft, wet ground"
+        },
+        "sentences": [
+          {
+            "en": "The horse sank into the deep bog.",
+            "role": "basic",
+            "zh": "那匹马陷进了深深的沼泽里。"
+          },
+          {
+            "en": "Many rare plants grow in the bog, where the ground is always wet.",
+            "role": "ext",
+            "zh": "许多稀有植物生长在这片泥塘里，那里的地面总是湿漉漉的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bɒɡ/",
+      "us": "/bɑːɡ/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "bog-standard": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "普通的；毫无特色的；标准配置的",
+          "en": "ordinary and not special or impressive; standard and basic"
+        },
+        "sentences": [
+          {
+            "en": "We stayed in a bog-standard hotel near the station.",
+            "role": "basic",
+            "zh": "我们住在车站附近一家很普通的酒店。"
+          },
+          {
+            "en": "The company replaced its bog-standard laptops with faster models for the design team.",
+            "role": "ext",
+            "zh": "公司为设计团队把那些普通配置的笔记本电脑换成了更快的型号。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌbɒɡ ˈstændəd/",
+      "us": "/ˌbɑːɡ ˈstændərd/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bogey": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "令人担忧或害怕的事物；让人头疼的问题",
+          "en": "something that causes worry or fear; a problem that is difficult to deal with"
+        },
+        "sentences": [
+          {
+            "en": "The exam is a bogey for many students.",
+            "role": "basic",
+            "zh": "这场考试让许多学生感到头疼。"
+          },
+          {
+            "en": "For the new manager, staff turnover has become a real bogey.",
+            "role": "ext",
+            "zh": "对新经理来说，员工流失已经成了一个真正令人头疼的问题。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "（高尔夫球）比标准杆多一杆的成绩",
+          "en": "(in golf) a score of one stroke over par on a hole"
+        },
+        "sentences": [
+          {
+            "en": "He made a bogey on the last hole.",
+            "role": "basic",
+            "zh": "他在最后一个洞打出了比标准杆多一杆的成绩。"
+          },
+          {
+            "en": "Despite a bogey at the ninth, she finished the round under par.",
+            "role": "ext",
+            "zh": "尽管在第九洞打出柏忌，她仍以低于标准杆的成绩结束了这一轮。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊɡi/",
+      "us": "/ˈboʊɡi/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bogeyman": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（用来吓唬孩子的）鬼怪，妖怪；令人恐惧的人或事物",
+          "en": "an imaginary frightening creature used to scare children; a person or thing that people fear"
+        },
+        "sentences": [
+          {
+            "en": "The story says a bogeyman lives under the old bridge.",
+            "role": "basic",
+            "zh": "故事里说，那座旧桥下住着一个妖怪。"
+          },
+          {
+            "en": "For many small businesses, rising costs have become a bogeyman they cannot ignore.",
+            "role": "ext",
+            "zh": "对许多小企业来说，不断上涨的成本已经成了他们无法忽视的可怕威胁。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊɡimæn/",
+      "us": "/ˈboʊɡimæn/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bogeymen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "妖怪；吓唬人的东西（bogeyman 的复数）",
+          "en": "imaginary monsters used to frighten people, especially children; things that people fear"
+        },
+        "sentences": [
+          {
+            "en": "The children were afraid of bogeymen in the dark.",
+            "role": "basic",
+            "zh": "孩子们害怕黑暗中的妖怪。"
+          },
+          {
+            "en": "In many cultures, bogeymen are used to warn children not to go out alone at night.",
+            "role": "ext",
+            "zh": "在许多文化中，人们用妖怪来警告孩子晚上不要独自外出。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊɡimənz/",
+      "us": "/ˈboʊɡimənz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bogeys": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（高尔夫）高于标准杆一杆的成绩（bogey 的复数）",
+          "en": "scores in golf that are one stroke over par (plural of bogey)"
+        },
+        "sentences": [
+          {
+            "en": "He made two bogeys on the back nine.",
+            "role": "basic",
+            "zh": "他在后九洞打出了两个柏忌。"
+          },
+          {
+            "en": "Despite a few bogeys early in the round, she finished with a respectable score.",
+            "role": "ext",
+            "zh": "尽管这一轮开局出现了几个柏忌，她最终还是取得了不错的成绩。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "妖怪；可怕的东西（bogey 的复数，非正式）",
+          "en": "imaginary frightening creatures or things (plural of bogey, informal)"
+        },
+        "sentences": [
+          {
+            "en": "The children were afraid of bogeys in the dark.",
+            "role": "basic",
+            "zh": "孩子们害怕黑暗中的妖怪。"
+          },
+          {
+            "en": "In the story, the villagers believed that bogeys lived in the old forest.",
+            "role": "ext",
+            "zh": "故事中，村民们相信老林子里住着妖怪。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊɡiːz/",
+      "us": "/ˈboʊɡiːz/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bogged": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "陷入泥沼的；陷入困境的",
+          "en": "stuck in mud or in a difficult situation"
+        },
+        "sentences": [
+          {
+            "en": "The truck was bogged in the mud.",
+            "role": "basic",
+            "zh": "那辆卡车陷在泥里了。"
+          },
+          {
+            "en": "The project got bogged down in paperwork and missed its deadline.",
+            "role": "ext",
+            "zh": "这个项目因文书工作而陷入停滞，错过了截止日期。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "（使）陷入泥沼；（使）陷入困境",
+          "en": "to become or cause to become stuck in mud or difficulty"
+        },
+        "sentences": [
+          {
+            "en": "The car bogged down in the wet field.",
+            "role": "basic",
+            "zh": "汽车在湿地里陷住了。"
+          },
+          {
+            "en": "Heavy rain bogged the rescue team down and slowed their progress.",
+            "role": "ext",
+            "zh": "大雨使救援队陷入困境，拖慢了他们的进度。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bɒɡd/",
+      "us": "/bɑːɡd/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bogging": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "陷入泥沼；使陷入泥沼；（因泥泞而）受阻",
+          "en": "getting stuck in mud or bog; causing something to become stuck in mud"
+        },
+        "sentences": [
+          {
+            "en": "The truck is bogging down in the wet field.",
+            "role": "basic",
+            "zh": "卡车正在潮湿的田地里陷进泥里。"
+          },
+          {
+            "en": "Heavy rain kept bogging the rescue vehicles down, so the team had to use ropes and boards to reach the village.",
+            "role": "ext",
+            "zh": "大雨不断让救援车辆陷入泥中，因此救援队不得不用绳索和木板才能到达村庄。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒɡɪŋ/",
+      "us": "/ˈbɑːɡɪŋ/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boggle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（使）难以理解；（使）吃惊",
+          "en": "to confuse or astonish someone; to be unable to understand or believe something"
+        },
+        "sentences": [
+          {
+            "en": "The number of stars in the sky boggles my mind.",
+            "role": "basic",
+            "zh": "天上的星星数量让我难以想象。"
+          },
+          {
+            "en": "It boggles the imagination to think how people built such a huge structure without modern machines.",
+            "role": "ext",
+            "zh": "想到人们在没有现代机器的情况下建造了如此巨大的建筑，真令人难以想象。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒɡl/",
+      "us": "/ˈbɑːɡl/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boggled": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使困惑，使迷惑不解",
+          "en": "to confuse or surprise someone greatly"
+        },
+        "sentences": [
+          {
+            "en": "The strange question boggled my mind.",
+            "role": "basic",
+            "zh": "这个奇怪的问题让我大惑不解。"
+          },
+          {
+            "en": "The amount of paperwork involved in the application boggled everyone at the meeting.",
+            "role": "ext",
+            "zh": "申请过程中涉及的文书数量让会上所有人都感到困惑。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒɡld/",
+      "us": "/ˈbɑːɡld/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boggles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（非正式）使困惑，使迷惑；令人难以理解",
+          "en": "to confuse or surprise someone greatly; to be difficult to understand"
+        },
+        "sentences": [
+          {
+            "en": "The size of the old castle boggles my mind.",
+            "role": "basic",
+            "zh": "这座古老城堡的规模让我惊叹不已。"
+          },
+          {
+            "en": "It boggles the imagination to think how people built such a huge structure without modern machines.",
+            "role": "ext",
+            "zh": "想到人们在没有现代机器的情况下建造出如此巨大的建筑，真令人难以想象。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒɡlz/",
+      "us": "/ˈbɑːɡlz/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boggling": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（非正式）令人难以置信的，令人吃惊的；常用于 mind-boggling 等搭配",
+          "en": "informal: extremely surprising or difficult to believe; often used in phrases such as mind-boggling"
+        },
+        "sentences": [
+          {
+            "en": "The number of stars in the sky is boggling.",
+            "role": "basic",
+            "zh": "天空中的星星数量多得令人难以置信。"
+          },
+          {
+            "en": "The speed of modern technology is truly boggling to older generations.",
+            "role": "ext",
+            "zh": "现代科技的发展速度对老一辈人来说确实令人瞠目结舌。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒɡlɪŋ/",
+      "us": "/ˈbɑːɡlɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "boggy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（地面）泥泞的，沼泽般的",
+          "en": "soft and wet, like a bog; marshy"
+        },
+        "sentences": [
+          {
+            "en": "The ground near the river is boggy.",
+            "role": "basic",
+            "zh": "河边的地面很泥泞。"
+          },
+          {
+            "en": "After the heavy rain, the path became so boggy that we had to walk around it.",
+            "role": "ext",
+            "zh": "大雨过后，小路变得非常泥泞，我们只好绕道而行。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbɒɡi/",
+      "us": "/ˈbɔːɡi/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bogies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鬼怪；妖怪（bogey 的复数）",
+          "en": "plural of bogey: imaginary evil spirits or monsters, especially in children's stories"
+        },
+        "sentences": [
+          {
+            "en": "The children were afraid of bogies in the dark.",
+            "role": "basic",
+            "zh": "孩子们害怕黑暗中的鬼怪。"
+          },
+          {
+            "en": "In old stories, bogies were often used to frighten children into good behavior.",
+            "role": "ext",
+            "zh": "在古老的故事里，鬼怪常被用来吓唬孩子，让他们乖乖听话。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊɡiz/",
+      "us": "/ˈboʊɡiz/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bogs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "沼泽；泥沼（bog 的复数）",
+          "en": "areas of soft, wet ground; marshes (plural of bog)"
+        },
+        "sentences": [
+          {
+            "en": "The sheep got stuck in the bogs.",
+            "role": "basic",
+            "zh": "羊陷进了沼泽里。"
+          },
+          {
+            "en": "Many rare plants grow in the bogs of northern Europe.",
+            "role": "ext",
+            "zh": "许多稀有植物生长在北欧的沼泽中。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "使陷入泥沼；使停滞（bog 的第三人称单数）",
+          "en": "makes something sink or become stuck in mud; slows something down (third-person singular of bog)"
+        },
+        "sentences": [
+          {
+            "en": "The heavy rain bogs the road down.",
+            "role": "basic",
+            "zh": "大雨使道路变得泥泞难行。"
+          },
+          {
+            "en": "Too much paperwork bogs the whole process down.",
+            "role": "ext",
+            "zh": "过多的文书工作使整个流程停滞不前。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/bɒɡz/",
+      "us": "/bɑːɡz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bogus": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "伪造的；假的；假冒的",
+          "en": "not real, genuine, or true; counterfeit or fraudulent"
+        },
+        "sentences": [
+          {
+            "en": "The man used a bogus name.",
+            "role": "basic",
+            "zh": "那个男人用了一个假名字。"
+          },
+          {
+            "en": "Police warned residents about bogus charity collectors asking for donations.",
+            "role": "ext",
+            "zh": "警方提醒居民警惕假借慈善名义募捐的骗子。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊɡəs/",
+      "us": "/ˈboʊɡəs/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "bogy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "幽灵；妖怪（尤指吓唬小孩的鬼怪）",
+          "en": "a ghost or frightening imaginary creature, especially one used to scare children"
+        },
+        "sentences": [
+          {
+            "en": "The old story says a bogy lives in the dark forest.",
+            "role": "basic",
+            "zh": "这个古老的故事说，黑暗的森林里住着一个妖怪。"
+          },
+          {
+            "en": "When I was a child, my uncle used to tell me that a bogy would come if I stayed up too late.",
+            "role": "ext",
+            "zh": "我小时候，叔叔常告诉我，如果我太晚不睡，就会有妖怪来。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbəʊɡi/",
+      "us": "/ˈboʊɡi/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

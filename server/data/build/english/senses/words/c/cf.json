@@ -1,0 +1,153 @@
+{
+  "cf.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "参见；比较",
+          "en": "used to tell readers to compare or see another item"
+        },
+        "sentences": [
+          {
+            "en": "See page 12, cf. the note at the bottom.",
+            "role": "basic",
+            "zh": "参见第12页，并比较页底的注释。"
+          },
+          {
+            "en": "The report gives two figures for the same period; cf. Table 3 for the earlier data.",
+            "role": "ext",
+            "zh": "报告给出了同一时期的两个数字；较早的数据请参见表3。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsiː ˈef/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cfc": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "氯氟烃（chlorofluorocarbon 的缩写）",
+          "en": "abbreviation for chlorofluorocarbon, a chemical compound formerly used in refrigerants and aerosols"
+        },
+        "sentences": [
+          {
+            "en": "CFCs can damage the ozone layer.",
+            "role": "basic",
+            "zh": "氯氟烃会破坏臭氧层。"
+          },
+          {
+            "en": "Many countries have banned CFCs in refrigerators and spray cans to protect the environment.",
+            "role": "ext",
+            "zh": "为了保护环境，许多国家已禁止在冰箱和喷雾罐中使用氯氟烃。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsiː ef ˈsiː/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cfcs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "氯氟烃（一类人造化学物质，曾广泛用于制冷剂、发泡剂和推进剂，会破坏臭氧层）",
+          "en": "chlorofluorocarbons; man-made chemicals formerly used in refrigerants, foams, and propellants that damage the ozone layer"
+        },
+        "sentences": [
+          {
+            "en": "CFCs are harmful to the ozone layer.",
+            "role": "basic",
+            "zh": "氯氟烃对臭氧层有害。"
+          },
+          {
+            "en": "Many countries have banned CFCs in refrigerators and spray cans to protect the ozone layer.",
+            "role": "ext",
+            "zh": "许多国家已禁止在冰箱和喷雾罐中使用氯氟烃，以保护臭氧层。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsiː ef ˈsiːz/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cfr": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "成本加运费（价）",
+          "en": "cost and freight"
+        },
+        "sentences": [
+          {
+            "en": "The price is quoted CFR Shanghai.",
+            "role": "basic",
+            "zh": "该价格报的是成本加运费至上海价。"
+          },
+          {
+            "en": "Under CFR terms, the seller pays the freight to the named port, but the buyer bears the risk after shipment.",
+            "role": "ext",
+            "zh": "在成本加运费条件下，卖方支付至指定港口的运费，但货物装运后的风险由买方承担。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌsiː ef ˈɑː(r)/",
+      "us": "/ˌsiː ef ˈɑːr/"
+    },
+    "topic": "economy",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "cfs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "慢性疲劳综合征",
+          "en": "chronic fatigue syndrome; a long-term illness marked by severe tiredness"
+        },
+        "sentences": [
+          {
+            "en": "CFS can make people feel very tired for a long time.",
+            "role": "basic",
+            "zh": "慢性疲劳综合征会让人长时间感到非常疲倦。"
+          },
+          {
+            "en": "Doctors are still trying to understand the causes of CFS and how to help patients manage it.",
+            "role": "ext",
+            "zh": "医生仍在努力了解慢性疲劳综合征的病因，以及如何帮助患者应对这种疾病。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌsiː ef ˈes/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

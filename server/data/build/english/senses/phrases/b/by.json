@@ -1,0 +1,3506 @@
+{
+  "by (ship/plane/bus/train )": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乘坐（轮船、飞机、公共汽车、火车）",
+          "en": "traveling by ship, plane, bus, or train"
+        },
+        "sentences": [
+          {
+            "en": "We went to the island by ship.",
+            "role": "basic",
+            "zh": "我们乘船去了那个岛。"
+          },
+          {
+            "en": "She usually goes to work by bus, but today she went by train because of the rain.",
+            "role": "ext",
+            "zh": "她通常乘公共汽车上班，但今天因为下雨她乘火车去了。"
+          }
+        ],
+        "pos": "prep."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by 2025": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "到2025年（为止）",
+          "en": "not later than the year 2025"
+        },
+        "sentences": [
+          {
+            "en": "The new library will open by 2025.",
+            "role": "basic",
+            "zh": "新图书馆将在2025年前开放。"
+          },
+          {
+            "en": "By 2025, the company hopes to reduce its energy use by half.",
+            "role": "ext",
+            "zh": "到2025年，这家公司希望将其能源使用量减少一半。"
+          }
+        ],
+        "pos": "prep."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ ˈtwenti ˈtwenti faɪv/"
+    },
+    "topic": "society",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by a lake": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在湖边；靠近湖边",
+          "en": "near or beside a lake"
+        },
+        "sentences": [
+          {
+            "en": "We had a picnic by a lake.",
+            "role": "basic",
+            "zh": "我们在湖边野餐。"
+          },
+          {
+            "en": "They built a small cabin by a lake and spent their summers there.",
+            "role": "ext",
+            "zh": "他们在湖边建了一座小木屋，并在那里度过夏天。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ ə leɪk/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by a tree": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在树旁",
+          "en": "near or beside a tree"
+        },
+        "sentences": [
+          {
+            "en": "The dog is sleeping by a tree.",
+            "role": "basic",
+            "zh": "那只狗正在树旁睡觉。"
+          },
+          {
+            "en": "We stopped by a tree to rest after walking for an hour.",
+            "role": "ext",
+            "zh": "走了一个小时后，我们在一棵树旁停下来休息。"
+          }
+        ],
+        "pos": "prep. phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ ə triː/",
+      "us": "/baɪ ə tri/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by accident": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "偶然地；意外地",
+          "en": "in a way that is not planned or intended; by chance"
+        },
+        "sentences": [
+          {
+            "en": "I found the old photo by accident while cleaning the room.",
+            "role": "basic",
+            "zh": "我在打扫房间时偶然发现了那张旧照片。"
+          },
+          {
+            "en": "She discovered the secret by accident, not by design.",
+            "role": "ext",
+            "zh": "她意外地发现了这个秘密，并非有意为之。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ ˈæksɪdənt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "book:mse-ket"
+  },
+  "by air": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乘飞机；通过航空",
+          "en": "traveling or being sent by plane"
+        },
+        "sentences": [
+          {
+            "en": "We talked about by air at school.",
+            "role": "basic"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ eə(r)/",
+      "us": "/baɪ er/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "book:mse-pet"
+  },
+  "by air / plane": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乘飞机；航空",
+          "en": "traveling by airplane"
+        },
+        "sentences": [
+          {
+            "en": "We will go to Beijing by air.",
+            "role": "basic",
+            "zh": "我们将乘飞机去北京。"
+          },
+          {
+            "en": "Sending the package by plane is faster but more expensive.",
+            "role": "ext",
+            "zh": "用飞机寄这个包裹更快，但更贵。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ eə(r) pleɪn/",
+      "us": "/baɪ er pleɪn/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by all appearances": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "从种种迹象看；看来；显然",
+          "en": "judging from what can be seen or observed; apparently"
+        },
+        "sentences": [
+          {
+            "en": "By all appearances, the old man is very happy.",
+            "role": "basic",
+            "zh": "从种种迹象看，这位老人非常开心。"
+          },
+          {
+            "en": "By all appearances, the company is doing well, but its debts are growing quietly.",
+            "role": "ext",
+            "zh": "从表面迹象看，这家公司经营良好，但它的债务正在悄然增加。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ ɔːl əˈpɪərənsɪz/",
+      "us": "/baɪ ɔːl əˈpɪrənsɪz/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by all means": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "当然可以；请便；务必",
+          "en": "used to give permission or agree politely; also used to mean 'certainly' or 'in every possible way'"
+        },
+        "sentences": [
+          {
+            "en": "By all means, take a seat.",
+            "role": "basic",
+            "zh": "当然可以，请坐。"
+          },
+          {
+            "en": "If you need to borrow my notes, by all means do so.",
+            "role": "ext",
+            "zh": "如果你需要借我的笔记，尽管拿去用。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ ɔːl miːnz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by alternative payment methods": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "通过其他支付方式",
+          "en": "by using payment methods other than the usual or main one"
+        },
+        "sentences": [
+          {
+            "en": "You can pay by alternative payment methods, such as a bank transfer.",
+            "role": "basic",
+            "zh": "你可以通过其他支付方式付款，比如银行转账。"
+          },
+          {
+            "en": "Customers who cannot use a credit card may still complete the order by alternative payment methods.",
+            "role": "ext",
+            "zh": "无法使用信用卡的顾客仍可通过其他支付方式完成订单。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ ɔːlˈtɜːnətɪv ˈpeɪmənt ˈmeθədz/",
+      "us": "/baɪ ɔːlˈtɜːrnətɪv ˈpeɪmənt ˈmeθədz/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by and by": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "不久；过一会儿",
+          "en": "before long; after a short time"
+        },
+        "sentences": [
+          {
+            "en": "By and by, the rain stopped and we went outside.",
+            "role": "basic",
+            "zh": "不久，雨停了，我们出去了。"
+          },
+          {
+            "en": "Don't worry about the results now; by and by, everything will become clear.",
+            "role": "ext",
+            "zh": "现在别担心结果；过一段时间，一切都会明朗起来。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ ænd baɪ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by and large": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "大体上；总的来说",
+          "en": "generally; on the whole"
+        },
+        "sentences": [
+          {
+            "en": "By and large, the students like the new teacher.",
+            "role": "basic",
+            "zh": "总的来说，学生们喜欢这位新老师。"
+          },
+          {
+            "en": "By and large, the project has been successful, although there were a few problems at the beginning.",
+            "role": "ext",
+            "zh": "总的来说，这个项目是成功的，尽管开始时有一些问题。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ ænd lɑːdʒ/",
+      "us": "/baɪ ænd lɑːrdʒ/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by answering": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "通过回答；以回答的方式",
+          "en": "by giving an answer or response"
+        },
+        "sentences": [
+          {
+            "en": "She got the job by answering the questions well.",
+            "role": "basic",
+            "zh": "她通过很好地回答问题得到了这份工作。"
+          },
+          {
+            "en": "By answering every email promptly, he built a reputation for reliability.",
+            "role": "ext",
+            "zh": "通过及时回复每一封邮件，他树立了可靠的名声。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ ˈɑːnsərɪŋ/",
+      "us": "/baɪ ˈænsərɪŋ/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by any chance": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "万一；碰巧（用于礼貌地询问可能性）",
+          "en": "used to ask politely whether something is possible or true"
+        },
+        "sentences": [
+          {
+            "en": "Do you have a pen by any chance?",
+            "role": "basic",
+            "zh": "你碰巧有笔吗？"
+          },
+          {
+            "en": "By any chance, did you see my keys on the table this morning?",
+            "role": "ext",
+            "zh": "你今天早上碰巧在桌子上看到我的钥匙了吗？"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ ˈeni tʃɑːns/",
+      "us": "/baɪ ˈeni tʃæns/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by bicycle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "骑自行车；乘自行车",
+          "en": "using a bicycle as a means of transport"
+        },
+        "sentences": [
+          {
+            "en": "I go to school by bicycle every day.",
+            "role": "basic",
+            "zh": "我每天骑自行车去上学。"
+          },
+          {
+            "en": "To avoid the heavy traffic, she travels to work by bicycle.",
+            "role": "ext",
+            "zh": "为了避开拥堵的交通，她骑自行车上班。"
+          }
+        ],
+        "pos": "adv. phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ ˈbaɪsɪkl/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by bike": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "骑自行车（表示交通方式）",
+          "en": "using a bicycle as a means of transport"
+        },
+        "sentences": [
+          {
+            "en": "I go to school by bike every day.",
+            "role": "basic",
+            "zh": "我每天骑自行车上学。"
+          },
+          {
+            "en": "Traveling by bike is a green way to explore the city.",
+            "role": "ext",
+            "zh": "骑自行车旅行是探索这座城市的一种环保方式。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ baɪk/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "seed:jt-g6b"
+  },
+  "by bike/bus": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "骑自行车",
+          "en": "traveling on a bicycle"
+        },
+        "sentences": [
+          {
+            "en": "I go to school by bike every day.",
+            "role": "basic",
+            "zh": "我每天骑自行车上学。"
+          }
+        ],
+        "pos": "phr."
+      },
+      {
+        "meaning": {
+          "zh": "乘坐公共汽车",
+          "en": "traveling on a bus"
+        },
+        "sentences": [
+          {
+            "en": "My father goes to work by bus.",
+            "role": "basic",
+            "zh": "我爸爸乘公共汽车上班。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ baɪk/ /baɪ bʌs/"
+    },
+    "topic": "travel",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by boat": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乘船；坐船",
+          "en": "traveling or going by boat"
+        },
+        "sentences": [
+          {
+            "en": "We went to the island by boat.",
+            "role": "basic",
+            "zh": "我们乘船去了那个岛。"
+          },
+          {
+            "en": "Because the bridge was closed, the villagers had to cross the river by boat.",
+            "role": "ext",
+            "zh": "由于桥关闭了，村民们不得不乘船过河。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ bəʊt/",
+      "us": "/baɪ boʊt/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by bus": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乘公共汽车；坐公交车",
+          "en": "traveling by public bus"
+        },
+        "sentences": [
+          {
+            "en": "I go to school by bus every day.",
+            "role": "basic",
+            "zh": "我每天乘公共汽车去上学。"
+          },
+          {
+            "en": "Because the subway was closed, we had to go to the airport by bus.",
+            "role": "ext",
+            "zh": "因为地铁停运了，我们只好乘公共汽车去机场。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ bʌs/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "seed:jt-g6b"
+  },
+  "by bus / train / plane": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乘公共汽车/火车/飞机",
+          "en": "traveling by bus, train, or plane"
+        },
+        "sentences": [
+          {
+            "en": "I go to school by bus every day.",
+            "role": "basic",
+            "zh": "我每天乘公共汽车去上学。"
+          },
+          {
+            "en": "She usually travels to work by train.",
+            "role": "basic",
+            "zh": "她通常乘火车去上班。"
+          },
+          {
+            "en": "They went to Beijing by plane last week.",
+            "role": "basic",
+            "zh": "他们上周乘飞机去了北京。"
+          },
+          {
+            "en": "Because the roads were crowded, we decided to travel by train instead of by bus.",
+            "role": "ext",
+            "zh": "因为道路拥挤，我们决定乘火车而不是公共汽车。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ bʌs treɪn pleɪn/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by car": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乘小汽车；开车",
+          "en": "traveling in a car"
+        },
+        "sentences": [
+          {
+            "en": "We go to school by car every morning.",
+            "role": "basic",
+            "zh": "我们每天早上乘小汽车去上学。"
+          },
+          {
+            "en": "Because the train was canceled, we decided to travel to the airport by car.",
+            "role": "ext",
+            "zh": "因为火车取消了，我们决定乘小汽车去机场。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ kɑː(r)/",
+      "us": "/baɪ kɑːr/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by chance": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "碰巧；偶然",
+          "en": "happening unexpectedly or without being planned"
+        },
+        "sentences": [
+          {
+            "en": "I met my old friend by chance at the station.",
+            "role": "basic",
+            "zh": "我在车站碰巧遇到了老朋友。"
+          },
+          {
+            "en": "By chance, she found the missing letter while cleaning the desk.",
+            "role": "ext",
+            "zh": "她打扫书桌时偶然发现了那封丢失的信。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ tʃɑːns/",
+      "us": "/baɪ tʃæns/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by chip's bed": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在奇普床边",
+          "en": "beside Chip's bed"
+        },
+        "sentences": [
+          {
+            "en": "The toy is by Chip's bed.",
+            "role": "basic",
+            "zh": "玩具在奇普床边。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ tʃɪps bed/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by coach": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乘长途汽车；坐长途客车",
+          "en": "traveling by long-distance bus or coach"
+        },
+        "sentences": [
+          {
+            "en": "We went to the city by coach.",
+            "role": "basic",
+            "zh": "我们乘长途汽车去了那座城市。"
+          },
+          {
+            "en": "Because the train was fully booked, she decided to travel to the coast by coach.",
+            "role": "ext",
+            "zh": "因为火车票已经售罄，她决定乘长途汽车去海边。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ kəʊtʃ/",
+      "us": "/baɪ koʊtʃ/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by coincidence": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "巧合地；偶然地",
+          "en": "happening by chance rather than by plan"
+        },
+        "sentences": [
+          {
+            "en": "By coincidence, we took the same bus to school.",
+            "role": "basic",
+            "zh": "巧合的是，我们坐了同一辆公交车去学校。"
+          },
+          {
+            "en": "By coincidence, the two researchers had been working on the same problem in different countries.",
+            "role": "ext",
+            "zh": "巧合的是，这两位研究人员一直在不同国家研究同一个问题。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ kəʊˈɪnsɪdəns/",
+      "us": "/baɪ koʊˈɪnsɪdəns/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by comparison": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "比较起来；相比之下",
+          "en": "when compared with something else"
+        },
+        "sentences": [
+          {
+            "en": "This room is small by comparison.",
+            "role": "basic",
+            "zh": "相比之下，这个房间很小。"
+          },
+          {
+            "en": "By comparison, the new model uses much less energy than the old one.",
+            "role": "ext",
+            "zh": "相比之下，新型号比旧型号耗能少得多。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ kəmˈpærɪsn/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by contrast": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "相比之下；对比而言",
+          "en": "used to compare two things and show how they are different"
+        },
+        "sentences": [
+          {
+            "en": "The first room is small; by contrast, the second room is very large.",
+            "role": "basic",
+            "zh": "第一个房间很小；相比之下，第二个房间非常大。"
+          },
+          {
+            "en": "By contrast, the new policy has reduced costs while improving service quality.",
+            "role": "ext",
+            "zh": "相比之下，新政策在提高服务质量的同时降低了成本。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ ˈkɒntræst/",
+      "us": "/baɪ ˈkɑːntræst/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by day": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在白天；白天时",
+          "en": "during the daytime; in daylight"
+        },
+        "sentences": [
+          {
+            "en": "The streets are busy by day.",
+            "role": "basic",
+            "zh": "白天街道很繁忙。"
+          },
+          {
+            "en": "By day, the square is full of tourists, but by night it becomes very quiet.",
+            "role": "ext",
+            "zh": "白天广场上满是游客，但到了晚上就变得非常安静。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ deɪ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by degrees": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "逐渐地；慢慢地",
+          "en": "gradually; slowly, in small stages"
+        },
+        "sentences": [
+          {
+            "en": "By degrees, the weather became warmer.",
+            "role": "basic",
+            "zh": "天气逐渐变暖了。"
+          },
+          {
+            "en": "By degrees, she learned to speak English with more confidence.",
+            "role": "ext",
+            "zh": "她逐渐学会了更有信心地说英语。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ dɪˈɡriːz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by design": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "故意地；有意为之",
+          "en": "deliberately; on purpose"
+        },
+        "sentences": [
+          {
+            "en": "The mistake was not by design; it just happened.",
+            "role": "basic",
+            "zh": "这个错误不是故意的，只是碰巧发生了。"
+          },
+          {
+            "en": "The new rules were introduced by design to encourage people to use public transport.",
+            "role": "ext",
+            "zh": "这些新规定是有意推出的，目的是鼓励人们使用公共交通。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ dɪˈzaɪn/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by doing sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "通过做某事；靠做某事",
+          "en": "used to say that something is done or achieved by doing a particular thing"
+        },
+        "sentences": [
+          {
+            "en": "You can improve your English by reading every day.",
+            "role": "basic",
+            "zh": "你可以通过每天阅读来提高英语。"
+          },
+          {
+            "en": "By working closely with local schools, the team was able to reach hundreds of children who had never used a library before.",
+            "role": "ext",
+            "zh": "通过与当地学校密切合作，这个团队得以接触到数百名从未使用过图书馆的儿童。"
+          }
+        ],
+        "pos": "prep."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ ˈduːɪŋ ˈsʌmθɪŋ/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by far": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "…得多；尤其；显然",
+          "en": "used to emphasize that something is much better, bigger, etc. than others"
+        },
+        "sentences": [
+          {
+            "en": "This is by far the best cake I have ever eaten.",
+            "role": "basic",
+            "zh": "这是我吃过的最好吃的蛋糕，没有之一。"
+          },
+          {
+            "en": "Although the new library is small, it is by far the most convenient place for students to study.",
+            "role": "ext",
+            "zh": "尽管新图书馆不大，但它显然是学生最方便的学习场所。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ fɑː(r)/",
+      "us": "/baɪ fɑːr/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by ferry": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乘渡轮；乘船",
+          "en": "by taking a ferry"
+        },
+        "sentences": [
+          {
+            "en": "We went to the island by ferry.",
+            "role": "basic",
+            "zh": "我们乘渡轮去了那个岛。"
+          },
+          {
+            "en": "Because the bridge was closed for repairs, commuters had to travel to work by ferry for several weeks.",
+            "role": "ext",
+            "zh": "由于大桥因维修关闭，通勤者不得不乘渡轮上班，持续了好几周。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ ˈferi/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by hand": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用手工；手工地",
+          "en": "done by a person using their hands rather than by a machine"
+        },
+        "sentences": [
+          {
+            "en": "This sweater was made by hand.",
+            "role": "basic",
+            "zh": "这件毛衣是手工制作的。"
+          },
+          {
+            "en": "The old letters were written by hand and are now kept in the museum.",
+            "role": "ext",
+            "zh": "这些旧信件是手写的，现在保存在博物馆里。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ hænd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g3b-2025"
+  },
+  "by heart": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "熟记；背诵",
+          "en": "from memory, without reading or looking at the text"
+        },
+        "sentences": [
+          {
+            "en": "She knows the poem by heart.",
+            "role": "basic",
+            "zh": "她能把这首诗背下来。"
+          },
+          {
+            "en": "Before the exam, he learned all the key dates by heart so he could answer quickly.",
+            "role": "ext",
+            "zh": "考试前，他把所有关键日期都背熟了，以便能快速作答。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ hɑːt/",
+      "us": "/baɪ hɑːrt/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by helicopter": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乘直升机；坐直升机",
+          "en": "traveling or being transported by helicopter"
+        },
+        "sentences": [
+          {
+            "en": "We went to the island by helicopter.",
+            "role": "basic",
+            "zh": "我们乘直升机去了那个岛。"
+          },
+          {
+            "en": "The injured climber was taken to the hospital by helicopter.",
+            "role": "ext",
+            "zh": "受伤的登山者被直升机送往医院。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ ˈhelɪkɒptə(r)/",
+      "us": "/baɪ ˈhelɪkɑːptər/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by her side": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在她旁边；在她身边（常指陪伴或支持她）",
+          "en": "next to her or with her, often to support or comfort her"
+        },
+        "sentences": [
+          {
+            "en": "Her mother stood by her side during the long walk.",
+            "role": "basic",
+            "zh": "在长途步行中，她妈妈一直站在她身边。"
+          },
+          {
+            "en": "Even when everyone else doubted her, her best friend stayed by her side and encouraged her to keep going.",
+            "role": "ext",
+            "zh": "即使其他人都怀疑她，她最好的朋友仍陪在她身边，鼓励她继续前进。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ hɜː saɪd/",
+      "us": "/baɪ hɜr saɪd/"
+    },
+    "topic": "emotion",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by himself": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "靠他自己；独自",
+          "en": "alone or without help from others"
+        },
+        "sentences": [
+          {
+            "en": "He finished the homework by himself.",
+            "role": "basic",
+            "zh": "他独自完成了作业。"
+          },
+          {
+            "en": "Although the task was difficult, she managed to solve the problem by himself.",
+            "role": "ext",
+            "zh": "尽管任务很难，她还是设法独自解决了这个问题。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ hɪmˈself/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by itself": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "独自地；无需外力地；自动地",
+          "en": "alone, without help, or without being caused by anything else"
+        },
+        "sentences": [
+          {
+            "en": "The little bird can fly by itself now.",
+            "role": "basic",
+            "zh": "这只小鸟现在能自己飞了。"
+          },
+          {
+            "en": "The machine turns off by itself after ten minutes.",
+            "role": "ext",
+            "zh": "这台机器十分钟后会自动关闭。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ ɪtˈself/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by land": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "经陆路；通过陆地（旅行或运输）",
+          "en": "by way of land; overland"
+        },
+        "sentences": [
+          {
+            "en": "We went to the island by land and then by boat.",
+            "role": "basic",
+            "zh": "我们先走陆路，然后乘船去了那个岛。"
+          },
+          {
+            "en": "Because the bridge was closed, the goods had to be sent by land instead of by sea.",
+            "role": "ext",
+            "zh": "由于桥梁关闭，货物不得不改走陆路而不是海路运输。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ lænd/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by law": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "根据法律；依法",
+          "en": "as required or allowed by the law"
+        },
+        "sentences": [
+          {
+            "en": "By law, drivers must wear seat belts.",
+            "role": "basic",
+            "zh": "根据法律，司机必须系安全带。"
+          },
+          {
+            "en": "By law, employers must provide a safe working environment for their staff.",
+            "role": "ext",
+            "zh": "根据法律，雇主必须为员工提供安全的工作环境。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ lɔː/"
+    },
+    "topic": "government",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by letter": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "以书信形式；通过书信",
+          "en": "in the form of a letter; by writing letters"
+        },
+        "sentences": [
+          {
+            "en": "She told her grandmother the news by letter.",
+            "role": "basic",
+            "zh": "她通过写信把这个消息告诉了奶奶。"
+          },
+          {
+            "en": "Although they live in different countries, they keep in touch by letter.",
+            "role": "ext",
+            "zh": "尽管他们住在不同的国家，他们仍通过书信保持联系。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ ˈletə(r)/",
+      "us": "/baɪ ˈletər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by light rail": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乘轻轨；坐轻轨",
+          "en": "traveling by light rail"
+        },
+        "sentences": [
+          {
+            "en": "I go to work by light rail every day.",
+            "role": "basic",
+            "zh": "我每天乘轻轨去上班。"
+          },
+          {
+            "en": "Because the roads were crowded, she decided to travel to the airport by light rail.",
+            "role": "ext",
+            "zh": "由于道路拥挤，她决定乘轻轨去机场。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ laɪt reɪl/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by lrt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乘轻轨；通过轻轨",
+          "en": "by light rail transit; using the light rail"
+        },
+        "sentences": [
+          {
+            "en": "I go to school by LRT every morning.",
+            "role": "basic",
+            "zh": "我每天早上乘轻轨去上学。"
+          },
+          {
+            "en": "Because the roads were crowded, she decided to travel by LRT to the city center.",
+            "role": "ext",
+            "zh": "因为道路拥挤，她决定乘轻轨去市中心。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ ˌel ɑː ˈtiː/",
+      "us": "/baɪ ˌel ɑːr ˈtiː/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by means of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用…的方法；借助…",
+          "en": "using something as a method or tool"
+        },
+        "sentences": [
+          {
+            "en": "We can send the file by means of email.",
+            "role": "basic",
+            "zh": "我们可以通过电子邮件发送这个文件。"
+          },
+          {
+            "en": "The researchers collected the data by means of a short online survey.",
+            "role": "ext",
+            "zh": "研究人员通过一份简短的在线调查收集了数据。"
+          }
+        ],
+        "pos": "prep."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ miːnz əv/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by means of doing sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "通过做某事；借助做某事",
+          "en": "by doing something; through the method of doing something"
+        },
+        "sentences": [
+          {
+            "en": "She learned the song by means of listening to it many times.",
+            "role": "basic",
+            "zh": "她通过反复听学会了这首歌。"
+          },
+          {
+            "en": "The company reduced costs by means of improving its delivery system.",
+            "role": "ext",
+            "zh": "这家公司通过改进配送系统降低了成本。"
+          }
+        ],
+        "pos": "prep."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ miːnz əv ˈduːɪŋ ˈsʌmθɪŋ/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by means of sth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "通过；借助；依靠",
+          "en": "by using something as a method or tool"
+        },
+        "sentences": [
+          {
+            "en": "We can send the file by means of email.",
+            "role": "basic",
+            "zh": "我们可以通过电子邮件发送这个文件。"
+          },
+          {
+            "en": "The company reduced costs by means of better planning.",
+            "role": "ext",
+            "zh": "公司通过更好的规划降低了成本。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ miːnz əv ˈsʌmθɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by metro": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乘坐地铁",
+          "en": "traveling by subway or metro"
+        },
+        "sentences": [
+          {
+            "en": "I go to work by metro every day.",
+            "role": "basic",
+            "zh": "我每天乘地铁上班。"
+          },
+          {
+            "en": "Because the roads were crowded, she decided to travel to the airport by metro.",
+            "role": "ext",
+            "zh": "因为道路拥挤，她决定乘地铁去机场。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ ˈmetrəʊ/",
+      "us": "/baɪ ˈmetroʊ/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by minibus": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乘小巴；坐小型公共汽车",
+          "en": "traveling by a small bus, especially a minibus"
+        },
+        "sentences": [
+          {
+            "en": "We went to the village by minibus.",
+            "role": "basic",
+            "zh": "我们乘小巴去了那个村子。"
+          },
+          {
+            "en": "Because the train was canceled, the students traveled to the museum by minibus.",
+            "role": "ext",
+            "zh": "因为火车取消了，学生们乘小巴去了博物馆。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ ˈmɪnibʌs/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by mistake": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "错误地；无意中（因失误而）",
+          "en": "accidentally or unintentionally, because of a mistake"
+        },
+        "sentences": [
+          {
+            "en": "I took your umbrella by mistake.",
+            "role": "basic",
+            "zh": "我错拿了你的雨伞。"
+          },
+          {
+            "en": "She deleted the important file by mistake while cleaning up her computer.",
+            "role": "ext",
+            "zh": "她在清理电脑时不小心误删了那个重要文件。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ mɪˈsteɪk/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by motorbike": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "骑摩托车；乘摩托车",
+          "en": "traveling or going somewhere on a motorbike"
+        },
+        "sentences": [
+          {
+            "en": "My father goes to work by motorbike.",
+            "role": "basic",
+            "zh": "我爸爸骑摩托车去上班。"
+          },
+          {
+            "en": "Because the bus was late, she decided to go to the station by motorbike.",
+            "role": "ext",
+            "zh": "因为公交车晚点了，她决定骑摩托车去车站。"
+          }
+        ],
+        "pos": "prep. phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ ˈməʊtəˌbaɪk/",
+      "us": "/baɪ ˈmoʊtərˌbaɪk/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by motorcycle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "骑摩托车；乘摩托车",
+          "en": "traveling or going somewhere on a motorcycle"
+        },
+        "sentences": [
+          {
+            "en": "My uncle goes to work by motorcycle every day.",
+            "role": "basic",
+            "zh": "我叔叔每天骑摩托车去上班。"
+          },
+          {
+            "en": "Because the bus was late, she decided to go to the station by motorcycle.",
+            "role": "ext",
+            "zh": "因为公交车晚点了，她决定骑摩托车去车站。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ ˈməʊtəsaɪkl/",
+      "us": "/baɪ ˈmoʊtərˌsaɪkl/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by mtr": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乘坐地铁（尤指香港地铁）",
+          "en": "by taking the MTR (Mass Transit Railway), especially in Hong Kong"
+        },
+        "sentences": [
+          {
+            "en": "I go to school by MTR every day.",
+            "role": "basic",
+            "zh": "我每天乘地铁上学。"
+          },
+          {
+            "en": "Because the roads were crowded, she decided to travel to the office by MTR.",
+            "role": "ext",
+            "zh": "由于道路拥挤，她决定乘地铁去办公室。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ ˌem tiː ˈɑː/",
+      "us": "/baɪ ˌem tiː ˈɑːr/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by myself": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "独自；靠自己",
+          "en": "alone; without help from anyone else"
+        },
+        "sentences": [
+          {
+            "en": "I made this cake by myself.",
+            "role": "basic",
+            "zh": "这个蛋糕是我自己做的。"
+          },
+          {
+            "en": "She learned to play the guitar by myself.",
+            "role": "ext",
+            "zh": "她自学了弹吉他。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ maɪˈself/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "seed:jt-g3b-2025"
+  },
+  "by name": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "凭名字；按名字；指名道姓地",
+          "en": "by using or mentioning a person's name; by name"
+        },
+        "sentences": [
+          {
+            "en": "The teacher knows every student by name.",
+            "role": "basic",
+            "zh": "老师知道每个学生的名字。"
+          },
+          {
+            "en": "The manager called each employee by name during the meeting.",
+            "role": "ext",
+            "zh": "经理在会上逐一叫出了每位员工的名字。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ neɪm/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by nature": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "天生地；就其本性而言",
+          "en": "as a natural part of someone's character; inherently"
+        },
+        "sentences": [
+          {
+            "en": "She is shy by nature.",
+            "role": "basic",
+            "zh": "她天生害羞。"
+          },
+          {
+            "en": "By nature, he is a careful person, so he always checks his work twice.",
+            "role": "ext",
+            "zh": "他生性谨慎，所以总是把工作检查两遍。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ ˈneɪtʃə(r)/",
+      "us": "/baɪ ˈneɪtʃər/"
+    },
+    "topic": "emotion",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by night": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在夜间；在夜晚",
+          "en": "during the night"
+        },
+        "sentences": [
+          {
+            "en": "The city looks beautiful by night.",
+            "role": "basic",
+            "zh": "这座城市在夜晚看起来很美丽。"
+          },
+          {
+            "en": "Many animals hunt by night to avoid the heat of the day.",
+            "role": "ext",
+            "zh": "许多动物在夜间捕猎，以避开白天的炎热。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ naɪt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by no means": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "绝不；决不；一点也不",
+          "en": "not at all; definitely not"
+        },
+        "sentences": [
+          {
+            "en": "This is by no means an easy question.",
+            "role": "basic",
+            "zh": "这绝不是一个简单的问题。"
+          },
+          {
+            "en": "Although the plan sounds attractive, it is by no means certain to succeed.",
+            "role": "ext",
+            "zh": "尽管这个计划听起来很有吸引力，但它绝不一定会成功。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ nəʊ miːnz/",
+      "us": "/baɪ noʊ miːnz/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by noon": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "到中午时；中午之前",
+          "en": "before or at 12 o'clock midday"
+        },
+        "sentences": [
+          {
+            "en": "Please finish the form by noon.",
+            "role": "basic",
+            "zh": "请在中午之前填完这张表格。"
+          },
+          {
+            "en": "The workers had repaired the road by noon, so traffic was moving again.",
+            "role": "ext",
+            "zh": "工人们在中午前修好了路，所以交通又恢复了。"
+          }
+        ],
+        "pos": "prep. phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ nuːn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by now": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "到现在；此时",
+          "en": "at this point in time; by the present time"
+        },
+        "sentences": [
+          {
+            "en": "By now, everyone knows the answer.",
+            "role": "basic",
+            "zh": "到现在，大家都知道答案了。"
+          },
+          {
+            "en": "By now, the train should have arrived, so let's check the station board.",
+            "role": "ext",
+            "zh": "到现在火车应该已经到了，所以我们去看看车站的显示牌吧。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ naʊ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by oneself": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "独自地；独立地；靠自己",
+          "en": "alone or without help from others"
+        },
+        "sentences": [
+          {
+            "en": "She lives by herself in a small apartment.",
+            "role": "basic",
+            "zh": "她独自住在一间小公寓里。"
+          },
+          {
+            "en": "You can't finish this project by yourself; ask the team for help.",
+            "role": "ext",
+            "zh": "你一个人完成不了这个项目，向团队求助吧。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ wʌnˈself/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by peaceful means": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "以和平方式",
+          "en": "in a peaceful way; without violence"
+        },
+        "sentences": [
+          {
+            "en": "The two countries agreed to solve the problem by peaceful means.",
+            "role": "basic",
+            "zh": "两国同意以和平方式解决这个问题。"
+          },
+          {
+            "en": "The government insists that the dispute should be settled by peaceful means rather than by force.",
+            "role": "ext",
+            "zh": "政府坚持认为，这场争端应当以和平方式而非武力解决。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ ˈpiːsfl miːnz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by phone": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "通过电话；打电话",
+          "en": "using a telephone to communicate"
+        },
+        "sentences": [
+          {
+            "en": "Please contact me by phone.",
+            "role": "basic",
+            "zh": "请通过电话联系我。"
+          },
+          {
+            "en": "Because the office was closed, she arranged the interview by phone.",
+            "role": "ext",
+            "zh": "因为办公室关门了，她通过电话安排了面试。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ fəʊn/",
+      "us": "/baɪ foʊn/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by plane": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乘飞机；坐飞机",
+          "en": "traveling by airplane"
+        },
+        "sentences": [
+          {
+            "en": "We went to Beijing by plane.",
+            "role": "basic",
+            "zh": "我们乘飞机去了北京。"
+          },
+          {
+            "en": "Traveling by plane is much faster than traveling by train.",
+            "role": "ext",
+            "zh": "乘飞机旅行比乘火车旅行快得多。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ pleɪn/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "seed:jt-g6b"
+  },
+  "by post": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "通过邮寄；以邮政方式",
+          "en": "by mail; using the postal system"
+        },
+        "sentences": [
+          {
+            "en": "Please send the form by post.",
+            "role": "basic",
+            "zh": "请通过邮寄方式寄送表格。"
+          },
+          {
+            "en": "The documents were delivered by post rather than email.",
+            "role": "ext",
+            "zh": "这些文件是通过邮寄而不是电子邮件送达的。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ pəʊst/",
+      "us": "/baɪ poʊst/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "book:mse-ket"
+  },
+  "by product": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "副产品；副产物",
+          "en": "a secondary product made during the production of something else"
+        },
+        "sentences": [
+          {
+            "en": "Sawdust is a by-product of making furniture.",
+            "role": "basic",
+            "zh": "锯末是制作家具时产生的副产品。"
+          },
+          {
+            "en": "The factory sells the by-product of its main production process to other companies.",
+            "role": "ext",
+            "zh": "这家工厂把主要生产过程中产生的副产品卖给其他公司。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbaɪ prɒdʌkt/",
+      "us": "/ˈbaɪ prɑːdʌkt/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by rail": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乘火车；通过铁路运输",
+          "en": "by train; using the railway for travel or transport"
+        },
+        "sentences": [
+          {
+            "en": "We went to the city by rail.",
+            "role": "basic",
+            "zh": "我们乘火车去了那座城市。"
+          },
+          {
+            "en": "Sending heavy goods by rail is often cheaper than by road.",
+            "role": "ext",
+            "zh": "通过铁路运输重货通常比公路运输便宜。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ reɪl/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by reason of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "由于；因为",
+          "en": "because of; owing to"
+        },
+        "sentences": [
+          {
+            "en": "The flight was canceled by reason of bad weather.",
+            "role": "basic",
+            "zh": "由于天气恶劣，航班被取消了。"
+          },
+          {
+            "en": "The company was fined by reason of its failure to follow safety regulations.",
+            "role": "ext",
+            "zh": "该公司因未遵守安全规定而被罚款。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ ˈriːz(ə)n əv/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by relays": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "轮班地；接力地",
+          "en": "in turns or by passing something from one person or group to another"
+        },
+        "sentences": [
+          {
+            "en": "The workers watched the machines by relays.",
+            "role": "basic",
+            "zh": "工人们轮班看管机器。"
+          },
+          {
+            "en": "During the long search, the volunteers worked by relays so that no one became too tired.",
+            "role": "ext",
+            "zh": "在漫长的搜寻过程中，志愿者们轮班工作，以免有人过度疲劳。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ ˈriːleɪz/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by request": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "应邀；按要求",
+          "en": "because someone has asked for it"
+        },
+        "sentences": [
+          {
+            "en": "The singer sang an old song by request.",
+            "role": "basic",
+            "zh": "这位歌手应观众要求唱了一首老歌。"
+          },
+          {
+            "en": "The restaurant added the dish to its menu by request from regular customers.",
+            "role": "ext",
+            "zh": "应常客的要求，这家餐厅把这道菜加进了菜单。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ rɪˈkwest/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by road": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "通过公路；乘汽车走陆路",
+          "en": "using roads, especially by car, bus, or truck rather than by air, sea, or rail"
+        },
+        "sentences": [
+          {
+            "en": "We went to the village by road.",
+            "role": "basic",
+            "zh": "我们走公路去了那个村子。"
+          },
+          {
+            "en": "Because the bridge was closed, the goods had to be sent by road instead of by rail.",
+            "role": "ext",
+            "zh": "由于桥梁关闭，货物不得不改走公路而不是铁路运输。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ rəʊd/",
+      "us": "/baɪ roʊd/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by school bus": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乘校车",
+          "en": "by means of a school bus; traveling on a school bus"
+        },
+        "sentences": [
+          {
+            "en": "Lily goes to school by school bus every morning.",
+            "role": "basic",
+            "zh": "莉莉每天早上乘校车去上学。"
+          },
+          {
+            "en": "Because the new road was closed, the students had to go to school by school bus instead of walking.",
+            "role": "ext",
+            "zh": "由于新路封闭，学生们不得不改乘校车上学，而不是步行。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ skuːl bʌs/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by scooter": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乘/骑小型摩托车（或滑板车）",
+          "en": "traveling by scooter"
+        },
+        "sentences": [
+          {
+            "en": "She goes to school by scooter.",
+            "role": "basic",
+            "zh": "她骑滑板车去上学。"
+          },
+          {
+            "en": "Because the bus was late, he decided to go to the station by scooter.",
+            "role": "ext",
+            "zh": "因为公交车晚点了，他决定骑小型摩托车去车站。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ ˈskuːtə/",
+      "us": "/baɪ ˈskuːtər/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by sea": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乘船；由海路",
+          "en": "by ship or boat; using a sea route"
+        },
+        "sentences": [
+          {
+            "en": "They went to the island by sea.",
+            "role": "basic",
+            "zh": "他们乘船去了那个岛。"
+          },
+          {
+            "en": "Because the bridge was closed, the goods had to be sent by sea.",
+            "role": "ext",
+            "zh": "由于桥梁关闭，货物只能由海路运送。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ siː/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by ship": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乘船；用船（运输）",
+          "en": "traveling or transporting something by ship"
+        },
+        "sentences": [
+          {
+            "en": "We went to the island by ship.",
+            "role": "basic",
+            "zh": "我们乘船去了那个岛。"
+          },
+          {
+            "en": "Most of the goods were transported by ship.",
+            "role": "ext",
+            "zh": "大部分货物是用船运输的。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ ʃɪp/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "seed:jt-g6b"
+  },
+  "by subway": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乘地铁",
+          "en": "by underground train"
+        },
+        "sentences": [
+          {
+            "en": "I go to work by subway every day.",
+            "role": "basic",
+            "zh": "我每天乘地铁上班。"
+          },
+          {
+            "en": "Traveling by subway is often faster than driving during rush hour.",
+            "role": "ext",
+            "zh": "在高峰时段，乘地铁通常比开车更快。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ ˈsʌbweɪ/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "seed:jt-g6b"
+  },
+  "by taxi": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乘出租车",
+          "en": "traveling by taxi"
+        },
+        "sentences": [
+          {
+            "en": "We went to the station by taxi.",
+            "role": "basic",
+            "zh": "我们乘出租车去了车站。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ ˈtæksi/"
+    },
+    "topic": "travel",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by the by": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "顺便提一句；顺便说一下",
+          "en": "used to introduce a remark that is not directly related to the main topic"
+        },
+        "sentences": [
+          {
+            "en": "By the by, I saw your brother at the station yesterday.",
+            "role": "basic",
+            "zh": "顺便说一下，我昨天在车站看到你哥哥了。"
+          },
+          {
+            "en": "By the by, the meeting has been moved to Friday afternoon, so please check your calendar.",
+            "role": "ext",
+            "zh": "顺便提一句，会议已改到周五下午，请查看一下你的日程。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ ðə baɪ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by the day": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "按日；按日计算",
+          "en": "calculated or paid for each day"
+        },
+        "sentences": [
+          {
+            "en": "The workers are paid by the day.",
+            "role": "basic",
+            "zh": "工人们按日计酬。"
+          },
+          {
+            "en": "During the busy season, the hotel charges by the day rather than by the week.",
+            "role": "ext",
+            "zh": "旺季期间，这家酒店按日收费，而不是按周收费。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ ðə deɪ/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by the dozen": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "按打；以打（12个）为单位",
+          "en": "in groups of twelve; by units of twelve"
+        },
+        "sentences": [
+          {
+            "en": "The shop sells eggs by the dozen.",
+            "role": "basic",
+            "zh": "这家商店按打卖鸡蛋。"
+          },
+          {
+            "en": "At the market, fresh bread rolls are often sold by the dozen, which is cheaper than buying them one at a time.",
+            "role": "ext",
+            "zh": "在市场上，新鲜面包卷通常按打出售，比一个一个买更便宜。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ ðə ˈdʌzn/"
+    },
+    "topic": "economy",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by the end": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "到…结束时；到…为止",
+          "en": "at or before the time when something ends"
+        },
+        "sentences": [
+          {
+            "en": "By the end of the day, I was very tired.",
+            "role": "basic",
+            "zh": "到一天结束时，我非常累。"
+          },
+          {
+            "en": "By the end of the meeting, everyone had agreed on the new plan.",
+            "role": "ext",
+            "zh": "到会议结束时，大家都已经同意了这个新计划。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ ði end/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by the end of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "到……结束时；在……结束之前",
+          "en": "before or at the time when something ends"
+        },
+        "sentences": [
+          {
+            "en": "By the end of the week, I will finish this book.",
+            "role": "basic",
+            "zh": "到本周末，我会读完这本书。"
+          },
+          {
+            "en": "By the end of the meeting, everyone had agreed on the new plan.",
+            "role": "ext",
+            "zh": "到会议结束时，大家都已同意这项新计划。"
+          }
+        ],
+        "pos": "prep."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ ði end əv/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by the entrance": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在入口处；在入口旁边",
+          "en": "at or near the entrance"
+        },
+        "sentences": [
+          {
+            "en": "Let's meet by the entrance.",
+            "role": "basic",
+            "zh": "我们在入口处见面吧。"
+          },
+          {
+            "en": "A staff member was standing by the entrance to check visitors' tickets.",
+            "role": "ext",
+            "zh": "一名工作人员站在入口处检查访客的门票。"
+          }
+        ],
+        "pos": "prep. phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ ðə ˈentrəns/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by the hour": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "按小时；以小时为单位",
+          "en": "for each hour; calculated or charged per hour"
+        },
+        "sentences": [
+          {
+            "en": "The bike is rented by the hour.",
+            "role": "basic",
+            "zh": "这辆自行车按小时出租。"
+          },
+          {
+            "en": "The consultant is paid by the hour, so every meeting is carefully planned.",
+            "role": "ext",
+            "zh": "这位顾问按小时计酬，所以每次会议都经过精心安排。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ ðə ˈaʊər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by the lake": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在湖边",
+          "en": "beside or near a lake"
+        },
+        "sentences": [
+          {
+            "en": "We had a picnic by the lake.",
+            "role": "basic",
+            "zh": "我们在湖边野餐。"
+          },
+          {
+            "en": "After dinner, they walked slowly by the lake and watched the sun go down.",
+            "role": "ext",
+            "zh": "晚饭后，他们沿着湖边慢慢散步，看着太阳落下。"
+          }
+        ],
+        "pos": "prep. phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ ðə leɪk/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by the piece": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "按件计算；论件",
+          "en": "paid or calculated for each item rather than by time or total amount"
+        },
+        "sentences": [
+          {
+            "en": "The workers are paid by the piece.",
+            "role": "basic",
+            "zh": "工人们按件计酬。"
+          },
+          {
+            "en": "In this factory, the seamstresses are paid by the piece, so their income depends on how many garments they finish each day.",
+            "role": "ext",
+            "zh": "在这家工厂，女缝纫工按件计酬，因此她们的收入取决于每天完成多少件衣服。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ ðə piːs/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by the sea": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在海边；靠近海边",
+          "en": "near or beside the sea"
+        },
+        "sentences": [
+          {
+            "en": "We stayed in a small hotel by the sea.",
+            "role": "basic",
+            "zh": "我们住在一家海边的小旅馆里。"
+          },
+          {
+            "en": "After a long week at work, she enjoys walking by the sea to clear her mind.",
+            "role": "ext",
+            "zh": "工作了一整周后，她喜欢在海边散步来放松心情。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ ðə siː/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by the side of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在…旁边；与…相比",
+          "en": "next to or beside someone or something; also used to compare two people or things"
+        },
+        "sentences": [
+          {
+            "en": "She sat by the side of the lake and watched the birds.",
+            "role": "basic",
+            "zh": "她坐在湖边看鸟。"
+          },
+          {
+            "en": "By the side of her older brother, the little girl looked even smaller.",
+            "role": "ext",
+            "zh": "和哥哥站在一起，小女孩显得更小了。"
+          }
+        ],
+        "pos": "prep."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ ðə saɪd əv/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by the side of the road": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在马路边；在道路旁",
+          "en": "at the edge of or beside a road"
+        },
+        "sentences": [
+          {
+            "en": "There is a small shop by the side of the road.",
+            "role": "basic",
+            "zh": "马路边有一家小商店。"
+          },
+          {
+            "en": "We stopped by the side of the road to check the map.",
+            "role": "ext",
+            "zh": "我们在路边停下来查看地图。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ ðə saɪd əv ðə rəʊd/",
+      "us": "/baɪ ðə saɪd əv ðə roʊd/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by the time": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "到…时候；到…之前",
+          "en": "when or before a particular time or event has happened"
+        },
+        "sentences": [
+          {
+            "en": "By the time we got home, it was already dark.",
+            "role": "basic",
+            "zh": "我们到家的时候，天已经黑了。"
+          },
+          {
+            "en": "By the time the meeting finally ended, everyone was too tired to discuss the next step.",
+            "role": "ext",
+            "zh": "等会议终于结束时，大家都累得没力气讨论下一步了。"
+          }
+        ],
+        "pos": "conj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ ðə taɪm/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by the time ...": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "到……的时候；在……之前",
+          "en": "when the time of an event or action arrives; before or at that time"
+        },
+        "sentences": [
+          {
+            "en": "By the time we got home, it was already dark.",
+            "role": "basic",
+            "zh": "我们到家的时候，天已经黑了。"
+          },
+          {
+            "en": "By the time the meeting ended, everyone had agreed on the new plan.",
+            "role": "ext",
+            "zh": "会议结束时，大家已经就新计划达成了一致。"
+          }
+        ],
+        "pos": "conj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ ðə taɪm/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by the time …": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "到……的时候；在……之前",
+          "en": "when or before a particular time or event happens"
+        },
+        "sentences": [
+          {
+            "en": "By the time we got home, it was already dark.",
+            "role": "basic",
+            "zh": "我们到家的时候，天已经黑了。"
+          },
+          {
+            "en": "By the time the meeting finally ended, most people had already left.",
+            "role": "ext",
+            "zh": "等会议终于结束时，大多数人已经离开了。"
+          }
+        ],
+        "pos": "conj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ ðə taɪm/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by the tree": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "在树旁；在树边",
+          "en": "near or beside a tree"
+        },
+        "sentences": [
+          {
+            "en": "The dog is sleeping by the tree.",
+            "role": "basic",
+            "zh": "那只狗正在树旁睡觉。"
+          },
+          {
+            "en": "We sat by the tree and watched the children play in the park.",
+            "role": "ext",
+            "zh": "我们坐在树旁，看着孩子们在公园里玩耍。"
+          }
+        ],
+        "pos": "prep. phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ ðə triː/",
+      "us": "/baɪ ðə tri/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by the way": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "顺便说一下；顺便问一句（用于引出题外话或补充说明）",
+          "en": "used to introduce a remark that is not directly connected with the main topic"
+        },
+        "sentences": [
+          {
+            "en": "We talked about by the way at school.",
+            "role": "basic"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌbaɪ ðə ˈweɪ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "book:mse-ket"
+  },
+  "by themselves": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "独自地；靠自己；无需外力地",
+          "en": "alone, without help from others, or without outside help"
+        },
+        "sentences": [
+          {
+            "en": "The children cleaned the room by themselves.",
+            "role": "basic",
+            "zh": "孩子们自己打扫了房间。"
+          },
+          {
+            "en": "These plants can survive by themselves even in very dry weather.",
+            "role": "ext",
+            "zh": "这些植物即使在非常干燥的天气里也能自行存活。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ ðəmˈselvz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by then": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "到那时；到那时为止",
+          "en": "at or before that time; by that point in time"
+        },
+        "sentences": [
+          {
+            "en": "We will finish the work by then.",
+            "role": "basic",
+            "zh": "到那时我们会完成这项工作。"
+          },
+          {
+            "en": "By then, the train had already left the station, so we had to wait for the next one.",
+            "role": "ext",
+            "zh": "到那时，火车已经离站了，所以我们只好等下一班。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ ðen/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by this means": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "用这种方法；通过这种方式",
+          "en": "in this way; by using this method"
+        },
+        "sentences": [
+          {
+            "en": "By this means, we can save a lot of time.",
+            "role": "basic",
+            "zh": "用这种方法，我们可以节省很多时间。"
+          },
+          {
+            "en": "The company reduced its costs by this means, but some employees worried that the new system would be hard to learn.",
+            "role": "ext",
+            "zh": "公司通过这种方式降低了成本，但一些员工担心新系统会很难学。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ ðɪs miːnz/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by to now": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "到现在为止；目前",
+          "en": "up to the present time; by this time"
+        },
+        "sentences": [
+          {
+            "en": "By now, she should be at home.",
+            "role": "basic",
+            "zh": "到现在为止，她应该已经到家了。"
+          },
+          {
+            "en": "By now, most people have heard about the new policy, but few understand how it will affect their daily lives.",
+            "role": "ext",
+            "zh": "到现在为止，大多数人都已经听说了这项新政策，但很少有人明白它将如何影响他们的日常生活。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ naʊ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by tradition": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "按照传统；依照习俗",
+          "en": "according to tradition or custom"
+        },
+        "sentences": [
+          {
+            "en": "By tradition, the family eats dinner together on Sundays.",
+            "role": "basic",
+            "zh": "按照传统，这家人星期天一起吃晚饭。"
+          },
+          {
+            "en": "By tradition, the village leader is chosen from the oldest family in the community.",
+            "role": "ext",
+            "zh": "按照传统，村里的首领从社区中最古老的家族中选出。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ trəˈdɪʃ(ə)n/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by train": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乘火车；坐火车",
+          "en": "traveling by train"
+        },
+        "sentences": [
+          {
+            "en": "I usually go to work by train.",
+            "role": "basic",
+            "zh": "我通常乘火车上班。"
+          },
+          {
+            "en": "Traveling by train is often more comfortable than driving during the holiday.",
+            "role": "ext",
+            "zh": "假期出行时，乘火车通常比开车更舒适。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ treɪn/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "seed:jt-g6b"
+  },
+  "by tram": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乘电车；坐有轨电车",
+          "en": "traveling by tram"
+        },
+        "sentences": [
+          {
+            "en": "I go to school by tram every morning.",
+            "role": "basic",
+            "zh": "我每天早上乘电车去上学。"
+          },
+          {
+            "en": "Because the bus was delayed, she decided to travel to the museum by tram.",
+            "role": "ext",
+            "zh": "因为公交车晚点了，她决定乘电车去博物馆。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ træm/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by trial and error": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "通过反复试验；不断摸索",
+          "en": "by trying different methods and learning from mistakes until something works"
+        },
+        "sentences": [
+          {
+            "en": "She learned to cook by trial and error.",
+            "role": "basic",
+            "zh": "她通过反复尝试学会了做饭。"
+          },
+          {
+            "en": "The team improved the design by trial and error, testing each change carefully.",
+            "role": "ext",
+            "zh": "团队通过反复试验、仔细测试每一项改动来改进设计。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ ˈtraɪəl ænd ˈerə(r)/",
+      "us": "/baɪ ˈtraɪəl ænd ˈerər/"
+    },
+    "topic": "thinking",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by turns": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "轮流；交替",
+          "en": "one after another in a repeated order; alternately"
+        },
+        "sentences": [
+          {
+            "en": "The two children took turns, or by turns, to feed the rabbit.",
+            "role": "basic",
+            "zh": "两个孩子轮流喂兔子。"
+          },
+          {
+            "en": "During the long meeting, the team members spoke by turns, each sharing a different idea.",
+            "role": "ext",
+            "zh": "在漫长的会议中，团队成员轮流发言，各自分享不同的想法。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ tɜːnz/",
+      "us": "/baɪ tɜːrnz/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by underground": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "乘地铁",
+          "en": "by subway or metro"
+        },
+        "sentences": [
+          {
+            "en": "I go to school by underground every day.",
+            "role": "basic",
+            "zh": "我每天乘地铁上学。"
+          },
+          {
+            "en": "To avoid the heavy morning traffic, she usually travels to the office by underground.",
+            "role": "ext",
+            "zh": "为了避开早高峰的拥堵，她通常乘地铁去办公室。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ ˌʌndəˈɡraʊnd/",
+      "us": "/baɪ ˌʌndərˈɡraʊnd/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by virtue of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "凭借；由于；因为",
+          "en": "because of; as a result of"
+        },
+        "sentences": [
+          {
+            "en": "She got the job by virtue of her experience.",
+            "role": "basic",
+            "zh": "她凭借自己的经验得到了这份工作。"
+          },
+          {
+            "en": "By virtue of its central location, the small town has become a popular stop for travelers.",
+            "role": "ext",
+            "zh": "由于地处中心位置，这座小镇已成为旅行者常去的停留地。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ ˈvɜːtʃuː əv/",
+      "us": "/baɪ ˈvɜːrtʃuː əv/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by water": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "通过水路；乘船",
+          "en": "by boat or ship; using a water route"
+        },
+        "sentences": [
+          {
+            "en": "We can get to the island by water.",
+            "role": "basic",
+            "zh": "我们可以乘船去那个岛。"
+          },
+          {
+            "en": "Before the bridge was built, people traveled to the village by water.",
+            "role": "ext",
+            "zh": "在桥建成之前，人们乘船前往那个村庄。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ ˈwɔːtə/",
+      "us": "/baɪ ˈwɔːtər/"
+    },
+    "topic": "travel",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by way of": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "经由；作为；通过……方式",
+          "en": "by going through; as a way of; by means of"
+        },
+        "sentences": [
+          {
+            "en": "We went to the airport by way of the city center.",
+            "role": "basic",
+            "zh": "我们经由市中心去了机场。"
+          },
+          {
+            "en": "She sent her thanks by way of a short email.",
+            "role": "ext",
+            "zh": "她通过一封简短的电子邮件表达了感谢。"
+          }
+        ],
+        "pos": "prep."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ weɪ əv/"
+    },
+    "topic": "travel",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by weight": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "按重量；按重量计算",
+          "en": "according to weight, especially when measuring quantity or price"
+        },
+        "sentences": [
+          {
+            "en": "The shop sells nuts by weight.",
+            "role": "basic",
+            "zh": "这家店按重量出售坚果。"
+          },
+          {
+            "en": "The price of the coffee is calculated by weight, so a larger bag costs more.",
+            "role": "ext",
+            "zh": "咖啡的价格按重量计算，所以袋子越大价格越高。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ weɪt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by word of mouth": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "口耳相传；通过口头传播",
+          "en": "through people talking to each other rather than through written or official channels"
+        },
+        "sentences": [
+          {
+            "en": "The news spread by word of mouth.",
+            "role": "basic",
+            "zh": "这个消息通过口耳相传传开了。"
+          },
+          {
+            "en": "The small restaurant became popular by word of mouth rather than through advertising.",
+            "role": "ext",
+            "zh": "这家小餐馆是靠口耳相传而不是靠广告流行起来的。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ wɜːd əv maʊθ/",
+      "us": "/baɪ wɝːd əv maʊθ/"
+    },
+    "topic": "media",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by year": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "按年；逐年",
+          "en": "according to the year; year by year"
+        },
+        "sentences": [
+          {
+            "en": "The school lists its students by year.",
+            "role": "basic",
+            "zh": "学校按年份列出学生名单。"
+          },
+          {
+            "en": "The report compares sales by year, showing a steady rise since 2019.",
+            "role": "ext",
+            "zh": "这份报告按年份比较销售额，显示自2019年以来稳步上升。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ ˈjɪə(r)/",
+      "us": "/baɪ ˈjɪr/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "by yourself": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "独自；靠自己；单独",
+          "en": "alone, without help from anyone else"
+        },
+        "sentences": [
+          {
+            "en": "Can you do your homework by yourself?",
+            "role": "basic",
+            "zh": "你能自己完成作业吗？"
+          },
+          {
+            "en": "She learned to cook by herself after moving into her first apartment.",
+            "role": "ext",
+            "zh": "搬进第一间公寓后，她靠自己学会了做饭。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/baɪ jɔːˈself/",
+      "us": "/baɪ jɔːrˈself/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bye - bye": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "再见，拜拜",
+          "en": "an informal way of saying goodbye"
+        },
+        "sentences": [
+          {
+            "en": "Bye-bye, see you tomorrow!",
+            "role": "basic",
+            "zh": "拜拜，明天见！"
+          }
+        ],
+        "pos": "int."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌbaɪ ˈbaɪ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bye - bye.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "再见（口语，尤用于对小孩或熟人）",
+          "en": "an informal way of saying goodbye, especially to children or people you know well"
+        },
+        "sentences": [
+          {
+            "en": "Bye-bye, Mom! See you after school.",
+            "role": "basic",
+            "zh": "妈妈再见！放学后见。"
+          }
+        ],
+        "pos": "interj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌbaɪ ˈbaɪ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bye for now": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "再见，回头见（非正式告别语）",
+          "en": "an informal way of saying goodbye, used when you expect to see or talk to someone again soon"
+        },
+        "sentences": [
+          {
+            "en": "Bye for now, and see you tomorrow!",
+            "role": "basic",
+            "zh": "先再见啦，明天见！"
+          },
+          {
+            "en": "I have to leave for a meeting, so bye for now—I'll call you later.",
+            "role": "ext",
+            "zh": "我得去开会了，先再见——我晚点给你打电话。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌbaɪ fə ˈnaʊ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "bye, mia": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "再见，Mia（告别时对人名 Mia 说的话）",
+          "en": "goodbye, Mia (said when leaving someone named Mia)"
+        },
+        "sentences": [
+          {
+            "en": "Bye, Mia! See you tomorrow.",
+            "role": "basic",
+            "zh": "再见，Mia！明天见。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/baɪ ˈmiːə/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "byron howard": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "拜伦·霍华德（人名）",
+          "en": "Byron Howard, a personal name"
+        },
+        "sentences": [
+          {
+            "en": "Byron Howard is a film director.",
+            "role": "basic",
+            "zh": "拜伦·霍华德是一位电影导演。"
+          },
+          {
+            "en": "Many animation fans know Byron Howard for his work on popular Disney films.",
+            "role": "ext",
+            "zh": "许多动画迷因拜伦·霍华德参与制作热门迪士尼电影而认识他。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈbaɪrən ˈhaʊəd/",
+      "us": "/ˈbaɪrən ˈhaʊərd/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "p.m": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "下午；午后（用于表示时间）",
+          "en": "after noon; used to show a time between noon and midnight"
+        },
+        "sentences": [
+          {
+            "en": "The meeting starts at 3 p.m.",
+            "role": "basic",
+            "zh": "会议下午三点开始。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌpiː ˈem/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "p.m.": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "下午；午后至午夜前",
+          "en": "after noon and before midnight, used when stating a time"
+        },
+        "sentences": [
+          {
+            "en": "The swimming pool closes at eight p.m. today.",
+            "role": "basic",
+            "zh": "游泳池今天晚上八点关门。"
+          },
+          {
+            "en": "Keeping public libraries open until nine p.m. would allow more working adults to access educational resources.",
+            "role": "ext",
+            "zh": "让公共图书馆开放至晚上九点，可以使更多在职成年人获取教育资源。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌpiː ˈem/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "pm": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "下午（源自拉丁语 post meridiem）",
+          "en": "after noon; used to show that a time is between midday and midnight"
+        },
+        "sentences": [
+          {
+            "en": "The meeting starts at 3 pm.",
+            "role": "basic",
+            "zh": "会议下午3点开始。"
+          },
+          {
+            "en": "Please arrive by 6:30 pm so we can begin on time.",
+            "role": "ext",
+            "zh": "请最晚在下午6点30分到达，以便我们准时开始。"
+          }
+        ],
+        "pos": "abbr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌpiː ˈem/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "pms": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "经前综合征",
+          "en": "premenstrual syndrome; physical and emotional symptoms some women experience before their period"
+        },
+        "sentences": [
+          {
+            "en": "She says PMS makes her feel tired and moody.",
+            "role": "basic",
+            "zh": "她说经前综合征让她感到疲倦、情绪低落。"
+          },
+          {
+            "en": "Many women find that regular exercise and a balanced diet can help reduce PMS symptoms.",
+            "role": "ext",
+            "zh": "许多女性发现，规律运动和均衡饮食有助于减轻经前综合征的症状。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌpiː em ˈes/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "pmt": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "项目管理团队（Project Management Team 的缩写）",
+          "en": "abbreviation for Project Management Team"
+        },
+        "sentences": [
+          {
+            "en": "The PMT meets every Monday to discuss the project.",
+            "role": "basic",
+            "zh": "项目管理团队每周一开会讨论项目。"
+          },
+          {
+            "en": "Before the deadline, the PMT reviewed the budget and assigned tasks to each team member.",
+            "role": "ext",
+            "zh": "在截止日期前，项目管理团队审查了预算，并向每位团队成员分配了任务。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌpiː em ˈtiː/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

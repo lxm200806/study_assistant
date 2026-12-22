@@ -1,0 +1,5341 @@
+{
+  "or": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "或者；还是",
+          "en": "used to connect alternatives or choices"
+        },
+        "sentences": [
+          {
+            "en": "Do you want tea or milk?",
+            "role": "basic",
+            "zh": "你想要茶还是牛奶？"
+          },
+          {
+            "en": "Governments must improve public transport or face increasing congestion and air pollution in major cities.",
+            "role": "ext",
+            "zh": "政府必须改善公共交通，否则大城市将面临日益严重的拥堵和空气污染。"
+          }
+        ],
+        "pos": "conj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔː(r)/",
+      "us": "/ɔːr/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "oracle": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "神谕；神谕宣示者；能提供权威建议的人或机构",
+          "en": "a priest or priestess who communicates messages from a god, or the message itself; a person or organization that gives authoritative advice"
+        },
+        "sentences": [
+          {
+            "en": "They asked the oracle for advice.",
+            "role": "basic",
+            "zh": "他们向神谕求教。"
+          },
+          {
+            "en": "In ancient Greece, people traveled to Delphi to consult the oracle before making important decisions.",
+            "role": "ext",
+            "zh": "在古希腊，人们在做重大决定前会前往德尔斐咨询神谕。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɒrəkl/",
+      "us": "/ˈɔːrəkl/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "oracles": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "神谕；神谕宣示者；预言者（oracle 的复数）",
+          "en": "messages or statements believed to come from a god, or the people who deliver them; also people who give wise or prophetic advice"
+        },
+        "sentences": [
+          {
+            "en": "The ancient Greeks believed that oracles could reveal the future.",
+            "role": "basic",
+            "zh": "古希腊人相信神谕能够揭示未来。"
+          },
+          {
+            "en": "In times of crisis, rulers often consulted oracles before making important decisions.",
+            "role": "ext",
+            "zh": "在危机时期，统治者常常在做出重要决定前咨询神谕。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "Oracle 数据库（专有名词，通常首字母大写）",
+          "en": "Oracle databases, a proprietary database management system (usually capitalized)"
+        },
+        "sentences": [
+          {
+            "en": "Many large companies use Oracle databases to store their business data.",
+            "role": "basic",
+            "zh": "许多大公司使用 Oracle 数据库来存储业务数据。"
+          },
+          {
+            "en": "The IT team migrated the old system to Oracle databases to improve performance and security.",
+            "role": "ext",
+            "zh": "IT 团队将旧系统迁移到 Oracle 数据库，以提高性能和安全性。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːrəkəlz/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oracular": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "神谕的；像神谕般晦涩难懂的",
+          "en": "relating to an oracle, or mysterious and difficult to understand"
+        },
+        "sentences": [
+          {
+            "en": "The old priest spoke in an oracular voice.",
+            "role": "basic",
+            "zh": "那位老祭司用神谕般的声音说话。"
+          },
+          {
+            "en": "His oracular remarks about the future left the audience confused rather than reassured.",
+            "role": "ext",
+            "zh": "他关于未来的神谕式言论让听众感到困惑，而不是安心。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˈrækjələ(r)/",
+      "us": "/ɔːˈrækjələr/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oral": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "口头的",
+          "en": "spoken rather than written"
+        },
+        "sentences": [
+          {
+            "en": "The teacher gave us oral feedback after each presentation.",
+            "role": "basic",
+            "zh": "每次展示后，老师都会给我们口头反馈。"
+          },
+          {
+            "en": "Oral traditions preserve cultural knowledge in communities where historical events have rarely been recorded in writing.",
+            "role": "ext",
+            "zh": "在很少用文字记录历史事件的社群中，口述传统保存了文化知识。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːrəl/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "orally": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "口头地；用口头方式",
+          "en": "by speaking rather than in writing"
+        },
+        "sentences": [
+          {
+            "en": "Please answer the question orally.",
+            "role": "basic",
+            "zh": "请口头回答这个问题。"
+          },
+          {
+            "en": "The exam consists of both a written paper and an orally assessed presentation.",
+            "role": "ext",
+            "zh": "考试包括笔试和口头评估的陈述。"
+          }
+        ],
+        "pos": "adv."
+      },
+      {
+        "meaning": {
+          "zh": "经口地；通过口腔",
+          "en": "through the mouth"
+        },
+        "sentences": [
+          {
+            "en": "The medicine is taken orally twice a day.",
+            "role": "basic",
+            "zh": "这种药每天口服两次。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːrəli/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "orals": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "口试（oral 的复数形式，指口头考试）",
+          "en": "spoken examinations, especially in academic or professional settings"
+        },
+        "sentences": [
+          {
+            "en": "The students have their orals next week.",
+            "role": "basic",
+            "zh": "学生们下周要参加口试。"
+          },
+          {
+            "en": "After months of preparation, she passed her orals with confidence.",
+            "role": "ext",
+            "zh": "经过几个月的准备，她自信地通过了口试。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːrəlz/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orang-utan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "红毛猩猩",
+          "en": "a large ape with long reddish-brown hair that lives in the forests of Southeast Asia"
+        },
+        "sentences": [
+          {
+            "en": "The orang-utan lives in the forest.",
+            "role": "basic",
+            "zh": "红毛猩猩生活在森林里。"
+          },
+          {
+            "en": "Scientists are studying how the orang-utan uses tools to find food.",
+            "role": "ext",
+            "zh": "科学家正在研究红毛猩猩如何使用工具寻找食物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔːˈræŋuːtæn/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orang-utans": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "红毛猩猩（orang-utan 的复数形式）",
+          "en": "large apes with long reddish-brown hair that live in the forests of Southeast Asia"
+        },
+        "sentences": [
+          {
+            "en": "Orang-utans live in the forests of Borneo and Sumatra.",
+            "role": "basic",
+            "zh": "红毛猩猩生活在婆罗洲和苏门答腊的森林里。"
+          },
+          {
+            "en": "Because their forest homes are being cut down, orang-utans are losing the places where they find food and build nests.",
+            "role": "ext",
+            "zh": "由于森林家园正被砍伐，红毛猩猩正在失去觅食和筑巢的地方。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɔːræŋˈuːtænz/",
+      "us": "/ɔːˈræŋəˌtænz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orange": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "橙子；柑橘类水果",
+          "en": "a round citrus fruit with thick reddish-yellow skin and sweet juicy flesh"
+        },
+        "sentences": [
+          {
+            "en": "I peeled an orange and shared it with my sister.",
+            "role": "basic",
+            "zh": "我剥了一个橙子，和妹妹分着吃。"
+          },
+          {
+            "en": "An orange provides vitamin C, but a balanced diet requires a variety of foods.",
+            "role": "ext",
+            "zh": "橙子能提供维生素C，但均衡饮食需要多种食物。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "橙色的；橘色的",
+          "en": "having the colour of an orange fruit"
+        },
+        "sentences": [
+          {
+            "en": "She wore an orange dress to the party.",
+            "role": "basic",
+            "zh": "她穿了一条橙色的连衣裙去参加聚会。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɒrɪndʒ/",
+      "us": "/ˈɔːrɪndʒ/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "orange-and-white": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "橙白相间的",
+          "en": "having orange and white colors together"
+        },
+        "sentences": [
+          {
+            "en": "She bought an orange-and-white scarf.",
+            "role": "basic",
+            "zh": "她买了一条橙白相间的围巾。"
+          },
+          {
+            "en": "The orange-and-white cat slept quietly on the windowsill.",
+            "role": "ext",
+            "zh": "那只橙白相间的猫安静地睡在窗台上。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɒrɪndʒ ən ˈwaɪt/",
+      "us": "/ˌɔːrɪndʒ ən ˈwaɪt/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orange-coloured": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "橙色的；橘红色的",
+          "en": "having the colour orange"
+        },
+        "sentences": [
+          {
+            "en": "She bought an orange-coloured bag.",
+            "role": "basic",
+            "zh": "她买了一个橙色的包。"
+          },
+          {
+            "en": "The orange-coloured leaves stood out against the grey sky.",
+            "role": "ext",
+            "zh": "橙色的树叶在灰色的天空映衬下格外显眼。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɒrɪndʒ ˌkʌləd/",
+      "us": "/ˈɔːrɪndʒ ˌkʌlərd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orangeries": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "温室；橘园（orangerie 的复数）",
+          "en": "glasshouses or buildings used for growing orange trees, especially in cold climates"
+        },
+        "sentences": [
+          {
+            "en": "The old castle has two orangeries for growing orange trees in winter.",
+            "role": "basic",
+            "zh": "这座古堡有两个温室，冬天用来种植橘树。"
+          },
+          {
+            "en": "In the 18th century, wealthy families built orangeries to protect delicate citrus trees from frost.",
+            "role": "ext",
+            "zh": "在18世纪，富裕家庭建造温室来保护娇嫩的柑橘树免受霜冻。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɒrɪndʒəriz/",
+      "us": "/ˈɔːrɪndʒəriz/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orangery": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "柑橘温室",
+          "en": "a glass building where orange and other citrus trees are grown, especially in cooler climates"
+        },
+        "sentences": [
+          {
+            "en": "The old orangery is full of orange trees.",
+            "role": "basic",
+            "zh": "那座旧柑橘温室里种满了橙树。"
+          },
+          {
+            "en": "Visitors can walk through the orangery and see how citrus trees were protected from the cold.",
+            "role": "ext",
+            "zh": "游客可以穿过柑橘温室，了解柑橘树过去是如何防寒的。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɒrɪndʒəri/",
+      "us": "/ˈɔːrɪndʒəri/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oranges": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "橙子（orange 的复数）",
+          "en": "more than one orange; the round citrus fruit with a thick orange skin"
+        },
+        "sentences": [
+          {
+            "en": "I bought three oranges at the market.",
+            "role": "basic",
+            "zh": "我在市场上买了三个橙子。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɒrɪndʒɪz/",
+      "us": "/ˈɔːrɪndʒɪz/"
+    },
+    "topic": "daily",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orangey": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "略带橙色的；浅橙色的",
+          "en": "slightly orange in color"
+        },
+        "sentences": [
+          {
+            "en": "The sunset was orangey near the horizon.",
+            "role": "basic",
+            "zh": "地平线附近的日落略带橙色。"
+          },
+          {
+            "en": "She painted the kitchen walls a soft orangey color to make the room feel warmer.",
+            "role": "ext",
+            "zh": "她把厨房墙壁刷成柔和的浅橙色，让房间显得更温暖。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɒrɪndʒi/",
+      "us": "/ˈɔːrɪndʒi/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orangutan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "红毛猩猩",
+          "en": "a large ape with long reddish-brown hair that lives in trees in Southeast Asia"
+        },
+        "sentences": [
+          {
+            "en": "The orangutan hangs from a tree.",
+            "role": "basic",
+            "zh": "那只红毛猩猩悬挂在树上。"
+          },
+          {
+            "en": "Orangutans are endangered because their forest habitat is being destroyed.",
+            "role": "ext",
+            "zh": "由于森林栖息地遭到破坏，红毛猩猩正濒临灭绝。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔːˈræŋətæn/"
+    },
+    "topic": "nature",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "orangutans": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "猩猩（复数）",
+          "en": "large apes with long reddish-brown hair that live in the forests of Southeast Asia"
+        },
+        "sentences": [
+          {
+            "en": "Orangutans live in the forests of Southeast Asia.",
+            "role": "basic",
+            "zh": "猩猩生活在东南亚的森林里。"
+          },
+          {
+            "en": "Scientists are studying how orangutans use tools to find food in the wild.",
+            "role": "ext",
+            "zh": "科学家正在研究野生猩猩如何利用工具寻找食物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔːˈræŋʊtænz/",
+      "us": "/ɔːˈræŋətænz/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发表演说；高谈阔论",
+          "en": "to speak in a formal or pompous way, especially at length"
+        },
+        "sentences": [
+          {
+            "en": "He likes to orate at every meeting.",
+            "role": "basic",
+            "zh": "他喜欢在每次会议上发表长篇演说。"
+          },
+          {
+            "en": "The professor orated for an hour about the importance of public speaking.",
+            "role": "ext",
+            "zh": "教授就公开演讲的重要性高谈阔论了一个小时。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːreɪt/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oration": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "演说；演讲（尤指正式场合的演讲）",
+          "en": "a formal speech, especially one given on a special occasion"
+        },
+        "sentences": [
+          {
+            "en": "The student gave a short oration at the school ceremony.",
+            "role": "basic",
+            "zh": "这名学生在学校典礼上作了一段简短的演讲。"
+          },
+          {
+            "en": "Her moving oration at the memorial service left many listeners in tears.",
+            "role": "ext",
+            "zh": "她在追悼会上的感人演讲让许多听众落泪。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔːˈreɪʃn/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orations": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "演说；演讲（oration 的复数）",
+          "en": "formal speeches, especially ones given on special occasions"
+        },
+        "sentences": [
+          {
+            "en": "The students listened carefully to the orations at the school ceremony.",
+            "role": "basic",
+            "zh": "学生们在学校典礼上认真聆听演讲。"
+          },
+          {
+            "en": "His collected orations were published after his death and are still studied by historians.",
+            "role": "ext",
+            "zh": "他的演说集在他去世后出版，至今仍被历史学家研究。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ɔːˈreɪʃənz/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orator": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "演说家；雄辩家",
+          "en": "a person who is good at public speaking"
+        },
+        "sentences": [
+          {
+            "en": "The orator moved the crowd.",
+            "role": "basic",
+            "zh": "那位演说家打动了人群。"
+          },
+          {
+            "en": "She was known as a powerful orator who could persuade even her opponents.",
+            "role": "ext",
+            "zh": "她以雄辩有力著称，甚至能说服她的对手。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɒrətə/",
+      "us": "/ˈɔːrətər/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "oratorical": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "演说的；演说术的；雄辩的",
+          "en": "relating to public speaking or the art of speaking formally and persuasively"
+        },
+        "sentences": [
+          {
+            "en": "The speaker used an oratorical style to hold the audience's attention.",
+            "role": "basic",
+            "zh": "演讲者用雄辩的演说风格吸引听众的注意力。"
+          },
+          {
+            "en": "Although his oratorical skills were impressive, the committee questioned whether his proposals were practical.",
+            "role": "ext",
+            "zh": "尽管他的演说技巧令人印象深刻，委员会仍质疑他的提议是否切实可行。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɒrəˈtɒrɪkl/",
+      "us": "/ˌɔːrəˈtɔːrɪkl/"
+    },
+    "topic": "education",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oratories": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "小礼拜堂；祈祷室（oratory 的复数）",
+          "en": "small chapels or rooms used for private prayer (plural of oratory)"
+        },
+        "sentences": [
+          {
+            "en": "The old church has two small oratories for private prayer.",
+            "role": "basic",
+            "zh": "这座老教堂有两个用于私人祈祷的小礼拜堂。"
+          },
+          {
+            "en": "Visitors are asked to keep quiet in the oratories, where people come to pray in silence.",
+            "role": "ext",
+            "zh": "游客被要求在小礼拜堂内保持安静，人们会来这里静默祈祷。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "演说术；雄辩术（oratory 的复数，较少用）",
+          "en": "the art or practice of public speaking; eloquent speech (plural of oratory, rare)"
+        },
+        "sentences": [
+          {
+            "en": "His oratories were famous for their powerful language.",
+            "role": "basic",
+            "zh": "他的演说以语言有力而闻名。"
+          },
+          {
+            "en": "The course compares the oratories of ancient Greece and Rome to show how public speaking shaped politics.",
+            "role": "ext",
+            "zh": "这门课程比较古希腊和古罗马的演说术，以展示公开演讲如何影响政治。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɒrətri/",
+      "us": "/ˈɔːrətɔːri/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oratorio": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（通常以宗教故事为主题的）清唱剧",
+          "en": "a large musical work for voices and orchestra, usually on a religious subject, performed without acting or scenery"
+        },
+        "sentences": [
+          {
+            "en": "The choir sang an oratorio at the concert.",
+            "role": "basic",
+            "zh": "合唱团在音乐会上演唱了一部清唱剧。"
+          },
+          {
+            "en": "Handel's oratorios are still performed in concert halls around the world.",
+            "role": "ext",
+            "zh": "亨德尔的清唱剧至今仍在世界各地的音乐厅上演。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɒrəˈtɔːriəʊ/",
+      "us": "/ˌɔːrəˈtɔːrioʊ/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oratorios": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "清唱剧；神剧（oratorio 的复数形式）",
+          "en": "plural of oratorio: large musical works for voices and orchestra, usually on a religious subject"
+        },
+        "sentences": [
+          {
+            "en": "The choir sang two oratorios last spring.",
+            "role": "basic",
+            "zh": "去年春天，合唱团演唱了两部清唱剧。"
+          },
+          {
+            "en": "Handel's oratorios are still performed in concert halls around the world.",
+            "role": "ext",
+            "zh": "亨德尔的清唱剧至今仍在世界各地的音乐厅上演。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɒrəˈtɔːriəʊz/",
+      "us": "/ˌɔːrəˈtɔːrioʊz/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orators": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "演说家；雄辩家",
+          "en": "a skilled public speaker, especially one who is eloquent"
+        },
+        "sentences": [
+          {
+            "en": "The orator spoke clearly and held everyone's attention.",
+            "role": "basic",
+            "zh": "这位演说家吐字清晰，吸引了所有人的注意力。"
+          },
+          {
+            "en": "Throughout history, great orators have used their words to inspire crowds and shape public opinion.",
+            "role": "ext",
+            "zh": "纵观历史，伟大的演说家曾用言语激励民众并影响公众舆论。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɒrətə(r)/",
+      "us": "/ˈɔːrətər/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oratory": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "演讲术；雄辩术",
+          "en": "the art or skill of making formal speeches in public"
+        },
+        "sentences": [
+          {
+            "en": "She studied oratory to become a better public speaker.",
+            "role": "basic",
+            "zh": "她学习演讲术，以便成为更好的公众演说者。"
+          },
+          {
+            "en": "His powerful oratory persuaded many listeners to support the campaign.",
+            "role": "ext",
+            "zh": "他强有力的雄辩说服了许多听众支持这项运动。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "（基督徒做礼拜的）祈祷室，小礼拜堂",
+          "en": "a small room or building used for Christian prayer and worship"
+        },
+        "sentences": [
+          {
+            "en": "The old oratory stands quietly beside the church.",
+            "role": "basic",
+            "zh": "那座古老的祈祷室静静地立在教堂旁边。"
+          },
+          {
+            "en": "Visitors are asked to remain silent while they are inside the oratory.",
+            "role": "ext",
+            "zh": "参观者在祈祷室内须保持安静。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɒrətri/",
+      "us": "/ˈɔːrətɔːri/"
+    },
+    "topic": "education",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orb": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "球状物；球体；（象征王权的）宝球；天体（如太阳、月亮）",
+          "en": "a spherical object or body; a globe; a decorated sphere carried by a monarch as a symbol of authority; a celestial body such as the sun or moon"
+        },
+        "sentences": [
+          {
+            "en": "The moon appeared as a bright orb in the night sky.",
+            "role": "basic",
+            "zh": "月亮在夜空中呈现为一个明亮的球体。"
+          },
+          {
+            "en": "During the coronation, the monarch held a golden orb topped with a cross.",
+            "role": "ext",
+            "zh": "加冕仪式上，君主手持一个顶部饰有十字架的金色宝球。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔːb/",
+      "us": "/ɔːrb/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orbis": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "奥比斯（拉丁语，意为“世界、地球”；也用于专有名称）",
+          "en": "Latin for 'world' or 'earth'; also used in proper names"
+        },
+        "sentences": [
+          {
+            "en": "The word \"orbis\" means \"world\" in Latin.",
+            "role": "basic",
+            "zh": "“orbis”这个词在拉丁语中意为“世界”。"
+          },
+          {
+            "en": "In historical texts, \"orbis\" is sometimes used to refer to the known world.",
+            "role": "ext",
+            "zh": "在历史文献中，“orbis”有时用来指已知世界。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːbɪs/",
+      "us": "/ˈɔːrbɪs/"
+    },
+    "topic": "history",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orbit": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "环绕运行",
+          "en": "to travel around a planet or moon in a curved path"
+        },
+        "sentences": [
+          {
+            "en": "Satellites orbit around the earth.",
+            "role": "basic",
+            "zh": "卫星绕地球运行。"
+          },
+          {
+            "en": "Satellites that orbit the Earth provide essential data for weather forecasting, disaster monitoring, and climate research.",
+            "role": "ext",
+            "zh": "绕地球运行的卫星为天气预报、灾害监测和气候研究提供必要数据。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːbɪt/",
+      "us": "/ˈɔːrbɪt/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "orbital": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "轨道的；环城的",
+          "en": "relating to an orbit; (of a road) going around a city"
+        },
+        "sentences": [
+          {
+            "en": "The satellite is in an orbital path around the Earth.",
+            "role": "basic",
+            "zh": "这颗卫星位于绕地球运行的轨道上。"
+          },
+          {
+            "en": "The new orbital road helps drivers avoid the crowded city center.",
+            "role": "ext",
+            "zh": "新的环城公路帮助司机避开拥挤的市中心。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "（英）外环高速公路；（物理）轨道电子云",
+          "en": "(BrE) a ring road around a city; (physics) an orbital electron cloud"
+        },
+        "sentences": [
+          {
+            "en": "We took the orbital to get around London faster.",
+            "role": "basic",
+            "zh": "我们走了外环高速公路，以便更快地绕过伦敦。"
+          },
+          {
+            "en": "In chemistry, an orbital describes where an electron is likely to be found.",
+            "role": "ext",
+            "zh": "在化学中，轨道描述电子可能出现的位置。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːbɪt(ə)l/",
+      "us": "/ˈɔːrbɪt(ə)l/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orbited": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "绕轨道运行；环绕",
+          "en": "to move around a planet or star in a curved path"
+        },
+        "sentences": [
+          {
+            "en": "The moon orbits the Earth.",
+            "role": "basic",
+            "zh": "月球绕地球运行。"
+          },
+          {
+            "en": "The satellite orbits the planet every ninety minutes.",
+            "role": "ext",
+            "zh": "这颗卫星每九十分钟绕行星运行一周。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːbɪt/",
+      "us": "/ˈɔːrbɪt/"
+    },
+    "topic": "science",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orbiting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "绕轨道运行；沿轨道环绕",
+          "en": "moving around a planet or other body in an orbit"
+        },
+        "sentences": [
+          {
+            "en": "The satellite is orbiting the Earth.",
+            "role": "basic",
+            "zh": "这颗卫星正在绕地球运行。"
+          },
+          {
+            "en": "Scientists are studying the debris orbiting the planet to assess the risk to future missions.",
+            "role": "ext",
+            "zh": "科学家正在研究环绕这颗行星运行的碎片，以评估其对未来任务的风险。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːbɪtɪŋ/",
+      "us": "/ˈɔːrbɪtɪŋ/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orbits": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "轨道；运行轨道",
+          "en": "the curved path of an object moving around another object in space"
+        },
+        "sentences": [
+          {
+            "en": "The moon orbits the Earth.",
+            "role": "basic",
+            "zh": "月球绕地球运行。"
+          },
+          {
+            "en": "Scientists tracked the satellite's orbit to predict when it would pass over the city.",
+            "role": "ext",
+            "zh": "科学家追踪了这颗卫星的轨道，以预测它何时会经过城市上空。"
+          }
+        ],
+        "pos": "n."
+      },
+      {
+        "meaning": {
+          "zh": "绕……运行；沿轨道运行",
+          "en": "to move around a larger object in a curved path"
+        },
+        "sentences": [
+          {
+            "en": "The Earth orbits the Sun.",
+            "role": "basic",
+            "zh": "地球绕太阳运行。"
+          },
+          {
+            "en": "Several small moons orbit the planet at different speeds.",
+            "role": "ext",
+            "zh": "几颗小卫星以不同速度绕这颗行星运行。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːbɪt/",
+      "us": "/ˈɔːrbɪt/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orbs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "球体；天体；眼球（orb 的复数）",
+          "en": "plural of orb: round objects, especially celestial bodies or eyeballs"
+        },
+        "sentences": [
+          {
+            "en": "The night sky was full of bright orbs.",
+            "role": "basic",
+            "zh": "夜空中布满了明亮的球体。"
+          },
+          {
+            "en": "Through the telescope, the distant orbs looked like tiny glowing marbles.",
+            "role": "ext",
+            "zh": "透过望远镜，那些遥远的天体看起来像发光的小弹珠。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔːbz/",
+      "us": "/ɔːrbz/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orca": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "逆戟鲸（即虎鲸）",
+          "en": "a large black-and-white whale that hunts in groups"
+        },
+        "sentences": [
+          {
+            "en": "An orca is a large black-and-white whale.",
+            "role": "basic",
+            "zh": "虎鲸是一种大型黑白相间的鲸。"
+          },
+          {
+            "en": "The researchers tracked the orca as it swam alongside the boat.",
+            "role": "ext",
+            "zh": "研究人员追踪了那头虎鲸，它当时正沿着船边游动。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːkə/",
+      "us": "/ˈɔːrkə/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orcas": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "逆戟鲸；虎鲸（orca 的复数）",
+          "en": "plural of orca; killer whales"
+        },
+        "sentences": [
+          {
+            "en": "Orcas are large black-and-white whales.",
+            "role": "basic",
+            "zh": "虎鲸是黑白相间的大型鲸类。"
+          },
+          {
+            "en": "Scientists observed a group of orcas hunting together near the coast.",
+            "role": "ext",
+            "zh": "科学家观察到一群虎鲸在海岸附近合作捕猎。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːkəz/",
+      "us": "/ˈɔːrkəz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orchard": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "果园（成片种植果树的园地）",
+          "en": "an area of land where fruit trees are grown"
+        },
+        "sentences": [
+          {
+            "en": "Apples grow in the old orchard.",
+            "role": "basic",
+            "zh": "苹果生长在那片老果园里。"
+          },
+          {
+            "en": "The family spent the afternoon picking pears in the orchard.",
+            "role": "ext",
+            "zh": "这家人下午在果园里摘梨。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːtʃəd/",
+      "us": "/ˈɔːrtʃərd/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "orchards": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "果园（复数）",
+          "en": "areas of land where fruit trees are grown"
+        },
+        "sentences": [
+          {
+            "en": "The orchards are full of apple trees.",
+            "role": "basic",
+            "zh": "这些果园里种满了苹果树。"
+          },
+          {
+            "en": "In autumn, the orchards attract many visitors who come to pick fresh fruit.",
+            "role": "ext",
+            "zh": "秋天，果园吸引了许多前来采摘新鲜水果的游客。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːtʃədz/",
+      "us": "/ˈɔːrtʃərdz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orchestra": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "管弦乐队",
+          "en": "a large group of musicians who play many different instruments together, usually led by a conductor"
+        },
+        "sentences": [
+          {
+            "en": "The orchestra played a beautiful song.",
+            "role": "basic",
+            "zh": "管弦乐队演奏了一首优美的歌曲。"
+          },
+          {
+            "en": "Public funding helps the local orchestra offer affordable concerts and introduce classical music to younger audiences.",
+            "role": "ext",
+            "zh": "公共资助帮助当地管弦乐队举办票价亲民的音乐会，并向年轻观众介绍古典音乐。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːkɪstrə/",
+      "us": "/ˈɔːrkɪstrə/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "orchestral": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "管弦乐的；管弦乐队的",
+          "en": "relating to an orchestra or music written for an orchestra"
+        },
+        "sentences": [
+          {
+            "en": "She enjoys orchestral music.",
+            "role": "basic",
+            "zh": "她喜欢管弦乐。"
+          },
+          {
+            "en": "The concert featured an orchestral arrangement of the popular song.",
+            "role": "ext",
+            "zh": "这场音乐会演奏了这首流行歌曲的管弦乐改编版。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔːˈkestrəl/",
+      "us": "/ɔːrˈkestrəl/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orchestras": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "管弦乐队",
+          "en": "a large group of musicians who play together on various instruments, especially strings, woodwinds, brass, and percussion"
+        },
+        "sentences": [
+          {
+            "en": "The orchestra played beautiful music.",
+            "role": "basic",
+            "zh": "管弦乐队演奏了美妙的音乐。"
+          },
+          {
+            "en": "The city orchestra will perform a concert in the park next Saturday.",
+            "role": "ext",
+            "zh": "市管弦乐队下周六将在公园举行音乐会。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːkɪstrə/",
+      "us": "/ˈɔːrkɪstrə/"
+    },
+    "topic": "arts",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orchestrate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "精心策划；为管弦乐队编曲",
+          "en": "to plan and organize something carefully; to arrange music for an orchestra"
+        },
+        "sentences": [
+          {
+            "en": "The teacher orchestrated a surprise party for the class.",
+            "role": "basic",
+            "zh": "老师为全班精心策划了一场惊喜派对。"
+          },
+          {
+            "en": "The manager orchestrated the launch of the new product so that every team knew exactly what to do.",
+            "role": "ext",
+            "zh": "经理精心策划了新产品发布，使每个团队都清楚自己该做什么。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːkɪstreɪt/",
+      "us": "/ˈɔːrkɪstreɪt/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orchestrated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "精心策划的；精心安排的",
+          "en": "carefully planned or arranged, often in a complicated way"
+        },
+        "sentences": [
+          {
+            "en": "The party was carefully orchestrated by her parents.",
+            "role": "basic",
+            "zh": "这场聚会是由她父母精心策划的。"
+          },
+          {
+            "en": "The whole event was orchestrated to make the company look responsible.",
+            "role": "ext",
+            "zh": "整个活动经过精心安排，目的是让公司显得负责任。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːkɪstreɪtɪd/",
+      "us": "/ˈɔːrkɪstreɪtɪd/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orchestrates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "精心安排；组织；策划",
+          "en": "to arrange or organize something carefully, often in a complex way"
+        },
+        "sentences": [
+          {
+            "en": "She orchestrates the school concert every year.",
+            "role": "basic",
+            "zh": "她每年都精心组织学校的音乐会。"
+          },
+          {
+            "en": "The manager orchestrated a smooth transition between the two teams.",
+            "role": "ext",
+            "zh": "经理精心安排了两个团队之间的顺利交接。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːkɪstreɪt/",
+      "us": "/ˈɔːrkɪstreɪt/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orchestrating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "精心安排；协调；指挥（乐队）",
+          "en": "to arrange or coordinate something carefully; to direct an orchestra"
+        },
+        "sentences": [
+          {
+            "en": "She is orchestrating the school concert this year.",
+            "role": "basic",
+            "zh": "她今年正在统筹安排学校的音乐会。"
+          },
+          {
+            "en": "The manager spent weeks orchestrating the launch of the new product.",
+            "role": "ext",
+            "zh": "经理花了几周时间精心协调新产品的发布。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːkɪstreɪtɪŋ/",
+      "us": "/ˈɔːrkɪstreɪtɪŋ/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orchestration": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "管弦乐编曲；精心策划；协调组织",
+          "en": "the arrangement of music for an orchestra; the careful planning and coordination of something"
+        },
+        "sentences": [
+          {
+            "en": "The orchestration of the music took the composer several months.",
+            "role": "basic",
+            "zh": "这首音乐的管弦乐编曲花了作曲家好几个月时间。"
+          },
+          {
+            "en": "The success of the event depended on the careful orchestration of many different tasks.",
+            "role": "ext",
+            "zh": "活动的成功取决于对许多不同任务的精心协调。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɔːkɪˈstreɪʃn/",
+      "us": "/ˌɔːrkɪˈstreɪʃn/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orchestrations": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "管弦乐编曲；配器",
+          "en": "the arrangement of music for an orchestra"
+        },
+        "sentences": [
+          {
+            "en": "The orchestration of the song is very beautiful.",
+            "role": "basic",
+            "zh": "这首歌的管弦乐编曲非常优美。"
+          },
+          {
+            "en": "Her orchestration of the film score won praise from critics.",
+            "role": "ext",
+            "zh": "她为这部电影配乐的编曲赢得了评论家的赞扬。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɔːkɪˈstreɪʃn/",
+      "us": "/ˌɔːrkɪˈstreɪʃn/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orchid": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "兰花",
+          "en": "a plant with brightly colored, unusually shaped flowers"
+        },
+        "sentences": [
+          {
+            "en": "The orchid is purple and pretty.",
+            "role": "basic",
+            "zh": "这株兰花是紫色的，很漂亮。"
+          },
+          {
+            "en": "She grows several rare orchids in her greenhouse.",
+            "role": "ext",
+            "zh": "她在温室里养了几株稀有的兰花。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːkɪd/",
+      "us": "/ˈɔːrkɪd/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "orchids": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "兰花（orchid 的复数）",
+          "en": "a type of flower with unusually shaped petals; the plural of orchid"
+        },
+        "sentences": [
+          {
+            "en": "These orchids are beautiful.",
+            "role": "basic",
+            "zh": "这些兰花很漂亮。"
+          },
+          {
+            "en": "The garden has many orchids in spring.",
+            "role": "ext",
+            "zh": "春天时这个花园里有许多兰花。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːkɪdz/",
+      "us": "/ˈɔːrkɪdz/"
+    },
+    "topic": "nature",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ordain": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "授予圣职；任命（某人）为牧师",
+          "en": "to officially make someone a priest or minister"
+        },
+        "sentences": [
+          {
+            "en": "They will ordain him next month.",
+            "role": "basic",
+            "zh": "他们下个月将授予他圣职。"
+          },
+          {
+            "en": "She was ordained as a minister after years of study.",
+            "role": "ext",
+            "zh": "经过多年学习后，她被任命为牧师。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔ:ˈdeɪn/",
+      "us": "/ɔrˈdeɪn/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "ordained": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "被任命为神职人员的；受圣职的",
+          "en": "having been officially appointed as a priest or minister"
+        },
+        "sentences": [
+          {
+            "en": "He is an ordained minister.",
+            "role": "basic",
+            "zh": "他是一位受圣职的牧师。"
+          },
+          {
+            "en": "After years of study, she was ordained and began serving a small rural church.",
+            "role": "ext",
+            "zh": "经过多年学习，她受圣职后开始在一个乡村小教堂服务。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "任命（尤指宗教职务）；授权；命令",
+          "en": "to officially appoint someone, especially as a priest or minister; to order or decree"
+        },
+        "sentences": [
+          {
+            "en": "The church ordained him last year.",
+            "role": "basic",
+            "zh": "教会去年任命他为神职人员。"
+          },
+          {
+            "en": "The rules ordained by the committee must be followed by all members.",
+            "role": "ext",
+            "zh": "委员会制定的规则必须由所有成员遵守。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔːˈdeɪnd/",
+      "us": "/ɔːrˈdeɪnd/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ordaining": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "任命（尤指为牧师等神职）；授圣职",
+          "en": "appointing someone, especially as a priest or minister"
+        },
+        "sentences": [
+          {
+            "en": "The church is ordaining three new priests this Sunday.",
+            "role": "basic",
+            "zh": "教会这个星期天将为三位新牧师举行授圣职礼。"
+          },
+          {
+            "en": "After years of study and service, the bishop is ordaining her in a ceremony attended by her family and friends.",
+            "role": "ext",
+            "zh": "经过多年的学习和服侍，主教将在家人和朋友出席的仪式上为她授圣职。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔːˈdeɪnɪŋ/",
+      "us": "/ɔːrˈdeɪnɪŋ/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ordains": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "任命（尤指神职人员）；授圣职；颁布，规定",
+          "en": "to officially appoint someone, especially as a priest or minister; to order or establish something officially"
+        },
+        "sentences": [
+          {
+            "en": "The church ordains new priests every year.",
+            "role": "basic",
+            "zh": "教会每年都会任命新牧师。"
+          },
+          {
+            "en": "The law ordains that all public buildings must have fire exits.",
+            "role": "ext",
+            "zh": "法律规定所有公共建筑都必须设有消防出口。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔːˈdeɪnz/",
+      "us": "/ɔːrˈdeɪnz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ordeal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "苦难；煎熬",
+          "en": "a very difficult or painful experience"
+        },
+        "sentences": [
+          {
+            "en": "The long wait was an ordeal.",
+            "role": "basic",
+            "zh": "漫长的等待是一种煎熬。"
+          },
+          {
+            "en": "For displaced families, finding secure housing can become a prolonged ordeal without adequate public support.",
+            "role": "ext",
+            "zh": "对于流离失所的家庭，若缺乏充分的公共支持，寻找安全住房可能成为漫长的煎熬。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔːˈdiːl/",
+      "us": "/ɔːrˈdiːl/"
+    },
+    "topic": "emotion",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "ordeals": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "严酷的考验；折磨",
+          "en": "a very difficult or painful experience"
+        },
+        "sentences": [
+          {
+            "en": "The long journey was an ordeal for the whole family.",
+            "role": "basic",
+            "zh": "这段漫长的旅程对全家人来说是一场严酷的考验。"
+          },
+          {
+            "en": "After the ordeal of the trial, she finally felt able to move on with her life.",
+            "role": "ext",
+            "zh": "经历了审判的折磨后，她终于觉得自己能够继续生活下去了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔːˈdiːl/",
+      "us": "/ɔːrˈdiːl/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "order": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "点餐；订购",
+          "en": "to ask for food or goods to be provided"
+        },
+        "sentences": [
+          {
+            "en": "We order pizza for the party.",
+            "role": "basic",
+            "zh": "我们为聚会点披萨。"
+          },
+          {
+            "en": "Online shoppers can now order fresh produce directly from local farms, supporting regional economies.",
+            "role": "ext",
+            "zh": "网购者如今可以直接向当地农场订购新鲜农产品，从而支持地区经济。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːdə/",
+      "us": "/ˈɔːrdər/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "ordered": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "组织有序的；结构井然的",
+          "en": "arranged or organized in a neat, systematic way"
+        },
+        "sentences": [
+          {
+            "en": "Her desk is always neat and ordered.",
+            "role": "basic",
+            "zh": "她的书桌总是整洁有序。"
+          },
+          {
+            "en": "The report presents the data in a clear and ordered way.",
+            "role": "ext",
+            "zh": "这份报告以清晰有序的方式呈现数据。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "订购；命令（order 的过去式和过去分词）",
+          "en": "past tense and past participle of order: asked for goods or told someone to do something"
+        },
+        "sentences": [
+          {
+            "en": "We ordered two cups of coffee.",
+            "role": "basic",
+            "zh": "我们点了两杯咖啡。"
+          },
+          {
+            "en": "The manager ordered the team to finish the report by Friday.",
+            "role": "ext",
+            "zh": "经理命令团队在周五前完成报告。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːdəd/",
+      "us": "/ˈɔːrdərd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ordering": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "订购；命令；排序；次序",
+          "en": "the act of placing an order, giving a command, or arranging things in a particular order"
+        },
+        "sentences": [
+          {
+            "en": "The ordering of the books on the shelf is by size.",
+            "role": "basic",
+            "zh": "书架上书籍的排列顺序是按大小来的。"
+          },
+          {
+            "en": "Online ordering has made it much easier for customers to buy goods from home.",
+            "role": "ext",
+            "zh": "网上订购使顾客在家购物方便多了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːdərɪŋ/",
+      "us": "/ˈɔːrdərɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orderlies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "勤杂工；护理员（orderly 的复数形式）",
+          "en": "people, especially in a hospital or the military, who do cleaning, carry things, or help care for patients"
+        },
+        "sentences": [
+          {
+            "en": "The orderlies cleaned the hospital rooms every morning.",
+            "role": "basic",
+            "zh": "勤杂工每天早上打扫医院的房间。"
+          },
+          {
+            "en": "Two orderlies helped the elderly patient move from the bed to a wheelchair.",
+            "role": "ext",
+            "zh": "两名护理员帮助这位老年病人从床上移到轮椅上。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːdəliz/",
+      "us": "/ˈɔːrdəliz/"
+    },
+    "topic": "health",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orderliness": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "整洁；整齐；有条理",
+          "en": "the quality of being neat, tidy, and well organized"
+        },
+        "sentences": [
+          {
+            "en": "The orderliness of the classroom made the teacher happy.",
+            "role": "basic",
+            "zh": "教室的整洁有序让老师很高兴。"
+          },
+          {
+            "en": "Her orderliness at work helps the whole team stay focused and meet deadlines.",
+            "role": "ext",
+            "zh": "她工作时的条理性帮助整个团队保持专注并按时完成任务。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːdəlinəs/",
+      "us": "/ˈɔːrdərlinəs/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orderly": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有秩序的；整齐的",
+          "en": "well arranged or behaving in a controlled, organised way"
+        },
+        "sentences": [
+          {
+            "en": "The children formed an orderly queue outside the classroom.",
+            "role": "basic",
+            "zh": "孩子们在教室外排起了整齐的队伍。"
+          },
+          {
+            "en": "Clear evacuation procedures help ensure an orderly departure from public buildings during emergencies, reducing the risk of injury.",
+            "role": "ext",
+            "zh": "明确的疏散程序有助于人们在紧急情况下有序撤离公共建筑，降低受伤风险。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːdəli/",
+      "us": "/ˈɔːrdərli/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "orders": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "订单；命令；次序（order 的复数形式）",
+          "en": "plural of order: requests for goods, instructions, or the arrangement of things"
+        },
+        "sentences": [
+          {
+            "en": "The shop received many orders this morning.",
+            "role": "basic",
+            "zh": "这家商店今天上午收到了很多订单。"
+          },
+          {
+            "en": "The manager gave clear orders before the team left.",
+            "role": "ext",
+            "zh": "团队出发前，经理下达了明确的命令。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːdəz/",
+      "us": "/ˈɔːrdərz/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ordinal": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "序数词",
+          "en": "a number that shows position or order, such as first, second, or third"
+        },
+        "sentences": [
+          {
+            "en": "In English, \"first\" is an ordinal.",
+            "role": "basic",
+            "zh": "在英语中，“first”是一个序数词。"
+          },
+          {
+            "en": "When writing a date, we often use an ordinal such as \"third\" or \"twenty-first\".",
+            "role": "ext",
+            "zh": "写日期时，我们常用“third”或“twenty-first”这样的序数词。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːdɪn(ə)l/",
+      "us": "/ˈɔːrdɪnəl/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ordinance": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "法令；条例",
+          "en": "a law or official rule, especially one made by a local government"
+        },
+        "sentences": [
+          {
+            "en": "A local ordinance bans loud music at night.",
+            "role": "basic",
+            "zh": "当地一项条例禁止夜间播放嘈杂音乐。"
+          },
+          {
+            "en": "The city council passed an ordinance requiring shops to close by midnight.",
+            "role": "ext",
+            "zh": "市议会通过了一项条例，要求商店在午夜前关门。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːdɪnəns/",
+      "us": "/ˈɔːrdɪnəns/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "ordinances": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "法令；条例；教规",
+          "en": "official rules or laws, especially those made by a local government or religious authority"
+        },
+        "sentences": [
+          {
+            "en": "The city passed new ordinances to keep the streets clean.",
+            "role": "basic",
+            "zh": "该市通过了新的条例以保持街道清洁。"
+          },
+          {
+            "en": "Local ordinances often set limits on noise and parking in residential areas.",
+            "role": "ext",
+            "zh": "地方条例通常对居民区的噪音和停车作出限制。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːdɪnəns/",
+      "us": "/ˈɔːrdɪnəns/"
+    },
+    "topic": "government",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ordinarily": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "通常；一般地；在一般情况下",
+          "en": "Usually; in normal circumstances."
+        },
+        "sentences": [
+          {
+            "en": "We ordinarily eat outside, but today it is raining.",
+            "role": "basic",
+            "zh": "我们通常在户外吃饭，但今天下雨了。"
+          },
+          {
+            "en": "Public libraries ordinarily provide free internet access, helping residents who cannot afford a connection at home.",
+            "role": "ext",
+            "zh": "公共图书馆通常提供免费网络，帮助那些无力负担家庭网络费用的居民。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔː.dən.ər.ɪ.li/",
+      "us": "/ˌɔːr.dənˈer.əl.i/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "ordinary": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "普通的；平常的",
+          "en": "normal; not special"
+        },
+        "sentences": [
+          {
+            "en": "This is an ordinary school day.",
+            "role": "basic",
+            "zh": "这是一个普通的上学日。"
+          },
+          {
+            "en": "Urban planning should reflect the needs of ordinary residents rather than focus exclusively on attracting wealthy investors.",
+            "role": "ext",
+            "zh": "城市规划应反映普通居民的需求，而不是只顾吸引富有的投资者。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːd(ə)nri/",
+      "us": "/ˈɔːrdneri/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "ordinary-looking": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "相貌平常的；外表普通的",
+          "en": "having an appearance that is not special or unusual"
+        },
+        "sentences": [
+          {
+            "en": "He is an ordinary-looking man with short black hair.",
+            "role": "basic",
+            "zh": "他是一个相貌平常、留着黑色短发的男人。"
+          },
+          {
+            "en": "Although the building was ordinary-looking, its interior was surprisingly modern.",
+            "role": "ext",
+            "zh": "尽管这栋楼外表普通，内部却出人意料地现代化。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːdnri ˈlʊkɪŋ/",
+      "us": "/ˈɔːrdneri ˈlʊkɪŋ/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ordination": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "授圣职（礼）",
+          "en": "the ceremony of making someone a priest or minister"
+        },
+        "sentences": [
+          {
+            "en": "Her ordination took place in a small church.",
+            "role": "basic",
+            "zh": "她的授圣职礼在一座小教堂举行。"
+          },
+          {
+            "en": "After years of study, he was finally ready for ordination.",
+            "role": "ext",
+            "zh": "经过多年学习，他终于准备好接受授圣职礼了。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɔːdɪˈneɪʃn/",
+      "us": "/ˌɔːrdnˈeɪʃn/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ordinations": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "任命（尤指神职人员的任命）；祝圣仪式（ordination 的复数）",
+          "en": "the act or ceremony of ordaining someone, especially as a priest or minister; plural of ordination"
+        },
+        "sentences": [
+          {
+            "en": "The church held two ordinations last month.",
+            "role": "basic",
+            "zh": "这座教堂上个月举行了两场祝圣仪式。"
+          },
+          {
+            "en": "Several ordinations were scheduled across the diocese, drawing families and friends from neighboring towns.",
+            "role": "ext",
+            "zh": "教区内安排了多场祝圣仪式，吸引了邻近城镇的家人和朋友前来参加。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔːdɪˈneɪʃnz/",
+      "us": "/ɔːrdɪˈneɪʃnz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ordnance": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "军械；军需品",
+          "en": "military weapons, ammunition, and related equipment"
+        },
+        "sentences": [
+          {
+            "en": "The soldiers checked the ordnance before the training.",
+            "role": "basic",
+            "zh": "士兵们在训练前检查了军械。"
+          },
+          {
+            "en": "The report warned that old ordnance left in the area could still be dangerous.",
+            "role": "ext",
+            "zh": "报告警告说，留在该地区的旧军械仍可能很危险。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːdnəns/",
+      "us": "/ˈɔːrdnəns/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ore": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "矿石",
+          "en": "rock from which metal can be taken"
+        },
+        "sentences": [
+          {
+            "en": "The mine produces iron ore.",
+            "role": "basic",
+            "zh": "这座矿山出产铁矿石。"
+          },
+          {
+            "en": "Extracting metals from ore requires substantial energy and can cause serious damage to surrounding ecosystems.",
+            "role": "ext",
+            "zh": "从矿石中提取金属需要大量能源，并可能严重破坏周边生态系统。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔː/",
+      "us": "/ɔːr/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "oregano": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "牛至（一种用于烹饪调味的香草）",
+          "en": "a herb with a strong smell and taste, used in cooking"
+        },
+        "sentences": [
+          {
+            "en": "Add a little oregano to the tomato sauce.",
+            "role": "basic",
+            "zh": "在番茄酱里加一点牛至。"
+          },
+          {
+            "en": "The recipe calls for fresh oregano, but dried oregano works too.",
+            "role": "ext",
+            "zh": "这个食谱需要新鲜牛至，但干牛至也可以。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɒrɪˈɡɑːnəʊ/",
+      "us": "/əˈreɡənoʊ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ores": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "矿石；矿砂",
+          "en": "rock or earth from which metal can be obtained"
+        },
+        "sentences": [
+          {
+            "en": "The workers found iron ore in the mountain.",
+            "role": "basic",
+            "zh": "工人们在山上发现了铁矿石。"
+          },
+          {
+            "en": "The country exports large amounts of copper ore to factories abroad.",
+            "role": "ext",
+            "zh": "这个国家向国外工厂出口大量铜矿石。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔː(r)/",
+      "us": "/ɔːr/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "organ": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "器官",
+          "en": "a part of the body that has a particular purpose"
+        },
+        "sentences": [
+          {
+            "en": "The heart is an important organ.",
+            "role": "basic",
+            "zh": "心脏是一个重要的器官。"
+          },
+          {
+            "en": "Public awareness campaigns can encourage organ donation and help reduce waiting times for patients needing transplants.",
+            "role": "ext",
+            "zh": "公众宣传活动能够鼓励器官捐献，帮助缩短需要移植的患者的等待时间。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːɡən/",
+      "us": "/ˈɔːrɡən/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "organdie": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "蝉翼纱；奥甘迪（一种轻薄透明的棉纱）",
+          "en": "a thin, stiff, transparent cotton fabric"
+        },
+        "sentences": [
+          {
+            "en": "The dress is made of white organdie.",
+            "role": "basic",
+            "zh": "这条连衣裙是用白色蝉翼纱做的。"
+          },
+          {
+            "en": "She chose organdie for the summer curtains because it lets in plenty of light.",
+            "role": "ext",
+            "zh": "她选择蝉翼纱做夏季窗帘，因为它能让充足的光线透进来。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːɡəndi/",
+      "us": "/ˈɔːrɡəndi/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "organic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有机的",
+          "en": "grown without artificial chemicals"
+        },
+        "sentences": [
+          {
+            "en": "They buy organic fruit at the market.",
+            "role": "basic",
+            "zh": "他们在市场上购买有机水果。"
+          },
+          {
+            "en": "Organic farming can support biodiversity, although its lower yields may require more land for food production.",
+            "role": "ext",
+            "zh": "有机农业有助于维持生物多样性，但其较低的产量可能意味着粮食生产需要更多土地。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔːˈɡænɪk/",
+      "us": "/ɔːrˈɡænɪk/"
+    },
+    "topic": "environment",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "organically": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有机地；自然地；有组织地",
+          "en": "in a way that relates to organic farming or natural growth; in a natural or organized way"
+        },
+        "sentences": [
+          {
+            "en": "This farm grows vegetables organically.",
+            "role": "basic",
+            "zh": "这个农场以有机方式种植蔬菜。"
+          },
+          {
+            "en": "The company grew organically rather than through mergers.",
+            "role": "ext",
+            "zh": "这家公司是靠自身发展壮大的，而不是通过并购。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔːˈɡænɪkli/",
+      "us": "/ɔːrˈɡænɪkli/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "organically-grown": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有机种植的；有机培植的（不施化肥和其他化学药品培植）",
+          "en": "grown organically, without chemical fertilizers or pesticides"
+        },
+        "sentences": [
+          {
+            "en": "This shop sells organically-grown vegetables.",
+            "role": "basic",
+            "zh": "这家店出售有机种植的蔬菜。"
+          },
+          {
+            "en": "Many restaurants now prefer organically-grown produce because customers care more about food safety.",
+            "role": "ext",
+            "zh": "许多餐厅现在更青睐有机种植的农产品，因为顾客更关心食品安全。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔːˈɡænɪkli ɡrəʊn/",
+      "us": "/ɔːˈɡænɪkli ɡroʊn/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "organigram": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "组织图；组织结构图",
+          "en": "a diagram showing the structure and relationships of an organization"
+        },
+        "sentences": [
+          {
+            "en": "The organigram shows who works in each department.",
+            "role": "basic",
+            "zh": "这张组织图显示了每个部门有哪些员工。"
+          },
+          {
+            "en": "Before the meeting, the manager updated the organigram to reflect the recent changes in team leadership.",
+            "role": "ext",
+            "zh": "会议前，经理更新了组织图，以反映团队领导层近期的变动。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔːˈɡænɪɡræm/",
+      "us": "/ɔːrˈɡænɪɡræm/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "organisation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "组织；机构；团体",
+          "en": "A group of people working together for a particular purpose."
+        },
+        "sentences": [
+          {
+            "en": "He joined a local organisation that rescues injured birds.",
+            "role": "basic",
+            "zh": "他加入了一个救助受伤鸟类的当地组织。"
+          },
+          {
+            "en": "Effective organisation of healthcare services can shorten waiting times and improve access for rural communities.",
+            "role": "ext",
+            "zh": "有效组织医疗服务能够缩短等候时间，并改善农村社区获得医疗服务的机会。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɔːɡənaɪˈzeɪʃ(ə)n/",
+      "us": "/ˌɔːrɡənəˈzeɪʃ(ə)n/"
+    },
+    "topic": "society",
+    "level": "A2",
+    "origin": "word-atlas"
+  },
+  "organisational": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "组织的；组织上的；安排方面的",
+          "en": "relating to an organization or the way it is organized"
+        },
+        "sentences": [
+          {
+            "en": "The company made some organisational changes last year.",
+            "role": "basic",
+            "zh": "这家公司去年做了一些组织上的调整。"
+          },
+          {
+            "en": "Good organisational skills are important for anyone who manages a large team.",
+            "role": "ext",
+            "zh": "良好的组织能力对任何管理大型团队的人来说都很重要。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɔːɡənaɪˈzeɪʃən(ə)l/",
+      "us": "/ˌɔːrɡənəˈzeɪʃən(ə)l/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "organise": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "组织；安排",
+          "en": "To make arrangements for something to happen; to plan and coordinate an event or activity."
+        },
+        "sentences": [
+          {
+            "en": "We organise a picnic for our neighbours every summer.",
+            "role": "basic",
+            "zh": "我们每年夏天都会为邻居们组织一次野餐。"
+          },
+          {
+            "en": "Local councils can organise community workshops to teach residents practical ways to reduce household waste.",
+            "role": "ext",
+            "zh": "地方议会可以组织社区工作坊，教居民减少家庭垃圾的实用方法。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːɡənaɪz/",
+      "us": "/ˈɔːrɡənaɪz/"
+    },
+    "topic": "society",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "organised": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有组织的；有条理的；安排妥当的",
+          "en": "arranged or planned in a careful and effective way; able to plan and manage things well"
+        },
+        "sentences": [
+          {
+            "en": "She keeps her desk very organised.",
+            "role": "basic",
+            "zh": "她把书桌整理得非常有条理。"
+          },
+          {
+            "en": "The school organised a trip to the science museum for all the students.",
+            "role": "ext",
+            "zh": "学校为所有学生组织了一次去科学博物馆的旅行。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːɡənaɪzd/",
+      "us": "/ˈɔːrɡənaɪzd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "organiser": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "组织者；安排者（尤指活动或事务的筹划者）",
+          "en": "a person who plans and arranges an event or activity"
+        },
+        "sentences": [
+          {
+            "en": "The organiser of the concert welcomed everyone at the door.",
+            "role": "basic",
+            "zh": "音乐会的组织者在门口欢迎大家。"
+          },
+          {
+            "en": "As the event organiser, she had to coordinate the venue, staff, and schedule.",
+            "role": "ext",
+            "zh": "作为活动组织者，她必须协调场地、人员和日程。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːɡənaɪzə(r)/",
+      "us": "/ˈɔːrɡənaɪzər/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "organism": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "生物；有机体",
+          "en": "a living thing, especially a very small one"
+        },
+        "sentences": [
+          {
+            "en": "A tree is a living organism.",
+            "role": "basic",
+            "zh": "树是一种生物。"
+          },
+          {
+            "en": "Bacteria are single-celled organisms that can cause disease.",
+            "role": "ext",
+            "zh": "细菌是能引起疾病的单细胞生物。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːɡənɪzəm/",
+      "us": "/ˈɔːrɡənɪzəm/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "organisms": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "生物体；有机体（organism 的复数）",
+          "en": "living things, especially very small ones, considered as individual units"
+        },
+        "sentences": [
+          {
+            "en": "Tiny organisms live in the water.",
+            "role": "basic",
+            "zh": "微小的生物生活在水中。"
+          },
+          {
+            "en": "Scientists studied how these organisms survive in very cold environments.",
+            "role": "ext",
+            "zh": "科学家研究了这些生物如何在极寒环境中生存。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːɡənɪzəmz/",
+      "us": "/ˈɔːrɡənɪzəmz/"
+    },
+    "topic": "science",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "organist": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "风琴手；管风琴演奏者",
+          "en": "a person who plays the organ, especially in a church"
+        },
+        "sentences": [
+          {
+            "en": "The organist played softly before the service began.",
+            "role": "basic",
+            "zh": "礼拜开始前，风琴手轻轻地弹奏着。"
+          },
+          {
+            "en": "As the church organist for over twenty years, she knew exactly how to fill the building with music.",
+            "role": "ext",
+            "zh": "作为教堂风琴手二十多年，她非常清楚如何让音乐充满整座教堂。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːɡənɪst/",
+      "us": "/ˈɔːrɡənɪst/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "organists": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "管风琴演奏者；风琴手",
+          "en": "a person who plays the organ"
+        },
+        "sentences": [
+          {
+            "en": "The organist played a quiet song before the service.",
+            "role": "basic",
+            "zh": "礼拜开始前，管风琴演奏者弹了一首安静的曲子。"
+          },
+          {
+            "en": "After years of practice, she became the church's regular organist.",
+            "role": "ext",
+            "zh": "经过多年练习，她成了教堂的常任管风琴演奏者。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːɡənɪst/",
+      "us": "/ˈɔːrɡənɪst/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "organization": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "组织，机构",
+          "en": "a group of people who work together for a particular purpose, especially a formal one"
+        },
+        "sentences": [
+          {
+            "en": "The organization helps sick children.",
+            "role": "basic",
+            "zh": "该组织帮助生病的儿童。"
+          },
+          {
+            "en": "International organizations can help governments coordinate their responses to environmental problems that extend beyond national borders.",
+            "role": "ext",
+            "zh": "国际组织可以帮助各国政府协调应对跨越国界的环境问题。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɔːɡənaɪˈzeɪʃ(ə)n/",
+      "us": "/ˌɔːrɡənəˈzeɪʃ(ə)n/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "organizational": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "组织的；组织机构的",
+          "en": "Relating to the structure or management of an organization."
+        },
+        "sentences": [
+          {
+            "en": "The new manager announced several organizational changes this morning.",
+            "role": "basic",
+            "zh": "新经理今天上午宣布了几项组织调整。"
+          },
+          {
+            "en": "A clear organizational structure can improve communication between departments and help employees understand their responsibilities.",
+            "role": "ext",
+            "zh": "清晰的组织架构可以改善部门间的沟通，并帮助员工明确职责。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɔːɡənaɪˈzeɪʃən(ə)l/",
+      "us": "/ˌɔːrɡənəˈzeɪʃən(ə)l/"
+    },
+    "topic": "work",
+    "level": "B2",
+    "origin": "word-atlas"
+  },
+  "organizations": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "组织；机构（organization 的复数）",
+          "en": "groups of people who work together for a particular purpose; organizations"
+        },
+        "sentences": [
+          {
+            "en": "Many organizations help children learn to read.",
+            "role": "basic",
+            "zh": "许多组织帮助儿童学习阅读。"
+          },
+          {
+            "en": "Local organizations are working together to provide food and shelter for families affected by the flood.",
+            "role": "ext",
+            "zh": "当地组织正在合作，为受洪水影响的家庭提供食物和住所。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɔːɡənaɪˈzeɪʃənz/",
+      "us": "/ˌɔːrɡənəˈzeɪʃənz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "organize": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "组织；安排",
+          "en": "to arrange or plan an activity or event"
+        },
+        "sentences": [
+          {
+            "en": "Please organize your books by size.",
+            "role": "basic",
+            "zh": "请按大小整理你的书。"
+          },
+          {
+            "en": "Schools should organize practical workshops that help students develop communication skills and prepare for employment.",
+            "role": "ext",
+            "zh": "学校应组织实践工作坊，帮助学生培养沟通技能并为就业做好准备。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːɡənaɪz/",
+      "us": "/ˈɔːrɡənaɪz/"
+    },
+    "topic": "work",
+    "level": "A2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "organized": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有组织的；有安排的",
+          "en": "planned and arranged in a structured way"
+        },
+        "sentences": [
+          {
+            "en": "She is a very organized person.",
+            "role": "basic",
+            "zh": "她是一个非常有条理的人。"
+          },
+          {
+            "en": "The school organized a trip to the museum for all the students.",
+            "role": "ext",
+            "zh": "学校为所有学生组织了一次博物馆之旅。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "组织；安排",
+          "en": "to plan and arrange an activity or event"
+        },
+        "sentences": [
+          {
+            "en": "They organized a party for their friend.",
+            "role": "basic",
+            "zh": "他们为朋友组织了一个聚会。"
+          },
+          {
+            "en": "The community organized a clean-up event to improve the local park.",
+            "role": "ext",
+            "zh": "社区组织了一次清洁活动来改善当地公园。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːɡənaɪzd/",
+      "us": "/ˈɔːrɡənaɪzd/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "organizer": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "组织者；承办单位",
+          "en": "a person or organization that arranges and manages an event or activity"
+        },
+        "sentences": [
+          {
+            "en": "The organizer gave everyone a name card.",
+            "role": "basic",
+            "zh": "组织者给每个人发了一张名牌。"
+          },
+          {
+            "en": "As the main organizer of the charity run, she had to coordinate volunteers, sponsors, and local police.",
+            "role": "ext",
+            "zh": "作为慈善跑的主要组织者，她必须协调志愿者、赞助商和当地警方。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːɡənaɪzə(r)/",
+      "us": "/ˈɔːrɡənaɪzər/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "organizers": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "组织者（复数）",
+          "en": "people who plan and arrange an event or activity"
+        },
+        "sentences": [
+          {
+            "en": "The organizers put chairs in the hall.",
+            "role": "basic",
+            "zh": "组织者在大厅里摆放了椅子。"
+          },
+          {
+            "en": "The organizers asked all volunteers to arrive thirty minutes before the concert started.",
+            "role": "ext",
+            "zh": "组织者要求所有志愿者在音乐会开始前三十分钟到达。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːɡənaɪzəz/",
+      "us": "/ˈɔːrɡənaɪzərz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "organizes": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "组织；安排；整理",
+          "en": "to arrange or plan an event, activity, or things in an orderly way"
+        },
+        "sentences": [
+          {
+            "en": "She organizes her desk every Friday.",
+            "role": "basic",
+            "zh": "她每周五整理自己的书桌。"
+          },
+          {
+            "en": "The school organizes a science fair for students every spring.",
+            "role": "ext",
+            "zh": "学校每年春天为学生组织一次科学展。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːɡənaɪz/",
+      "us": "/ˈɔːrɡənaɪz/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "organizing": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "组织；安排；筹备",
+          "en": "the act of arranging or planning something, especially an event or activity"
+        },
+        "sentences": [
+          {
+            "en": "She is organizing a small party for her friends.",
+            "role": "basic",
+            "zh": "她正在为朋友们组织一个小聚会。"
+          },
+          {
+            "en": "Organizing the school trip took several weeks of careful planning.",
+            "role": "ext",
+            "zh": "组织这次学校旅行花了好几周的精心筹划。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːɡənaɪzɪŋ/",
+      "us": "/ˈɔːrɡənaɪzɪŋ/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "organophosphate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有机磷酸酯（常用作杀虫剂，也可指此类化合物）",
+          "en": "a chemical compound containing phosphorus and carbon, often used as an insecticide"
+        },
+        "sentences": [
+          {
+            "en": "Farmers should handle organophosphate pesticides with care.",
+            "role": "basic",
+            "zh": "农民应小心处理有机磷酸酯杀虫剂。"
+          },
+          {
+            "en": "Exposure to organophosphate compounds can affect the nervous system, so safety regulations are strictly enforced.",
+            "role": "ext",
+            "zh": "接触有机磷酸酯化合物可能影响神经系统，因此安全规定被严格执行。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɔːɡənəʊˈfɒsfeɪt/",
+      "us": "/ˌɔːrɡənoʊˈfɑːsfeɪt/"
+    },
+    "topic": "science",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "organophosphates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "有机磷酸酯（类化合物，常用作农药，也可指相关化学物质）",
+          "en": "a class of chemical compounds containing phosphorus and carbon, often used as pesticides"
+        },
+        "sentences": [
+          {
+            "en": "Organophosphates are chemicals often used in pesticides.",
+            "role": "basic",
+            "zh": "有机磷酸酯是常用于农药中的化学物质。"
+          },
+          {
+            "en": "Farmers should handle organophosphates carefully because they can be harmful to human health.",
+            "role": "ext",
+            "zh": "农民应谨慎处理有机磷酸酯，因为它们可能危害人体健康。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɔːɡənəʊˈfɒsfeɪts/",
+      "us": "/ˌɔːrɡənoʊˈfɑːsfeɪts/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "organs": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "器官（organ 的复数）",
+          "en": "parts of the body that perform particular functions, such as the heart or lungs"
+        },
+        "sentences": [
+          {
+            "en": "The heart and lungs are important organs.",
+            "role": "basic",
+            "zh": "心脏和肺是重要的器官。"
+          },
+          {
+            "en": "Doctors can now transplant several organs, including the heart and liver.",
+            "role": "ext",
+            "zh": "医生现在可以移植包括心脏和肝脏在内的多种器官。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːɡənz/",
+      "us": "/ˈɔːrɡənz/"
+    },
+    "topic": "health",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "organza": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "欧根纱；轻薄硬纱（由丝、棉或人造纤维制成）",
+          "en": "a thin, stiff, slightly transparent fabric made from silk, cotton, or synthetic fibers"
+        },
+        "sentences": [
+          {
+            "en": "The dress is made of organza.",
+            "role": "basic",
+            "zh": "这条连衣裙是用欧根纱做的。"
+          },
+          {
+            "en": "The designer used pale blue organza to create a light, floating effect in the skirt.",
+            "role": "ext",
+            "zh": "设计师用浅蓝色欧根纱让裙摆呈现出轻盈飘逸的效果。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔːˈɡænzə/",
+      "us": "/ɔːrˈɡænzə/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orgasm": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "性高潮",
+          "en": "the peak of sexual pleasure"
+        },
+        "sentences": [
+          {
+            "en": "The book explains the physical changes that happen during an orgasm.",
+            "role": "basic",
+            "zh": "这本书解释了性高潮期间发生的身体变化。"
+          },
+          {
+            "en": "In the health class, the teacher answered students' questions about orgasm in a calm and scientific way.",
+            "role": "ext",
+            "zh": "在健康课上，老师以平静而科学的方式回答了学生关于性高潮的问题。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːɡæzəm/",
+      "us": "/ˈɔːrɡæzəm/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orgasmic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "性高潮的；与性高潮有关的；令人极度愉悦的",
+          "en": "relating to or involving orgasm; extremely pleasurable"
+        },
+        "sentences": [
+          {
+            "en": "The article explains the orgasmic response in simple terms.",
+            "role": "basic",
+            "zh": "这篇文章用简单的语言解释了性高潮反应。"
+          },
+          {
+            "en": "Some people describe the music as an orgasmic experience, though the word is often used loosely.",
+            "role": "ext",
+            "zh": "有些人把这种音乐形容为令人极度愉悦的体验，不过这个词常被宽泛地使用。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔːˈɡæzmɪk/",
+      "us": "/ɔːrˈɡæzmɪk/"
+    },
+    "topic": "health",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orgasms": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "性高潮（orgasm 的复数）",
+          "en": "plural of orgasm: intense physical and emotional pleasure at the peak of sexual excitement"
+        },
+        "sentences": [
+          {
+            "en": "The article explains that orgasms are a normal part of human sexual health.",
+            "role": "basic",
+            "zh": "这篇文章解释说，性高潮是人类性健康中正常的一部分。"
+          },
+          {
+            "en": "In the health class, the teacher discussed how stress and medication can affect orgasms.",
+            "role": "ext",
+            "zh": "在健康课上，老师讨论了压力和药物会如何影响性高潮。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːɡæzəmz/",
+      "us": "/ˈɔːrɡæzəmz/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orgiastic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "狂欢的；放纵的；纵情享乐的",
+          "en": "relating to or characterized by wild, unrestrained indulgence or celebration"
+        },
+        "sentences": [
+          {
+            "en": "The festival ended in an orgiastic night of music and dancing.",
+            "role": "basic",
+            "zh": "音乐节以一夜纵情狂欢的音乐和舞蹈结束。"
+          },
+          {
+            "en": "Critics described the film's final scene as an orgiastic celebration of excess and spectacle.",
+            "role": "ext",
+            "zh": "评论家把这部电影的最后一幕形容为一场纵情展示奢靡与奇观的狂欢。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɔːdʒiˈæstɪk/",
+      "us": "/ˌɔːrdʒiˈæstɪk/"
+    },
+    "topic": "arts",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orgies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "淫乱聚会；纵欲狂欢（orgy 的复数）",
+          "en": "plural of orgy: wild parties involving excessive indulgence, especially sexual"
+        },
+        "sentences": [
+          {
+            "en": "The newspaper reported that the police had broken up several orgies in the city.",
+            "role": "basic",
+            "zh": "报纸报道说警方在该市捣毁了数场淫乱聚会。"
+          },
+          {
+            "en": "Critics argued that the film glamorized orgies and drug use rather than warning against them.",
+            "role": "ext",
+            "zh": "批评者认为这部电影美化了纵欲狂欢和吸毒行为，而不是对其提出警示。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːdʒiz/",
+      "us": "/ˈɔːrdʒiz/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orgy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "狂欢；纵酒作乐的聚会",
+          "en": "a wild party involving excessive drinking and uncontrolled behavior"
+        },
+        "sentences": [
+          {
+            "en": "The feast became a noisy orgy.",
+            "role": "basic",
+            "zh": "那场宴席变成了一场喧闹的狂欢。"
+          },
+          {
+            "en": "The ancient Roman festival was known for its wild orgies.",
+            "role": "ext",
+            "zh": "古罗马的节日以其狂野的纵酒作乐而闻名。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːdʒi/",
+      "us": "/ˈɔːrdʒi/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "orient": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使适应；使熟悉；确定方向",
+          "en": "to help someone become familiar with a new situation or to find your position relative to surroundings"
+        },
+        "sentences": [
+          {
+            "en": "Use the map to orient yourself in town.",
+            "role": "basic",
+            "zh": "用地图在城里确定自己的方位。"
+          },
+          {
+            "en": "The training program is designed to orient new employees to the company culture.",
+            "role": "ext",
+            "zh": "这个培训项目旨在让新员工熟悉公司文化。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːriənt/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "oriental": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "东方的；东方人的（常指东亚，作定语；用于人时可能带冒犯性，需谨慎）",
+          "en": "relating to or characteristic of the East, especially East Asia; (of a person) potentially offensive, so use with care"
+        },
+        "sentences": [
+          {
+            "en": "The museum has a collection of oriental art.",
+            "role": "basic",
+            "zh": "这家博物馆收藏有东方艺术品。"
+          },
+          {
+            "en": "The term 'oriental' is now often avoided when referring to people because it can be considered offensive.",
+            "role": "ext",
+            "zh": "现在指人时通常避免使用 oriental 一词，因为它可能被视为冒犯。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɔːriˈentl/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "origin": "book:cet4"
+  },
+  "orientalist": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "东方学专家；研究东方者",
+          "en": "a scholar who studies the languages, cultures, or history of the East"
+        },
+        "sentences": [
+          {
+            "en": "The orientalist studies the history of the East.",
+            "role": "basic",
+            "zh": "这位东方学专家研究东方的历史。"
+          },
+          {
+            "en": "As an orientalist, she has spent years learning about the art and literature of the region.",
+            "role": "ext",
+            "zh": "作为一名东方学专家，她花了多年时间研究该地区的艺术和文学。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɔːriˈentəlɪst/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orientalists": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "东方学者（复数）",
+          "en": "scholars who study the languages, cultures, or history of Asia, especially the Middle East and East Asia"
+        },
+        "sentences": [
+          {
+            "en": "The orientalists studied old books about Asia.",
+            "role": "basic",
+            "zh": "这些东方学者研究了关于亚洲的古书。"
+          },
+          {
+            "en": "Many orientalists in the nineteenth century focused on Arabic and Persian texts.",
+            "role": "ext",
+            "zh": "十九世纪的许多东方学者专注于阿拉伯语和波斯语文献。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɔːriˈentəlɪsts/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orientals": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "东方人（旧称，尤指亚洲人；现常被视为冒犯性用语）",
+          "en": "people from Asia or the East (old-fashioned and often offensive)"
+        },
+        "sentences": [
+          {
+            "en": "The old book used the word \"orientals\" to refer to people from Asia.",
+            "role": "basic",
+            "zh": "这本旧书用“orientals”一词指来自亚洲的人。"
+          },
+          {
+            "en": "Today, many people avoid the term \"orientals\" because it can sound offensive.",
+            "role": "ext",
+            "zh": "如今，许多人避免使用“orientals”一词，因为它可能听起来带有冒犯性。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɔːriˈentl̩z/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orientate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "确定方位；熟悉环境",
+          "en": "To find your position or become familiar with a new situation or surroundings."
+        },
+        "sentences": [
+          {
+            "en": "I used the river to orientate myself in town.",
+            "role": "basic",
+            "zh": "我借助河流来确定自己在城里的方位。"
+          },
+          {
+            "en": "Universities should orientate their support services towards the needs of students adjusting to life away from home.",
+            "role": "ext",
+            "zh": "大学应以适应离家生活的学生的需求为导向，提供支持服务。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːriənteɪt/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "word-atlas"
+  },
+  "orientated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "以……为方向的；面向……的；有……倾向的",
+          "en": "directed toward or interested in a particular thing or aim"
+        },
+        "sentences": [
+          {
+            "en": "The new library is orientated towards the park.",
+            "role": "basic",
+            "zh": "新图书馆朝向公园。"
+          },
+          {
+            "en": "The course is orientated towards students who want practical skills.",
+            "role": "ext",
+            "zh": "这门课程面向希望获得实用技能的学生。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːrienteɪtɪd/",
+      "us": "/ˈɔːriənteɪtɪd/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orientation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（新生或新员工的）情况介绍，入学/入职指导；方向，定位",
+          "en": "training or preparation for a new job, school, etc.; the direction or positioning of something"
+        },
+        "sentences": [
+          {
+            "en": "New students attend an orientation on Monday.",
+            "role": "basic",
+            "zh": "新生周一参加入学指导。"
+          },
+          {
+            "en": "A comprehensive orientation programme can help international students understand academic expectations and access essential support services.",
+            "role": "ext",
+            "zh": "全面的入学指导计划能帮助国际学生了解学业要求，并获得必要的支持服务。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɔːriənˈteɪʃn/"
+    },
+    "topic": "education",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "orientations": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "方向；定位；取向；朝向（orientation 的复数）",
+          "en": "the plural of orientation: directions, positions, or ways of thinking or arranging things"
+        },
+        "sentences": [
+          {
+            "en": "The map shows the orientations of the buildings.",
+            "role": "basic",
+            "zh": "这张地图显示了建筑物的朝向。"
+          },
+          {
+            "en": "Students with different orientations may approach the same problem in different ways.",
+            "role": "ext",
+            "zh": "取向不同的学生可能会用不同的方式处理同一个问题。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˌɔːriənˈteɪʃənz/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "oriented": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "以…为导向的；面向…的；适应…的",
+          "en": "directed toward or adapted to a particular aim, group, or situation"
+        },
+        "sentences": [
+          {
+            "en": "This course is oriented toward beginners.",
+            "role": "basic",
+            "zh": "这门课程面向初学者。"
+          },
+          {
+            "en": "The company has become more customer-oriented in recent years.",
+            "role": "ext",
+            "zh": "近年来，这家公司变得更加以客户为导向。"
+          }
+        ],
+        "pos": "adj."
+      },
+      {
+        "meaning": {
+          "zh": "使适应；使朝向（orient 的过去式和过去分词）",
+          "en": "past tense and past participle of orient: to adapt or direct toward something"
+        },
+        "sentences": [
+          {
+            "en": "She oriented herself to the new job quickly.",
+            "role": "basic",
+            "zh": "她很快适应了新工作。"
+          },
+          {
+            "en": "The training program is oriented to the needs of local workers.",
+            "role": "ext",
+            "zh": "该培训项目针对当地工人的需求而设计。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːrientɪd/"
+    },
+    "topic": "work",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orienteering": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "定向越野；定向运动",
+          "en": "a sport in which people use a map and compass to find their way to checkpoints"
+        },
+        "sentences": [
+          {
+            "en": "Orienteering is a popular sport in many schools.",
+            "role": "basic",
+            "zh": "定向越野在许多学校是一项受欢迎的运动。"
+          },
+          {
+            "en": "During the orienteering competition, the students had to find all the checkpoints using only a map and a compass.",
+            "role": "ext",
+            "zh": "在定向越野比赛中，学生们只能使用地图和指南针找到所有检查点。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɔːriənˈtɪərɪŋ/",
+      "us": "/ˌɔːriənˈtɪrɪŋ/"
+    },
+    "topic": "sport",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orienting": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使适应；确定方向；定位；引导",
+          "en": "present participle of orient: helping someone or something find direction, position, or adapt to a situation"
+        },
+        "sentences": [
+          {
+            "en": "The teacher is orienting the new students to the school.",
+            "role": "basic",
+            "zh": "老师正在帮助新生熟悉学校。"
+          },
+          {
+            "en": "Orienting yourself in a new city can take a few days.",
+            "role": "ext",
+            "zh": "在一个新城市里熟悉方向可能需要几天时间。"
+          }
+        ],
+        "pos": "v."
+      },
+      {
+        "meaning": {
+          "zh": "定向的；用于确定方向的",
+          "en": "relating to or used for finding direction or position"
+        },
+        "sentences": [
+          {
+            "en": "The orienting map helped us find the station.",
+            "role": "basic",
+            "zh": "这张定向地图帮我们找到了车站。"
+          },
+          {
+            "en": "Orienting information is especially useful for visitors in a large museum.",
+            "role": "ext",
+            "zh": "定向信息对大型博物馆的参观者尤其有用。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːriəntɪŋ/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orients": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "使朝向；使适应；使熟悉（环境等）",
+          "en": "to make someone or something face a particular direction, or to help someone become familiar with a new situation"
+        },
+        "sentences": [
+          {
+            "en": "The teacher orients the new students to the school.",
+            "role": "basic",
+            "zh": "老师让新生熟悉学校环境。"
+          },
+          {
+            "en": "The map orients the hikers toward the north before they start the trail.",
+            "role": "ext",
+            "zh": "出发前，地图帮助徒步者确定朝北的方向。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈɔːrient/"
+    },
+    "topic": "education",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orifice": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（尤指身体上的）口，孔，洞",
+          "en": "an opening or hole, especially in the body"
+        },
+        "sentences": [
+          {
+            "en": "The doctor examined the orifice carefully.",
+            "role": "basic",
+            "zh": "医生仔细检查了那个孔口。"
+          },
+          {
+            "en": "Food passes through the orifice at the top of the stomach.",
+            "role": "ext",
+            "zh": "食物通过胃顶部的孔口进入。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɒrɪfɪs/",
+      "us": "/ˈɔrɪfɪs/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orifices": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "孔；开口（尤指身体上的孔口）",
+          "en": "an opening or hole, especially in the body"
+        },
+        "sentences": [
+          {
+            "en": "The doctor examined the orifices of the patient's nose and ears.",
+            "role": "basic",
+            "zh": "医生检查了病人鼻子和耳朵的孔口。"
+          },
+          {
+            "en": "Small orifices in the skin allow sweat to reach the surface.",
+            "role": "ext",
+            "zh": "皮肤上的小孔让汗液能够到达表面。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɒrɪfɪs/",
+      "us": "/ˈɔːrɪfɪs/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "origami": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "折纸艺术；折纸工艺",
+          "en": "the art of folding paper into decorative shapes and figures"
+        },
+        "sentences": [
+          {
+            "en": "My sister enjoys origami and often makes paper birds.",
+            "role": "basic",
+            "zh": "我妹妹喜欢折纸，经常做纸鸟。"
+          },
+          {
+            "en": "The teacher showed the class how origami can turn a plain sheet of paper into a crane.",
+            "role": "ext",
+            "zh": "老师向全班展示了折纸如何把一张普通的纸变成一只鹤。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɒrɪˈɡɑːmi/",
+      "us": "/ˌɔːrɪˈɡɑːmi/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "origin": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "起源；来源",
+          "en": "the point or cause from which something begins or comes"
+        },
+        "sentences": [
+          {
+            "en": "The origin of the story is old.",
+            "role": "basic",
+            "zh": "这个故事的起源很古老。"
+          },
+          {
+            "en": "Scientists are studying the origin of the universe.",
+            "role": "ext",
+            "zh": "科学家们正在研究宇宙的起源。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɒrɪdʒɪn/",
+      "us": "/ˈɔːrɪdʒɪn/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "original": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "原先的；最初的",
+          "en": "existing at the beginning; first or earliest"
+        },
+        "sentences": [
+          {
+            "en": "This is the original picture.",
+            "role": "basic",
+            "zh": "这是原图。"
+          },
+          {
+            "en": "The kitchen still has its original wooden floor.",
+            "role": "basic",
+            "zh": "厨房仍保留着原来的木地板。"
+          },
+          {
+            "en": "Schools should encourage original thinking rather than reward students only for repeating information from textbooks.",
+            "role": "ext",
+            "zh": "学校应鼓励独创性思考，而不是只奖励复述课本知识的学生。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈrɪdʒənl/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "originality": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "独创性；创造力",
+          "en": "the quality of being new, different, and creative"
+        },
+        "sentences": [
+          {
+            "en": "Her design shows a lot of originality.",
+            "role": "basic",
+            "zh": "她的设计展现出很强的独创性。"
+          },
+          {
+            "en": "The judges praised the originality of the young writer's story.",
+            "role": "ext",
+            "zh": "评委们称赞了这位年轻作家故事的独创性。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˌrɪdʒəˈnæləti/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "originally": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "最初；起初",
+          "en": "in the beginning; at first"
+        },
+        "sentences": [
+          {
+            "en": "This story originally comes from China.",
+            "role": "basic",
+            "zh": "这个故事最初来自中国。"
+          },
+          {
+            "en": "Many buildings originally designed as factories have been converted into housing to meet growing urban demand.",
+            "role": "ext",
+            "zh": "许多最初设计为工厂的建筑已被改建为住宅，以满足不断增长的城市需求。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈrɪdʒənəli/"
+    },
+    "topic": "daily",
+    "level": "B1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "originals": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "原作；原版；原件；原物（original 的复数）",
+          "en": "the original versions or objects, not copies"
+        },
+        "sentences": [
+          {
+            "en": "The museum keeps the originals in a safe room.",
+            "role": "basic",
+            "zh": "博物馆把原件保存在一个安全的房间里。"
+          },
+          {
+            "en": "These are copies; the originals are in the library.",
+            "role": "ext",
+            "zh": "这些是复制品，原件在图书馆里。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈrɪdʒɪnəlz/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "originate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "起源；发源；创始",
+          "en": "to come from a particular place, time, or situation; to start something new"
+        },
+        "sentences": [
+          {
+            "en": "This dance may originate in West Africa.",
+            "role": "basic",
+            "zh": "这种舞蹈可能起源于西非。"
+          },
+          {
+            "en": "Many environmental problems originate from patterns of consumption rather than a lack of available technology.",
+            "role": "ext",
+            "zh": "许多环境问题源于消费模式，而非缺乏可用技术。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˈrɪdʒɪneɪt/",
+      "us": "/əˈrɪdʒəneɪt/"
+    },
+    "topic": "uncategorized",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "originated": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "起源于；发源于；创始（originate 的过去式和过去分词）",
+          "en": "past tense and past participle of originate; began or came from a particular place or source"
+        },
+        "sentences": [
+          {
+            "en": "The idea originated in a small village.",
+            "role": "basic",
+            "zh": "这个想法起源于一个小村庄。"
+          },
+          {
+            "en": "The tradition originated hundreds of years ago and is still celebrated today.",
+            "role": "ext",
+            "zh": "这一传统起源于数百年前，如今仍在庆祝。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˈrɪdʒɪneɪtɪd/",
+      "us": "/əˈrɪdʒəneɪtɪd/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "originates": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "起源于；产生；发起",
+          "en": "to begin to exist or come from a particular place or source"
+        },
+        "sentences": [
+          {
+            "en": "This word originates from Latin.",
+            "role": "basic",
+            "zh": "这个词起源于拉丁语。"
+          },
+          {
+            "en": "The idea for the project originates from a conversation between two students.",
+            "role": "ext",
+            "zh": "这个项目的想法源于两名学生之间的一次谈话。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈrɪdʒɪneɪt/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "originating": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "发源；起源；产生（originate 的现在分词/动名词）",
+          "en": "coming or beginning from a particular place or source; the present participle of originate"
+        },
+        "sentences": [
+          {
+            "en": "The river is originating in the mountains.",
+            "role": "basic",
+            "zh": "这条河发源于山区。"
+          },
+          {
+            "en": "Many of the problems are originating from a lack of communication.",
+            "role": "ext",
+            "zh": "许多问题都源于缺乏沟通。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˈrɪdʒɪneɪtɪŋ/",
+      "us": "/əˈrɪdʒəneɪtɪŋ/"
+    },
+    "topic": "uncategorized",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "originator": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "创始人；发明者；提出者",
+          "en": "a person who first creates, invents, or proposes something"
+        },
+        "sentences": [
+          {
+            "en": "She is the originator of this popular game.",
+            "role": "basic",
+            "zh": "她是这个流行游戏的创始人。"
+          },
+          {
+            "en": "The originator of the plan presented it to the committee last week.",
+            "role": "ext",
+            "zh": "该计划的提出者上周向委员会介绍了这个计划。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˈrɪdʒɪneɪtə(r)/",
+      "us": "/əˈrɪdʒəˌneɪtər/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "originators": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "创始人；起源者（originator 的复数）",
+          "en": "people who create or start something new"
+        },
+        "sentences": [
+          {
+            "en": "The originators of the project worked very hard.",
+            "role": "basic",
+            "zh": "这个项目的创始人工作非常努力。"
+          },
+          {
+            "en": "Historians still debate who the true originators of the idea were.",
+            "role": "ext",
+            "zh": "历史学家仍在争论这一想法真正的起源者是谁。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/əˈrɪdʒɪneɪtəz/",
+      "us": "/əˈrɪdʒəneɪtərz/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "origins": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "起源；起初；起因（origin 的复数）",
+          "en": "the beginnings or causes of something; the plural of origin"
+        },
+        "sentences": [
+          {
+            "en": "The origins of this festival are very old.",
+            "role": "basic",
+            "zh": "这个节日的起源非常古老。"
+          },
+          {
+            "en": "Scientists are still studying the origins of the universe.",
+            "role": "ext",
+            "zh": "科学家们仍在研究宇宙的起源。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɒrɪdʒɪnz/",
+      "us": "/ˈɔːrɪdʒɪnz/"
+    },
+    "topic": "history",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orion": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "猎户座",
+          "en": "a prominent constellation in the night sky, named after the hunter Orion in Greek mythology"
+        },
+        "sentences": [
+          {
+            "en": "Orion is easy to see on a clear winter night.",
+            "role": "basic",
+            "zh": "在晴朗的冬夜，猎户座很容易看到。"
+          },
+          {
+            "en": "The three bright stars in Orion's belt are often used to help people find other stars.",
+            "role": "ext",
+            "zh": "猎户座腰带上的三颗亮星常被用来帮助人们寻找其他星星。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/əˈraɪən/"
+    },
+    "topic": "nature",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ornament": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "装饰品；点缀物",
+          "en": "an object used to decorate a place or thing"
+        },
+        "sentences": [
+          {
+            "en": "She hung an ornament on the tree.",
+            "role": "basic",
+            "zh": "她在树上挂了一件装饰品。"
+          },
+          {
+            "en": "Traditional ornaments displayed in local museums can reveal how earlier communities expressed cultural identity through decorative objects.",
+            "role": "ext",
+            "zh": "当地博物馆展出的传统饰品，可以揭示过去的社区如何通过装饰物表达文化认同。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːnəmənt/",
+      "us": "/ˈɔːrnəmənt/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "ornamental": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "装饰性的；观赏性的",
+          "en": "used for decoration; decorative rather than functional"
+        },
+        "sentences": [
+          {
+            "en": "The garden has many ornamental plants.",
+            "role": "basic",
+            "zh": "这个花园里有许多观赏植物。"
+          },
+          {
+            "en": "The building's ornamental details were added in the nineteenth century.",
+            "role": "ext",
+            "zh": "这座建筑的装饰性细节是十九世纪添加的。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɔːnəˈmentl/",
+      "us": "/ˌɔːrnəˈmentl/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "book:cet6"
+  },
+  "ornamentation": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "装饰；装饰物；装饰图案",
+          "en": "the act of decorating something, or the decorative details added to it"
+        },
+        "sentences": [
+          {
+            "en": "The old church is famous for its beautiful ornamentation.",
+            "role": "basic",
+            "zh": "这座古老的教堂以其精美的装饰而闻名。"
+          },
+          {
+            "en": "The architect added elaborate ornamentation to the building's entrance, making it stand out from the surrounding structures.",
+            "role": "ext",
+            "zh": "建筑师在这座建筑的入口处添加了繁复的装饰，使其在周围建筑中格外醒目。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɔːnəmenˈteɪʃn/",
+      "us": "/ˌɔːrnəmenˈteɪʃn/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ornamented": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（以…）装点的，装饰的，点缀的",
+          "en": "decorated with something, especially for beauty"
+        },
+        "sentences": [
+          {
+            "en": "The cake was ornamented with fresh fruit.",
+            "role": "basic",
+            "zh": "这个蛋糕用新鲜水果装饰。"
+          },
+          {
+            "en": "The old church is ornamented with detailed carvings above the entrance.",
+            "role": "ext",
+            "zh": "这座古老教堂的入口上方装饰着精细的雕刻。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːnəməntɪd/",
+      "us": "/ˈɔːrnəməntɪd/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ornaments": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "装饰品，装饰物",
+          "en": "objects used to decorate something"
+        },
+        "sentences": [
+          {
+            "en": "The shop sells small ornaments for the home.",
+            "role": "basic",
+            "zh": "这家店出售家居小装饰品。"
+          },
+          {
+            "en": "She placed a few glass ornaments on the shelf to make the room look warmer.",
+            "role": "ext",
+            "zh": "她在架子上摆了几件玻璃装饰品，让房间看起来更温馨。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːnəmənts/",
+      "us": "/ˈɔːrnəmənts/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ornate": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "华丽的；装饰繁复的",
+          "en": "covered with a lot of decoration; elaborately decorated"
+        },
+        "sentences": [
+          {
+            "en": "The hall has ornate gold walls.",
+            "role": "basic",
+            "zh": "大厅有装饰华丽的金色墙壁。"
+          },
+          {
+            "en": "The palace is famous for its ornate ceilings and carved wooden doors.",
+            "role": "ext",
+            "zh": "这座宫殿以其装饰繁复的天花板和雕花木门而闻名。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ɔːˈneɪt/",
+      "us": "/ɔːrˈneɪt/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "llm-verify"
+  },
+  "ornately": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "华丽地；装饰繁复地",
+          "en": "in a highly decorated or elaborate way"
+        },
+        "sentences": [
+          {
+            "en": "The room was ornately decorated with flowers and gold.",
+            "role": "basic",
+            "zh": "这个房间用鲜花和金色装饰得很华丽。"
+          },
+          {
+            "en": "The old theater is ornately designed, with carved wood and painted ceilings.",
+            "role": "ext",
+            "zh": "这座老剧院设计得装饰繁复，有木雕和彩绘天花板。"
+          }
+        ],
+        "pos": "adv."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːnətli/",
+      "us": "/ˈɔːrnətli/"
+    },
+    "topic": "arts",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ornery": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "脾气暴躁的；难以相处的；刻薄的",
+          "en": "bad-tempered and difficult to deal with"
+        },
+        "sentences": [
+          {
+            "en": "The ornery old man shouted at the children.",
+            "role": "basic",
+            "zh": "那个脾气暴躁的老人对孩子们大喊大叫。"
+          },
+          {
+            "en": "Our neighbor's ornery dog barks at everyone who walks past the gate.",
+            "role": "ext",
+            "zh": "我们邻居那只脾气暴躁的狗对每个经过大门的人都要叫。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːnəri/",
+      "us": "/ˈɔːrnəri/"
+    },
+    "topic": "emotion",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ornithological": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鸟类学的；与鸟类学有关的",
+          "en": "relating to the scientific study of birds"
+        },
+        "sentences": [
+          {
+            "en": "She joined an ornithological society to learn more about birds.",
+            "role": "basic",
+            "zh": "她加入了一个鸟类学协会，以便更多地了解鸟类。"
+          },
+          {
+            "en": "The museum's ornithological collection includes rare specimens from remote islands.",
+            "role": "ext",
+            "zh": "这家博物馆的鸟类学藏品包括来自偏远岛屿的珍稀标本。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɔːnɪθəˈlɒdʒɪkl/",
+      "us": "/ˌɔːrnɪθəˈlɑːdʒɪkl/"
+    },
+    "topic": "science",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ornithologist": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鸟类学家",
+          "en": "a scientist who studies birds"
+        },
+        "sentences": [
+          {
+            "en": "The ornithologist watched the birds in the park.",
+            "role": "basic",
+            "zh": "这位鸟类学家在公园里观察鸟类。"
+          },
+          {
+            "en": "After years of fieldwork, the ornithologist published a detailed study of migratory birds.",
+            "role": "ext",
+            "zh": "经过多年的野外考察，这位鸟类学家发表了一项关于候鸟的详细研究。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɔːnɪˈθɒlədʒɪst/",
+      "us": "/ˌɔːrnɪˈθɑːlədʒɪst/"
+    },
+    "topic": "science",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ornithologists": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鸟类学家（ornithologist 的复数）",
+          "en": "people who study birds scientifically"
+        },
+        "sentences": [
+          {
+            "en": "Ornithologists study birds and their behavior.",
+            "role": "basic",
+            "zh": "鸟类学家研究鸟类及其行为。"
+          },
+          {
+            "en": "Several ornithologists spent the summer recording the calls of rare birds in the wetland.",
+            "role": "ext",
+            "zh": "几位鸟类学家花了整个夏天在湿地记录稀有鸟类的叫声。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɔːnɪˈθɒlədʒɪsts/",
+      "us": "/ˌɔːrnɪˈθɑːlədʒɪsts/"
+    },
+    "topic": "science",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "ornithology": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "鸟类学",
+          "en": "the scientific study of birds"
+        },
+        "sentences": [
+          {
+            "en": "She is interested in ornithology and often watches birds in the park.",
+            "role": "basic",
+            "zh": "她对鸟类学感兴趣，经常在公园里观鸟。"
+          },
+          {
+            "en": "After earning a degree in ornithology, he joined a research team studying migratory birds along the coast.",
+            "role": "ext",
+            "zh": "获得鸟类学学位后，他加入了一个研究沿海候鸟的研究团队。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɔːnɪˈθɒlədʒi/",
+      "us": "/ˌɔːrnɪˈθɑːlədʒi/"
+    },
+    "topic": "science",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orphan": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "孤儿",
+          "en": "a child whose parents are dead"
+        },
+        "sentences": [
+          {
+            "en": "The kind family took in an orphan.",
+            "role": "basic",
+            "zh": "这个善良的家庭收养了一个孤儿。"
+          },
+          {
+            "en": "Children orphaned by natural disasters need stable care, emotional support, and continued access to education.",
+            "role": "ext",
+            "zh": "因自然灾害成为孤儿的儿童需要稳定的照料、情感支持，以及继续接受教育的机会。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːf(ə)n/",
+      "us": "/ˈɔːrf(ə)n/"
+    },
+    "topic": "society",
+    "level": "B2",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "orphanage": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "孤儿院",
+          "en": "a place where orphans live and are cared for"
+        },
+        "sentences": [
+          {
+            "en": "The children at the orphanage go to school every day.",
+            "role": "basic",
+            "zh": "孤儿院的孩子们每天去上学。"
+          },
+          {
+            "en": "After the flood, volunteers helped repair the orphanage and collect books for the children.",
+            "role": "ext",
+            "zh": "洪水过后，志愿者们帮助修缮孤儿院，并为孩子们募集书籍。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːfənɪdʒ/",
+      "us": "/ˈɔːrfənɪdʒ/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orphanages": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "孤儿院（orphanage 的复数）",
+          "en": "institutions that provide care and housing for orphans"
+        },
+        "sentences": [
+          {
+            "en": "The city has two orphanages for children without parents.",
+            "role": "basic",
+            "zh": "这座城市有两所收容无父母儿童的孤儿院。"
+          },
+          {
+            "en": "Many orphanages rely on donations to provide food, education, and medical care for the children in their charge.",
+            "role": "ext",
+            "zh": "许多孤儿院依靠捐赠为所照料的儿童提供食物、教育和医疗。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːfənɪdʒɪz/",
+      "us": "/ˈɔːrfənɪdʒɪz/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orphaned": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "无父母的；失去双亲的；孤儿的",
+          "en": "having lost one or both parents"
+        },
+        "sentences": [
+          {
+            "en": "The orphaned boy was cared for by his aunt.",
+            "role": "basic",
+            "zh": "那个失去父母的男孩由他的姑姑照顾。"
+          },
+          {
+            "en": "After the war, many orphaned children were placed with foster families.",
+            "role": "ext",
+            "zh": "战争结束后，许多失去父母的孩子被安置到寄养家庭。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːfənd/",
+      "us": "/ˈɔːrfənd/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orphans": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "孤儿；失去父母的孩子",
+          "en": "a child whose parents are dead"
+        },
+        "sentences": [
+          {
+            "en": "The orphan lives with her aunt.",
+            "role": "basic",
+            "zh": "这个孤儿和她的姑姑住在一起。"
+          },
+          {
+            "en": "The charity provides education and shelter for orphans in the region.",
+            "role": "ext",
+            "zh": "这家慈善机构为该地区的孤儿提供教育和住所。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːfən/",
+      "us": "/ˈɔːrfən/"
+    },
+    "topic": "society",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orpheus": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "俄耳甫斯（希腊神话中的音乐家）",
+          "en": "a musician in Greek mythology whose music could charm all living things"
+        },
+        "sentences": [
+          {
+            "en": "Orpheus played music so beautiful that even the animals listened.",
+            "role": "basic",
+            "zh": "俄耳甫斯演奏的音乐如此美妙，连动物都来聆听。"
+          },
+          {
+            "en": "In the myth, Orpheus traveled to the underworld to bring his wife back.",
+            "role": "ext",
+            "zh": "在神话中，俄耳甫斯前往冥界，想把妻子带回来。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːfiəs/",
+      "us": "/ˈɔːrfiəs/"
+    },
+    "topic": "arts",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orson": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "奥森（男子名）",
+          "en": "a male given name"
+        },
+        "sentences": [
+          {
+            "en": "Orson is my new neighbor.",
+            "role": "basic",
+            "zh": "奥森是我的新邻居。"
+          },
+          {
+            "en": "Orson Welles was a famous American actor and director.",
+            "role": "ext",
+            "zh": "奥森·威尔斯是一位著名的美国演员和导演。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːsən/",
+      "us": "/ˈɔːrsən/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orthodontist": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "正畸医生；牙齿矫正医生",
+          "en": "a dentist who specializes in correcting irregular teeth and jaws"
+        },
+        "sentences": [
+          {
+            "en": "The orthodontist checked my teeth and said I need braces.",
+            "role": "basic",
+            "zh": "正畸医生检查了我的牙齿，说需要戴牙套。"
+          },
+          {
+            "en": "After the orthodontist reviewed the X-rays, she explained how the treatment would gradually straighten his teeth.",
+            "role": "ext",
+            "zh": "正畸医生看过X光片后，解释了这个治疗方案将如何逐步把他的牙齿矫正整齐。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɔːθəˈdɒntɪst/",
+      "us": "/ˌɔːrθəˈdɑːntɪst/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orthodontists": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "正畸医生（复数）",
+          "en": "dentists who specialize in correcting irregular teeth and jaws"
+        },
+        "sentences": [
+          {
+            "en": "Orthodontists help children and adults with crooked teeth.",
+            "role": "basic",
+            "zh": "正畸医生帮助儿童和成人矫正不整齐的牙齿。"
+          },
+          {
+            "en": "Many orthodontists recommend wearing a retainer after braces to keep the teeth in place.",
+            "role": "ext",
+            "zh": "许多正畸医生建议在摘掉牙套后佩戴保持器，以固定牙齿的位置。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɔːθəˈdɒntɪsts/",
+      "us": "/ˌɔːrθəˈdɑːntɪsts/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orthodox": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "正统的；传统的；东正教的",
+          "en": "following or conforming to accepted beliefs, especially in religion or politics; relating to the Orthodox Church"
+        },
+        "sentences": [
+          {
+            "en": "He has orthodox views on this.",
+            "role": "basic",
+            "zh": "他对此持正统观点。"
+          },
+          {
+            "en": "Preserving Orthodox churches can protect architectural heritage while helping visitors understand the religious traditions of local communities.",
+            "role": "ext",
+            "zh": "保护东正教教堂既能保存建筑遗产，也能帮助游客了解当地社区的宗教传统。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːθədɒks/",
+      "us": "/ˈɔːrθədɑːks/"
+    },
+    "topic": "society",
+    "level": "C1",
+    "contentType": "non-fiction",
+    "origin": "word-atlas"
+  },
+  "orthodoxies": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "正统观念；正统学说（orthodoxy 的复数）",
+          "en": "accepted or traditional beliefs, especially in religion, politics, or a field of study"
+        },
+        "sentences": [
+          {
+            "en": "The book challenges many old orthodoxies about education.",
+            "role": "basic",
+            "zh": "这本书挑战了许多关于教育的旧正统观念。"
+          },
+          {
+            "en": "In recent years, scientists have begun to question the orthodoxies that once shaped their field.",
+            "role": "ext",
+            "zh": "近年来，科学家们开始质疑曾经塑造他们领域的正统观念。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːθədɒksiz/",
+      "us": "/ˈɔːrθədɑːksiz/"
+    },
+    "topic": "thinking",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orthodoxy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "正统说法；正统观念；正统",
+          "en": "an accepted or traditional belief, idea, or practice"
+        },
+        "sentences": [
+          {
+            "en": "The new idea challenged the orthodoxy of the time.",
+            "role": "basic",
+            "zh": "这个新想法挑战了当时的正统观念。"
+          },
+          {
+            "en": "For decades, the orthodoxy in the field was that the disease had a single cause, but recent research has begun to question that assumption.",
+            "role": "ext",
+            "zh": "几十年来，该领域的正统观点认为这种疾病只有一个病因，但近期的研究已开始质疑这一假设。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːθədɒksi/",
+      "us": "/ˈɔːrθədɑːksi/"
+    },
+    "topic": "thinking",
+    "level": "C1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orthopaedic": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "矫形的；矫形外科的",
+          "en": "relating to the treatment of bones, joints, and muscles, especially by surgery"
+        },
+        "sentences": [
+          {
+            "en": "She works in an orthopaedic hospital.",
+            "role": "basic",
+            "zh": "她在一家矫形外科医院工作。"
+          },
+          {
+            "en": "After the accident, he was referred to an orthopaedic specialist for further treatment.",
+            "role": "ext",
+            "zh": "事故发生后，他被转诊给一位矫形外科专家接受进一步治疗。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˌɔːθəˈpiːdɪk/",
+      "us": "/ˌɔːrθəˈpiːdɪk/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "orville": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "奥维尔（男子名）",
+          "en": "a male given name"
+        },
+        "sentences": [
+          {
+            "en": "Orville is my neighbor's son.",
+            "role": "basic",
+            "zh": "奥维尔是我邻居的儿子。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈɔːvɪl/",
+      "us": "/ˈɔːrvɪl/"
+    },
+    "topic": "uncategorized",
+    "level": "A1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

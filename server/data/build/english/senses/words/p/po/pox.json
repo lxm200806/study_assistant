@@ -1,0 +1,64 @@
+{
+  "pox": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "痘；疹（尤指天花等病毒性皮疹）",
+          "en": "a disease or rash marked by pimples or blisters, especially smallpox"
+        },
+        "sentences": [
+          {
+            "en": "The doctor said the child had a pox.",
+            "role": "basic",
+            "zh": "医生说这个孩子得了痘疹。"
+          },
+          {
+            "en": "In the past, pox spread quickly through crowded towns and caused great fear.",
+            "role": "ext",
+            "zh": "过去，痘病在拥挤的城镇中迅速传播，引起极大恐慌。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/pɒks/",
+      "us": "/pɑːks/"
+    },
+    "topic": "health",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "poxy": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "（口语）蹩脚的；低劣的；微不足道的",
+          "en": "informal: of very low quality; small or insignificant"
+        },
+        "sentences": [
+          {
+            "en": "This poxy pen doesn't work.",
+            "role": "basic",
+            "zh": "这支破笔写不出字。"
+          },
+          {
+            "en": "I'm tired of this poxy little town and all its gossip.",
+            "role": "ext",
+            "zh": "我受够了这个破小镇和这里所有的闲言碎语。"
+          }
+        ],
+        "pos": "adj."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈpɒksi/",
+      "us": "/ˈpɑksi/"
+    },
+    "topic": "daily",
+    "level": "B2",
+    "origin": "zhiyuwords-sqlite"
+  }
+}

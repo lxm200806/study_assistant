@@ -1,0 +1,214 @@
+{
+  "separate ... into": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "把……分成……；将……分为……",
+          "en": "to divide something into different parts or groups"
+        },
+        "sentences": [
+          {
+            "en": "Please separate the books into two groups.",
+            "role": "basic",
+            "zh": "请把这些书分成两组。"
+          },
+          {
+            "en": "The teacher separated the class into four teams for the activity.",
+            "role": "ext",
+            "zh": "老师把班级分成四个小组来开展活动。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsepəreɪt ˈɪntuː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "separate ... into groups": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "把……分成若干组",
+          "en": "to divide people or things into several groups"
+        },
+        "sentences": [
+          {
+            "en": "The teacher separated the students into groups for the game.",
+            "role": "basic",
+            "zh": "老师把学生们分成小组来做游戏。"
+          },
+          {
+            "en": "Before the discussion, the organizer separated the participants into groups based on their interests.",
+            "role": "ext",
+            "zh": "讨论开始前，组织者根据参与者的兴趣把他们分成了若干组。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈsepəreɪt ˈɪntuː ɡruːps/"
+    },
+    "topic": "education",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "separate a from b": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "把A与B分开",
+          "en": "to keep A apart from B or divide A from B"
+        },
+        "sentences": [
+          {
+            "en": "Please separate A from B before you put them away.",
+            "role": "basic",
+            "zh": "请先把A和B分开，再收起来。"
+          },
+          {
+            "en": "The teacher asked us to separate the red cards from the blue ones.",
+            "role": "ext",
+            "zh": "老师让我们把红色卡片和蓝色卡片分开。"
+          }
+        ],
+        "pos": "v."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsepəreɪt eɪ frɒm biː/",
+      "us": "/ˈsepəreɪt eɪ frəm biː/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "separate from": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "把……与……分开；使……脱离……",
+          "en": "to keep or move someone or something apart from someone or something else"
+        },
+        "sentences": [
+          {
+            "en": "Please separate the red apples from the green ones.",
+            "role": "basic",
+            "zh": "请把红苹果和青苹果分开。"
+          },
+          {
+            "en": "The new fence separates the playground from the busy road.",
+            "role": "ext",
+            "zh": "新围栏把操场和繁忙的道路隔开了。"
+          }
+        ],
+        "pos": "phr."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "uk": "/ˈsepəreɪt frɒm/",
+      "us": "/ˈsepəreɪt frʌm/"
+    },
+    "topic": "daily",
+    "level": "A2",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "septic system": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "化粪池系统",
+          "en": "a system that treats household waste by storing and breaking it down in a tank, usually underground"
+        },
+        "sentences": [
+          {
+            "en": "Their house has a septic system instead of a city sewer.",
+            "role": "basic",
+            "zh": "他们的房子使用化粪池系统，而不是城市下水道。"
+          },
+          {
+            "en": "If the septic system is not maintained properly, it can pollute nearby wells and streams.",
+            "role": "ext",
+            "zh": "如果化粪池系统维护不当，可能会污染附近的水井和溪流。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseptɪk ˌsɪstəm/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "septic tank": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "化粪池",
+          "en": "an underground tank that collects and treats waste from a house or building"
+        },
+        "sentences": [
+          {
+            "en": "The house has a septic tank in the garden.",
+            "role": "basic",
+            "zh": "这栋房子的花园里有一个化粪池。"
+          },
+          {
+            "en": "If the septic tank is not emptied regularly, it may cause unpleasant smells and pollution.",
+            "role": "ext",
+            "zh": "如果化粪池不定期清理，可能会产生难闻的气味并造成污染。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseptɪk tæŋk/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  },
+  "septic tanks": {
+    "meanings": [
+      {
+        "meaning": {
+          "zh": "化粪池（复数）",
+          "en": "underground tanks that collect and treat household waste water"
+        },
+        "sentences": [
+          {
+            "en": "The house has two septic tanks in the garden.",
+            "role": "basic",
+            "zh": "这栋房子的花园里有两个化粪池。"
+          },
+          {
+            "en": "Because the village is far from the city, many homes rely on septic tanks to treat waste water.",
+            "role": "ext",
+            "zh": "由于这个村庄远离城市，许多家庭依靠化粪池处理废水。"
+          }
+        ],
+        "pos": "n."
+      }
+    ],
+    "status": "llm",
+    "phonetic": {
+      "g": "/ˈseptɪk tæŋk/"
+    },
+    "topic": "environment",
+    "level": "B1",
+    "origin": "zhiyuwords-sqlite"
+  }
+}
