@@ -231,6 +231,9 @@ export function enrichBookWords(words: WordData[]): EnrichStats {
 }
 
 function main() {
+  console.error('cidian:tianchong 已停用：词义、音标、例句统一维护在 build/english/senses，不再写回词书。')
+  process.exitCode = 1
+  return
   const args = process.argv.slice(2).filter(a => a !== '--')
   const dryRun = args.includes('--dry-run')
   const only = args.filter(a => !a.startsWith('--'))

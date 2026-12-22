@@ -6,24 +6,25 @@
 server/data/
   runtime/                 # 服务端运行时读取；提交，进 Docker 镜像
     english/
-      books/               # 成品词书（构建生成后提交，启动时同步数据库）
-      units/               # 词书单元表（单元顺序权威；单元接口与单元组卷直接读取，随镜像发布）
+      books/               # 自动生成的运行时词书（按类型/版本分目录 + manifest，禁止手改）
       passages/            # 内置文章；*.local.json 是本地教材叠加（gitignore，不进镜像）
       senses/              # 运行时英文词典子集（cidian:build 生成，随镜像发布）
-      heteronyms.json      # 强异义项注册表
-      proper-nouns.json    # 专有名词展示/类别注册表
+      heteronyms.json      # 强异义项注册表（由 build 同步）
+      proper-nouns.json    # 专有名词展示/类别注册表（由 build 同步）
     chinese/
       packs/               # 部编语文包，启动时按 hash 同步数据库
       idioms/generated/    # 已提交的成语发布包（生成后提交，运行时读取）
 
   build/                   # 构建输入；提交，不进 Docker 镜像
     english/
+      books/               # 英文词书唯一维护源：按类型分类，K12 按版本分目录
       senses/              # 英文全局词典完整源分片（人工/脚本维护，不进镜像）
-      sources/
-        pep/ mse/ kew/ cnexam/
+      heteronyms.json      # 强异义项注册表维护源
+      proper-nouns.json    # 专有名词注册表维护源
+      zhiyuwords.sqlite    # 本地参考库（gitignore，仅供 sqlite:* 审计/导入）
     chinese/
-      idioms/              # 成语唯一词条、分题型题卡、核验记录、archive
-        sources/           # thuocl 等原始词表
+      idioms/              # 成语唯一词条、分题型题卡、核验记录
+        archive/           # 停用词条与 thuocl 原始词频表
 
   downloads/               # 下载/本地私有原始文件；gitignore，不进镜像
     english/
@@ -44,7 +45,7 @@ server/data/
 
 ## 规则
 
-1. **runtime/**：服务端启动/请求时直接读取。必须提交；不要放报告、缓存、导出文件。
+1. **runtime/**：服务端启动/请求时直接读取，全部由 build 源自动生成。必须提交；禁止手工修改，也不要放报告、缓存、导出文件。
 2. **build/**：只在离线构建/导入时使用。提交小的源文件；大的/私有的放 `downloads/`。
 3. **downloads/**：下载或本地私有的原始文件，gitignore；绝不提交、绝不进镜像。
    `downloads/english/kb/README.md` 是唯一随仓库提交的说明文件。

@@ -1,13 +1,13 @@
 #!/usr/bin/env ts-node
 /**
- * @deprecated 请改用：npm run cishu:bianpai -- kew1200
+ * @deprecated 请改用：npm run cishu:build
  * 本脚本仅作兼容跳转。
  */
 import { spawnSync } from 'child_process'
 import path from 'path'
 
 const args = process.argv.slice(2).filter(a => !a.endsWith('.ts'))
-console.warn('[提示] paoguang/polish:kew* 已改名为 cishu:bianpai（编排课表）')
+console.warn('[提示] paoguang/polish:kew* 已停用；请维护 build/english/books 后运行 cishu:build')
 const r = spawnSync(
   process.execPath,
   [

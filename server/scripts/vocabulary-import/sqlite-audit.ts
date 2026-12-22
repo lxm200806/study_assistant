@@ -6,7 +6,7 @@
  *   npm run sqlite:check                         # 只审计，写报告
  *   npm run sqlite:check -- pep-g5a-2026         # 只审计指定词书
  *   npm run sqlite:check -- --list-books         # 看 SQLite 里有哪些人教 PEP / 精通 / 冀教词书
- *   npm run sqlite:fix -- pep-g5a-2026 jt-g6a-2027    # 按参考书修正单元、gloss 种子、全局音标/缺失义项
+ *   npm run sqlite:fix -- pep-g5a-2026 jt-g6a-2027    # 按参考书修正单元与全局词典音标/缺失义项
  *   npm run sqlite:fix -- --all-senses           # 另外补全整个全局词典的英美音标
  *   npm run sqlite:check -- --import <sqliteId>:<code>   # 从 SQLite 导入一本新词书
  *
@@ -14,7 +14,6 @@
  *   --sqlite <path>      指定 sqlite 文件（默认 server/data/build/english/zhiyuwords.sqlite）
  *   --out <dir>`         报告目录（默认 server/data/artifacts/english/sqlite-reports）
  *   --keep-extras        --fix 时保留参考书没有的旧词（默认删除并写进报告）
- *   --force-gloss        强制用参考释义覆盖 gloss 种子
  *   --force-phonetic     强制用参考音标覆盖已有英美音标
  *   --all-senses         把音标补全范围扩大到整个全局词典
  *   --name / --level / --description  配合 --import 指定新书中文名 / 级别 / 描述
@@ -35,13 +34,8 @@ import {
   saveGlobalSenseShards,
   type GlobalSense
 } from '../../src/data/vocabulary/senses'
-import {
-  bookJsonPath,
-  curriculumToSlimWords,
-  loadCurriculumBook,
-  unitsPath,
-  type CurriculumBook
-} from './curriculum'
+import { buildRuntimeBooks } from './build-books'
+import { bookJsonPath, unitsPath, type CurriculumBook } from './curriculum'
 import {
   NON_HEADWORD_PHRASE_RE,
   REFERENCE_CATEGORIES,
@@ -52,7 +46,6 @@ import {
   extractReferenceUnits,
   formatSqlitePhonetic,
   isSuspiciousMeaning,
-  meaningsEquivalent,
   parseTranslationEntries,
   pickHeteronymSenseKey,
   rebuildUnitsFromReference,
@@ -66,8 +59,8 @@ import {
   type SqliteWordRow
 } from './sqlite-reference'
 
-const PEP_GLOSS_DIR = path.join(ENGLISH_BUILD, 'sources', 'pep')
 const REPORT_DIR = path.join(ENGLISH_ARTIFACTS, 'sqlite-reports')
+let bookRuntimeDirty = false
 const DEFAULT_SQLITE_CANDIDATES = [
   path.join(ENGLISH_BUILD, 'zhiyuwords.sqlite'),
   path.join(ENGLISH_DOWNLOADS, 'dictionary', 'zhiyuwords.sqlite')
@@ -79,7 +72,6 @@ interface CliOptions {
   books: string[]
   fix: boolean
   keepExtras: boolean
-  forceGloss: boolean
   forcePhonetic: boolean
   allSenses: boolean
   listBooks: boolean
@@ -290,118 +282,6 @@ class ReferenceDb {
     }
     return out
   }
-}
-
-interface FlatGloss {
-  phonetic?: string
-  meaning?: string
-  [key: string]: unknown
-}
-
-interface GlossFileData {
-  kind: 'flat' | 'wrapped'
-  filePath: string
-  bookCode?: string
-  flat?: Record<string, FlatGloss>
-  wrapped?: Record<string, string>
-}
-
-function glossFilePath(code: string): string {
-  return path.join(PEP_GLOSS_DIR, `${code}-glosses.json`)
-}
-
-function loadGlossFile(code: string): GlossFileData {
-  const filePath = glossFilePath(code)
-  if (!fs.existsSync(filePath)) {
-    return { kind: 'flat', filePath, flat: {} }
-  }
-  const raw = JSON.parse(fs.readFileSync(filePath, 'utf-8')) as Record<string, unknown>
-  if (
-    raw &&
-    typeof raw === 'object' &&
-    !Array.isArray(raw) &&
-    raw.glosses &&
-    typeof raw.glosses === 'object' &&
-    !Array.isArray(raw.glosses)
-  ) {
-    const wrapped: Record<string, string> = {}
-    for (const [key, value] of Object.entries(raw.glosses as Record<string, unknown>)) {
-      wrapped[key.trim().toLowerCase()] = String(value ?? '')
-    }
-    return {
-      kind: 'wrapped',
-      filePath,
-      bookCode: String(raw.bookCode ?? code),
-      wrapped
-    }
-  }
-  const flat: Record<string, FlatGloss> = {}
-  for (const [key, value] of Object.entries(raw || {})) {
-    if (value && typeof value === 'object' && !Array.isArray(value)) {
-      flat[key.trim().toLowerCase()] = { ...(value as FlatGloss) }
-    } else if (typeof value === 'string') {
-      flat[key.trim().toLowerCase()] = { meaning: value }
-    }
-  }
-  return { kind: 'flat', filePath, flat }
-}
-
-function getGlossMeaning(data: GlossFileData, word: string): string {
-  const key = word.trim().toLowerCase()
-  if (data.kind === 'wrapped') return data.wrapped?.[key] || ''
-  return (data.flat?.[key]?.meaning || '').trim()
-}
-
-function setGlossMeaning(data: GlossFileData, word: string, meaning: string): void {
-  const key = word.trim().toLowerCase()
-  if (data.kind === 'wrapped') {
-    if (!data.wrapped) data.wrapped = {}
-    data.wrapped[key] = meaning
-    return
-  }
-  if (!data.flat) data.flat = {}
-  const existing = data.flat[key] || {}
-  data.flat[key] = { ...existing, meaning }
-}
-
-function getGlossPhonetic(data: GlossFileData, word: string): string {
-  if (data.kind === 'wrapped') return ''
-  return String(data.flat?.[word.trim().toLowerCase()]?.phonetic || '').trim()
-}
-
-function setGlossPhonetic(data: GlossFileData, word: string, phonetic: string): void {
-  if (data.kind === 'wrapped') return
-  const key = word.trim().toLowerCase()
-  if (!data.flat) data.flat = {}
-  const existing = data.flat[key] || {}
-  data.flat[key] = { ...existing, phonetic }
-}
-
-function saveGlossFile(data: GlossFileData): boolean {
-  const previous = fs.existsSync(data.filePath) ? fs.readFileSync(data.filePath, 'utf-8') : ''
-  let next: string
-  if (data.kind === 'wrapped') {
-    const sorted: Record<string, string> = {}
-    for (const key of Object.keys(data.wrapped || {}).sort()) sorted[key] = (data.wrapped || {})[key]
-    next = `${JSON.stringify({ bookCode: data.bookCode || '', glosses: sorted }, null, 2)}\n`
-  } else {
-    const sorted: Record<string, FlatGloss> = {}
-    for (const key of Object.keys(data.flat || {}).sort()) sorted[key] = (data.flat || {})[key]
-    next = `${JSON.stringify(sorted, null, 2)}\n`
-  }
-  if (next === previous) return false
-  fs.mkdirSync(path.dirname(data.filePath), { recursive: true })
-  fs.writeFileSync(data.filePath, next)
-  return true
-}
-
-function isFakePhonetic(word: string, phonetic: string): boolean {
-  const inner = String(phonetic || '')
-    .replace(/^\/|\/$/g, '')
-    .replace(/\s+/g, ' ')
-    .trim()
-    .toLowerCase()
-  return !inner || inner === word.trim().toLowerCase()
 }
 
 function cleanPhraseMeaning(text: string): string {
@@ -635,28 +515,18 @@ function needsPhoneticFill(entry: GlobalSense, sqlUk: string, sqlUs: string): { 
 
 interface BookIssues {
   missingSenses: string[]
-  missingGloss: string[]
   missingSenseMeaning: string[]
   missingPhonetic: string[]
   missingUk: string[]
   missingUs: string[]
-  glossDiffCount: number
-  glossDiffs: Array<{ word: string; ours: string; ref: string }>
   phoneticDiffCount: number
   phoneticDiffs: Array<{ word: string; ours: string; ref: string }>
-  glossModelDiffCount: number
-  glossModelDiffs: Array<{ word: string; ours: string; ref: string }>
 }
 
 interface BookFixResult {
   unitsChanged: boolean
   unitsAdded: string[]
   unitsDropped: string[]
-  glossChanged: boolean
-  glossAdded: number
-  glossUpdated: number
-  glossPruned: number
-  glossPhoneticUpdated: number
   sensesAdded: number
   sensesUpdated: number
   droppedFromUnits: string[]
@@ -689,23 +559,17 @@ function auditBook(
   sqliteBook: SqliteBook,
   ourIndex: OurRefIndex,
   refWords: RefWordInfo[],
-  gloss: GlossFileData,
   senses: Record<string, GlobalSense>,
   db: ReferenceDb
 ): BookIssues {
   const issues: BookIssues = {
     missingSenses: [],
-    missingGloss: [],
     missingSenseMeaning: [],
     missingPhonetic: [],
     missingUk: [],
     missingUs: [],
-    glossDiffCount: 0,
-    glossDiffs: [],
     phoneticDiffCount: 0,
-    phoneticDiffs: [],
-    glossModelDiffCount: 0,
-    glossModelDiffs: []
+    phoneticDiffs: []
   }
   void ourUnits
 
@@ -734,15 +598,6 @@ function auditBook(
       }
     }
 
-    const existingGloss = getGlossMeaning(gloss, word)
-    if (!existingGloss) {
-      issues.missingGloss.push(word)
-    } else if (info.refMeaning && !meaningsEquivalent(existingGloss, info.refMeaning)) {
-      issues.glossDiffCount += 1
-      if (issues.glossDiffs.length < 20) {
-        issues.glossDiffs.push({ word, ours: existingGloss, ref: info.refMeaning })
-      }
-    }
   }
   return issues
 }
@@ -752,7 +607,6 @@ function fixBookData(
   ourUnitsBefore: OurUnit[],
   sqliteBook: SqliteBook,
   refWords: RefWordInfo[],
-  gloss: GlossFileData,
   senses: Record<string, GlobalSense>,
   dirty: Set<string>,
   db: ReferenceDb,
@@ -768,60 +622,15 @@ function fixBookData(
     unitsChanged,
     unitsAdded: rebuilt.added,
     unitsDropped: rebuilt.dropped,
-    glossChanged: false,
-    glossAdded: 0,
-    glossUpdated: 0,
-    glossPruned: 0,
-    glossPhoneticUpdated: 0,
     sensesAdded: 0,
     sensesUpdated: 0,
     droppedFromUnits: rebuilt.dropped
   }
 
-  const pruneGloss = (entries: Record<string, unknown> | undefined): number => {
-    if (!entries) return 0
-    let removed = 0
-    for (const key of Object.keys(entries)) {
-      if (!NON_HEADWORD_PHRASE_RE.test(key)) continue
-      delete entries[key]
-      removed += 1
-    }
-    return removed
-  }
-  if (gloss.kind === 'wrapped') fix.glossPruned += pruneGloss(gloss.wrapped)
-  else fix.glossPruned += pruneGloss(gloss.flat)
-
   for (const info of refWords) {
     if (info.heteronymKey) continue
     const word = info.displayWord
     if (!info.refMeaning) continue
-
-    const existingGloss = getGlossMeaning(gloss, word)
-    const shouldUpdateGloss =
-      !existingGloss ||
-      opts.forceGloss ||
-      isSuspiciousMeaning(existingGloss) ||
-      !meaningsEquivalent(existingGloss, info.refMeaning)
-    if (shouldUpdateGloss) {
-      setGlossMeaning(gloss, word, info.refMeaning)
-      if (existingGloss) fix.glossUpdated += 1
-      else fix.glossAdded += 1
-    }
-    if (gloss.kind === 'flat') {
-      const currentPhonetic = getGlossPhonetic(gloss, word)
-      const target = info.sqlUk || info.sqlUs
-      if (
-        target &&
-        (!currentPhonetic ||
-          isFakePhonetic(word, currentPhonetic) ||
-          (opts.forcePhonetic && currentPhonetic !== target))
-      ) {
-        if (currentPhonetic !== target) {
-          setGlossPhonetic(gloss, word, target)
-          fix.glossPhoneticUpdated += 1
-        }
-      }
-    }
 
     const entry = senses[word]
     if (!entry) {
@@ -849,10 +658,6 @@ function fixBookData(
     }
   }
 
-  fix.glossChanged = saveGlossFile(gloss)
-  if (fix.glossChanged && fix.glossAdded === 0 && fix.glossUpdated === 0 && !opts.forceGloss) {
-    // 只有音标变化时也应计数
-  }
   return { units: rebuilt.units, fix }
 }
 
@@ -863,24 +668,15 @@ function writeUnitsBook(code: string, baseBook: Record<string, unknown>, units: 
 }
 
 function writeRuntimeBook(code: string): void {
-  const curriculum = loadCurriculumBook(code)
-  const slim = curriculumToSlimWords(curriculum)
-  const file = bookJsonPath(code)
-  const prev = fs.existsSync(file)
-    ? (JSON.parse(fs.readFileSync(file, 'utf-8')) as Record<string, unknown>)
-    : {}
-  const next = {
-    ...prev,
-    code: curriculum.code,
-    name: curriculum.name,
-    description: curriculum.description,
-    level: curriculum.level,
-    targetWordCount: curriculum.targetWordCount,
-    wordCount: slim.length,
-    source: curriculum.source || prev.source,
-    words: slim
-  }
-  fs.writeFileSync(file, `${JSON.stringify(next, null, 2)}\n`)
+  void code
+  bookRuntimeDirty = true
+}
+
+function flushRuntimeBooks(): void {
+  if (!bookRuntimeDirty) return
+  const result = buildRuntimeBooks()
+  bookRuntimeDirty = false
+  console.log(`已重建运行时词书: ${result.books} 本 / ${result.words} 词`)
 }
 
 function processAllSenses(
@@ -942,7 +738,6 @@ function parseArgs(argv: string[]): CliOptions {
     books: [],
     fix: false,
     keepExtras: false,
-    forceGloss: false,
     forcePhonetic: false,
     allSenses: false,
     listBooks: false,
@@ -961,8 +756,6 @@ function parseArgs(argv: string[]): CliOptions {
       opts.fix = true
     } else if (arg === '--keep-extras') {
       opts.keepExtras = true
-    } else if (arg === '--force-gloss') {
-      opts.forceGloss = true
     } else if (arg === '--force-phonetic') {
       opts.forcePhonetic = true
     } else if (arg === '--all-senses') {
@@ -1012,7 +805,7 @@ function printHelp(): void {
     '  npm run sqlite:check                         审计（默认全部映射词书）',
     '  npm run sqlite:check -- pep-g5a-2026 jt-g6a-2027  只审计指定词书',
     '  npm run sqlite:check -- --list-books         查看 SQLite 人教 PEP/精通/冀教词书清单',
-    '  npm run sqlite:fix -- pep-g5a-2026 jt-g6a-2027    修正单元、gloss 种子、全局音标/缺词',
+    '  npm run sqlite:fix -- pep-g5a-2026 jt-g6a-2027    修正单元与全局词典音标/缺词',
     '  npm run sqlite:fix -- --all-senses           同时补全整个全局词典的英美音标',
     '  npm run sqlite:check -- --import <sqliteId>:<code> [--name 名称] [--level 级别] [--description 描述]',
     '',
@@ -1020,7 +813,6 @@ function printHelp(): void {
     '  --sqlite <path>     指定 sqlite 文件',
     '  --out <dir>         指定报告输出目录',
     '  --keep-extras       保留参考书没有的旧词（默认删除并写报告）',
-    '  --force-gloss       强制用参考释义覆盖 gloss 种子',
     '  --force-phonetic    强制用参考音标覆盖已有英美音标',
     '  --all-senses        补全范围扩大到整个全局词典',
     '  --list-books        列出 SQLite 参考词书',
@@ -1053,15 +845,15 @@ function renderMarkdown(report: {
   lines.push('')
   lines.push('## 汇总')
   lines.push('')
-  lines.push('| 词书 | 参考书 | 我们/参考词数 | 缺词 | 多词/错位词 | 单元一致 | 缺义项 | 缺音标(英美) | 缺 gloss | 需校对 gloss |')
-  lines.push('| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |')
+  lines.push('| 词书 | 参考书 | 我们/参考词数 | 缺词 | 多词/错位词 | 单元一致 | 缺义项 | 缺音标(英美) |')
+  lines.push('| --- | --- | --- | --- | --- | --- | --- | --- |')
   for (const book of report.books) {
     const diff = book.unitDiff
     const issues = book.issues
     const mismatchUnit = diff.units.filter(unit => !unit.match).length
     const missingUkUs = issues.missingUk.length + issues.missingUs.length
     lines.push(
-      `| ${book.code} | ${book.sqliteName} | ${book.oursWordCount}/${book.refWordCount} | ${diff.missing.length} | ${diff.extras.length} | ${diff.match ? '是' : `否（${mismatchUnit}/${diff.units.length} 单元不一致）`} | ${issues.missingSenses.length} | ${issues.missingPhonetic.length}${issues.missingUk.length || issues.missingUs.length ? ` / 英${issues.missingUk.length} 美${issues.missingUs.length}` : ''} | ${issues.missingGloss.length} | ${issues.glossDiffCount} |`
+      `| ${book.code} | ${book.sqliteName} | ${book.oursWordCount}/${book.refWordCount} | ${diff.missing.length} | ${diff.extras.length} | ${diff.match ? '是' : `否（${mismatchUnit}/${diff.units.length} 单元不一致）`} | ${issues.missingSenses.length} | ${issues.missingPhonetic.length}${issues.missingUk.length || issues.missingUs.length ? ` / 英${issues.missingUk.length} 美${issues.missingUs.length}` : ''} |`
     )
   }
   lines.push('')
@@ -1096,19 +888,12 @@ function renderMarkdown(report: {
     if (book.issues.missingPhonetic.length) lines.push(`- 缺音标：${fmtList(book.issues.missingPhonetic)}`)
     if (book.issues.missingUk.length) lines.push(`- 缺英音：${fmtList(book.issues.missingUk)}`)
     if (book.issues.missingUs.length) lines.push(`- 缺美音：${fmtList(book.issues.missingUs)}`)
-    if (book.issues.missingGloss.length) lines.push(`- gloss 种子缺词：${fmtList(book.issues.missingGloss)}`)
-    if (book.issues.glossDiffCount) {
-      lines.push(`- gloss 释义与参考不一致：${book.issues.glossDiffCount} 条`)
-      for (const item of book.issues.glossDiffs.slice(0, 8)) {
-        lines.push(`  - ${item.word}：我们「${item.ours}」→ 参考「${item.ref}」`)
-      }
-    }
     if (book.issues.phoneticDiffCount) {
       lines.push(`- 音标写法与参考不同（仅报告）：${book.issues.phoneticDiffCount} 条`)
     }
     if (fix) {
       lines.push(
-        `- 修复：单元${fix.unitsChanged ? '已重建' : '未变'}（新增 ${fix.unitsAdded.length}，删除 ${fix.droppedFromUnits.length}）；gloss +${fix.glossAdded}/~${fix.glossUpdated}/删${fix.glossPruned}/音标 ${fix.glossPhoneticUpdated}；义项 +${fix.sensesAdded}/~${fix.sensesUpdated}`
+        `- 修复：单元${fix.unitsChanged ? '已重建' : '未变'}（新增 ${fix.unitsAdded.length}，删除 ${fix.droppedFromUnits.length}）；义项 +${fix.sensesAdded}/~${fix.sensesUpdated}`
       )
       if (fix.droppedFromUnits.length) lines.push(`  - 从单元删除：${fmtList(fix.droppedFromUnits)}`)
     }
@@ -1220,7 +1005,6 @@ function runImport(
   }
   fs.writeFileSync(unitsPath(code), `${JSON.stringify(curriculum, null, 2)}\n`)
 
-  const gloss: GlossFileData = { kind: 'flat', filePath: glossFilePath(code), flat: {} }
   const pseudoUnits: OurUnit[] = rebuilt.units
   const ourIndex = buildOurRefIndex(pseudoUnits)
   const refWords = collectRefWords(sqliteBook.units, ourIndex, db, heteronyms)
@@ -1229,7 +1013,6 @@ function runImport(
     [],
     sqliteBook,
     refWords,
-    gloss,
     senses,
     dirty,
     db,
@@ -1241,7 +1024,6 @@ function runImport(
 
   console.log(`已导入 ${code}: ${name}（${level}，${uniqueCount} 词，${rebuilt.units.length} 个单元）`)
   console.log(`  units: ${unitsPath(code)}`)
-  console.log(`  gloss: ${gloss.filePath}`)
   console.log(`  book : ${bookJsonPath(code)}`)
   console.log('')
   console.log('还需要登记到产品目录后才会出现在客户端：')
@@ -1286,6 +1068,7 @@ function main(): void {
     if (opts.importSpec) {
       runImport(db, opts.importSpec, opts, senses, dirty)
       if (dirty.size) saveGlobalSenseShards(senses, dirty)
+      flushRuntimeBooks()
       return
     }
 
@@ -1309,8 +1092,6 @@ function main(): void {
       const ourUnitsBefore = (baseBook.units || []) as OurUnit[]
       const ourIndex = buildOurRefIndex(ourUnitsBefore)
       const refWords = collectRefWords(sqliteBook.units, ourIndex, db, heteronyms)
-      const gloss = loadGlossFile(code)
-
       let ourUnits = ourUnitsBefore
       let fix: BookFixResult | undefined
       if (opts.fix) {
@@ -1319,7 +1100,6 @@ function main(): void {
           ourUnitsBefore,
           sqliteBook,
           refWords,
-          gloss,
           senses,
           dirty,
           db,
@@ -1344,7 +1124,7 @@ function main(): void {
       }
 
       const unitDiff = compareOurUnitsWithReference(ourUnits, sqliteBook.units)
-      const issues = auditBook(code, ourUnits, sqliteBook, ourIndex, refWords, gloss, senses, db)
+      const issues = auditBook(code, ourUnits, sqliteBook, ourIndex, refWords, senses, db)
       const oursWordCount = new Set(ourUnits.flatMap(unit => unit.words.map(word => wordKey(word)))).size
       const refWordCount = new Set(
         refWords.map(info => info.key)
@@ -1367,6 +1147,7 @@ function main(): void {
       lexicon = processAllSenses(db, senses, dirty, opts.fix, opts.forcePhonetic)
     }
     if (opts.fix && dirty.size) saveGlobalSenseShards(senses, dirty)
+    flushRuntimeBooks()
 
     const report = {
       mode: opts.fix ? 'fix' : 'audit',
@@ -1387,16 +1168,16 @@ function main(): void {
         ...issues.missingUk,
         ...issues.missingUs
       ]).size
-      const status = !diff.match || issues.missingSenses.length || issues.missingGloss.length || missingPhoneticCount || issues.missingSenseMeaning.length
+      const status = !diff.match || issues.missingSenses.length || missingPhoneticCount || issues.missingSenseMeaning.length
         ? '需校对'
         : 'OK'
       console.log(
-        `${book.code.padEnd(16)} ${String(book.oursWordCount).padStart(3)}/${String(book.refWordCount).padEnd(3)}词 | 单元${diff.match ? '一致' : `不一致(缺${diff.missing.length}/多${diff.extras.length})`} | 义项缺${issues.missingSenses.length} 音标缺${missingPhoneticCount} | gloss缺${issues.missingGloss.length} 差${issues.glossDiffCount} | ${status}`
+        `${book.code.padEnd(16)} ${String(book.oursWordCount).padStart(3)}/${String(book.refWordCount).padEnd(3)}词 | 单元${diff.match ? '一致' : `不一致(缺${diff.missing.length}/多${diff.extras.length})`} | 义项缺${issues.missingSenses.length} 音标缺${missingPhoneticCount} | ${status}`
       )
       if (book.fix) {
         const fix = book.fix
         console.log(
-          `  ↳ 修复: 单元${fix.unitsChanged ? `重建(+${fix.unitsAdded.length}/-${fix.droppedFromUnits.length})` : '未变'} gloss +${fix.glossAdded}/~${fix.glossUpdated} 音标${fix.glossPhoneticUpdated} 义项 +${fix.sensesAdded}/~${fix.sensesUpdated}`
+          `  ↳ 修复: 单元${fix.unitsChanged ? `重建(+${fix.unitsAdded.length}/-${fix.droppedFromUnits.length})` : '未变'} 义项 +${fix.sensesAdded}/~${fix.sensesUpdated}`
         )
       }
     }

@@ -235,6 +235,9 @@ async function loadCnLookup(): Promise<CnLookup> {
 }
 
 async function main() {
+  console.error('build:kew 已停用：请维护 build/english/books/graded/kew 与 build/english/senses，再运行 npm run english:build。')
+  process.exitCode = 1
+  return
   fs.mkdirSync(BOOKS_DIR, { recursive: true })
   loadEnCache()
   const cnLookup = await loadCnLookup()

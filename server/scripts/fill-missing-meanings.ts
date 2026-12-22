@@ -37,6 +37,9 @@ async function buildCnLookup() {
 }
 
 async function main() {
+  console.error('fill-missing-meanings 已停用：词义统一维护在 build/english/senses，不再写回词书。')
+  process.exitCode = 1
+  return
   loadEnCache()
   const cnLookup = await buildCnLookup()
   const cache: Record<string, { phonetic?: string; definition?: string; failed?: boolean }> = {}

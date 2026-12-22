@@ -1,11 +1,12 @@
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
-import { UNITS_DIR, loadCurriculumUnits, unitsPath } from './curriculum-units'
+import { bookRuntimePath } from './book-layout'
+import { loadCurriculumUnits, unitsPath } from './curriculum-units'
 
 describe('runtime curriculum units', () => {
   it('reads book units from runtime data (shipped in Docker image)', () => {
-    expect(UNITS_DIR.endsWith(path.join('runtime', 'english', 'units'))).toBe(true)
-    expect(unitsPath('pep-g3a-2024')).toBe(path.join(UNITS_DIR, 'pep-g3a-2024.json'))
+    expect(unitsPath('pep-g3a-2024')).toBe(bookRuntimePath('pep-g3a-2024'))
+    expect(unitsPath('pep-g3a-2024').endsWith(path.join('runtime', 'english', 'books', 'k12', 'pep', 'pep-g3a-2024.json'))).toBe(true)
 
     const units = loadCurriculumUnits('pep-g3a-2024')
     expect(units.length).toBeGreaterThan(0)

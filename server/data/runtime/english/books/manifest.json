@@ -1,0 +1,854 @@
+{
+  "schema": 1,
+  "generatedBy": "npm run cishu:build",
+  "books": [
+    {
+      "code": "pep-g1a-2024",
+      "type": "k12",
+      "group": "pep",
+      "path": "k12/pep/pep-g1a-2024.json",
+      "wordCount": 21,
+      "unitCount": 5
+    },
+    {
+      "code": "pep-g1b-2025",
+      "type": "k12",
+      "group": "pep",
+      "path": "k12/pep/pep-g1b-2025.json",
+      "wordCount": 25,
+      "unitCount": 5
+    },
+    {
+      "code": "pep-g2a-2025",
+      "type": "k12",
+      "group": "pep",
+      "path": "k12/pep/pep-g2a-2025.json",
+      "wordCount": 31,
+      "unitCount": 5
+    },
+    {
+      "code": "pep-g2b-2026",
+      "type": "k12",
+      "group": "pep",
+      "path": "k12/pep/pep-g2b-2026.json",
+      "wordCount": 21,
+      "unitCount": 5
+    },
+    {
+      "code": "pep-g3a-2024",
+      "type": "k12",
+      "group": "pep",
+      "path": "k12/pep/pep-g3a-2024.json",
+      "wordCount": 107,
+      "unitCount": 6
+    },
+    {
+      "code": "pep-g3b-2025",
+      "type": "k12",
+      "group": "pep",
+      "path": "k12/pep/pep-g3b-2025.json",
+      "wordCount": 115,
+      "unitCount": 6
+    },
+    {
+      "code": "pep-g4a-2025",
+      "type": "k12",
+      "group": "pep",
+      "path": "k12/pep/pep-g4a-2025.json",
+      "wordCount": 109,
+      "unitCount": 6
+    },
+    {
+      "code": "pep-g4b-2026",
+      "type": "k12",
+      "group": "pep",
+      "path": "k12/pep/pep-g4b-2026.json",
+      "wordCount": 111,
+      "unitCount": 6
+    },
+    {
+      "code": "pep-g5a-2026",
+      "type": "k12",
+      "group": "pep",
+      "path": "k12/pep/pep-g5a-2026.json",
+      "wordCount": 120,
+      "unitCount": 6
+    },
+    {
+      "code": "pep-g5b-2027",
+      "type": "k12",
+      "group": "pep",
+      "path": "k12/pep/pep-g5b-2027.json",
+      "wordCount": 141,
+      "unitCount": 6
+    },
+    {
+      "code": "pep-g6a-2027",
+      "type": "k12",
+      "group": "pep",
+      "path": "k12/pep/pep-g6a-2027.json",
+      "wordCount": 143,
+      "unitCount": 6
+    },
+    {
+      "code": "pep-j7a-2024",
+      "type": "k12",
+      "group": "pep",
+      "path": "k12/pep/pep-j7a-2024.json",
+      "wordCount": 333,
+      "unitCount": 10
+    },
+    {
+      "code": "pep-j7b-2025",
+      "type": "k12",
+      "group": "pep",
+      "path": "k12/pep/pep-j7b-2025.json",
+      "wordCount": 466,
+      "unitCount": 8
+    },
+    {
+      "code": "pep-j8a-2025",
+      "type": "k12",
+      "group": "pep",
+      "path": "k12/pep/pep-j8a-2025.json",
+      "wordCount": 571,
+      "unitCount": 8
+    },
+    {
+      "code": "pep-j8b-2026",
+      "type": "k12",
+      "group": "pep",
+      "path": "k12/pep/pep-j8b-2026.json",
+      "wordCount": 625,
+      "unitCount": 8
+    },
+    {
+      "code": "pep-j9a-2026",
+      "type": "k12",
+      "group": "pep",
+      "path": "k12/pep/pep-j9a-2026.json",
+      "wordCount": 482,
+      "unitCount": 8
+    },
+    {
+      "code": "pep-j9b-2027",
+      "type": "k12",
+      "group": "pep",
+      "path": "k12/pep/pep-j9b-2027.json",
+      "wordCount": 245,
+      "unitCount": 5
+    },
+    {
+      "code": "pep-s-b1",
+      "type": "k12",
+      "group": "pep",
+      "path": "k12/pep/pep-s-b1.json",
+      "wordCount": 367,
+      "unitCount": 6
+    },
+    {
+      "code": "pep-s-b2",
+      "type": "k12",
+      "group": "pep",
+      "path": "k12/pep/pep-s-b2.json",
+      "wordCount": 387,
+      "unitCount": 5
+    },
+    {
+      "code": "pep-s-b3",
+      "type": "k12",
+      "group": "pep",
+      "path": "k12/pep/pep-s-b3.json",
+      "wordCount": 446,
+      "unitCount": 5
+    },
+    {
+      "code": "pep-s-x1",
+      "type": "k12",
+      "group": "pep",
+      "path": "k12/pep/pep-s-x1.json",
+      "wordCount": 371,
+      "unitCount": 5
+    },
+    {
+      "code": "pep-s-x2",
+      "type": "k12",
+      "group": "pep",
+      "path": "k12/pep/pep-s-x2.json",
+      "wordCount": 376,
+      "unitCount": 5
+    },
+    {
+      "code": "pep-s-x3",
+      "type": "k12",
+      "group": "pep",
+      "path": "k12/pep/pep-s-x3.json",
+      "wordCount": 350,
+      "unitCount": 5
+    },
+    {
+      "code": "pep-s-x4",
+      "type": "k12",
+      "group": "pep",
+      "path": "k12/pep/pep-s-x4.json",
+      "wordCount": 326,
+      "unitCount": 5
+    },
+    {
+      "code": "jt-g1a-2024",
+      "type": "k12",
+      "group": "jt",
+      "path": "k12/jt/jt-g1a-2024.json",
+      "wordCount": 35,
+      "unitCount": 4
+    },
+    {
+      "code": "jt-g1b-2025",
+      "type": "k12",
+      "group": "jt",
+      "path": "k12/jt/jt-g1b-2025.json",
+      "wordCount": 30,
+      "unitCount": 4
+    },
+    {
+      "code": "jt-g2a-2025",
+      "type": "k12",
+      "group": "jt",
+      "path": "k12/jt/jt-g2a-2025.json",
+      "wordCount": 28,
+      "unitCount": 4
+    },
+    {
+      "code": "jt-g2b-2026",
+      "type": "k12",
+      "group": "jt",
+      "path": "k12/jt/jt-g2b-2026.json",
+      "wordCount": 29,
+      "unitCount": 4
+    },
+    {
+      "code": "jt-g3a-2024",
+      "type": "k12",
+      "group": "jt",
+      "path": "k12/jt/jt-g3a-2024.json",
+      "wordCount": 137,
+      "unitCount": 6
+    },
+    {
+      "code": "jt-g3b-2025",
+      "type": "k12",
+      "group": "jt",
+      "path": "k12/jt/jt-g3b-2025.json",
+      "wordCount": 112,
+      "unitCount": 6
+    },
+    {
+      "code": "jt-g4a-2025",
+      "type": "k12",
+      "group": "jt",
+      "path": "k12/jt/jt-g4a-2025.json",
+      "wordCount": 115,
+      "unitCount": 6
+    },
+    {
+      "code": "jt-g4b-2026",
+      "type": "k12",
+      "group": "jt",
+      "path": "k12/jt/jt-g4b-2026.json",
+      "wordCount": 105,
+      "unitCount": 6
+    },
+    {
+      "code": "jt-g5a-2026",
+      "type": "k12",
+      "group": "jt",
+      "path": "k12/jt/jt-g5a-2026.json",
+      "wordCount": 96,
+      "unitCount": 6
+    },
+    {
+      "code": "jt-g6a-2027",
+      "type": "k12",
+      "group": "jt",
+      "path": "k12/jt/jt-g6a-2027.json",
+      "wordCount": 109,
+      "unitCount": 6
+    },
+    {
+      "code": "jj-y1a",
+      "type": "k12",
+      "group": "jj",
+      "path": "k12/jj/jj-y1a.json",
+      "wordCount": 148,
+      "unitCount": 4
+    },
+    {
+      "code": "jj-y1b",
+      "type": "k12",
+      "group": "jj",
+      "path": "k12/jj/jj-y1b.json",
+      "wordCount": 99,
+      "unitCount": 21
+    },
+    {
+      "code": "jj-y2a",
+      "type": "k12",
+      "group": "jj",
+      "path": "k12/jj/jj-y2a.json",
+      "wordCount": 47,
+      "unitCount": 4
+    },
+    {
+      "code": "jj-y2b",
+      "type": "k12",
+      "group": "jj",
+      "path": "k12/jj/jj-y2b.json",
+      "wordCount": 46,
+      "unitCount": 4
+    },
+    {
+      "code": "jj-y3a",
+      "type": "k12",
+      "group": "jj",
+      "path": "k12/jj/jj-y3a.json",
+      "wordCount": 107,
+      "unitCount": 4
+    },
+    {
+      "code": "jj-y3b",
+      "type": "k12",
+      "group": "jj",
+      "path": "k12/jj/jj-y3b.json",
+      "wordCount": 127,
+      "unitCount": 4
+    },
+    {
+      "code": "jj-y4a",
+      "type": "k12",
+      "group": "jj",
+      "path": "k12/jj/jj-y4a.json",
+      "wordCount": 153,
+      "unitCount": 4
+    },
+    {
+      "code": "jj-y4b",
+      "type": "k12",
+      "group": "jj",
+      "path": "k12/jj/jj-y4b.json",
+      "wordCount": 147,
+      "unitCount": 4
+    },
+    {
+      "code": "jj-y5a",
+      "type": "k12",
+      "group": "jj",
+      "path": "k12/jj/jj-y5a.json",
+      "wordCount": 132,
+      "unitCount": 4
+    },
+    {
+      "code": "jj-y5b",
+      "type": "k12",
+      "group": "jj",
+      "path": "k12/jj/jj-y5b.json",
+      "wordCount": 119,
+      "unitCount": 4
+    },
+    {
+      "code": "jj-y6a",
+      "type": "k12",
+      "group": "jj",
+      "path": "k12/jj/jj-y6a.json",
+      "wordCount": 131,
+      "unitCount": 4
+    },
+    {
+      "code": "jj-y6b",
+      "type": "k12",
+      "group": "jj",
+      "path": "k12/jj/jj-y6b.json",
+      "wordCount": 133,
+      "unitCount": 4
+    },
+    {
+      "code": "jj-s3a",
+      "type": "k12",
+      "group": "jj",
+      "path": "k12/jj/jj-s3a.json",
+      "wordCount": 87,
+      "unitCount": 6
+    },
+    {
+      "code": "jj-s3b",
+      "type": "k12",
+      "group": "jj",
+      "path": "k12/jj/jj-s3b.json",
+      "wordCount": 93,
+      "unitCount": 6
+    },
+    {
+      "code": "jj-s4a",
+      "type": "k12",
+      "group": "jj",
+      "path": "k12/jj/jj-s4a.json",
+      "wordCount": 96,
+      "unitCount": 6
+    },
+    {
+      "code": "jj-s4b",
+      "type": "k12",
+      "group": "jj",
+      "path": "k12/jj/jj-s4b.json",
+      "wordCount": 93,
+      "unitCount": 6
+    },
+    {
+      "code": "jj-s5a",
+      "type": "k12",
+      "group": "jj",
+      "path": "k12/jj/jj-s5a.json",
+      "wordCount": 80,
+      "unitCount": 6
+    },
+    {
+      "code": "jj-s5b",
+      "type": "k12",
+      "group": "jj",
+      "path": "k12/jj/jj-s5b.json",
+      "wordCount": 78,
+      "unitCount": 4
+    },
+    {
+      "code": "jj-s6a",
+      "type": "k12",
+      "group": "jj",
+      "path": "k12/jj/jj-s6a.json",
+      "wordCount": 58,
+      "unitCount": 6
+    },
+    {
+      "code": "jj-s6b",
+      "type": "k12",
+      "group": "jj",
+      "path": "k12/jj/jj-s6b.json",
+      "wordCount": 51,
+      "unitCount": 4
+    },
+    {
+      "code": "jj-j7a",
+      "type": "k12",
+      "group": "jj",
+      "path": "k12/jj/jj-j7a.json",
+      "wordCount": 296,
+      "unitCount": 8
+    },
+    {
+      "code": "jj-j7b",
+      "type": "k12",
+      "group": "jj",
+      "path": "k12/jj/jj-j7b.json",
+      "wordCount": 273,
+      "unitCount": 8
+    },
+    {
+      "code": "jj-j8a",
+      "type": "k12",
+      "group": "jj",
+      "path": "k12/jj/jj-j8a.json",
+      "wordCount": 405,
+      "unitCount": 8
+    },
+    {
+      "code": "jj-j8b",
+      "type": "k12",
+      "group": "jj",
+      "path": "k12/jj/jj-j8b.json",
+      "wordCount": 418,
+      "unitCount": 8
+    },
+    {
+      "code": "jj-j9a",
+      "type": "k12",
+      "group": "jj",
+      "path": "k12/jj/jj-j9a.json",
+      "wordCount": 280,
+      "unitCount": 6
+    },
+    {
+      "code": "jj-s-b1",
+      "type": "k12",
+      "group": "jj",
+      "path": "k12/jj/jj-s-b1.json",
+      "wordCount": 312,
+      "unitCount": 5
+    },
+    {
+      "code": "jj-s-b2",
+      "type": "k12",
+      "group": "jj",
+      "path": "k12/jj/jj-s-b2.json",
+      "wordCount": 255,
+      "unitCount": 5
+    },
+    {
+      "code": "jj-s-b3",
+      "type": "k12",
+      "group": "jj",
+      "path": "k12/jj/jj-s-b3.json",
+      "wordCount": 198,
+      "unitCount": 5
+    },
+    {
+      "code": "jj-s-x1",
+      "type": "k12",
+      "group": "jj",
+      "path": "k12/jj/jj-s-x1.json",
+      "wordCount": 345,
+      "unitCount": 5
+    },
+    {
+      "code": "jj-s-x2",
+      "type": "k12",
+      "group": "jj",
+      "path": "k12/jj/jj-s-x2.json",
+      "wordCount": 353,
+      "unitCount": 5
+    },
+    {
+      "code": "jj-s-x3",
+      "type": "k12",
+      "group": "jj",
+      "path": "k12/jj/jj-s-x3.json",
+      "wordCount": 383,
+      "unitCount": 5
+    },
+    {
+      "code": "jj-s-x4",
+      "type": "k12",
+      "group": "jj",
+      "path": "k12/jj/jj-s-x4.json",
+      "wordCount": 298,
+      "unitCount": 5
+    },
+    {
+      "code": "xsw-0",
+      "type": "series",
+      "group": "xsw",
+      "path": "series/xsw/xsw-0.json",
+      "wordCount": 166,
+      "unitCount": 10
+    },
+    {
+      "code": "xsw-1",
+      "type": "series",
+      "group": "xsw",
+      "path": "series/xsw/xsw-1.json",
+      "wordCount": 330,
+      "unitCount": 10
+    },
+    {
+      "code": "xsw-2",
+      "type": "series",
+      "group": "xsw",
+      "path": "series/xsw/xsw-2.json",
+      "wordCount": 343,
+      "unitCount": 10
+    },
+    {
+      "code": "xsw-3",
+      "type": "series",
+      "group": "xsw",
+      "path": "series/xsw/xsw-3.json",
+      "wordCount": 371,
+      "unitCount": 10
+    },
+    {
+      "code": "xsw-4",
+      "type": "series",
+      "group": "xsw",
+      "path": "series/xsw/xsw-4.json",
+      "wordCount": 391,
+      "unitCount": 10
+    },
+    {
+      "code": "xsw-5",
+      "type": "series",
+      "group": "xsw",
+      "path": "series/xsw/xsw-5.json",
+      "wordCount": 406,
+      "unitCount": 10
+    },
+    {
+      "code": "xsw-6",
+      "type": "series",
+      "group": "xsw",
+      "path": "series/xsw/xsw-6.json",
+      "wordCount": 513,
+      "unitCount": 10
+    },
+    {
+      "code": "re-f",
+      "type": "series",
+      "group": "reading-explorer",
+      "path": "series/reading-explorer/re-f.json",
+      "wordCount": 192,
+      "unitCount": 12
+    },
+    {
+      "code": "re-1",
+      "type": "series",
+      "group": "reading-explorer",
+      "path": "series/reading-explorer/re-1.json",
+      "wordCount": 240,
+      "unitCount": 12
+    },
+    {
+      "code": "re-2",
+      "type": "series",
+      "group": "reading-explorer",
+      "path": "series/reading-explorer/re-2.json",
+      "wordCount": 239,
+      "unitCount": 12
+    },
+    {
+      "code": "re-3",
+      "type": "series",
+      "group": "reading-explorer",
+      "path": "series/reading-explorer/re-3.json",
+      "wordCount": 239,
+      "unitCount": 12
+    },
+    {
+      "code": "re-4",
+      "type": "series",
+      "group": "reading-explorer",
+      "path": "series/reading-explorer/re-4.json",
+      "wordCount": 240,
+      "unitCount": 12
+    },
+    {
+      "code": "re-5",
+      "type": "series",
+      "group": "reading-explorer",
+      "path": "series/reading-explorer/re-5.json",
+      "wordCount": 240,
+      "unitCount": 12
+    },
+    {
+      "code": "od-f",
+      "type": "series",
+      "group": "oxford-discover",
+      "path": "series/oxford-discover/od-f.json",
+      "wordCount": 262,
+      "unitCount": 15
+    },
+    {
+      "code": "od-1",
+      "type": "series",
+      "group": "oxford-discover",
+      "path": "series/oxford-discover/od-1.json",
+      "wordCount": 337,
+      "unitCount": 18
+    },
+    {
+      "code": "od-2",
+      "type": "series",
+      "group": "oxford-discover",
+      "path": "series/oxford-discover/od-2.json",
+      "wordCount": 350,
+      "unitCount": 18
+    },
+    {
+      "code": "od-3",
+      "type": "series",
+      "group": "oxford-discover",
+      "path": "series/oxford-discover/od-3.json",
+      "wordCount": 483,
+      "unitCount": 18
+    },
+    {
+      "code": "od-4",
+      "type": "series",
+      "group": "oxford-discover",
+      "path": "series/oxford-discover/od-4.json",
+      "wordCount": 547,
+      "unitCount": 18
+    },
+    {
+      "code": "od-5",
+      "type": "series",
+      "group": "oxford-discover",
+      "path": "series/oxford-discover/od-5.json",
+      "wordCount": 574,
+      "unitCount": 18
+    },
+    {
+      "code": "od-6",
+      "type": "series",
+      "group": "oxford-discover",
+      "path": "series/oxford-discover/od-6.json",
+      "wordCount": 685,
+      "unitCount": 18
+    },
+    {
+      "code": "pu-0",
+      "type": "series",
+      "group": "power-up",
+      "path": "series/power-up/pu-0.json",
+      "wordCount": 94,
+      "unitCount": 10
+    },
+    {
+      "code": "pu-1",
+      "type": "series",
+      "group": "power-up",
+      "path": "series/power-up/pu-1.json",
+      "wordCount": 370,
+      "unitCount": 9
+    },
+    {
+      "code": "pu-2",
+      "type": "series",
+      "group": "power-up",
+      "path": "series/power-up/pu-2.json",
+      "wordCount": 472,
+      "unitCount": 9
+    },
+    {
+      "code": "pu-3",
+      "type": "series",
+      "group": "power-up",
+      "path": "series/power-up/pu-3.json",
+      "wordCount": 548,
+      "unitCount": 9
+    },
+    {
+      "code": "pu-4",
+      "type": "series",
+      "group": "power-up",
+      "path": "series/power-up/pu-4.json",
+      "wordCount": 586,
+      "unitCount": 9
+    },
+    {
+      "code": "mse-ket",
+      "type": "exam",
+      "group": "mse",
+      "path": "exam/mse/mse-ket.json",
+      "wordCount": 1758,
+      "unitCount": 37
+    },
+    {
+      "code": "mse-pet",
+      "type": "exam",
+      "group": "mse",
+      "path": "exam/mse/mse-pet.json",
+      "wordCount": 3158,
+      "unitCount": 54
+    },
+    {
+      "code": "zhongkao",
+      "type": "exam",
+      "group": "cnexam",
+      "path": "exam/cnexam/zhongkao.json",
+      "wordCount": 1959,
+      "unitCount": 98
+    },
+    {
+      "code": "gaokao",
+      "type": "exam",
+      "group": "cnexam",
+      "path": "exam/cnexam/gaokao.json",
+      "wordCount": 3689,
+      "unitCount": 185
+    },
+    {
+      "code": "cet4",
+      "type": "exam",
+      "group": "cnexam",
+      "path": "exam/cnexam/cet4.json",
+      "wordCount": 4547,
+      "unitCount": 228
+    },
+    {
+      "code": "cet6",
+      "type": "exam",
+      "group": "cnexam",
+      "path": "exam/cnexam/cet6.json",
+      "wordCount": 3991,
+      "unitCount": 200
+    },
+    {
+      "code": "kew1200",
+      "type": "graded",
+      "group": "kew",
+      "path": "graded/kew/kew1200.json",
+      "wordCount": 1198,
+      "unitCount": 60
+    },
+    {
+      "code": "kew4500",
+      "type": "graded",
+      "group": "kew",
+      "path": "graded/kew/kew4500.json",
+      "wordCount": 3198,
+      "unitCount": 160
+    },
+    {
+      "code": "kew7200",
+      "type": "graded",
+      "group": "kew",
+      "path": "graded/kew/kew7200.json",
+      "wordCount": 2398,
+      "unitCount": 120
+    },
+    {
+      "code": "zhiyu-a1",
+      "type": "zhiyu",
+      "group": "",
+      "path": "zhiyu/zhiyu-a1.json",
+      "wordCount": 697,
+      "unitCount": 36
+    },
+    {
+      "code": "zhiyu-a2",
+      "type": "zhiyu",
+      "group": "",
+      "path": "zhiyu/zhiyu-a2.json",
+      "wordCount": 2809,
+      "unitCount": 142
+    },
+    {
+      "code": "zhiyu-b1",
+      "type": "zhiyu",
+      "group": "",
+      "path": "zhiyu/zhiyu-b1.json",
+      "wordCount": 3030,
+      "unitCount": 153
+    },
+    {
+      "code": "zhiyu-b2",
+      "type": "zhiyu",
+      "group": "",
+      "path": "zhiyu/zhiyu-b2.json",
+      "wordCount": 3683,
+      "unitCount": 186
+    },
+    {
+      "code": "zhiyu-c1",
+      "type": "zhiyu",
+      "group": "",
+      "path": "zhiyu/zhiyu-c1.json",
+      "wordCount": 1158,
+      "unitCount": 60
+    },
+    {
+      "code": "zhiyu-c2",
+      "type": "zhiyu",
+      "group": "",
+      "path": "zhiyu/zhiyu-c2.json",
+      "wordCount": 162,
+      "unitCount": 9
+    }
+  ]
+}

@@ -11,7 +11,7 @@
  */
 import fs from 'fs'
 import path from 'path'
-import { ENGLISH_BUILD, ENGLISH_RUNTIME } from '../../src/data/paths'
+import { bookRuntimePath } from '../../src/data/vocabulary/book-layout'
 import {
   buildSenseFromFlat,
   clearSensesCache,
@@ -19,18 +19,8 @@ import {
   saveGlobalSenses,
   sensesFilePath
 } from '../../src/data/vocabulary/senses'
-import {
-  BOOKS_DIR,
-  REPORT_DIR,
-  SERVER_ROOT,
-  getKewLayout,
-  isKewSeries,
-  KEW_SERIES,
-  parseKewSeries,
-  type KewSeries
-} from './kew-layout'
+import { REPORT_DIR, KEW_SERIES } from './kew-layout'
 import { loadCurriculumBook, unitsPath } from './curriculum'
-import { loadKewCatalog, normalizeKewWord, unitItems } from './parse-kew'
 
 type WordSeed = {
   word: string
@@ -45,93 +35,26 @@ type WordSeed = {
   cefr?: string
 }
 
-function wordsFromUnits(series: KewSeries): WordSeed[] {
-  const layout = getKewLayout(series)
-  const catalog = loadKewCatalog(layout.unitsPath)
-  const seen = new Set<string>()
-  const out: WordSeed[] = []
-  for (const book of catalog.books) {
-    for (const unit of book.units) {
-      for (const item of unitItems(unit)) {
-        const word = normalizeKewWord(item.word)
-        if (!word || seen.has(word)) continue
-        seen.add(word)
-        out.push({
-          word,
-          englishMeaning: item.englishMeaning
-        })
-      }
-    }
-  }
-  return out
-}
-
 function wordsFromBookJson(code: string): WordSeed[] {
-  const file = path.join(BOOKS_DIR, `${code}.json`)
-  if (!fs.existsSync(file)) throw new Error(`缺少成品书: ${file}`)
+  const file = bookRuntimePath(code)
+  if (!fs.existsSync(file)) throw new Error(`缺少运行时成品书: ${file}`)
   const book = JSON.parse(fs.readFileSync(file, 'utf-8')) as {
-    words: Array<{
-      word: string
-      meaning?: string
-      englishMeaning?: string
-      phonetic?: string
-      exampleSentence?: string
-      topic?: string
-      cefr?: string
-      examples?: Array<{ role?: string; en?: string; zh?: string }>
-    }>
+    words: Array<{ word: string }>
   }
-  return (book.words || []).map(w => {
-    const exam = (w.examples || []).find(e => e.role === 'exam')
-    const basic = (w.examples || []).find(e => e.role === 'basic')
-    return {
-      word: w.word.trim().toLowerCase(),
-      meaning: w.meaning,
-      englishMeaning: w.englishMeaning,
-      phonetic: w.phonetic,
-      exampleSentence: w.exampleSentence || basic?.en,
-      exampleSentenceZh: basic?.zh,
-      examExample: exam?.en,
-      examExampleZh: exam?.zh,
-      topic: w.topic,
-      cefr: w.cefr
-    }
-  })
+  return (book.words || []).map(w => ({ word: w.word.trim().toLowerCase() }))
 }
 
-type GlossMap = Record<string, { phonetic?: string; meaning?: string; englishMeaning?: string }>
-
-function loadGlosses(code: string): GlossMap {
-  const candidates = [
-    path.join(ENGLISH_BUILD, 'sources', 'pep', `${code}-glosses.json`),
-    path.join(ENGLISH_BUILD, 'sources', code, 'glosses.json'),
-    path.join(ENGLISH_RUNTIME, 'glosses', `${code}.json`)
-  ]
-  for (const file of candidates) {
-    if (!fs.existsSync(file)) continue
-    return JSON.parse(fs.readFileSync(file, 'utf-8')) as GlossMap
-  }
-  return {}
-}
-
-/** 任意已有 units 的词书：从单元表取词，并用 glosses 补中文/音标 */
+/** 从词书维护源取词；缺失词最终只能补进 build/english/senses。 */
 function wordsFromCurriculumUnits(code: string): WordSeed[] {
   const book = loadCurriculumBook(code)
-  const gloss = loadGlosses(code)
   const seen = new Set<string>()
   const out: WordSeed[] = []
   for (const unit of book.units) {
-    for (const item of unitItems(unit)) {
-      const word = normalizeKewWord(item.word)
+    for (const item of unit.words || []) {
+      const word = String(item).split('#')[0].trim().toLowerCase()
       if (!word || seen.has(word)) continue
       seen.add(word)
-      const g = gloss[word]
-      out.push({
-        word,
-        meaning: g?.meaning || '',
-        englishMeaning: g?.englishMeaning || item.englishMeaning || '',
-        phonetic: g?.phonetic || ''
-      })
+      out.push({ word })
     }
   }
   return out
@@ -154,9 +77,7 @@ function main() {
 
   for (const code of codes) {
     let seeds: WordSeed[] = []
-    if (isKewSeries(code) && !fromBook) {
-      seeds = wordsFromUnits(parseKewSeries(code))
-    } else if (fromBook) {
+    if (fromBook) {
       seeds = wordsFromBookJson(code)
     } else if (fs.existsSync(unitsPath(code))) {
       seeds = wordsFromCurriculumUnits(code)

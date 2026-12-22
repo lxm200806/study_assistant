@@ -27,6 +27,9 @@ function isMseBook(code: string): code is MseBook {
 }
 
 function main() {
+  console.error('ensure-book-fields 已停用：词义、音标、例句统一维护在 build/english/senses。')
+  process.exitCode = 1
+  return
   const files = fs.readdirSync(BOOKS_DIR).filter(file => file.endsWith('.json') && !file.startsWith('kew'))
   for (const file of files) {
     const code = file.replace(/\.json$/, '')

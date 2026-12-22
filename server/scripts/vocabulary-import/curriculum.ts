@@ -1,22 +1,18 @@
 /**
- * 统一课表原料：每本书一份 units.json。
- * 路径：data/runtime/english/units/<code>.json（随 Docker 镜像发布，运行时接口直接读取）
+ * 统一词书维护源：每本书一份，只含单元规划、学习顺序和少量选义提示。
+ * 路径：data/build/english/books/<类型>/<版本或套系>/<code>.json
  */
 import fs from 'fs'
 import path from 'path'
+import { ENGLISH_BOOKS_BUILD } from '../../src/data/paths'
 import { VOCABULARY_BOOK_CODES } from '../../src/data/vocabulary'
-import {
-  identitySenseKey,
-  lookupHeteronymSense,
-  wordRef
-} from '../../src/data/vocabulary/heteronyms'
+import { identitySenseKey, wordRef } from '../../src/data/vocabulary/heteronyms'
+import { bookRuntimePath, bookSourcePath } from '../../src/data/vocabulary/book-layout'
 import type { WordData } from '../../src/data/vocabulary/types'
-import { UNITS_DIR, unitsPath } from '../../src/data/vocabulary/curriculum-units'
-import { BOOKS_DIR, SERVER_ROOT, TMP_DIR } from './book-lexicon-paths'
-import { entryKindOf } from '../../src/utils/word-kind'
+import { SERVER_ROOT, TMP_DIR } from './book-lexicon-paths'
 import { flattenKewBook, type KewBookSource, type KewCatalog, type KewUnit } from './parse-kew'
 
-export { UNITS_DIR, unitsPath }
+export const UNITS_DIR = ENGLISH_BOOKS_BUILD
 export const BIANPAI_REPORT_DIR = path.join(TMP_DIR, 'bianpai')
 
 export interface SenseOverride {
@@ -30,8 +26,12 @@ export interface CurriculumBook extends KewBookSource {
   senseOverrides?: Record<string, SenseOverride>
 }
 
+export function unitsPath(code: string): string {
+  return bookSourcePath(code)
+}
+
 export function bookJsonPath(code: string): string {
-  return path.join(BOOKS_DIR, `${code}.json`)
+  return bookRuntimePath(code)
 }
 
 export function defaultListSource(code: string): string {
@@ -87,7 +87,7 @@ export function defaultListSource(code: string): string {
 export function loadCurriculumBook(code: string): CurriculumBook {
   const file = unitsPath(code)
   if (!fs.existsSync(file)) {
-    throw new Error(`缺少单元表: ${file}（先 --init 或手写 units，再 cishu:bianpai）`)
+    throw new Error(`缺少词书维护源: ${file}`)
   }
   const raw = JSON.parse(fs.readFileSync(file, 'utf-8')) as CurriculumBook | KewCatalog
   if ('books' in raw && Array.isArray((raw as KewCatalog).books)) {
@@ -103,18 +103,7 @@ export function loadCurriculumBook(code: string): CurriculumBook {
   const book = raw as CurriculumBook
   if (!book.code) book.code = code
   if (!book.listSource) book.listSource = defaultListSource(code)
-  return prependZhiyuTestUnits(code, book)
-}
-
-/** 测试单元不写进生成课表，避免下次 zhiyu:build 被冲掉。接口读取时放到最前面。 */
-function prependZhiyuTestUnits(code: string, book: CurriculumBook): CurriculumBook {
-  if (code !== 'zhiyu-a1' && book.code !== 'zhiyu-a1') return book
-  const testFile = path.join(UNITS_DIR, 'zhiyu-a1-test.json')
-  if (!fs.existsSync(testFile)) return book
-  const test = JSON.parse(fs.readFileSync(testFile, 'utf-8')) as { units?: CurriculumBook['units'] }
-  const extra = test.units || []
-  if (!extra.length) return book
-  return { ...book, units: [...extra, ...(book.units || [])] }
+  return book
 }
 
 export function resolveBookCodes(argv: string[]): string[] {
@@ -129,32 +118,15 @@ export function curriculumToSlimWords(book: CurriculumBook): WordData[] {
   const overrides = book.senseOverrides || {}
   return words.map(w => {
     const o = overrides[w.word]
-    const senseKey = o?.senseKey || w.senseKey
-    const senseLabel = o?.senseLabel || w.senseLabel
-    const heteronym = lookupHeteronymSense(w.word, senseKey)
+    // flattenKewBook 已带单元级选义（如 fly#insect / watch#n）；只有它没给提示时才用词级兜底。
+    const senseKey = w.senseKey || o?.senseKey
+    const senseLabel = w.senseLabel || o?.senseLabel
     const tags = [...w.tags.filter(t => !t.startsWith('src:list=') && !t.startsWith('sense:')), `src:list=${list}`]
     if (senseKey) tags.push(`sense:${senseKey}`)
-    const row: WordData = { word: w.word, kind: entryKindOf(w.word), tags }
+    // 书只保存顺序、单元和选义提示；词义、音标、例句一律由词典补齐。
+    const row: WordData = { word: w.word, tags }
     if (senseKey) row.senseKey = senseKey
     if (senseLabel) row.senseLabel = senseLabel
-    if (heteronym) {
-      row.meaning = heteronym.meaning
-      row.englishMeaning = heteronym.englishMeaning
-      row.senseLabel = heteronym.senseLabel
-      if (heteronym.phonetic) row.phonetic = heteronym.phonetic
-      row.topic = heteronym.topic as WordData['topic']
-      row.contentType = heteronym.contentType as WordData['contentType']
-      row.cefr = heteronym.cefr as WordData['cefr']
-      row.examples = heteronym.examples.map(example => ({
-        en: example.en,
-        role: example.role || 'basic',
-        ...(example.zh ? { zh: example.zh } : {})
-      }))
-      row.exampleSentence = heteronym.examples[0]?.en
-    } else if (w.meaning || w.englishMeaning) {
-      if (w.meaning) row.meaning = w.meaning
-      if (w.englishMeaning) row.englishMeaning = w.englishMeaning
-    }
     return row
   })
 }
@@ -234,8 +206,8 @@ export function bookJsonToCurriculum(code: string, opts: { unitSize?: number } =
 }
 
 export function saveCurriculumBook(book: CurriculumBook) {
-  fs.mkdirSync(UNITS_DIR, { recursive: true })
   const file = unitsPath(book.code)
+  fs.mkdirSync(path.dirname(file), { recursive: true })
   fs.writeFileSync(file, `${JSON.stringify(book, null, 2)}\n`)
   return file
 }

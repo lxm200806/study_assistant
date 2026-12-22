@@ -10,12 +10,13 @@ import fs from 'fs'
 import path from 'path'
 import { KB_BOOKS, type KbBookMeta } from './book-map'
 import { ENGLISH_BUILD, ENGLISH_DOWNLOADS, ENGLISH_RUNTIME } from '../../src/data/paths'
+import { bookSourcePath } from '../../src/data/vocabulary/book-layout'
+import { asFlatSense, loadSourceSenses } from '../../src/data/vocabulary/senses'
+import { buildRuntimeBooks } from '../vocabulary-import/build-books'
 
 const ROOT = path.resolve(__dirname, '../..')
 const MD_ROOT = path.join(ENGLISH_DOWNLOADS, 'kb', 'md')
-const UNITS_DIR = path.join(ENGLISH_RUNTIME, 'units')
 const PASSAGES_DIR = path.join(ENGLISH_RUNTIME, 'passages')
-const GLOSSES_DIR = path.join(ENGLISH_BUILD, 'sources', 'pep')
 const PRIMARY_DIR = path.join(ROOT, '../src/data/primary')
 const PRIMARY_LOCAL = path.join(PRIMARY_DIR, 'local')
 
@@ -281,7 +282,7 @@ function fillPassages(
 function loadExistingUnits(code: string): {
   units: Array<{ id: string; title: string; theme?: string; words: string[] }>
 } | null {
-  const file = path.join(UNITS_DIR, `${code}.json`)
+  const file = bookSourcePath(code)
   if (!fs.existsSync(file)) return null
   return JSON.parse(fs.readFileSync(file, 'utf-8'))
 }
@@ -289,7 +290,6 @@ function loadExistingUnits(code: string): {
 function buildUnitsFromMd(meta: KbBookMeta, dir: string) {
   const unitFiles = listUnitFiles(dir)
   const units: Array<{ id: string; title: string; theme: string; words: string[] }> = []
-  const glosses: Record<string, string> = {}
   const titles: Record<string, string> = {}
 
   for (const file of unitFiles) {
@@ -300,9 +300,6 @@ function buildUnitsFromMd(meta: KbBookMeta, dir: string) {
     const title = titleFromMd(md, file, n)
     titles[id] = title
     const vocab = unitVocab(md)
-    for (const v of vocab) {
-      if (v.meaning && !glosses[v.word.toLowerCase()]) glosses[v.word.toLowerCase()] = v.meaning
-    }
     units.push({
       id,
       title,
@@ -312,7 +309,7 @@ function buildUnitsFromMd(meta: KbBookMeta, dir: string) {
   }
 
   const wordCount = units.reduce((n, u) => n + u.words.length, 0)
-  writeJson(path.join(UNITS_DIR, `${meta.code}.json`), {
+  writeJson(bookSourcePath(meta.code), {
     code: meta.code,
     name: meta.name,
     description: `${meta.name}。词表/课文整理自个人课本 Markdown（kb/md）。`,
@@ -323,14 +320,21 @@ function buildUnitsFromMd(meta: KbBookMeta, dir: string) {
     units
   })
 
-  if (Object.keys(glosses).length) {
-    writeJson(path.join(GLOSSES_DIR, `${meta.code}-glosses.json`), {
-      bookCode: meta.code,
-      glosses
-    })
-  }
+  return { units, titles, wordCount }
+}
 
-  return { units, titles, glosses, wordCount }
+function dictionaryGlosses(units: Array<{ words: string[] }>): Record<string, string> {
+  const senses = loadSourceSenses()
+  const out: Record<string, string> = {}
+  for (const unit of units) {
+    for (const raw of unit.words || []) {
+      const word = String(raw).split('#')[0].trim().toLowerCase()
+      if (!word || out[word]) continue
+      const meaning = asFlatSense(senses[word]).meaning
+      if (meaning) out[word] = meaning
+    }
+  }
+  return out
 }
 
 function buildPrimaryBook(
@@ -393,7 +397,6 @@ function importOne(meta: KbBookMeta) {
 
   let units: Array<{ id: string; title: string; theme?: string; words: string[] }>
   let titles: Record<string, string> = {}
-  let glosses: Record<string, string> = {}
 
   if (meta.preserveUnits) {
     const existing = loadExistingUnits(meta.code)
@@ -405,15 +408,9 @@ function importOne(meta: KbBookMeta) {
       const built = buildUnitsFromMd(meta, dir)
       units = built.units
       titles = built.titles
-      glosses = built.glosses
     } else {
       units = existing.units
       titles = Object.fromEntries(units.map(u => [u.id, u.title]))
-      const glossFile = path.join(GLOSSES_DIR, `${meta.code}-glosses.json`)
-      if (fs.existsSync(glossFile)) {
-        glosses = (JSON.parse(fs.readFileSync(glossFile, 'utf-8')) as { glosses?: Record<string, string> })
-          .glosses || {}
-      }
     }
   } else {
     if (!hasMd) {
@@ -423,8 +420,8 @@ function importOne(meta: KbBookMeta) {
     const built = buildUnitsFromMd(meta, dir)
     units = built.units
     titles = built.titles
-    glosses = built.glosses
   }
+  const glosses = dictionaryGlosses(units)
 
   const unitIds = units.map(u => u.id)
   const slots = ensureTextbookSlots(meta, unitIds, titles)
@@ -507,15 +504,15 @@ function main() {
     process.exit(1)
   }
   fs.mkdirSync(PRIMARY_LOCAL, { recursive: true })
-  fs.mkdirSync(UNITS_DIR, { recursive: true })
+  fs.mkdirSync(path.join(ENGLISH_BUILD, 'books'), { recursive: true })
   fs.mkdirSync(PASSAGES_DIR, { recursive: true })
-  fs.mkdirSync(GLOSSES_DIR, { recursive: true })
 
   const catalogRows: Array<KbBookMeta & { wordCount: number; unitCount: number }> = []
   for (const meta of KB_BOOKS) {
     const row = importOne(meta)
     if (row) catalogRows.push(row)
   }
+  buildRuntimeBooks()
   writeCatalog(catalogRows)
   console.log(`catalog: ${catalogRows.length} 册`)
 }

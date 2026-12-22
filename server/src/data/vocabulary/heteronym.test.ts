@@ -8,11 +8,10 @@ import {
   splitWordRef
 } from './heteronyms'
 import { vocabularyContentId } from '../../utils/content-id'
-
 import { ENGLISH_RUNTIME } from '../paths'
+import { bookRuntimePath } from './book-layout'
+import { VOCABULARY_BOOK_CODES } from './index'
 
-const BOOKS_DIR = path.join(ENGLISH_RUNTIME, 'books')
-const UNITS_DIR = path.join(ENGLISH_RUNTIME, 'units')
 const SENSES_FILE = path.join(ENGLISH_RUNTIME, 'senses', 't.json')
 
 const MONTHS = [
@@ -28,8 +27,13 @@ interface BookWord {
   meaning?: string
 }
 
-function loadBook(code: string): { words: BookWord[] } {
-  return JSON.parse(fs.readFileSync(path.join(BOOKS_DIR, `${code}.json`), 'utf8'))
+interface RuntimeBook {
+  words: BookWord[]
+  units?: Array<{ id: string; words: string[] }>
+}
+
+function loadBook(code: string): RuntimeBook {
+  return JSON.parse(fs.readFileSync(bookRuntimePath(code), 'utf8')) as RuntimeBook
 }
 
 function monthEntries(book: { words: BookWord[] }, month: string): BookWord[] {
@@ -87,16 +91,11 @@ describe('heteronym registry', () => {
 
 describe('month content coverage', () => {
   it('keeps phrase definitions out of units and books', () => {
-    const unitFiles = fs.readdirSync(UNITS_DIR).filter(name => name.endsWith('.json'))
-    for (const file of unitFiles) {
-      const book = JSON.parse(fs.readFileSync(path.join(UNITS_DIR, file), 'utf8'))
+    for (const code of VOCABULARY_BOOK_CODES) {
+      const book = loadBook(code)
       const words = (book.units || []).flatMap((unit: { words?: string[] }) => unit.words || [])
-      expect(words.some(word => PHRASE_WORD.test(String(word).trim())), file).toBe(false)
-    }
-    const bookFiles = fs.readdirSync(BOOKS_DIR).filter(name => name.endsWith('.json'))
-    for (const file of bookFiles) {
-      const book = JSON.parse(fs.readFileSync(path.join(BOOKS_DIR, file), 'utf8'))
-      expect((book.words || []).some((word: BookWord) => PHRASE_WORD.test(word.word)), file).toBe(false)
+      expect(words.some(word => PHRASE_WORD.test(String(word).trim())), code).toBe(false)
+      expect(book.words.some((word: BookWord) => PHRASE_WORD.test(word.word)), code).toBe(false)
     }
   })
 
@@ -154,16 +153,15 @@ describe('month content coverage', () => {
 
   it('resolves every non-default book identity ref through the heteronym registry', () => {
     const errors: string[] = []
-    const bookFiles = fs.readdirSync(BOOKS_DIR).filter(name => name.endsWith('.json'))
-    for (const file of bookFiles) {
-      const book = loadBook(file.replace(/\.json$/, ''))
+    for (const code of VOCABULARY_BOOK_CODES) {
+      const book = loadBook(code)
       for (const word of book.words || []) {
         // 旧 KEW senseKey 只是选义提示，identitySenseKey 会归入默认义项；
         // 真正拆身份的 ref 必须能在注册表里找到。
         const identity = identitySenseKey(word.word, word.senseKey)
         if (!identity) continue
         if (!lookupHeteronymSense(word.word, identity)) {
-          errors.push(`${file}: ${word.word}#${identity}`)
+          errors.push(`${code}: ${word.word}#${identity}`)
         }
       }
     }
@@ -180,15 +178,17 @@ describe('month content coverage', () => {
 
   it('resolves every non-default unit ref through the heteronym registry', () => {
     const errors: string[] = []
-    const unitFiles = fs.readdirSync(UNITS_DIR).filter(name => name.endsWith('.json'))
-    for (const file of unitFiles) {
-      const book = JSON.parse(fs.readFileSync(path.join(UNITS_DIR, file), 'utf8'))
+    for (const code of VOCABULARY_BOOK_CODES) {
+      const book = loadBook(code)
       for (const unit of book.units || []) {
         for (const raw of unit.words || []) {
           const ref = splitWordRef(String(raw))
           if (!ref.senseKey) continue
-          if (!lookupHeteronymSense(ref.word, ref.senseKey)) {
-            errors.push(`${file} ${unit.id}: ${raw}`)
+          // n/v 等词典选义提示不拆词条身份；只有注册表强异义项必须能解析。
+          const identity = identitySenseKey(ref.word, ref.senseKey)
+          if (!identity) continue
+          if (!lookupHeteronymSense(ref.word, identity)) {
+            errors.push(`${code} ${unit.id}: ${raw}`)
           }
         }
       }

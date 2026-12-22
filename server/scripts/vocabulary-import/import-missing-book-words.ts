@@ -15,7 +15,7 @@
 import fs from 'fs'
 import path from 'path'
 import dotenv from 'dotenv'
-import { BOOKS_DIR } from './book-lexicon-paths'
+import { listBookSourceFiles } from '../../src/data/vocabulary/book-layout'
 import {
   clearSensesCache,
   loadSourceSenses,
@@ -54,15 +54,16 @@ function normalizeWord(raw: string): string {
 
 function collectBookWords(): Map<string, string> {
   const map = new Map<string, string>()
-  for (const file of fs.readdirSync(BOOKS_DIR)) {
-    if (!file.endsWith('.json')) continue
-    const code = file.slice(0, -'.json'.length)
-    const book = JSON.parse(fs.readFileSync(path.join(BOOKS_DIR, file), 'utf-8')) as {
-      words?: Array<{ word?: string }>
+  for (const source of listBookSourceFiles()) {
+    const code = source.code
+    const book = JSON.parse(fs.readFileSync(source.filePath, 'utf-8')) as {
+      units?: Array<{ words?: string[] }>
     }
-    for (const item of book.words || []) {
-      const word = normalizeWord(item.word || '')
-      if (word && !map.has(word)) map.set(word, code)
+    for (const unit of book.units || []) {
+      for (const item of unit.words || []) {
+        const word = normalizeWord(String(item).split('#')[0] || '')
+        if (word && !map.has(word)) map.set(word, code)
+      }
     }
   }
   return map

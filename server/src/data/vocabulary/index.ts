@@ -1,22 +1,24 @@
 import fs from 'fs'
-import path from 'path'
 import type { BookData, WordData } from './types'
-import { ENGLISH_RUNTIME } from '../paths'
-
-// JSON 词库在 server/data/runtime/english/books（构建脚本输出）
-const BOOKS_DIR = path.join(ENGLISH_RUNTIME, 'books')
+import { bookRuntimePath } from './book-layout'
 
 function loadBookJson(code: string): BookData | null {
-  const file = path.join(BOOKS_DIR, `${code}.json`)
+  const file = bookRuntimePath(code)
   if (!fs.existsSync(file)) return null
 
-  const raw = JSON.parse(fs.readFileSync(file, 'utf-8')) as BookData & { words: WordData[] }
+  const raw = JSON.parse(fs.readFileSync(file, 'utf-8')) as BookData
   return {
     code: raw.code,
     name: raw.name,
     description: raw.description,
     level: raw.level,
     targetWordCount: raw.targetWordCount,
+    ...(raw.type ? { type: raw.type } : {}),
+    ...(raw.group ? { group: raw.group } : {}),
+    ...(raw.wordCount != null ? { wordCount: raw.wordCount } : {}),
+    ...(raw.source ? { source: raw.source } : {}),
+    ...(raw.units ? { units: raw.units } : {}),
+    ...(raw.testUnits ? { testUnits: raw.testUnits } : {}),
     words: raw.words
   }
 }
@@ -258,6 +260,10 @@ export function isFreeBookCode(code: string): boolean {
 }
 
 const bookCache = new Map<string, BookData>()
+
+export function clearBookCache() {
+  bookCache.clear()
+}
 
 export function loadBook(code: string): BookData | undefined {
   if (bookCache.has(code)) return bookCache.get(code)

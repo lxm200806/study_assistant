@@ -10,22 +10,16 @@
  *   npm run zhiyu:build -- --dry-run
  *
  * 产物：
- *   data/runtime/english/units/zhiyu-{a1..c2}.json 单元顺序（权威）
- *   data/runtime/english/books/zhiyu-{a1..c2}.json 成品课表（同步数据库用）
+ *   data/build/english/books/zhiyu/zhiyu-{a1..c2}.json 维护源
+ *   data/runtime/english/books/zhiyu/zhiyu-{a1..c2}.json 自动生成的运行时成品
  */
 import fs from 'fs'
-import path from 'path'
 import { normalizeTopic } from '../../src/data/taxonomy'
 import { loadSourceSenses } from '../../src/data/vocabulary/senses'
+import { listBookSourceFiles } from '../../src/data/vocabulary/book-layout'
 import type { CefrLevel } from '../../src/data/vocabulary/types'
-import { BOOKS_DIR } from './book-lexicon-paths'
-import {
-  bookJsonPath,
-  curriculumToSlimWords,
-  loadCurriculumBook,
-  unitsPath,
-  type CurriculumBook
-} from './curriculum'
+import { buildRuntimeBooks } from './build-books'
+import { loadCurriculumBook, saveCurriculumBook, type CurriculumBook } from './curriculum'
 import {
   buildZhiyuVolumes,
   ZHIYU_LEVEL_LABELS,
@@ -62,17 +56,18 @@ function sourceRankOf(code: string): number {
 
 function loadExistingBookWords(): Map<string, Set<string>> {
   const map = new Map<string, Set<string>>()
-  for (const file of fs.readdirSync(BOOKS_DIR)) {
-    if (!file.endsWith('.json')) continue
-    const code = file.slice(0, -'.json'.length)
+  for (const source of listBookSourceFiles()) {
+    const code = source.code
     if (code.startsWith('zhiyu-')) continue
-    const book = JSON.parse(fs.readFileSync(path.join(BOOKS_DIR, file), 'utf-8')) as {
-      words?: Array<{ word?: string }>
+    const book = JSON.parse(fs.readFileSync(source.filePath, 'utf-8')) as {
+      units?: Array<{ words?: string[] }>
     }
     const words = new Set<string>()
-    for (const item of book.words || []) {
-      const word = normalizeWord(item.word || '')
-      if (word) words.add(word)
+    for (const unit of book.units || []) {
+      for (const raw of unit.words || []) {
+        const word = normalizeWord(String(raw).split('#')[0] || '')
+        if (word) words.add(word)
+      }
     }
     map.set(code, words)
   }
@@ -199,29 +194,14 @@ function main() {
 
     if (dryRun) continue
 
-    fs.mkdirSync(path.dirname(unitsPath(code)), { recursive: true })
-    fs.writeFileSync(unitsPath(code), `${JSON.stringify(curriculum, null, 2)}\n`)
-
-    const slim = curriculumToSlimWords(curriculum)
-    if (slim.length !== volume.wordCount) {
-      throw new Error(`${code}: 成品词数 ${slim.length} 与规划 ${volume.wordCount} 不一致`)
-    }
-    const book = {
-      code,
-      name,
-      description,
-      level: volume.level,
-      targetWordCount: volume.wordCount,
-      wordCount: slim.length,
-      source: curriculum.source,
-      words: slim
-    }
-    fs.writeFileSync(bookJsonPath(code), `${JSON.stringify(book, null, 2)}\n`)
+    saveCurriculumBook(curriculum)
 
     for (const unit of volume.units) {
       if (!unit.words.length) throw new Error(`${code} ${unit.title}: 空单元`)
     }
   }
+
+  if (!dryRun) buildRuntimeBooks()
 
   console.log(dryRun ? '\n干跑完成，未写入文件。' : '\n生成完成。同步数据库：')
   if (!dryRun) {

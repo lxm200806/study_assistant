@@ -77,6 +77,9 @@ function slimBookFile(code: string, dryRun: boolean) {
 }
 
 function main() {
+  console.error('cishu:shoushen 已停用：runtime/english/books 由 cishu:build 自动生成瘦身成品。')
+  process.exitCode = 1
+  return
   const args = process.argv.slice(2)
   const dryRun = args.includes('--dry-run')
   const targets = resolveTargets(args)

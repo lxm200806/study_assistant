@@ -23,6 +23,9 @@ export const ENGLISH_ARTIFACTS = path.join(ARTIFACTS_ROOT, 'english')
 /** 英文词典源分片（build 层，供维护脚本读写）与运行时发布包（runtime 层） */
 export const ENGLISH_SENSES_BUILD = path.join(ENGLISH_BUILD, 'senses')
 export const ENGLISH_SENSES_RUNTIME = path.join(ENGLISH_RUNTIME, 'senses')
+/** 英文词书维护源与自动生成的运行时成品 */
+export const ENGLISH_BOOKS_BUILD = path.join(ENGLISH_BUILD, 'books')
+export const ENGLISH_BOOKS_RUNTIME = path.join(ENGLISH_RUNTIME, 'books')
 
 export const CHINESE_RUNTIME = path.join(RUNTIME_ROOT, 'chinese')
 export const CHINESE_BUILD = path.join(BUILD_ROOT, 'chinese')

@@ -10,6 +10,9 @@ import { exportBookDelta } from './book-lexicon-delta'
 import { resolveBookCodes } from './book-lexicon-paths'
 
 function main() {
+  console.error('cishu:daochu 已停用：词书已不保存词义，词义请直接维护 build/english/senses 并运行 cidian:build。')
+  process.exitCode = 1
+  return
   const codes = resolveBookCodes(process.argv.slice(2))
   console.log(`导出词书→总表增量（只写 tmp）: ${codes.join(', ')}`)
   for (const code of codes) {

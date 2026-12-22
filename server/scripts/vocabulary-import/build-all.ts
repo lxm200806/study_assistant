@@ -50,6 +50,9 @@ const BOOKS: BookMeta[] = [
 ]
 
 async function main() {
+  console.error('build-all 已停用：请维护 build/english/books 与 build/english/senses，再运行 npm run english:build。')
+  process.exitCode = 1
+  return
   fs.mkdirSync(OUT, { recursive: true })
   loadEnCache()
 

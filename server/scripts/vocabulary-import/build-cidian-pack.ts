@@ -1,8 +1,12 @@
 import fs from 'fs'
 import path from 'path'
-import { ENGLISH_SENSES_BUILD, ENGLISH_SENSES_RUNTIME } from '../../src/data/paths'
-import { vocabularyBooks } from '../../src/data/vocabulary'
-import { collectBookWordEntries } from '../../src/data/vocabulary/book-entries'
+import {
+  ENGLISH_BUILD,
+  ENGLISH_RUNTIME,
+  ENGLISH_SENSES_BUILD,
+  ENGLISH_SENSES_RUNTIME
+} from '../../src/data/paths'
+import { bookTestUnitsSourcePath, listBookSourceFiles } from '../../src/data/vocabulary/book-layout'
 import {
   clearSensesCache,
   loadSourceSenses,
@@ -12,54 +16,67 @@ import {
 } from '../../src/data/vocabulary/senses'
 
 /**
- * 从 build/english/senses 的完整源词典筛出运行时发布包。
+ * 从 build/english 的完整词典、词书源和注册表生成运行时英文数据。
  *
- * 运行时只读取 books、units、heteronyms 实际引用的词条。源词典仍保留全部
- * 10 万条供离线校验和后续扩书使用；发布包写入 runtime/english/senses 并随镜像发货。
+ * 运行时词典只保留词书和强异义项注册表实际引用的词条；heteronyms、proper-nouns、
+ * ATTRIBUTION 也从 build 同步到 runtime。runtime 下不应手工修改。
  */
 function collectReferencedWords(): Set<string> {
   const words = new Set<string>()
 
-  for (const book of vocabularyBooks) {
-    const entries = collectBookWordEntries(book.words || [])
-    for (const entry of entries) {
-      const word = entry.word.trim().toLowerCase()
-      if (word) words.add(word)
+  const addRef = (raw: unknown): void => {
+    const word = String(raw || '').split('#')[0].trim().toLowerCase()
+    if (word) words.add(word)
+  }
+
+  for (const source of listBookSourceFiles()) {
+    const book = JSON.parse(fs.readFileSync(source.filePath, 'utf-8')) as {
+      units?: Array<{ words?: unknown[] }>
+    }
+    for (const unit of book.units || []) {
+      for (const word of unit.words || []) addRef(word)
     }
   }
 
-  const englishRuntimeDir = path.join(ENGLISH_SENSES_RUNTIME, '..')
-  const unitsDir = path.join(englishRuntimeDir, 'units')
-  if (fs.existsSync(unitsDir)) {
-    for (const name of fs.readdirSync(unitsDir).filter(item => item.endsWith('.json'))) {
-      const raw = JSON.parse(fs.readFileSync(path.join(unitsDir, name), 'utf-8')) as unknown
-      const walk = (node: unknown): void => {
-        if (Array.isArray(node)) {
-          for (const item of node) walk(item)
-          return
-        }
-        if (!node || typeof node !== 'object') return
-        const record = node as Record<string, unknown>
-        for (const key of ['word', 'headword', 'key']) {
-          const value = record[key]
-          if (typeof value === 'string' && value.trim()) words.add(value.trim().toLowerCase())
-        }
-        for (const value of Object.values(record)) walk(value)
-      }
-      walk(raw)
+  const testFile = bookTestUnitsSourcePath('zhiyu-a1')
+  if (fs.existsSync(testFile)) {
+    const raw = JSON.parse(fs.readFileSync(testFile, 'utf-8')) as { units?: Array<{ words?: unknown[] }> }
+    for (const unit of raw.units || []) {
+      for (const word of unit.words || []) addRef(word)
     }
   }
 
-  const heteronymsPath = path.join(englishRuntimeDir, 'heteronyms.json')
+  const heteronymsPath = path.join(ENGLISH_BUILD, 'heteronyms.json')
   if (fs.existsSync(heteronymsPath)) {
     const raw = JSON.parse(fs.readFileSync(heteronymsPath, 'utf-8')) as Record<string, unknown>
-    for (const key of Object.keys(raw)) {
-      const word = String(key).split('#')[0].trim().toLowerCase()
-      if (word) words.add(word)
-    }
+    for (const key of Object.keys(raw)) addRef(key)
   }
 
   return words
+}
+
+function syncRuntimeCompanions(): void {
+  for (const name of ['heteronyms.json', 'proper-nouns.json', 'ATTRIBUTION.md']) {
+    const source = path.join(ENGLISH_BUILD, name)
+    const target = path.join(ENGLISH_RUNTIME, name)
+    if (!fs.existsSync(source)) throw new Error('缺少英文源文件: ' + source)
+    fs.copyFileSync(source, target)
+  }
+}
+
+const RUNTIME_SENSES_README = `# 英文运行时词典发布包
+
+本目录由 \`cd server && npm run cidian:build\` 自动生成，禁止手工修改。
+完整词典源在 \`server/data/build/english/senses/\`。
+
+- 只包含词书维护源与 heteronyms 实际引用的词条。
+- 生成时使用紧凑 JSON，\`kind\` 在读取时由拼写规则计算。
+- 服务端通过 \`loadGlobalSenses()\` / \`lookupSense()\` / \`loadSenseHeads()\` 读取本目录。
+- 修改源词典、词书源或引用关系后，运行 \`npm run english:build\` 重建。
+`
+
+function writeRuntimeSensesReadme(): void {
+  fs.writeFileSync(path.join(ENGLISH_SENSES_RUNTIME, 'README.md'), RUNTIME_SENSES_README)
 }
 
 function dirStats(dir: string): { files: number; bytes: number } {
@@ -112,6 +129,8 @@ function main(): void {
     }
   }
   clearSensesCache()
+  syncRuntimeCompanions()
+  writeRuntimeSensesReadme()
 
   const src = dirStats(ENGLISH_SENSES_BUILD)
   const out = dirStats(ENGLISH_SENSES_RUNTIME)

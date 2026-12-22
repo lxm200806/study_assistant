@@ -42,6 +42,9 @@ function resolveBooks(argv: string[]): MseBook[] {
 }
 
 async function main() {
+  console.error('build:mse 已停用：请维护 build/english/books/exam/mse 与 build/english/senses，再运行 npm run english:build。')
+  process.exitCode = 1
+  return
   fs.mkdirSync(BOOKS_DIR, { recursive: true })
   fs.mkdirSync(TMP_DIR, { recursive: true })
   loadEnCache()

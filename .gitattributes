@@ -4,3 +4,5 @@ server/docker-entrypoint.sh text eol=lf
 *.bat text eol=crlf
 server/data/runtime/english/senses/*.json text eol=lf
 server/data/build/english/senses/*.json text eol=lf
+server/data/build/english/books/**/*.json text eol=lf
+server/data/runtime/english/books/**/*.json text eol=lf

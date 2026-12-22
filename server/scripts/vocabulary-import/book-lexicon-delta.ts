@@ -24,7 +24,8 @@ import {
   type GlobalSense
 } from '../../src/data/vocabulary/senses'
 import type { WordData } from '../../src/data/vocabulary/types'
-import { BOOKS_DIR, TMP_DIR, VOCABULARY_BOOK_CODES_HINT } from './book-lexicon-paths'
+import { TMP_DIR, VOCABULARY_BOOK_CODES_HINT } from './book-lexicon-paths'
+import { bookRuntimePath } from '../../src/data/vocabulary/book-layout'
 
 export type DeltaReason = 'missing' | 'fill'
 
@@ -201,7 +202,7 @@ export function compareBookWordToLexicon(
 }
 
 export function loadBookWords(code: string): WordData[] {
-  const file = path.join(BOOKS_DIR, `${code}.json`)
+  const file = bookRuntimePath(code)
   if (!fs.existsSync(file)) throw new Error(`缺少成品书: ${file}`)
   const book = JSON.parse(fs.readFileSync(file, 'utf-8')) as { words?: WordData[] }
   return book.words || []

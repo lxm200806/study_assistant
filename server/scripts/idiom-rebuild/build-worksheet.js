@@ -11,7 +11,7 @@ const dict = JSON.parse(fs.readFileSync(path.join(root, 'data/downloads/chinese/
 const dictMap = new Map(dict.map(item => [item.word, item]))
 
 const freq = new Map()
-for (const line of fs.readFileSync(path.join(root, 'data/build/chinese/idioms/sources/thuocl-chengyu.txt'), 'utf8').split(/\r?\n/)) {
+for (const line of fs.readFileSync(path.join(root, 'data/build/chinese/idioms/archive/thuocl-chengyu.txt'), 'utf8').split(/\r?\n/)) {
   const [word, count] = line.trim().split(/\s+/)
   if (word && count) freq.set(word, Number(count))
 }

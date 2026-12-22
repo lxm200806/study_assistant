@@ -1,6 +1,5 @@
 import fs from 'node:fs'
-import path from 'node:path'
-import { ENGLISH_RUNTIME } from '../paths'
+import { bookRuntimePath } from './book-layout'
 
 export interface CurriculumUnit {
   id: string
@@ -12,18 +11,17 @@ export interface CurriculumUnit {
 interface CurriculumUnitsFile {
   code?: string
   units?: CurriculumUnit[]
+  testUnits?: CurriculumUnit[]
   books?: Array<{ code?: string; units?: CurriculumUnit[] }>
 }
 
 /**
- * 词书单元表（运行时数据，随 Docker 镜像发布）：
- *   server/data/runtime/english/units/<code>.json
- * 离线脚本（scripts/vocabulary-import/curriculum.ts）也读写这个目录。
+ * 运行时词书文件（随 Docker 镜像发布）：
+ *   server/data/runtime/english/books/<类型>/<版本或套系>/<code>.json
+ * 单元规划和学习词序都来自该自动生成的成品，不另设手工 units 目录。
  */
-export const UNITS_DIR = path.join(ENGLISH_RUNTIME, 'units')
-
 export function unitsPath(code: string): string {
-  return path.join(UNITS_DIR, `${code}.json`)
+  return bookRuntimePath(code)
 }
 
 function parseUnitsFile(file: string, code: string): CurriculumUnit[] {
@@ -31,6 +29,9 @@ function parseUnitsFile(file: string, code: string): CurriculumUnit[] {
   if (Array.isArray(raw.books)) {
     const hit = raw.books.find(book => book.code === code) || raw.books[0]
     return hit?.units || []
+  }
+  if (Array.isArray(raw.testUnits) && raw.testUnits.length) {
+    return [...raw.testUnits, ...(raw.units || [])]
   }
   return raw.units || []
 }
@@ -47,13 +48,6 @@ export function loadCurriculumUnits(code: string): CurriculumUnit[] {
   let units: CurriculumUnit[] = []
   try {
     units = parseUnitsFile(unitsPath(code), code)
-    if (code === 'zhiyu-a1') {
-      const testFile = path.join(UNITS_DIR, 'zhiyu-a1-test.json')
-      if (fs.existsSync(testFile)) {
-        const extra = parseUnitsFile(testFile, code)
-        if (extra.length > 0) units = [...extra, ...units]
-      }
-    }
   } catch {
     units = []
   }

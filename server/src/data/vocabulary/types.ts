@@ -3,6 +3,16 @@ export type ContentType = 'fiction' | 'non-fiction' | 'function'
 /** 词条类型：单词 / 短语（按拼写是否含空白区分）。 */
 export type EntryKind = 'word' | 'phrase'
 
+export type BookType = 'k12' | 'series' | 'exam' | 'graded' | 'zhiyu'
+
+/** 词书的单元规划；只描述分组和词序，不保存词义。 */
+export interface BookPlanUnit {
+  id: string
+  title: string
+  theme?: string
+  words: string[]
+}
+
 /** 词光对齐的主主题；legacy id 经 normalizeTopic 映射到此。 */
 export type TopicCategory =
   | 'daily'
@@ -111,5 +121,11 @@ export interface BookData {
   level: string
   /** 官方词表规模，便于展示；实际收录词数以 words.length 为准 */
   targetWordCount: number
+  type?: BookType
+  group?: string
+  wordCount?: number
+  source?: string
+  units?: BookPlanUnit[]
+  testUnits?: BookPlanUnit[]
   words: WordData[]
 }
