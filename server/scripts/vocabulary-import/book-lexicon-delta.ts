@@ -17,7 +17,7 @@ import {
   buildSenseFromFlat,
   clearSensesCache,
   isLexiconSettled,
-  loadGlobalSenses,
+  loadSourceSenses,
   saveGlobalSenses,
   sensesFilePath,
   type FlatSenseView,
@@ -213,7 +213,7 @@ export function bookExportDir(bookCode: string): string {
 
 export function exportBookDelta(bookCode: string) {
   clearSensesCache()
-  const lexicon = loadGlobalSenses()
+  const lexicon = loadSourceSenses()
   const words = loadBookWords(bookCode)
   const deltas: DeltaRow[] = []
   const unresolved: UnresolvedRow[] = []
@@ -316,7 +316,7 @@ export function mergeDeltaFile(
 } {
   if (!fs.existsSync(deltaPath)) throw new Error(`找不到 delta: ${deltaPath}`)
   clearSensesCache()
-  const lexicon = loadGlobalSenses()
+  const lexicon = loadSourceSenses()
   const lines = fs
     .readFileSync(deltaPath, 'utf-8')
     .split('\n')

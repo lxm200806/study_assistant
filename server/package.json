@@ -46,6 +46,7 @@
     "sqlite:fix": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/vocabulary-import/sqlite-audit.ts --fix",
     "sqlite:enrich": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/vocabulary-import/build-enrichment.ts",
     "cidian:daoru-sqlite": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/vocabulary-import/import-sqlite-lexicon.ts",
+    "cidian:build": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/vocabulary-import/build-cidian-pack.ts",
     "polish:kew1200": "npm run cishu:bianpai -- kew1200",
     "polish:kew4500": "npm run cishu:bianpai -- kew4500",
     "polish:kew7200": "npm run cishu:bianpai -- kew7200",

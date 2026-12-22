@@ -17,7 +17,7 @@ import path from 'path'
 import { ENGLISH_BUILD, ENGLISH_DOWNLOADS, ENGLISH_RUNTIME } from '../../src/data/paths'
 import {
   clearSensesCache,
-  loadGlobalSenses,
+  loadSourceSenses,
   saveGlobalSenseShards
 } from '../../src/data/vocabulary/senses'
 import {
@@ -385,7 +385,7 @@ function main(): void {
   const sqlitePath = resolveSqlitePath(argv)
 
   clearSensesCache()
-  const senses = loadGlobalSenses()
+  const senses = loadSourceSenses()
   const senseWords = Object.keys(senses).sort()
 
   const { DatabaseSync } = require('node:sqlite') as {

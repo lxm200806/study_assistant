@@ -16,7 +16,7 @@
 import fs from 'fs'
 import path from 'path'
 import { normalizeTopic } from '../../src/data/taxonomy'
-import { loadGlobalSenses } from '../../src/data/vocabulary/senses'
+import { loadSourceSenses } from '../../src/data/vocabulary/senses'
 import type { CefrLevel } from '../../src/data/vocabulary/types'
 import { BOOKS_DIR } from './book-lexicon-paths'
 import {
@@ -122,7 +122,7 @@ function buildFrequencySignals() {
 }
 
 function loadZhiyuWords(): ZhiyuWordInput[] {
-  const senses = loadGlobalSenses()
+  const senses = loadSourceSenses()
   const { frequencyRank, bookCount } = buildFrequencySignals()
   const byWord = new Map<string, ZhiyuWordInput>()
   let duplicates = 0

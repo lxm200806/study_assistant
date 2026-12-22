@@ -8,7 +8,7 @@ import path from 'path'
 import {
   buildSenseFromFlat,
   clearSensesCache,
-  loadGlobalSenses,
+  loadSourceSenses,
   saveGlobalSenses,
   sensesFilePath,
   asFlatSense
@@ -64,7 +64,7 @@ function main() {
   }
 
   clearSensesCache()
-  const lexicon = loadGlobalSenses()
+  const lexicon = loadSourceSenses()
   const atlas = loadAtlas(atlasPath)
 
   let created = 0

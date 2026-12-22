@@ -9,7 +9,7 @@ server/data/
       books/               # 成品词书（构建生成后提交，启动时同步数据库）
       units/               # 词书单元表（单元顺序权威；单元接口与单元组卷直接读取，随镜像发布）
       passages/            # 内置文章；*.local.json 是本地教材叠加（gitignore，不进镜像）
-      senses/              # 全局词典义项分片
+      senses/              # 运行时英文词典子集（cidian:build 生成，随镜像发布）
       heteronyms.json      # 强异义项注册表
       proper-nouns.json    # 专有名词展示/类别注册表
     chinese/
@@ -18,6 +18,7 @@ server/data/
 
   build/                   # 构建输入；提交，不进 Docker 镜像
     english/
+      senses/              # 英文全局词典完整源分片（人工/脚本维护，不进镜像）
       sources/
         pep/ mse/ kew/ cnexam/
     chinese/

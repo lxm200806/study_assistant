@@ -30,7 +30,7 @@ import { ENGLISH_ARTIFACTS, ENGLISH_BUILD, ENGLISH_DOWNLOADS } from '../../src/d
 import { loadHeteronyms, lookupHeteronymSense } from '../../src/data/vocabulary/heteronyms'
 import {
   clearSensesCache,
-  loadGlobalSenses,
+  loadSourceSenses,
   normalizeSenseEntry,
   saveGlobalSenseShards,
   type GlobalSense
@@ -1271,7 +1271,7 @@ function main(): void {
   const db = new ReferenceDb(sqlitePath)
   const heteronyms = loadHeteronymRegistry()
   clearSensesCache()
-  const senses = loadGlobalSenses()
+  const senses = loadSourceSenses()
   const dirty = new Set<string>()
   const outDir = opts.out ? path.resolve(opts.out) : REPORT_DIR
   if (opts.fix) {

@@ -15,7 +15,7 @@ import path from 'path'
 import { ENGLISH_BUILD, ENGLISH_DOWNLOADS } from '../../src/data/paths'
 import {
   clearSensesCache,
-  loadGlobalSenses,
+  loadSourceSenses,
   saveGlobalSenses,
   type GlobalSense
 } from '../../src/data/vocabulary/senses'
@@ -72,7 +72,7 @@ function main(): void {
   const dryRun = process.argv.includes('--dry-run')
   const sqlitePath = resolveSqlitePath()
   clearSensesCache()
-  const senses = loadGlobalSenses()
+  const senses = loadSourceSenses()
   const existing = Object.keys(senses).length
   const stats: Stats = {
     existing,

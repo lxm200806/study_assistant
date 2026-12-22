@@ -1,6 +1,21 @@
 import fs from 'fs'
+import path from 'path'
 import { describe, expect, it, vi } from 'vitest'
-import { asFlatSense, clearSensesCache, loadSenseHeads, normalizeSenseEntry, sensesDirPath, senseWithExamples } from './senses'
+import {
+  asFlatSense,
+  clearSensesCache,
+  loadGlobalSenses,
+  loadSenseHeads,
+  loadSourceSenses,
+  lookupSense,
+  normalizePos,
+  normalizeSenseEntry,
+  saveGlobalSenses,
+  senseShardPath,
+  sensesDirPath,
+  senseWithExamples,
+  type GlobalSense
+} from './senses'
 
 describe('loadSenseHeads', () => {
   it('limit 20 returns 20 words without reading every sense shard', () => {
@@ -17,6 +32,22 @@ describe('loadSenseHeads', () => {
     expect(heads).toHaveLength(20)
     expect(shardReads.length).toBeGreaterThan(0)
     expect(shardReads.length).toBeLessThan(shardCount)
+  })
+
+  it('serves a repeated limit from cache instead of re-reading shards', () => {
+    clearSensesCache()
+    loadSenseHeads(20)
+
+    const spy = vi.spyOn(fs, 'readFileSync')
+    const heads = loadSenseHeads(20)
+    const shardReads = spy.mock.calls
+      .map(call => String(call[0]).replace(/\\/g, '/'))
+      .filter(file => file.includes('/senses/') && file.endsWith('.json'))
+    spy.mockRestore()
+    clearSensesCache()
+
+    expect(shardReads).toHaveLength(0)
+    expect(heads).toHaveLength(20)
   })
 })
 
@@ -114,5 +145,85 @@ describe('senseWithExamples / nested senses', () => {
     expect(sense.phonetic).toEqual({ g: '/əˈbændən/' })
     expect(sense.meanings[0].meaning.zh).toBe('放弃')
     expect(sense.status).toBe('verified')
+  })
+})
+
+
+describe('normalizePos', () => {
+  it('folds phrase spellings onto one canonical form', () => {
+    expect(normalizePos('phrase')).toBe('phr.')
+    expect(normalizePos('phr')).toBe('phr.')
+    expect(normalizePos('phr.')).toBe('phr.')
+  })
+
+  it('folds missing dots and vt/vi onto the head form', () => {
+    expect(normalizePos('n')).toBe('n.')
+    expect(normalizePos('adj')).toBe('adj.')
+    expect(normalizePos('vt.')).toBe('v.')
+    expect(normalizePos('vi.')).toBe('v.')
+    expect(normalizePos('abbr')).toBe('abbr.')
+  })
+
+  it('keeps unknown spellings untouched', () => {
+    expect(normalizePos('comb. form')).toBe('comb. form')
+    expect(normalizePos('n./v.')).toBe('n./v.')
+  })
+
+  it('passes empty values through', () => {
+    expect(normalizePos('')).toBe('')
+    expect(normalizePos(undefined)).toBeUndefined()
+  })
+})
+
+describe('shard write / cache', () => {
+  const probeEntry = (): GlobalSense => ({
+    meanings: [{ meaning: { zh: '测试' }, sentences: [{ en: 'A test sentence.', role: 'basic' }], pos: 'phrase' }],
+    status: 'llm'
+  })
+
+  // saveGlobalSenses 写源词典（build 层）；发布包由 cidian:build 从它筛出。
+  it('writes compact JSON and canonicalizes pos into the source lexicon', () => {
+    const shard = senseShardPath('x')
+    const backup = fs.readFileSync(shard, 'utf-8')
+    try {
+      const sense = probeEntry()
+      sense.kind = 'word'
+      saveGlobalSenses({ xprobe: sense })
+      const raw = fs.readFileSync(shard, 'utf-8')
+      // 紧凑形态：没有 null,2 缩进产生的换行 + 两空格
+      expect(raw).not.toContain('\n  "')
+      const written = JSON.parse(raw)
+      expect(written.xprobe.kind).toBeUndefined()
+      expect(written.xprobe.meanings[0].pos).toBe('phr.')
+      expect(loadSourceSenses().xprobe.kind).toBe('word')
+      expect(lookupSense('xprobe')).toBeUndefined()
+    } finally {
+      fs.writeFileSync(shard, backup)
+      clearSensesCache()
+    }
+  })
+
+  it('invalidates the heads cache after the publish pack changes', () => {
+    clearSensesCache()
+    const first = loadSenseHeads(5).map(item => item.word)
+    // 同 limit 第二次命中缓存
+    const cached = loadSenseHeads(5).map(item => item.word)
+    expect(cached).toEqual(first)
+
+    // 直接改发布包分片（runtime 层）：落盘后 revision 变化必须让缓存失效
+    const shard = path.join(sensesDirPath(), 'x.json')
+    const backup = fs.readFileSync(shard, 'utf-8')
+    const pack = JSON.parse(backup) as Record<string, GlobalSense>
+    expect(loadGlobalSenses().xprobe).toBeUndefined()
+    try {
+      pack.xprobe = probeEntry()
+      fs.writeFileSync(shard, `${JSON.stringify(pack)}\n`)
+      clearSensesCache()
+      expect(loadGlobalSenses().xprobe).toBeDefined()
+      expect(loadSenseHeads(5)).toHaveLength(5)
+    } finally {
+      fs.writeFileSync(shard, backup)
+      clearSensesCache()
+    }
   })
 })

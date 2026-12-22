@@ -1,7 +1,8 @@
 import fs from 'fs'
 import path from 'path'
-import { ENGLISH_RUNTIME } from '../paths'
+import { ENGLISH_RUNTIME, ENGLISH_SENSES_BUILD, ENGLISH_SENSES_RUNTIME } from '../paths'
 import { entryKindOf } from '../../utils/word-kind'
+import { TtlCache } from '../../utils/ttl-cache'
 import type { CefrLevel, ContentType, EntryKind, TopicCategory } from './types'
 
 /** pending = 待校验；llm = 大模型已校验；verified = 人工已校验 */
@@ -84,20 +85,34 @@ export interface FlatSenseView {
 /** 旧单文件（迁移后可删） */
 const LEGACY_SENSES_PATH = path.join(ENGLISH_RUNTIME, 'senses.json')
 /** 字母分片目录：a.json … z.json + _.json（非字母开头） */
-const SENSES_DIR = path.join(ENGLISH_RUNTIME, 'senses')
+const SENSES_DIR = ENGLISH_SENSES_RUNTIME
+/** 源词典目录（脚本读写）：npm run cidian:build 从它筛出发布包 */
+const SENSES_SOURCE_DIR = ENGLISH_SENSES_BUILD
 
-let cached: Record<string, GlobalSense> | null = null
+let runtimeCached: Record<string, GlobalSense> | null = null
+/** 维护脚本读取完整源词典时的缓存；与 runtime 发布包严格分离 */
+let sourceCached: Record<string, GlobalSense> | null = null
+/** runtime 分片落盘后自增，作为词头缓存键的一部分，使旧结果失效 */
+let sensesRevision = 0
+/** 词头结果缓存：loadSenseHeads 按 revision+limit 命中，避免每次请求重解析分片 */
+const headsCache = new TtlCache<string, Array<{ word: string; sense: GlobalSense }>>(5 * 60_000, 64)
 
 export function sensesFilePath(): string {
-  return fs.existsSync(SENSES_DIR) ? SENSES_DIR : LEGACY_SENSES_PATH
+  return fs.existsSync(SENSES_SOURCE_DIR) ? SENSES_SOURCE_DIR : LEGACY_SENSES_PATH
 }
 
 export function sensesDirPath(): string {
   return SENSES_DIR
 }
 
+export function sensesSourceDirPath(): string {
+  return SENSES_SOURCE_DIR
+}
+
 export function clearSensesCache() {
-  cached = null
+  runtimeCached = null
+  sourceCached = null
+  headsCache.clear()
 }
 
 /** 词 → 分片键：a–z，其它归 _ */
@@ -107,16 +122,17 @@ export function senseShardKey(word: string): string {
   return '_'
 }
 
-export function senseShardPath(shard: string): string {
-  return path.join(SENSES_DIR, `${shard}.json`)
+export function senseShardPath(shard: string, dir: string = SENSES_SOURCE_DIR): string {
+  return path.join(dir, `${shard}.json`)
 }
 
-function listShardFiles(): string[] {
-  if (!fs.existsSync(SENSES_DIR)) return []
+/** 默认列出源词典（build 层）分片；读取运行时发布包时显式传入 sensesDirPath() */
+export function listShardFiles(dir: string = SENSES_SOURCE_DIR): string[] {
+  if (!fs.existsSync(dir)) return []
   return fs
-    .readdirSync(SENSES_DIR)
+    .readdirSync(dir)
     .filter(name => /^[a-z_]\.json$/i.test(name))
-    .map(name => path.join(SENSES_DIR, name))
+    .map(name => path.join(dir, name))
 }
 
 function readShardFile(file: string): Record<string, GlobalSense> {
@@ -132,15 +148,28 @@ function readShardFile(file: string): Record<string, GlobalSense> {
   return out
 }
 
-function writeShardFile(shard: string, entries: Record<string, GlobalSense>) {
-  fs.mkdirSync(SENSES_DIR, { recursive: true })
+/** 按路径读取一个源分片；与运行时发布包读取共用同一套归一逻辑 */
+export function readSourceShardFile(file: string): Record<string, GlobalSense> {
+  return readShardFile(file)
+}
+
+/**
+ * 落盘形态：紧凑 JSON（省 31% 体积）。kind 由拼写现算，pos 归一到规范词性，
+ * 都不必逐条重复存盘。人工维护与脚本读写共用同一套形态。
+ */
+function writeShardFile(shard: string, entries: Record<string, GlobalSense>, dir: string = SENSES_SOURCE_DIR) {
+  fs.mkdirSync(dir, { recursive: true })
   const sorted: Record<string, GlobalSense> = {}
   for (const key of Object.keys(entries).sort()) {
     const entry = normalizeSenseEntry(entries[key])
-    entry.kind = entryKindOf(key)
+    // kind 完全由拼写派生，读取时再算入内存，避免在词典里重复存储。
+    delete entry.kind
+    for (const block of entry.meanings) {
+      if (block.pos) block.pos = normalizePos(block.pos)
+    }
     sorted[key] = entry
   }
-  fs.writeFileSync(senseShardPath(shard), `${JSON.stringify(sorted, null, 2)}\n`)
+  fs.writeFileSync(senseShardPath(shard, dir), `${JSON.stringify(sorted)}\n`)
 }
 
 /** 把旧 senses.json 拆进 senses/*.json；若目录已有分片则跳过 */
@@ -155,10 +184,10 @@ export function migrateSensesToShards(opts: { force?: boolean } = {}): {
     for (const file of existing) {
       words += Object.keys(JSON.parse(fs.readFileSync(file, 'utf-8'))).length
     }
-    return { shards: existing.length, words, from: SENSES_DIR }
+    return { shards: existing.length, words, from: SENSES_SOURCE_DIR }
   }
   if (!fs.existsSync(LEGACY_SENSES_PATH)) {
-    fs.mkdirSync(SENSES_DIR, { recursive: true })
+    fs.mkdirSync(SENSES_SOURCE_DIR, { recursive: true })
     return { shards: 0, words: 0, from: 'empty' }
   }
   const raw = JSON.parse(fs.readFileSync(LEGACY_SENSES_PATH, 'utf-8')) as Record<string, unknown>
@@ -170,7 +199,7 @@ export function migrateSensesToShards(opts: { force?: boolean } = {}): {
     if (!buckets[shard]) buckets[shard] = {}
     buckets[shard][word] = normalizeSenseEntry(value)
   }
-  fs.mkdirSync(SENSES_DIR, { recursive: true })
+  fs.mkdirSync(SENSES_SOURCE_DIR, { recursive: true })
   for (const [shard, entries] of Object.entries(buckets)) {
     writeShardFile(shard, entries)
   }
@@ -184,6 +213,43 @@ export function migrateSensesToShards(opts: { force?: boolean } = {}): {
 
 function trimStr(v: unknown): string {
   return String(v ?? '').trim()
+}
+
+/**
+ * 词性写法归一。词典里同一个词性有 71 种拼法（phr. / phrase / phr、
+ * n / n.、vi. / vt. 各存一份）。词性只用于展示，义项身份由 senseKey 决定，
+ * 因此可以安全折叠到规范形式；未命中的写法原样保留。
+ */
+const POS_CANONICAL: Record<string, string> = {
+  phrase: 'phr.',
+  phr: 'phr.',
+  'ph.': 'phr.',
+  'v.phr.': 'phr. v.',
+  'v. phrase': 'phr. v.',
+  'v.-ing phrase': 'v.-ing',
+  'modal phrase': 'modal v.',
+  'modal phr.': 'modal v.',
+  'prep. phrase': 'prep. phr.',
+  'quantifier phrase': 'quantifier',
+  abbr: 'abbr.',
+  num: 'num.',
+  adj: 'adj.',
+  n: 'n.',
+  'vt.': 'v.',
+  'vi.': 'v.',
+  'suf.': 'suffix',
+  'pref.': 'prefix',
+  int: 'interj.',
+  'expr.': 'interj.',
+  excl: 'interj.',
+  'excl.': 'interj.',
+}
+
+/** 归一词性写法；空值原样返回 */
+export function normalizePos(raw: string | undefined): string | undefined {
+  const value = trimStr(raw)
+  if (!value) return raw
+  return POS_CANONICAL[value] || value
 }
 
 function bilingual(zh?: string, en?: string): BilingualText {
@@ -405,29 +471,36 @@ export function senseWithExamples(
   })
 }
 
-/** 按字母分片顺序只读到够 limit 个词为止，再取字典序前 limit 个。 */
+/**
+ * 按字母分片顺序只读到够 limit 个词为止，再取字典序前 limit 个。
+ *
+ * 结果按 limit 缓存：`/api/vocab/maps/global` 默认 limit=20000，未缓存时每次请求
+ * 都要重解析分片（约 300ms）。落盘后 sensesRevision 自增使缓存失效，
+ * 因此仍保留“小 limit 不读完整目录”的短路，只是不再重复付解析代价。
+ */
 export function loadSenseHeads(limit: number): Array<{ word: string; sense: GlobalSense }> {
   const cap = Math.max(1, limit)
-  const files = listShardFiles().sort((left, right) => path.basename(left).localeCompare(path.basename(right)))
+  const cacheKey = `${sensesRevision}:${cap}`
+  const hit = headsCache.get(cacheKey)
+  if (hit) return hit
+  const files = listShardFiles(SENSES_DIR).sort((left, right) => path.basename(left).localeCompare(path.basename(right)))
   const collected: Record<string, GlobalSense> = {}
   for (const file of files) {
     Object.assign(collected, readShardFile(file))
     if (Object.keys(collected).length >= cap) break
   }
-  return Object.keys(collected)
+  const heads = Object.keys(collected)
     .sort()
     .slice(0, cap)
     .map(word => ({ word, sense: collected[word] }))
+  headsCache.set(cacheKey, heads)
+  return heads
 }
 
 export function loadGlobalSenses(): Record<string, GlobalSense> {
-  if (cached) return cached
+  if (runtimeCached) return runtimeCached
 
-  let files = listShardFiles()
-  if (!files.length && fs.existsSync(LEGACY_SENSES_PATH)) {
-    migrateSensesToShards()
-    files = listShardFiles()
-  }
+  const files = listShardFiles(SENSES_DIR)
 
   const normalized: Record<string, GlobalSense> = {}
   if (files.length) {
@@ -445,8 +518,27 @@ export function loadGlobalSenses(): Record<string, GlobalSense> {
     }
   }
 
-  cached = normalized
-  return cached
+  runtimeCached = normalized
+  return runtimeCached
+}
+
+/**
+ * 读取完整源词典（build 层）。只供离线维护脚本使用；服务端请使用 loadGlobalSenses()，
+ * 它只加载已发布的 runtime 子集，避免把 10 万条源词全部放进运行内存。
+ */
+export function loadSourceSenses(): Record<string, GlobalSense> {
+  if (sourceCached) return sourceCached
+
+  let files = listShardFiles(SENSES_SOURCE_DIR)
+  if (!files.length && fs.existsSync(LEGACY_SENSES_PATH)) {
+    migrateSensesToShards()
+    files = listShardFiles(SENSES_SOURCE_DIR)
+  }
+
+  const normalized: Record<string, GlobalSense> = {}
+  for (const file of files) Object.assign(normalized, readShardFile(file))
+  sourceCached = normalized
+  return sourceCached
 }
 
 function bucketByShard(map: Record<string, GlobalSense>): Record<string, Record<string, GlobalSense>> {
@@ -461,16 +553,30 @@ function bucketByShard(map: Record<string, GlobalSense>): Record<string, Record<
   return buckets
 }
 
-function refreshCache(map: Record<string, GlobalSense>) {
-  const next: Record<string, GlobalSense> = {}
+/**
+ * 落盘后同步缓存。只写部分片时（saveGlobalSenses 传了 changedWords），磁盘上
+ * 其它分片仍是旧内容；若用整个 map 重建缓存，脚本侧「已改但没写盘」的条目
+ * 会被当成已落盘，内存与磁盘就不一致了。因此按落盘过的分片增量合并。
+ */
+function refreshSourceCache(map: Record<string, GlobalSense>, writtenShards: ReadonlySet<string>) {
+  const isFullWrite = writtenShards.size === 0
+  // 未先加载源库就做部分写时，不构造不完整的缓存；下次 loadSourceSenses() 重新读盘。
+  if (!isFullWrite && !sourceCached) return
+  const next: Record<string, GlobalSense> = isFullWrite ? {} : { ...sourceCached }
+  if (!isFullWrite) {
+    for (const word of Object.keys(next)) {
+      if (writtenShards.has(senseShardKey(word))) delete next[word]
+    }
+  }
   for (const [key, value] of Object.entries(map)) {
     const word = key.trim().toLowerCase()
     if (!word) continue
+    if (!isFullWrite && !writtenShards.has(senseShardKey(word))) continue
     const entry = normalizeSenseEntry(value)
     entry.kind = entryKindOf(word)
     next[word] = entry
   }
-  cached = next
+  sourceCached = next
 }
 
 /** 整库落盘到字母分片；可选只写部分片（传入片键 a–z/_ 或单词） */
@@ -490,7 +596,8 @@ export function saveGlobalSenses(map: Record<string, GlobalSense>, onlyShardsOrW
   for (const shard of shardSet) {
     writeShardFile(shard, buckets[shard] || {})
   }
-  refreshCache(map)
+  // 传了 onlyShardsOrWords 才算部分写；空集合表示整库重写
+  refreshSourceCache(map, onlyShardsOrWords ? shardSet : new Set<string>())
 }
 
 /** 只重写变更过的字母分片（LLM 校验落盘用） */
@@ -498,8 +605,23 @@ export function saveGlobalSenseShards(map: Record<string, GlobalSense>, changedW
   saveGlobalSenses(map, changedWords)
 }
 
+/** 写入已分桶的 runtime 发布包分片，并让运行时缓存与词头缓存立即失效。 */
+export function saveRuntimeShards(buckets: Record<string, Record<string, GlobalSense>>) {
+  for (const [shard, entries] of Object.entries(buckets)) {
+    writeShardFile(shard, entries, SENSES_DIR)
+  }
+  runtimeCached = null
+  sensesRevision += 1
+  headsCache.clear()
+}
+
 export function lookupSense(word: string): GlobalSense | undefined {
   return loadGlobalSenses()[word.trim().toLowerCase()]
+}
+
+/** 离线脚本按词查完整源词典；服务端按词查运行时词典请使用 lookupSense()。 */
+export function lookupSourceSense(word: string): GlobalSense | undefined {
+  return loadSourceSenses()[word.trim().toLowerCase()]
 }
 
 export function lookupSenseFlat(word: string): FlatSenseView | undefined {

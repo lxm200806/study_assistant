@@ -1,34 +1,9 @@
-# 全局词典（字母分片）
+# 英文运行时词典发布包
 
-```text
-senses/
-  a.json
-  b.json
-  …
-  z.json
-  _.json   # 非 a–z 开头（若有）
-```
+本目录由 `cd server && npm run cidian:build` 自动生成，请勿手工修改。
+完整词典源在 `server/data/build/english/senses/`。
 
-日常通过 `loadGlobalSenses` / 校验脚本读写即可，不必手改多个文件。  
-LLM 校验落盘只会重写变更过的字母分片。
-
-所有词条都带 `kind` 字段：`word`（单词）或 `phrase`（含空白的短语）。
-从 SQLite 词典全量补录：
-
-```bash
-cd server
-npm run cidian:daoru-sqlite            # 导入 words 表全部词条并补齐 kind
-npm run cidian:daoru-sqlite -- --dry-run
-```
-
-## 补录词书独有词
-
-全局图鉴直接读取本词典；所有词书里的有效词条都应补录到这里，词书独有的 OCR 碎片、标题和残句不收录。
-
-```bash
-cd server
-npm run cidian:bique                 # LLM 分类缺失词，输出分类报告
-npm run cidian:bique -- --write      # 对有效词条生成释义/音标/例句/主题/级别并写入分片
-```
-
-分类报告在 `server/tmp/zhiyu-missing-classification.json`，可在 `--write` 前人工调整。
+- 只包含 books、units、heteronyms 实际引用的词条，供服务端请求时加载。
+- 生成时使用紧凑 JSON，`kind` 在读取时由拼写规则计算。
+- 服务端通过 `loadGlobalSenses()` / `lookupSense()` / `loadSenseHeads()` 读取本目录。
+- 修改源词典或词书引用后，重新运行 `npm run cidian:build` 并提交本目录变更。

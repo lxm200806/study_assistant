@@ -23,7 +23,7 @@ import {
   asFlatSense,
   clearSensesCache,
   isLexiconSettled,
-  loadGlobalSenses,
+  loadSourceSenses,
   missingLexiconFields,
   saveGlobalSenseShards,
   saveGlobalSenses,
@@ -93,7 +93,7 @@ async function runLlmVerify(opts: {
   }
 
   clearSensesCache()
-  const lexicon = loadGlobalSenses()
+  const lexicon = loadSourceSenses()
   let pendingWords = Object.keys(lexicon)
     .sort()
     .filter(w => !isLexiconSettled(lexicon[w]))
@@ -283,7 +283,7 @@ async function runLlmVerify(opts: {
 
 function reportPending(limit: number) {
   clearSensesCache()
-  const lexicon = loadGlobalSenses()
+  const lexicon = loadSourceSenses()
   const words = Object.keys(lexicon).sort()
 
   const pending: Array<{ word: string; missing: string[]; entry: GlobalSense }> = []
@@ -347,7 +347,7 @@ function reportPending(limit: number) {
 
 function markVerified(markWords: string[]) {
   clearSensesCache()
-  const lexicon = loadGlobalSenses()
+  const lexicon = loadSourceSenses()
   let n = 0
   for (const w of markWords) {
     const key = w.trim().toLowerCase()

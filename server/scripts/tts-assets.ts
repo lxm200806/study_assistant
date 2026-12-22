@@ -1,7 +1,7 @@
 import 'dotenv/config'
 import fs from 'node:fs'
 import path from 'node:path'
-import { loadGlobalSenses, sensesDirPath } from '../src/data/vocabulary/senses'
+import { loadSourceSenses, sensesSourceDirPath } from '../src/data/vocabulary/senses'
 import { loadHeteronyms } from '../src/data/vocabulary/heteronyms'
 import {
   ASSET_EXAMPLE_MAX_CHARS,
@@ -340,7 +340,7 @@ function buildSources(): {
   unsupportedWords: Array<{ word: string; reason: string }>
   unsupportedExamples: Array<{ text: string; reason: string }>
 } {
-  const senses = loadGlobalSenses()
+  const senses = loadSourceSenses()
   const words: WordItem[] = []
   const unsupportedWords: Array<{ word: string; reason: string }> = []
   const exampleMap = new Map<string, ExampleItem>()
@@ -428,11 +428,11 @@ async function main(): Promise<void> {
     )
   }
 
-  const senses = loadGlobalSenses()
+  const senses = loadSourceSenses()
   const dictionary = Object.keys(senses)
     .map(word => word.trim().toLowerCase())
     .sort()
-  if (!dictionary.length) throw new Error(`词典为空：${sensesDirPath()}`)
+  if (!dictionary.length) throw new Error(`词典为空：${sensesSourceDirPath()}`)
 
   if (options.words) {
     const dictionarySet = new Set(dictionary)
@@ -737,7 +737,7 @@ async function main(): Promise<void> {
     note: '目录是权威来源；本文件每次运行后重建。',
     updatedAt: new Date().toISOString(),
     profile,
-    source: sensesDirPath(),
+    source: sensesSourceDirPath(),
     assetDir: options.assetDir,
     profileDir,
     counts: {

@@ -15,7 +15,7 @@ import { isWeakTopic, normalizeTopic } from '../../src/data/taxonomy'
 import {
   asFlatSense,
   buildSenseFromFlat,
-  lookupSense,
+  lookupSourceSense,
   normalizeSenseEntry,
   type FlatSenseView,
   type GlobalSense
@@ -142,7 +142,7 @@ export function enrichWordFromAtlas(
 
   // 显式传入（测试/覆盖）优先于全局词典
   const fromArg = resolveFlatLexicon(lexiconEntry)
-  const fromFile = lookupSense(word.word)
+  const fromFile = lookupSourceSense(word.word)
   const entry = fromArg || (fromFile ? asFlatSense(fromFile) : undefined)
   if (!entry) {
     syncLegacyExampleFields(word)
@@ -219,7 +219,7 @@ export function enrichBookWords(words: WordData[]): EnrichStats {
   }
 
   for (const word of words) {
-    const result = enrichWordFromAtlas(word, lookupSense(word.word))
+    const result = enrichWordFromAtlas(word, lookupSourceSense(word.word))
     if (result.basicEnsured) stats.basicEnsured += 1
     if (result.hit) stats.atlasHits += 1
     if (result.examAdded) stats.examAdded += 1

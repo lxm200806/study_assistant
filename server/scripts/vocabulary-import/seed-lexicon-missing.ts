@@ -15,7 +15,7 @@ import { ENGLISH_BUILD, ENGLISH_RUNTIME } from '../../src/data/paths'
 import {
   buildSenseFromFlat,
   clearSensesCache,
-  loadGlobalSenses,
+  loadSourceSenses,
   saveGlobalSenses,
   sensesFilePath
 } from '../../src/data/vocabulary/senses'
@@ -149,7 +149,7 @@ function main() {
   }
 
   clearSensesCache()
-  const lexicon = loadGlobalSenses()
+  const lexicon = loadSourceSenses()
   fs.mkdirSync(REPORT_DIR, { recursive: true })
 
   for (const code of codes) {

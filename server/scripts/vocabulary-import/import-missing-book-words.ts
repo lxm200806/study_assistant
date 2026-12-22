@@ -18,7 +18,7 @@ import dotenv from 'dotenv'
 import { BOOKS_DIR } from './book-lexicon-paths'
 import {
   clearSensesCache,
-  loadGlobalSenses,
+  loadSourceSenses,
   normalizeSenseEntry,
   saveGlobalSenseShards,
   sensesFilePath,
@@ -210,7 +210,7 @@ async function mapPool<T>(
 
 async function enrichAndWrite(valid: MissingWord[], concurrency: number, limit: number) {
   clearSensesCache()
-  const lexicon = loadGlobalSenses()
+  const lexicon = loadSourceSenses()
   const targets = valid.filter(item => !lexicon[item.word]).slice(0, limit > 0 ? limit : undefined)
   const failures: Array<{ word: string; error: string }> = []
   const dirty = new Set<string>()
@@ -255,7 +255,7 @@ async function main() {
   const limit = limitArg >= 0 ? Math.max(0, Number(args[limitArg + 1]) || 0) : 0
 
   clearSensesCache()
-  const lexicon = loadGlobalSenses()
+  const lexicon = loadSourceSenses()
   const bookWords = collectBookWords()
   const missing = [...bookWords.entries()]
     .filter(([word]) => !lexicon[word])
