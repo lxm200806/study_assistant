@@ -65,11 +65,92 @@ export interface WordPronunciation {
   phonemes?: PhonemeAudio[]
 }
 
+// ── 词书全字段扩展（merge_enrichment 透传，服务端超集响应） ──
+
+export interface WordMeaningEntry {
+  pos?: string
+  zh?: string
+  en?: string | null
+}
+
+export interface WordExampleEntry {
+  en: string
+  zh?: string
+  role?: string
+  source?: string
+}
+
+export interface WordPhonetic {
+  /** 英式整词音标 */
+  uk?: string
+  /** 美式整词音标 */
+  us?: string
+  /** 词典源完整 IPA 串（可能含多变体） */
+  g?: string
+}
+
+export interface WordFreqSource {
+  rank?: number
+  count?: number
+}
+
+export interface WordFreq {
+  /** 采用排名（subtlex → norvig → google 优先链） */
+  rank?: number
+  /** 频率带：1–5 / phrase / unranked */
+  band?: string
+  subtlex?: WordFreqSource
+  google10k?: WordFreqSource
+  google20k?: WordFreqSource
+  norvig?: WordFreqSource
+  openepdRarity?: number
+}
+
+/** all_words 音频库相对路径（voice 分目录，供真人音频包部署，非当前 flat 包）。 */
+export interface WordAudioPaths {
+  us?: string
+  uk?: string
+  usV9?: string
+  ukV9?: string
+  splitUs?: string
+  splitUk?: string
+  cn?: string
+  shagua?: string
+}
+
 export interface WordEnrichment {
   wordForms?: WordFormGroup[]
   phrases?: WordPhrase[]
-  syllables?: WordSyllables
-  pronunciation?: WordPronunciation
+  syllables?: WordSyllables | null
+  pronunciation?: WordPronunciation | null
+  // ── 词书全字段扩展 ──
+  display?: string
+  /** 收录该词的词书 code 列表 */
+  bookCodes?: string[]
+  /** 词书自带级别（A1/CET-4/小学三上…） */
+  bookLevels?: string[]
+  meanings?: WordMeaningEntry[]
+  pos?: string[]
+  meaningZh?: string
+  meaningEn?: string
+  meaningEnSource?: string
+  phonetic?: WordPhonetic
+  /** 音节类型（closed/open/r-controlled…，来自 syllable bank） */
+  syllableTypes?: string[]
+  syllablePattern?: string
+  examples?: WordExampleEntry[]
+  /** 词源记忆法（superwords y_story） */
+  story?: string
+  /** CEFR 级别（senses） */
+  level?: string
+  topic?: string
+  freq?: WordFreq
+  lemma?: string
+  family?: string
+  familyRelation?: string
+  audio?: WordAudioPaths
+  /** 各字段来源（senses/superwords/imsingee/pyphen…） */
+  provenance?: Record<string, string>
 }
 
 export interface WordFormGroupView extends WordFormGroup {
@@ -78,6 +159,14 @@ export interface WordFormGroupView extends WordFormGroup {
 
 export interface WordEnrichmentView {
   wordForms: WordFormGroupView[]
+  phrases: WordPhrase[]
+  syllables: WordSyllables | null
+  pronunciation: WordPronunciation | null
+}
+
+/** /vocab/enrichment/:word 响应：完整词条超集，四个视图键恒在（旧客户端兼容）。 */
+export interface WordEnrichmentFullView extends WordEnrichment {
+  wordForms: WordFormGroup[]
   phrases: WordPhrase[]
   syllables: WordSyllables | null
   pronunciation: WordPronunciation | null
@@ -170,4 +259,21 @@ export function toWordEnrichmentView(entry: WordEnrichment | undefined): WordEnr
   const pronunciation = entry.pronunciation || null
   if (!wordForms.length && !phrases.length && !syllables && !pronunciation) return null
   return { wordForms, phrases, syllables, pronunciation }
+}
+
+/**
+ * 完整词条视图：旧契约四字段恒在（缺省补空），新字段（meaningZh/examples/freq…）
+ * 原样透传。接口用它替代 toWordEnrichmentView，响应为旧视图的超集。
+ */
+export function toWordEnrichmentFullView(
+  entry: WordEnrichment | undefined | null
+): WordEnrichmentFullView | null {
+  if (!entry) return null
+  return {
+    ...entry,
+    wordForms: entry.wordForms ?? [],
+    phrases: entry.phrases ?? [],
+    syllables: entry.syllables ?? null,
+    pronunciation: entry.pronunciation ?? null
+  }
 }

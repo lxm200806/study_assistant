@@ -124,6 +124,7 @@ model Learner {
   typingModeStats     TypingModeStat[]
   typingSessions      TypingSessionLog[]
   dailyWordReviews    DailyWordReview[]
+  vstSessions         VstSession[]
   wordScores          WordScore[]
 
   @@index([accountId])
@@ -678,6 +679,41 @@ model TypingSessionLog {
 
   @@index([learnerId, date])
   @@map("zy_log_typing_session_log")
+}
+
+/// 词汇量测试（VST）会话：经典每带 8 题×5 带＝40 题，或 CAT 从 band3 自适应（≤30 题）。
+/// questions/answers/radar 为 Json（题序、逐题作答、分带正确率）；
+/// 逐题流水落 TrainingRecord(type='vst')，词级掌握落 VocabularyStat(type='vst')。
+model VstSession {
+  id            String    @id @default(uuid())
+  learnerId     String    @map("learner_id")
+  /// listening＝听音选义 / reading＝见词选义
+  mode          String
+  /// classic＝固定 40 题 / cat＝band3 起步升降带
+  flow          String
+  /// active / completed
+  status        String    @default("active")
+  /// 题数上限：classic 40 / cat 30
+  total         Int       @default(0)
+  /// CAT 当前带（classic 不用，恒 0）
+  currentBand   Int       @map("current_band") @default(0)
+  /// CAT 连错计数（≥2 结束）
+  wrongStreak   Int       @default(0) @map("wrong_streak")
+  answeredCount Int       @default(0) @map("answered_count")
+  questions     Json      @default("[]")
+  answers       Json      @default("[]")
+  /// 总词汇量估计＝Σ(带词数×带答对率)
+  score         Int       @default(0)
+  /// 分带雷达：{score, bands:[{band,size,asked,correct,acc,contribution}]}
+  radar         Json      @default("{}")
+  finishedAt    DateTime? @map("finished_at")
+  createdAt     DateTime  @default(now()) @map("created_at")
+  updatedAt     DateTime  @updatedAt @map("updated_at")
+
+  learner Learner @relation(fields: [learnerId], references: [id], onDelete: Cascade)
+
+  @@index([learnerId, createdAt])
+  @@map("zy_log_vst_session")
 }
 
 // 会员套餐：价格和时长在数据库维护，便于运营调整。

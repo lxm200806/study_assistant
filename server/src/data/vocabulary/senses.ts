@@ -781,6 +781,17 @@ export function loadSourceSenses(): Record<string, GlobalSense> {
   return sourceCached
 }
 
+/**
+ * 从指定的 build 风格分片目录读取词典（如 senses_export），不使用默认完整词典缓存。
+ * 目录需包含 words/、phrases/，可选 letters/ 与 phonics/。
+ */
+export function loadSensesFromDirectory(dir: string): Record<string, GlobalSense> {
+  const files = listShardFiles(dir)
+  const normalized: Record<string, GlobalSense> = {}
+  for (const file of files) Object.assign(normalized, readShardFile(file))
+  return normalized
+}
+
 /** 全量或增量落盘到分类源分片；写入后让源缓存失效，下次读取重新汇总分类目录。 */
 export function saveGlobalSenses(
   map: Record<string, GlobalSense>,

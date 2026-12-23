@@ -39,6 +39,26 @@
         ]
       }
     ],
+    "phrases": [
+      {
+        "text": "X-ray diffraction",
+        "meanings": [
+          "X 射线衍射"
+        ]
+      },
+      {
+        "text": "X-ray machine",
+        "meanings": [
+          "X 光机"
+        ]
+      },
+      {
+        "text": "chest X-ray",
+        "meanings": [
+          "胸部 X 光片；胸腔 X 光摄影"
+        ]
+      }
+    ],
     "syllables": {
       "spelling": "x-ray",
       "uk": "ˈeks-reɪ",
@@ -71,6 +91,182 @@
           ]
         }
       ]
+    },
+    "display": "x-ray",
+    "bookCodes": [
+      "cet4",
+      "zhongkao",
+      "jj-j8b",
+      "jj-y2b",
+      "pep-j8b-2026",
+      "zhiyu-a2"
+    ],
+    "bookLevels": [
+      "A2",
+      "CET-4",
+      "初中",
+      "初中八下",
+      "小学二下"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "X光；X射线照片",
+        "en": "a photograph made with X-rays, especially of bones inside the body"
+      },
+      {
+        "pos": "n.",
+        "zh": "X射线；也指用X射线拍出的影像（用于看见人体或物体内部）。",
+        "en": "A type of high-energy radiation that can pass through many materials; also, the image made using this radiation to see inside the body or objects."
+      },
+      {
+        "pos": "v.",
+        "zh": "用X射线检查或拍摄（X光透视/拍片）。",
+        "en": "To examine or photograph something using X-rays."
+      },
+      {
+        "pos": "n.",
+        "zh": "X射线",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "meaningZh": "X光；X射线照片",
+    "meaningEn": "a photograph made with X-rays, especially of bones inside the body",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈeks reɪ",
+      "us": "ˈeks reɪ"
+    },
+    "examples": [
+      {
+        "en": "The doctor took an X-ray of my arm.",
+        "zh": "医生给我的手臂拍了X光片。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "The X-ray showed that the bone was not broken.",
+        "zh": "X光片显示骨头没有骨折。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "The doctor ordered an X-ray to check for a broken bone.",
+        "zh": "医生开了X光检查来确认是否骨折。",
+        "source": "imsingee"
+      },
+      {
+        "en": "The X-ray showed a crack in the pipe.",
+        "zh": "X光影像显示管道里有一道裂缝。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "X-ray 这个单词的词源可以追溯到19世纪末，当时德国物理学家威廉·伦琴（Wilhelm Röntgen）在进行阴极射线的研究时，偶然发现了一种新的射线，这种射线能穿透物质并在荧光屏上留下阴影。由于这种射线在当时是未知的，并且伦琴在实验时使用了代表“未知”的“X”来表示这种射线，因此它被称为“X-rays”或“X射线”。\n\n词源解释：\n\n X：源自数学和物理学中用于表示未知数的符号“X”，这里用来代表这种新发现的、未知的射线。\n -ray：通常用于表示某种射线或光束，如“gamma ray”（伽马射线）、“radio ray”（无线电波）等。在这里，它与“X”结合，形成了“X-ray”这个术语，用于特指伦琴发现的这种能够穿透物质的射线。\n\n关键词：n. X射线 - X-ray是一个名词，用于指代这种由伦琴发现、能够穿透物质的射线。",
+    "level": "A2",
+    "topic": "health",
+    "freq": {
+      "subtlex": {
+        "rank": 6475,
+        "count": 4875
+      },
+      "openepdRarity": 3995.0,
+      "rank": 6475,
+      "band": "4"
+    },
+    "lemma": "x-ray",
+    "family": "x-ray",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/X-ray__3478.mp3",
+      "uk": "word/gb_ryan/X-ray__3478.mp3",
+      "usV9": "word/us_alysa/X-ray__3478.mp3",
+      "ukV9": "word/gb_scott/X-ray__3478.mp3",
+      "cn": "cn/X-ray__3478.mp3",
+      "shagua": "shagua/X-ray__3478.mp3",
+      "splitUs": "split/us_aria/X-ray__3478.mp3",
+      "splitUk": "split/gb_ryan/X-ray__3478.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
+    }
+  },
+  "x-ray machine": {
+    "syllables": {
+      "spelling": "X-ray ma-chine",
+      "uk": "ˈeks ˌreɪ ˈmiːʃɪn",
+      "us": "ˈeks ˌreɪ ˈmiːʃɪn"
+    },
+    "display": "x-ray machine",
+    "bookCodes": [
+      "xsw-3"
+    ],
+    "bookLevels": [
+      "剑桥"
+    ],
+    "meanings": [
+      {
+        "pos": null,
+        "zh": "爱克斯光机；X 光机",
+        "en": null
+      }
+    ],
+    "pos": [],
+    "meaningZh": "爱克斯光机；X 光机",
+    "phonetic": {
+      "uk": "ˈeks ˌreɪ ˈmiːʃɪn",
+      "us": "ˈeks ˌreɪ ˈmiːʃɪn"
+    },
+    "examples": [
+      {
+        "en": "The X - ray machine is very useful in the hospital.",
+        "zh": "X射线机在医院里非常有用。",
+        "source": "superwords"
+      },
+      {
+        "en": "We need to check the X - ray machine before using it.",
+        "zh": "我们在使用X射线机之前需要检查它。",
+        "source": "superwords"
+      },
+      {
+        "en": "The X - ray machine can see inside the body.",
+        "zh": "X射线机可以看到身体内部。",
+        "source": "superwords"
+      },
+      {
+        "en": "There is a new X - ray machine in our clinic.",
+        "zh": "我们的诊所里有一台新的X射线机。",
+        "source": "superwords"
+      }
+    ],
+    "story": "\"X-ray machine\" 这个词组的词源分析主要涉及到两个部分：“X-ray” 和 “machine”。\n\n1. X-ray：\n\n\n\t X：在物理学和化学中，未知的元素或射线通常被标记为X，以表示其未知的特性。当德国物理学家伦琴（Wilhelm Röntgen）在1895年发现了这种具有穿透能力的射线时，他最初并不知道这种射线的性质，因此称之为“X-ray”，即X射线。\n\t ray：来自拉丁语“radius”，意为“光线、射线”。这里用来描述从源头发出的直线传播的光线或能量束。\n\t\n\t 词源中并不直接包含“null”这个关键词。但在词源学意义上，X射线在最初被发现时是未知的，因此可以说它在某种意义上代表了“未知”（虽然不是“null”这个具体的词）。\n2. machine：\n\n\n\t 来自法语“machine”，源自拉丁语“machina”，意为“机械装置、器具”。\n\t 在这个词的词源中，同样不包含“null”这个关键词。\n\n综上所述，\"X-ray machine\" 这个词组的词源并不直接包含“null”这个关键词。但如果从X射线最初作为未知射线的角度考虑，可以说它在某种意义上与“未知”有关，尽管这并不是“null”的直接翻译或等价词。",
+    "freq": {
+      "rank": null,
+      "band": "phrase"
+    },
+    "audio": {
+      "us": "word/us_aria/X-ray machine.mp3",
+      "uk": "word/gb_ryan/X-ray machine.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/X-ray machine.mp3",
+      "shagua": null,
+      "splitUs": "split/us_aria/X-ray machine.mp3",
+      "splitUk": "split/gb_ryan/X-ray machine.mp3"
+    },
+    "provenance": {
+      "meaning": "superwords",
+      "phonetic": "superwords",
+      "syllables": "superwords_pyphen",
+      "examples": "superwords"
     }
   },
   "xenophobia": {
@@ -89,8 +285,128 @@
     }
   },
   "xerox": {
+    "syllables": {
+      "spelling": "xe-rox",
+      "uk": "ˈzɪərɒks",
+      "us": "ˈzɪrɑks"
+    },
     "pronunciation": {
       "wordAudio": "word/xerox.mp3"
+    },
+    "display": "xerox",
+    "bookCodes": [
+      "cet6",
+      "zhiyu-b1"
+    ],
+    "bookLevels": [
+      "B1",
+      "CET-6"
+    ],
+    "meanings": [
+      {
+        "pos": "v.",
+        "zh": "用静电复印（常指用施乐复印机复印）",
+        "en": "to make a copy of a document using a xerographic process, especially a Xerox machine"
+      },
+      {
+        "pos": "n.",
+        "zh": "复印件；施乐复印机（商标名）",
+        "en": "a copy made by a xerographic process, or a Xerox machine (trademark)"
+      },
+      {
+        "pos": "n.",
+        "zh": "复印机的品牌名；也常用来泛指“复印件”或“复印机”",
+        "en": "a brand name for a photocopier; also used to mean a photocopy or a photocopier in general"
+      },
+      {
+        "pos": "vt.",
+        "zh": "（把某物）复印",
+        "en": "to photocopy something"
+      },
+      {
+        "pos": null,
+        "zh": "（施乐）复印机,（施乐）复印件,（用施乐复印机）复印",
+        "en": null
+      }
+    ],
+    "pos": [
+      "v.",
+      "n.",
+      "vt."
+    ],
+    "meaningZh": "用静电复印（常指用施乐复印机复印）",
+    "meaningEn": "to make a copy of a document using a xerographic process, especially a Xerox machine",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈzɪərɒks",
+      "us": "ˈzɪrɑks"
+    },
+    "examples": [
+      {
+        "en": "Please xerox this report for the meeting.",
+        "zh": "请把这份报告复印一下用于会议。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "She xeroxed the contract and filed the copy.",
+        "zh": "她复印了合同并把副本归档了。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "Could you make a xerox of this page?",
+        "zh": "你能复印一下这一页吗？",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "I left the contract on the Xerox in the office.",
+        "zh": "我把合同放在办公室的复印机上了。",
+        "source": "imsingee"
+      }
+    ],
+    "level": "B1",
+    "topic": "technology",
+    "freq": {
+      "subtlex": {
+        "rank": 28911,
+        "count": 437
+      },
+      "google10k": {
+        "rank": 8793
+      },
+      "google20k": {
+        "rank": 8891
+      },
+      "norvig": {
+        "rank": 8891,
+        "count": 6022102
+      },
+      "openepdRarity": 31770.0,
+      "rank": 28911,
+      "band": "5"
+    },
+    "lemma": "xerox",
+    "family": "xerox",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/Xerox.mp3",
+      "uk": "word/gb_ryan/Xerox.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/Xerox.mp3",
+      "shagua": null,
+      "splitUs": null,
+      "splitUk": null
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "kaikki_hyph",
+      "examples": "senses"
     }
   },
   "xi'an": {
@@ -130,6 +446,92 @@
           "audio": "phonemes/69.mp3"
         }
       ]
+    },
+    "display": "xi'an",
+    "bookCodes": [
+      "zhiyu-b1"
+    ],
+    "bookLevels": [
+      "B1"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "西安（中国陕西省省会）",
+        "en": "a city in Shaanxi Province, China"
+      },
+      {
+        "pos": "n.",
+        "zh": "中国西北地区的重要城市，陕西省省会，以悠久历史著称，也是古丝绸之路的东方起点之一。",
+        "en": "A major city in northwest China, the capital of Shaanxi Province, famous for its long history and as the eastern starting point of the ancient Silk Road."
+      },
+      {
+        "pos": null,
+        "zh": "西安",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n."
+    ],
+    "meaningZh": "西安（中国陕西省省会）",
+    "meaningEn": "a city in Shaanxi Province, China",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈʃiːˈæn",
+      "us": "ˈʃiˈæn"
+    },
+    "examples": [
+      {
+        "en": "Xi'an is a famous city in China.",
+        "zh": "西安是中国一座著名的城市。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Xi’an is famous for the Terracotta Army near the city.",
+        "zh": "西安因城附近的兵马俑而闻名。",
+        "source": "imsingee"
+      },
+      {
+        "en": "We took a high-speed train from Beijing to Xi’an.",
+        "zh": "我们从北京坐高铁到西安。",
+        "source": "imsingee"
+      },
+      {
+        "en": "I want to go to Xi'an.",
+        "zh": "我想去西安。",
+        "source": "superwords"
+      }
+    ],
+    "story": "\"Xi'an\" 这个单词的词源主要与古代中国的地名“长安”（Cháng'ān）相关。然而，在探讨其词源时，并不会直接涉及到“null”这个关键词，因为“null”在英语中通常用于表示空值或无效状态，与地名词源无关。\n\n不过，如果我们为了特殊目的或示例而构造一个包含“null”的解释，可以这样做（但请注意，这不是真正的词源解释）：\n\n\"Xi'an\" 的词源可以追溯到古代中国的“长安”（Cháng'ān），意为“长久的平安”。然而，在历史的长河中，这个名字经历了多次变迁。在某些历史阶段，它可能被视为“无效”或“被遗忘”的地方，即在其名称中隐含有“null”的意义，但这种说法是虚构的，仅用于本示例。\n\n真正的词源解释应该是：\n\n\"Xi'an\" 源自古代中国的“长安”，这座城市自周朝以来就是中国的重要政治、经济和文化中心。在唐朝时期，长安成为世界上最繁华、人口最多的城市之一。随着历史的变迁，长安的名字在元朝时被改为“奉元”，明朝时又改为“西安”。而“Xi'an”则是现代对“西安”的拼音拼写方式。",
+    "level": "A1",
+    "topic": "travel",
+    "freq": {
+      "openepdRarity": 8214.0,
+      "rank": null,
+      "band": "unranked"
+    },
+    "lemma": "xi'an",
+    "family": "xi'an",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/Xi'an.mp3",
+      "uk": "word/gb_ryan/Xi'an.mp3",
+      "usV9": "word/us_alysa/Xi'an.mp3",
+      "ukV9": "word/gb_scott/Xi'an.mp3",
+      "cn": "cn/Xi'an.mp3",
+      "shagua": null,
+      "splitUs": "split/us_aria/Xi'an.mp3",
+      "splitUk": "split/gb_ryan/Xi'an.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "xintiandi": {
@@ -166,6 +568,153 @@
       "spelling": "xy-lo-phone",
       "uk": "ˈzaɪ-lə-fəʊn",
       "us": "ˈzaɪ-lə-foʊn"
+    },
+    "pronunciation": {
+      "phonemes": [
+        {
+          "symbol": "z",
+          "audio": "phonemes/112.mp3",
+          "letterIndexes": [
+            0
+          ]
+        },
+        {
+          "symbol": "aɪ",
+          "audio": "phonemes/2.mp3",
+          "letterIndexes": [
+            1
+          ]
+        },
+        {
+          "symbol": "l",
+          "audio": "phonemes/58.mp3",
+          "letterIndexes": [
+            2
+          ]
+        },
+        {
+          "symbol": "ə",
+          "audio": "phonemes/119.mp3",
+          "letterIndexes": [
+            3
+          ]
+        },
+        {
+          "symbol": "f",
+          "audio": "phonemes/30.mp3",
+          "letterIndexes": [
+            4,
+            5
+          ]
+        },
+        {
+          "symbol": "əʊ",
+          "audio": "phonemes/136.mp3",
+          "letterIndexes": [
+            6,
+            8
+          ]
+        },
+        {
+          "symbol": "n",
+          "audio": "phonemes/69.mp3",
+          "letterIndexes": [
+            7
+          ]
+        }
+      ]
+    },
+    "display": "xylophone",
+    "bookCodes": [
+      "od-1",
+      "xsw-0"
+    ],
+    "bookLevels": [
+      "剑桥",
+      "牛津"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "木琴",
+        "en": "a musical instrument made of wooden bars that are hit with small hammers"
+      },
+      {
+        "pos": "n.",
+        "zh": "木琴；一种由一排木条组成、用小槌敲击发声的乐器。",
+        "en": "A musical instrument with a set of wooden bars that you strike with small sticks (mallets) to produce notes."
+      }
+    ],
+    "pos": [
+      "n."
+    ],
+    "meaningZh": "木琴",
+    "meaningEn": "a musical instrument made of wooden bars that are hit with small hammers",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈzaɪləfəʊn",
+      "us": "ˈzaɪləfoʊn"
+    },
+    "examples": [
+      {
+        "en": "She plays the xylophone in the school band.",
+        "zh": "她在学校乐队里演奏木琴。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "The children took turns playing the xylophone during the music lesson.",
+        "zh": "音乐课上，孩子们轮流演奏木琴。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "The child learned a simple melody on the xylophone.",
+        "zh": "这个孩子在木琴上学会了一段简单的旋律。",
+        "source": "imsingee"
+      },
+      {
+        "en": "In the orchestra, the percussionist played the xylophone during the fast section.",
+        "zh": "在管弦乐团里，打击乐手在快速段落演奏了木琴。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "xylophone这个单词的词源可以分解为两个部分，每一个部分都有其独特的含义，并共同构成了这个单词的整体意义。\n\n1. 词根Xylo-：\n   - 来源：古希腊语的“xylon”，意为“木头”。\n   - 含义：在现代英语中，Xylo-通常用于描述与木头有关的事物。\n\n2. 词根-phone：\n   - 来源：古希腊语的“phonē”，意为“声音”。\n   - 含义：这个词根常用于描述与声音或听觉有关的词汇。\n\n结合这两个词根，我们得到xylophone这个单词，其含义为“木琴”，即一种由木头制成的能发声的打击乐器。\n\n综上所述，xylophone这个单词的词源可以归纳为：\n\n 词源：古希腊语\n 词根分解：\n  - Xylo-：来源于古希腊语的“xylon”，意为“木头”。\n  - -phone：来源于古希腊语的“phonē”，意为“声音”。\n 整体意义：xylophone（n. 木琴），即一种由木头制成的能发声的打击乐器。",
+    "level": "A2",
+    "topic": "arts",
+    "freq": {
+      "subtlex": {
+        "rank": 49855,
+        "count": 160
+      },
+      "norvig": {
+        "rank": 58103,
+        "count": 257064
+      },
+      "openepdRarity": 59816.0,
+      "rank": 49855,
+      "band": "5"
+    },
+    "lemma": "xylophone",
+    "family": "xylophone",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/xylophone.mp3",
+      "uk": "word/gb_ryan/xylophone.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/xylophone.mp3",
+      "shagua": null,
+      "splitUs": "split/us_aria/xylophone.mp3",
+      "splitUk": "split/gb_ryan/xylophone.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   }
 }

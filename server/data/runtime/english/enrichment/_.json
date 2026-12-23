@@ -118,6 +118,103 @@
       "us": "ˈθɜːrti fɜːrst"
     }
   },
+  "3d": {
+    "syllables": {
+      "spelling": "3d",
+      "uk": "θriː diː",
+      "us": "θriː diː"
+    },
+    "pronunciation": {
+      "phonemes": [
+        {
+          "symbol": "d",
+          "audio": "phonemes/10.mp3",
+          "letterIndexes": [
+            1
+          ]
+        }
+      ]
+    },
+    "display": "3d",
+    "bookCodes": [
+      "pep-j9a-2026"
+    ],
+    "bookLevels": [
+      "初中九上"
+    ],
+    "meanings": [
+      {
+        "pos": "adj.",
+        "zh": "三维的；立体的",
+        "en": "having three dimensions; appearing to have depth as well as height and width"
+      }
+    ],
+    "pos": [
+      "adj."
+    ],
+    "meaningZh": "三维的；立体的",
+    "meaningEn": "having three dimensions; appearing to have depth as well as height and width",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "θriː diː",
+      "us": "θriː diː"
+    },
+    "examples": [
+      {
+        "en": "This is a 3D movie.",
+        "zh": "这是一部三维电影。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "The museum uses 3D models to help visitors understand how the ancient city was built.",
+        "zh": "博物馆使用三维模型帮助参观者了解这座古城是如何建造的。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "I watched a 3D movie last night. It was so cool.",
+        "zh": "我昨晚看了一部3D电影。太酷了。",
+        "source": "superwords"
+      },
+      {
+        "en": "The 3D printing technology is amazing.",
+        "zh": "3D打印技术很神奇。",
+        "source": "superwords"
+      }
+    ],
+    "level": "A2",
+    "topic": "technology",
+    "freq": {
+      "subtlex": {
+        "rank": 16937,
+        "count": 1086
+      },
+      "rank": 16937,
+      "band": "5"
+    },
+    "lemma": "3d",
+    "family": "3d",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/3D.mp3",
+      "uk": "word/gb_ryan/3D.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/3D.mp3",
+      "shagua": null,
+      "splitUs": null,
+      "splitUk": null
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "pyphen",
+      "examples": "senses"
+    }
+  },
   "3rd": {
     "syllables": {
       "spelling": "3rd",
@@ -172,6 +269,47 @@
       "spelling": "9th",
       "uk": "ˈnaɪnθ",
       "us": "ˈnaɪnθ"
+    }
+  },
+  "（at）first hand": {
+    "display": "（at）first hand",
+    "bookCodes": [
+      "pep-s-b3"
+    ],
+    "bookLevels": [
+      "高中必修三"
+    ],
+    "meanings": [
+      {
+        "pos": null,
+        "zh": "第一手；亲自",
+        "en": null
+      }
+    ],
+    "pos": [],
+    "meaningZh": "第一手；亲自",
+    "phonetic": {
+      "uk": "ˌfɜːst ˈhænd",
+      "us": "ˌfɜːrst ˈhænd"
+    },
+    "examples": [],
+    "freq": {
+      "rank": null,
+      "band": "phrase"
+    },
+    "audio": {
+      "us": "word/us_aria/（at）first hand.mp3",
+      "uk": "word/gb_ryan/（at）first hand.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/（at）first hand.mp3",
+      "shagua": null,
+      "splitUs": "split/us_aria/（at）first hand.mp3",
+      "splitUk": "split/gb_ryan/（at）first hand.mp3"
+    },
+    "provenance": {
+      "meaning": "superwords",
+      "phonetic": "superwords"
     }
   },
   "（the）sun": {

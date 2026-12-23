@@ -35,7 +35,7 @@ describe('音节拆分维护源', () => {
     })
     expect(source.get('half past five')?.syllables).toBe('half·past·five')
     const files = listSyllableSourceFiles(ENGLISH_SYLLABLES_BUILD)
-    expect(files.length).toBe(48)
+    expect(files.length).toBe(53)
     for (const file of files) {
       const shard = path.basename(file, '.txt')
       const category = path.basename(path.dirname(file))
@@ -69,8 +69,8 @@ describe('音节拆分维护源', () => {
       phraseCount: number
       shardCount: number
     }
-    expect(manifest.wordCount).toBe(21626)
-    expect(manifest.phraseCount).toBe(94)
+    expect(manifest.wordCount).toBe(22891)
+    expect(manifest.phraseCount).toBe(1720)
     expect(manifest.wordCount + manifest.phraseCount).toBe(source.size)
     expect(manifest.shardCount).toBe(27)
 

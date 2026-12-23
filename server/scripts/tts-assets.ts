@@ -1,7 +1,8 @@
 import 'dotenv/config'
 import fs from 'node:fs'
 import path from 'node:path'
-import { loadSourceSenses, sensesSourceDirPath } from '../src/data/vocabulary/senses'
+import { ENGLISH_BUILD } from '../src/data/paths'
+import { loadSensesFromDirectory } from '../src/data/vocabulary/senses'
 import { loadHeteronyms } from '../src/data/vocabulary/heteronyms'
 import {
   ASSET_EXAMPLE_MAX_CHARS,
@@ -19,6 +20,7 @@ import {
 import { synthesizeLocalAudio } from '../src/services/tts-local'
 
 const SERVER_ROOT = path.join(__dirname, '..')
+const DEFAULT_SENSES_DIR = path.join(ENGLISH_BUILD, 'senses_export')
 const DEFAULT_RETRY = 2
 const FIRST_REQUEST_TIMEOUT_MS = 180_000
 const MANIFEST_VERSION = 1
@@ -41,6 +43,7 @@ const USAGE = `
   --manifest-only              只扫描目录并重建 manifest，不生成音频
   --force                      已有音频也重新生成
   --retry <n>                  单条失败重试次数，默认 ${DEFAULT_RETRY}
+  --senses-dir <dir>           词典目录，默认 build/english/senses_export
   --asset-dir <dir>            资产根目录，默认 TTS_ASSET_DIR 或 assets/audio
   --verbose                    每条都打印进度
   --help                       显示帮助
@@ -73,6 +76,7 @@ interface Options {
   manifestOnly: boolean
   force: boolean
   retry: number
+  sensesDir: string
   assetDir: string
   verbose: boolean
 }
@@ -137,6 +141,7 @@ function parseArgs(argv: string[]): Options {
     manifestOnly: false,
     force: false,
     retry: DEFAULT_RETRY,
+    sensesDir: DEFAULT_SENSES_DIR,
     assetDir: audioAssetRoot(),
     verbose: false
   }
@@ -197,6 +202,10 @@ function parseArgs(argv: string[]): Options {
       const retry = Number(value)
       if (!Number.isInteger(retry) || retry < 0) throw new Error(`非法 --retry：${value}`)
       options.retry = retry
+    } else if (name === '--senses-dir') {
+      const { value, next } = optionValue(argv, index)
+      index = next
+      options.sensesDir = path.resolve(value)
     } else if (name === '--asset-dir') {
       const { value, next } = optionValue(argv, index)
       index = next
@@ -334,13 +343,12 @@ function listMp3Files(dir: string, prefix = ''): string[] {
   return out
 }
 
-function buildSources(): {
+function buildSources(senses: ReturnType<typeof loadSensesFromDirectory>): {
   words: WordItem[]
   examples: ExampleItem[]
   unsupportedWords: Array<{ word: string; reason: string }>
   unsupportedExamples: Array<{ text: string; reason: string }>
 } {
-  const senses = loadSourceSenses()
   const words: WordItem[] = []
   const unsupportedWords: Array<{ word: string; reason: string }> = []
   const exampleMap = new Map<string, ExampleItem>()
@@ -428,11 +436,14 @@ async function main(): Promise<void> {
     )
   }
 
-  const senses = loadSourceSenses()
+  if (!fs.existsSync(options.sensesDir)) {
+    throw new Error(`词典目录不存在：${options.sensesDir}`)
+  }
+  const senses = loadSensesFromDirectory(options.sensesDir)
   const dictionary = Object.keys(senses)
     .map(word => word.trim().toLowerCase())
     .sort()
-  if (!dictionary.length) throw new Error(`词典为空：${sensesSourceDirPath()}`)
+  if (!dictionary.length) throw new Error(`词典为空：${options.sensesDir}`)
 
   if (options.words) {
     const dictionarySet = new Set(dictionary)
@@ -444,7 +455,7 @@ async function main(): Promise<void> {
   const profileDir = audioProfileDir(profile)
   fs.mkdirSync(profileDir, { recursive: true })
 
-  const sources = buildSources()
+  const sources = buildSources(senses)
   const wantWords =
     !options.manifestOnly && (options.kinds === 'all' || options.kinds === 'words')
   const wantExamples =
@@ -737,7 +748,7 @@ async function main(): Promise<void> {
     note: '目录是权威来源；本文件每次运行后重建。',
     updatedAt: new Date().toISOString(),
     profile,
-    source: sensesSourceDirPath(),
+    source: options.sensesDir,
     assetDir: options.assetDir,
     profileDir,
     counts: {

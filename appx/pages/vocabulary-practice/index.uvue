@@ -75,6 +75,29 @@
       </view>
     </template>
 
+    <view class="group-card">
+      <view class="group-head">
+        <view class="group-side"></view>
+        <view class="group-title">
+          <text class="group-name">词汇量测试</text>
+        </view>
+        <view class="group-side group-side-right"></view>
+      </view>
+      <text class="book-meta">听力/阅读两模式，经典 40 题或 CAT 自适应，测完出分带报告。不需要先选词书。</text>
+
+      <view class="group-divider"></view>
+
+      <view class="practice-row" @tap="openVst">
+        <view class="practice-main">
+          <view class="practice-top">
+            <text class="practice-name">开始测试</text>
+          </view>
+          <text class="practice-desc">播词选义或看词选义，约 5–10 分钟。</text>
+        </view>
+        <text class="practice-go">进入 ›</text>
+      </view>
+    </view>
+
     <StudentNav active="vocab" />
   </view>
 </template>
@@ -185,6 +208,11 @@ function studyByUnit(): void {
   uni.navigateTo({
     url: `/pages/books/book-units?code=${encodeURIComponent(code)}`
   })
+}
+
+function openVst(): void {
+  // VST 用全局词库抽样，不依赖已选词书
+  uni.navigateTo({ url: '/pages/vst/vst' })
 }
 
 function start(mode: PracticeMode): void {

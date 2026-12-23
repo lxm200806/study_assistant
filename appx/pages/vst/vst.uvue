@@ -1,0 +1,825 @@
+<template>
+  <view class="desk">
+    <!-- 开始页：模式 + 出题方式 -->
+    <view v-if="phase === 'setup'" class="setup">
+      <text class="eyebrow">词汇量测试 · VST</text>
+      <text class="setup-title">你认识多少英语单词？</text>
+      <text class="lede">从 1.2 万词库按 5 个难度带抽题，四选一选中文义，测完给出词汇量估分和分带报告。</text>
+
+      <text class="field-label">测试模式</text>
+      <view class="choice-row">
+        <view :class="['choice', mode === 'listening' ? 'on' : '']" @tap="pickMode('listening')">
+          <text class="choice-name">听力词汇</text>
+          <text class="choice-desc">播单词发音，选出中文意思</text>
+        </view>
+        <view :class="['choice', mode === 'reading' ? 'on' : '']" @tap="pickMode('reading')">
+          <text class="choice-name">阅读词汇</text>
+          <text class="choice-desc">看单词选意思，无声模式</text>
+        </view>
+      </view>
+
+      <text class="field-label">出题方式</text>
+      <view class="choice-row">
+        <view :class="['choice', flow === 'classic' ? 'on' : '']" @tap="pickFlow('classic')">
+          <text class="choice-name">经典 40 题</text>
+          <text class="choice-desc">每带 8 题，固定题量测得稳</text>
+        </view>
+        <view :class="['choice', flow === 'cat' ? 'on' : '']" @tap="pickFlow('cat')">
+          <text class="choice-name">自适应 CAT</text>
+          <text class="choice-desc">答对升带答错降带，连错 2 题或满 30 题结束</text>
+        </view>
+      </view>
+
+      <button class="start" :disabled="starting" @tap="startTest">
+        {{ starting ? '抽题中…' : '开始测试' }}
+      </button>
+      <button v-if="session != null" class="ghost" @tap="restart">重新选择</button>
+    </view>
+
+    <!-- 答题页 -->
+    <view v-else-if="phase === 'quiz'" class="practice">
+      <template v-if="currentQ != null">
+        <view class="progress-track">
+          <view class="progress-fill" :style="{ width: progressPercent + '%' }" />
+        </view>
+        <view class="topbar">
+          <text class="top-meta">{{ modeLabel }} · 第 {{ position }}/{{ totalLabel }} 题</text>
+          <text v-if="activeFlow === 'cat'" class="band-chip">难度带 {{ currentBand }}</text>
+        </view>
+
+        <view class="stage quiz-stage">
+          <template v-if="activeMode === 'listening'">
+            <text class="listen-hint">听发音，选意思</text>
+            <view class="word-row">
+              <text class="speaker-big" @tap="replayAudio">🔊 播放</text>
+            </view>
+          </template>
+          <text v-else class="big-word">{{ currentQ.word }}</text>
+        </view>
+
+        <view :class="isWide ? 'options-wide' : 'options'">
+          <view
+            v-for="(option, index) in currentQ.options"
+            :key="currentQ.index + '-' + index"
+            :class="['option', isWide ? 'option-wide' : '', optionClass(index)]"
+            @tap="selectOption(index)"
+          >
+            <text class="kbd">{{ index + 1 }}</text>
+            <text class="option-label">{{ option }}</text>
+          </view>
+        </view>
+
+        <view v-if="answered && lastResult != null" class="feedback">
+          <text :class="['feedback-verdict', lastResult.isCorrect ? 'good' : 'bad']">
+            {{ lastResult.isCorrect ? '答对了' : '答错了' }}
+          </text>
+          <view class="feedback-word-row">
+            <text class="feedback-word">{{ lastResult.word }}</text>
+            <text v-if="activeMode === 'listening'" class="speaker-small" @tap="replayAudio">🔊</text>
+          </view>
+          <text class="feedback-meaning">{{ lastResult.correctMeaning }}</text>
+          <button class="start next-btn" @tap="goNext">
+            {{ lastResult.finished ? '查看报告' : '下一题' }}
+          </button>
+        </view>
+      </template>
+    </view>
+
+    <!-- 报告页 -->
+    <view v-else class="setup done-page">
+      <text class="eyebrow">测试报告</text>
+      <text class="score">{{ reportScore }}</text>
+      <text class="lede">
+        词汇量估分 · 答对 {{ correctCount }}/{{ answeredTotal }}（{{ modeLabel }} · {{ flowLabel }}）
+      </text>
+
+      <view class="band-card">
+        <text class="band-title">分带表现</text>
+        <view v-for="row in bandRows" :key="row.band" class="band-row">
+          <text class="band-name">带 {{ row.band }}</text>
+          <view class="band-bar-track">
+            <view class="band-bar-fill" :style="{ width: row.pct + '%' }" />
+          </view>
+          <text class="band-meta">{{ row.asked }} 题对 {{ row.correct }} · {{ row.accPct }}%</text>
+        </view>
+      </view>
+
+      <view v-if="wrongRows.length > 0" class="band-card">
+        <text class="band-title">错题 {{ wrongRows.length }}</text>
+        <view v-for="row in wrongRows" :key="row.index" class="wrong-row">
+          <view class="wrong-main">
+            <text class="wrong-word">{{ row.word }}</text>
+            <text class="wrong-meaning">{{ row.meaning }}</text>
+          </view>
+          <text class="wrong-band">带 {{ row.band }}</text>
+        </view>
+      </view>
+      <text v-else class="all-right">全部答对，没有错题。</text>
+
+      <button class="start" @tap="restart">再测一次</button>
+      <button class="ghost" @tap="exitToHub">返回词汇练习</button>
+    </view>
+  </view>
+</template>
+
+<script setup lang="ts">
+import { computed, onMounted, onUnmounted, ref } from 'vue'
+import { requireEnglishStudent } from '@/utils/subject'
+import { playNewAudio, stopNewAudio } from '@/platform/audioNew'
+import { speakTts, stopTts, unlockTtsPlayback } from '@/platform/tts'
+import {
+  vstAPI,
+  type VstAnswerResult,
+  type VstFlow,
+  type VstMode,
+  type VstQuestionView,
+  type VstRadar,
+  type VstSessionView
+} from '@/services/vst'
+import {
+  buildBandRows,
+  buildWrongRows,
+  optionClassFor,
+  progressPct
+} from '@/utils/vst-report'
+
+/**
+ * VST 词汇量测试（方案 §4.3 / §五 step 4）：
+ * setup 选模式/出题方式 → quiz 四选一答题（听力自动播音频、阅读无声）→ done 分带报告。
+ * 会话 id 存 storage，onShow 时 resume（刷新/返回重进都能续上）；
+ * 每答一题立即 POST，服务端乐观锁防双记，409 冲突时 toast 提示重进。
+ */
+
+type Phase = 'setup' | 'quiz' | 'done'
+
+const SESSION_KEY = 'vstSessionId'
+
+const phase = ref<Phase>('setup')
+const mode = ref<VstMode>('listening')
+const flow = ref<VstFlow>('classic')
+const starting = ref(false)
+const session = ref<VstSessionView | null>(null)
+const currentQ = ref<VstQuestionView | null>(null)
+const selectedIndex = ref(-1)
+const answered = ref(false)
+const submitting = ref(false)
+const lastResult = ref<VstAnswerResult | null>(null)
+const windowWidth = ref(0)
+const isWide = computed(() => windowWidth.value >= 768)
+
+/** 展示以会话为准（resume 后 picker 可能还没动过） */
+const activeMode = computed<VstMode>(() => session.value?.mode ?? mode.value)
+const activeFlow = computed<VstFlow>(() => session.value?.flow ?? flow.value)
+const modeLabel = computed(() => (activeMode.value === 'listening' ? '听力' : '阅读'))
+const flowLabel = computed(() => (activeFlow.value === 'cat' ? '自适应' : '经典'))
+const totalLabel = computed(() => session.value?.total ?? 0)
+const answeredCount = computed(() => session.value?.answeredCount ?? 0)
+const answeredTotal = computed(() => session.value?.answers.length ?? 0)
+const correctCount = computed(
+  () => (session.value?.answers ?? []).filter((item: { isCorrect: boolean }) => item.isCorrect).length
+)
+const currentBand = computed(() => session.value?.currentBand ?? 0)
+const progressPercent = computed(() => progressPct(answeredCount.value, totalLabel.value))
+const position = computed(() => {
+  const total = totalLabel.value
+  if (total <= 0) return 0
+  const pos = answered.value ? answeredCount.value : answeredCount.value + 1
+  return Math.min(pos, total)
+})
+
+const reportRadar = computed<VstRadar | null>(
+  () => lastResult.value?.radar ?? session.value?.radar ?? null
+)
+const reportScore = computed(() => reportRadar.value?.score ?? session.value?.score ?? 0)
+
+const bandRows = computed(() => buildBandRows(reportRadar.value))
+
+const wrongRows = computed(() => {
+  const s = session.value
+  if (s == null) return []
+  return buildWrongRows(s.answers, s.questions)
+})
+
+onShow(async () => {
+  if (!(await requireEnglishStudent())) return
+  await resumeSession()
+})
+
+onMounted(() => {
+  const uniAny = uni as unknown as { getWindowInfo?: () => { windowWidth?: number } }
+  const info = uniAny.getWindowInfo?.()
+  const width = info?.windowWidth != null ? info.windowWidth : uni.getSystemInfoSync().windowWidth
+  windowWidth.value = Number(width) || 0
+})
+
+onUnmounted(() => {
+  stopNewAudio()
+  stopTts()
+})
+
+function pickMode(value: VstMode): void {
+  mode.value = value
+}
+
+function pickFlow(value: VstFlow): void {
+  flow.value = value
+}
+
+function clearSession(): void {
+  uni.removeStorageSync(SESSION_KEY)
+  session.value = null
+  currentQ.value = null
+  lastResult.value = null
+  answered.value = false
+  selectedIndex.value = -1
+}
+
+/** 刷新/重进时从服务端恢复会话（服务端 answeredCount 是权威）。 */
+async function resumeSession(): Promise<void> {
+  const raw = uni.getStorageSync(SESSION_KEY)
+  const id = typeof raw === 'string' ? raw.trim() : ''
+  if (id.length === 0) {
+    phase.value = 'setup'
+    return
+  }
+  try {
+    const res = await vstAPI.get(id)
+    const s = res.data
+    if (res.success !== true || s == null) {
+      clearSession()
+      phase.value = 'setup'
+      return
+    }
+    session.value = s
+    if (s.status === 'completed' || s.currentQuestionIndex == null) {
+      phase.value = 'done'
+      return
+    }
+    const q = s.questions[s.currentQuestionIndex]
+    if (q == null) {
+      phase.value = 'done'
+      return
+    }
+    currentQ.value = q
+    answered.value = false
+    selectedIndex.value = -1
+    lastResult.value = null
+    phase.value = 'quiz'
+    playQuestionAudio(q)
+  } catch (_) {
+    clearSession()
+    phase.value = 'setup'
+  }
+}
+
+async function startTest(): Promise<void> {
+  if (starting.value) return
+  starting.value = true
+  try {
+    if (mode.value === 'listening') void unlockTtsPlayback()
+    const res = await vstAPI.start({ mode: mode.value, flow: flow.value })
+    const s = res.data
+    if (res.success !== true || s == null) {
+      uni.showToast({ title: errorMessage(res.error, '开始测试失败'), icon: 'none' })
+      return
+    }
+    session.value = s
+    uni.setStorageSync(SESSION_KEY, s.id)
+    const q = s.questions.length > 0 ? s.questions[0] : null
+    currentQ.value = q
+    answered.value = false
+    selectedIndex.value = -1
+    lastResult.value = null
+    phase.value = 'quiz'
+    if (q != null) playQuestionAudio(q)
+  } catch (error) {
+    uni.showToast({ title: errorMessage(unknownMessage(error), '开始测试失败'), icon: 'none' })
+  } finally {
+    starting.value = false
+  }
+}
+
+async function selectOption(index: number): Promise<void> {
+  const s = session.value
+  const q = currentQ.value
+  if (s == null || q == null || answered.value || submitting.value) return
+  if (index < 0 || index >= q.options.length) return
+  submitting.value = true
+  try {
+    const res = await vstAPI.answer(s.id, { index: q.index, optionIndex: index })
+    if (res.success !== true || res.data == null) {
+      // 409（进度不一致/会话已结束）→ 提示重进，onShow resume 会拉回权威状态
+      uni.showToast({ title: errorMessage(res.error, '提交失败，请重进页面'), icon: 'none' })
+      return
+    }
+    const r = res.data
+    selectedIndex.value = index
+    answered.value = true
+    lastResult.value = r
+    // 本地会话同步（answers/questions/status 以服务端返回为准补记）
+    s.answeredCount = r.answeredCount
+    s.currentBand = r.currentBand
+    s.answers.push({
+      index: q.index,
+      word: q.word,
+      wordId: q.wordId,
+      band: q.band,
+      optionIndex: index,
+      correctOption: r.correctOption,
+      isCorrect: r.isCorrect
+    })
+    if (r.nextQuestion != null) s.questions.push(r.nextQuestion)
+    if (r.finished) {
+      s.status = 'completed'
+      s.score = r.score ?? s.score
+      if (r.radar != null) s.radar = r.radar
+    }
+  } catch (error) {
+    uni.showToast({ title: errorMessage(unknownMessage(error), '提交失败，请重进页面'), icon: 'none' })
+  } finally {
+    submitting.value = false
+  }
+}
+
+function goNext(): void {
+  const r = lastResult.value
+  const s = session.value
+  if (r == null || s == null) return
+  if (r.finished) {
+    phase.value = 'done'
+    return
+  }
+  // CAT 用服务端就地抽的下一题；classic 题已预抽，按 answeredCount 取
+  const next = r.nextQuestion ?? (s.questions.length > s.answeredCount ? s.questions[s.answeredCount] : null)
+  currentQ.value = next
+  answered.value = false
+  selectedIndex.value = -1
+  lastResult.value = null
+  if (next != null) playQuestionAudio(next)
+}
+
+function optionClass(index: number): string {
+  const r = lastResult.value
+  if (r == null) return ''
+  return optionClassFor(answered.value, index, r.correctOption, r.optionIndex, r.isCorrect)
+}
+
+/** 听力模式播题：音频包相对路径优先，无音频走客户端 TTS；阅读模式无声。 */
+function playQuestionAudio(q: VstQuestionView | null): void {
+  if (q == null) return
+  if (activeMode.value !== 'listening') return
+  void (async () => {
+    stopTts()
+    try {
+      const audio = q.audio
+      if (audio != null && audio.trim().length > 0) {
+        await playNewAudio(audio)
+      } else {
+        await speakTts(q.word)
+      }
+    } catch (_) {
+      // 播放失败不打断答题，可点「播放」重试
+    }
+  })()
+}
+
+function replayAudio(): void {
+  void unlockTtsPlayback()
+  stopNewAudio()
+  playQuestionAudio(currentQ.value)
+}
+
+function restart(): void {
+  clearSession()
+  phase.value = 'setup'
+}
+
+function exitToHub(): void {
+  uni.navigateBack({
+    fail: () => {
+      uni.reLaunch({ url: '/pages/vocabulary-practice/index' })
+    }
+  })
+}
+
+function errorMessage(message: string | undefined, fallback: string): string {
+  const text = typeof message === 'string' ? message.trim() : ''
+  return text.length > 0 ? text : fallback
+}
+
+function unknownMessage(error: unknown): string | undefined {
+  return error instanceof Error ? error.message : undefined
+}
+</script>
+
+<style>
+.desk {
+  min-height: calc(100vh - var(--window-top, 0px));
+  box-sizing: border-box;
+  background-color: var(--appx-main-bg, #f4f1ea);
+  color: var(--appx-ink, #1f1a14);
+}
+
+.setup {
+  padding: 10px 16px 48px;
+}
+
+.eyebrow {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.setup-title {
+  display: block;
+  margin-top: 10px;
+  font-size: 24px;
+  font-weight: bold;
+  line-height: 1.3;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.lede {
+  display: block;
+  margin: 10px 0 18px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--appx-text-2, #5c5348);
+}
+
+.field-label {
+  display: block;
+  margin: 16px 0 8px;
+  font-size: 13px;
+  font-weight: bold;
+  color: var(--appx-text-2, #5c5348);
+}
+
+.choice-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.choice {
+  width: 49%;
+  box-sizing: border-box;
+  background-color: var(--appx-surface-2, #ffffff);
+  border-radius: 14px;
+  padding: 14px 16px;
+  border-width: 2px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+}
+
+.choice.on {
+  border-color: var(--appx-accent, #0f6e6a);
+  background-color: var(--appx-accent-soft, #e7f3ef);
+}
+
+.choice-name {
+  display: block;
+  font-size: 16px;
+  font-weight: bold;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.choice-desc {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.start {
+  width: 100%;
+  margin-top: 24px;
+  line-height: 46px;
+  border-radius: 999px;
+  background-color: var(--appx-accent, #0f6e6a);
+  color: #ffffff;
+  font-size: 16px;
+}
+
+.ghost {
+  width: 100%;
+  margin-top: 12px;
+  line-height: 46px;
+  border-radius: 999px;
+  background-color: transparent;
+  color: var(--appx-ink, #1f1a14);
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+  font-size: 16px;
+}
+
+.practice {
+  padding: 0 18px 16px;
+}
+
+.progress-track {
+  height: 6px;
+  background-color: #e7dfd2;
+}
+
+.progress-fill {
+  height: 6px;
+  background-color: var(--appx-accent, #0f6e6a);
+}
+
+.topbar {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+}
+
+.top-meta {
+  font-size: 13px;
+  color: var(--appx-text-2, #6d645b);
+}
+
+.band-chip {
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background-color: var(--appx-accent-soft, #e7f3ef);
+  color: var(--appx-accent, #0f6e6a);
+}
+
+.stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background-color: var(--appx-surface-2, #ffffff);
+  border-radius: 16px;
+  padding: 22px 16px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+  margin-top: 2px;
+}
+
+.listen-hint {
+  font-size: 13px;
+  color: var(--appx-text-3, #8a8175);
+  margin-bottom: 10px;
+}
+
+.word-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+
+.speaker-big {
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--appx-accent, #0f6e6a);
+  padding: 8px 18px;
+  border-radius: 999px;
+  background-color: var(--appx-accent-soft, #e7f3ef);
+}
+
+.speaker-small {
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  line-height: 22px;
+  margin-left: 8px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.big-word {
+  display: block;
+  font-size: 40px;
+  font-weight: bold;
+  line-height: 1.2;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.options {
+  margin-top: 14px;
+}
+
+.options-wide {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-top: 14px;
+}
+
+.option {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  background-color: var(--appx-surface-2, #ffffff);
+  border-radius: 14px;
+  padding: 14px 16px;
+  margin-bottom: 10px;
+  border-width: 2px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+}
+
+.option-wide {
+  width: 49%;
+  box-sizing: border-box;
+}
+
+.option.correct {
+  border-color: var(--appx-accent, #0f6e6a);
+  background-color: var(--appx-accent-soft, #e7f3ef);
+}
+
+.option.wrong {
+  border-color: var(--appx-danger, #b91c1c);
+  background-color: var(--appx-danger-soft, #fdecec);
+}
+
+.option.wrong .option-label,
+.option.wrong .kbd {
+  color: var(--appx-danger, #b91c1c);
+}
+
+.kbd {
+  width: 22px;
+  height: 22px;
+  line-height: 22px;
+  text-align: center;
+  border-radius: 6px;
+  background-color: var(--appx-main-bg, #f4f1ea);
+  color: var(--appx-text-3, #8a8175);
+  font-size: 12px;
+  margin-right: 12px;
+}
+
+.option-label {
+  flex: 1;
+  font-size: 17px;
+  line-height: 1.4;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.feedback {
+  margin-top: 6px;
+  background-color: var(--appx-surface-2, #ffffff);
+  border-radius: 14px;
+  padding: 14px 16px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+}
+
+.feedback-verdict {
+  display: block;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.feedback-verdict.good {
+  color: var(--appx-accent, #0f6e6a);
+}
+
+.feedback-verdict.bad {
+  color: var(--appx-danger, #b91c1c);
+}
+
+.feedback-word-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-top: 6px;
+}
+
+.feedback-word {
+  font-size: 22px;
+  font-weight: bold;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.feedback-meaning {
+  display: block;
+  margin-top: 4px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--appx-text-2, #5c5348);
+}
+
+.next-btn {
+  margin-top: 14px;
+}
+
+.done-page .score {
+  display: block;
+  margin-top: 8px;
+  font-size: 46px;
+  font-weight: bold;
+  line-height: 1.1;
+  color: var(--appx-accent, #0f6e6a);
+}
+
+.band-card {
+  background-color: var(--appx-surface-2, #ffffff);
+  border-radius: 14px;
+  padding: 14px 16px;
+  margin-top: 14px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+}
+
+.band-title {
+  display: block;
+  font-size: 14px;
+  font-weight: bold;
+  color: var(--appx-ink, #1f1a14);
+  margin-bottom: 10px;
+}
+
+.band-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.band-name {
+  width: 44px;
+  flex-shrink: 0;
+  font-size: 13px;
+  color: var(--appx-text-2, #5c5348);
+}
+
+.band-bar-track {
+  flex: 1;
+  height: 8px;
+  border-radius: 4px;
+  background-color: var(--appx-main-bg, #f4f1ea);
+  margin: 0 10px;
+  overflow: hidden;
+}
+
+.band-bar-fill {
+  height: 8px;
+  border-radius: 4px;
+  background-color: var(--appx-accent, #0f6e6a);
+}
+
+.band-meta {
+  flex-shrink: 0;
+  font-size: 12px;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.wrong-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 8px 0;
+  border-top-width: 1px;
+  border-top-style: solid;
+  border-top-color: var(--appx-border, #e0d7cb);
+}
+
+.wrong-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.wrong-word {
+  display: block;
+  font-size: 15px;
+  font-weight: bold;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.wrong-meaning {
+  display: block;
+  margin-top: 2px;
+  font-size: 12px;
+  color: var(--appx-text-2, #5c5348);
+}
+
+.wrong-band {
+  flex-shrink: 0;
+  margin-left: 10px;
+  font-size: 11px;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.all-right {
+  display: block;
+  margin-top: 14px;
+  font-size: 14px;
+  color: var(--appx-text-2, #5c5348);
+}
+</style>

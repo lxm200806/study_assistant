@@ -4,7 +4,8 @@
 不再依赖按需生成的 `tts-cache`。`/api/tts` **只提供预渲染资产**：配置
 `TTS_ASSET_BASE_URL` 时命中资产返回 302，音频字节由静态资源（COS / CDN）直接提供；
 未配置时（本地开发）流式返回本地资产；没有资产则直接 404，**不在请求链路里实时合成**。
-需要新音频时离线跑 `cd server && npm run tts:assets` 批量生成。
+需要新音频时离线跑 `cd server && npm run tts:assets` 批量生成；默认只读取
+`server/data/build/english/senses_export/`（词书实际引用的子集），不再默认扫描完整源词典。
 
 ## 目录结构
 
@@ -82,10 +83,14 @@ npm run tts:assets -- --kind words --word apple --force
 
 # 只扫描目录并重建 manifest（不生成音频）
 npm run tts:assets -- --manifest-only
+
+# 临时改用其他 build 风格词典目录（默认已是 senses_export）
+npm run tts:assets -- --senses-dir data/build/english/senses --dry-run
 ```
 
-- 词表来自完整源词典 `server/data/build/english/senses/{words,phrases,letters}/`（约 10 万词）；
-  例句来自每条释义的 `sentences[].en`（去重后约 2.32 万条）。
+- 默认词表来自 `server/data/build/english/senses_export/{words,phrases,letters}/`；
+  例句来自其中每条释义的 `sentences[].en`，并补充 `runtime/english/heteronyms.json`
+  的强异义词例句。传入 `--senses-dir` 可显式改用完整 `senses/` 或其他同构目录。
 - 例句按清洗后的文本（最长 200 字符，与 `/api/tts` 查询上限一致）做 key；
   统一小写 + 折叠空白。应用请求的文本清洗后必须一致才会命中，否则 404（不播放）。
 - 跳过 3 个无法正确发音的词：`a`、`i`（不足 2 个字母）、`café`（非 ASCII 字母）；

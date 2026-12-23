@@ -59,6 +59,126 @@
       "us": "kwæk"
     }
   },
+  "quacking": {
+    "syllables": {
+      "spelling": "quack-ing",
+      "uk": "ˈkwækɪŋ",
+      "us": "ˈkwækɪŋ"
+    },
+    "display": "quacking",
+    "bookCodes": [
+      "od-6"
+    ],
+    "bookLevels": [
+      "牛津"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "（尤指鸭子的）嘎嘎叫声",
+        "en": "the sound a duck makes, or the act of making this sound"
+      },
+      {
+        "pos": "v.",
+        "zh": "（鸭子）嘎嘎叫",
+        "en": "to make the sound of a duck"
+      },
+      {
+        "pos": "adj.",
+        "zh": "发出鸭子“嘎嘎”叫声的；类似短促刺耳的叫声",
+        "en": "making the sound of a duck (or a similar harsh, short sound)"
+      },
+      {
+        "pos": "v.",
+        "zh": "（像鸭子一样）嘎嘎叫",
+        "en": "to make a duck-like sound"
+      },
+      {
+        "pos": "adj.",
+        "zh": "（非正式，贬义）像“江湖医生/假专家”那样胡说或行骗",
+        "en": "(informal, negative) talking or acting like a “quack” (a fake doctor or someone pretending to be an expert)"
+      },
+      {
+        "pos": null,
+        "zh": "（非正式，尤指鸭子）嘎嘎叫，呱呱叫",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n.",
+      "v.",
+      "adj."
+    ],
+    "meaningZh": "（尤指鸭子的）嘎嘎叫声",
+    "meaningEn": "the sound a duck makes, or the act of making this sound",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈkwækɪŋ",
+      "us": "ˈkwækɪŋ"
+    },
+    "examples": [
+      {
+        "en": "We heard the quacking of ducks by the pond.",
+        "zh": "我们听到池塘边鸭子的嘎嘎叫声。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "The constant quacking from the farmyard made it hard to concentrate.",
+        "zh": "农家院子里不停的嘎嘎叫声让人很难集中注意力。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "The ducks are quacking loudly.",
+        "zh": "鸭子们正在大声嘎嘎叫。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "A group of ducks kept quacking as we walked past the lake.",
+        "zh": "我们走过湖边时，一群鸭子不停地嘎嘎叫。",
+        "role": "ext",
+        "source": "senses"
+      }
+    ],
+    "level": "A2",
+    "topic": "nature",
+    "freq": {
+      "subtlex": {
+        "rank": 27294,
+        "count": 484
+      },
+      "norvig": {
+        "rank": 229738,
+        "count": 24630
+      },
+      "openepdRarity": 75021.0,
+      "rank": 27294,
+      "band": "5"
+    },
+    "lemma": "quack",
+    "family": "quack",
+    "familyRelation": "inflection",
+    "audio": {
+      "us": "word/us_aria/quacking.mp3",
+      "uk": "word/gb_ryan/quacking.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/quacking.mp3",
+      "shagua": null,
+      "splitUs": null,
+      "splitUk": null
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "pyphen",
+      "examples": "senses"
+    }
+  },
   "quadrant": {
     "wordForms": [
       {
@@ -178,11 +298,240 @@
       "spelling": "qua-gga",
       "uk": "ˈkwæ-ɡə",
       "us": "ˈkwæ-ɡə"
+    },
+    "pronunciation": {
+      "phonemes": [
+        {
+          "symbol": "kw",
+          "audio": "phonemes/55.mp3",
+          "letterIndexes": [
+            0,
+            1
+          ]
+        },
+        {
+          "symbol": "æ",
+          "audio": "phonemes/115.mp3",
+          "letterIndexes": [
+            2
+          ]
+        },
+        {
+          "symbol": "g",
+          "audio": "phonemes/36.mp3",
+          "letterIndexes": [
+            3,
+            4
+          ]
+        },
+        {
+          "symbol": "ə",
+          "audio": "phonemes/119.mp3",
+          "letterIndexes": [
+            5
+          ]
+        }
+      ]
+    },
+    "display": "quagga",
+    "bookCodes": [
+      "od-5"
+    ],
+    "bookLevels": [
+      "牛津"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "斑驴（已灭绝的南非斑马类动物）",
+        "en": "an extinct zebra-like animal of southern Africa"
+      },
+      {
+        "pos": "n.",
+        "zh": "斑驴（已灭绝的非洲马科动物，外形类似斑马；身体前半部多条纹，后半部更偏棕色、像马）。",
+        "en": "An extinct African zebra-like animal that had stripes mainly on the front half of its body and a more brown, horse-like back half."
+      },
+      {
+        "pos": "n.",
+        "zh": "白氏斑马（已灭绝）",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n."
+    ],
+    "meaningZh": "斑驴（已灭绝的南非斑马类动物）",
+    "meaningEn": "an extinct zebra-like animal of southern Africa",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈkwæɡə",
+      "us": "ˈkwæɡə"
+    },
+    "examples": [
+      {
+        "en": "The quagga was a zebra-like animal from southern Africa.",
+        "zh": "斑驴是一种来自南部非洲、外形像斑马的动物。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Because the quagga disappeared in the nineteenth century, scientists now study its DNA to learn how it was related to modern zebras.",
+        "zh": "由于斑驴在19世纪灭绝，科学家现在通过研究它的DNA来了解它与现代斑马的关系。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "The quagga was once found in South Africa but became extinct in the 1800s.",
+        "zh": "斑驴曾生活在南非，但在19世纪就灭绝了。",
+        "source": "imsingee"
+      },
+      {
+        "en": "In the museum, we saw an illustration of a quagga with stripes only on its head and shoulders.",
+        "zh": "在博物馆里，我们看到一幅斑驴的插图：只有头部和肩部有条纹。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "Quagga的词源信息如下：\n\n1. 起源：Quagga这个单词源自南非荷兰语（1710年），可能来自于当地语言中的动物名称，特别是与科伊桑语（Khoikhoi）或恩戈尼语（Nguni，如科萨语Xhosa）中的词汇相关。\n2. 含义：Quagga在英文中主要用作名词，意思是“伯切尔氏斑马”，也被称为“白氏斑马”，是一种已经灭绝的南非小斑马。\n3. 时间：这种动物在1785年首次被提及，而最后一只可能在1883年死于阿姆斯特丹动物园。\n4. 特点：Quagga具有沙褐色的体色，头部和肩部有类似斑马的条纹。\n\n综上所述，Quagga（n. 白氏斑马，已灭绝）这个单词的词源可以追溯到南非荷兰语，与当地语言中关于某种带条纹的动物的词汇相关。这种动物原产于南非，并在19世纪晚期灭绝。",
+    "level": "B2",
+    "topic": "nature",
+    "freq": {
+      "norvig": {
+        "rank": 58861,
+        "count": 251030
+      },
+      "openepdRarity": 88980.0,
+      "rank": 58861,
+      "band": "5"
+    },
+    "lemma": "quagga",
+    "family": "quagga",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quagga.mp3",
+      "uk": "word/gb_ryan/quagga.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/quagga.mp3",
+      "shagua": "shagua/quagga.mp3",
+      "splitUs": "split/us_aria/quagga.mp3",
+      "splitUk": "split/gb_ryan/quagga.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "quagmire": {
+    "syllables": {
+      "spelling": "quag-mire",
+      "uk": "ˈkwægmaɪə(r)",
+      "us": "ˈkwæɡˌmaɪr"
+    },
     "pronunciation": {
       "wordAudio": "word/quagmire.mp3"
+    },
+    "display": "quagmire",
+    "bookCodes": [
+      "zhiyu-c2"
+    ],
+    "bookLevels": [
+      "C2"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "困境；难以摆脱的局面",
+        "en": "A complicated, unpleasant situation that is difficult to escape."
+      },
+      {
+        "pos": "n.",
+        "zh": "（难以行走的）沼泽地；泥沼。",
+        "en": "A soft, muddy area of ground that is difficult to walk through; a bog."
+      },
+      {
+        "pos": "n.",
+        "zh": "（比喻）困境；难以摆脱的复杂局面。",
+        "en": "A difficult or complicated situation that is hard to escape from (often used figuratively)."
+      },
+      {
+        "pos": null,
+        "zh": "(难以避免或摆脱的)复杂局势，困境,沼泽地;泥泞地;泥潭",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n."
+    ],
+    "meaningZh": "困境；难以摆脱的局面",
+    "meaningEn": "A complicated, unpleasant situation that is difficult to escape.",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈkwægmaɪə(r)",
+      "us": "ˈkwæɡˌmaɪr"
+    },
+    "examples": [
+      {
+        "en": "Our simple kitchen renovation became a quagmire of unexpected expenses.",
+        "zh": "我们原本简单的厨房翻修变成了意外开支不断的困局。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Without clear regulations, major infrastructure projects can become trapped in a quagmire of legal disputes and financial uncertainty.",
+        "zh": "缺乏明确法规，大型基础设施项目可能陷入法律纠纷与财务不确定性交织的困境。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "After the heavy rain, the field became a quagmire.",
+        "zh": "大雨过后，田地变成了一片泥沼。",
+        "source": "imsingee"
+      },
+      {
+        "en": "The hikers got stuck in a quagmire near the river.",
+        "zh": "徒步者在河边的泥沼里陷住了。",
+        "source": "imsingee"
+      }
+    ],
+    "level": "C2",
+    "topic": "society",
+    "freq": {
+      "subtlex": {
+        "rank": 16521,
+        "count": 1132
+      },
+      "norvig": {
+        "rank": 44185,
+        "count": 411095
+      },
+      "openepdRarity": 41645.0,
+      "rank": 16521,
+      "band": "5"
+    },
+    "lemma": "quagmire",
+    "family": "quagmire",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quagmire.mp3",
+      "uk": "word/gb_ryan/quagmire.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/quagmire.mp3",
+      "shagua": null,
+      "splitUs": null,
+      "splitUk": null
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "pyphen",
+      "examples": "senses"
     }
   },
   "quahog": {
@@ -308,6 +657,108 @@
           ]
         }
       ]
+    },
+    "display": "quaint",
+    "bookCodes": [
+      "kew7200",
+      "zhiyu-b2"
+    ],
+    "bookLevels": [
+      "B1",
+      "B2"
+    ],
+    "meanings": [
+      {
+        "pos": "adj.",
+        "zh": "古雅的；古色古香的",
+        "en": "attractive because of being old-fashioned or unusual"
+      },
+      {
+        "pos": "adj.",
+        "zh": "古雅的；古色古香而迷人的（常形容小镇、房子、店铺或习俗）。",
+        "en": "Attractively old-fashioned, charming in a simple way (often used for places, houses, shops, or customs)."
+      },
+      {
+        "pos": "adj.",
+        "zh": "（以有趣的方式）有点古怪的；别致的（有时带点过时感）。",
+        "en": "Unusual or slightly odd in an interesting, sometimes old-fashioned way."
+      },
+      {
+        "pos": "adj.",
+        "zh": "离奇有趣的；古色古香的；古怪的",
+        "en": null
+      }
+    ],
+    "pos": [
+      "adj."
+    ],
+    "meaningZh": "古雅的；古色古香的",
+    "meaningEn": "attractive because of being old-fashioned or unusual",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "kweɪnt",
+      "us": "kweɪnt"
+    },
+    "examples": [
+      {
+        "en": "We stayed in a quaint village inn.",
+        "zh": "我们住在一家古色古香的乡村客栈里。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "The town is known for its quaint cobblestone streets and tiny shops.",
+        "zh": "这个小镇以古色古香的鹅卵石街道和小店铺而闻名。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "They stayed in a quaint little village by the sea.",
+        "zh": "他们住在海边一个古雅迷人的小村庄里。",
+        "source": "imsingee"
+      },
+      {
+        "en": "The café has quaint wooden tables and handwritten menus.",
+        "zh": "那家咖啡馆有古朴的木桌和手写菜单。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "“quaint” 这个词的词源可以追溯到古法语中的 “quaint” 或 “quaintier”，它本身来源于拉丁语中的 “cognitus”（已知的、熟悉的）。然而，在“quaint”的现代含义中，其词源并不是直接与其原始含义“已知的”相关联的。\n\n在现代英语中，“quaint”作为形容词使用时，通常用来描述某种离奇有趣、古色古香或古怪的特点。这里的关键词“离奇有趣的”和“古色古香的”是“quaint”在现代语境下最为常见的描述性含义。尽管其原始词源与这些描述性含义没有直接联系，但“quaint”这个词在语言的演变过程中，逐渐获得了这些特定的含义。\n\n总结来说，“quaint”的词源可以追溯到古法语和拉丁语，但其现代含义“离奇有趣的”和“古色古香的”是语言演变和使用的结果。",
+    "level": "B2",
+    "topic": "travel",
+    "freq": {
+      "subtlex": {
+        "rank": 15698,
+        "count": 1230
+      },
+      "norvig": {
+        "rank": 24836,
+        "count": 1102986
+      },
+      "openepdRarity": 23759.0,
+      "rank": 15698,
+      "band": "5"
+    },
+    "lemma": "quaint",
+    "family": "quaint",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quaint.mp3",
+      "uk": "word/gb_ryan/quaint.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/quaint.mp3",
+      "shagua": "shagua/quaint.mp3",
+      "splitUs": "split/us_aria/quaint.mp3",
+      "splitUk": "split/gb_ryan/quaint.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "quake": {
@@ -382,6 +833,118 @@
           ]
         }
       ]
+    },
+    "display": "quake",
+    "bookCodes": [
+      "gaokao",
+      "kew7200",
+      "zhiyu-b1"
+    ],
+    "bookLevels": [
+      "B1",
+      "高中"
+    ],
+    "meanings": [
+      {
+        "pos": "v.",
+        "zh": "震动；颤抖",
+        "en": "to shake or tremble, especially because of fear or a strong force"
+      },
+      {
+        "pos": "v.",
+        "zh": "（常因害怕、寒冷或强烈情绪而）颤抖，发抖",
+        "en": "to shake or tremble, often from fear, cold, or strong emotion"
+      },
+      {
+        "pos": "v.",
+        "zh": "剧烈震动；（因地震等强大力量而）摇晃",
+        "en": "to shake violently; to be rocked by an earthquake or other powerful force"
+      },
+      {
+        "pos": "n.",
+        "zh": "地震；地面的突然震动",
+        "en": "an earthquake; a sudden shaking of the ground"
+      },
+      {
+        "pos": "n.",
+        "zh": "震动；地震",
+        "en": null
+      }
+    ],
+    "pos": [
+      "v.",
+      "n."
+    ],
+    "meaningZh": "震动；颤抖",
+    "meaningEn": "to shake or tremble, especially because of fear or a strong force",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "kweɪk",
+      "us": "kweɪk"
+    },
+    "examples": [
+      {
+        "en": "The ground began to quake under our feet.",
+        "zh": "大地开始在我们脚下震动。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "She quaked with fear when she heard the strange noise.",
+        "zh": "听到那奇怪的声音时，她害怕得发抖。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "She quaked with fear when she heard footsteps behind her.",
+        "zh": "听到身后有脚步声时，她吓得直发抖。",
+        "source": "imsingee"
+      },
+      {
+        "en": "His hands quaked as he opened the letter.",
+        "zh": "他打开信时，双手颤抖。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "\"Quake\" 这个词的词源可以追溯到古英语 \"quawan\"（意为“摇动”或“震动”），它与荷兰语 \"kwaken\" 和德语 \"quaken\" 有共同的词根，这些词都源自原始日耳曼语的 kwakaną。这个原始日耳曼语词根的意思可能与“摇摆、振动”的动作相关。\n\n在现代英语中，“quake” 主要作为动词（v.）使用，意味着“震动；颤抖”，特别是指由地震等自然现象引起的强烈震动，但也可以泛指任何形式的震动或颤抖。作为名词（n.）时，它同样表示“震动；地震”。\n\n因此，关于“quake”的词源，关键词可以包括：“quawan”、“kwakaną”、“震动”、“摇摆”、“振动”和“地震”。",
+    "level": "B1",
+    "topic": "nature",
+    "freq": {
+      "subtlex": {
+        "rank": 17017,
+        "count": 1078
+      },
+      "google20k": {
+        "rank": 10716
+      },
+      "norvig": {
+        "rank": 10716,
+        "count": 4544481
+      },
+      "openepdRarity": 19334.0,
+      "rank": 17017,
+      "band": "5"
+    },
+    "lemma": "quake",
+    "family": "quake",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quake.mp3",
+      "uk": "word/gb_ryan/quake.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/quake.mp3",
+      "shagua": "shagua/quake.mp3",
+      "splitUs": "split/us_aria/quake.mp3",
+      "splitUk": "split/gb_ryan/quake.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "quaker": {
@@ -533,6 +1096,128 @@
           ]
         }
       ]
+    },
+    "display": "qualification",
+    "bookCodes": [
+      "cet4",
+      "cet6",
+      "gaokao",
+      "mse-pet",
+      "jj-s-x3",
+      "pep-s-x2",
+      "zhiyu-b1"
+    ],
+    "bookLevels": [
+      "B1",
+      "CET-4",
+      "CET-6",
+      "高中",
+      "高中选择性必修三",
+      "高中选择性必修二"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "资格；资格证书；学历",
+        "en": "An official award or certificate showing that someone has successfully completed a course of education or training."
+      },
+      {
+        "pos": "n.",
+        "zh": "（使人胜任某工作/角色的）资格、资历；能力；证书或相关经验。",
+        "en": "An ability, skill, certificate, or experience that makes someone suitable for a job, role, or task."
+      },
+      {
+        "pos": "n.",
+        "zh": "（对说法的）限定、保留；使话语不那么绝对的条件或补充说明（常用复数 qualifications）。",
+        "en": "A condition, limit, or detail that changes the meaning of a statement by making it less absolute (often used in plural: qualifications)."
+      },
+      {
+        "pos": "n.",
+        "zh": "取得资格的过程；达标/符合条件；（体育比赛中）预选赛、晋级资格赛。",
+        "en": "The act or process of qualifying—meeting requirements, becoming eligible, or competing to enter the next stage (e.g., in sports)."
+      },
+      {
+        "pos": "n.",
+        "zh": "资格；条件",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n."
+    ],
+    "meaningZh": "资格；资格证书；学历",
+    "meaningEn": "An official award or certificate showing that someone has successfully completed a course of education or training.",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˌkwɒlɪfɪˈkeɪʃ(ə)n",
+      "us": "ˌkwɑːlɪfɪˈkeɪʃ(ə)n"
+    },
+    "examples": [
+      {
+        "en": "This qualification helped me get a job at a kindergarten.",
+        "zh": "这个资格证书帮助我在一家幼儿园找到了工作。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Employers increasingly value practical experience alongside formal qualifications when recruiting graduates for demanding professional roles.",
+        "zh": "招聘毕业生担任要求较高的专业岗位时，雇主越来越重视实际经验与正式学历。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "She has the qualifications to work as a teacher.",
+        "zh": "她具备当老师的资格。",
+        "source": "imsingee"
+      },
+      {
+        "en": "A college degree is a common qualification for this position.",
+        "zh": "大学学位是这个职位常见的任职资格。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "Qualification 这个单词的词源可以追溯到拉丁语中的 \"qualificare\" 或 \"qualis\"，其中 \"qualis\" 意为“什么样的”或“何种性质的”。这个拉丁语词根通过法语 \"qualification\" 进入英语，并保留了其原始含义。\n\n在英语的语境中，\"qualification\" 作为名词，指的是某人或某事物具备满足特定要求或标准的“资格”或“条件”。这里的关键词“资格”和“条件”正是基于该词在拉丁语中的原始含义——描述某物或某人所具有的性质或状态，这些性质或状态使它们适合或符合某个特定的角色、任务或标准。",
+    "level": "B1",
+    "topic": "work",
+    "freq": {
+      "subtlex": {
+        "rank": 24806,
+        "count": 570
+      },
+      "google10k": {
+        "rank": 8311
+      },
+      "google20k": {
+        "rank": 8406
+      },
+      "norvig": {
+        "rank": 8406,
+        "count": 6537637
+      },
+      "openepdRarity": 11310.0,
+      "rank": 24806,
+      "band": "5"
+    },
+    "lemma": "qualification",
+    "family": "qualification",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/qualification.mp3",
+      "uk": "word/gb_ryan/qualification.mp3",
+      "usV9": "word/us_alysa/qualification.mp3",
+      "ukV9": "word/gb_scott/qualification.mp3",
+      "cn": "cn/qualification.mp3",
+      "shagua": "shagua/qualification.mp3",
+      "splitUs": "split/us_aria/qualification.mp3",
+      "splitUk": "split/gb_ryan/qualification.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "qualifications": {
@@ -652,6 +1337,124 @@
           ]
         }
       ]
+    },
+    "display": "qualified",
+    "bookCodes": [
+      "mse-pet",
+      "pep-s-x3",
+      "zhiyu-b2"
+    ],
+    "bookLevels": [
+      "B1",
+      "B2",
+      "高中选择性必修三"
+    ],
+    "meanings": [
+      {
+        "pos": "adj.",
+        "zh": "有资格的；能胜任的",
+        "en": "having the training, skills, or experience needed for something"
+      },
+      {
+        "pos": "adj.",
+        "zh": "（人）具备完成工作所需的技能、知识或正式资质；胜任的；合格的。",
+        "en": "Having the necessary skills, knowledge, or official credentials to do a job or task well."
+      },
+      {
+        "pos": "v.",
+        "zh": "符合某项要求或条件（如考试、比赛、补助等）；达到资格。",
+        "en": "Having met the required conditions for something (like an exam, competition, or benefit)."
+      },
+      {
+        "pos": "adj.",
+        "zh": "（陈述/赞美等）有所保留的；带条件的；被限定的。",
+        "en": "Limited or made less strong by adding conditions or exceptions."
+      },
+      {
+        "pos": "adj.",
+        "zh": "有资格的；合格的；有保留的；有限制的",
+        "en": null
+      },
+      {
+        "pos": "v.",
+        "zh": "取得资格；“qualify”的过去式和过去分词",
+        "en": null
+      }
+    ],
+    "pos": [
+      "adj.",
+      "v."
+    ],
+    "meaningZh": "有资格的；能胜任的",
+    "meaningEn": "having the training, skills, or experience needed for something",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈkwɒlɪfaɪd",
+      "us": "ˈkwɑːlɪfaɪd"
+    },
+    "examples": [
+      {
+        "en": "Only a qualified electrician should repair that damaged socket.",
+        "zh": "只有具备资质的电工才应该修理那个损坏的插座。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Governments should invest in teacher training to ensure that every school has enough qualified staff.",
+        "zh": "政府应投入资金培训教师，确保每所学校都有足够的合格教职人员。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "She is qualified to teach high school math.",
+        "zh": "她具备教授高中数学的资质。",
+        "source": "imsingee"
+      },
+      {
+        "en": "You’re qualified for the position, but we need someone who can start immediately.",
+        "zh": "你胜任这个职位，但我们需要能立刻入职的人。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "“qualified”这个单词的词源可以追溯到拉丁语“qualis”和“facere”的组合。\n\n- “qualis”在拉丁语中意为“什么种类的”或“怎样的”，它表达了某种性质或特征。\n- “facere”在拉丁语中是一个动词词根，意为“做”或“制造”。但它在这里并不直接构成“qualified”的词根，而是与“qualis”结合后，通过法语或其他罗曼语系语言的演变，产生了与性质、特征相关的形容词形式。\n\n在“qualified”作为形容词的使用中，“有资格的；合格的”这一含义，源自描述某物或某人具有特定性质或特征，从而符合某种标准或条件。\n\n至于“有保留的；有限制的”这一含义，它可能源自“qualified”在表达某事物或某人在某一方面具有某种特性，但同时在其他方面可能存在限制或不足。这反映了“qualified”一词在使用时的多面性和条件性。\n\n因此，关键词包括：“qualis”（什么种类的/怎样的）、“facere”（做/制造，虽不直接构成“qualified”的词根，但体现了其词源演变）、“性质/特征”、“标准/条件”、“限制/不足”。",
+    "level": "B2",
+    "topic": "work",
+    "freq": {
+      "subtlex": {
+        "rank": 5784,
+        "count": 5654
+      },
+      "google10k": {
+        "rank": 3317
+      },
+      "google20k": {
+        "rank": 3344
+      },
+      "norvig": {
+        "rank": 3344,
+        "count": 22754976
+      },
+      "openepdRarity": 4810.0,
+      "rank": 5784,
+      "band": "4"
+    },
+    "audio": {
+      "us": "word/us_aria/qualified.mp3",
+      "uk": "word/gb_ryan/qualified.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/qualified.mp3",
+      "shagua": "shagua/qualified.mp3",
+      "splitUs": "split/us_aria/qualified.mp3",
+      "splitUk": "split/gb_ryan/qualified.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "qualify": {
@@ -762,6 +1565,127 @@
           ]
         }
       ]
+    },
+    "display": "qualify",
+    "bookCodes": [
+      "cet4",
+      "cet6",
+      "kew4500",
+      "jj-s-x1",
+      "pep-s-x2",
+      "zhiyu-b2"
+    ],
+    "bookLevels": [
+      "A2",
+      "B2",
+      "CET-4",
+      "CET-6",
+      "高中选择性必修一",
+      "高中选择性必修二"
+    ],
+    "meanings": [
+      {
+        "pos": "v.",
+        "zh": "有资格；符合条件",
+        "en": "to have the right or meet the conditions to do or receive something"
+      },
+      {
+        "pos": "v.",
+        "zh": "（因具备技能、经验或条件而）有资格；符合条件",
+        "en": "to have the needed skills, experience, or conditions to do something or be accepted"
+      },
+      {
+        "pos": "v.",
+        "zh": "（通过考试/达到标准而）使合格；使获得资格",
+        "en": "to officially make someone eligible, often by passing a test or meeting a standard"
+      },
+      {
+        "pos": "v.",
+        "zh": "限定；修正（说法）；使不那么绝对",
+        "en": "to add limits or conditions to a statement; to make it less absolute"
+      },
+      {
+        "pos": "v.",
+        "zh": "使合格；使具有资格",
+        "en": null
+      }
+    ],
+    "pos": [
+      "v."
+    ],
+    "meaningZh": "有资格；符合条件",
+    "meaningEn": "to have the right or meet the conditions to do or receive something",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈkwɒlɪfaɪ",
+      "us": "ˈkwɑːlɪfaɪ"
+    },
+    "examples": [
+      {
+        "en": "You must qualify before the final race.",
+        "zh": "我们队还需要再赢一场才能进入决赛。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Students from low-income households may qualify for financial support that covers tuition fees and essential living costs.",
+        "zh": "低收入家庭的学生可能符合获得经济资助的条件，用以支付学费和基本生活开支。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "She qualifies for the scholarship because of her grades.",
+        "zh": "她因为成绩优秀而符合奖学金的申请条件。",
+        "source": "imsingee"
+      },
+      {
+        "en": "Do I qualify to apply for this job?",
+        "zh": "我有资格申请这份工作吗？",
+        "source": "imsingee"
+      }
+    ],
+    "story": "“qualify” 这个词的词源可以追溯到拉丁语中的“qualificare”，由“qualis”和“-ficare”组成。其中，“qualis”意为“什么样的，何种性质的”，而“-ficare”是一个动词后缀，表示“使……成为”。因此，“qualificare”的本意是“使具有某种性质或特征”，进而引申为“使合格”或“使具有资格”。\n\n在这个词源中，关键词为“qualis”（何种性质的）和“-ficare”（使……成为），它们共同构成了“qualify”的基本含义，即赋予某人或某物某种特性或资格，使其符合特定的标准或要求。",
+    "level": "B2",
+    "topic": "education",
+    "freq": {
+      "subtlex": {
+        "rank": 10868,
+        "count": 2189
+      },
+      "google10k": {
+        "rank": 6361
+      },
+      "google20k": {
+        "rank": 6428
+      },
+      "norvig": {
+        "rank": 6428,
+        "count": 9469457
+      },
+      "openepdRarity": 7377.0,
+      "rank": 10868,
+      "band": "5"
+    },
+    "lemma": "qualify",
+    "family": "qualify",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/qualify.mp3",
+      "uk": "word/gb_ryan/qualify.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/qualify.mp3",
+      "shagua": "shagua/qualify.mp3",
+      "splitUs": "split/us_aria/qualify.mp3",
+      "splitUk": "split/gb_ryan/qualify.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "qualitative": {
@@ -928,6 +1852,109 @@
           ]
         }
       ]
+    },
+    "display": "qualitative",
+    "bookCodes": [
+      "cet6",
+      "kew7200",
+      "zhiyu-b2"
+    ],
+    "bookLevels": [
+      "B1",
+      "B2",
+      "CET-6"
+    ],
+    "meanings": [
+      {
+        "pos": "adj.",
+        "zh": "定性的；与性质有关的",
+        "en": "relating to the quality or nature of something, rather than to quantities or numbers"
+      },
+      {
+        "pos": "adj.",
+        "zh": "与事物的“质量、性质、特征”有关（描述“是什么样”），而不是数量或数值。",
+        "en": "Related to the quality or character of something (what it is like), not its size or number."
+      },
+      {
+        "pos": "adj.",
+        "zh": "（研究中）以文字、观察或访谈为基础，而不是以测量数据或统计为基础的。",
+        "en": "In research, based on words, observations, or interviews rather than measurements or statistics."
+      },
+      {
+        "pos": "adj.",
+        "zh": "性质的；定性的",
+        "en": null
+      }
+    ],
+    "pos": [
+      "adj."
+    ],
+    "meaningZh": "定性的；与性质有关的",
+    "meaningEn": "relating to the quality or nature of something, rather than to quantities or numbers",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈkwɒlɪtətɪv",
+      "us": "ˈkwɑːlɪteɪtɪv"
+    },
+    "examples": [
+      {
+        "en": "We need qualitative research to understand people's opinions.",
+        "zh": "我们需要定性研究来了解人们的观点。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "The study combined qualitative interviews with quantitative surveys.",
+        "zh": "该研究将定性访谈与定量调查结合起来。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "We collected qualitative feedback about how users felt using the app.",
+        "zh": "我们收集了关于用户使用这个应用时感受的定性反馈。",
+        "source": "imsingee"
+      },
+      {
+        "en": "The report includes qualitative descriptions of classroom behavior.",
+        "zh": "报告包含对课堂行为的定性描述。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "Qualitative 这个词的词源可以追溯到拉丁语中的 \"qualis\"，意为“什么种类、什么性质的”。在词源学中，\"qualis\" 是形容词 \"qualis, quae, quod\" 的基础，用于提问或限定事物的性质或种类。当 \"qualis\" 进入法语成为 \"qualitatif\" 时，它开始指代“性质的”或“定性的”特征。随后，这个词又经过英语语言的演变，最终形成了我们现今所使用的 \"qualitative\"。\n\n在 \"qualitative\" 这个词的形容词形式中，关键词为 性质（quality） 和 定性的（defining the nature or kind）。这个形容词用于描述那些基于性质、特性或种类，而非数量或度量标准的特征或属性。",
+    "level": "B2",
+    "topic": "science",
+    "freq": {
+      "google20k": {
+        "rank": 11197
+      },
+      "norvig": {
+        "rank": 11197,
+        "count": 4233032
+      },
+      "openepdRarity": 19335.0,
+      "rank": 11197,
+      "band": "5"
+    },
+    "lemma": "qualitative",
+    "family": "qualitative",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/qualitative.mp3",
+      "uk": "word/gb_ryan/qualitative.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/qualitative.mp3",
+      "shagua": "shagua/qualitative.mp3",
+      "splitUs": "split/us_aria/qualitative.mp3",
+      "splitUk": "split/gb_ryan/qualitative.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "qualities": {
@@ -1087,6 +2114,143 @@
           ]
         }
       ]
+    },
+    "display": "quality",
+    "bookCodes": [
+      "cet4",
+      "gaokao",
+      "zhongkao",
+      "mse-pet",
+      "kew4500",
+      "jj-j9a",
+      "jj-s-b1",
+      "pep-j8a-2025",
+      "pep-s-b2",
+      "re-2",
+      "zhiyu-a2"
+    ],
+    "bookLevels": [
+      "A2",
+      "B1",
+      "CET-4",
+      "初中",
+      "初中九上",
+      "初中八上",
+      "国家地理",
+      "高中",
+      "高中必修一",
+      "高中必修二"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "质量；品质",
+        "en": "how good or bad something is"
+      },
+      {
+        "pos": "n.",
+        "zh": "品质；质量：指某物好或坏的程度，或某事物的水准（常指产品、工作或表现）。",
+        "en": "How good or bad something is; the standard of something (often about products, work, or performance)."
+      },
+      {
+        "pos": "n.",
+        "zh": "特质；特性：某人或某物所拥有的特点（常指优点）。",
+        "en": "A characteristic or feature that someone or something has (often a positive one)."
+      },
+      {
+        "pos": "adj.",
+        "zh": "高质量的；优质的（放在名词前作定语）。",
+        "en": "High standard; excellent (used before a noun)."
+      },
+      {
+        "pos": "n.",
+        "zh": "质量；素质；品质",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n.",
+      "adj."
+    ],
+    "meaningZh": "质量；品质",
+    "meaningEn": "how good or bad something is",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈkwɒləti",
+      "us": "ˈkwɑːləti"
+    },
+    "syllableTypes": [
+      "closed",
+      "open",
+      "open"
+    ],
+    "syllablePattern": "closed+open+open",
+    "examples": [
+      {
+        "en": "This bread has a high quality.",
+        "zh": "这种面包质量很好。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Governments should improve the quality of public transport before encouraging people to give up driving.",
+        "zh": "政府应先提高公共交通的质量，再鼓励人们放弃开车。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "The quality of this coffee is excellent.",
+        "zh": "这款咖啡的品质非常好。",
+        "source": "imsingee"
+      },
+      {
+        "en": "We need to improve the quality of our customer service.",
+        "zh": "我们需要提升客户服务的质量。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "Quality 这个单词的词源可以追溯到拉丁语中的 \"qualis\"，意为“什么种类的，什么样的”。它经过法语 \"qualité\" 进入英语，保留了其原始含义，即“某物或某人的特性或本质”。在现代英语中，\"quality\" 一词常用于描述物品、服务或人的特性、属性或素质，特别是指其卓越或优秀的程度，如“高质量的产品”或“个人的高尚品质”。因此，关键词“质量”、“素质”和“品质”都源于 \"quality\" 的核心意义——即某物的本质或特性。",
+    "level": "A2",
+    "topic": "uncategorized",
+    "freq": {
+      "subtlex": {
+        "rank": 2818,
+        "count": 14596
+      },
+      "google10k": {
+        "rank": 391
+      },
+      "google20k": {
+        "rank": 392
+      },
+      "norvig": {
+        "rank": 392,
+        "count": 189509533
+      },
+      "openepdRarity": 1247.0,
+      "rank": 2818,
+      "band": "2"
+    },
+    "lemma": "quality",
+    "family": "quality",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quality.mp3",
+      "uk": "word/gb_ryan/quality.mp3",
+      "usV9": "word/us_alysa/quality.mp3",
+      "ukV9": "word/gb_scott/quality.mp3",
+      "cn": "cn/quality.mp3",
+      "shagua": "shagua/quality.mp3",
+      "splitUs": "split/us_aria/quality.mp3",
+      "splitUk": "split/gb_ryan/quality.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "quandary": {
@@ -1105,8 +2269,105 @@
     }
   },
   "quantifiable": {
+    "syllables": {
+      "spelling": "quan-tifi-able",
+      "uk": "kwɒntɪfaɪəbl",
+      "us": "kwɑntɪ'faɪəbl"
+    },
     "pronunciation": {
       "wordAudio": "word/quantifiable.mp3"
+    },
+    "display": "quantifiable",
+    "bookCodes": [
+      "cet6",
+      "zhiyu-b2"
+    ],
+    "bookLevels": [
+      "B2",
+      "CET-6"
+    ],
+    "meanings": [
+      {
+        "pos": "adj.",
+        "zh": "可量化的；可以定量表示的",
+        "en": "able to be measured or expressed as a quantity"
+      },
+      {
+        "pos": "adj.",
+        "zh": "可量化的；能用数字衡量或统计的（常指数据）。",
+        "en": "Able to be measured or counted, often using numbers (data)."
+      },
+      {
+        "pos": null,
+        "zh": "可以定量的;能量化的",
+        "en": null
+      }
+    ],
+    "pos": [
+      "adj."
+    ],
+    "meaningZh": "可量化的；可以定量表示的",
+    "meaningEn": "able to be measured or expressed as a quantity",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "kwɒntɪfaɪəbl",
+      "us": "kwɑntɪ'faɪəbl"
+    },
+    "examples": [
+      {
+        "en": "The benefits of the new system are quantifiable.",
+        "zh": "新系统的好处是可以量化的。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Customer satisfaction is not always easily quantifiable.",
+        "zh": "客户满意度并不总是容易量化的。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "We need quantifiable results, such as higher sales or fewer errors.",
+        "zh": "我们需要可量化的结果，比如销售额增长或错误减少。",
+        "source": "imsingee"
+      },
+      {
+        "en": "Customer satisfaction is hard to make quantifiable, but surveys help.",
+        "zh": "顾客满意度很难量化，但问卷调查会有帮助。",
+        "source": "imsingee"
+      }
+    ],
+    "level": "B2",
+    "topic": "science",
+    "freq": {
+      "norvig": {
+        "rank": 44573,
+        "count": 405399
+      },
+      "openepdRarity": 45861.0,
+      "rank": 44573,
+      "band": "5"
+    },
+    "lemma": "quantifiable",
+    "family": "quantify",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quantifiable.mp3",
+      "uk": "word/gb_ryan/quantifiable.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/quantifiable.mp3",
+      "shagua": null,
+      "splitUs": null,
+      "splitUk": null
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "pyphen",
+      "examples": "senses"
     }
   },
   "quantify": {
@@ -1210,6 +2471,109 @@
           ]
         }
       ]
+    },
+    "display": "quantify",
+    "bookCodes": [
+      "cet6",
+      "zhiyu-b2"
+    ],
+    "bookLevels": [
+      "B2",
+      "CET-6"
+    ],
+    "meanings": [
+      {
+        "pos": "v.",
+        "zh": "量化；确定数量",
+        "en": "to measure or express the amount of something"
+      },
+      {
+        "pos": "vt.",
+        "zh": "用数字表示或衡量；量化；说明有多少、多少次",
+        "en": "to express or measure something as a number; to state how much, how many, or how often"
+      },
+      {
+        "pos": "vt.",
+        "zh": "使某事变得可用数据衡量；用数据加以说明",
+        "en": "to make something measurable by using numbers or data"
+      },
+      {
+        "pos": "v.",
+        "zh": "量度；确定…数量；量化",
+        "en": null
+      }
+    ],
+    "pos": [
+      "v.",
+      "vt."
+    ],
+    "meaningZh": "量化；确定数量",
+    "meaningEn": "to measure or express the amount of something",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈkwɒntɪfaɪ",
+      "us": "ˈkwɑːntɪfaɪ"
+    },
+    "examples": [
+      {
+        "en": "This app helps me quantify how much water I drink.",
+        "zh": "这个应用帮我量化每天的饮水量。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Researchers find it difficult to quantify the long-term social benefits of investing in public libraries.",
+        "zh": "研究人员发现，投资公共图书馆的长期社会效益很难量化。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "The study tries to quantify the health benefits of daily exercise.",
+        "zh": "这项研究试图量化每天运动对健康的益处。",
+        "source": "imsingee"
+      },
+      {
+        "en": "It’s hard to quantify how much stress he’s under.",
+        "zh": "很难量化他承受了多大的压力。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "“quantify” 这个词的词源可以追溯到拉丁语“quantus”，意为“多少”或“多大”，以及后缀“-fy”，该后缀在英语中常用来构成动词，表示“使...化”或“做...”。\n\n在这个词的现代应用中，“quantify” 的关键含义与“量度”、“确定...数量”以及“量化”紧密相关。这些关键词体现了该词的核心意义，即用于将事物或现象转化为可以测量、计数或计算的数值或量度。\n\n因此，可以说“quantify”的词源包含了“quantus”（多少）这一核心词根，以及“-fy”（使...化）这一动词后缀，共同构成了这个表示量化或量度动作的英语单词。",
+    "level": "B2",
+    "topic": "thinking",
+    "freq": {
+      "subtlex": {
+        "rank": 45387,
+        "count": 190
+      },
+      "norvig": {
+        "rank": 20677,
+        "count": 1512122
+      },
+      "openepdRarity": 24616.0,
+      "rank": 45387,
+      "band": "5"
+    },
+    "lemma": "quantify",
+    "family": "quantify",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quantify.mp3",
+      "uk": "word/gb_ryan/quantify.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/quantify.mp3",
+      "shagua": "shagua/quantify.mp3",
+      "splitUs": "split/us_aria/quantify.mp3",
+      "splitUk": "split/gb_ryan/quantify.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "quantitative": {
@@ -1369,6 +2733,105 @@
           ]
         }
       ]
+    },
+    "display": "quantitative",
+    "bookCodes": [
+      "cet6",
+      "zhiyu-c1"
+    ],
+    "bookLevels": [
+      "C1",
+      "CET-6"
+    ],
+    "meanings": [
+      {
+        "pos": "adj.",
+        "zh": "定量的；数量的",
+        "en": "relating to amounts that can be measured or counted"
+      },
+      {
+        "pos": "adj.",
+        "zh": "与数字、数量或测量有关的；可计数或可测量的。",
+        "en": "Relating to numbers, amounts, or measurements (something that can be counted or measured)."
+      },
+      {
+        "pos": "adj.",
+        "zh": "数量的；定量的",
+        "en": null
+      }
+    ],
+    "pos": [
+      "adj."
+    ],
+    "meaningZh": "定量的；数量的",
+    "meaningEn": "relating to amounts that can be measured or counted",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈkwɒntɪtətɪv",
+      "us": "ˈkwɑːntəteɪtɪv"
+    },
+    "examples": [
+      {
+        "en": "Our coach uses quantitative data to track our progress.",
+        "zh": "我们的教练用定量数据跟踪我们的进步。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Quantitative research allows policymakers to compare employment trends across regions using consistent statistical measures.",
+        "zh": "定量研究使政策制定者能够使用统一的统计指标，比较不同地区的就业趋势。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "The report includes quantitative data such as sales figures and customer counts.",
+        "zh": "报告包含销售数字、顾客人数等定量数据。",
+        "source": "imsingee"
+      },
+      {
+        "en": "Quantitative research focuses on measuring results and comparing statistics.",
+        "zh": "定量研究侧重于测量结果并比较统计数据。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "\"quantitative\" 这个单词的词源可以追溯到拉丁语中的 \"quantus\"（意为“多少”）和 \"-itativus\"（后缀，表示“…的”或“与…有关的”）。这两个元素结合在一起，形成了 \"quantitativus\"，意指“与数量有关的”或“数量的”。在英语中，这个拉丁语词汇经过演变，形成了 \"quantitative\"。\n\n关于您提到的“数量的；定量的”这两个关键词，它们在“quantitative”的定义中占据了核心地位。其中，“数量的”直接对应于“quantus”的原始含义，即表示“多少”或“数量”；而“定量的”则强调了这种数量的可测量、可确定和可量化的特性，这与“quantitative”作为形容词在科学、数学和统计学等领域中的应用相吻合。",
+    "level": "C1",
+    "topic": "education",
+    "freq": {
+      "google10k": {
+        "rank": 8035
+      },
+      "google20k": {
+        "rank": 8128
+      },
+      "norvig": {
+        "rank": 8128,
+        "count": 6856307
+      },
+      "openepdRarity": 13677.0,
+      "rank": 8035,
+      "band": "4"
+    },
+    "lemma": "quantitative",
+    "family": "quantitative",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quantitative.mp3",
+      "uk": "word/gb_ryan/quantitative.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/quantitative.mp3",
+      "shagua": "shagua/quantitative.mp3",
+      "splitUs": "split/us_aria/quantitative.mp3",
+      "splitUk": "split/gb_ryan/quantitative.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "quantity": {
@@ -1528,6 +2991,132 @@
           ]
         }
       ]
+    },
+    "display": "quantity",
+    "bookCodes": [
+      "cet4",
+      "cet6",
+      "gaokao",
+      "mse-pet",
+      "kew4500",
+      "jj-j9a",
+      "jj-s-x3",
+      "pep-s-x2",
+      "zhiyu-b1"
+    ],
+    "bookLevels": [
+      "A2",
+      "B1",
+      "CET-4",
+      "CET-6",
+      "初中九上",
+      "高中",
+      "高中选择性必修三",
+      "高中选择性必修二"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "数量；量",
+        "en": "an amount or number of something"
+      },
+      {
+        "pos": "n.",
+        "zh": "数量；量（某物有多少）",
+        "en": "the amount or number of something (how much there is)"
+      },
+      {
+        "pos": "n.",
+        "zh": "（具体的）数量；（尤指）计量的量",
+        "en": "a specific amount of something, especially measured or counted"
+      },
+      {
+        "pos": "n.",
+        "zh": "大量（多用于短语 in quantity / in quantities）",
+        "en": "a large amount (used mainly in the phrase “in quantity/in quantities”)"
+      },
+      {
+        "pos": "n.",
+        "zh": "量；数量；大量",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n."
+    ],
+    "meaningZh": "数量；量",
+    "meaningEn": "an amount or number of something",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈkwɒntəti",
+      "us": "ˈkwɑːntəti"
+    },
+    "examples": [
+      {
+        "en": "We need a large quantity of rice.",
+        "zh": "我们需要大量大米。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Reducing the quantity of food wasted by households could lower both environmental damage and living costs.",
+        "zh": "减少家庭食物浪费量，既能减轻环境损害，也能降低生活成本。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "We need a large quantity of water for the trip.",
+        "zh": "这次旅行我们需要大量的水。",
+        "source": "imsingee"
+      },
+      {
+        "en": "The quantity of homework is manageable today.",
+        "zh": "今天作业量还算可以应付。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "Quantity 这个词的词源可以追溯到拉丁语中的 \"quantus\"，意为“多少”或“多大”。这个拉丁语词根在多种欧洲语言中都有所体现，特别是在法语的 \"quantité\" 和英语的 \"quantity\" 中。\n\n 词源分析：\n\t+ “Quantus” 是一个形容词，表示数量或程度的大小。\n\t+ 它源自更早的印欧语根，可能与“know”（知道）相关，因为知道数量或程度是理解事物的一个重要方面。\n 含义演变：\n\t+ 从“quantus”这个形容词，人们发展出了名词形式 \"quantia\"，用来具体指代数量或程度本身。\n\t+ 在进入法语和英语等语言时，这些形式经历了语音和拼写的变化，但核心含义——“数量”或“量”得以保留。\n 现代含义：\n\t+ 在现代英语中，\"quantity\" 主要用作名词，表示数量、量或大量。它经常与可数或不可数的事物一起使用，来描述事物的多少或程度的大小。\n\n因此，quantity 这个词词源上的关键词包括“quantus”（拉丁语中表示“多少”或“多大”的词根）、“数量”和“量”。这些元素共同构成了该词的核心含义和演变历史。",
+    "level": "B1",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 12237,
+        "count": 1824
+      },
+      "google10k": {
+        "rank": 2109
+      },
+      "google20k": {
+        "rank": 2126
+      },
+      "norvig": {
+        "rank": 2126,
+        "count": 38123233
+      },
+      "openepdRarity": 8773.0,
+      "rank": 12237,
+      "band": "5"
+    },
+    "lemma": "quantity",
+    "family": "quantity",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quantity.mp3",
+      "uk": "word/gb_ryan/quantity.mp3",
+      "usV9": "word/us_alysa/quantity.mp3",
+      "ukV9": "word/gb_scott/quantity.mp3",
+      "cn": "cn/quantity.mp3",
+      "shagua": "shagua/quantity.mp3",
+      "splitUs": "split/us_aria/quantity.mp3",
+      "splitUk": "split/gb_ryan/quantity.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "quantum": {
@@ -1582,6 +3171,120 @@
           ]
         }
       ]
+    },
+    "display": "quantum",
+    "bookCodes": [
+      "kew7200",
+      "zhiyu-b2"
+    ],
+    "bookLevels": [
+      "B1",
+      "B2"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "量子（物理学中能量等的最小不可分割单位）",
+        "en": "the smallest discrete unit of energy or other physical quantity in physics"
+      },
+      {
+        "pos": "n.",
+        "zh": "（物理）量子：某种量（尤其是能量）的最小离散单位（像“一包/一份”）；常见于“量子物理”，研究极微小尺度的自然规律。",
+        "en": "In physics, the smallest discrete unit (or “packet”) of something, especially energy; commonly used in “quantum physics,” the study of nature at very small scales."
+      },
+      {
+        "pos": "n.",
+        "zh": "（引申）巨大变化/飞跃（常用于短语“a quantum leap”）。",
+        "en": "A major change or leap in amount, level, or progress (often in the phrase “a quantum leap”)."
+      },
+      {
+        "pos": "adj.",
+        "zh": "量子的；与量子物理有关的；与原子及亚原子尺度的物质与能量行为有关的。",
+        "en": "Relating to quantum physics or the behavior of matter and energy at atomic and subatomic scales."
+      },
+      {
+        "pos": null,
+        "zh": "n: 量子",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n.",
+      "adj."
+    ],
+    "meaningZh": "量子（物理学中能量等的最小不可分割单位）",
+    "meaningEn": "the smallest discrete unit of energy or other physical quantity in physics",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈkwɒntəm",
+      "us": "ˈkwɑːntəm"
+    },
+    "examples": [
+      {
+        "en": "He studies quantum physics at college.",
+        "zh": "他在大学学习量子物理。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "A photon is a quantum of light energy.",
+        "zh": "光子是光能的一个量子。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "Quantum physics explains how atoms and electrons behave.",
+        "zh": "量子物理解释原子和电子如何运动与表现。",
+        "source": "imsingee"
+      },
+      {
+        "en": "The new battery is a quantum leap in performance.",
+        "zh": "这款新电池在性能上是一次巨大的飞跃。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "Quantum这个单词的词源：\n\nQuantum这个单词来源于拉丁语“quantus”，意为“有多少”或“相当数量的某物质”。它最早由德国物理学家M·普朗克在1900年提出，用于描述能量在微观尺度上的不连续、离散性质。普朗克假设黑体辐射中的辐射能量是不连续的，只能取能量基本单位的整数倍，这一假设很好地解释了黑体辐射的实验现象，也为量子力学的诞生奠定了基础。\n\n 词源含义：Quantum在拉丁语中代表数量的概念，即“有多少”或“相当数量的某物质”，在物理学中引申为“一个物理量如果存在最小的不可分割的基本单位”。\n 提出背景：在19世纪后期，科学家们发现很多物理现象无法用经典理论解释，特别是在黑体辐射问题的研究中。普朗克在1900年提出了量子假设，标志着量子力学的诞生。\n 物理意义：在物理学中，Quantum用于描述能量、角动量、自旋、电荷等物理量的不连续、离散性质，这些物理量在微观尺度上以量子化的方式存在。例如，“光的量子”（光子）是光的基本能量单位，体现了光的“波粒二象性”。\n\n综上所述，Quantum这个单词的词源可以追溯到拉丁语“quantus”，经过普朗克的引入和物理学的发展，成为描述微观尺度上物理量不连续、离散性质的重要概念。",
+    "level": "B2",
+    "topic": "science",
+    "freq": {
+      "subtlex": {
+        "rank": 7877,
+        "count": 3612
+      },
+      "google10k": {
+        "rank": 5475
+      },
+      "google20k": {
+        "rank": 5532
+      },
+      "norvig": {
+        "rank": 5532,
+        "count": 11611352
+      },
+      "openepdRarity": 8774.0,
+      "rank": 7877,
+      "band": "4"
+    },
+    "lemma": "quantum",
+    "family": "quantum",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quantum.mp3",
+      "uk": "word/gb_ryan/quantum.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/quantum.mp3",
+      "shagua": null,
+      "splitUs": "split/us_aria/quantum.mp3",
+      "splitUk": "split/gb_ryan/quantum.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "quarantine": {
@@ -1739,6 +3442,123 @@
           ]
         }
       ]
+    },
+    "display": "quarrel",
+    "bookCodes": [
+      "cet4",
+      "gaokao",
+      "kew4500",
+      "zhiyu-b1"
+    ],
+    "bookLevels": [
+      "A2",
+      "B1",
+      "CET-4",
+      "高中"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "争吵，口角",
+        "en": "an angry argument or disagreement between people"
+      },
+      {
+        "pos": "n.",
+        "zh": "（常指熟人之间的）争吵；口角",
+        "en": "an angry argument or disagreement, often between people who know each other"
+      },
+      {
+        "pos": "v.",
+        "zh": "争吵；吵架",
+        "en": "to argue angrily; to have a heated disagreement"
+      },
+      {
+        "pos": "n.",
+        "zh": "不满；异议（常用于：have a quarrel with…）",
+        "en": "a reason for complaint or disagreement (often used in the pattern: have a quarrel with something)"
+      },
+      {
+        "pos": "v.",
+        "zh": "争吵；吵架；吵嘴",
+        "en": null
+      },
+      {
+        "pos": "n.",
+        "zh": "争吵；口角；拌嘴",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "meaningZh": "争吵，口角",
+    "meaningEn": "an angry argument or disagreement between people",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈkwɒrəl",
+      "us": "ˈkwɑːrəl"
+    },
+    "examples": [
+      {
+        "en": "The two friends had a short quarrel.",
+        "zh": "两个朋友发生了短暂的争吵。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Their quarrel over money lasted for years.",
+        "zh": "他们因钱而起的争吵持续了多年。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "They had a quarrel about money, but they apologized later.",
+        "zh": "他们因为钱吵了一架，但后来道歉和好了。",
+        "source": "imsingee"
+      },
+      {
+        "en": "A small quarrel can grow into a big conflict if no one listens.",
+        "zh": "如果没人愿意倾听，小口角也可能升级成大冲突。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "“Quarrel” 这个单词的词源可以追溯到中世纪法语中的 “querelle”，它本身来自拉丁语 “querella”，意为“抱怨”或“诉讼”。在拉丁语中，“querella” 来自于动词 “quaerere”，意思是“寻找”或“询问”，后引申为“询问以找出问题”或“抱怨”。\n\n随着语言的演变，“querella” 和 “querere” 的含义逐渐扩展到了“争吵”或“吵架”的层面，这可能是因为当人们“寻找”或“询问”问题或不满的根源时，常常会引发争论或争吵。因此，“quarrel” 这个词在现代英语中主要被用作动词，表示“争吵；吵架；吵嘴”。\n\n关键词包括：“querella”（拉丁语）、“querere”（拉丁语动词）、“寻找”、“询问”、“抱怨”、“争吵”、“吵架”、“吵嘴”。",
+    "level": "B1",
+    "topic": "society",
+    "freq": {
+      "subtlex": {
+        "rank": 7289,
+        "count": 4066
+      },
+      "norvig": {
+        "rank": 36034,
+        "count": 584822
+      },
+      "openepdRarity": 22708.0,
+      "rank": 7289,
+      "band": "4"
+    },
+    "lemma": "quarrel",
+    "family": "quarrel",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quarrel.mp3",
+      "uk": "word/gb_ryan/quarrel.mp3",
+      "usV9": "word/us_alysa/quarrel.mp3",
+      "ukV9": "word/gb_scott/quarrel.mp3",
+      "cn": "cn/quarrel.mp3",
+      "shagua": "shagua/quarrel.mp3",
+      "splitUs": "split/us_aria/quarrel.mp3",
+      "splitUk": "split/gb_ryan/quarrel.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "quarreled": {
@@ -1866,6 +3686,130 @@
           ]
         }
       ]
+    },
+    "display": "quarry",
+    "bookCodes": [
+      "kew7200",
+      "pep-s-x2",
+      "zhiyu-b2"
+    ],
+    "bookLevels": [
+      "B1",
+      "B2",
+      "高中选择性必修二"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "采石场",
+        "en": "a place where stone is cut from the ground"
+      },
+      {
+        "pos": "n.",
+        "zh": "采石场；采砂/采砾场（从地里开采石头、砂、砾等材料用于建筑或工业的地方）",
+        "en": "A place where stone, sand, gravel, or other materials are dug out of the ground for building or industry."
+      },
+      {
+        "pos": "n.",
+        "zh": "猎物；（现代也可指）被追捕/追踪的对象",
+        "en": "An animal (or, in modern use, a person) that is hunted or chased."
+      },
+      {
+        "pos": "v.",
+        "zh": "追猎；追捕（某人或某物）",
+        "en": "To hunt or chase (someone or something) as prey."
+      },
+      {
+        "pos": "vt.",
+        "zh": "从采石场开采（石料等）；采掘",
+        "en": "To cut stone from a quarry; to extract (stone or other material) from the ground."
+      },
+      {
+        "pos": "n.",
+        "zh": "采石场；猎物",
+        "en": null
+      },
+      {
+        "pos": "v.",
+        "zh": "挖出；苦心找出",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n.",
+      "v.",
+      "vt."
+    ],
+    "meaningZh": "采石场",
+    "meaningEn": "a place where stone is cut from the ground",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈkwɒri",
+      "us": "ˈkwɑːri"
+    },
+    "examples": [
+      {
+        "en": "Workers cut rock at the quarry.",
+        "zh": "工人们在采石场开采岩石。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Restoring an abandoned quarry can create valuable wildlife habitats while reducing risks to nearby communities.",
+        "zh": "修复废弃采石场可以创造宝贵的野生动物栖息地，同时降低周边社区面临的风险。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "The town grew around a limestone quarry.",
+        "zh": "这座小镇围绕着一座石灰岩采石场发展起来。",
+        "source": "imsingee"
+      },
+      {
+        "en": "Trucks carried gravel from the quarry to the construction site.",
+        "zh": "卡车把砾石从采石场运到工地。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "\"Quarry\" 这个单词的词源可以追溯到古法语 \"querre\" 或 \"querrie\"，意为“石头堆”或“石头采集地”。在中世纪，这个词通常指用来开采石头的露天采石场，特别是用于建筑或雕刻的石材。\n\n至于“猎物”这一含义，实际上并不是 \"quarry\" 的原始或主要含义。然而，在一些现代语境中，\"quarry\" 偶尔被用作“猎物”的非正式或比喻性说法，尤其是当涉及到追踪或狩猎动物时。这种用法可能是通过隐喻或联想发展而来，即将被开采的石头（作为固定和被动的目标）与被捕猎的动物（作为移动和主动的目标）相比较。\n\n关键词：\n\n 采石场：stone quarry, open-pit quarry\n 猎物：metaphorical use, hunting target\n\n需要注意的是，“猎物”这一含义并不是 \"quarry\" 的标准或主要定义，而是在特定语境下的非标准用法。",
+    "level": "B2",
+    "topic": "environment",
+    "freq": {
+      "subtlex": {
+        "rank": 10191,
+        "count": 2434
+      },
+      "google20k": {
+        "rank": 17743
+      },
+      "norvig": {
+        "rank": 17743,
+        "count": 1960848
+      },
+      "openepdRarity": 16147.0,
+      "rank": 10191,
+      "band": "5"
+    },
+    "lemma": "quarry",
+    "family": "quarry",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quarry.mp3",
+      "uk": "word/gb_ryan/quarry.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/quarry.mp3",
+      "shagua": "shagua/quarry.mp3",
+      "splitUs": "split/us_aria/quarry.mp3",
+      "splitUk": "split/gb_ryan/quarry.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "quart": {
@@ -1910,6 +3854,116 @@
           ]
         }
       ]
+    },
+    "display": "quart",
+    "bookCodes": [
+      "cet6",
+      "zhiyu-a2"
+    ],
+    "bookLevels": [
+      "A2",
+      "CET-6"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "夸脱（容量单位，约等于1.14升）",
+        "en": "a unit of liquid capacity equal to about 1.14 liters"
+      },
+      {
+        "pos": "n.",
+        "zh": "（美国）容量单位“夸脱”，等于2品脱，约0.946升。",
+        "en": "A unit for measuring liquid volume in the U.S., equal to 2 pints (about 0.946 liters)."
+      },
+      {
+        "pos": "n.",
+        "zh": "（英国/英制）容量单位“夸脱”，等于2英制品脱，约1.136升。",
+        "en": "A unit for measuring liquid volume in the U.K. (imperial quart), equal to 2 imperial pints (about 1.136 liters)."
+      },
+      {
+        "pos": "n.",
+        "zh": "一夸脱的容器（常指装牛奶等液体的包装）。",
+        "en": "A container holding a quart, especially for milk or other liquids."
+      },
+      {
+        "pos": "n.",
+        "zh": "夸脱（容量单位）",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n."
+    ],
+    "meaningZh": "夸脱（容量单位，约等于1.14升）",
+    "meaningEn": "a unit of liquid capacity equal to about 1.14 liters",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "kwɔːt",
+      "us": "kwɔːrt"
+    },
+    "examples": [
+      {
+        "en": "She bought a quart of milk at the store.",
+        "zh": "她在商店买了一夸脱牛奶。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "The recipe calls for two quarts of water.",
+        "zh": "这个食谱需要两夸脱水。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "I bought a quart of milk at the store.",
+        "zh": "我在商店买了一夸脱牛奶。",
+        "source": "imsingee"
+      },
+      {
+        "en": "The recipe calls for one quart of water.",
+        "zh": "这个食谱需要一夸脱水。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "\"Quart\" 这个单词的词源可以追溯到古法语 \"quarte\"，它表示“四分之一”或“四分之一的部分”。这个词语进一步可以追溯到拉丁语 \"quartus\"，意为“第四”。在容量单位中，\"quart\" 最初指的是一加仑的四分之一，即四分之一加仑的容量。\n\n词源简述：\n\n 拉丁语：\"quartus\" - 第四\n 古法语：\"quarte\" - 第四部分，四分之一\n 英语：\"quart\" - 夸脱（作为容量单位，指一加仑的四分之一）\n\n在这个语境中，“n. 夸脱（容量单位）”是关键词，它指明了“quart”在现代英语中作为容量单位的具体用法。",
+    "level": "A2",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 24533,
+        "count": 581
+      },
+      "google20k": {
+        "rank": 17510
+      },
+      "norvig": {
+        "rank": 17510,
+        "count": 2002127
+      },
+      "openepdRarity": 31657.0,
+      "rank": 24533,
+      "band": "5"
+    },
+    "lemma": "quart",
+    "family": "quart",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quart.mp3",
+      "uk": "word/gb_ryan/quart.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/quart.mp3",
+      "shagua": "shagua/quart.mp3",
+      "splitUs": "split/us_aria/quart.mp3",
+      "splitUk": "split/gb_ryan/quart.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "quarter": {
@@ -2070,6 +4124,150 @@
           ]
         }
       ]
+    },
+    "display": "quarter",
+    "bookCodes": [
+      "cet4",
+      "gaokao",
+      "zhongkao",
+      "mse-ket",
+      "mse-pet",
+      "kew1200",
+      "jj-j8b",
+      "pep-j7a-2024",
+      "xsw-5",
+      "zhiyu-a2"
+    ],
+    "bookLevels": [
+      "A1",
+      "A2",
+      "B1",
+      "CET-4",
+      "初中",
+      "初中七上",
+      "初中八下",
+      "剑桥",
+      "高中"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "一刻钟；四分之一",
+        "en": "fifteen minutes; one of four equal parts"
+      },
+      {
+        "pos": "n.",
+        "zh": "四分之一；（某物的）四等份之一。",
+        "en": "One of four equal parts of something; 1/4."
+      },
+      {
+        "pos": "n.",
+        "zh": "（美国）25美分硬币（quarter）。",
+        "en": "A 25-cent coin in the U.S."
+      },
+      {
+        "pos": "n.",
+        "zh": "季度；（一年四分之一的）三个月期间（常用于公司财务或学校学期安排）。",
+        "en": "A period of three months (one of four parts of a year), often used in business and school schedules."
+      },
+      {
+        "pos": "n.",
+        "zh": "（城市的）区；（特定人群或活动集中的）地区。",
+        "en": "A district or area of a town or city where a particular group of people or activity is concentrated."
+      },
+      {
+        "pos": "n.",
+        "zh": "四分之一；一刻钟；季度；地区；方向",
+        "en": null
+      },
+      {
+        "pos": "v.",
+        "zh": "分成四等分",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "meaningZh": "一刻钟；四分之一",
+    "meaningEn": "fifteen minutes; one of four equal parts",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈkwɔːtə(r)",
+      "us": "ˈkwɔːrtər"
+    },
+    "syllableTypes": [
+      "r-controlled",
+      "r-controlled"
+    ],
+    "syllablePattern": "r-controlled+r-controlled",
+    "examples": [
+      {
+        "en": "It is a quarter past three now.",
+        "zh": "现在三点一刻。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Almost a quarter of the city's residents depend on public transport for their daily commute.",
+        "zh": "这座城市近四分之一的居民依靠公共交通日常通勤。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "Cut the apple into quarters.",
+        "zh": "把苹果切成四等份。",
+        "source": "imsingee"
+      },
+      {
+        "en": "A quarter of the class was absent.",
+        "zh": "班上有四分之一的人缺席。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "“Quarter” 这个单词的词源可以追溯到拉丁语“quartus”，意为“第四的”或“四分之一的”。这个词的演变反映了其在不同语境下所代表的概念。\n\n n. 四分之一：直接来源于拉丁语“quartus”，表示“四分之一”的概念，即整体被均分为四份中的一份。\n n. 一刻钟：在时间的计量中，“quarter”作为“一刻钟”的用法，源自于将一小时（60分钟）分为四等份，每份即为15分钟，即一刻钟。\n n. 季度：在财政、日历等领域，“quarter”表示一年中的四分之一时段，即一个季度，包含了三个月的时间。\n n. 地区：在某些语境中，“quarter”可以表示城市中的某个特定区域或地区，这可能是基于地理、社会或行政划分的。然而，这一含义并非直接源自拉丁语“quartus”，而是后来在英语中发展出的引申意义。\n n. 方向：虽然“quarter”本身并不直接指代方向，但在航海或某些其他领域中，可能会用“quarter”来指示罗盘上的某个四分之一方向（如“东北方”就是一个四分之一方向）。这一用法也是基于“四分之一”的基本概念，但已扩展到空间方向的领域。\n\n总的来说，“quarter”这个单词的词源核心在于拉丁语“quartus”，表示“四分之一的”或“第四的”，而其在不同语境下的具体含义则是基于这一基本概念的发展和引申。",
+    "level": "A2",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 2809,
+        "count": 14642
+      },
+      "google10k": {
+        "rank": 2209
+      },
+      "google20k": {
+        "rank": 2229
+      },
+      "norvig": {
+        "rank": 2229,
+        "count": 36134893
+      },
+      "openepdRarity": 3002.0,
+      "rank": 2809,
+      "band": "2"
+    },
+    "lemma": "quarter",
+    "family": "quarter",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quarter.mp3",
+      "uk": "word/gb_ryan/quarter.mp3",
+      "usV9": "word/us_alysa/quarter.mp3",
+      "ukV9": "word/gb_scott/quarter.mp3",
+      "cn": "cn/quarter.mp3",
+      "shagua": "shagua/quarter.mp3",
+      "splitUs": "split/us_aria/quarter.mp3",
+      "splitUk": "split/gb_ryan/quarter.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "bank_dictionary",
+      "examples": "senses"
     }
   },
   "quarter-final": {
@@ -2179,6 +4377,126 @@
           ]
         }
       ]
+    },
+    "display": "quarterly",
+    "bookCodes": [
+      "cet6",
+      "zhiyu-b2"
+    ],
+    "bookLevels": [
+      "B2",
+      "CET-6"
+    ],
+    "meanings": [
+      {
+        "pos": "adj.",
+        "zh": "每季度的",
+        "en": "Happening or produced every three months."
+      },
+      {
+        "pos": "adj.",
+        "zh": "每季一次的；每三个月一次的（一年四次）。",
+        "en": "Happening or published once every three months (four times a year)."
+      },
+      {
+        "pos": "n.",
+        "zh": "季度刊/季报；季度付款；每三个月发生一次的事物。",
+        "en": "A report, magazine, payment, or event that occurs every three months."
+      },
+      {
+        "pos": "adj.",
+        "zh": "季度的",
+        "en": null
+      },
+      {
+        "pos": "adv.",
+        "zh": "每季一次",
+        "en": null
+      },
+      {
+        "pos": "n.",
+        "zh": "季刊",
+        "en": null
+      }
+    ],
+    "pos": [
+      "adj.",
+      "n.",
+      "adv."
+    ],
+    "meaningZh": "每季度的",
+    "meaningEn": "Happening or produced every three months.",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈkwɔːtəli",
+      "us": "ˈkwɔːrtərli"
+    },
+    "examples": [
+      {
+        "en": "Our club holds quarterly meetings at the local library.",
+        "zh": "我们俱乐部每季度在当地的图书馆开一次会。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Quarterly reports allow investors to monitor company performance and identify emerging financial risks throughout the year.",
+        "zh": "季度报告让投资者能够全年跟踪公司的表现，并识别新出现的财务风险。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "We review our budget in a quarterly meeting.",
+        "zh": "我们在季度会议上审查预算。",
+        "source": "imsingee"
+      },
+      {
+        "en": "The company released its quarterly earnings report.",
+        "zh": "公司发布了季度财报。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "“quarterly” 这个单词的词源可以追溯到中古英语的 “quaterly” 或 “quaterlie”，再往前则是源于古法语的 “quartier” 或 “quartielle”，这两个词都来源于拉丁语 “quartus”，意为“四分之一的”。在中世纪，这个词被用来描述一年中的四个季度，每个季度包含三个月。\n\n作为形容词，“quarterly” 用来描述与季度相关的、每个季度一次的或者与四分之一有关的事物。例如，一个“quarterly report”（季度报告）就是一个在每个季度结束时提交的报告。\n\n关键词包括：“quarterly”, “adj. 季度的”, “quartus”, “四分之一的”, “quarter”, “季度”。",
+    "level": "B2",
+    "topic": "economy",
+    "freq": {
+      "subtlex": {
+        "rank": 25395,
+        "count": 548
+      },
+      "google10k": {
+        "rank": 5062
+      },
+      "google20k": {
+        "rank": 5114
+      },
+      "norvig": {
+        "rank": 5114,
+        "count": 12876640
+      },
+      "openepdRarity": 9787.0,
+      "rank": 25395,
+      "band": "5"
+    },
+    "lemma": "quarterly",
+    "family": "quarterly",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quarterly.mp3",
+      "uk": "word/gb_ryan/quarterly.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/quarterly.mp3",
+      "shagua": "shagua/quarterly.mp3",
+      "splitUs": "split/us_aria/quarterly.mp3",
+      "splitUk": "split/gb_ryan/quarterly.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "quartermaster": {
@@ -2341,6 +4659,106 @@
           ]
         }
       ]
+    },
+    "display": "quartz",
+    "bookCodes": [
+      "cet6",
+      "zhiyu-b2"
+    ],
+    "bookLevels": [
+      "B2",
+      "CET-6"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "石英",
+        "en": "a hard mineral common in rocks and used in electronics"
+      },
+      {
+        "pos": "n.",
+        "zh": "石英：一种非常常见且坚硬的矿物（二氧化硅），常见于岩石中；可透明或带颜色，用于首饰、玻璃及多种工业用途。",
+        "en": "A very common, hard mineral (silicon dioxide) often found in rocks; it can be clear or colored and is used in jewelry, glass, and many industrial products."
+      },
+      {
+        "pos": "n.",
+        "zh": "（电子）石英晶体：利用压电效应在电子设备中提供稳定频率与精准计时（如石英表、石英钟）。",
+        "en": "A piezoelectric crystal used in electronics to keep very accurate time and frequency (as in quartz watches and clocks)."
+      }
+    ],
+    "pos": [
+      "n."
+    ],
+    "meaningZh": "石英",
+    "meaningEn": "a hard mineral common in rocks and used in electronics",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "kwɔːts",
+      "us": "kwɔːrts"
+    },
+    "examples": [
+      {
+        "en": "She found a piece of quartz beside the stream.",
+        "zh": "她在小溪旁发现了一块石英。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Quartz crystals are used in electronic devices because their regular vibrations enable highly accurate time measurement.",
+        "zh": "石英晶体被用于电子设备，因为其规律的振动能实现高度精确的时间测量。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "Quartz is one of the most common minerals in Earth’s crust.",
+        "zh": "石英是地壳中最常见的矿物之一。",
+        "source": "imsingee"
+      },
+      {
+        "en": "The ring had a clear quartz stone set in silver.",
+        "zh": "这枚戒指镶着一颗透明石英，底托是银的。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "\"Quartz\"这个单词的词源可以归纳如下：\n\n1. 起源：Quartz（石英）一词源自德语\"Quarz\"，最早可以追溯到16世纪的科学文献中。\n2. 词源：Quartz来源于德语中的\"Quarz\"或\"Zwarc\"，意为“水晶石”。它进一步源自中古德语\"twarc\"，可能与西斯拉夫语源有关。例如，与捷克语的\"tvrdy\"和波兰语的\"twardy\"相对应，都表示“石英”，并且这两个词都是形容词的名词用法，意为“硬”。\n3. 原始意义：Quartz的原始意义与“硬”有关，它来源于古教会斯拉夫语的\"tvrudu\"，意为“硬”。这个形容词又源自原始斯拉夫语的\"tvrd-\"，并最终源自原始印欧语的\"(s)twer-\"，意为“抓住，握住; 硬”。\n4. 现代意义：在现代英语中，Quartz特指一种硅酸盐矿物，也称为石英，是地球上最常见的矿物之一。它具有硬度高、透明或半透明的特点，并且化学成分为二氧化硅（SiO2）。\n\n综上所述，Quartz（石英）这个单词的词源可以追溯到德语，并经过多个语言和文化背景的演变，最终形成了现代英语中的这个词，用于描述一种常见的矿物。",
+    "level": "B2",
+    "topic": "science",
+    "freq": {
+      "subtlex": {
+        "rank": 22314,
+        "count": 683
+      },
+      "google20k": {
+        "rank": 10137
+      },
+      "norvig": {
+        "rank": 10137,
+        "count": 4953889
+      },
+      "openepdRarity": 14239.0,
+      "rank": 22314,
+      "band": "5"
+    },
+    "lemma": "quartz",
+    "family": "quartz",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quartz.mp3",
+      "uk": "word/gb_ryan/quartz.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/quartz.mp3",
+      "shagua": "shagua/quartz.mp3",
+      "splitUs": "split/us_aria/quartz.mp3",
+      "splitUk": "split/gb_ryan/quartz.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "quash": {
@@ -2403,6 +4821,108 @@
           ]
         }
       ]
+    },
+    "display": "quash",
+    "bookCodes": [
+      "kew7200",
+      "zhiyu-c1"
+    ],
+    "bookLevels": [
+      "B1",
+      "C1"
+    ],
+    "meanings": [
+      {
+        "pos": "v.",
+        "zh": "撤销，废止（法律决定、命令等）；镇压，平息",
+        "en": "to officially cancel or reject a legal decision or order; to forcefully stop or suppress something"
+      },
+      {
+        "pos": "vt.",
+        "zh": "迅速而彻底地制止；平息（计划、谣言、抗议、叛乱等）。",
+        "en": "To stop something (such as a plan, rumor, protest, or rebellion) completely and quickly; to put an end to it."
+      },
+      {
+        "pos": "vt.",
+        "zh": "压碎；压扁；把……压得变形。",
+        "en": "To crush or press something so that it becomes flat or soft."
+      },
+      {
+        "pos": "v.",
+        "zh": "镇压；撤销；平息",
+        "en": null
+      }
+    ],
+    "pos": [
+      "v.",
+      "vt."
+    ],
+    "meaningZh": "撤销，废止（法律决定、命令等）；镇压，平息",
+    "meaningEn": "to officially cancel or reject a legal decision or order; to forcefully stop or suppress something",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "kwɒʃ",
+      "us": "kwɑːʃ"
+    },
+    "examples": [
+      {
+        "en": "The court will quash the order.",
+        "zh": null,
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "The court quashed the old conviction because new evidence appeared.",
+        "zh": "由于出现了新证据，法院撤销了原来的定罪。",
+        "source": "imsingee"
+      },
+      {
+        "en": "The company tried to quash rumors about layoffs.",
+        "zh": "公司试图平息有关裁员的谣言。",
+        "source": "imsingee"
+      },
+      {
+        "en": "Quash the garlic with the side of a knife before chopping it.",
+        "zh": "在切蒜之前，用刀身把蒜压扁。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "quash 这个词的词源可以追溯到中世纪法语 quassier 或 quassir，意为“使无效，废除”，进而源于拉丁语 quassāre 或 quassus 的过去分词形式，该词在拉丁语中可能与“摇动、动摇”有关。在英语的语境中，特别是在法律术语中，quash 用来表示“撤销（一项判决或命令）、镇压（异议或抗议）、平息（骚动或不满）”。\n\n在quash这个单词的含义中，关键词“撤销”直接体现了其主要用途，即在法律程序中撤销某项先前的判决或决定；而“镇压”和“平息”则间接地体现了该词在更广泛意义上对于消除或压制某种状态或行为的能力。",
+    "level": "C1",
+    "topic": "government",
+    "freq": {
+      "subtlex": {
+        "rank": 46948,
+        "count": 179
+      },
+      "norvig": {
+        "rank": 66240,
+        "count": 204823
+      },
+      "openepdRarity": 41647.0,
+      "rank": 46948,
+      "band": "5"
+    },
+    "lemma": "quash",
+    "family": "quash",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quash.mp3",
+      "uk": "word/gb_ryan/quash.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/quash.mp3",
+      "shagua": "shagua/quash.mp3",
+      "splitUs": "split/us_aria/quash.mp3",
+      "splitUk": "split/gb_ryan/quash.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "quasimodo": {
@@ -2449,11 +4969,342 @@
       "spelling": "qua-ver",
       "uk": "ˈkweɪ-və(r)",
       "us": "ˈkweɪ-vər"
+    },
+    "pronunciation": {
+      "phonemes": [
+        {
+          "symbol": "kw",
+          "audio": "phonemes/55.mp3",
+          "letterIndexes": [
+            0,
+            1
+          ]
+        },
+        {
+          "symbol": "eɪ",
+          "audio": "phonemes/28.mp3",
+          "letterIndexes": [
+            2
+          ]
+        },
+        {
+          "symbol": "v",
+          "audio": "phonemes/104.mp3",
+          "letterIndexes": [
+            3,
+            4
+          ]
+        },
+        {
+          "symbol": "ə",
+          "audio": "phonemes/119.mp3",
+          "letterIndexes": [
+            5
+          ]
+        }
+      ]
+    },
+    "display": "quaver",
+    "bookCodes": [
+      "xsw-5"
+    ],
+    "bookLevels": [
+      "剑桥"
+    ],
+    "meanings": [
+      {
+        "pos": "v.",
+        "zh": "（声音）颤抖；嗓音发颤",
+        "en": "to speak or sing with a trembling voice"
+      },
+      {
+        "pos": "n.",
+        "zh": "颤抖的声音；发颤的嗓音",
+        "en": "a trembling sound or quality in a voice"
+      },
+      {
+        "pos": "v.",
+        "zh": "（轻微地）颤抖、发颤；（嗓音）发抖、不稳",
+        "en": "to shake or tremble slightly, often because of fear, cold, or emotion; (of a voice) to sound unsteady"
+      },
+      {
+        "pos": "n.",
+        "zh": "轻微的颤动；（声音的）颤音、不稳定",
+        "en": "a slight trembling movement or sound; an unsteady wavering"
+      },
+      {
+        "pos": "n.",
+        "zh": "（英式音乐术语）八分音符",
+        "en": "(British music) an eighth note"
+      },
+      {
+        "pos": "v.",
+        "zh": "（声音）颤抖",
+        "en": null
+      },
+      {
+        "pos": "n.",
+        "zh": "颤抖的声音",
+        "en": null
+      }
+    ],
+    "pos": [
+      "v.",
+      "n."
+    ],
+    "meaningZh": "（声音）颤抖；嗓音发颤",
+    "meaningEn": "to speak or sing with a trembling voice",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈkweɪvə(r)",
+      "us": "ˈkweɪvər"
+    },
+    "examples": [
+      {
+        "en": "Her voice began to quaver as she read the letter.",
+        "zh": "她读那封信时，声音开始发颤。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "He tried to sound confident, but his voice quavered when he mentioned the accident.",
+        "zh": "他试图显得自信，但提到那场事故时，他的声音颤抖了。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "There was a quaver in her voice when she said goodbye.",
+        "zh": "她说再见时，声音里带着一丝颤抖。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "The singer's slight quaver at the end of the song made the performance feel more emotional.",
+        "zh": "歌手在歌曲结尾处轻微的颤音让表演显得更有感情。",
+        "role": "ext",
+        "source": "senses"
+      }
+    ],
+    "story": "“Quaver” 这个词的词源可以追溯到古法语中的 \"quaverer\"（意为“颤抖、震动”），进而可以追溯到拉丁语中的 \"quivarius\" 或 \"quibere\"，这些词与声音的振动或颤音有关。在现代英语中，\"quaver” 通常被用作音乐术语，特别是在音乐符号中，表示一种短促的音符，带有轻微的颤音或波动。这个术语也与声音的“颤抖”（v. 颤抖）有关，因为颤音本身就是声音的一种颤抖或波动。\n\n因此，“quaver” 的词源与声音的颤抖或波动紧密相关，这解释了为什么它会被用来描述音乐中的颤音或波动音符。",
+    "level": "B2",
+    "topic": "emotion",
+    "freq": {
+      "norvig": {
+        "rank": 236377,
+        "count": 23360
+      },
+      "openepdRarity": 98295.0,
+      "rank": 236377,
+      "band": "5"
+    },
+    "lemma": "quaver",
+    "family": "quaver",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quaver.mp3",
+      "uk": "word/gb_ryan/quaver.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/quaver.mp3",
+      "shagua": "shagua/quaver.mp3",
+      "splitUs": "split/us_aria/quaver.mp3",
+      "splitUk": "split/gb_ryan/quaver.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "quay": {
+    "syllables": {
+      "spelling": "quay",
+      "uk": "ki:",
+      "us": "ki"
+    },
     "pronunciation": {
       "wordAudio": "word/quay.mp3"
+    },
+    "display": "quay",
+    "bookCodes": [
+      "zhiyu-b2"
+    ],
+    "bookLevels": [
+      "B2"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "码头；靠岸装卸平台",
+        "en": "A solid waterside platform where boats stop for loading or unloading"
+      },
+      {
+        "pos": "n.",
+        "zh": "沿水边建造的码头（供船只停靠、装卸货物或上下客）；码头/栈桥。",
+        "en": "A structure built along the edge of water where boats or ships can dock to load and unload people or goods; a wharf."
+      },
+      {
+        "pos": null,
+        "zh": "码头；埠头",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n."
+    ],
+    "meaningZh": "码头；靠岸装卸平台",
+    "meaningEn": "A solid waterside platform where boats stop for loading or unloading",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ki:",
+      "us": "ki"
+    },
+    "examples": [
+      {
+        "en": "We watched the ferry arrive from the stone quay.",
+        "zh": "我们站在石砌码头上，看着渡船驶来。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Converting an unused quay into a public promenade can reconnect urban residents with their waterfront.",
+        "zh": "将闲置码头改造成公共步道，可以让城市居民重新亲近滨水空间。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "We waited on the quay for the ferry to arrive.",
+        "zh": "我们在码头上等渡轮到达。",
+        "source": "imsingee"
+      },
+      {
+        "en": "Workers unloaded boxes of fruit at the quay early in the morning.",
+        "zh": "清晨工人们在码头卸下了一箱箱水果。",
+        "source": "imsingee"
+      }
+    ],
+    "level": "B2",
+    "topic": "travel",
+    "freq": {
+      "subtlex": {
+        "rank": 31368,
+        "count": 378
+      },
+      "google20k": {
+        "rank": 19448
+      },
+      "norvig": {
+        "rank": 19448,
+        "count": 1684371
+      },
+      "openepdRarity": 24044.0,
+      "rank": 31368,
+      "band": "5"
+    },
+    "lemma": "quay",
+    "family": "quay",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quay.mp3",
+      "uk": "word/gb_ryan/quay.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/quay.mp3",
+      "shagua": null,
+      "splitUs": null,
+      "splitUk": null
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "pyphen",
+      "examples": "senses"
+    }
+  },
+  "quebec city": {
+    "syllables": {
+      "spelling": "Que-bec -City",
+      "uk": "kwɪˌbek ˈsɪti",
+      "us": "kwɪˌbek ˈsɪti"
+    },
+    "display": "quebec city",
+    "bookCodes": [
+      "pep-s-x2"
+    ],
+    "bookLevels": [
+      "高中选择性必修二"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "加拿大魁北克省的省会，位于圣劳伦斯河畔；是北美最古老的欧洲殖民城市之一。",
+        "en": "The capital city of the Canadian province of Quebec, located on the St. Lawrence River; one of North America’s oldest European-founded cities."
+      },
+      {
+        "pos": "n.",
+        "zh": "魁北克市",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n."
+    ],
+    "meaningZh": "加拿大魁北克省的省会，位于圣劳伦斯河畔；是北美最古老的欧洲殖民城市之一。",
+    "meaningEn": "The capital city of the Canadian province of Quebec, located on the St. Lawrence River; one of North America’s oldest European-founded cities.",
+    "meaningEnSource": "imsingee",
+    "phonetic": {
+      "uk": "kwɪˌbek ˈsɪti",
+      "us": "kwɪˌbek ˈsɪti"
+    },
+    "examples": [
+      {
+        "en": "We spent two days exploring Old Quebec in Quebec City.",
+        "zh": "我们在魁北克城的老城区逛了两天。",
+        "source": "imsingee"
+      },
+      {
+        "en": "Quebec City is known for its historic fortifications and winter carnival.",
+        "zh": "魁北克城以历史城墙和冬季狂欢节闻名。",
+        "source": "imsingee"
+      },
+      {
+        "en": "I really want to visit Quebec City.",
+        "zh": "我真的很想去参观魁北克市。",
+        "source": "superwords"
+      },
+      {
+        "en": "Quebec City is a very beautiful place.",
+        "zh": "魁北克市是一个非常美丽的地方。",
+        "source": "superwords"
+      }
+    ],
+    "story": "Quebec City这个单词的词源如下：\n\n 词源：Quebec City（魁北克市）这一名称源自印第安语，具体地说，是源自阿尔冈昆语词汇“kébec”，意指河川收窄之处。在早期，这个名称也有过其他的拼法，如Québecq（Levasseur, 1601）和Kébec（Lescarbot 1609）。\n 含义：Quebec City（魁北克市）原义是峡湾，原住民用此词来指现魁北克市处圣劳伦斯河口处，圣劳伦斯河从西流至此地豁然开阔。魁北克城犹如一头雄狮，扼守着这条水路的咽喉要道。\n 位置：Quebec City（魁北克市）是加拿大魁北克省的省会，位于圣劳伦斯河和圣查尔斯河汇入处，有美洲直布罗陀之称。它西南距蒙特利尔240千米。\n\n综上所述，Quebec City（魁北克市）这一名称不仅具有地理和历史意义，也体现了当地文化和语言的特点。",
+    "freq": {
+      "rank": null,
+      "band": "phrase"
+    },
+    "audio": {
+      "us": "word/us_aria/Quebec City.mp3",
+      "uk": "word/gb_ryan/Quebec City.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/Quebec City.mp3",
+      "shagua": "shagua/Quebec City.mp3",
+      "splitUs": "split/us_aria/Quebec City.mp3",
+      "splitUk": "split/gb_ryan/Quebec City.mp3"
+    },
+    "provenance": {
+      "meaning": "imsingee",
+      "meaningEn": "imsingee",
+      "pos": "imsingee",
+      "phonetic": "superwords",
+      "syllables": "superwords_pyphen",
+      "examples": "imsingee"
     }
   },
   "queen": {
@@ -2584,6 +5435,217 @@
           ]
         }
       ]
+    },
+    "display": "queen",
+    "bookCodes": [
+      "cet4",
+      "gaokao",
+      "zhongkao",
+      "mse-ket",
+      "mse-pet",
+      "kew1200",
+      "jj-y2b",
+      "pep-j9b-2027",
+      "xsw-0",
+      "xsw-2",
+      "xsw-4",
+      "zhiyu-a2"
+    ],
+    "bookLevels": [
+      "A1",
+      "A2",
+      "B1",
+      "CET-4",
+      "初中",
+      "初中九下",
+      "剑桥",
+      "小学二下",
+      "高中"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "女王；王后",
+        "en": "a female ruler of a country, or the wife of a king"
+      },
+      {
+        "pos": "n.",
+        "zh": "女王（统治国家的女性君主）；或王后的意思（国王的妻子）。",
+        "en": "A female monarch (a woman who rules a kingdom), or the wife of a king."
+      },
+      {
+        "pos": "n.",
+        "zh": "（某领域/群体中）最受推崇、最重要的女性；“女王”式人物。",
+        "en": "A woman who is admired as the best or most important in a particular group or field."
+      },
+      {
+        "pos": "n.",
+        "zh": "（国际象棋）皇后：最强的棋子，可沿任意方向走任意格数。",
+        "en": "In chess, the most powerful piece, able to move any number of squares in any direction."
+      },
+      {
+        "pos": "n.",
+        "zh": "（蜜蜂）蜂王：蜂群中具有繁殖能力的雌蜂，主要职责是产卵。",
+        "en": "A fertile female bee in a colony, whose main job is to lay eggs."
+      }
+    ],
+    "pos": [
+      "n."
+    ],
+    "meaningZh": "女王；王后",
+    "meaningEn": "a female ruler of a country, or the wife of a king",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "kwiːn",
+      "us": "kwiːn"
+    },
+    "examples": [
+      {
+        "en": "The queen waves to the children.",
+        "zh": "女王向孩子们挥手。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "In some constitutional monarchies, the queen performs ceremonial duties while elected representatives make political decisions.",
+        "zh": "在一些君主立宪制国家，女王履行礼仪职责，而民选代表作出政治决策。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "Queen Elizabeth II ruled the United Kingdom for many years.",
+        "zh": "伊丽莎白二世女王统治英国多年。",
+        "source": "imsingee"
+      },
+      {
+        "en": "The queen consort attended the ceremony with the king.",
+        "zh": "王后与国王一起出席了典礼。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "Queen 这个单词的词源可以追溯到古英语的 cwēn，它本身又源自原始日耳曼语的 kwēnō。在更古老的印欧语根中，可以找到与“女性”或“妻子”相关的词源，比如原始印欧语的词根 gwen-/gwenos-，它表示“女人”或“妻子”。\n\n随着语言的演变和历史的变迁，这个词的意义逐渐扩展，并在不同文化和语言中获得了特定的含义。在英语中，queen 成为了指代君主制国家中女性君主的专有名词，即“女王”或“王后”。这个含义与“n. 女王；王后”这一关键词紧密相连，展现了其在现代英语中的具体用法和含义。",
+    "level": "A2",
+    "topic": "government",
+    "freq": {
+      "subtlex": {
+        "rank": 1014,
+        "count": 53006
+      },
+      "google10k": {
+        "rank": 2439
+      },
+      "google20k": {
+        "rank": 2460
+      },
+      "norvig": {
+        "rank": 2460,
+        "count": 32366847
+      },
+      "openepdRarity": 2266.0,
+      "rank": 1014,
+      "band": "2"
+    },
+    "lemma": "queen",
+    "family": "queen",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/queen__2772.mp3",
+      "uk": "word/gb_ryan/queen__2772.mp3",
+      "usV9": "word/us_alysa/queen__2772.mp3",
+      "ukV9": "word/gb_scott/queen__2772.mp3",
+      "cn": "cn/queen__2772.mp3",
+      "shagua": "shagua/queen__2772.mp3",
+      "splitUs": "split/us_aria/queen__2772.mp3",
+      "splitUk": "split/gb_ryan/queen__2772.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
+    }
+  },
+  "queen victoria": {
+    "syllables": {
+      "spelling": "Queen -Victor-ia",
+      "uk": "kwiːn vɪkˈtɔːriə",
+      "us": "kwiːn vɪkˈtɔːriə"
+    },
+    "display": "queen victoria",
+    "bookCodes": [
+      "pep-s-x2"
+    ],
+    "bookLevels": [
+      "高中选择性必修二"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "英国（当时为“大不列颠及爱尔兰联合王国”）女王（1837—1901在位）；其漫长统治常与工业革命、大英帝国扩张以及被称为“维多利亚时代”的文化时期联系在一起。",
+        "en": "Queen of the United Kingdom of Great Britain and Ireland from 1837 to 1901; a major figure whose long reign is linked with the Industrial Revolution, expansion of the British Empire, and the cultural period often called the Victorian era."
+      },
+      {
+        "pos": "n.",
+        "zh": "维多利亚女王",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n."
+    ],
+    "meaningZh": "英国（当时为“大不列颠及爱尔兰联合王国”）女王（1837—1901在位）；其漫长统治常与工业革命、大英帝国扩张以及被称为“维多利亚时代”的文化时期联系在一起。",
+    "meaningEn": "Queen of the United Kingdom of Great Britain and Ireland from 1837 to 1901; a major figure whose long reign is linked with the Industrial Revolution, expansion of the British Empire, and the cultural period often called the Victorian era.",
+    "meaningEnSource": "imsingee",
+    "phonetic": {
+      "uk": "kwiːn vɪkˈtɔːriə",
+      "us": "kwiːn vɪkˈtɔːriə"
+    },
+    "examples": [
+      {
+        "en": "Queen Victoria reigned for more than sixty years.",
+        "zh": "维多利亚女王在位超过六十年。",
+        "source": "imsingee"
+      },
+      {
+        "en": "Many novels we read in class are set in Queen Victoria’s time.",
+        "zh": "我们课堂上读的许多小说都以维多利亚女王时期为背景。",
+        "source": "imsingee"
+      },
+      {
+        "en": "I read a book about Queen Victoria last week.",
+        "zh": "我上周读了一本关于维多利亚女王的书。",
+        "source": "superwords"
+      },
+      {
+        "en": "My grandma often told me stories of Queen Victoria.",
+        "zh": "我奶奶经常给我讲维多利亚女王的故事。",
+        "source": "superwords"
+      }
+    ],
+    "story": "Queen Victoria的词源解析\n\n1. 基本词义\n\n Queen Victoria：在英语中，直接指代维多利亚女王，是对大不列颠及爱尔兰联合王国女王（1837年6月20日—1901年1月22日在位）和印度女皇（1876年—1901年在位）Alexandrina Victoria的尊称。\n\n2. 词源追溯\n\n Victoria：该词源于拉丁语“victoria”，意为“胜利”。其词根“vic”与“vincō”和“vincere”（去征服）相关，阴性形式为“victrix”。\n Queen：在英语中，代表女性君主的称谓，源自古英语的“cwēn”或“quen”，意为“妻子”或“女王”。\n\n3. 历史背景\n\n 维多利亚女王的名字“Alexandrina Victoria”中的“Victoria”部分，体现了其名字的起源和含义，即“胜利”。她作为英国历史上在位时间第二长的君主（仅次于伊丽莎白二世女王），其统治时期（即“维多利亚时代”）是英国的鼎盛时期，标志着工业革命的顶峰和全球范围的殖民扩张。\n\n综上所述，Queen Victoria这一称谓不仅是对英国历史上一位伟大君主的尊称，同时也承载了拉丁语“victoria”所代表的“胜利”之意，体现了其在位期间的辉煌成就和对英国及全球历史的深远影响。",
+    "freq": {
+      "rank": null,
+      "band": "phrase"
+    },
+    "audio": {
+      "us": "word/us_aria/Queen Victoria.mp3",
+      "uk": "word/gb_ryan/Queen Victoria.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/Queen Victoria.mp3",
+      "shagua": "shagua/Queen Victoria.mp3",
+      "splitUs": "split/us_aria/Queen Victoria.mp3",
+      "splitUk": "split/gb_ryan/Queen Victoria.mp3"
+    },
+    "provenance": {
+      "meaning": "imsingee",
+      "meaningEn": "imsingee",
+      "pos": "imsingee",
+      "phonetic": "superwords",
+      "syllables": "superwords_pyphen",
+      "examples": "imsingee"
     }
   },
   "queensland": {
@@ -2656,6 +5718,132 @@
           ]
         }
       ]
+    },
+    "display": "queer",
+    "bookCodes": [
+      "cet6",
+      "kew7200",
+      "zhiyu-b2"
+    ],
+    "bookLevels": [
+      "B1",
+      "B2",
+      "CET-6"
+    ],
+    "meanings": [
+      {
+        "pos": "adj.",
+        "zh": "古怪的；奇怪的",
+        "en": "strange or unusual"
+      },
+      {
+        "pos": "adj.",
+        "zh": "酷儿的；性少数群体的",
+        "en": "relating to people who are not heterosexual or are not cisgender"
+      },
+      {
+        "pos": "adj.",
+        "zh": "不同寻常的；古怪的；奇怪的。",
+        "en": "Different from what is usual or expected; strange or odd."
+      },
+      {
+        "pos": "adj.",
+        "zh": "与非异性恋和/或非顺性别者有关的；常作为对 LGBTQ+ 身份的包容性总称。",
+        "en": "Relating to people who are not heterosexual and/or not cisgender; often used as an inclusive term for LGBTQ+ identities."
+      },
+      {
+        "pos": "n.",
+        "zh": "酷儿；自我认同为酷儿的人（常见于 LGBTQ+ 社群内部用法）。",
+        "en": "A queer person; someone who identifies as queer (often used within LGBTQ+ communities)."
+      },
+      {
+        "pos": "vt.",
+        "zh": "破坏；搞砸；使失败（较不常用）。",
+        "en": "To spoil, ruin, or cause to fail (less common)."
+      },
+      {
+        "pos": "adj.",
+        "zh": "古怪的；难以解释的",
+        "en": null
+      }
+    ],
+    "pos": [
+      "adj.",
+      "n.",
+      "vt."
+    ],
+    "meaningZh": "古怪的；奇怪的",
+    "meaningEn": "strange or unusual",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "kwɪə(r)",
+      "us": "kwɪr"
+    },
+    "examples": [
+      {
+        "en": "There was a queer noise outside.",
+        "zh": "外面传来一阵奇怪的声音。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "It felt queer to be back in the old house after so many years.",
+        "zh": "多年后回到那栋老房子，感觉怪怪的。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "The festival celebrates queer culture and community.",
+        "zh": "这个节日庆祝酷儿文化与社群。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Museums increasingly include queer perspectives to reflect a broader range of experiences in their exhibitions.",
+        "zh": "博物馆越来越多地纳入酷儿视角，以在展览中呈现更广泛的人生经历。",
+        "role": "ext",
+        "source": "senses"
+      }
+    ],
+    "story": "\"Queer\" 这个单词的词源并不直接关联到其现代英语中的形容词意义“古怪的；难以解释的”。这个词在现代英语中作为形容词的这一用法可能是一个较为近期的引申或特定文化语境下的使用。\n\n然而，如果我们追溯 \"queer\" 的词源，它最初来自古法语 \"quer\" 或 \"quere\"，意为“抱怨、争论、质疑”等。这个词通过诺曼征服进入了英语，并在早期英语中用作“抱怨”或“质疑”的意思。但随着时间的推移，这个词的意义和使用方式发生了变化。\n\n在涉及“古怪的；难以解释的”这一形容词意义时，现代英语中的 \"queer\" 可能受到了多种因素的影响，包括方言、俚语以及特定亚文化或社会群体的用语习惯。这种用法可能源于对传统性别角色或性取向的非传统表达的描述，进而在某些社群中发展出“与众不同的、难以归类的”这样的含义。\n\n因此，关键词在这个词源描述中可能包括：“古法语”、“quer/quere”、“抱怨、争论、质疑”、“现代引申意义”以及“非传统、与众不同”。但请注意，这些只是基于一般语言学和历史语言学知识的推测，并不构成严格的词源学定义。",
+    "level": "B2",
+    "topic": "society",
+    "freq": {
+      "subtlex": {
+        "rank": 7468,
+        "count": 3906
+      },
+      "google20k": {
+        "rank": 14638
+      },
+      "norvig": {
+        "rank": 14638,
+        "count": 2717979
+      },
+      "openepdRarity": 13150.0,
+      "rank": 7468,
+      "band": "4"
+    },
+    "lemma": "queer",
+    "family": "queer",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/queer.mp3",
+      "uk": "word/gb_ryan/queer.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/queer.mp3",
+      "shagua": "shagua/queer.mp3",
+      "splitUs": "split/us_aria/queer.mp3",
+      "splitUk": "split/gb_ryan/queer.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "quell": {
@@ -2712,6 +5900,108 @@
           ]
         }
       ]
+    },
+    "display": "quell",
+    "bookCodes": [
+      "kew7200",
+      "zhiyu-c1"
+    ],
+    "bookLevels": [
+      "B1",
+      "C1"
+    ],
+    "meanings": [
+      {
+        "pos": "v.",
+        "zh": "平息，镇压（骚乱、冲突等）；消除（恐惧、疑虑等）",
+        "en": "to stop or suppress something such as unrest, violence, or a strong feeling"
+      },
+      {
+        "pos": "vt.",
+        "zh": "（尤指迅速而强硬地）平息、制止、压制（骚乱、恐惧、抗议等）",
+        "en": "to stop or reduce something (especially trouble, fear, or protest), often quickly and firmly"
+      },
+      {
+        "pos": "vt.",
+        "zh": "扑灭（火焰）；使熄灭",
+        "en": "to put out a fire or flame; to extinguish"
+      },
+      {
+        "pos": "v.",
+        "zh": "压制；平息；消除；减轻",
+        "en": null
+      }
+    ],
+    "pos": [
+      "v.",
+      "vt."
+    ],
+    "meaningZh": "平息，镇压（骚乱、冲突等）；消除（恐惧、疑虑等）",
+    "meaningEn": "to stop or suppress something such as unrest, violence, or a strong feeling",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "kwel",
+      "us": "kwel"
+    },
+    "examples": [
+      {
+        "en": "Police quell the street fight.",
+        "zh": null,
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "The government tried to quell the protests before they spread.",
+        "zh": "政府试图在抗议蔓延之前将其平息。",
+        "source": "imsingee"
+      },
+      {
+        "en": "She spoke calmly to quell his fears.",
+        "zh": "她冷静地说话以消除他的恐惧。",
+        "source": "imsingee"
+      },
+      {
+        "en": "A sudden downpour quelled the campfire.",
+        "zh": "一场突如其来的大雨把篝火浇灭了。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "“quell” 这个词的词源可以追溯至古法语“quellir”或“queller”，意为“压制、平息”。这个词进一步可以追溯到拉丁语“quellare”或“quellere”，其词根可能与“quello”（意为“摇动”）有关，尽管在现代英语中的含义已经转变为更侧重于“压制”或“平息”的动作。\n\n在“v. 压制；平息；消除；减轻”这些关键词中，与“quell”词源最直接相关的是“压制”和“平息”，因为它们直接反映了该词在古代法语和拉丁语中的原意，即抑制或平息某种行为或情感。而“消除”和“减轻”虽然在现代英语中可以作为“quell”的引申含义，但在其原始词源中并没有直接的体现。",
+    "level": "C1",
+    "topic": "society",
+    "freq": {
+      "subtlex": {
+        "rank": 32427,
+        "count": 355
+      },
+      "norvig": {
+        "rank": 53900,
+        "count": 292803
+      },
+      "openepdRarity": 32009.0,
+      "rank": 32427,
+      "band": "5"
+    },
+    "lemma": "quell",
+    "family": "quell",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quell.mp3",
+      "uk": "word/gb_ryan/quell.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/quell.mp3",
+      "shagua": "shagua/quell.mp3",
+      "splitUs": "split/us_aria/quell.mp3",
+      "splitUk": "split/gb_ryan/quell.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "queller": {
@@ -2802,6 +6092,114 @@
           ]
         }
       ]
+    },
+    "display": "quench",
+    "bookCodes": [
+      "cet6",
+      "zhiyu-b2"
+    ],
+    "bookLevels": [
+      "B2",
+      "CET-6"
+    ],
+    "meanings": [
+      {
+        "pos": "v.",
+        "zh": "解渴；满足（渴望）",
+        "en": "To satisfy thirst or a strong desire."
+      },
+      {
+        "pos": "vt.",
+        "zh": "（通过喝水等）解渴；止渴",
+        "en": "to satisfy (a thirst) by drinking; to stop feeling thirsty"
+      },
+      {
+        "pos": "vt.",
+        "zh": "扑灭（火）；把火熄灭（常指彻底）",
+        "en": "to put out (a fire), often completely"
+      },
+      {
+        "pos": "vt.",
+        "zh": "平息、压下（强烈情感/欲望）；抑制",
+        "en": "to calm or stop a strong feeling, desire, or emotion"
+      },
+      {
+        "pos": "v.",
+        "zh": "熄灭；平息；抑制（欲望）；用水冷却",
+        "en": null
+      }
+    ],
+    "pos": [
+      "v.",
+      "vt."
+    ],
+    "meaningZh": "解渴；满足（渴望）",
+    "meaningEn": "To satisfy thirst or a strong desire.",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "kwentʃ",
+      "us": "kwentʃ"
+    },
+    "examples": [
+      {
+        "en": "Cold water quenched my thirst after the long walk.",
+        "zh": "走了很长一段路后，凉水解了我的渴。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Public drinking fountains allow residents to quench their thirst without buying bottled water, reducing plastic waste.",
+        "zh": "公共饮水设施让居民无需购买瓶装水就能解渴，从而减少塑料垃圾。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "A glass of cold water quenched his thirst after the run.",
+        "zh": "跑完步后，一杯冷水解了他的渴。",
+        "source": "imsingee"
+      },
+      {
+        "en": "She drank slowly to quench her thirst.",
+        "zh": "她慢慢地喝水来解渴。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "\"Quench\" 这个单词的词源可以追溯到古法语 \"quencher\"，意为“熄灭、熄灭火焰”。进一步追溯，它源于拉丁语 \"quencus\" 或 \"quenchus\"，但这并非直接相关的原始词源。实际上，\"quench\" 的词源与 \"quench\" 这个动词在现代英语中的具体意义更为直接地相关于动词 \"quench\" 的动作描述：熄灭火焰、平息事物或抑制欲望。\n\n在这个语境下，\"quench\" 的词源关键词包括：\n\n1. 熄灭：这是 \"quench\" 最直接和原始的含义，指使火焰或其他燃烧物停止燃烧。\n2. 平息：这个词义扩展了从熄灭火焰到平息任何形式的活动或情感，如平息怒火或平息骚动。\n3. 抑制（欲望）：指控制或减弱某种强烈的欲望或冲动。\n4. 用水冷却：尽管这不是 \"quench\" 的直接词源，但在现代英语中，\"quench\" 也常常用来描述用水或其他液体冷却物体的过程，这种用法可能是基于“熄灭火焰”这一原始意义的隐喻延伸。\n\n综上所述，\"quench\" 的词源关键词是“熄灭”和“平息”，而“抑制（欲望）”和“用水冷却”则是其现代英语中扩展的含义。",
+    "level": "B2",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 21950,
+        "count": 702
+      },
+      "norvig": {
+        "rank": 40453,
+        "count": 479869
+      },
+      "openepdRarity": 36080.0,
+      "rank": 21950,
+      "band": "5"
+    },
+    "lemma": "quench",
+    "family": "quench",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quench.mp3",
+      "uk": "word/gb_ryan/quench.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/quench.mp3",
+      "shagua": "shagua/quench.mp3",
+      "splitUs": "split/us_aria/quench.mp3",
+      "splitUk": "split/gb_ryan/quench.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "querulous": {
@@ -2927,6 +6325,124 @@
           ]
         }
       ]
+    },
+    "display": "query",
+    "bookCodes": [
+      "kew7200",
+      "zhiyu-b1"
+    ],
+    "bookLevels": [
+      "B1"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "询问；疑问",
+        "en": "a question about something"
+      },
+      {
+        "pos": "n.",
+        "zh": "询问；疑问（尤指为了获取信息或澄清而提出的问题）。",
+        "en": "A question, especially one asked to get information or clarify something."
+      },
+      {
+        "pos": "v.",
+        "zh": "询问；质疑；核实（提出问题以获取信息或确认是否正确）。",
+        "en": "To ask a question; to request information or check whether something is correct."
+      },
+      {
+        "pos": "n.",
+        "zh": "（计算机/数据库）查询请求（常用特定语言编写）。",
+        "en": "A request for data from a computer system or database, often written in a special language."
+      },
+      {
+        "pos": "n.",
+        "zh": "询问；疑问；问号",
+        "en": null
+      },
+      {
+        "pos": "v.",
+        "zh": "询问；怀疑",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "meaningZh": "询问；疑问",
+    "meaningEn": "a question about something",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈkwɪəri",
+      "us": "ˈkwɪri"
+    },
+    "examples": [
+      {
+        "en": "I have a query about the bill.",
+        "zh": "我对账单有一个疑问。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Consumers should query unexpected charges on their bills rather than assume that automated payment systems are always accurate.",
+        "zh": "消费者应对账单上的意外收费提出疑问，而不是认为自动支付系统总是准确的。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "If you have any queries, please email our support team.",
+        "zh": "如果你有任何疑问，请给我们的客服团队发邮件。",
+        "source": "imsingee"
+      },
+      {
+        "en": "The teacher answered students’ queries about the homework.",
+        "zh": "老师解答了学生关于作业的疑问。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "Query 的词源\n\nQuery 源自拉丁语“quaerere”，意为“寻求”、“询问”或“探究”。这个词在中世纪法语中被借用为“querre”，随后在英语中发展为“query”，保持了其原始的“询问”或“探求答案”的含义。\n\n在现代英语中，query 作为名词（n.）使用时，通常表示“询问”或“疑问”，特别是在正式或学术的语境中。它也可以指一种用于表示问题或疑问的符号，即“问号”。作为动词（v.）时，query 则表示“询问”或“对...表示疑问”的动作。",
+    "level": "B1",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 27622,
+        "count": 474
+      },
+      "google10k": {
+        "rank": 2527
+      },
+      "google20k": {
+        "rank": 2548
+      },
+      "norvig": {
+        "rank": 2548,
+        "count": 31284313
+      },
+      "openepdRarity": 15349.0,
+      "rank": 27622,
+      "band": "5"
+    },
+    "lemma": "query",
+    "family": "query",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/query.mp3",
+      "uk": "word/gb_ryan/query.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/query.mp3",
+      "shagua": null,
+      "splitUs": "split/us_aria/query.mp3",
+      "splitUk": "split/gb_ryan/query.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "quess": {
@@ -2992,6 +6508,124 @@
           ]
         }
       ]
+    },
+    "display": "quest",
+    "bookCodes": [
+      "cet6",
+      "kew7200",
+      "re-5",
+      "zhiyu-b2"
+    ],
+    "bookLevels": [
+      "B1",
+      "B2",
+      "CET-6",
+      "国家地理"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "寻求；探索",
+        "en": "a long search for something"
+      },
+      {
+        "pos": "n.",
+        "zh": "（非正式）“quest”的简写；指为达成目标而进行的探索、任务或追寻（常见于网络/游戏语境）。",
+        "en": "(Informal) A quest; a search or mission to achieve something (often used online or in gaming)."
+      },
+      {
+        "pos": "n.",
+        "zh": "“question”的拼写错误或简写，常见于快速打字/聊天中。",
+        "en": "A misspelling or shorthand for “question,” especially in quick messages."
+      },
+      {
+        "pos": "n.",
+        "zh": "探求；追求；搜寻之物",
+        "en": null
+      },
+      {
+        "pos": "v.",
+        "zh": "寻找；进行探求",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "meaningZh": "寻求；探索",
+    "meaningEn": "a long search for something",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "kwest",
+      "us": "kwest"
+    },
+    "examples": [
+      {
+        "en": "Their quest for gold was hard.",
+        "zh": "他们寻找黄金的过程很艰难。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "The quest for cleaner energy has encouraged governments to invest heavily in new storage technologies.",
+        "zh": "对更清洁能源的追求促使各国政府大力投资新型储能技术。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "I’m on a quest to find the best dumplings in town.",
+        "zh": "我正在进行一场“任务”——寻找城里最好吃的饺子。",
+        "source": "imsingee"
+      },
+      {
+        "en": "This quest gives you extra experience points.",
+        "zh": "这个任务会给你额外的经验值。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "“quest” 这个单词的词源可以追溯至古法语 “queste”，它本身来自拉丁语 “quaesitum”，这是“quaerere”（意为“寻求、询问”）的过去分词形式。在中世纪英语中，它经常与“knightly adventure”（骑士冒险）或“religious pilgrimage”（宗教朝圣）相关联，指一种有特定目的或目标的追寻或探索。\n\n在“quest”作为名词使用时，它通常指一种精神上的探求、追求或是对某种知识、真理、宝藏等的搜寻。这里，“探求”、“追求”和“搜寻之物”是理解该词含义的关键词。这些词汇强调了“quest”作为一种有目的、有方向性的活动，它不仅仅是随意的搜索或寻找，而是有着明确的目标和追求。",
+    "level": "B2",
+    "topic": "society",
+    "freq": {
+      "subtlex": {
+        "rank": 5850,
+        "count": 5551
+      },
+      "google10k": {
+        "rank": 4692
+      },
+      "google20k": {
+        "rank": 4737
+      },
+      "norvig": {
+        "rank": 4737,
+        "count": 14258533
+      },
+      "openepdRarity": 6508.0,
+      "rank": 5850,
+      "band": "4"
+    },
+    "lemma": "quest",
+    "family": "quest",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quest.mp3",
+      "uk": "word/gb_ryan/quest.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/quest.mp3",
+      "shagua": "shagua/quest.mp3",
+      "splitUs": "split/us_aria/quest.mp3",
+      "splitUk": "split/gb_ryan/quest.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "question": {
@@ -3133,6 +6767,143 @@
           "audio": "phonemes/79.mp3"
         }
       ]
+    },
+    "display": "question",
+    "bookCodes": [
+      "cet4",
+      "cet6",
+      "gaokao",
+      "zhongkao",
+      "mse-ket",
+      "mse-pet",
+      "kew1200",
+      "jj-y5b",
+      "pep-g6a-2027",
+      "od-2",
+      "zhiyu-a2"
+    ],
+    "bookLevels": [
+      "A1",
+      "A2",
+      "B1",
+      "CET-4",
+      "CET-6",
+      "初中",
+      "小学五下",
+      "小学六上",
+      "牛津",
+      "高中"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "问题；疑问",
+        "en": "a sentence or phrase used to ask for information"
+      },
+      {
+        "pos": "n.",
+        "zh": "“问题；询问句”：用来请求信息、确认或澄清的一句话。",
+        "en": "A sentence used to ask for information, confirmation, or clarification."
+      },
+      {
+        "pos": "n.",
+        "zh": "“问题；议题”：需要讨论或解决的难题/事项（常用于正式或学术语境）。",
+        "en": "A problem or issue that needs to be discussed or solved (often used in formal or academic contexts)."
+      },
+      {
+        "pos": "vt.",
+        "zh": "“询问；质疑”：向某人发问；对某事是否真实/正确表示怀疑。",
+        "en": "To ask someone something; to express doubt about whether something is true or correct."
+      },
+      {
+        "pos": "v.",
+        "zh": "询问；怀疑",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n.",
+      "vt.",
+      "v."
+    ],
+    "meaningZh": "问题；疑问",
+    "meaningEn": "a sentence or phrase used to ask for information",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈkwestʃən",
+      "us": "ˈkwestʃən"
+    },
+    "syllableTypes": [
+      "vowel-team",
+      "closed"
+    ],
+    "syllablePattern": "vowel-team+closed",
+    "examples": [
+      {
+        "en": "The teacher asks a question.",
+        "zh": "老师问了一个问题。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Students are encouraged to ask questions when they do not understand the material.",
+        "zh": "学生被鼓励在不懂材料时提出问题。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "Do you have a question about today’s homework?",
+        "zh": "你对今天的作业有问题吗？",
+        "source": "imsingee"
+      },
+      {
+        "en": "She asked a question during the meeting.",
+        "zh": "她在会议中提了一个问题。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "\"Question\" 这个单词的词源可以追溯至拉丁语 \"quaestio\" 或 \"quaere\"，这两个词都与寻求信息或答案的行为有关。其中，\"quaestio\" 主要指“询问”或“调查”，而 \"quaere\" 通常用作书籍或手稿中的提示，意味着“请查证”或“请解答”。\n\n在“n. 问题；疑问”这个语境中，关键词“问题”和“疑问”都与“question”的原始含义——即寻求解答或澄清某一点的行为——直接相关。\n\n简单来说，\"question\" 的词源反映了其作为寻求信息或答案的询问行为的本质，这也是它在现代英语中作为“问题”或“疑问”的名词用法的核心意义所在。",
+    "level": "A2",
+    "topic": "education",
+    "freq": {
+      "subtlex": {
+        "rank": 495,
+        "count": 140970
+      },
+      "google10k": {
+        "rank": 591
+      },
+      "google20k": {
+        "rank": 592
+      },
+      "norvig": {
+        "rank": 592,
+        "count": 130644510
+      },
+      "openepdRarity": 678.0,
+      "rank": 495,
+      "band": "1"
+    },
+    "lemma": "question",
+    "family": "question",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/question.mp3",
+      "uk": "word/gb_ryan/question.mp3",
+      "usV9": "word/us_alysa/question.mp3",
+      "ukV9": "word/gb_scott/question.mp3",
+      "cn": "cn/question.mp3",
+      "shagua": "shagua/question.mp3",
+      "splitUs": "split/us_aria/question.mp3",
+      "splitUk": "split/gb_ryan/question.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "questionable": {
@@ -3226,6 +6997,116 @@
           ]
         }
       ]
+    },
+    "display": "questionable",
+    "bookCodes": [
+      "cet6",
+      "zhiyu-b2"
+    ],
+    "bookLevels": [
+      "B2",
+      "CET-6"
+    ],
+    "meanings": [
+      {
+        "pos": "adj.",
+        "zh": "可疑的；有问题的；未必真实的",
+        "en": "likely to be dishonest, wrong, or not true; open to doubt"
+      },
+      {
+        "pos": "adj.",
+        "zh": "（指事物）可能有问题的；不可靠的；不合适/难以接受的；令人怀疑的。",
+        "en": "(of something) possibly wrong, not reliable, or not acceptable; causing doubt."
+      },
+      {
+        "pos": "adj.",
+        "zh": "（指人的行为或品行）道德上有问题的；可疑的；不诚实的。",
+        "en": "(of a person’s behavior or character) morally doubtful; suspicious or dishonest."
+      },
+      {
+        "pos": "adj.",
+        "zh": "有待商榷的；不确定的；可以讨论的。",
+        "en": "open to question; uncertain or debatable."
+      },
+      {
+        "pos": "adj.",
+        "zh": "可疑的；有问题的；不可靠的",
+        "en": null
+      }
+    ],
+    "pos": [
+      "adj."
+    ],
+    "meaningZh": "可疑的；有问题的；未必真实的",
+    "meaningEn": "likely to be dishonest, wrong, or not true; open to doubt",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈkwestʃənəb(ə)l",
+      "us": "ˈkwestʃənəb(ə)l"
+    },
+    "examples": [
+      {
+        "en": "The company made a questionable decision to cut safety checks.",
+        "zh": "公司削减安全检查的决定是有问题的。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "His claim about the results is questionable because no data was provided.",
+        "zh": "他关于结果的声明值得怀疑，因为没有提供任何数据。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "The data is questionable because the survey was very small.",
+        "zh": "这些数据很可疑，因为调查样本太小。",
+        "source": "imsingee"
+      },
+      {
+        "en": "His claim sounded questionable, so I asked for proof.",
+        "zh": "他的说法听起来不太可靠，所以我要求他提供证据。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "\"questionable\" 词源解析\n\n\"questionable\" 这个词来源于中古英语的 \"questionable\" 或 \"questiounable\"，它直接来自古法语 \"questionnable\"，意为“可被质疑的”。这个词语的形成是基于 \"question\"（问题、疑问）这一词根，加上了后缀 \"-able\"，表示“能...的，可...的”，因此 \"questionable\" 就具有了“可疑的、有问题的、不可靠的”这一形容词含义。\n\n在这个词中，关键词 \"question\" 体现了其基础含义，即与问题或疑问相关，而 \"-able\" 后缀则表明了这种性质或状态是可以被归类或描述的。因此，\"questionable\" 作为一个形容词，用于描述那些可能存在疑问、不确定性或需要进一步审查的事物或情况。",
+    "level": "B2",
+    "topic": "thinking",
+    "freq": {
+      "subtlex": {
+        "rank": 13806,
+        "count": 1507
+      },
+      "google20k": {
+        "rank": 15385
+      },
+      "norvig": {
+        "rank": 15385,
+        "count": 2492735
+      },
+      "openepdRarity": 12795.0,
+      "rank": 13806,
+      "band": "5"
+    },
+    "lemma": "questionable",
+    "family": "questionable",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/questionable.mp3",
+      "uk": "word/gb_ryan/questionable.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/questionable.mp3",
+      "shagua": "shagua/questionable.mp3",
+      "splitUs": "split/us_aria/questionable.mp3",
+      "splitUk": "split/gb_ryan/questionable.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "questionnaire": {
@@ -3336,6 +7217,116 @@
           ]
         }
       ]
+    },
+    "display": "questionnaire",
+    "bookCodes": [
+      "cet6",
+      "gaokao",
+      "mse-pet",
+      "kew4500",
+      "xsw-3",
+      "zhiyu-b1"
+    ],
+    "bookLevels": [
+      "A2",
+      "B1",
+      "CET-6",
+      "剑桥",
+      "高中"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "问卷",
+        "en": "a written set of questions designed to gather information"
+      },
+      {
+        "pos": "n.",
+        "zh": "问卷；（用于研究、调查或收集反馈的）一组书面问题",
+        "en": "a written set of questions used to collect information from people, often for research, surveys, or feedback"
+      },
+      {
+        "pos": "n.",
+        "zh": "调查问卷；调查表",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n."
+    ],
+    "meaningZh": "问卷",
+    "meaningEn": "a written set of questions designed to gather information",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˌkwestʃəˈneə(r)",
+      "us": "ˌkwestʃəˈner"
+    },
+    "examples": [
+      {
+        "en": "Please fill in this questionnaire after the talk.",
+        "zh": "请在讲座后填写这份问卷。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Researchers distributed a questionnaire to investigate how commuting time affects workers' wellbeing and satisfaction with their jobs.",
+        "zh": "研究人员发放了问卷，调查通勤时间如何影响员工的幸福感和工作满意度。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "Please complete the questionnaire before your appointment.",
+        "zh": "请在就诊前填写这份问卷。",
+        "source": "imsingee"
+      },
+      {
+        "en": "The researchers sent an online questionnaire to 500 students.",
+        "zh": "研究人员向500名学生发送了一份在线问卷。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "\"questionnaire\" 这个单词的词源可以追溯到法语 \"questionnaire\"，该词由 \"question\" 和 \"-naire\" 后缀构成。其中，\"question\" 源自拉丁语 \"quaestion-\"，意为“询问、问题”。而后缀 \"-naire\" 在法语中通常用于指称与特定行为或属性相关的人或物，在这里与 \"question\" 结合，形成了表示“问题集”或“问卷”的名词 \"questionnaire\"。\n\n在英文中，\"questionnaire\" 作为名词使用，特指一种包含一系列问题的表格或文件，用于收集信息或进行调查研究，即我们所说的“调查问卷”或“调查表”。",
+    "level": "B1",
+    "topic": "education",
+    "freq": {
+      "subtlex": {
+        "rank": 23538,
+        "count": 623
+      },
+      "google10k": {
+        "rank": 8310
+      },
+      "google20k": {
+        "rank": 8405
+      },
+      "norvig": {
+        "rank": 8405,
+        "count": 6539764
+      },
+      "openepdRarity": 19561.0,
+      "rank": 23538,
+      "band": "5"
+    },
+    "lemma": "questionnaire",
+    "family": "questionnaire",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/questionnaire.mp3",
+      "uk": "word/gb_ryan/questionnaire.mp3",
+      "usV9": "word/us_alysa/questionnaire.mp3",
+      "ukV9": "word/gb_scott/questionnaire.mp3",
+      "cn": "cn/questionnaire.mp3",
+      "shagua": "shagua/questionnaire.mp3",
+      "splitUs": "split/us_aria/questionnaire.mp3",
+      "splitUk": "split/gb_ryan/questionnaire.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "questions": {
@@ -3439,6 +7430,135 @@
           ]
         }
       ]
+    },
+    "display": "queue",
+    "bookCodes": [
+      "cet4",
+      "gaokao",
+      "zhongkao",
+      "mse-pet",
+      "pep-j7b-2025",
+      "xsw-5",
+      "xsw-6",
+      "zhiyu-b1"
+    ],
+    "bookLevels": [
+      "B1",
+      "CET-4",
+      "初中",
+      "初中七下",
+      "剑桥",
+      "高中"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "行列；排队等候的人群",
+        "en": "a line of people waiting for something"
+      },
+      {
+        "pos": "n.",
+        "zh": "（人、车或物的）队伍；排队等候的行列",
+        "en": "a line of people, vehicles, or things waiting in order for something"
+      },
+      {
+        "pos": "v.",
+        "zh": "排队；排队等候",
+        "en": "to form a line or wait in a line"
+      },
+      {
+        "pos": "n.",
+        "zh": "（尤指计算机中的）队列；待处理事项的列表",
+        "en": "a list of tasks, messages, or items waiting to be processed (especially in computing)"
+      },
+      {
+        "pos": "n.",
+        "zh": "行列；长队",
+        "en": null
+      },
+      {
+        "pos": "v.",
+        "zh": "排队",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "meaningZh": "行列；排队等候的人群",
+    "meaningEn": "a line of people waiting for something",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "kjuː",
+      "us": "kjuː"
+    },
+    "examples": [
+      {
+        "en": "We joined the queue outside the bakery this morning.",
+        "zh": "今天早上我们加入了面包店外的队伍。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Improved ticketing systems can reduce the time passengers spend waiting in a queue at busy stations.",
+        "zh": "改进售票系统可以减少乘客在繁忙车站排队等候的时间。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "We waited in a long queue to buy tickets.",
+        "zh": "我们排了很长的队买票。",
+        "source": "imsingee"
+      },
+      {
+        "en": "There was a queue outside the coffee shop.",
+        "zh": "咖啡店外面有人在排队。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "\"Queue\" 这个单词的词源可以追溯到法语 \"queue\"，意为“尾巴”。在早期的军事和日常生活中，人们发现队伍（尤其是等待的队伍）的形状和动物的尾巴有相似之处，都是一长串的排列。因此，法语中的 \"queue\" 被借用到英语中，用来描述人们排成的长队或行列。\n\n对于“n. 行列；长队”这一含义，关键词包括：\n\n Tail (尾巴)：因为队列的形状类似于动物的尾巴，特别是在军队或人们排成一长串等待的时候。\n Waiting Line (等待线)：队列通常是由等待某事物（如服务、入场等）的人们形成的。\n Orderly Arrangement (有序的排列)：队列中的成员通常按照一定顺序排列，如先到先服务。\n\n综上所述，\"queue\" 的词源与法语中的 \"queue\"（尾巴）相关，而其作为“行列；长队”的含义则与尾巴的形状、等待线和有序的排列等概念相关联。",
+    "level": "B1",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 9907,
+        "count": 2543
+      },
+      "google10k": {
+        "rank": 7621
+      },
+      "google20k": {
+        "rank": 7712
+      },
+      "norvig": {
+        "rank": 7712,
+        "count": 7398569
+      },
+      "openepdRarity": 12796.0,
+      "rank": 9907,
+      "band": "4"
+    },
+    "lemma": "queue",
+    "family": "queue",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/queue.mp3",
+      "uk": "word/gb_ryan/queue.mp3",
+      "usV9": "word/us_alysa/queue.mp3",
+      "ukV9": "word/gb_scott/queue.mp3",
+      "cn": "cn/queue.mp3",
+      "shagua": "shagua/queue.mp3",
+      "splitUs": null,
+      "splitUk": null
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "quibble": {
@@ -3602,6 +7722,136 @@
           ]
         }
       ]
+    },
+    "display": "quick",
+    "bookCodes": [
+      "cet4",
+      "gaokao",
+      "zhongkao",
+      "mse-ket",
+      "mse-pet",
+      "kew1200",
+      "jj-j7a",
+      "pep-g6a-2027",
+      "pep-j8b-2026",
+      "zhiyu-a1"
+    ],
+    "bookLevels": [
+      "A1",
+      "A2",
+      "B1",
+      "CET-4",
+      "初中",
+      "初中七上",
+      "初中八下",
+      "小学六上",
+      "高中"
+    ],
+    "meanings": [
+      {
+        "pos": "adj.",
+        "zh": "快的；迅速的",
+        "en": "moving or doing something fast"
+      },
+      {
+        "pos": "adj.",
+        "zh": "很快完成的；用时短的；迅速的。",
+        "en": "done in a short time; not taking long; rapid."
+      },
+      {
+        "pos": "adj.",
+        "zh": "动作快的；反应快的；学得快的。",
+        "en": "moving fast; able to learn or react fast."
+      },
+      {
+        "pos": "adv.",
+        "zh": "迅速地；很快地。",
+        "en": "in a fast way; quickly."
+      },
+      {
+        "pos": "n.",
+        "zh": "（多用于短语 the quick）身体柔软、敏感的部分；（尤指）指甲下的嫩肉。",
+        "en": "the soft, sensitive part of the body (used mainly in the phrase “the quick”)."
+      }
+    ],
+    "pos": [
+      "adj.",
+      "adv.",
+      "n."
+    ],
+    "meaningZh": "快的；迅速的",
+    "meaningEn": "moving or doing something fast",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "kwɪk",
+      "us": "kwɪk"
+    },
+    "examples": [
+      {
+        "en": "Be quick or we will be late.",
+        "zh": "她反应敏捷，及时接住了差点掉落的玻璃杯。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "A quick response to reports of water pollution can prevent serious damage to nearby ecosystems.",
+        "zh": "对水污染报告作出迅速回应，可以防止附近生态系统遭受严重破坏。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "I’ll take a quick shower and be ready.",
+        "zh": "我快速冲个澡就准备好了。",
+        "source": "imsingee"
+      },
+      {
+        "en": "She gave me a quick answer.",
+        "zh": "她很快给了我答复。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "“Quick”这个单词的词源可以追溯到古英语“cwīc”或“cwice”，它来源于日耳曼语系。在古英语中，“cwīc”或“cwice”表示“活着的，活泼的，敏捷的”，这与“快的；迅速的”这一现代含义有着紧密的联系。\n\n在“quick”作为形容词使用的语境中，关键词为“快的”和“迅速的”，这些含义是从其原始意义“活着的，活泼的”中引申出来的。当某物或某人动作迅速、反应灵敏时，我们可以说他们是“quick”，即快的或迅速的。\n\n因此，词源简述为：“Quick”源自古英语的“cwīc”或“cwice”，原意与“活着的，活泼的”相关，后引申为“快的；迅速的”。",
+    "level": "A1",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 712,
+        "count": 81548
+      },
+      "google10k": {
+        "rank": 930
+      },
+      "google20k": {
+        "rank": 934
+      },
+      "norvig": {
+        "rank": 934,
+        "count": 85584600
+      },
+      "openepdRarity": 1721.0,
+      "rank": 712,
+      "band": "1"
+    },
+    "lemma": "quick",
+    "family": "quick",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quick__2775.mp3",
+      "uk": "word/gb_ryan/quick__2775.mp3",
+      "usV9": "word/us_alysa/quick__2775.mp3",
+      "ukV9": "word/gb_scott/quick__2775.mp3",
+      "cn": "cn/quick__2775.mp3",
+      "shagua": "shagua/quick__2775.mp3",
+      "splitUs": "split/us_aria/quick__2775.mp3",
+      "splitUk": "split/gb_ryan/quick__2775.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "quick-witted": {
@@ -3695,6 +7945,115 @@
           ]
         }
       ]
+    },
+    "display": "quicken",
+    "bookCodes": [
+      "cet6",
+      "zhiyu-b2"
+    ],
+    "bookLevels": [
+      "B2",
+      "CET-6"
+    ],
+    "meanings": [
+      {
+        "pos": "v.",
+        "zh": "加快；使加速",
+        "en": "to become faster, or to make something happen faster"
+      },
+      {
+        "pos": "vt.",
+        "zh": "使（某事）更快发生；加速",
+        "en": "to make something happen faster; to speed up"
+      },
+      {
+        "pos": "vi.",
+        "zh": "变快；加速",
+        "en": "to become faster; to speed up"
+      },
+      {
+        "pos": "vt.",
+        "zh": "（文学用法）使苏醒；使更有活力；激发",
+        "en": "(literary) to bring to life or make more active/energetic"
+      },
+      {
+        "pos": "v.",
+        "zh": "加速；使更活跃；刺激",
+        "en": null
+      }
+    ],
+    "pos": [
+      "v.",
+      "vt.",
+      "vi."
+    ],
+    "meaningZh": "加快；使加速",
+    "meaningEn": "to become faster, or to make something happen faster",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈkwɪkən",
+      "us": "ˈkwɪkən"
+    },
+    "examples": [
+      {
+        "en": "I quickened my pace when the rain started.",
+        "zh": "开始下雨时，我加快了脚步。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Improved transport links can quicken the pace of economic development by connecting rural producers with urban markets.",
+        "zh": "改善交通联系可以将农村生产者与城市市场连接起来，从而加快经济发展的步伐。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "We need to quicken the pace if we want to finish on time.",
+        "zh": "如果我们想按时完成，就需要加快进度。",
+        "source": "imsingee"
+      },
+      {
+        "en": "Lowering interest rates can quicken economic growth.",
+        "zh": "降低利率可能会加速经济增长。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "“quicken” 这个单词的词源可以追溯到古英语中的 “quick（n.）” 和 “quick（adj.）”，这两个词都源于日耳曼语根 kwik-，表示“活着的，有生命的”。在古英语中，“quick” 既可以作为名词使用，指“活的东西”，也可以作为形容词使用，指“有生命的，生动的”。\n\n当“quick” 作为动词“quicken”出现时，它的发展反映了从形容词到动词的转义。具体来说，“quicken” 的词义从“有生命的”逐渐演变为“使……有生气”，“使……活跃起来”，进而扩展到“加速；使更活跃；刺激”等现代意义。\n\n在“quicken” 这个单词中，与“加速；使更活跃；刺激”相关的关键词是“加速”和“刺激”。这些词义体现了从“生命活力”到“动态加速”和“激发活力”的语义扩展。",
+    "level": "B2",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 44474,
+        "count": 198
+      },
+      "norvig": {
+        "rank": 20190,
+        "count": 1577333
+      },
+      "openepdRarity": 37266.0,
+      "rank": 44474,
+      "band": "5"
+    },
+    "lemma": "quicken",
+    "family": "quicken",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quicken.mp3",
+      "uk": "word/gb_ryan/quicken.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/quicken.mp3",
+      "shagua": "shagua/quicken.mp3",
+      "splitUs": "split/us_aria/quicken.mp3",
+      "splitUk": "split/gb_ryan/quicken.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "quickly": {
@@ -3777,6 +8136,128 @@
           ]
         }
       ]
+    },
+    "display": "quickly",
+    "bookCodes": [
+      "mse-ket",
+      "mse-pet",
+      "jj-j7b",
+      "jj-y6b",
+      "pep-j7b-2025",
+      "pu-3",
+      "xsw-4",
+      "zhiyu-a2"
+    ],
+    "bookLevels": [
+      "A2",
+      "B1",
+      "初中七下",
+      "剑桥",
+      "小学六下"
+    ],
+    "meanings": [
+      {
+        "pos": "adv.",
+        "zh": "快速地；迅速地",
+        "en": "At a fast speed or after only a short time."
+      },
+      {
+        "pos": "adv.",
+        "zh": "快速地；用很短的时间。",
+        "en": "In a fast way; without taking much time."
+      },
+      {
+        "pos": "adv.",
+        "zh": "很快；不久之后。",
+        "en": "Soon; in a short time from now."
+      },
+      {
+        "pos": "adv.",
+        "zh": "迅速地；快地",
+        "en": null
+      }
+    ],
+    "pos": [
+      "adv."
+    ],
+    "meaningZh": "快速地；迅速地",
+    "meaningEn": "At a fast speed or after only a short time.",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈkwɪkli",
+      "us": "ˈkwɪkli"
+    },
+    "syllableTypes": [
+      "vowel-team",
+      "open"
+    ],
+    "syllablePattern": "vowel-team+open",
+    "examples": [
+      {
+        "en": "She quickly finished her homework and went out to play.",
+        "zh": "她迅速完成作业，然后出去玩了。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Cities must respond quickly to extreme weather events to protect vulnerable residents and maintain essential services.",
+        "zh": "城市必须迅速应对极端天气事件，以保护弱势居民并维持基本服务。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "Please reply quickly.",
+        "zh": "请尽快回复。",
+        "source": "imsingee"
+      },
+      {
+        "en": "She quickly finished her homework.",
+        "zh": "她很快就完成了作业。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "\"Quickly\" 这个单词的词源可以追溯至古英语 \"cwic\" 或 \"quick\"，意味着“活着的”或“活跃的”。随着语言的发展，\"quick\" 逐渐获得了“迅速”或“敏捷”的含义，尤其是在动作或反应上。当 \"quick\" 加上后缀 \"-ly\"，它变为了副词形式，用于描述动作或事件发生的速度，即 \"quickly\"，意为“迅速地；快地”。\n\n关键词： cwic/quick（活着的/活跃的）、quickly（迅速地；快地）、副词。",
+    "level": "A2",
+    "topic": "education",
+    "freq": {
+      "subtlex": {
+        "rank": 885,
+        "count": 62072
+      },
+      "google10k": {
+        "rank": 2003
+      },
+      "google20k": {
+        "rank": 2018
+      },
+      "norvig": {
+        "rank": 2018,
+        "count": 40161558
+      },
+      "openepdRarity": 1667.0,
+      "rank": 885,
+      "band": "1"
+    },
+    "lemma": "quickly",
+    "family": "quickly",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quickly.mp3",
+      "uk": "word/gb_ryan/quickly.mp3",
+      "usV9": "word/us_alysa/quickly.mp3",
+      "ukV9": "word/gb_scott/quickly.mp3",
+      "cn": "cn/quickly.mp3",
+      "shagua": "shagua/quickly.mp3",
+      "splitUs": "split/us_aria/quickly.mp3",
+      "splitUk": "split/gb_ryan/quickly.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "quickness": {
@@ -3975,6 +8456,147 @@
           ]
         }
       ]
+    },
+    "display": "quiet",
+    "bookCodes": [
+      "cet4",
+      "gaokao",
+      "zhongkao",
+      "mse-ket",
+      "mse-pet",
+      "kew1200",
+      "jj-s4a",
+      "jj-y6a",
+      "jt-g5a-2026",
+      "pep-g4a-2025",
+      "od-1",
+      "pu-1",
+      "pu-3",
+      "xsw-4",
+      "zhiyu-a1"
+    ],
+    "bookLevels": [
+      "A1",
+      "A2",
+      "B1",
+      "CET-4",
+      "初中",
+      "剑桥",
+      "小学五上",
+      "小学六上",
+      "小学四上",
+      "牛津",
+      "高中"
+    ],
+    "meanings": [
+      {
+        "pos": "adj.",
+        "zh": "安静的",
+        "en": "with little or no sound"
+      },
+      {
+        "pos": "adj.",
+        "zh": "安静的；声音很小的；不吵闹的",
+        "en": "making little or no noise; not loud"
+      },
+      {
+        "pos": "adj.",
+        "zh": "平静的；清淡的；不热闹的",
+        "en": "calm and peaceful; without much activity or excitement"
+      },
+      {
+        "pos": "adj.",
+        "zh": "腼腆的；话不多的；低调的",
+        "en": "shy or not talkative; not drawing attention"
+      },
+      {
+        "pos": "vt.",
+        "zh": "使安静；使平静",
+        "en": "to make someone or something become calm or silent"
+      }
+    ],
+    "pos": [
+      "adj.",
+      "vt."
+    ],
+    "meaningZh": "安静的",
+    "meaningEn": "with little or no sound",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈkwaɪət",
+      "us": "ˈkwaɪət"
+    },
+    "syllableTypes": [
+      "vowel-team",
+      "closed"
+    ],
+    "syllablePattern": "vowel-team+closed",
+    "examples": [
+      {
+        "en": "Please be quiet in the library.",
+        "zh": "在图书馆里请保持安静。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Quiet study spaces in public libraries are essential for students who cannot concentrate at home.",
+        "zh": "公共图书馆内安静的学习空间对无法在家集中注意力的学生至关重要。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "It was a quiet street at night.",
+        "zh": "夜里那条街很安静。",
+        "source": "imsingee"
+      },
+      {
+        "en": "We had a quiet weekend at home.",
+        "zh": "我们在家度过了一个平静的周末。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "“quiet” 这个单词的词源可以追溯到古法语中的 “quiet” 或 “quietet”，它来自拉丁语 “quietus”，意味着“和平的、静止的”。这个词的原始含义与“静止”或“无动乱”的状态相关，进一步可以追溯到原始印欧语根 kweie-，意味着“休息”或“静止”。\n\n在形容词“quiet”的语境中，“adj. 安静的”这一关键词体现了该词在描述一种无噪音、无扰动、平和或宁静状态时的用法。因此，词源上，“quiet” 与和平、静止、休息等概念紧密相连，这些概念共同构成了“adj. 安静的”这一形容词描述的核心意义。",
+    "level": "A1",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 660,
+        "count": 90552
+      },
+      "google10k": {
+        "rank": 4164
+      },
+      "google20k": {
+        "rank": 4205
+      },
+      "norvig": {
+        "rank": 4205,
+        "count": 16746894
+      },
+      "openepdRarity": 3435.0,
+      "rank": 660,
+      "band": "1"
+    },
+    "lemma": "quiet",
+    "family": "quiet",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quiet.mp3",
+      "uk": "word/gb_ryan/quiet.mp3",
+      "usV9": "word/us_alysa/quiet.mp3",
+      "ukV9": "word/gb_scott/quiet.mp3",
+      "cn": "cn/quiet.mp3",
+      "shagua": "shagua/quiet.mp3",
+      "splitUs": "split/us_aria/quiet.mp3",
+      "splitUk": "split/gb_ryan/quiet.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "quietly": {
@@ -4057,11 +8679,226 @@
           ]
         }
       ]
+    },
+    "display": "quietly",
+    "bookCodes": [
+      "mse-pet",
+      "pep-j7b-2025",
+      "pu-3",
+      "xsw-4",
+      "zhiyu-a2"
+    ],
+    "bookLevels": [
+      "A2",
+      "B1",
+      "初中七下",
+      "剑桥"
+    ],
+    "meanings": [
+      {
+        "pos": "adv.",
+        "zh": "安静地，轻声地",
+        "en": "with little or no noise"
+      },
+      {
+        "pos": "adv.",
+        "zh": "安静地；轻声地（几乎不发出声音）。",
+        "en": "In a way that makes little or no noise; softly."
+      },
+      {
+        "pos": "adv.",
+        "zh": "平静地；克制地；不张扬地。",
+        "en": "In a calm, gentle, or restrained way, without excitement or attention."
+      },
+      {
+        "pos": "adv.",
+        "zh": "悄悄地；暗中地（不让人注意到）。",
+        "en": "Secretly or without being noticed; discreetly."
+      },
+      {
+        "pos": "adv.",
+        "zh": "安静地；静静地",
+        "en": null
+      }
+    ],
+    "pos": [
+      "adv."
+    ],
+    "meaningZh": "安静地，轻声地",
+    "meaningEn": "with little or no noise",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈkwaɪətli",
+      "us": "ˈkwaɪətli"
+    },
+    "examples": [
+      {
+        "en": "Please close the door quietly; the baby is sleeping.",
+        "zh": "请轻轻关门，宝宝正在睡觉。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Students who work quietly in shared study areas help create an environment that supports concentration.",
+        "zh": "在公共学习区域安静学习的学生有助于营造利于专注的环境。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "Please close the door quietly.",
+        "zh": "请轻轻把门关上。",
+        "source": "imsingee"
+      },
+      {
+        "en": "The baby was sleeping, so we spoke quietly.",
+        "zh": "宝宝在睡觉，所以我们轻声说话。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "\"quietly\" 的词源解析：\n\n“quietly” 是副词形式，源自形容词 “quiet”。其词根可以追溯到拉丁语 “quietus”，意为“静止的、平静的”。在拉丁语中，“quietus” 可能与原始印欧语根有关，表示“静止的”或“安宁的”状态。随着语言的演变，这个词通过法语进入英语，保留了其基本含义，并发展成为形容词 “quiet” 和其副词形式 “quietly”。\n\n在 “quietly” 这个副词中，关键词“安静地；静静地”直接描述了该词的核心意义，即表示以不引人注目、不引起噪音或干扰的方式行动或发生。这个词常用于描述声音、动作或行为的温和与平静。",
+    "level": "A2",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 2749,
+        "count": 15115
+      },
+      "google20k": {
+        "rank": 11864
+      },
+      "norvig": {
+        "rank": 11864,
+        "count": 3842577
+      },
+      "openepdRarity": 7828.0,
+      "rank": 2749,
+      "band": "2"
+    },
+    "lemma": "quietly",
+    "family": "quiet",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quietly.mp3",
+      "uk": "word/gb_ryan/quietly.mp3",
+      "usV9": "word/us_alysa/quietly.mp3",
+      "ukV9": "word/gb_scott/quietly.mp3",
+      "cn": "cn/quietly.mp3",
+      "shagua": "shagua/quietly.mp3",
+      "splitUs": "split/us_aria/quietly.mp3",
+      "splitUk": "split/gb_ryan/quietly.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "quietness": {
+    "syllables": {
+      "spelling": "quiet-ness",
+      "uk": "kwaɪətnəs",
+      "us": "ˈkwaɪətnɪs"
+    },
     "pronunciation": {
       "wordAudio": "word/quietness.mp3"
+    },
+    "display": "quietness",
+    "bookCodes": [
+      "zhiyu-b2"
+    ],
+    "bookLevels": [
+      "B2"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "安静；宁静",
+        "en": "The state of having little noise or disturbance"
+      },
+      {
+        "pos": "n.",
+        "zh": "安静；寂静；没有噪音或声音的状态。",
+        "en": "The state of being quiet; a lack of noise or sound."
+      },
+      {
+        "pos": "n.",
+        "zh": "宁静；平静的氛围或感受（常指心境或环境）。",
+        "en": "A calm, peaceful feeling or atmosphere, often connected to a person’s mind or a place."
+      },
+      {
+        "pos": null,
+        "zh": "静谧",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n."
+    ],
+    "meaningZh": "安静；宁静",
+    "meaningEn": "The state of having little noise or disturbance",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "kwaɪətnəs",
+      "us": "ˈkwaɪətnɪs"
+    },
+    "examples": [
+      {
+        "en": "I enjoyed the quietness of the garden before breakfast.",
+        "zh": "早饭前，我享受着花园里的宁静。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "The quietness of rural areas attracts residents seeking relief from the constant noise of urban life.",
+        "zh": "乡村的宁静吸引着希望摆脱城市生活持续噪声的居民。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "I enjoy the quietness of the library when I need to focus.",
+        "zh": "我喜欢图书馆的安静，因为我需要专注。",
+        "source": "imsingee"
+      },
+      {
+        "en": "After the storm, the quietness felt surprising.",
+        "zh": "暴风雨过后，那种寂静让人觉得很意外。",
+        "source": "imsingee"
+      }
+    ],
+    "level": "B2",
+    "topic": "daily",
+    "freq": {
+      "norvig": {
+        "rank": 68540,
+        "count": 192590
+      },
+      "openepdRarity": 55601.0,
+      "rank": 68540,
+      "band": "5"
+    },
+    "lemma": "quietness",
+    "family": "quiet",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quietness.mp3",
+      "uk": "word/gb_ryan/quietness.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/quietness.mp3",
+      "shagua": null,
+      "splitUs": null,
+      "splitUk": null
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "pyphen",
+      "examples": "senses"
     }
   },
   "quills": {
@@ -4069,6 +8906,139 @@
       "spelling": "quills",
       "uk": "kwɪlz",
       "us": "kwɪlz"
+    },
+    "pronunciation": {
+      "phonemes": [
+        {
+          "symbol": "kw",
+          "audio": "phonemes/55.mp3",
+          "letterIndexes": [
+            0,
+            1
+          ]
+        },
+        {
+          "symbol": "l",
+          "audio": "phonemes/58.mp3",
+          "letterIndexes": [
+            2,
+            3
+          ]
+        },
+        {
+          "symbol": "l",
+          "audio": "phonemes/58.mp3",
+          "letterIndexes": [
+            4
+          ]
+        },
+        {
+          "symbol": "z",
+          "audio": "phonemes/112.mp3",
+          "letterIndexes": [
+            5
+          ]
+        }
+      ]
+    },
+    "display": "quills",
+    "bookCodes": [
+      "od-5"
+    ],
+    "bookLevels": [
+      "牛津"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "羽毛笔；刺（quill 的复数）",
+        "en": "plural of quill: feathers used as pens, or sharp spines on an animal"
+      },
+      {
+        "pos": "n.",
+        "zh": "（quill 的复数）羽毛笔；尤指过去用作书写工具的大型羽毛（多来自鸟的翅或尾）。",
+        "en": "(Plural of quill) A large feather, especially from a bird’s wing or tail, used in the past as a pen for writing."
+      },
+      {
+        "pos": "n.",
+        "zh": "（quill 的复数）刺（如豪猪身上的硬而中空的刺）。",
+        "en": "(Plural of quill) A stiff, hollow spine on some animals (such as a porcupine)."
+      },
+      {
+        "pos": "n.",
+        "zh": "刚毛（quill的复数形式）",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n."
+    ],
+    "meaningZh": "羽毛笔；刺（quill 的复数）",
+    "meaningEn": "plural of quill: feathers used as pens, or sharp spines on an animal",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "kwɪlz",
+      "us": "kwɪlz"
+    },
+    "examples": [
+      {
+        "en": "The old writer kept several quills on his desk.",
+        "zh": "那位老作家在书桌上放着几支羽毛笔。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Porcupines use their sharp quills to protect themselves from predators.",
+        "zh": "豪猪用锋利的刺来保护自己免受捕食者伤害。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "The poet dipped his quills in ink and began to write.",
+        "zh": "诗人把羽毛笔蘸进墨水里，开始写作。",
+        "source": "imsingee"
+      },
+      {
+        "en": "In the museum, you can see old quills beside handwritten letters.",
+        "zh": "在博物馆里，你可以看到羽毛笔和手写信件并排展出。",
+        "source": "imsingee"
+      }
+    ],
+    "level": "B1",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 44020,
+        "count": 202
+      },
+      "norvig": {
+        "rank": 62919,
+        "count": 223866
+      },
+      "openepdRarity": 53579.0,
+      "rank": 44020,
+      "band": "5"
+    },
+    "lemma": "quill",
+    "family": "quill",
+    "familyRelation": "inflection",
+    "audio": {
+      "us": "word/us_aria/quills.mp3",
+      "uk": "word/gb_ryan/quills.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/quills.mp3",
+      "shagua": null,
+      "splitUs": "split/us_aria/quills.mp3",
+      "splitUk": "split/gb_ryan/quills.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "quilt": {
@@ -4127,6 +9097,121 @@
           ]
         }
       ]
+    },
+    "display": "quilt",
+    "bookCodes": [
+      "gaokao",
+      "kew4500",
+      "zhiyu-a2"
+    ],
+    "bookLevels": [
+      "A2",
+      "高中"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "被子；棉被",
+        "en": "a warm cover for a bed, made of two layers with soft material between them"
+      },
+      {
+        "pos": "n.",
+        "zh": "（常用于床上的）被子；绗缝被：由两层布料夹着填充物缝合而成，常带有装饰性花纹。",
+        "en": "A warm bedcover made of two layers of cloth with soft filling stitched between them, often in a decorative pattern."
+      },
+      {
+        "pos": "n.",
+        "zh": "拼布被：把不同布块拼接缝制而成的被子（常为手工制作）。",
+        "en": "A patchwork bedcover made by sewing different pieces of fabric together (often handmade)."
+      },
+      {
+        "pos": "v.",
+        "zh": "绗缝；缝制夹层：用线条或花纹把多层布（中间常夹棉等填充物）缝在一起。",
+        "en": "To sew layers of fabric together, usually with padding in between, using lines or patterns of stitching."
+      },
+      {
+        "pos": "n.",
+        "zh": "被褥；被子",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "meaningZh": "被子；棉被",
+    "meaningEn": "a warm cover for a bed, made of two layers with soft material between them",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "kwɪlt",
+      "us": "kwɪlt"
+    },
+    "examples": [
+      {
+        "en": "A thick quilt kept her warm at night.",
+        "zh": "一床厚被子让她在夜里很暖和。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "She folded the quilt neatly and put it in the cupboard.",
+        "zh": "她把被子叠得整整齐齐，放进了柜子里。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "She pulled the quilt up to her chin on the cold night.",
+        "zh": "寒冷的夜里，她把被子拉到下巴处。",
+        "source": "imsingee"
+      },
+      {
+        "en": "My grandmother made a quilt from old shirts and dresses.",
+        "zh": "我奶奶用旧衬衫和旧裙子做了一床拼布被。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "“Quilt” 这个单词并不常见，尤其在指“被褥；被子”这个意义时。然而，从词根和词源的角度来看，它可能与“quilted”这个词有关，后者指的是用羽毛或绒毛填充的布料。\n\n如果我们假设“quilt”确实与“被褥；被子”有关，并尝试从词根和词源上解释，我们可以注意到“quilt”可能源自一个更古老的词汇，但具体的词源并不清晰。不过，我们可以从类似的词汇中推测其可能的含义和构成。\n\n在缺乏确切词源的情况下，我们可以创造一个假设性的词源解释，其中包含“被褥；被子”这个关键词：\n\n假设词源解释：\n“Quilt”可能源自一个古老的词汇，该词汇描述了用柔软材料（如羽毛、绒毛或棉花）填充并覆盖的布料，用于保暖和睡眠。在这个假设中，“quilt”可能由两部分组成：一部分表示填充物（如“qu-”可能暗示了某种柔软或蓬松的质地），另一部分则与布料或覆盖物有关（如“-ilt”可能是一个与“cloth”（布料）或“cover”（覆盖）相关的词尾）。然而，这只是一个假设，因为“quilt”的确切词源并不明确。\n\n请注意，这个解释是假设性的，并且基于我们对类似词汇的一般理解和对词根、词缀的推测。在真实的词源学中，我们需要更多的历史记录和语言学证据来确定一个单词的确切起源和意义。",
+    "level": "A2",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 18897,
+        "count": 910
+      },
+      "google10k": {
+        "rank": 9719
+      },
+      "google20k": {
+        "rank": 9825
+      },
+      "norvig": {
+        "rank": 9825,
+        "count": 5187075
+      },
+      "openepdRarity": 24332.0,
+      "rank": 18897,
+      "band": "5"
+    },
+    "lemma": "quilt",
+    "family": "quilt",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quilt.mp3",
+      "uk": "word/gb_ryan/quilt.mp3",
+      "usV9": "word/us_alysa/quilt.mp3",
+      "ukV9": "word/gb_scott/quilt.mp3",
+      "cn": "cn/quilt.mp3",
+      "shagua": "shagua/quilt.mp3",
+      "splitUs": null,
+      "splitUk": null
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "quinceanera": {
@@ -4208,8 +9293,111 @@
     }
   },
   "quip": {
+    "syllables": {
+      "spelling": "quip",
+      "uk": "kwɪp",
+      "us": "kwɪp"
+    },
     "pronunciation": {
       "wordAudio": "word/quip.mp3"
+    },
+    "display": "quip",
+    "bookCodes": [
+      "kew7200",
+      "zhiyu-b2"
+    ],
+    "bookLevels": [
+      "B1",
+      "B2"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "俏皮话；妙语",
+        "en": "a short, clever, and often amusing remark"
+      },
+      {
+        "pos": "n.",
+        "zh": "妙语；俏皮话（常带机智或略带调侃的玩笑话）",
+        "en": "A quick, witty remark or joke, often said to be clever or a little teasing."
+      },
+      {
+        "pos": "v.",
+        "zh": "打趣；说俏皮话（用机智的方式开玩笑）",
+        "en": "To make a quick, witty remark; to joke in a clever way."
+      },
+      {
+        "pos": null,
+        "zh": "俏皮话;谐语;妙语,说俏皮话;口出妙语",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "meaningZh": "俏皮话；妙语",
+    "meaningEn": "a short, clever, and often amusing remark",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "kwɪp",
+      "us": "kwɪp"
+    },
+    "examples": [
+      {
+        "en": "She answered with a quick quip.",
+        "zh": "她用一句俏皮话迅速回应。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "His speech was full of witty quips that kept the audience laughing.",
+        "zh": "他的演讲充满了妙语，让观众笑声不断。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "He always has a quip ready when the conversation gets serious.",
+        "zh": "当谈话变得严肃时，他总能立刻抛出一句俏皮话。",
+        "source": "imsingee"
+      },
+      {
+        "en": "Her quip made everyone laugh, even the boss.",
+        "zh": "她那句妙语让大家都笑了，连老板也笑了。",
+        "source": "imsingee"
+      }
+    ],
+    "level": "B2",
+    "topic": "emotion",
+    "freq": {
+      "norvig": {
+        "rank": 67495,
+        "count": 198143
+      },
+      "openepdRarity": 44939.0,
+      "rank": 67495,
+      "band": "5"
+    },
+    "lemma": "quip",
+    "family": "quip",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quip.mp3",
+      "uk": "word/gb_ryan/quip.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/quip.mp3",
+      "shagua": null,
+      "splitUs": null,
+      "splitUk": null
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "pyphen",
+      "examples": "senses"
     }
   },
   "quirk": {
@@ -4246,6 +9434,113 @@
           ]
         }
       ]
+    },
+    "display": "quirk",
+    "bookCodes": [
+      "kew7200",
+      "zhiyu-b2"
+    ],
+    "bookLevels": [
+      "B1",
+      "B2"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "怪癖；古怪的习惯或行为",
+        "en": "a strange habit or unusual part of someone's behavior"
+      },
+      {
+        "pos": "n.",
+        "zh": "（人或事物的）怪癖；小怪点；与众不同的小特点。",
+        "en": "A small unusual habit or characteristic that makes someone or something seem different or interesting."
+      },
+      {
+        "pos": "n.",
+        "zh": "（情况中的）奇特之处；意外的特点（常由偶然导致）。",
+        "en": "A strange or unexpected feature of a situation, often caused by chance."
+      },
+      {
+        "pos": "v.",
+        "zh": "突然扭动；（以古怪或俏皮的方式）扭转身体。",
+        "en": "To move or twist suddenly, often in an odd or playful way."
+      },
+      {
+        "pos": "n.",
+        "zh": "怪癖；奇事",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "meaningZh": "怪癖；古怪的习惯或行为",
+    "meaningEn": "a strange habit or unusual part of someone's behavior",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "kwɜːk",
+      "us": "kwɜːrk"
+    },
+    "examples": [
+      {
+        "en": "His only quirk is talking to plants.",
+        "zh": "他唯一的怪癖是和植物说话。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "A quirk of the housing market has left some coastal villages cheaper than nearby inland towns.",
+        "zh": "住房市场的一个反常现象是，有些沿海村庄的房价竟低于附近的内陆城镇。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "One of his quirks is that he always organizes his pencils by color.",
+        "zh": "他的一个怪癖是总把铅笔按颜色分类。",
+        "source": "imsingee"
+      },
+      {
+        "en": "Every old house has its own quirks, like doors that stick in winter.",
+        "zh": "每栋老房子都有自己的小毛病，比如冬天门会卡住。",
+        "source": "imsingee"
+      }
+    ],
+    "level": "B2",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 34020,
+        "count": 326
+      },
+      "norvig": {
+        "rank": 42292,
+        "count": 444069
+      },
+      "openepdRarity": 27751.0,
+      "rank": 34020,
+      "band": "5"
+    },
+    "lemma": "quirk",
+    "family": "quirk",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quirk.mp3",
+      "uk": "word/gb_ryan/quirk.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/quirk.mp3",
+      "shagua": null,
+      "splitUs": "split/us_aria/quirk.mp3",
+      "splitUk": "split/gb_ryan/quirk.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "quirt": {
@@ -4253,6 +9548,131 @@
       "spelling": "quirt",
       "uk": "kwɜːt",
       "us": "kwɜːrt"
+    },
+    "pronunciation": {
+      "phonemes": [
+        {
+          "symbol": "kw",
+          "audio": "phonemes/55.mp3",
+          "letterIndexes": [
+            0,
+            1
+          ]
+        },
+        {
+          "symbol": "ɜː",
+          "audio": "phonemes/137.mp3",
+          "letterIndexes": [
+            2,
+            3
+          ]
+        },
+        {
+          "symbol": "t",
+          "audio": "phonemes/95.mp3",
+          "letterIndexes": [
+            4
+          ]
+        }
+      ]
+    },
+    "display": "quirt",
+    "bookCodes": [
+      "jj-s-x2"
+    ],
+    "bookLevels": [
+      "高中选择性必修二"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "辫式短柄马鞭",
+        "en": "a short riding whip with a braided leather lash"
+      },
+      {
+        "pos": "v.",
+        "zh": "用辫式短柄马鞭抽打",
+        "en": "to strike with a quirt"
+      },
+      {
+        "pos": "n.",
+        "zh": "短柄马鞭；皮鞭（常用于骑马控制马匹，常见于牛仔/西部骑术语境）",
+        "en": "a short riding whip with a leather lash, used to control a horse (often associated with cowboys and Western riding)."
+      }
+    ],
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "meaningZh": "辫式短柄马鞭",
+    "meaningEn": "a short riding whip with a braided leather lash",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "kwɜːt",
+      "us": "kwɜːrt"
+    },
+    "examples": [
+      {
+        "en": "The cowboy hung his quirt on the saddle.",
+        "zh": "牛仔把辫式短柄马鞭挂在马鞍上。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Before mounting, she checked that the quirt was securely attached to her belt.",
+        "zh": "上马前，她检查了辫式短柄马鞭是否牢牢系在腰带上。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "He quirted the horse lightly to make it move.",
+        "zh": "他轻轻用辫式短柄马鞭抽了一下马，让它往前走。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "The rider refused to quirt the tired animal and led it home instead.",
+        "zh": "骑手不愿用辫式短柄马鞭抽打疲惫的马，而是牵着它回了家。",
+        "role": "ext",
+        "source": "senses"
+      }
+    ],
+    "story": "quirt的词源\n\n1. 基本词源：\n   - quirt (n.) \"短柄编织皮鞭\"，该词用于描述美国西部的一种特定马鞭，源自墨西哥西班牙语中的“cuarta”，意为“绳子”。\n\n2. 词源扩展：\n   - 墨西哥西班牙语中的“cuarta”与西班牙语中的“cuerda”相关，两者都意味着“绳子”。\n   - 进一步追溯，“cuerda”源自拉丁语的“corda”，这个词在拉丁语中同样表示“绳子”。\n\n3. 历史背景：\n   - 该词在1845年被正式记录，并与美国西部的文化和骑马活动紧密相关。\n\n4. 词源中的null关键词：\n   - 在这个上下文中，没有直接包含“null”这个关键词，因为“null”在词源分析中不是一个常见的或相关的术语。但如果是为了格式或结构上的需要，我们可以将其视为一个占位符或无关紧要的元素，在词源解释中不涉及。\n\n综上所述，quirt这个单词的词源可以追溯到墨西哥西班牙语中的“cuarta”，进而与西班牙语和拉丁语的“绳子”相关词汇相连。",
+    "level": "B2",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 48878,
+        "count": 166
+      },
+      "norvig": {
+        "rank": 253324,
+        "count": 20725
+      },
+      "openepdRarity": 109348.0,
+      "rank": 48878,
+      "band": "5"
+    },
+    "lemma": "quirt",
+    "family": "quirt",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quirt.mp3",
+      "uk": "word/gb_ryan/quirt.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/quirt.mp3",
+      "shagua": null,
+      "splitUs": "split/us_aria/quirt.mp3",
+      "splitUk": "split/gb_ryan/quirt.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "quit": {
@@ -4324,6 +9744,144 @@
           ]
         }
       ]
+    },
+    "display": "quit",
+    "bookCodes": [
+      "cet4",
+      "gaokao",
+      "mse-pet",
+      "kew4500",
+      "jj-s-b3",
+      "pep-s-b1",
+      "re-1",
+      "zhiyu-a2"
+    ],
+    "bookLevels": [
+      "A2",
+      "B1",
+      "CET-4",
+      "国家地理",
+      "高中",
+      "高中必修一",
+      "高中必修三"
+    ],
+    "meanings": [
+      {
+        "pos": "v.",
+        "zh": "离开（工作、组织等）；辞职",
+        "en": "to leave a job, organization, etc."
+      },
+      {
+        "pos": "v.",
+        "zh": "停止；戒除",
+        "en": "to stop doing or using something"
+      },
+      {
+        "pos": "v.",
+        "zh": "停止做某事；结束一项活动或习惯（尤指戒掉坏习惯）",
+        "en": "to stop doing something; to end an activity or habit"
+      },
+      {
+        "pos": "vt.",
+        "zh": "离开（工作/学校/某地）；辞职；退学",
+        "en": "to leave a job, school, or place permanently; to resign"
+      },
+      {
+        "pos": "vi.",
+        "zh": "放弃；不再努力（常用于否定：Don’t quit=别放弃）",
+        "en": "to stop trying; to give up (often used negatively: “Don’t quit.”)"
+      },
+      {
+        "pos": "vt.",
+        "zh": "离开；出发（较正式/较旧的用法）",
+        "en": "to leave; to depart (more formal/older usage)"
+      },
+      {
+        "pos": "v.",
+        "zh": "停止；辞职； 离开",
+        "en": null
+      }
+    ],
+    "pos": [
+      "v.",
+      "vt.",
+      "vi."
+    ],
+    "meaningZh": "离开（工作、组织等）；辞职",
+    "meaningEn": "to leave a job, organization, etc.",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "kwɪt",
+      "us": "kwɪt"
+    },
+    "examples": [
+      {
+        "en": "He will not quit the football team.",
+        "zh": "他不会退出足球队。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "She decided to quit her job and travel for a year.",
+        "zh": "她决定辞掉工作，去旅行一年。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "He is trying to quit smoking.",
+        "zh": "他正在努力戒烟。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "It is hard to quit a habit that you have had for years.",
+        "zh": "戒掉多年的习惯很难。",
+        "role": "ext",
+        "source": "senses"
+      }
+    ],
+    "story": "quit 这个单词的词源可以追溯到拉丁语 quīre 或 quīdit，这两者都来自 quid（意为“什么”）。然而，在“quit”的现代意义中，它的词源并不直接与其原始含义“什么”相关。\n\n“quit”作为动词时，主要表示“停止”、“辞职”或“离开”。这些意义在历史发展中逐渐形成，并与原始的拉丁语词源有所偏离。以下是这些意义的大致词源演变：\n\n1. 停止：这一意义可能源于“quit”在早期用法中表示“使满足”或“使完成”的概念，即达到某个终点或完成某项任务，从而“停止”进一步的动作。\n2. 辞职：在表示“辞职”时，“quit”可能源自其表示“离开”或“解脱”的概念。辞职即是从某个职位或责任中“解脱”出来。\n3. 离开：这一意义最直接地反映了“quit”与拉丁语 quīre 或 quīdit 的联系，尽管这种联系在现代词义中已经变得相当间接。原始的含义“什么”可能在这里隐喻地表达了对当前状态或位置的疑问或不满，从而导致了“离开”的动作。\n\n总的来说，“quit”的词源虽然与其现代意义有所偏离，但通过历史的演变和语言的发展，这些意义得以形成并保留至今。在这些意义中，“停止”、“辞职”和“离开”都是关键词，它们共同构成了“quit”这个单词在现代英语中的核心含义。",
+    "level": "A2",
+    "topic": "work",
+    "freq": {
+      "subtlex": {
+        "rank": 1047,
+        "count": 50649
+      },
+      "google10k": {
+        "rank": 5966
+      },
+      "google20k": {
+        "rank": 6027
+      },
+      "norvig": {
+        "rank": 6027,
+        "count": 10324803
+      },
+      "openepdRarity": 4205.0,
+      "rank": 1047,
+      "band": "2"
+    },
+    "lemma": "quit",
+    "family": "quit",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quit.mp3",
+      "uk": "word/gb_ryan/quit.mp3",
+      "usV9": "word/us_alysa/quit.mp3",
+      "ukV9": "word/gb_scott/quit.mp3",
+      "cn": "cn/quit.mp3",
+      "shagua": "shagua/quit.mp3",
+      "splitUs": "split/us_aria/quit.mp3",
+      "splitUk": "split/gb_ryan/quit.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "quite": {
@@ -4434,6 +9992,281 @@
           ]
         }
       ]
+    },
+    "display": "quite",
+    "bookCodes": [
+      "cet4",
+      "gaokao",
+      "zhongkao",
+      "mse-ket",
+      "mse-pet",
+      "kew1200",
+      "jj-j8a",
+      "pep-j7b-2025",
+      "zhiyu-a2"
+    ],
+    "bookLevels": [
+      "A1",
+      "A2",
+      "B1",
+      "CET-4",
+      "初中",
+      "初中七下",
+      "初中八上",
+      "高中"
+    ],
+    "meanings": [
+      {
+        "pos": "adv.",
+        "zh": "相当，颇",
+        "en": "to a certain degree; more than a little but not very"
+      },
+      {
+        "pos": "adv.",
+        "zh": "很；相当；非常（常用来加强形容词或副词，英式英语中更常见）。",
+        "en": "to a high degree; very (often used to make an adjective or adverb stronger, especially in British English)."
+      },
+      {
+        "pos": "adv.",
+        "zh": "完全地；彻底地（常与 right / sure / clear 等词搭配）。",
+        "en": "completely; totally (often with words like “right,” “sure,” or “clear”)."
+      },
+      {
+        "pos": "adv.",
+        "zh": "还算；挺；颇（在某些语境下语气较缓和，尤见于美式英语）。",
+        "en": "fairly; rather (a softer, more moderate meaning in some contexts, especially in American English)."
+      },
+      {
+        "pos": "adv.",
+        "zh": "很；相当；非常；完全",
+        "en": null
+      }
+    ],
+    "pos": [
+      "adv."
+    ],
+    "meaningZh": "相当，颇",
+    "meaningEn": "to a certain degree; more than a little but not very",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "kwaɪt",
+      "us": "kwaɪt"
+    },
+    "examples": [
+      {
+        "en": "This bag is quite heavy for me.",
+        "zh": "这汤挺辣的，不过我喜欢。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Although cycling is quite popular among students, inadequate infrastructure prevents many commuters from choosing this sustainable option.",
+        "zh": "虽然骑行在学生中颇受欢迎，但基础设施不足使许多通勤者无法选择这种可持续的出行方式。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "The test was quite difficult.",
+        "zh": "这次考试相当难。",
+        "source": "imsingee"
+      },
+      {
+        "en": "I’m quite sure he’ll come.",
+        "zh": "我很确定他会来。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "“Quite”这个单词的词源可以追溯到古法语“quit”或“quite”，其原意是“完全地、充分地”。这个词语后来进入英语，并保留了其原意。在英语中，“quite”作为副词使用时，表示“很、相当、非常”的程度，或者强调某事物的“完全”性质。\n\n词源关键词：\n\n 古法语：quit, quite\n 原意：完全地、充分地\n 英语副词：很、相当、非常、完全",
+    "level": "A2",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 428,
+        "count": 166980
+      },
+      "google10k": {
+        "rank": 1384
+      },
+      "google20k": {
+        "rank": 1391
+      },
+      "norvig": {
+        "rank": 1391,
+        "count": 58777731
+      },
+      "openepdRarity": 794.0,
+      "rank": 428,
+      "band": "1"
+    },
+    "lemma": "quite",
+    "family": "quite",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quite.mp3",
+      "uk": "word/gb_ryan/quite.mp3",
+      "usV9": "word/us_alysa/quite.mp3",
+      "ukV9": "word/gb_scott/quite.mp3",
+      "cn": "cn/quite.mp3",
+      "shagua": "shagua/quite.mp3",
+      "splitUs": "split/us_aria/quite.mp3",
+      "splitUk": "split/gb_ryan/quite.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
+    }
+  },
+  "quite a": {
+    "display": "quite a",
+    "bookCodes": [
+      "pep-j7b-2025"
+    ],
+    "bookLevels": [
+      "初中七下"
+    ],
+    "meanings": [
+      {
+        "pos": "phrase",
+        "zh": "用于名词前，表示“相当多/相当大/比预想的更多”，常带有惊讶或强调语气",
+        "en": "used before a noun phrase to mean “a fairly large/considerable amount” or “more than expected,” often showing mild surprise or emphasis"
+      },
+      {
+        "pos": "phrase",
+        "zh": "用于表示“算得上/挺像那么回事的（典型或显眼的例子）”，口语中常见",
+        "en": "used to describe someone or something as a notable or striking example of a type (often in spoken English)"
+      },
+      {
+        "pos": null,
+        "zh": "短语. 非常；相当",
+        "en": null
+      }
+    ],
+    "pos": [
+      "phrase"
+    ],
+    "meaningZh": "用于名词前，表示“相当多/相当大/比预想的更多”，常带有惊讶或强调语气",
+    "meaningEn": "used before a noun phrase to mean “a fairly large/considerable amount” or “more than expected,” often showing mild surprise or emphasis",
+    "meaningEnSource": "imsingee",
+    "phonetic": {
+      "uk": "kwaɪt ə",
+      "us": "kwaɪt ə"
+    },
+    "examples": [
+      {
+        "en": "It took quite a while to find the address.",
+        "zh": "花了相当长的时间才找到那个地址。",
+        "source": "imsingee"
+      },
+      {
+        "en": "She has quite a few friends in New York.",
+        "zh": "她在纽约有相当多的朋友。",
+        "source": "imsingee"
+      },
+      {
+        "en": "He’s quite a character—always telling stories.",
+        "zh": "他可真是个“人物”——总爱讲故事。",
+        "source": "imsingee"
+      },
+      {
+        "en": "That was quite a performance.",
+        "zh": "那场表演真够精彩/真有一套。",
+        "source": "imsingee"
+      }
+    ],
+    "freq": {
+      "rank": null,
+      "band": "phrase"
+    },
+    "audio": {
+      "us": "word/us_aria/quite a.mp3",
+      "uk": "word/gb_ryan/quite a.mp3",
+      "usV9": "word/us_alysa/quite a.mp3",
+      "ukV9": "word/gb_scott/quite a.mp3",
+      "cn": "cn/quite a.mp3",
+      "shagua": null,
+      "splitUs": "split/us_aria/quite a.mp3",
+      "splitUk": "split/gb_ryan/quite a.mp3"
+    },
+    "provenance": {
+      "meaning": "imsingee",
+      "meaningEn": "imsingee",
+      "pos": "imsingee",
+      "phonetic": "superwords",
+      "examples": "imsingee"
+    }
+  },
+  "quite a journey": {
+    "syllables": {
+      "spelling": "quite a -jour-ney",
+      "uk": "ˈkwaɪt ə ˈdʒɜːni",
+      "us": "ˈkwaɪt ə ˈdʒɝːni"
+    },
+    "display": "quite a journey",
+    "bookCodes": [
+      "xsw-2"
+    ],
+    "bookLevels": [
+      "剑桥"
+    ],
+    "meanings": [
+      {
+        "pos": null,
+        "zh": "相当漫长的旅程：指经历了相当长时间或距离的旅程",
+        "en": null
+      }
+    ],
+    "pos": [],
+    "meaningZh": "相当漫长的旅程：指经历了相当长时间或距离的旅程",
+    "phonetic": {
+      "uk": "ˈkwaɪt ə ˈdʒɜːni",
+      "us": "ˈkwaɪt ə ˈdʒɝːni"
+    },
+    "examples": [
+      {
+        "en": "We've had quite a journey to get here.",
+        "zh": "我们来到这里经历了相当一段旅程。",
+        "source": "superwords"
+      },
+      {
+        "en": "Going through that forest was quite a journey.",
+        "zh": "穿过那片森林是相当一段行程。",
+        "source": "superwords"
+      },
+      {
+        "en": "The process of learning to cook has been quite a journey.",
+        "zh": "学习烹饪的过程是相当一段经历。",
+        "source": "superwords"
+      },
+      {
+        "en": "His life so far has been quite a journey.",
+        "zh": "到目前为止，他的人生是相当一段历程。",
+        "source": "superwords"
+      }
+    ],
+    "story": "\"quite a journey\" 这个短语的词源分析主要涉及到 \"quite\" 和 \"journey\" 这两个单词。然而，值得注意的是，\"null\" 这个关键词在编程和逻辑中表示“无”或“空”的概念，与 \"quite a journey\" 的词源并无直接关联。\n\n首先，我们来看 \"quite\" 的词源：\n\n \"quite\" 来自法文 \"quite\"（= to free, clear），意为“释放，清除”。但在现代英语中，\"quite\" 主要用作副词，表示“相当，十分”的意思。\n\n接下来是 \"journey\" 的词源：\n\n \"journey\" 来自法语 \"journée\"（意为“一天”），其根源可追溯到拉丁语的 \"diurnus\"（意为“白天的”），因为它最初指的是“一天的行程”或“日间旅行”。后来，\"journey\" 的意义扩大，泛指任何长途的旅行或行程。\n\n至于 \"null\" 关键字，它主要出现在编程语境中，用于表示一个引用变量不指向任何对象，或者表示某个值是无效的或空的。这与 \"quite a journey\" 的词源分析无关。\n\n综上所述，\"quite a journey\" 这个短语的词源分析并不包含 \"null\" 这个关键词。它仅仅是由副词 \"quite\" 和名词 \"journey\" 组合而成，用于表达“相当长的一段旅程”的意思。而 \"null\" 则主要在编程和其他特定语境中使用。",
+    "freq": {
+      "rank": null,
+      "band": "phrase"
+    },
+    "audio": {
+      "us": "word/us_aria/quite a journey.mp3",
+      "uk": "word/gb_ryan/quite a journey.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/quite a journey.mp3",
+      "shagua": null,
+      "splitUs": "split/us_aria/quite a journey.mp3",
+      "splitUk": "split/gb_ryan/quite a journey.mp3"
+    },
+    "provenance": {
+      "meaning": "superwords",
+      "phonetic": "superwords",
+      "syllables": "superwords_pyphen",
+      "examples": "superwords"
     }
   },
   "quitted": {
@@ -4536,6 +10369,219 @@
           ]
         }
       ]
+    },
+    "display": "quiver",
+    "bookCodes": [
+      "cet6",
+      "kew7200",
+      "zhiyu-b2"
+    ],
+    "bookLevels": [
+      "B1",
+      "B2",
+      "CET-6"
+    ],
+    "meanings": [
+      {
+        "pos": "v.",
+        "zh": "颤抖；轻微抖动",
+        "en": "to shake slightly, often because of emotion, cold, or weakness"
+      },
+      {
+        "pos": "vi.",
+        "zh": "（轻微地）颤抖；发抖（常因害怕、寒冷、激动或情绪）",
+        "en": "to shake or tremble slightly, often because of fear, cold, excitement, or emotion"
+      },
+      {
+        "pos": "n.",
+        "zh": "轻微的颤动；发抖",
+        "en": "a slight shaking or trembling movement"
+      },
+      {
+        "pos": "n.",
+        "zh": "箭袋（装箭的袋子；弓箭手携带的箭筒）",
+        "en": "a case for holding arrows; a container carried by an archer"
+      },
+      {
+        "pos": "v.",
+        "zh": "颤抖；颤动；发抖",
+        "en": null
+      }
+    ],
+    "pos": [
+      "v.",
+      "vi.",
+      "n."
+    ],
+    "meaningZh": "颤抖；轻微抖动",
+    "meaningEn": "to shake slightly, often because of emotion, cold, or weakness",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈkwɪvə(r)",
+      "us": "ˈkwɪvər"
+    },
+    "examples": [
+      {
+        "en": "Her hands began to quiver.",
+        "zh": "她的双手开始颤抖。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "A speaker's voice may quiver under pressure, even when they have prepared thoroughly for a public presentation.",
+        "zh": "即使为公开演讲做了充分准备，演讲者的声音也可能因压力而颤抖。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "Her voice quivered as she spoke about the accident.",
+        "zh": "她谈到那场事故时，声音微微发颤。",
+        "source": "imsingee"
+      },
+      {
+        "en": "In the cold wind, the leaves quivered on the branches.",
+        "zh": "在冷风中，树枝上的叶子微微颤动。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "“Quiver” 这个单词实际上在现代英语中并不常见，它通常不是一个标准的英语词汇。然而，你提到的“颤抖”、“颤动”和“发抖”这些含义，与另一个更为常见的单词“quiver”的变体或相近词“quiver”或“quivere”有关，但这些词在现代英语中也不是标准词汇。\n\n然而，如果我们从词根和词源学的角度来分析，这些动作（颤抖、颤动、发抖）可能与“quiver”的潜在词根“qui-”或“quiv-”有关，这些词根通常与“快速移动”或“震动”等概念相关。例如，“quiver”可能是“quivere”的一个变体，而“quivere”可能是由拉丁语“quivere”或法语“quiver”等演变而来，这些词都与“振动”或“快速运动”有关。\n\n但请注意，由于“quiver”不是现代英语中的一个常用词，其确切的词源和演变过程可能并不明确。这里提供的解释是基于词根和词源学的一般原理进行的推测。\n\n要获得更准确的信息，建议查阅专门的词源学词典或咨询语言学家。",
+    "level": "B2",
+    "topic": "emotion",
+    "freq": {
+      "subtlex": {
+        "rank": 27154,
+        "count": 488
+      },
+      "norvig": {
+        "rank": 43658,
+        "count": 419536
+      },
+      "openepdRarity": 38029.0,
+      "rank": 27154,
+      "band": "5"
+    },
+    "lemma": "quiver",
+    "family": "quiver",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quiver.mp3",
+      "uk": "word/gb_ryan/quiver.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/quiver.mp3",
+      "shagua": "shagua/quiver.mp3",
+      "splitUs": "split/us_aria/quiver.mp3",
+      "splitUk": "split/gb_ryan/quiver.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
+    }
+  },
+  "quivered": {
+    "syllables": {
+      "spelling": "quiv-ered",
+      "uk": "ˈkwɪvəd",
+      "us": "ˈkwɪvərd"
+    },
+    "display": "quivered",
+    "bookCodes": [
+      "od-6"
+    ],
+    "bookLevels": [
+      "牛津"
+    ],
+    "meanings": [
+      {
+        "pos": "v.",
+        "zh": "颤抖；抖动（quiver 的过去式和过去分词）",
+        "en": "past tense and past participle of quiver; shook slightly"
+      },
+      {
+        "pos": "v.",
+        "zh": "（quiver 的过去式/过去分词）轻微地颤抖、发抖，常因情绪、寒冷、害怕或兴奋而起。",
+        "en": "(Past tense / past participle of quiver) to shake or tremble slightly, often from emotion, cold, fear, or excitement."
+      },
+      {
+        "pos": "v.",
+        "zh": "（文学用法）以快速、轻微的振动方式移动；微微闪烁或荡漾。",
+        "en": "(Literary) to move with a quick, light, vibrating motion; to shimmer or ripple slightly."
+      },
+      {
+        "pos": null,
+        "zh": "（假设词汇，因为'quivered'不是一个常见单词，这里给出一种可能的解释）轻颤的，微微颤抖的",
+        "en": null
+      }
+    ],
+    "pos": [
+      "v."
+    ],
+    "meaningZh": "颤抖；抖动（quiver 的过去式和过去分词）",
+    "meaningEn": "past tense and past participle of quiver; shook slightly",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈkwɪvəd",
+      "us": "ˈkwɪvərd"
+    },
+    "examples": [
+      {
+        "en": "Her voice quivered as she spoke.",
+        "zh": "她说话时声音颤抖。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "The leaves quivered in the cold wind, and the whole garden seemed to hold its breath.",
+        "zh": "树叶在寒风中微微抖动，整个花园仿佛屏住了呼吸。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "Her voice quivered as she read the letter.",
+        "zh": "她读信时声音微微发颤。",
+        "source": "imsingee"
+      },
+      {
+        "en": "The leaves quivered in the wind.",
+        "zh": "树叶在风中轻轻颤动。",
+        "source": "imsingee"
+      }
+    ],
+    "level": "B1",
+    "topic": "emotion",
+    "freq": {
+      "norvig": {
+        "rank": 103867,
+        "count": 92921
+      },
+      "openepdRarity": 83729.0,
+      "rank": 103867,
+      "band": "5"
+    },
+    "lemma": "quiver",
+    "family": "quiver",
+    "familyRelation": "inflection",
+    "audio": {
+      "us": "word/us_aria/quivered.mp3",
+      "uk": "word/gb_ryan/quivered.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/quivered.mp3",
+      "shagua": null,
+      "splitUs": null,
+      "splitUk": null
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "pyphen",
+      "examples": "senses"
     }
   },
   "quixotic": {
@@ -4543,6 +10589,145 @@
       "spelling": "quixo-tic",
       "uk": "kwɪkˈsɒ-tɪk",
       "us": "kwɪkˈsɑː-tɪk"
+    },
+    "pronunciation": {
+      "phonemes": [
+        {
+          "symbol": "kw",
+          "audio": "phonemes/55.mp3",
+          "letterIndexes": [
+            0,
+            1
+          ]
+        },
+        {
+          "symbol": "ɪ",
+          "audio": "phonemes/120.mp3",
+          "letterIndexes": [
+            2
+          ]
+        },
+        {
+          "symbol": "ks",
+          "audio": "phonemes/53.mp3",
+          "letterIndexes": [
+            3
+          ]
+        },
+        {
+          "symbol": "ɒ",
+          "audio": "phonemes/118.mp3",
+          "letterIndexes": [
+            4
+          ]
+        },
+        {
+          "symbol": "ʃ",
+          "audio": "phonemes/121.mp3",
+          "letterIndexes": [
+            5,
+            6
+          ]
+        },
+        {
+          "symbol": "siː",
+          "audio": "phonemes/80.mp3",
+          "letterIndexes": [
+            7
+          ]
+        }
+      ]
+    },
+    "display": "quixotic",
+    "bookCodes": [
+      "jj-s-x1"
+    ],
+    "bookLevels": [
+      "高中选择性必修一"
+    ],
+    "meanings": [
+      {
+        "pos": "adj.",
+        "zh": "唐吉诃德式的；不切实际的；空想的",
+        "en": "idealistic and unrealistic, often in a noble but impractical way"
+      },
+      {
+        "pos": "adj.",
+        "zh": "非常理想化、浪漫却不切实际的（尤指追求不现实的目标）。",
+        "en": "Extremely idealistic, romantic, or impractical—especially when chasing an unrealistic goal."
+      },
+      {
+        "pos": "adj.",
+        "zh": "唐吉诃德式的；不切实际的",
+        "en": null
+      }
+    ],
+    "pos": [
+      "adj."
+    ],
+    "meaningZh": "唐吉诃德式的；不切实际的；空想的",
+    "meaningEn": "idealistic and unrealistic, often in a noble but impractical way",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "kwɪkˈsɒtɪk",
+      "us": "kwɪkˈsɑːtɪk"
+    },
+    "examples": [
+      {
+        "en": "His quixotic plan to build a library on the moon made everyone laugh.",
+        "zh": "他那个在月球上建图书馆的不切实际计划让大家都笑了。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Although the campaign seemed quixotic at first, its supporters refused to give up.",
+        "zh": "尽管这场运动起初看起来不切实际，支持者们却拒绝放弃。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "His quixotic plan to end poverty overnight ignored how complex the problem was.",
+        "zh": "他那种“一夜之间消除贫困”的不切实际计划忽视了问题的复杂性。",
+        "source": "imsingee"
+      },
+      {
+        "en": "She admired his quixotic belief that kindness alone could change everyone.",
+        "zh": "她欣赏他那种“只靠善良就能改变所有人”的理想化信念。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "Quixotic 词源\n\nQuixotic 一词源自西班牙作家米格尔·德·塞万提斯（Miguel de Cervantes）的小说《堂吉诃德》（Don Quixote）。在该小说中，主人公堂吉诃德（Don Quixote）是一个沉迷于骑士小说、幻想自己成为中世纪骑士的贵族。他的行为充满了不切实际和荒诞的想象，经常将风车当作巨人，将羊群当作军队，从而进行一系列荒诞不经的冒险。\n\n\"Quixotic\" 这个形容词正是从“Don Quixote”这个名字派生出来的，用以描述那些像堂吉诃德一样充满幻想、不切实际或者行为荒诞的人或事物。在这个定义中，关键词包括“唐吉诃德式（Don Quixote-like）”、“不切实际（impractical）”以及“荒诞（absurd）”等，这些词汇都准确地反映了Quixotic一词的含义和来源。",
+    "level": "C1",
+    "topic": "thinking",
+    "freq": {
+      "norvig": {
+        "rank": 78770,
+        "count": 150828
+      },
+      "openepdRarity": 61788.0,
+      "rank": 78770,
+      "band": "5"
+    },
+    "lemma": "quixotic",
+    "family": "quixotic",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quixotic.mp3",
+      "uk": "word/gb_ryan/quixotic.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/quixotic.mp3",
+      "shagua": "shagua/quixotic.mp3",
+      "splitUs": "split/us_aria/quixotic.mp3",
+      "splitUk": "split/gb_ryan/quixotic.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "quiz": {
@@ -4624,6 +10809,129 @@
           ]
         }
       ]
+    },
+    "display": "quiz",
+    "bookCodes": [
+      "cet4",
+      "gaokao",
+      "mse-ket",
+      "mse-pet",
+      "kew1200",
+      "pu-4",
+      "zhiyu-a2"
+    ],
+    "bookLevels": [
+      "A1",
+      "A2",
+      "B1",
+      "CET-4",
+      "剑桥",
+      "高中"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "小测验",
+        "en": "a short test in class"
+      },
+      {
+        "pos": "n.",
+        "zh": "（尤指学校里的）小测验；用来检查你掌握了多少。",
+        "en": "A short test, especially in school, used to check what you know."
+      },
+      {
+        "pos": "n.",
+        "zh": "（电视或游戏式的）问答竞赛；知识竞赛。",
+        "en": "A TV or game-style contest where people answer questions for points or prizes."
+      },
+      {
+        "pos": "vt.",
+        "zh": "盘问；提问以测验（某人的）知识或理解。",
+        "en": "To ask someone questions to test their knowledge or understanding."
+      },
+      {
+        "pos": "n.",
+        "zh": "小测验；知识竞赛",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n.",
+      "vt."
+    ],
+    "meaningZh": "小测验",
+    "meaningEn": "a short test in class",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "kwɪz",
+      "us": "kwɪz"
+    },
+    "examples": [
+      {
+        "en": "We have a quiz every Friday.",
+        "zh": "我们每周五都有一个小测验。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "A short quiz at the beginning of each lesson can help teachers identify gaps in students' understanding.",
+        "zh": "每节课开始时的小测验可以帮助教师发现学生理解上的不足。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "We have a vocabulary quiz tomorrow.",
+        "zh": "我们明天有词汇小测验。",
+        "source": "imsingee"
+      },
+      {
+        "en": "I got 9 out of 10 on the quiz.",
+        "zh": "我在小测验里得了 10 分中的 9 分。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "“Quiz” 这个单词的词源可以追溯到18世纪末的英国，特别是在爱尔兰的方言中。它最初可能源于“quizzical”或“quizzing-glass”这两个词，其中“quizzical”意味着“古怪的、好奇的”，而“quizzing-glass”则指的是一种小型放大镜，用于仔细查看某物。\n\n然而，随着时间的推移，“quiz”这个词的含义逐渐演变，特别是在教育领域。到了19世纪末和20世纪初，它开始被用作指代一种小型的、非正式的知识测试或竞赛。这种测试通常以口头或书面的形式进行，旨在检验参与者的知识或技能。\n\n因此，当我们提到“quiz”这个词时，关键词“小测验”和“知识竞赛”都准确地反映了它的现代含义。这个词的词源虽然与放大镜和好奇的态度有关，但现代用法更侧重于其作为评估和测试知识工具的角色。",
+    "level": "A2",
+    "topic": "education",
+    "freq": {
+      "subtlex": {
+        "rank": 8791,
+        "count": 3058
+      },
+      "google10k": {
+        "rank": 5400
+      },
+      "google20k": {
+        "rank": 5457
+      },
+      "norvig": {
+        "rank": 5457,
+        "count": 11866535
+      },
+      "openepdRarity": 12195.0,
+      "rank": 8791,
+      "band": "4"
+    },
+    "lemma": "quiz",
+    "family": "quiz",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quiz.mp3",
+      "uk": "word/gb_ryan/quiz.mp3",
+      "usV9": "word/us_alysa/quiz.mp3",
+      "ukV9": "word/gb_scott/quiz.mp3",
+      "cn": "cn/quiz.mp3",
+      "shagua": "shagua/quiz.mp3",
+      "splitUs": null,
+      "splitUk": null
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "quota": {
@@ -4746,6 +11054,113 @@
           ]
         }
       ]
+    },
+    "display": "quota",
+    "bookCodes": [
+      "cet6",
+      "kew7200",
+      "zhiyu-b2"
+    ],
+    "bookLevels": [
+      "B1",
+      "B2",
+      "CET-6"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "配额；定额；限额",
+        "en": "a fixed maximum or minimum amount of something that is allowed or required"
+      },
+      {
+        "pos": "n.",
+        "zh": "（官方规定或要求的）定额；限额；配额",
+        "en": "a fixed limited amount of something that is officially allowed or expected"
+      },
+      {
+        "pos": "n.",
+        "zh": "（针对特定群体的）名额比例；指标（有时会引发公平性的争议）",
+        "en": "a required number or share of people from a particular group (sometimes controversial because it can affect fairness)"
+      },
+      {
+        "pos": "n.",
+        "zh": "配额；限额；定额",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n."
+    ],
+    "meaningZh": "配额；定额；限额",
+    "meaningEn": "a fixed maximum or minimum amount of something that is allowed or required",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈkwəʊtə",
+      "us": "ˈkwoʊtə"
+    },
+    "examples": [
+      {
+        "en": "Each shop has a sales quota.",
+        "zh": "每家商店都有销售配额。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Fishing quotas can protect marine populations, provided that governments monitor catches and enforce the limits consistently.",
+        "zh": "只要政府监测捕捞量并始终严格执行限额，捕捞配额就能保护海洋生物种群。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "Each salesperson has a monthly quota.",
+        "zh": "每位销售员都有一个月度业绩指标（配额）。",
+        "source": "imsingee"
+      },
+      {
+        "en": "The government set a quota on sugar imports.",
+        "zh": "政府对糖的进口设定了配额。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "“Quota” 这个词源于拉丁语“quota pars”，其中“quota”意为“多少”，“pars”意为“部分”。这个词在现代语境中主要被用来表示“配额”、“限额”或“定额”，即指分配给特定个体或群体的固定数量或比例的部分。在经济学、管理学或配额制度中，“quota”通常用来描述为控制供应、分配资源或限制进口等目的而设定的数量限制。这些限制可以是针对某一时间段、某一地区或某一特定商品。因此，“quota”作为“配额；限额；定额”这一概念的英文词汇，其词源包含了“多少”和“部分”的原始含义，这些含义在现代用法中仍然保留，并扩展为指代特定的数量或比例限制。",
+    "level": "B2",
+    "topic": "society",
+    "freq": {
+      "subtlex": {
+        "rank": 14776,
+        "count": 1354
+      },
+      "google20k": {
+        "rank": 13202
+      },
+      "norvig": {
+        "rank": 13202,
+        "count": 3245515
+      },
+      "openepdRarity": 17576.0,
+      "rank": 14776,
+      "band": "5"
+    },
+    "lemma": "quota",
+    "family": "quota",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quota.mp3",
+      "uk": "word/gb_ryan/quota.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/quota.mp3",
+      "shagua": "shagua/quota.mp3",
+      "splitUs": "split/us_aria/quota.mp3",
+      "splitUk": "split/gb_ryan/quota.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "quotation": {
@@ -4882,6 +11297,111 @@
           ]
         }
       ]
+    },
+    "display": "quotation",
+    "bookCodes": [
+      "cet4",
+      "zhiyu-b1"
+    ],
+    "bookLevels": [
+      "B1",
+      "CET-4"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "引语；引用",
+        "en": "words repeated exactly from another person or source"
+      },
+      {
+        "pos": "n.",
+        "zh": "（引文）从书籍、演讲或其他来源摘取的一句话或一段话，常因有意义或好用而被引用。",
+        "en": "A written or spoken sentence or phrase taken from a book, speech, or other source, often repeated because it is interesting or useful."
+      },
+      {
+        "pos": "n.",
+        "zh": "（报价）对商品或服务的价格说明；卖方给出的估价/报价。",
+        "en": "A statement of a price for goods or services; an estimate given by a seller."
+      },
+      {
+        "pos": "n.",
+        "zh": "引用；语录；行情；报价",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n."
+    ],
+    "meaningZh": "引语；引用",
+    "meaningEn": "words repeated exactly from another person or source",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "kwəʊˈteɪʃ(ə)n",
+      "us": "kwoʊˈteɪʃ(ə)n"
+    },
+    "examples": [
+      {
+        "en": "She opened her speech with a quotation from a poem.",
+        "zh": "她引用了一句诗作为演讲的开场白。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "The essay begins with a quotation from Shakespeare, which the author then explains in detail.",
+        "zh": "这篇文章以莎士比亚的一句引文开头，作者随后对此作了详细解释。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "The essay begins with a quotation from Martin Luther King Jr.",
+        "zh": "这篇文章以马丁·路德·金的一段引文开头。",
+        "source": "imsingee"
+      },
+      {
+        "en": "Please put the quotation in quotation marks and cite the source.",
+        "zh": "请把引文放在引号里，并注明出处。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "Quotation的词源解析：\n\n“Quotation”一词源自拉丁语“quotātiō”，意为“计算”或“评估”。在中世纪拉丁语中，它开始被用来指“对书籍或文献中某段文字的引用”。随着时间的推移，这个词的含义逐渐扩展，不仅限于书籍中的引用，还包括了对某人话语的引用，即“语录”。\n\n在商业和金融领域，“quotation”一词的含义进一步演变，用来指“行情”或“报价”，即某一商品或服务的当前价格或价值评估。这种用法反映了“quotation”作为“计算”或“评估”的原始含义在商业实践中的应用。\n\n因此，我们可以看到“Quotation”的词源中包含了其核心意义——“计算”或“评估”，并由此发展出“引用”、“语录”、“行情”和“报价”等现代含义。",
+    "level": "B1",
+    "topic": "education",
+    "freq": {
+      "subtlex": {
+        "rank": 26015,
+        "count": 526
+      },
+      "google20k": {
+        "rank": 10391
+      },
+      "norvig": {
+        "rank": 10391,
+        "count": 4750453
+      },
+      "openepdRarity": 18011.0,
+      "rank": 26015,
+      "band": "5"
+    },
+    "lemma": "quotation",
+    "family": "quotation",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quotation.mp3",
+      "uk": "word/gb_ryan/quotation.mp3",
+      "usV9": "word/us_alysa/quotation.mp3",
+      "ukV9": "word/gb_scott/quotation.mp3",
+      "cn": "cn/quotation.mp3",
+      "shagua": "shagua/quotation.mp3",
+      "splitUs": "split/us_aria/quotation.mp3",
+      "splitUk": "split/gb_ryan/quotation.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "quote": {
@@ -4964,6 +11484,146 @@
           ]
         }
       ]
+    },
+    "display": "quote",
+    "bookCodes": [
+      "cet4",
+      "cet6",
+      "kew4500",
+      "jj-s-x1",
+      "pep-s-b2",
+      "zhiyu-b1"
+    ],
+    "bookLevels": [
+      "A2",
+      "B1",
+      "CET-4",
+      "CET-6",
+      "高中必修二",
+      "高中选择性必修一"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "引语，引文",
+        "en": "words that someone else has said or written that you repeat"
+      },
+      {
+        "pos": "v.",
+        "zh": "引用，引述",
+        "en": "to repeat the words that someone else has said or written"
+      },
+      {
+        "pos": "vt.",
+        "zh": "引用（某人）的原话，通常用于转述或说明对方说过/写过什么。",
+        "en": "To repeat someone’s exact words, usually to show what they said or wrote."
+      },
+      {
+        "pos": "vt.",
+        "zh": "报（价）；给出（费用）估算。",
+        "en": "To give a price or estimate for a job, service, or product."
+      },
+      {
+        "pos": "n.",
+        "zh": "引文；引用的话（来自书、演讲或其他文本的一段话）。",
+        "en": "A line or passage taken from a book, speech, or other text; a quotation."
+      },
+      {
+        "pos": "n.",
+        "zh": "（商业/金融）报价；（金融）行情（如股票的当前价格信息）。",
+        "en": "A stated price, especially in business or finance (also called a “price quote”); in finance, a stock’s current price information."
+      },
+      {
+        "pos": "v.",
+        "zh": "引用；报价",
+        "en": null
+      },
+      {
+        "pos": "n.",
+        "zh": "引用；引文；报价",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n.",
+      "v.",
+      "vt."
+    ],
+    "meaningZh": "引语，引文",
+    "meaningEn": "words that someone else has said or written that you repeat",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "kwəʊt",
+      "us": "kwoʊt"
+    },
+    "examples": [
+      {
+        "en": "The article begins with a famous quote.",
+        "zh": "这篇文章以一句名言开头。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Students should quote reliable sources accurately and explain how the evidence supports their arguments in academic essays.",
+        "zh": "学生在学术论文中应准确引用可靠来源，并解释证据如何支持自己的论点。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "She likes to quote lines from old movies.",
+        "zh": "她喜欢引用老电影里的台词。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "In his speech, the manager quoted several customers to show how the new service had helped them.",
+        "zh": "经理在讲话中引述了几位顾客的话，以说明新服务如何帮助了他们。",
+        "role": "ext",
+        "source": "senses"
+      }
+    ],
+    "story": "“Quote” 这个单词的词源可以追溯到拉丁语中的“quotus”，意为“多少”或“多少倍”。然而，在现代英语中，“quote” 的含义已经演变，特指“引用”或“报价”。\n\n 引用（v. 引用）：在“引用”的意义上，“quote”来源于拉丁语“quotatio”，该词原意是“评估、计算”或“指定价格”，但随着时间的推移，这个词逐渐与“引述”或“提及”联系在一起，特别是在文学或学术作品中。当作者想要使用其他人的话语或观点时，他们会“quote”那些话语或观点，即“引用”它们。\n 报价（v. 报价）：在“报价”的意义上，“quote”同样与拉丁语“quotatio”有关，特别是与“指定价格”或“估价”有关。在商业环境中，当供应商或卖家提供产品或服务的价格时，他们会“quote”一个价格给潜在的买家。\n\n因此，虽然“quote”的词源与拉丁语“quotus”和“quotatio”有关，但在现代英语中，它主要被用来表示“引用”或“报价”这两个意义。",
+    "level": "B1",
+    "topic": "education",
+    "freq": {
+      "subtlex": {
+        "rank": 4794,
+        "count": 7348
+      },
+      "google10k": {
+        "rank": 560
+      },
+      "google20k": {
+        "rank": 561
+      },
+      "norvig": {
+        "rank": 561,
+        "count": 139242226
+      },
+      "openepdRarity": 4421.0,
+      "rank": 4794,
+      "band": "3"
+    },
+    "lemma": "quote",
+    "family": "quote",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/quote.mp3",
+      "uk": "word/gb_ryan/quote.mp3",
+      "usV9": "word/us_alysa/quote.mp3",
+      "ukV9": "word/gb_scott/quote.mp3",
+      "cn": "cn/quote.mp3",
+      "shagua": "shagua/quote.mp3",
+      "splitUs": "split/us_aria/quote.mp3",
+      "splitUk": "split/gb_ryan/quote.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "quoted": {

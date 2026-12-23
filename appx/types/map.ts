@@ -78,6 +78,28 @@ export interface WordEnrichmentData {
   phrases: WordPhraseView[]
   syllables: WordSyllablesView | null
   pronunciation?: WordPronunciationView | null
+  // ── 词书全字段扩展（服务端超集响应，可选） ──
+  display?: string
+  bookCodes?: string[]
+  bookLevels?: string[]
+  meanings?: Array<{ pos?: string; zh?: string; en?: string | null }>
+  pos?: string[]
+  meaningZh?: string
+  meaningEn?: string
+  meaningEnSource?: string
+  phonetic?: { uk?: string; us?: string; g?: string }
+  syllableTypes?: string[]
+  syllablePattern?: string
+  examples?: Array<{ en: string; zh?: string; role?: string; source?: string }>
+  story?: string
+  level?: string
+  topic?: string
+  freq?: { rank?: number; band?: string }
+  lemma?: string
+  family?: string
+  familyRelation?: string
+  audio?: Record<string, string>
+  provenance?: Record<string, string>
 }
 
 export interface MapScoreSummary {

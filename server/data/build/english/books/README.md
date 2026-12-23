@@ -57,3 +57,28 @@ npm run english:build
 
 等价地可以分别执行 `npm run cidian:build`（词典与注册表）和 `npm run cishu:build`（词书）。
 生成结果写入 `server/data/runtime/english/books/`，目录与这里一一对应；`runtime` 是只读成品，禁止手工修改。
+
+## 导出汇总词表
+
+排除 `zhiyu/` 后，可把其余全部词书汇总为两份纯文本：
+
+```bash
+cd server
+npm run books:export-terms
+```
+
+输出到 `server/data/build/english/exports/`：
+
+- `books-words.txt`：单词，一行一个；
+- `books-phrases.txt`：词组，一行一个（含空白即视为词组）。
+
+同一拼写跨书去重，`word#senseKey` 只保留 `word`，统一小写并排序；连字符词和缩写仍归入单词。
+
+只导出 runtime 实际使用的资产制作清单：
+
+```bash
+npm run runtime:export-assets
+```
+
+输出到同一 `exports/` 目录：`runtime-words.txt`（单词音频和图片候选）、
+`runtime-phrases.txt`（只有音频）、`runtime-sense-keys.txt`（需要按义项区分图片的同形词）。

@@ -54,6 +54,122 @@
           ]
         }
       ]
+    },
+    "display": "yacht",
+    "bookCodes": [
+      "cet6",
+      "kew1200",
+      "zhiyu-b2"
+    ],
+    "bookLevels": [
+      "A1",
+      "B2",
+      "CET-6"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "游艇；帆船",
+        "en": "a large boat used for sailing or racing, often for pleasure"
+      },
+      {
+        "pos": "n.",
+        "zh": "游艇；（用于休闲的）中型船只（可帆航或机动），常与度假、旅行相关",
+        "en": "a medium-sized boat used for pleasure (sailing or with an engine), often associated with leisure travel"
+      },
+      {
+        "pos": "v.",
+        "zh": "乘游艇航行；进行游艇运动（航行或比赛）",
+        "en": "to travel or race in a yacht; to use a yacht for leisure sailing"
+      },
+      {
+        "pos": "n.",
+        "zh": "游艇；快艇；帆船",
+        "en": null
+      },
+      {
+        "pos": "v.",
+        "zh": "驾游艇；乘游艇",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "meaningZh": "游艇；帆船",
+    "meaningEn": "a large boat used for sailing or racing, often for pleasure",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "jɒt",
+      "us": "jɑːt"
+    },
+    "examples": [
+      {
+        "en": "A white yacht sails on the sea.",
+        "zh": "一艘白色游艇在海上航行。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "The growing popularity of yacht tourism can generate income for coastal communities but may damage marine habitats.",
+        "zh": "游艇旅游日益流行，能为沿海社区创造收入，但也可能破坏海洋栖息地。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "They rented a yacht for a weekend trip along the coast.",
+        "zh": "他们租了一艘游艇，沿着海岸周末旅行。",
+        "source": "imsingee"
+      },
+      {
+        "en": "She learned to sail on a small yacht when she was young.",
+        "zh": "她小时候在一艘小游艇上学习帆船。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "“Yacht” 这个词在现代英语中并不是一个标准的词汇，可能是一个拼写错误或是对“yacht”这个非标准词汇的误解。然而，与“yacht”最相近且常见的词汇是“yachts”或“yachting”，它们通常指的是“yacht”的复数形式或相关活动，但实际上这些词汇也非标准。\n\n不过，如果我们假设您指的是“yacht”作为“yachting”或“yachts”的简化形式，并且与“游艇；快艇；帆船”这些关键词相关，那么我们可以推测其词源可能与“yachting”或“yachts”相关。\n\n“Yachting” 通常与“sailing”或“boating”有关，特别是涉及帆船的活动。尽管“yachting”这个词并不是英语词汇的标准部分，但它可能源于德语“Jachten”（狩猎、追踪或追赶），与英语中的“yacht”（如果这个词确实存在并被用作船的名字）结合，形成了一种与帆船运动相关的术语。然而，这种联系是假设性的，因为“yacht”本身并不是英语中的标准词汇。\n\n在标准英语中，我们通常使用“yacht”的近义词，如“yacht-like boat”或“sailboat”来描述一种小型帆船或游艇。这些词汇的词源更为明确：\n\n- “Sailboat”的词源来自于“sail”（帆）和“boat”（船），直接描述了这种船的特点，即使用帆作为推进力的船。\n- “Yacht-like boat”则是一种描述性的表达，其中“yacht-like”意味着与假设的“yacht”相似的船，但这个词组本身并不提供直接的词源信息。\n\n综上所述，由于“yacht”不是标准英语词汇，其词源并不明确。如果“yacht”是指某种特定的船或活动，那么它的词源可能是非标准的、地方性的，或者与某些特定的文化或历史背景相关。",
+    "level": "B2",
+    "topic": "travel",
+    "freq": {
+      "subtlex": {
+        "rank": 6892,
+        "count": 4408
+      },
+      "google10k": {
+        "rank": 8893
+      },
+      "google20k": {
+        "rank": 8992
+      },
+      "norvig": {
+        "rank": 8992,
+        "count": 5932756
+      },
+      "openepdRarity": 12241.0,
+      "rank": 6892,
+      "band": "4"
+    },
+    "lemma": "yacht",
+    "family": "yacht",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/yacht.mp3",
+      "uk": "word/gb_ryan/yacht.mp3",
+      "usV9": "word/us_alysa/yacht.mp3",
+      "ukV9": "word/gb_scott/yacht.mp3",
+      "cn": "cn/yacht.mp3",
+      "shagua": "shagua/yacht.mp3",
+      "splitUs": null,
+      "splitUk": null
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "yak": {
@@ -176,6 +292,162 @@
       "spelling": "Yangtze",
       "uk": "ˈjæŋzi",
       "us": "ˈjæŋzi"
+    }
+  },
+  "yangtze river": {
+    "display": "yangtze river",
+    "bookCodes": [
+      "pep-j8b-2026"
+    ],
+    "bookLevels": [
+      "初中八下"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "亚洲最长的河流，横贯中国，从青藏高原流向东海；也称“长江”",
+        "en": "the longest river in Asia, flowing across China from the Tibetan Plateau to the East China Sea; also called the Chang Jiang"
+      },
+      {
+        "pos": "n.",
+        "zh": "长江（中国最长的河流）",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n."
+    ],
+    "meaningZh": "亚洲最长的河流，横贯中国，从青藏高原流向东海；也称“长江”",
+    "meaningEn": "the longest river in Asia, flowing across China from the Tibetan Plateau to the East China Sea; also called the Chang Jiang",
+    "meaningEnSource": "imsingee",
+    "phonetic": {
+      "uk": "ˈjæŋtsi ˈrɪvər",
+      "us": "ˈjæŋtsi ˈrɪvɚ"
+    },
+    "examples": [
+      {
+        "en": "The Yangtze River flows through several major cities, including Wuhan and Nanjing.",
+        "zh": "长江流经包括武汉和南京在内的多座重要城市。",
+        "source": "imsingee"
+      },
+      {
+        "en": "Many kinds of wildlife live along the Yangtze River, such as the finless porpoise.",
+        "zh": "长江流域生活着多种野生动物，例如江豚。",
+        "source": "imsingee"
+      },
+      {
+        "en": "I have never seen the Yangtze River before.",
+        "zh": "我以前从未见过长江。",
+        "source": "superwords"
+      },
+      {
+        "en": "The Yangtze River is very long.",
+        "zh": "长江非常长。",
+        "source": "superwords"
+      }
+    ],
+    "freq": {
+      "rank": null,
+      "band": "phrase"
+    },
+    "audio": {
+      "us": "word/us_aria/Yangtze River.mp3",
+      "uk": "word/gb_ryan/Yangtze River.mp3",
+      "usV9": "word/us_alysa/Yangtze River.mp3",
+      "ukV9": "word/gb_scott/Yangtze River.mp3",
+      "cn": "cn/Yangtze River.mp3",
+      "shagua": null,
+      "splitUs": "split/us_aria/Yangtze River.mp3",
+      "splitUk": "split/gb_ryan/Yangtze River.mp3"
+    },
+    "provenance": {
+      "meaning": "imsingee",
+      "meaningEn": "imsingee",
+      "pos": "imsingee",
+      "phonetic": "superwords",
+      "examples": "imsingee"
+    }
+  },
+  "yangtze river dolphin": {
+    "syllables": {
+      "spelling": "Yangtze River- -dol-phin",
+      "uk": "ˈjæŋzi ˈrɪvə ˈdɒlfɪn",
+      "us": "ˈjæŋzi ˈrɪvər ˈdɑːlfɪn"
+    },
+    "display": "yangtze river dolphin",
+    "bookCodes": [
+      "pep-s-b2"
+    ],
+    "bookLevels": [
+      "高中必修二"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "曾生活在中国长江的淡水海豚；普遍认为已处于“功能性灭绝”状态。",
+        "en": "A freshwater dolphin formerly found in China’s Yangtze River; it is widely considered functionally extinct."
+      },
+      {
+        "pos": "phrase.",
+        "zh": "白鳍豚",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n.",
+      "phrase."
+    ],
+    "meaningZh": "曾生活在中国长江的淡水海豚；普遍认为已处于“功能性灭绝”状态。",
+    "meaningEn": "A freshwater dolphin formerly found in China’s Yangtze River; it is widely considered functionally extinct.",
+    "meaningEnSource": "imsingee",
+    "phonetic": {
+      "uk": "ˈjæŋzi ˈrɪvə ˈdɒlfɪn",
+      "us": "ˈjæŋzi ˈrɪvər ˈdɑːlfɪn"
+    },
+    "examples": [
+      {
+        "en": "The Yangtze River dolphin became a symbol of the Yangtze’s ecological crisis.",
+        "zh": "长江江豚曾成为长江生态危机的象征。",
+        "source": "imsingee"
+      },
+      {
+        "en": "Scientists searched for the Yangtze River dolphin for years but found no confirmed sightings.",
+        "zh": "科学家多年搜寻长江江豚，但未发现确凿目击记录。",
+        "source": "imsingee"
+      },
+      {
+        "en": "I heard that the Yangtze River dolphin is very precious.",
+        "zh": "我听说长江江豚非常珍贵。",
+        "source": "superwords"
+      },
+      {
+        "en": "The Yangtze River dolphin used to swim freely in the Yangtze River.",
+        "zh": "曾经长江江豚在长江里自由地游弋。",
+        "source": "superwords"
+      }
+    ],
+    "story": "Yangtze River dolphin 这个单词词源的解释如下：\n\n1. 名称由来：\n   - Yangtze River dolphin 指的是白鳍豚，是一种生活在长江流域的珍稀哺乳动物。其英文名字中的“Yangtze River”指的是中国的长江，而“dolphin”是海豚（dolphin）的拼写变体，用于指代类似海豚的淡水哺乳动物。\n\n2. 历史与命名：\n   - 白鳍豚的英文命名经历了一定的变化。最初，一位美国学者在19世纪末考察中国时将其命名为Chinese River Dolphin，并在《Nature》杂志等出版物中广为流传。然而，随着中国学术界的发展和影响力的提升，白鳍豚的科学英文名现在更常用的是Baiji或Chinese White-fin platanist。\n\n3. 与“白鳍豚”的关系：\n   - Yangtze River dolphin 这个名称中的“Yangtze River”直接指向了白鳍豚的栖息地——长江，“dolphin”则是对这类淡水哺乳动物的一般称呼。这一名称强调了白鳍豚与长江的紧密联系，同时也反映了其在水生哺乳动物分类中的位置。\n\n4. 其他称呼：\n   - 除了Yangtze River dolphin外，白鳍豚还有其他的英文称呼，如white-flag dolphin。这一称呼来源于白鳍豚在浑浊的长江中游泳时，其背鳍（dorsal fin）形状低而三角形，类似于一面浅色的旗帜，因此得名“white-flag” dolphin。这种称呼更侧重于描述白鳍豚的外观特征，而非其科学分类或栖息地。\n\n综上所述，Yangtze River dolphin 这个单词的词源直接指向了生活在长江流域的珍稀哺乳动物——白鳍豚，并通过其英文名称强调了与长江的紧密联系。",
+    "freq": {
+      "rank": null,
+      "band": "phrase"
+    },
+    "audio": {
+      "us": "word/us_aria/Yangtze River dolphin__42421.mp3",
+      "uk": "word/gb_ryan/Yangtze River dolphin__42421.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/Yangtze River dolphin__42421.mp3",
+      "shagua": "shagua/Yangtze River dolphin__42421.mp3",
+      "splitUs": "split/us_aria/Yangtze River dolphin__42421.mp3",
+      "splitUk": "split/gb_ryan/Yangtze River dolphin__42421.mp3"
+    },
+    "provenance": {
+      "meaning": "imsingee",
+      "meaningEn": "imsingee",
+      "pos": "imsingee",
+      "phonetic": "superwords",
+      "syllables": "superwords_pyphen",
+      "examples": "imsingee"
     }
   },
   "yankee": {
@@ -308,6 +580,131 @@
           ]
         }
       ]
+    },
+    "display": "yard",
+    "bookCodes": [
+      "cet4",
+      "gaokao",
+      "zhongkao",
+      "mse-pet",
+      "kew1200",
+      "jj-j8b",
+      "pep-j7a-2024",
+      "zhiyu-a2"
+    ],
+    "bookLevels": [
+      "A1",
+      "A2",
+      "B1",
+      "CET-4",
+      "初中",
+      "初中七上",
+      "初中八下",
+      "高中"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "院子；庭院",
+        "en": "an area of open ground around or next to a house"
+      },
+      {
+        "pos": "n.",
+        "zh": "（房子或建筑旁的）院子、庭院（常有草地，用来休闲、种花种菜或玩耍）。",
+        "en": "An outdoor area next to a house or building, often covered with grass and used for relaxing, gardening, or children’s play."
+      },
+      {
+        "pos": "n.",
+        "zh": "码（长度单位，等于3英尺/36英寸，约0.914米）。",
+        "en": "A unit of length equal to 3 feet (36 inches), about 0.914 meters."
+      },
+      {
+        "pos": "n.",
+        "zh": "（用于特定用途的大型露天场地）场、厂区（如编组站、船厂）。",
+        "en": "A large open area used for a specific purpose, especially in transportation or industry (e.g., a train yard or shipyard)."
+      },
+      {
+        "pos": "n.",
+        "zh": "码；院子；庭院",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n."
+    ],
+    "meaningZh": "院子；庭院",
+    "meaningEn": "an area of open ground around or next to a house",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "jɑːd",
+      "us": "jɑːrd"
+    },
+    "examples": [
+      {
+        "en": "The dog runs in the yard.",
+        "zh": "那只狗在院子里跑。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Converting an unused school yard into a garden can provide valuable outdoor learning opportunities for urban children.",
+        "zh": "把闲置的校园庭院改成花园，可以为城市儿童提供宝贵的户外学习机会。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "The kids are playing in the yard.",
+        "zh": "孩子们正在院子里玩。",
+        "source": "imsingee"
+      },
+      {
+        "en": "We planted tomatoes in the back yard.",
+        "zh": "我们在后院种了西红柿。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "yard 这个单词的词源可以追溯到古英语中的“geard”或“gard”，意指“围起来的区域”或“保护的区域”。这个词与古法语中的“jardin”（意为“花园”）以及拉丁语中的“hortus”（意为“园圃”）有关，它们都源自同一个印欧语根，表示“封闭或围护的地方”。\n\n在现代英语中，yard 主要被用作以下含义的名词：\n\n1. 码：作为长度单位，尤其是在航海和测量中，它等于3英尺或0.9144米。\n2. 院子：指房屋周围的空地或空间，通常用于存放车辆、进行户外活动等。\n3. 庭院：一个更为正式或装饰性的院子，通常与建筑物相连，并可能包含花园或装饰性元素。\n\n这些含义都与“yard”最初的“围起来的区域”的概念相关联。",
+    "level": "A2",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 2634,
+        "count": 16138
+      },
+      "google10k": {
+        "rank": 4497
+      },
+      "google20k": {
+        "rank": 4540
+      },
+      "norvig": {
+        "rank": 4540,
+        "count": 15075593
+      },
+      "openepdRarity": 3997.0,
+      "rank": 2634,
+      "band": "2"
+    },
+    "lemma": "yard",
+    "family": "yard",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/yard.mp3",
+      "uk": "word/gb_ryan/yard.mp3",
+      "usV9": "word/us_alysa/yard.mp3",
+      "ukV9": "word/gb_scott/yard.mp3",
+      "cn": "cn/yard.mp3",
+      "shagua": "shagua/yard.mp3",
+      "splitUs": "split/us_aria/yard.mp3",
+      "splitUk": "split/gb_ryan/yard.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "yardarm": {
@@ -456,6 +853,118 @@
           ]
         }
       ]
+    },
+    "display": "yarn",
+    "bookCodes": [
+      "zhiyu-b1"
+    ],
+    "bookLevels": [
+      "B1"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "纱；纱线；毛线",
+        "en": "Thread used for knitting or weaving cloth."
+      },
+      {
+        "pos": "n.",
+        "zh": "（用于编织的）纱线；纱",
+        "en": "A long, continuous strand of fibers (like wool or cotton) used for knitting, crocheting, or weaving."
+      },
+      {
+        "pos": "n.",
+        "zh": "（常指夸张或不完全真实的）长故事；趣闻",
+        "en": "A long, often entertaining story (sometimes exaggerated or not completely true)."
+      },
+      {
+        "pos": "v.",
+        "zh": "讲（常带夸张的）长故事；娓娓道来",
+        "en": "To tell a long, entertaining story, often with some exaggeration."
+      },
+      {
+        "pos": "n.",
+        "zh": "纱；线；轶事；奇谈",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "meaningZh": "纱；纱线；毛线",
+    "meaningEn": "Thread used for knitting or weaving cloth.",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "jɑːn",
+      "us": "jɑːrn"
+    },
+    "examples": [
+      {
+        "en": "She chose soft blue yarn for the baby's blanket.",
+        "zh": "她挑了柔软的蓝色毛线来织婴儿毯。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Using yarn made from recycled materials can reduce waste in the textile industry.",
+        "zh": "使用再生材料制成的纱线可以减少纺织业的废弃物。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "She bought some soft yarn to knit a scarf.",
+        "zh": "她买了一些柔软的纱线来织围巾。",
+        "source": "imsingee"
+      },
+      {
+        "en": "This sweater is made from wool yarn.",
+        "zh": "这件毛衣是用羊毛纱线做的。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "“Yarn” 这个单词的词源可以追溯到古英语中的 “gearn”，意为“捻成的绳或线”。这个词在漫长的历史演变中，逐渐发展成现代的 “yarn”，并且其意义也有所扩展。\n\n当“yarn” 指代“纱”或“线”时，它保留了其原始含义的直接联系，因为纱和线本身就是由纤维捻制而成的细长物品。\n\n而当“yarn” 用于“轶事”或“奇谈”的含义时，这个用法可能是源自“yarn spinner”这一表达，它原本指的是编织者（spinner）在编织过程中可能会讲述故事来打发时间。这些故事往往充满了想象力和夸张，逐渐地，“yarn” 就被用来指代任何夸张或不真实的故事或轶事。\n\n因此，“yarn” 的词源和它的现代意义都围绕着“捻制”或“编织”的概念，无论是指实际的纱线，还是指编织者口中那些虚构的故事。在这个词中，“纱”、“线”、“轶事”和“奇谈”这些关键词都直接或间接地与其词源相关联。",
+    "level": "B1",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 16765,
+        "count": 1107
+      },
+      "google10k": {
+        "rank": 9825
+      },
+      "google20k": {
+        "rank": 9931
+      },
+      "norvig": {
+        "rank": 9931,
+        "count": 5113505
+      },
+      "openepdRarity": 16188.0,
+      "rank": 16765,
+      "band": "5"
+    },
+    "lemma": "yarn",
+    "family": "yarn",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/yarn.mp3",
+      "uk": "word/gb_ryan/yarn.mp3",
+      "usV9": "word/us_alysa/yarn.mp3",
+      "ukV9": "word/gb_scott/yarn.mp3",
+      "cn": "cn/yarn.mp3",
+      "shagua": "shagua/yarn.mp3",
+      "splitUs": null,
+      "splitUk": null
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "yasmin": {
@@ -529,6 +1038,125 @@
           ]
         }
       ]
+    },
+    "display": "yawn",
+    "bookCodes": [
+      "cet4",
+      "gaokao",
+      "kew4500",
+      "od-2",
+      "zhiyu-b1"
+    ],
+    "bookLevels": [
+      "A2",
+      "B1",
+      "CET-4",
+      "牛津",
+      "高中"
+    ],
+    "meanings": [
+      {
+        "pos": "v.",
+        "zh": "打哈欠",
+        "en": "to open your mouth wide and breathe in deeply, usually because you are tired or bored"
+      },
+      {
+        "pos": "v.",
+        "zh": "打哈欠；张大嘴深吸气（通常因为困倦或无聊）",
+        "en": "to open your mouth wide and breathe in deeply (often because you are tired or bored)"
+      },
+      {
+        "pos": "n.",
+        "zh": "哈欠（一次打哈欠的动作）",
+        "en": "an act of opening your mouth wide and breathing in deeply"
+      },
+      {
+        "pos": "v.",
+        "zh": "（文学用法）张开得很大；豁开（形容空间/裂缝显得很宽或很深）",
+        "en": "to open wide or stretch open (literary: a space or gap seems very wide or deep)"
+      },
+      {
+        "pos": "v.",
+        "zh": "打呵欠",
+        "en": null
+      },
+      {
+        "pos": "n.",
+        "zh": "呵欠",
+        "en": null
+      }
+    ],
+    "pos": [
+      "v.",
+      "n."
+    ],
+    "meaningZh": "打哈欠",
+    "meaningEn": "to open your mouth wide and breathe in deeply, usually because you are tired or bored",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "jɔːn",
+      "us": "jɔːn"
+    },
+    "examples": [
+      {
+        "en": "I yawn when I feel tired.",
+        "zh": "我累的时候会打哈欠。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Students who regularly yawn during morning lessons may not be getting enough sleep at night.",
+        "zh": "经常在早课上打哈欠的学生，可能夜间睡眠不足。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "I yawned all through the lecture because I didn’t sleep well.",
+        "zh": "我整堂课都在打哈欠，因为我没睡好。",
+        "source": "imsingee"
+      },
+      {
+        "en": "Stop yawning—it's only 9 p.m.!",
+        "zh": "别打哈欠了——才晚上九点！",
+        "source": "imsingee"
+      }
+    ],
+    "story": "\"Yawn\" 这个词的词源可以追溯到古英语的 \"gegen\"，这个词的意思是 \"to yawn\"。随着时间的推移，这个词的拼写和发音发生了变化，最终演变成了现代英语中的 \"yawn\"。\n\n在不同的语言中，\"yawn\" 这个词的词源和演变路径可能会有所不同。例如，在德语中，\"yawn\" 这个词来自于 \"jagen\"，意思是 \"to chase\" 或 \"to hunt\"。这个词语可能与打呵欠时张大嘴巴的动作有关，因为打呵欠有时会被比喻为“张大嘴巴”。\n\n在英语中，\"yawn\" 既可以作为名词表示“呵欠”，也可以作为动词表示“打呵欠”。作为动词时，它的词根 \"yawn\" 加上 \"-ing\" 后缀，变成了 \"yawning\"，表示正在进行的动作。例如：\n\n- I yawned because I was tired. (我打呵欠是因为我累了。)\n- She yawned and stretched. (她打呵欠并伸了伸懒腰。)\n\n在现代英语中，\"yawn\" 这个单词已经成为一个常见的词汇，用于描述人们疲劳、无聊或需要睡眠时的一种自然反应。",
+    "level": "B1",
+    "topic": "health",
+    "freq": {
+      "subtlex": {
+        "rank": 19605,
+        "count": 854
+      },
+      "norvig": {
+        "rank": 32664,
+        "count": 691112
+      },
+      "openepdRarity": 29755.0,
+      "rank": 19605,
+      "band": "5"
+    },
+    "lemma": "yawn",
+    "family": "yawn",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/yawn.mp3",
+      "uk": "word/gb_ryan/yawn.mp3",
+      "usV9": "word/us_alysa/yawn.mp3",
+      "ukV9": "word/gb_scott/yawn.mp3",
+      "cn": "cn/yawn.mp3",
+      "shagua": "shagua/yawn.mp3",
+      "splitUs": null,
+      "splitUk": null
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "yay": {
@@ -564,6 +1192,118 @@
           ]
         }
       ]
+    },
+    "display": "yeah",
+    "bookCodes": [
+      "mse-ket",
+      "mse-pet",
+      "pep-j8a-2025",
+      "zhiyu-a1"
+    ],
+    "bookLevels": [
+      "A1",
+      "A2",
+      "B1",
+      "初中八上"
+    ],
+    "meanings": [
+      {
+        "pos": "adv.",
+        "zh": "是的；对（非正式，表示同意或肯定）",
+        "en": "used informally to say yes or to show agreement"
+      },
+      {
+        "pos": "int.",
+        "zh": "（非正式）“是的 / 对”，用于表示同意、确认或表示你明白了。",
+        "en": "An informal way to say “yes,” used to agree, confirm, or show you understand."
+      },
+      {
+        "pos": "adv.",
+        "zh": "是；好；对",
+        "en": null
+      }
+    ],
+    "pos": [
+      "adv.",
+      "int."
+    ],
+    "meaningZh": "是的；对（非正式，表示同意或肯定）",
+    "meaningEn": "used informally to say yes or to show agreement",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "jeə",
+      "us": "jeə"
+    },
+    "syllableTypes": [
+      "vowel-team"
+    ],
+    "syllablePattern": "vowel-team",
+    "examples": [
+      {
+        "en": "Yeah, I'd love to come to the party.",
+        "zh": "是的，我很想来参加聚会。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "“Are you ready?” “Yeah, just give me a second.”",
+        "zh": "“你准备好了吗？”“是的，稍等我一下。”",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "“Are you coming tomorrow?” “Yeah, I’ll be there.”",
+        "zh": "“你明天来吗？”“嗯，来，我会到的。”",
+        "source": "imsingee"
+      },
+      {
+        "en": "Yeah, I understand what you mean.",
+        "zh": "嗯，我明白你的意思。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "\"Yeah\" 这个单词的词源可以追溯到古英语的 \"gea\" 或 \"yea\"，它是一个表达同意或肯定的词语。在中世纪和现代早期，这个词逐渐演变成了 \"yea\" 或 \"ye\" 的形式，用来表示肯定或赞同。随着时间的推移，它在口语中发生了语音上的变化，最终演变成了 \"yeah\"。\n\n在作为副词（adv.）使用时，\"yeah\" 通常用于表示同意、确认或接受，即“是；好；对”等含义。这些关键词“是”、“好”、“对”都反映了 \"yeah\" 在日常对话中的常见用法，用于表达简单的肯定或赞同。",
+    "level": "A1",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 62,
+        "count": 2000641
+      },
+      "google10k": {
+        "rank": 2970
+      },
+      "google20k": {
+        "rank": 2994
+      },
+      "norvig": {
+        "rank": 2994,
+        "count": 25858426
+      },
+      "openepdRarity": 640.0,
+      "rank": 62,
+      "band": "1"
+    },
+    "lemma": "yeah",
+    "family": "yeah",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/yeah.mp3",
+      "uk": "word/gb_ryan/yeah.mp3",
+      "usV9": "word/us_alysa/yeah.mp3",
+      "ukV9": "word/gb_scott/yeah.mp3",
+      "cn": "cn/yeah.mp3",
+      "shagua": "shagua/yeah.mp3",
+      "splitUs": null,
+      "splitUk": null
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "year": {
@@ -675,6 +1415,143 @@
           ]
         }
       ]
+    },
+    "display": "year",
+    "bookCodes": [
+      "gaokao",
+      "zhongkao",
+      "mse-ket",
+      "mse-pet",
+      "kew1200",
+      "jj-s4b",
+      "jj-y1b",
+      "jj-y4a",
+      "jj-y4b",
+      "jt-g6a-2027",
+      "pep-g3a-2024",
+      "od-3",
+      "zhiyu-a1"
+    ],
+    "bookLevels": [
+      "A1",
+      "A2",
+      "B1",
+      "初中",
+      "小学一下",
+      "小学三上",
+      "小学六上",
+      "小学四上",
+      "小学四下",
+      "牛津",
+      "高中"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "年；一年",
+        "en": "a period of twelve months, especially from January to December"
+      },
+      {
+        "pos": "n.",
+        "zh": "一年；12个月的时间单位，用于日历、年龄或时间长度的衡量。",
+        "en": "A period of 12 months, used for calendars and measuring age or time."
+      },
+      {
+        "pos": "n.",
+        "zh": "（特定的）年份；以数字标记的日历年份（常用于日期）。",
+        "en": "A specific calendar year identified by a number (often used with dates)."
+      },
+      {
+        "pos": "n.",
+        "zh": "（学校/大学的）年级；学习阶段。",
+        "en": "One level in school or college (a grade or stage of study)."
+      },
+      {
+        "pos": "n.",
+        "zh": "年",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n."
+    ],
+    "meaningZh": "年；一年",
+    "meaningEn": "a period of twelve months, especially from January to December",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "jɪə(r)",
+      "us": "jɪr"
+    },
+    "syllableTypes": [
+      "r-controlled"
+    ],
+    "syllablePattern": "r-controlled",
+    "examples": [
+      {
+        "en": "I am eight years old this year.",
+        "zh": "我今年八岁。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "A gap year can give students valuable work experience before they begin university studies.",
+        "zh": "间隔年可以让学生在开始大学学习前获得宝贵的工作经验。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "She visits her grandparents every year.",
+        "zh": "她每年都会去看望祖父母。",
+        "source": "imsingee"
+      },
+      {
+        "en": "I moved to New York last year.",
+        "zh": "我去年搬到了纽约。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "“Year” 这个单词的词源可以追溯到古英语中的 “ġēr” 或 “ġēre”，它本身源自原始日耳曼语 jǣram，该词与拉丁语中的 “annus”（年）有关，后者则来源于古代印欧语系根词 ann- 或 enn-，意味着“一年”。\n\n在拉丁语中，“annus” 的含义与季节的循环、农作物的生长周期紧密相关，这反映了古代农耕社会对时间周期的重视。随着时间的推移，这个词汇通过法语（an）和其他语言传入英语，并最终演变为现代的 “year”。\n\n至于 “n. 年” 这个关键词，它指的是 “year” 作为名词（noun，缩写为 n.）时的一个基本含义，即表示时间的一个完整周期，特别是地球绕太阳公转一周的时间。在日历中，它通常用来标识某个特定的时间段，如“2023年”。",
+    "level": "A1",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 364,
+        "count": 208705
+      },
+      "google10k": {
+        "rank": 112
+      },
+      "google20k": {
+        "rank": 112
+      },
+      "norvig": {
+        "rank": 112,
+        "count": 451092583
+      },
+      "openepdRarity": 144.0,
+      "rank": 364,
+      "band": "1"
+    },
+    "lemma": "year",
+    "family": "year",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/year.mp3",
+      "uk": "word/gb_ryan/year.mp3",
+      "usV9": "word/us_alysa/year.mp3",
+      "ukV9": "word/gb_scott/year.mp3",
+      "cn": "cn/year.mp3",
+      "shagua": "shagua/year.mp3",
+      "splitUs": "split/us_aria/year.mp3",
+      "splitUk": "split/gb_ryan/year.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "bank_dictionary",
+      "examples": "senses"
     }
   },
   "yearbook": {
@@ -786,6 +1663,127 @@
           ]
         }
       ]
+    },
+    "display": "yearly",
+    "bookCodes": [
+      "cet4",
+      "zhiyu-a2"
+    ],
+    "bookLevels": [
+      "A2",
+      "CET-4"
+    ],
+    "meanings": [
+      {
+        "pos": "adj.",
+        "zh": "每年的；一年一次的",
+        "en": "happening once every year"
+      },
+      {
+        "pos": "adv.",
+        "zh": "每年；一年一次地",
+        "en": "once a year"
+      },
+      {
+        "pos": "adj.",
+        "zh": "每年的；一年一次的；年度的。",
+        "en": "happening or done once a year; annual."
+      },
+      {
+        "pos": "adv.",
+        "zh": "每年地；一年一次地。",
+        "en": "once each year; annually."
+      },
+      {
+        "pos": "adj.",
+        "zh": "每年的",
+        "en": null
+      },
+      {
+        "pos": "adv.",
+        "zh": "每年地",
+        "en": null
+      }
+    ],
+    "pos": [
+      "adj.",
+      "adv."
+    ],
+    "meaningZh": "每年的；一年一次的",
+    "meaningEn": "happening once every year",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈjɪəli",
+      "us": "ˈjɪrli"
+    },
+    "examples": [
+      {
+        "en": "The company holds a yearly meeting in December.",
+        "zh": "公司每年十二月举行一次年度会议。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "The yearly report summarizes the company's performance over the past year.",
+        "zh": "年度报告总结了过去一年公司的业绩。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "The festival is held yearly in this town.",
+        "zh": "这个节日每年都在这个镇上举行。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "The data is updated yearly to reflect the latest trends.",
+        "zh": "数据每年更新一次，以反映最新趋势。",
+        "role": "ext",
+        "source": "senses"
+      }
+    ],
+    "story": "Yearly 词源\n\n“Yearly” 这个词源自中古英语的 \"yerely\" 或 \"yerly\"，其最终可以追溯到古英语的 \"geārlic\" 或 \"ġēarlīce\"，意为“与年有关的”或“每年”。这里的 \"geār\" 是“年”的意思，而 \"-lic\" 或 \"-ly\" 是形容词后缀，用于表示频率或性质。因此，\"yearly\" 作为形容词时，其含义为“每年的”，即描述某事物每年发生或出现的频率。\n\n关键词：\n- Yearly\n- Adj. (形容词)\n- 每年的",
+    "level": "A2",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 23462,
+        "count": 626
+      },
+      "google10k": {
+        "rank": 9015
+      },
+      "google20k": {
+        "rank": 9115
+      },
+      "norvig": {
+        "rank": 9115,
+        "count": 5822036
+      },
+      "openepdRarity": 11348.0,
+      "rank": 23462,
+      "band": "5"
+    },
+    "lemma": "yearly",
+    "family": "yearly",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/yearly.mp3",
+      "uk": "word/gb_ryan/yearly.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/yearly.mp3",
+      "shagua": "shagua/yearly.mp3",
+      "splitUs": "split/us_aria/yearly.mp3",
+      "splitUk": "split/gb_ryan/yearly.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "yearn": {
@@ -862,6 +1860,110 @@
           ]
         }
       ]
+    },
+    "display": "yearn",
+    "bookCodes": [
+      "cet6",
+      "kew7200",
+      "zhiyu-c1"
+    ],
+    "bookLevels": [
+      "B1",
+      "C1",
+      "CET-6"
+    ],
+    "meanings": [
+      {
+        "pos": "v.",
+        "zh": "渴望",
+        "en": "to want something very much"
+      },
+      {
+        "pos": "v.",
+        "zh": "渴望；向往（尤指不易得到的事物）；思念",
+        "en": "to strongly want something, especially something you cannot easily have; to long for"
+      },
+      {
+        "pos": "v.",
+        "zh": "（因缺席而）深深思念；怅然若失",
+        "en": "to feel deep sadness or longing because someone or something is absent"
+      },
+      {
+        "pos": "v.",
+        "zh": "渴望；渴求",
+        "en": null
+      }
+    ],
+    "pos": [
+      "v."
+    ],
+    "meaningZh": "渴望",
+    "meaningEn": "to want something very much",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "jɜːn",
+      "us": "jɜːrn"
+    },
+    "examples": [
+      {
+        "en": "I yearn for a quiet holiday.",
+        "zh": "我渴望一个安静的假期。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Many urban residents yearn for quieter surroundings, which may explain the growing appeal of rural tourism.",
+        "zh": "许多城市居民渴望更安静的环境，这或许能解释乡村旅游日益增长的吸引力。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "She yearned to see her family again.",
+        "zh": "她渴望再次见到家人。",
+        "source": "imsingee"
+      },
+      {
+        "en": "Many people yearn for a simpler life.",
+        "zh": "很多人向往更简单的生活。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "“yearn” 这个词并不是英语中的标准词汇，但我们可以从它可能的意义和拼写出发，推测其可能的词源。由于您提到了“渴望；渴求”这个含义，并且希望包含这个关键词，我们可以设想一个与“渴望”或“渴望的年份”相关的概念。\n\n如果我们假设“yearn”是“yearn for”这个短语中动词“yearn”的单独形式（虽然这不是英语中的真实词汇），那么它可能与“yearn for”这个短语的词源相关。然而，“yearn for”并不是标准的英语短语，但我们可以将其与“yearn”的潜在含义“渴望”和“year”（年份）联系起来。\n\n在虚构一个词源的情况下，我们可以假设“yearn”可能是从“year”（年份）和某个表达渴望或欲望的词根或词汇结合而成的。例如，它可能是一个混合词（blend word）或创新词汇（neologism），其中“year”指代时间或特定的时间段，而“-ern”或“-rn”部分可能来源于表示渴望或迫切需要的词根或后缀（尽管这在英语中并不常见）。\n\n然而，在真实的英语词源学中，我们找不到与“yearn”直接对应的词源。如果您是在探讨某个特定语境或文学作品中的词汇，那么“yearn”的词源可能完全取决于该作品或语境的创造者和设定。\n\n总结来说，由于“yearn”不是标准英语词汇，我们无法提供一个基于历史或语言学的确切词源。但基于您给出的含义和关键词，我们可以虚构一个与“年份”和“渴望”相关的词源解释。",
+    "level": "C1",
+    "topic": "emotion",
+    "freq": {
+      "subtlex": {
+        "rank": 18124,
+        "count": 971
+      },
+      "norvig": {
+        "rank": 53029,
+        "count": 300957
+      },
+      "openepdRarity": 33197.0,
+      "rank": 18124,
+      "band": "5"
+    },
+    "lemma": "yearn",
+    "family": "yearn",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/yearn.mp3",
+      "uk": "word/gb_ryan/yearn.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/yearn.mp3",
+      "shagua": "shagua/yearn.mp3",
+      "splitUs": "split/us_aria/yearn.mp3",
+      "splitUk": "split/gb_ryan/yearn.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "yearning": {
@@ -897,6 +1999,148 @@
       "spelling": "year-ning",
       "uk": "ˈjɜː-nɪŋ",
       "us": "ˈjɜːr-nɪŋ"
+    },
+    "pronunciation": {
+      "phonemes": [
+        {
+          "symbol": "aɪ",
+          "audio": "phonemes/2.mp3",
+          "letterIndexes": [
+            0,
+            1
+          ]
+        },
+        {
+          "symbol": "ɑː",
+          "audio": "phonemes/133.mp3",
+          "letterIndexes": [
+            2,
+            3
+          ]
+        },
+        {
+          "symbol": "n",
+          "audio": "phonemes/70.mp3",
+          "letterIndexes": [
+            4
+          ]
+        },
+        {
+          "symbol": "ɪŋ",
+          "audio": "phonemes/138.mp3",
+          "letterIndexes": [
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    "display": "yearning",
+    "bookCodes": [
+      "jj-s-x4"
+    ],
+    "bookLevels": [
+      "高中选择性必修四"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "渴望；向往",
+        "en": "a strong feeling of wanting something, especially something you cannot easily have"
+      },
+      {
+        "pos": "adj.",
+        "zh": "渴望的；向往的",
+        "en": "feeling or showing a strong desire for something"
+      },
+      {
+        "pos": "n.",
+        "zh": "对某人或某事强烈而深切的渴望/思念，常带有因无法得到或距离遥远而产生的淡淡忧伤。",
+        "en": "A strong, deep longing or desire for someone or something, often with a feeling of sadness because it is missing or far away."
+      },
+      {
+        "pos": "adj.",
+        "zh": "渴望的；充满思念/向往的（带情感色彩的迫切）。",
+        "en": "Feeling a strong longing or desire; eager in an emotional way."
+      },
+      {
+        "pos": "v.",
+        "zh": "渴望；渴求；“yearn”的现在分词",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n.",
+      "adj.",
+      "v."
+    ],
+    "meaningZh": "渴望；向往",
+    "meaningEn": "a strong feeling of wanting something, especially something you cannot easily have",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈjɜːnɪŋ",
+      "us": "ˈjɜːrnɪŋ"
+    },
+    "examples": [
+      {
+        "en": "She felt a deep yearning for home.",
+        "zh": "她深深地思念家乡。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "His yearning for adventure grew stronger as he read more travel stories.",
+        "zh": "随着他读了更多旅行故事，他对冒险的渴望越来越强烈。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "He gave her a yearning look.",
+        "zh": "他渴望地看了她一眼。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "The yearning tone of her voice showed how much she missed her old friends.",
+        "zh": "她声音中渴望的语调表明她多么想念老朋友。",
+        "role": "ext",
+        "source": "senses"
+      }
+    ],
+    "story": "\"Yearning\" 这个词并不是一个常见的英语词汇，它可能是一个拼写错误或者是一个非标准的词汇变体。然而，从它的拼写和含义上，我们可以推测它与 \"yearn\"（如果这个词存在的话）或者更常见的 \"yearning\"（尽管这不是一个标准的英语词汇）和 \"yearn\"（渴望，向往）有关。\n\n如果我们假设 \"yearning\" 是 \"yearn\" 的一个变形，并且想要追溯 \"yearn\" 的词源，我们可能会注意到 \"yearn\" 听起来像 \"yearn\"（渴望）和 \"earn\"（获得，赢得）的结合。但实际上，\"yearn\" 并不是标准英语中的词汇，因此它没有直接的词源可以追溯。\n\n然而，\"渴望\" 和 \"向往\" 的概念在英语中通常与 \"long\"（渴望）或者 \"aspire\"（向往，追求）等词汇相关。这些词汇的词源可以追溯到古代语言，但并不直接对应到 \"yearning\"。\n\n如果 \"yearning\" 是指对某物的深切渴望或向往，那么在标准的英语词汇中，我们更可能会使用 \"yearning\"（尽管这不是一个常见词汇）或者 \"longing\"（渴望）来表达这一概念。\n\n因此，对于 \"yearning\" 这个词，如果我们假设它试图表达 \"渴望\" 或 \"向往\" 的概念，那么关键词会是 \"渴望\" 和 \"向往\"，但这个词本身并不是标准英语中的词汇，因此没有直接可追溯的词源。",
+    "level": "B2",
+    "topic": "emotion",
+    "freq": {
+      "subtlex": {
+        "rank": 13361,
+        "count": 1583
+      },
+      "norvig": {
+        "rank": 31690,
+        "count": 725986
+      },
+      "openepdRarity": 24721.0,
+      "rank": 13361,
+      "band": "5"
+    },
+    "audio": {
+      "us": "word/us_aria/yearning.mp3",
+      "uk": "word/gb_ryan/yearning.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/yearning.mp3",
+      "shagua": "shagua/yearning.mp3",
+      "splitUs": "split/us_aria/yearning.mp3",
+      "splitUk": "split/gb_ryan/yearning.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "years": {
@@ -992,6 +2236,114 @@
           ]
         }
       ]
+    },
+    "display": "yeast",
+    "bookCodes": [
+      "cet6",
+      "zhiyu-b2"
+    ],
+    "bookLevels": [
+      "B2",
+      "CET-6"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "酵母；酵母菌",
+        "en": "A fungus used to make bread rise and produce alcohol."
+      },
+      {
+        "pos": "n.",
+        "zh": "酵母：一种活的微生物（真菌的一种），用于让面团发酵膨胀，并把糖发酵成酒精。",
+        "en": "A living microorganism (a type of fungus) used to make dough rise and to ferment sugars into alcohol."
+      },
+      {
+        "pos": "n.",
+        "zh": "（烘焙用的）酵母制品：常见为干酵母/酵母粉等，用于发酵。",
+        "en": "A similar fermenting agent, often in dried or powdered form, used in baking."
+      },
+      {
+        "pos": "n.",
+        "zh": "酵母（菌）",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n."
+    ],
+    "meaningZh": "酵母；酵母菌",
+    "meaningEn": "A fungus used to make bread rise and produce alcohol.",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "jiːst",
+      "us": "jiːst"
+    },
+    "examples": [
+      {
+        "en": "Add the yeast once the water feels slightly warm.",
+        "zh": "等水摸起来微温时加入酵母。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Scientists use yeast to study basic cellular processes because it grows quickly under controlled laboratory conditions.",
+        "zh": "科学家利用酵母研究基本细胞过程，因为它在受控实验室条件下生长迅速。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "Add the yeast to warm water and wait until it becomes foamy.",
+        "zh": "把酵母加入温水里，等它起泡。",
+        "source": "imsingee"
+      },
+      {
+        "en": "Yeast helps bread rise by producing carbon dioxide.",
+        "zh": "酵母通过产生二氧化碳让面包发起来。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "单词“yeast”的词源\n\n“yeast”一词的词源可以追溯到古英语“gist”，意为“酵母，泡沫”。它进一步源自原始日耳曼语“jest-”，并与多种语言中的类似词汇有关，例如古诺尔斯语中的“jastr”、瑞典语中的“jäst”、中古高地德语中的“gest”以及德语中的“Gischt”和“gären”（意为“发酵”）。这些词汇都共同指向一个核心概念，即“沸腾”或“泡沫”。\n\n具体来说，“yeast”的词源与PIE（原始印欧语）词根“yes-”紧密相关，该词根意味着“沸腾，泡沫”。这个词根也出现在其他语言中，如梵语中的“yasyati”、希腊语中的“zein”以及威尔士语中的“ias”，都表达了类似的概念。\n\n在“yeast”的多种用法中，特别地，当它作为名词（n.）使用时，主要指代“酵母（菌）”。这种微生物在发酵过程中起着关键作用，通过产生二氧化碳和酒精来使面团膨胀或使液体产生泡沫。因此，“yeast”的词源不仅揭示了其字面意义，还与其在食品制作和生物化学中的实际应用紧密相连。",
+    "level": "B2",
+    "topic": "science",
+    "freq": {
+      "subtlex": {
+        "rank": 19132,
+        "count": 891
+      },
+      "google10k": {
+        "rank": 8725
+      },
+      "google20k": {
+        "rank": 8823
+      },
+      "norvig": {
+        "rank": 8823,
+        "count": 6083904
+      },
+      "openepdRarity": 14837.0,
+      "rank": 19132,
+      "band": "5"
+    },
+    "lemma": "yeast",
+    "family": "yeast",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/yeast.mp3",
+      "uk": "word/gb_ryan/yeast.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/yeast.mp3",
+      "shagua": "shagua/yeast.mp3",
+      "splitUs": "split/us_aria/yeast.mp3",
+      "splitUk": "split/gb_ryan/yeast.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "yee-ha": {
@@ -1074,6 +2426,123 @@
           ]
         }
       ]
+    },
+    "display": "yell",
+    "bookCodes": [
+      "cet6",
+      "gaokao",
+      "kew4500",
+      "jj-j8b",
+      "zhiyu-b1"
+    ],
+    "bookLevels": [
+      "A2",
+      "B1",
+      "CET-6",
+      "初中八下",
+      "高中"
+    ],
+    "meanings": [
+      {
+        "pos": "v.",
+        "zh": "大叫，喊叫",
+        "en": "to shout in a loud voice"
+      },
+      {
+        "pos": "v.",
+        "zh": "大声喊叫（常因生气、兴奋或为了让别人听见）",
+        "en": "to shout loudly, often because you are angry, excited, or trying to be heard"
+      },
+      {
+        "pos": "n.",
+        "zh": "喊叫声；大叫",
+        "en": "a loud shout or cry"
+      },
+      {
+        "pos": "v.",
+        "zh": "叫喊",
+        "en": null
+      },
+      {
+        "pos": "n.",
+        "zh": "喊叫",
+        "en": null
+      }
+    ],
+    "pos": [
+      "v.",
+      "n."
+    ],
+    "meaningZh": "大叫，喊叫",
+    "meaningEn": "to shout in a loud voice",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "jel",
+      "us": "jel"
+    },
+    "examples": [
+      {
+        "en": "Do not yell in the quiet hall.",
+        "zh": "不要在安静的礼堂里大喊大叫。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Coaches who yell at young athletes may undermine their confidence rather than improve their performance.",
+        "zh": "对年轻运动员大吼大叫的教练可能会打击他们的信心，而不是提高他们的表现。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "Please don’t yell at me—let’s talk calmly.",
+        "zh": "请不要对我大吼——我们冷静谈谈。",
+        "source": "imsingee"
+      },
+      {
+        "en": "She yelled for help when she saw the smoke.",
+        "zh": "她看到烟时大声呼救。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "Yell 这个单词的词源可以追溯到古英语的 gell 或 gelian，这些词本身与表示“喊叫”或“大叫”的概念有关。在现代英语中，\"yell\" 作为动词（v.）主要用来描述大声而尖锐的叫声或呼喊声。\n\n在词源演变的过程中，\"yell\" 的发音和拼写可能受到了多种因素的影响，包括语音变化和书写习惯的变迁。尽管具体的词源路径可能涉及更复杂的语言学和历史背景，但\"yell\" 这个单词的基本意义——即“叫喊”或“大声喊叫”——在漫长的语言发展中一直得到了保持。",
+    "level": "B1",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 3499,
+        "count": 11053
+      },
+      "google20k": {
+        "rank": 19649
+      },
+      "norvig": {
+        "rank": 19649,
+        "count": 1654034
+      },
+      "openepdRarity": 11775.0,
+      "rank": 3499,
+      "band": "3"
+    },
+    "lemma": "yell",
+    "family": "yell",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/yell.mp3",
+      "uk": "word/gb_ryan/yell.mp3",
+      "usV9": "word/us_alysa/yell.mp3",
+      "ukV9": "word/gb_scott/yell.mp3",
+      "cn": "cn/yell.mp3",
+      "shagua": "shagua/yell.mp3",
+      "splitUs": null,
+      "splitUk": null
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "yellow": {
@@ -1239,6 +2708,158 @@
           ]
         }
       ]
+    },
+    "display": "yellow",
+    "bookCodes": [
+      "gaokao",
+      "zhongkao",
+      "mse-ket",
+      "mse-pet",
+      "jj-s3a",
+      "jj-y1a",
+      "jj-y3a",
+      "jj-y4b",
+      "jt-g1a-2024",
+      "jt-g3b-2025",
+      "pep-g2a-2025",
+      "pep-g3a-2024",
+      "od-1",
+      "od-f",
+      "pu-1",
+      "xsw-0",
+      "xsw-1",
+      "zhiyu-a1"
+    ],
+    "bookLevels": [
+      "A1",
+      "A2",
+      "B1",
+      "初中",
+      "剑桥",
+      "小学一上",
+      "小学三上",
+      "小学三下",
+      "小学二上",
+      "小学四下",
+      "牛津",
+      "高中"
+    ],
+    "meanings": [
+      {
+        "pos": "adj.",
+        "zh": "黄色的",
+        "en": "having the colour of a lemon or gold"
+      },
+      {
+        "pos": "n.",
+        "zh": "黄色",
+        "en": "the colour of a lemon or gold"
+      },
+      {
+        "pos": "n.",
+        "zh": "黄色；像阳光或成熟柠檬那样明亮的颜色；位于绿色与橙色之间。",
+        "en": "A bright color like sunshine or ripe lemons; the color between green and orange."
+      },
+      {
+        "pos": "adj.",
+        "zh": "黄色的；呈黄色的。",
+        "en": "Having the color yellow."
+      },
+      {
+        "pos": "adj.",
+        "zh": "（非正式用法，有时带冒犯）胆小的；懦弱的。",
+        "en": "(Informal, sometimes offensive) Cowardly; not brave."
+      },
+      {
+        "pos": "v.",
+        "zh": "变黄（常因变老、疾病或不新鲜）。",
+        "en": "To become yellow, often because of age, illness, or lack of freshness."
+      }
+    ],
+    "pos": [
+      "adj.",
+      "n.",
+      "v."
+    ],
+    "meaningZh": "黄色的",
+    "meaningEn": "having the colour of a lemon or gold",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈjeləʊ",
+      "us": "ˈjeloʊ"
+    },
+    "syllableTypes": [
+      "closed",
+      "vowel-team"
+    ],
+    "syllablePattern": "closed+vowel-team",
+    "examples": [
+      {
+        "en": "She chose a yellow umbrella for her walk in the rain.",
+        "zh": "她挑了一把黄色雨伞，准备在雨中散步。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Yellow leaves may indicate that urban trees are suffering from water shortages or poor soil conditions.",
+        "zh": "黄叶可能表明城市树木正受到缺水或土壤条件不佳的影响。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "Yellow is her favourite colour.",
+        "zh": "黄色是她最喜欢的颜色。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "She wore a yellow dress to the party.",
+        "zh": "她穿了一条黄色的裙子去参加聚会。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "Yellow 这个单词的词源可以追溯到古英语中的“geolu”，这个词来自于日耳曼语根“gelwaz”，意指“黄色”或“金色”。随着语言的演变和发展，该词进入了现代英语，并保留了其基本含义。作为形容词（adj.），yellow 用来描述具有黄色这一颜色特征的事物。\n\n关键词包含：Yellow, 词源, 古英语, geolu, 日耳曼语根, gelwaz, 形容词, 黄色的。",
+    "level": "A1",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 2124,
+        "count": 21226
+      },
+      "google10k": {
+        "rank": 979
+      },
+      "google20k": {
+        "rank": 983
+      },
+      "norvig": {
+        "rank": 983,
+        "count": 82024459
+      },
+      "openepdRarity": 3191.0,
+      "rank": 2124,
+      "band": "2"
+    },
+    "lemma": "yellow",
+    "family": "yellow",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/yellow.mp3",
+      "uk": "word/gb_ryan/yellow.mp3",
+      "usV9": "word/us_alysa/yellow.mp3",
+      "ukV9": "word/gb_scott/yellow.mp3",
+      "cn": "cn/yellow.mp3",
+      "shagua": "shagua/yellow.mp3",
+      "splitUs": "split/us_aria/yellow.mp3",
+      "splitUk": "split/gb_ryan/yellow.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "yellowstone": {
@@ -1396,6 +3017,125 @@
           ]
         }
       ]
+    },
+    "display": "yes",
+    "bookCodes": [
+      "gaokao",
+      "zhongkao",
+      "mse-ket",
+      "mse-pet",
+      "jj-s3a",
+      "jj-y1a",
+      "jj-y3b",
+      "jt-g3a-2024",
+      "zhiyu-a1"
+    ],
+    "bookLevels": [
+      "A1",
+      "A2",
+      "B1",
+      "初中",
+      "小学一上",
+      "小学三上",
+      "小学三下",
+      "高中"
+    ],
+    "meanings": [
+      {
+        "pos": "adv.",
+        "zh": "是，是的（用于肯定回答）",
+        "en": "used to give an affirmative answer or express agreement"
+      },
+      {
+        "pos": "n.",
+        "zh": "肯定的回答；赞成",
+        "en": "an affirmative answer or vote"
+      },
+      {
+        "pos": "adv.",
+        "zh": "是",
+        "en": null
+      }
+    ],
+    "pos": [
+      "adv.",
+      "n."
+    ],
+    "meaningZh": "是，是的（用于肯定回答）",
+    "meaningEn": "used to give an affirmative answer or express agreement",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "jes",
+      "us": "jes"
+    },
+    "syllableTypes": [
+      "closed"
+    ],
+    "syllablePattern": "closed",
+    "examples": [
+      {
+        "en": "Yes, I can help you.",
+        "zh": "是的，我可以帮你。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "She said yes when I asked if she would join us.",
+        "zh": "我问她是否愿意加入我们时，她答应了。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "There were ten yeses and two noes.",
+        "zh": "有十票赞成，两票反对。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "I asked him if he liked the movie and he said yes.",
+        "zh": "我问他是否喜欢这部电影，他说是的。",
+        "source": "superwords"
+      }
+    ],
+    "story": "\"Yes\" 这个单词的词源可以追溯到古英语中的 \"ges\" 或 \"gis\"，以及更早的日耳曼语系中的原始印欧语（Proto-Germanic）中的 \"ja\"。这个词语的发展相对直接，没有经历复杂的形态变化。\n\n在词源上，\"yes\" 主要作为肯定回答或表示同意的副词（adv.）来使用。虽然 \"adv.\"（副词）不是“yes”词源的一部分，但它是现代英语语法中对“yes”这一词类归属的描述。副词在句子中通常用来修饰动词、形容词、其他副词或全句，而在这种情况下，\"yes\" 就是简单地作为句子中的一个独立成分，用来表达肯定或同意。\n\n值得注意的是，\"yes\" 的使用广泛且普遍，几乎在所有使用英语的语言环境中都有出现，并且其意义和用法都相当稳定。",
+    "level": "A1",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 77,
+        "count": 1634050
+      },
+      "google10k": {
+        "rank": 483
+      },
+      "google20k": {
+        "rank": 484
+      },
+      "norvig": {
+        "rank": 484,
+        "count": 159595214
+      },
+      "openepdRarity": 439.0,
+      "rank": 77,
+      "band": "1"
+    },
+    "audio": {
+      "us": "word/us_aria/yes__5990.mp3",
+      "uk": "word/gb_ryan/yes__5990.mp3",
+      "usV9": "word/us_alysa/yes__5990.mp3",
+      "ukV9": "word/gb_scott/yes__5990.mp3",
+      "cn": "cn/yes__5990.mp3",
+      "shagua": "shagua/yes__5990.mp3",
+      "splitUs": "split/us_aria/yes__5990.mp3",
+      "splitUk": "split/gb_ryan/yes__5990.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "bank_dictionary",
+      "examples": "senses"
     }
   },
   "yes,please.": {
@@ -1509,6 +3249,130 @@
           ]
         }
       ]
+    },
+    "display": "yesterday",
+    "bookCodes": [
+      "gaokao",
+      "zhongkao",
+      "mse-ket",
+      "mse-pet",
+      "kew1200",
+      "jj-s5b",
+      "jj-s6a",
+      "jj-y5a",
+      "pep-g6a-2027",
+      "zhiyu-a1"
+    ],
+    "bookLevels": [
+      "A1",
+      "A2",
+      "B1",
+      "初中",
+      "小学五上",
+      "小学五下",
+      "小学六上",
+      "高中"
+    ],
+    "meanings": [
+      {
+        "pos": "adv.",
+        "zh": "昨天",
+        "en": "the day before today"
+      },
+      {
+        "pos": "n.",
+        "zh": "昨天；今天的前一天",
+        "en": "the day before today"
+      },
+      {
+        "pos": "adv.",
+        "zh": "在昨天；昨天（地）",
+        "en": "on the day before today"
+      }
+    ],
+    "pos": [
+      "adv.",
+      "n."
+    ],
+    "meaningZh": "昨天",
+    "meaningEn": "the day before today",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈjestədeɪ",
+      "us": "ˈjestərdeɪ"
+    },
+    "syllableTypes": [
+      "closed",
+      "r-controlled",
+      "vowel-team"
+    ],
+    "syllablePattern": "closed+r-controlled+vowel-team",
+    "examples": [
+      {
+        "en": "I played football with Tom yesterday.",
+        "zh": "我昨天和汤姆一起踢足球了。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "The transport survey published yesterday suggests that commuters increasingly prefer cycling to driving in city centres.",
+        "zh": "昨天发布的交通调查表明，在市中心通勤的人越来越倾向于骑车而非开车。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "I met her yesterday.",
+        "zh": "我昨天见到她了。",
+        "source": "imsingee"
+      },
+      {
+        "en": "Yesterday was really cold.",
+        "zh": "昨天天气很冷。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "“Yesterday” 这个词的词源可以追溯到古英语，具体为 “ġesteræge” 或 “ġesteræc”，其中 “ġester-” 意为“前一天的”，“-æge” 或 “-æc” 则与“日”或“天”有关。\n\n在现代英语中，“yesterday” 是一个副词和名词，主要用作副词表示“在昨天”，作为名词时则特指“昨天”这一天。在这个语境下，关键词“n. 昨天”直接与“yesterday”作为名词的用法相对应，即它指的是过去的一天，紧接在今天之前的那一天。\n\n因此，“yesterday” 的词源可以简要描述为：古英语 “ġesteræge” 或 “ġesteræc” 的演化形式，意为“前一天的天”，在现代英语中作为副词和名词使用，特指“昨天”。",
+    "level": "A1",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 698,
+        "count": 83823
+      },
+      "google10k": {
+        "rank": 2306
+      },
+      "google20k": {
+        "rank": 2326
+      },
+      "norvig": {
+        "rank": 2326,
+        "count": 34639311
+      },
+      "openepdRarity": 2030.0,
+      "rank": 698,
+      "band": "1"
+    },
+    "lemma": "yesterday",
+    "family": "yesterday",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/yesterday.mp3",
+      "uk": "word/gb_ryan/yesterday.mp3",
+      "usV9": "word/us_alysa/yesterday.mp3",
+      "ukV9": "word/gb_scott/yesterday.mp3",
+      "cn": "cn/yesterday.mp3",
+      "shagua": "shagua/yesterday.mp3",
+      "splitUs": "split/us_aria/yesterday.mp3",
+      "splitUk": "split/gb_ryan/yesterday.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "bank_dictionary",
+      "examples": "senses"
     }
   },
   "yet": {
@@ -1564,6 +3428,136 @@
           ]
         }
       ]
+    },
+    "display": "yet",
+    "bookCodes": [
+      "gaokao",
+      "zhongkao",
+      "kew1200",
+      "jj-j8a",
+      "pep-j8a-2025",
+      "zhiyu-a2"
+    ],
+    "bookLevels": [
+      "A1",
+      "A2",
+      "初中",
+      "初中八上",
+      "高中"
+    ],
+    "meanings": [
+      {
+        "pos": "adv.",
+        "zh": "尚未；还（用于否定句和疑问句）",
+        "en": "until now; still not (used in negative sentences and questions)"
+      },
+      {
+        "pos": "adv.",
+        "zh": "到目前为止；迄今（常用于否定句和疑问句）。",
+        "en": "up to now; before the present time (often used in negatives and questions)."
+      },
+      {
+        "pos": "adv.",
+        "zh": "仍然；到现在还（强调某事持续，有时带惊讶或不满语气）。",
+        "en": "still; even now (shows something continues, sometimes with surprise or emphasis)."
+      },
+      {
+        "pos": "conj.",
+        "zh": "然而；尽管如此（连接两个对比观点）。",
+        "en": "nevertheless; in spite of that (connects two contrasting ideas)."
+      },
+      {
+        "pos": "adv.",
+        "zh": "还；然而；仍然",
+        "en": null
+      },
+      {
+        "pos": "conj.",
+        "zh": "然而；但是",
+        "en": null
+      }
+    ],
+    "pos": [
+      "adv.",
+      "conj."
+    ],
+    "meaningZh": "尚未；还（用于否定句和疑问句）",
+    "meaningEn": "until now; still not (used in negative sentences and questions)",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "jet",
+      "us": "jet"
+    },
+    "syllableTypes": [
+      "closed"
+    ],
+    "syllablePattern": "closed",
+    "examples": [
+      {
+        "en": "The school bus has not come yet.",
+        "zh": "校车还没来。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Renewable energy is becoming cheaper, yet many countries still depend heavily on fossil fuels.",
+        "zh": "可再生能源正在变得更便宜，然而许多国家仍严重依赖化石燃料。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "Have you finished your homework yet?",
+        "zh": "你作业做完了吗？",
+        "source": "imsingee"
+      },
+      {
+        "en": "I haven’t seen the new movie yet.",
+        "zh": "我还没看那部新电影。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "“yet” 这个单词的词源可以追溯到古英语中的“ġēt”或“gēt”，它最初是一个副词，表示“已经”或“至今”。随着时间的推移，这个词的含义逐渐演变，并增加了“然而”和“仍然”的意味。\n\n在古英语中，“ġēt”通常用于表示时间上的延续或对比，类似于现代英语中的“already”或“still”。随着时间的推进，该词的含义变得更加宽泛，不仅限于时间上的对比，还用于表达转折或对比关系，类似于“but”或“however”。\n\n在现代英语中，“yet”作为副词，常用于表达尽管存在某种情况或事实，但某事仍然发生或存在，或者用于表达预期之外的事情已经发生。它包含了“还”、“然而”和“仍然”这些关键词所表达的含义。\n\n总结来说，“yet”的词源可以追溯到古英语的“ġēt”或“gēt”，它最初表示“已经”或“至今”，后来逐渐发展出“然而”和“仍然”的含义。",
+    "level": "A2",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 306,
+        "count": 257947
+      },
+      "google10k": {
+        "rank": 635
+      },
+      "google20k": {
+        "rank": 636
+      },
+      "norvig": {
+        "rank": 636,
+        "count": 123160529
+      },
+      "openepdRarity": 395.0,
+      "rank": 306,
+      "band": "1"
+    },
+    "lemma": "yet",
+    "family": "yet",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/yet.mp3",
+      "uk": "word/gb_ryan/yet.mp3",
+      "usV9": "word/us_alysa/yet.mp3",
+      "ukV9": "word/gb_scott/yet.mp3",
+      "cn": "cn/yet.mp3",
+      "shagua": "shagua/yet.mp3",
+      "splitUs": "split/us_aria/yet.mp3",
+      "splitUk": "split/gb_ryan/yet.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "yeti": {
@@ -1670,6 +3664,142 @@
           ]
         }
       ]
+    },
+    "display": "yield",
+    "bookCodes": [
+      "cet4",
+      "cet6",
+      "kew4500",
+      "jj-s-x3",
+      "jj-s-x4",
+      "pep-s-x1",
+      "re-5",
+      "zhiyu-b2"
+    ],
+    "bookLevels": [
+      "A2",
+      "B2",
+      "CET-4",
+      "CET-6",
+      "国家地理",
+      "高中选择性必修一",
+      "高中选择性必修三",
+      "高中选择性必修四"
+    ],
+    "meanings": [
+      {
+        "pos": "v.",
+        "zh": "出产；产生（作物、结果或利润）",
+        "en": "to produce a crop, result, or profit"
+      },
+      {
+        "pos": "v.",
+        "zh": "（产出、提供）产生/带来（如农作物、结果、利润）",
+        "en": "to produce or provide something (such as crops, results, or profit)"
+      },
+      {
+        "pos": "v.",
+        "zh": "（在压力/争论/武力下）让步；屈服；投降",
+        "en": "to give way or surrender, especially after pressure, debate, or force"
+      },
+      {
+        "pos": "v.",
+        "zh": "（道路交通）让行；让其他车辆先行",
+        "en": "to stop and allow other traffic to go first (used on roads)"
+      },
+      {
+        "pos": "n.",
+        "zh": "产量；产出（也指投资收益率）",
+        "en": "the amount produced; output (especially in farming, industry, or investing)"
+      },
+      {
+        "pos": "v.",
+        "zh": "生产；获利；屈服；让步",
+        "en": null
+      },
+      {
+        "pos": "n.",
+        "zh": "产量；利润",
+        "en": null
+      }
+    ],
+    "pos": [
+      "v.",
+      "n."
+    ],
+    "meaningZh": "出产；产生（作物、结果或利润）",
+    "meaningEn": "to produce a crop, result, or profit",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "jiːld",
+      "us": "jiːld"
+    },
+    "examples": [
+      {
+        "en": "These fields yield wheat every summer.",
+        "zh": "这些田地每年夏天都出产小麦。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Investment in agricultural research can yield substantial benefits for food security without expanding farmland.",
+        "zh": "对农业研究的投资可以在不扩大耕地的情况下，为粮食安全带来显著益处。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "This field yields excellent corn every year.",
+        "zh": "这块田每年都产出优质玉米。",
+        "source": "imsingee"
+      },
+      {
+        "en": "Hard work can yield good results over time.",
+        "zh": "努力工作随着时间可能会带来好结果。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "\"Yield\" 这个词源自 Middle English 的 \"gilden\"，后来演变成 \"yelden\"，最终形成了现代英语的 \"yield\"。这个词的词源可以追溯到古英语的 \"gieldan\"，意为 \"to pay\" 或 \"to render\"。随着时间的推移，\"yield\" 的含义逐渐扩展，包括了 \"to produce\"、\"to generate\"、\"to give forth\" 等意思。\n\n在英语中，\"yield\" 作为一个动词，有以下几个主要含义：\n\n1. 生产，出产：指土地、工厂、企业等产生或提供某种产品或收益。例如：\"The farm yields a rich harvest every year.\"（这个农场每年都产出丰富的作物。）\n\n2. 获利，收益：指在商业或金融交易中获得利润或收益。例如：\"The investment yielded a high return.\"（这项投资获得了很高的回报。）\n\n3. 屈服，让步：指在争论或对抗中放弃或承认失败。例如：\"After a long debate, he finally yielded to our demands.\"（经过长时间的辩论后，他最终向我们让步。）\n\n4. 让路，让位：指在交通中让其他车辆或行人通过。例如：\"The driver yielded to the pedestrian at the crosswalk.\"（司机在人行横道前让行给行人。）\n\n5. 产生，引起：指导致某种结果或反应。例如：\"The advertisement yielded a large number of inquiries.\"（这个广告引起了大量询问。）\n\n在不同的语境中，\"yield\" 可以用来表达上述含义中的任何一个。",
+    "level": "B2",
+    "topic": "nature",
+    "freq": {
+      "subtlex": {
+        "rank": 8788,
+        "count": 3059
+      },
+      "google10k": {
+        "rank": 4513
+      },
+      "google20k": {
+        "rank": 4557
+      },
+      "norvig": {
+        "rank": 4557,
+        "count": 15022494
+      },
+      "openepdRarity": 7755.0,
+      "rank": 8788,
+      "band": "4"
+    },
+    "lemma": "yield",
+    "family": "yield",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/yield.mp3",
+      "uk": "word/gb_ryan/yield.mp3",
+      "usV9": "word/us_alysa/yield.mp3",
+      "ukV9": "word/gb_scott/yield.mp3",
+      "cn": "cn/yield.mp3",
+      "shagua": "shagua/yield.mp3",
+      "splitUs": "split/us_aria/yield.mp3",
+      "splitUk": "split/gb_ryan/yield.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "yikes": {
@@ -1721,6 +3851,77 @@
       "spelling": "yo-yo",
       "uk": "ˈjəʊ-jəʊ",
       "us": "ˈjoʊ-joʊ"
+    }
+  },
+  "yog": {
+    "syllables": {
+      "spelling": "yog",
+      "uk": "jɒɡ",
+      "us": "jɒɡ"
+    },
+    "display": "yog",
+    "bookCodes": [
+      "mse-ket",
+      "mse-pet",
+      "zhiyu-c2"
+    ],
+    "bookLevels": [
+      "A2",
+      "B1",
+      "C2"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "（方言或罕用）瑜伽；也指一种印度教修行方式",
+        "en": "a rare or dialectal variant of yoga; also refers to a Hindu spiritual practice"
+      }
+    ],
+    "pos": [
+      "n."
+    ],
+    "meaningZh": "（方言或罕用）瑜伽；也指一种印度教修行方式",
+    "meaningEn": "a rare or dialectal variant of yoga; also refers to a Hindu spiritual practice",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "jɒɡ",
+      "us": "jɒɡ",
+      "g": "/jɒɡ/"
+    },
+    "examples": [
+      {
+        "en": "In some old texts, the word yog is used to refer to yoga.",
+        "zh": "在一些古老文本中，yog 一词被用来指瑜伽。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "The practice of yog, though uncommon in modern English, still appears in regional writings.",
+        "zh": "yog 这种修行方式在现代英语中虽不常见，但仍出现在地方性作品中。",
+        "role": "ext",
+        "source": "senses"
+      }
+    ],
+    "level": "C2",
+    "topic": "uncategorized",
+    "freq": {
+      "norvig": {
+        "rank": 96388,
+        "count": 105718
+      },
+      "rank": 96388,
+      "band": "5"
+    },
+    "lemma": "yog",
+    "family": "yog",
+    "familyRelation": "headword",
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "senses",
+      "syllables": "pyphen",
+      "examples": "senses"
     }
   },
   "yoga": {
@@ -1780,6 +3981,110 @@
           ]
         }
       ]
+    },
+    "display": "yoga",
+    "bookCodes": [
+      "mse-pet",
+      "kew1200",
+      "jj-j9a",
+      "pep-j8b-2026",
+      "zhiyu-a2"
+    ],
+    "bookLevels": [
+      "A1",
+      "A2",
+      "B1",
+      "初中九上",
+      "初中八下"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "瑜伽",
+        "en": "a system of exercises for the body and mind, often involving stretching and breathing control"
+      },
+      {
+        "pos": "n.",
+        "zh": "瑜伽：通过体式、呼吸与冥想来提升健康、柔韧性与内心平静的一种练习",
+        "en": "a practice that uses body postures, breathing, and meditation to improve health, flexibility, and mental calm"
+      }
+    ],
+    "pos": [
+      "n."
+    ],
+    "meaningZh": "瑜伽",
+    "meaningEn": "a system of exercises for the body and mind, often involving stretching and breathing control",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈjəʊɡə",
+      "us": "ˈjoʊɡə"
+    },
+    "examples": [
+      {
+        "en": "Mum does yoga in the morning.",
+        "zh": "妈妈早上练瑜伽。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Offering yoga classes in community centres may help residents manage stress and maintain flexibility.",
+        "zh": "在社区中心开设瑜伽课可能有助于居民缓解压力并保持身体柔韧。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "I do yoga twice a week to reduce stress.",
+        "zh": "我每周做两次瑜伽来减压。",
+        "source": "imsingee"
+      },
+      {
+        "en": "Yoga can help with flexibility and balance.",
+        "zh": "瑜伽有助于提升柔韧性和平衡感。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "yoga这个单词的词源：\n\n 起源：瑜伽（yoga）起源于印度，是一种追求“合一”的修行方式。其英文单词源自梵语yoga-s，字面意思是“联合，连接”（与至高精神相连），源自PIE词根yeug-“连接”。\n 词义演变：瑜伽一词的本意是“一致”、“结合”或“和谐”，与现代英语中“束缚”（YOKE）一词和拉丁词中“轭脉”、“牛轭”（JUGAL, JUGUM）都是同源词。它们都源于原始印欧语系的词根“YEUG”，意为联合、结合。\n 现代含义：在现代语境中，瑜伽（yoga）通常被理解为一种通过身体、心灵和精神的和谐统一，达到个体灵魂与宇宙灵魂结合的运动方式。\n\n综上所述，yoga这个单词的词源可以归纳为起源于印度梵语，本意是“联合，连接”，经过词义演变，现指一种追求身心和谐统一的修行或运动方式。",
+    "level": "A2",
+    "topic": "health",
+    "freq": {
+      "subtlex": {
+        "rank": 6439,
+        "count": 4906
+      },
+      "google10k": {
+        "rank": 4603
+      },
+      "google20k": {
+        "rank": 4648
+      },
+      "norvig": {
+        "rank": 4648,
+        "count": 14660956
+      },
+      "openepdRarity": 7292.0,
+      "rank": 6439,
+      "band": "4"
+    },
+    "lemma": "yoga",
+    "family": "yoga",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/yoga.mp3",
+      "uk": "word/gb_ryan/yoga.mp3",
+      "usV9": "word/us_alysa/yoga.mp3",
+      "ukV9": "word/gb_scott/yoga.mp3",
+      "cn": "cn/yoga.mp3",
+      "shagua": "shagua/yoga.mp3",
+      "splitUs": "split/us_aria/yoga.mp3",
+      "splitUk": "split/gb_ryan/yoga.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "yoghourt": {
@@ -1847,6 +4152,109 @@
           ]
         }
       ]
+    },
+    "display": "yoghurt",
+    "bookCodes": [
+      "gaokao",
+      "zhongkao",
+      "jj-s-b1",
+      "pu-3",
+      "zhiyu-a2"
+    ],
+    "bookLevels": [
+      "A2",
+      "初中",
+      "剑桥",
+      "高中",
+      "高中必修一"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "酸奶",
+        "en": "a thick, slightly sour food made from milk by adding bacteria"
+      },
+      {
+        "pos": "n.",
+        "zh": "酸奶；优格（用乳制品经益生菌发酵而成的浓稠食物，可原味或加味，也常用于烹饪）",
+        "en": "a thick, creamy food made by fermenting milk with helpful bacteria; it can be plain or flavored and is often eaten as a snack or used in cooking"
+      },
+      {
+        "pos": "n.",
+        "zh": "酸奶；酸乳",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n."
+    ],
+    "meaningZh": "酸奶",
+    "meaningEn": "a thick, slightly sour food made from milk by adding bacteria",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈjɒɡət",
+      "us": "ˈjoʊɡərt"
+    },
+    "examples": [
+      {
+        "en": "I eat yoghurt with fruit.",
+        "zh": "我吃酸奶配水果。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "She bought a large tub of plain yoghurt at the supermarket.",
+        "zh": "她在超市买了一大桶原味酸奶。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "I usually eat yoghurt with fruit for breakfast.",
+        "zh": "我通常早餐吃酸奶配水果。",
+        "source": "imsingee"
+      },
+      {
+        "en": "This soup tastes better with a spoonful of plain yoghurt on top.",
+        "zh": "这道汤上面加一勺原味酸奶更好吃。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "“Yogurt” 这个单词的词源可以追溯到土耳其语中的 “yoğurt” 或蒙古语中的 “iyogurt” 或 “joghurt”，这些词汇都源于古代中亚地区的游牧民族，特别是突厥人和蒙古人。这些民族长期依赖乳制品作为其主要食物来源，并发展出了多种处理和保存奶制品的技术。\n\n“Yoğurt” 这个词在土耳其语中指的是一种经过乳酸菌发酵的浓稠奶制品，即我们现在所说的“酸奶”或“酸乳”。这种奶制品的制作方法是将牛奶或羊奶加热后，冷却到一定的温度，然后加入含有乳酸菌的发酵剂，经过一段时间的发酵后，牛奶中的乳糖会被乳酸菌转化为乳酸，从而使奶制品变酸并变得浓稠。\n\n“Yogurt” 这个词在英语中的使用最早可以追溯到19世纪末或20世纪初，随着中亚地区文化的交流和贸易的发展，这种美味的发酵奶制品逐渐传播到世界各地，并受到人们的喜爱。在英语中，“yogurt” 通常被用作名词（n.），指代这种经过乳酸菌发酵的浓稠奶制品，即“酸奶”或“酸乳”。",
+    "level": "A2",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 22257,
+        "count": 686
+      },
+      "norvig": {
+        "rank": 41662,
+        "count": 455313
+      },
+      "openepdRarity": 31773.0,
+      "rank": 22257,
+      "band": "5"
+    },
+    "lemma": "yoghurt",
+    "family": "yoghurt",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/yoghurt.mp3",
+      "uk": "word/gb_ryan/yoghurt.mp3",
+      "usV9": "word/us_alysa/yoghurt.mp3",
+      "ukV9": "word/gb_scott/yoghurt.mp3",
+      "cn": "cn/yoghurt.mp3",
+      "shagua": "shagua/yoghurt.mp3",
+      "splitUs": "split/us_aria/yoghurt.mp3",
+      "splitUk": "split/gb_ryan/yoghurt.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "yogurt": {
@@ -1914,6 +4322,110 @@
           ]
         }
       ]
+    },
+    "display": "yogurt",
+    "bookCodes": [
+      "zhongkao",
+      "kew1200",
+      "pep-j7a-2024",
+      "zhiyu-a2"
+    ],
+    "bookLevels": [
+      "A1",
+      "A2",
+      "初中",
+      "初中七上"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "酸奶",
+        "en": "a thick, slightly sour food made from milk fermented with bacteria"
+      },
+      {
+        "pos": "n.",
+        "zh": "酸奶：用“益生菌”等细菌发酵牛奶制成的浓稠乳制品；可原味或加味食用。",
+        "en": "A thick, creamy food made by fermenting milk with friendly bacteria; often eaten plain or flavored."
+      },
+      {
+        "pos": "n.",
+        "zh": "酸奶；酵母乳",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n."
+    ],
+    "meaningZh": "酸奶",
+    "meaningEn": "a thick, slightly sour food made from milk fermented with bacteria",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈjɒɡət",
+      "us": "ˈjoʊɡərt"
+    },
+    "examples": [
+      {
+        "en": "I eat yogurt with fruit.",
+        "zh": "我吃酸奶配水果。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Plain yogurt can contribute to a balanced diet by providing protein and calcium without added sugar.",
+        "zh": "原味酸奶能提供蛋白质和钙，且不含添加糖，有助于实现均衡饮食。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "I eat yogurt with fruit for breakfast.",
+        "zh": "我早餐会吃酸奶配水果。",
+        "source": "imsingee"
+      },
+      {
+        "en": "This yogurt is plain, so I add a little honey.",
+        "zh": "这款酸奶是原味的，所以我加一点蜂蜜。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "Yogurt（酸奶；酵母乳）\n\n词源：Yogurt这个词起源于土耳其语中的“yoğurt”或“yogurma”，其本身源自蒙古语“yoğur”或“yökör”，意指“浓稠的”或“凝固的”。这一词汇描述了这种乳制品的稠厚和发酵特性。在土耳其和中亚地区，酸奶有着悠久的食用和制作历史，其作为食物和文化的重要组成部分逐渐传播至全球。随着欧洲与中亚的贸易往来，特别是通过丝绸之路，酸奶的制作技术和食用习惯逐渐传播到世界各地，并最终在英语中形成了“yogurt”这一词汇。",
+    "level": "A2",
+    "topic": "health",
+    "freq": {
+      "subtlex": {
+        "rank": 9110,
+        "count": 2874
+      },
+      "google20k": {
+        "rank": 18506
+      },
+      "norvig": {
+        "rank": 18506,
+        "count": 1832002
+      },
+      "openepdRarity": 15600.0,
+      "rank": 9110,
+      "band": "4"
+    },
+    "lemma": "yogurt",
+    "family": "yogurt",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/yogurt.mp3",
+      "uk": "word/gb_ryan/yogurt.mp3",
+      "usV9": "word/us_alysa/yogurt.mp3",
+      "ukV9": "word/gb_scott/yogurt.mp3",
+      "cn": "cn/yogurt.mp3",
+      "shagua": "shagua/yogurt.mp3",
+      "splitUs": "split/us_aria/yogurt.mp3",
+      "splitUk": "split/gb_ryan/yogurt.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "yoke": {
@@ -1995,6 +4507,122 @@
           ]
         }
       ]
+    },
+    "display": "yoke",
+    "bookCodes": [
+      "cet6",
+      "kew7200",
+      "zhiyu-b2"
+    ],
+    "bookLevels": [
+      "B1",
+      "B2",
+      "CET-6"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "轭；枷锁；束缚",
+        "en": "a wooden bar used to join two animals together, or a symbol of control and burden"
+      },
+      {
+        "pos": "n.",
+        "zh": "（尤指牛的）轭；套在两只役畜颈上的木架，用来把它们连在一起拉车或犁地。",
+        "en": "A wooden bar or frame used to join two animals (especially oxen) so they can pull a cart or plow together."
+      },
+      {
+        "pos": "n.",
+        "zh": "（比喻）枷锁；束缚；压迫性的统治或沉重的责任（常与 under the yoke of 连用）。",
+        "en": "A situation, system, or responsibility that controls you or feels oppressive (often used with “under the yoke of …”)."
+      },
+      {
+        "pos": "vt.",
+        "zh": "把……连接/结合起来；使……紧密合作。",
+        "en": "To join or link two things closely; to make people or groups work together."
+      },
+      {
+        "pos": "v.",
+        "zh": "给（役畜）套轭；（比喻）被迫受束缚、被捆绑在某种关系中。",
+        "en": "To put a yoke on animals; or (figuratively) to be forced into a controlling relationship."
+      },
+      {
+        "pos": "v.",
+        "zh": "上轭；使强行结合",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n.",
+      "vt.",
+      "v."
+    ],
+    "meaningZh": "轭；枷锁；束缚",
+    "meaningEn": "a wooden bar used to join two animals together, or a symbol of control and burden",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "jəʊk",
+      "us": "joʊk"
+    },
+    "examples": [
+      {
+        "en": "Oxen pulled the cart under a yoke.",
+        "zh": "牛在轭下拉着车。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Many communities struggled for generations to free themselves from the yoke of colonial rule.",
+        "zh": "许多群体为摆脱殖民统治的枷锁，进行了数代人的抗争。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "The farmer put a yoke on the oxen before plowing the field.",
+        "zh": "农夫在犁地前给两头牛套上了轭。",
+        "source": "imsingee"
+      },
+      {
+        "en": "In the museum, we saw an old yoke used for farming.",
+        "zh": "在博物馆里，我们看到了一副旧时务农用的轭。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "“Yoke”这个单词的词源可以追溯至古英语“gōc”或“geōc”，意为“连接两头牲畜的器具”，特别是用来将两头牛或马连接在一起的器具，用于农作或拉车。这个器具在古代是农业劳动中重要的装备，因为它可以将两头或更多的动物联结在一起，以便它们能够共同拉动重物或耕作。\n\n随着语言的演变，“yoke”的含义逐渐扩展，从具体的农具连接工具演变成了更抽象的概念，即“连接”或“联结”。进一步地，这个词汇也被用来比喻性地描述任何形式的连接或联结，特别是在束缚或限制方面的意义，如“枷锁”或“束缚”。\n\n在名词“yoke”的这些含义中，“轭”是一个具体的应用实例，指的是连接两匹马或牛并允许它们拉车的器具；“枷锁”和“束缚”则是该词在比喻意义上的延伸，指的是任何形式的限制或约束。",
+    "level": "B2",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 24447,
+        "count": 585
+      },
+      "norvig": {
+        "rank": 25326,
+        "count": 1068387
+      },
+      "openepdRarity": 29107.0,
+      "rank": 24447,
+      "band": "5"
+    },
+    "lemma": "yoke",
+    "family": "yoke",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/yoke.mp3",
+      "uk": "word/gb_ryan/yoke.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/yoke.mp3",
+      "shagua": "shagua/yoke.mp3",
+      "splitUs": "split/us_aria/yoke.mp3",
+      "splitUk": "split/gb_ryan/yoke.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "yokel": {
@@ -2068,6 +4696,105 @@
           ]
         }
       ]
+    },
+    "display": "yolk",
+    "bookCodes": [
+      "cet6",
+      "kew7200",
+      "zhiyu-a2"
+    ],
+    "bookLevels": [
+      "A2",
+      "B1",
+      "CET-6"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "蛋黄",
+        "en": "the yellow part of an egg"
+      },
+      {
+        "pos": "n.",
+        "zh": "蛋黄；鸡蛋（或其他禽蛋）里黄色/橙色的部分，富含脂肪和营养，用来滋养胚胎，也常用于烹饪。",
+        "en": "The yellow (or orange) part inside an egg, rich in fat and nutrients, that feeds a developing chick or is used in cooking."
+      },
+      {
+        "pos": "n.",
+        "zh": "蛋黄；卵黄",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n."
+    ],
+    "meaningZh": "蛋黄",
+    "meaningEn": "the yellow part of an egg",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "jəʊk",
+      "us": "joʊk"
+    },
+    "examples": [
+      {
+        "en": "The yolk is rich and yellow.",
+        "zh": "蛋黄营养丰富，呈黄色。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Separate the yolk from the white before beating the eggs.",
+        "zh": "打蛋前先把蛋黄和蛋清分开。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "Separate the yolk from the egg white before you whisk it.",
+        "zh": "把蛋黄和蛋清分开，再开始搅打。",
+        "source": "imsingee"
+      },
+      {
+        "en": "The recipe calls for two egg yolks to make the sauce richer.",
+        "zh": "这个食谱需要两颗蛋黄，让酱汁更浓郁。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "“Yolk” 词源\n\n“Yolk” 一词源自古英语 “geoluc” 或 “geoluca”，这又可以追溯到古诺斯语（Old Norse）中的 “gjólk”，意为“蛋黄”。在中世纪，随着英语和其他日耳曼语言的发展，“gjólk” 通过音韵和形态变化，最终演变成了现代的“yolk”。这个单词在现代英语中特指鸟蛋或某些卵生动物蛋中的黄色部分，即“蛋黄”或“卵黄”。\n\n关键词：yolk、蛋黄、卵黄、古英语、古诺斯语、gjólk",
+    "level": "A2",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 25929,
+        "count": 529
+      },
+      "norvig": {
+        "rank": 41854,
+        "count": 451960
+      },
+      "openepdRarity": 30733.0,
+      "rank": 25929,
+      "band": "5"
+    },
+    "lemma": "yolk",
+    "family": "yolk",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/yolk.mp3",
+      "uk": "word/gb_ryan/yolk.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/yolk.mp3",
+      "shagua": "shagua/yolk.mp3",
+      "splitUs": "split/us_aria/yolk.mp3",
+      "splitUk": "split/gb_ryan/yolk.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "york": {
@@ -2127,6 +4854,131 @@
           ]
         }
       ]
+    },
+    "display": "you",
+    "bookCodes": [
+      "gaokao",
+      "zhongkao",
+      "mse-ket",
+      "mse-pet",
+      "jj-s3b",
+      "jj-y1a",
+      "jj-y3a",
+      "jt-g3a-2024",
+      "zhiyu-a1"
+    ],
+    "bookLevels": [
+      "A1",
+      "A2",
+      "B1",
+      "初中",
+      "小学一上",
+      "小学三上",
+      "小学三下",
+      "高中"
+    ],
+    "meanings": [
+      {
+        "pos": "pron.",
+        "zh": "你，你们",
+        "en": "the person or people being spoken to"
+      },
+      {
+        "pos": "pron.",
+        "zh": "你；你们（指正在被说话的人，可作主语或宾语）",
+        "en": "the person or people being spoken to (used as the subject or object of a verb)"
+      },
+      {
+        "pos": "pron.",
+        "zh": "泛指“人们/任何人”（用来谈一般情况、常见规律）",
+        "en": "people in general; anyone (used to talk about what usually happens)"
+      },
+      {
+        "pos": "pron.",
+        "zh": "你；你们",
+        "en": null
+      }
+    ],
+    "pos": [
+      "pron."
+    ],
+    "meaningZh": "你，你们",
+    "meaningEn": "the person or people being spoken to",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "juː",
+      "us": "juː"
+    },
+    "syllableTypes": [
+      "vowel-team"
+    ],
+    "syllablePattern": "vowel-team",
+    "examples": [
+      {
+        "en": "You are my best friend.",
+        "zh": "你是我最好的朋友。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "If you want to improve your English, you should practice every day.",
+        "zh": "如果你想提高英语，你应该每天练习。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "I’ll call you later.",
+        "zh": "我晚点给你打电话。",
+        "source": "imsingee"
+      },
+      {
+        "en": "In New York, you can get food at any hour.",
+        "zh": "在纽约，你随时都能买到吃的。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "You 这个单词的词源可以追溯到古英语中的第二人称单数代词 \"ġeō\" 和第二人称复数代词 \"ġē\"。这两个代词在发展过程中逐渐演变成了现代英语中的 \"you\"。在古英语中，\"ġeō\" 和 \"ġē\" 分别用于指代单个的第二人称个体和多个的第二人称个体，即“你”和“你们”。\n\n在语音演变中，古英语中的 \"ġ\" 音（代表一个浊化的g音）在后来的英语中逐渐消失或弱化，而 \"eō\" 和 \"ē\" 则演变成了现代英语中的 \"you\"。此外，\"you\" 这个词作为代词，在语法上一直保持着其作为第二人称单数或复数的用法，用于指代对话中的另一方或另一方们。\n\n因此，当我们说 \"you\" 这个单词时，它不仅是一个代词，用于指代“你”或“你们”，而且其词源可以追溯到古英语中的 \"ġeō\" 和 \"ġē\"，这两个代词在语音和语法上的演变最终形成了现代英语中的 \"you\"。",
+    "level": "A1",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 1,
+        "count": 28787591
+      },
+      "google10k": {
+        "rank": 15
+      },
+      "google20k": {
+        "rank": 15
+      },
+      "norvig": {
+        "rank": 15,
+        "count": 2996181025
+      },
+      "openepdRarity": 13.0,
+      "rank": 1,
+      "band": "1"
+    },
+    "lemma": "you",
+    "family": "you",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/you.mp3",
+      "uk": "word/gb_ryan/you.mp3",
+      "usV9": "word/us_alysa/you.mp3",
+      "ukV9": "word/gb_scott/you.mp3",
+      "cn": "cn/you.mp3",
+      "shagua": "shagua/you.mp3",
+      "splitUs": "split/us_aria/you.mp3",
+      "splitUk": "split/gb_ryan/you.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "bank_dictionary",
+      "examples": "senses"
     }
   },
   "you'd": {
@@ -2176,12 +5028,214 @@
       "spelling": "you're",
       "uk": "jʊə(r)",
       "us": "jʊr"
+    },
+    "pronunciation": {
+      "phonemes": [
+        {
+          "symbol": "j",
+          "audio": "phonemes/43.mp3",
+          "letterIndexes": [
+            0
+          ]
+        },
+        {
+          "symbol": "ʊ",
+          "audio": "phonemes/122.mp3",
+          "letterIndexes": [
+            1,
+            2
+          ]
+        },
+        {
+          "symbol": "ə",
+          "audio": "phonemes/119.mp3",
+          "letterIndexes": [
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    "display": "you're",
+    "bookCodes": [
+      "od-5"
+    ],
+    "bookLevels": [
+      "牛津"
+    ],
+    "meanings": [
+      {
+        "pos": "contraction",
+        "zh": "你是；你们是（you are 的缩写）",
+        "en": "short form of 'you are'"
+      },
+      {
+        "pos": "other",
+        "zh": "“you are”的缩写，用在形容词、名词或动词-ing形式前。",
+        "en": "Contraction of “you are,” used before adjectives, nouns, and -ing forms."
+      },
+      {
+        "pos": "phrase.",
+        "zh": "你是；你们是(you are 的缩写)",
+        "en": null
+      }
+    ],
+    "pos": [
+      "contraction",
+      "other",
+      "phrase."
+    ],
+    "meaningZh": "你是；你们是（you are 的缩写）",
+    "meaningEn": "short form of 'you are'",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "jʊə(r)",
+      "us": "jʊr"
+    },
+    "examples": [
+      {
+        "en": "You're my best friend.",
+        "zh": "你是我最好的朋友。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "You’re right about the answer.",
+        "zh": "你关于这个答案是对的。",
+        "source": "imsingee"
+      },
+      {
+        "en": "I think you’re a great teammate.",
+        "zh": "我觉得你是个很棒的队友。",
+        "source": "imsingee"
+      },
+      {
+        "en": "I know you are a good person.",
+        "zh": "我知道你是一个好人。",
+        "source": "superwords"
+      }
+    ],
+    "story": "\"You're\" 是 \"you are\" 的缩写形式，它并没有一个独立的词源，因为它是基于英语中的两个常用词 \"you\" 和 \"are\" 结合而成的。\n\n\"You\" 是一个第二人称代词，用于指代一个或多个听者或读者。这个词的词源可以追溯到古英语 \"ġe\"，它是古诺斯语 \"þū\" 的同源词，而 \"þū\" 又源自原始日耳曼语的 þū。\n\n\"Are\" 是动词 \"be\" 的现在时第三人称复数形式（在现代英语中，它也被用作第二人称单数的形式），用于表示存在或状态。这个词的词源同样可以追溯到古英语 \"ear(n)\"，它是从原始日耳曼语的 esarun 演变而来的。\n\n当 \"you\" 和 \"are\" 结合在一起时，它们形成了 \"you are\"，用来表示“你是”或“你们是”的意思。后来，为了简化书写和发音，人们开始使用缩写 \"you're\" 来代替 \"you are\"。\n\n因此，\"you're\" 的词源并不是独立的，而是基于 \"you\" 和 \"are\" 这两个词的结合和缩写。在这个短语中，“你是”和“你们是”是 \"you're\" 所表达的完整意思的关键词。",
+    "level": "A1",
+    "topic": "daily",
+    "freq": {
+      "openepdRarity": 181.0,
+      "rank": null,
+      "band": "unranked"
+    },
+    "lemma": "you're",
+    "family": "you're",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/you're__2200539.mp3",
+      "uk": "word/gb_ryan/you're__2200539.mp3",
+      "usV9": "word/us_alysa/you're__2200539.mp3",
+      "ukV9": "word/gb_scott/you're__2200539.mp3",
+      "cn": "cn/you're__2200539.mp3",
+      "shagua": null,
+      "splitUs": null,
+      "splitUk": null
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "you're welcome": {
     "pronunciation": {
       "wordAudio": "word/you're welcome.mp3",
       "slowAudio": "split/you're welcome.mp3"
+    },
+    "display": "you're welcome",
+    "bookCodes": [
+      "jj-y5a",
+      "jt-g3a-2024",
+      "pep-j7a-2024",
+      "xsw-2",
+      "zhiyu-a1"
+    ],
+    "bookLevels": [
+      "A1",
+      "初中七上",
+      "剑桥",
+      "小学三上",
+      "小学五上"
+    ],
+    "meanings": [
+      {
+        "pos": "phrase",
+        "zh": "对别人说“谢谢”时的礼貌回应，表示“不客气/不用谢/举手之劳”。",
+        "en": "A polite reply meaning “it was no trouble” after someone says “thank you.”"
+      },
+      {
+        "pos": "phrase",
+        "zh": "友好地表示允许或邀请对方做某事。",
+        "en": "A friendly way to say someone is allowed or invited to do something."
+      },
+      {
+        "pos": "phrase.",
+        "zh": "不用客气！ / 不用谢！",
+        "en": null
+      }
+    ],
+    "pos": [
+      "phrase",
+      "phrase."
+    ],
+    "meaningZh": "对别人说“谢谢”时的礼貌回应，表示“不客气/不用谢/举手之劳”。",
+    "meaningEn": "A polite reply meaning “it was no trouble” after someone says “thank you.”",
+    "meaningEnSource": "imsingee",
+    "phonetic": {
+      "uk": "jʊə ˈwelkəm",
+      "us": "jʊr ˈwelkəm"
+    },
+    "examples": [
+      {
+        "en": "“Thanks for your help.” “You're welcome.”",
+        "zh": "“谢谢你的帮助。”“不客气。”",
+        "source": "imsingee"
+      },
+      {
+        "en": "“Thank you for the ride!” “You're welcome—happy to help.”",
+        "zh": "“谢谢你载我一程！”“不用谢——很乐意帮忙。”",
+        "source": "imsingee"
+      },
+      {
+        "en": "You're welcome to join us for dinner.",
+        "zh": "欢迎你和我们一起吃晚饭。",
+        "source": "imsingee"
+      },
+      {
+        "en": "You're welcome to ask questions anytime.",
+        "zh": "你随时都可以提问。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "You're welcome! 这个表达的字面意思直译为“你是受欢迎的！”但在日常交流中，它通常用作对他人表示感谢的回应，表示“不用客气！”或“不用谢！”。\n\n词源分析：\n\n1. You're：这是“you are”的缩写形式，在英语中用来指代对方。\n2. welcome：这个词源自中古英语的“welcomen”，而“welcomen”又来自古英语的“willcuman”，由“will”和“cuman”两个词组合而成。“Will”在古英语中表示意愿、欲望或意志，“cuman”则是“come”的动词原形，意为“来”。因此，“welcomen”最初的意思可能是“带着意愿来的人”，即“受欢迎的人”。随着时间的推移，这个词的含义逐渐演变为对来访者或接受帮助者的热情款待或友好接待，进而演化为对感谢的回应。\n\nPhrase（短语）：\n\n在“You're welcome!”这个表达中，“phrase”指的是这个完整的句子或表达，它是一个固定搭配，用于表达一种礼貌的、友好的回应，而不是一个可以拆分成独立单词并分别解释的简单短语。这个短语在英语交流中非常常见，特别是在对他人表示感谢的情境中。\n\n关键词：\n\n You're welcome!：完整的表达，用于回应感谢。\n 词源：探讨单词或短语的历史和演变。\n Phrase：固定搭配或句子，用于表达特定含义。\n 不用客气！ / 不用谢！：这两个表达是“You're welcome!”在中文中的常见翻译，用于传达相同的礼貌和友好态度。",
+    "freq": {
+      "rank": null,
+      "band": "phrase"
+    },
+    "audio": {
+      "us": "word/us_aria/You're welcome__2200437.mp3",
+      "uk": "word/gb_ryan/You're welcome__2200437.mp3",
+      "usV9": "word/us_alysa/You're welcome__2200437.mp3",
+      "ukV9": "word/gb_scott/You're welcome__2200437.mp3",
+      "cn": "cn/You're welcome__2200437.mp3",
+      "shagua": null,
+      "splitUs": "split/us_aria/You're welcome__2200437.mp3",
+      "splitUk": "split/gb_ryan/You're welcome__2200437.mp3"
+    },
+    "provenance": {
+      "meaning": "imsingee",
+      "meaningEn": "imsingee",
+      "pos": "imsingee",
+      "phonetic": "superwords",
+      "examples": "imsingee"
     }
   },
   "you're…": {
@@ -2326,6 +5380,223 @@
           ]
         }
       ]
+    },
+    "display": "young",
+    "bookCodes": [
+      "gaokao",
+      "zhongkao",
+      "mse-ket",
+      "mse-pet",
+      "kew1200",
+      "jj-s6a",
+      "jj-y1b",
+      "jj-y5a",
+      "jt-g6a-2027",
+      "pep-g5a-2026",
+      "od-1",
+      "od-f",
+      "pu-1",
+      "zhiyu-a1"
+    ],
+    "bookLevels": [
+      "A1",
+      "A2",
+      "B1",
+      "初中",
+      "剑桥",
+      "小学一下",
+      "小学五上",
+      "小学六上",
+      "牛津",
+      "高中"
+    ],
+    "meanings": [
+      {
+        "pos": "adj.",
+        "zh": "年轻的；幼小的",
+        "en": "not old; in the early years of life"
+      },
+      {
+        "pos": "adj.",
+        "zh": "年纪小的；年轻的；不老的",
+        "en": "having lived for only a short time; not old"
+      },
+      {
+        "pos": "adj.",
+        "zh": "（过程/阶段）初期的；新出现的；发展早期的",
+        "en": "new or early in a process, stage, or development"
+      },
+      {
+        "pos": "n.",
+        "zh": "（统称）年轻人；青年群体",
+        "en": "young people as a group"
+      },
+      {
+        "pos": "adj.",
+        "zh": "年轻的；年幼的",
+        "en": null
+      }
+    ],
+    "pos": [
+      "adj.",
+      "n."
+    ],
+    "meaningZh": "年轻的；幼小的",
+    "meaningEn": "not old; in the early years of life",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "jʌŋ",
+      "us": "jʌŋ"
+    },
+    "syllableTypes": [
+      "vowel-team"
+    ],
+    "syllablePattern": "vowel-team",
+    "examples": [
+      {
+        "en": "The young cat plays with yarn.",
+        "zh": "这只小猫在玩毛线。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Young people need affordable housing and stable employment to build independent lives in large cities.",
+        "zh": "年轻人需要负担得起的住房和稳定的工作，才能在大城市独立生活。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "She is still very young.",
+        "zh": "她还很年轻。",
+        "source": "imsingee"
+      },
+      {
+        "en": "Young children learn languages quickly.",
+        "zh": "年幼的孩子学语言很快。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "词源解析：\n\n\"Young\" 这个单词的词源可以追溯到古英语 \"geong\" 或 \"iung\"，它们都是形容词 \"jung\" 的变体，意为“年轻的”或“年幼的”。这个词源于原始日耳曼语 jungaz（年轻的，年轻的动物），并且与德语 \"jung\"、荷兰语 \"jong\"、瑞典语 \"ung\" 和丹麦语 \"ung\" 有直接的同源关系。这些语言中的形式都保留了相似的含义和发音。\n\n在“adj. 年轻的；年幼的”这个定义中，关键词是“年轻”和“年幼”，这两个词都直接对应了“young”的基本含义。\n\n因此，对于“young”的词源解析，关键词是：“年轻”、“年幼”、“geong/iung”、“jungaz”。",
+    "level": "A1",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 375,
+        "count": 194810
+      },
+      "google10k": {
+        "rank": 570
+      },
+      "google20k": {
+        "rank": 571
+      },
+      "norvig": {
+        "rank": 571,
+        "count": 136341684
+      },
+      "openepdRarity": 549.0,
+      "rank": 375,
+      "band": "1"
+    },
+    "lemma": "young",
+    "family": "young",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/young.mp3",
+      "uk": "word/gb_ryan/young.mp3",
+      "usV9": "word/us_alysa/young.mp3",
+      "ukV9": "word/gb_scott/young.mp3",
+      "cn": "cn/young.mp3",
+      "shagua": "shagua/young.mp3",
+      "splitUs": "split/us_aria/young.mp3",
+      "splitUk": "split/gb_ryan/young.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
+    }
+  },
+  "young and old": {
+    "display": "young and old",
+    "bookCodes": [
+      "pep-j9a-2026"
+    ],
+    "bookLevels": [
+      "初中九上"
+    ],
+    "meanings": [
+      {
+        "pos": "phrase",
+        "zh": "各个年龄段的人；老少皆宜（或老少皆在其中）",
+        "en": "people of every age; both younger and older people"
+      },
+      {
+        "pos": "phrase",
+        "zh": "用于强调年轻人和年长者在想法或行为上的对比",
+        "en": "used to emphasize a contrast between the ways younger and older people think or behave"
+      },
+      {
+        "pos": null,
+        "zh": "老老少少",
+        "en": null
+      }
+    ],
+    "pos": [
+      "phrase"
+    ],
+    "meaningZh": "各个年龄段的人；老少皆宜（或老少皆在其中）",
+    "meaningEn": "people of every age; both younger and older people",
+    "meaningEnSource": "imsingee",
+    "phonetic": {
+      "uk": "jʌŋ ənd əʊld",
+      "us": "jʌŋ ənd oʊld"
+    },
+    "examples": [
+      {
+        "en": "The festival attracts young and old from the whole city.",
+        "zh": "这个节日吸引了全城的老少。",
+        "source": "imsingee"
+      },
+      {
+        "en": "The story is simple enough for young and old to enjoy.",
+        "zh": "这个故事简单易懂，老少都能欣赏。",
+        "source": "imsingee"
+      },
+      {
+        "en": "Young and old often disagree about what counts as “good music.”",
+        "zh": "年轻人和年长者常常在什么算“好音乐”上意见不同。",
+        "source": "imsingee"
+      },
+      {
+        "en": "The program brings young and old together to learn from each other.",
+        "zh": "这个项目让年轻人与年长者走到一起，互相学习。",
+        "source": "imsingee"
+      }
+    ],
+    "freq": {
+      "rank": null,
+      "band": "phrase"
+    },
+    "audio": {
+      "us": "word/us_aria/young and old.mp3",
+      "uk": "word/gb_ryan/young and old.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/young and old.mp3",
+      "shagua": null,
+      "splitUs": "split/us_aria/young and old.mp3",
+      "splitUk": "split/gb_ryan/young and old.mp3"
+    },
+    "provenance": {
+      "meaning": "imsingee",
+      "meaningEn": "imsingee",
+      "pos": "imsingee",
+      "phonetic": "superwords",
+      "examples": "imsingee"
     }
   },
   "younger": {
@@ -2406,6 +5677,119 @@
           ]
         }
       ]
+    },
+    "display": "younger",
+    "bookCodes": [
+      "pu-2",
+      "zhiyu-a2"
+    ],
+    "bookLevels": [
+      "A2",
+      "剑桥"
+    ],
+    "meanings": [
+      {
+        "pos": "adj.",
+        "zh": "较年轻的；年纪更小的",
+        "en": "comparative of young; having a lower age than someone else"
+      },
+      {
+        "pos": "adj.",
+        "zh": "（young 的比较级）比另一个人或事物年纪更小；更年轻。",
+        "en": "(Comparative form of “young”) having lived for a shorter time than someone or something else; not as old."
+      },
+      {
+        "pos": "adj.",
+        "zh": "（也可指事物）时间上更新、更近；较新的。",
+        "en": "more recent or newer in time than something else (often used with things, not only people)."
+      },
+      {
+        "pos": "adj.",
+        "zh": "更年轻的；更年幼的；“young”的比较级",
+        "en": null
+      }
+    ],
+    "pos": [
+      "adj."
+    ],
+    "meaningZh": "较年轻的；年纪更小的",
+    "meaningEn": "comparative of young; having a lower age than someone else",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈjʌŋɡə(r)",
+      "us": "ˈjʌŋɡər"
+    },
+    "syllableTypes": [
+      "vowel-team",
+      "r-controlled"
+    ],
+    "syllablePattern": "vowel-team+r-controlled",
+    "examples": [
+      {
+        "en": "My younger sister is still in primary school.",
+        "zh": "我妹妹还在上小学。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "He looks younger than his brother, although he is actually older.",
+        "zh": "他看起来比他哥哥年轻，尽管他实际上年纪更大。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "My younger sister is in high school.",
+        "zh": "我妹妹（更小的那个）在读高中。",
+        "source": "imsingee"
+      },
+      {
+        "en": "This is the younger of the two children.",
+        "zh": "这是两个孩子中更小的那个。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "“younger” 的词源可以追溯到古英语的 “iungere” 或 “geongera”，这两者都是形容词 “geong” 或 “iung” 的比较级形式，而 “geong” 或 “iung” 则来自原始日耳曼语 jungaz，表示“年轻的、年轻的动物”。这一词根与古高地德语的 “jung”，古诺尔斯语的 “ungr”，以及现代荷兰语的 “jong” 和现代德语的 “jung” 都有关联。\n\n在这个词源中，关键词包括：\n\n1. 原始日耳曼语 jungaz：这是“younger”及其相关词汇的共同词根，表示“年轻的”。\n2. 比较级：在古英语中，“younger” 是 “young” 的比较级形式，用来描述在某个集合或类别中相对更年轻的人或物。\n3. 形容词：“younger” 是一个形容词，用于描述年龄、状态或发展阶段的相对性。\n\n综上所述，“younger” 的词源强调了其作为“young”的比较级形式，用于描述在年龄或状态上更为年轻的人或物。",
+    "level": "A2",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 2015,
+        "count": 22961
+      },
+      "google10k": {
+        "rank": 5366
+      },
+      "google20k": {
+        "rank": 5422
+      },
+      "norvig": {
+        "rank": 5422,
+        "count": 11971094
+      },
+      "openepdRarity": 3192.0,
+      "rank": 2015,
+      "band": "2"
+    },
+    "lemma": "young",
+    "family": "young",
+    "familyRelation": "inflection",
+    "audio": {
+      "us": "word/us_aria/younger.mp3",
+      "uk": "word/gb_ryan/younger.mp3",
+      "usV9": "word/us_alysa/younger.mp3",
+      "ukV9": "word/gb_scott/younger.mp3",
+      "cn": "cn/younger.mp3",
+      "shagua": null,
+      "splitUs": "split/us_aria/younger.mp3",
+      "splitUk": "split/gb_ryan/younger.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "bank_dictionary",
+      "examples": "senses"
     }
   },
   "youngest": {
@@ -2413,6 +5797,152 @@
       "spelling": "youn-gest",
       "uk": "ˈjʌŋ-ɡɪst",
       "us": "ˈjʌŋ-ɡist"
+    },
+    "pronunciation": {
+      "phonemes": [
+        {
+          "symbol": "j",
+          "audio": "phonemes/43.mp3",
+          "letterIndexes": [
+            0
+          ]
+        },
+        {
+          "symbol": "ʌ",
+          "audio": "phonemes/123.mp3",
+          "letterIndexes": [
+            1,
+            2
+          ]
+        },
+        {
+          "symbol": "ŋ",
+          "audio": "phonemes/117.mp3",
+          "letterIndexes": [
+            3,
+            4
+          ]
+        },
+        {
+          "symbol": "z",
+          "audio": "phonemes/112.mp3",
+          "letterIndexes": [
+            5,
+            6
+          ]
+        },
+        {
+          "symbol": "t",
+          "audio": "phonemes/95.mp3",
+          "letterIndexes": [
+            7
+          ]
+        }
+      ]
+    },
+    "display": "youngest",
+    "bookCodes": [
+      "pu-2"
+    ],
+    "bookLevels": [
+      "剑桥"
+    ],
+    "meanings": [
+      {
+        "pos": "adj.",
+        "zh": "最年轻的；最小的",
+        "en": "superlative of young: having the least age among a group"
+      },
+      {
+        "pos": "adj.",
+        "zh": "最年轻的；（在一组人中）年龄最小的；最小的（young 的最高级）",
+        "en": "Having the least age; the most recently born among a group (superlative of “young”)."
+      },
+      {
+        "pos": "n.",
+        "zh": "（一群人中）最年轻的人；最小者",
+        "en": "The person who is least old in a group."
+      },
+      {
+        "pos": "adj.",
+        "zh": "最年轻的；最年幼的；“young”的最高级",
+        "en": null
+      }
+    ],
+    "pos": [
+      "adj.",
+      "n."
+    ],
+    "meaningZh": "最年轻的；最小的",
+    "meaningEn": "superlative of young: having the least age among a group",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈjʌŋɡɪst",
+      "us": "ˈjʌŋɡist"
+    },
+    "examples": [
+      {
+        "en": "She is the youngest child in the family.",
+        "zh": "她是家里最小的孩子。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Among all the candidates, he was the youngest and had the least experience.",
+        "zh": "在所有候选人中，他最年轻，经验也最少。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "I’m the youngest of three sisters.",
+        "zh": "我是三姐妹中最小的。",
+        "source": "imsingee"
+      },
+      {
+        "en": "The youngest was only five years old.",
+        "zh": "最小的才五岁。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "\"youngest\" 的词源解析：\n\n“youngest”这个单词的词源可以追溯到古英语“iungest”，它来自于形容词“iung”（年轻的，年轻的）加上表示最高级的后缀“-est”。这里的关键词包括：\n\n1. iung：这是古英语中表示“年轻的”的形容词，与现代英语的“young”相对应。\n2. -est：这是古英语中表示最高级的后缀，与现代英语中的“-est”相对应，用于形成形容词和副词的最高级形式。\n\n因此，“youngest”作为“young”的最高级形式，表示“最年轻的”或“最年幼的”。",
+    "level": "A2",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 6307,
+        "count": 5033
+      },
+      "google20k": {
+        "rank": 13557
+      },
+      "norvig": {
+        "rank": 13557,
+        "count": 3111198
+      },
+      "openepdRarity": 9065.0,
+      "rank": 6307,
+      "band": "4"
+    },
+    "lemma": "young",
+    "family": "young",
+    "familyRelation": "inflection",
+    "audio": {
+      "us": "word/us_aria/youngest.mp3",
+      "uk": "word/gb_ryan/youngest.mp3",
+      "usV9": "word/us_alysa/youngest.mp3",
+      "ukV9": "word/gb_scott/youngest.mp3",
+      "cn": "cn/youngest.mp3",
+      "shagua": null,
+      "splitUs": "split/us_aria/youngest.mp3",
+      "splitUk": "split/gb_ryan/youngest.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "youngster": {
@@ -2483,6 +6013,105 @@
           ]
         }
       ]
+    },
+    "display": "youngster",
+    "bookCodes": [
+      "cet4",
+      "cet6",
+      "zhiyu-b2"
+    ],
+    "bookLevels": [
+      "B2",
+      "CET-4",
+      "CET-6"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "孩子；年轻人",
+        "en": "A child or young person."
+      },
+      {
+        "pos": "n.",
+        "zh": "年轻人；小孩或青少年（常用于非正式语境，有时带点调侃）",
+        "en": "a young person; a child or teenager (often used in an informal or slightly humorous way)"
+      },
+      {
+        "pos": "n.",
+        "zh": "年轻人；小伙子",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n."
+    ],
+    "meaningZh": "孩子；年轻人",
+    "meaningEn": "A child or young person.",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈjʌŋstə(r)",
+      "us": "ˈjʌŋstər"
+    },
+    "examples": [
+      {
+        "en": "A cheerful youngster helped me pick up the apples.",
+        "zh": "一个开朗的孩子帮我捡起了那些苹果。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Community sports programmes give youngsters opportunities to develop teamwork skills and build friendships outside school.",
+        "zh": "社区体育项目让青少年有机会培养团队协作能力，并在校外建立友谊。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "When I was a youngster, I played outside until dark.",
+        "zh": "我小时候，经常在外面玩到天黑。",
+        "source": "imsingee"
+      },
+      {
+        "en": "The camp is designed for youngsters aged 8 to 14.",
+        "zh": "这个夏令营是为8到14岁的孩子设计的。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "\"Youngster\" 这个单词的词源可以追溯到两个主要的组成部分：“young” 和 “-ster”。\n\n1. Young：这个词来自古英语的 “geong” 或 “iung”，表示“年轻的”或“年幼的”。它源自原始日耳曼语的 jungaz，与德语中的 “jung” 和荷兰语中的 “jong” 有共同的词源。\n2. -ster：这个后缀在英语中通常用于构成名词，表示某类人或物。虽然“-ster” 本身没有明确的词源意义，但它在英语中经常用于构成表示人的名词，尤其是当与形容词结合使用时。例如，“gangster”（匪徒）和“minxter”（顽皮的女孩）都使用了“-ster” 这个后缀。\n\n将这两个部分结合起来，“youngster” 就形成了一个名词，用于描述“年轻人”或“小伙子”。这里的关键词是“young”（年轻的）和“ster”（用于构成名词的后缀），它们共同构成了“youngster”的词源和含义。",
+    "level": "B2",
+    "topic": "society",
+    "freq": {
+      "subtlex": {
+        "rank": 15564,
+        "count": 1246
+      },
+      "norvig": {
+        "rank": 37423,
+        "count": 549722
+      },
+      "openepdRarity": 23839.0,
+      "rank": 15564,
+      "band": "5"
+    },
+    "lemma": "youngster",
+    "family": "youngster",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/youngster.mp3",
+      "uk": "word/gb_ryan/youngster.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/youngster.mp3",
+      "shagua": "shagua/youngster.mp3",
+      "splitUs": "split/us_aria/youngster.mp3",
+      "splitUk": "split/gb_ryan/youngster.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "your": {
@@ -2520,6 +6149,123 @@
           ]
         }
       ]
+    },
+    "display": "your",
+    "bookCodes": [
+      "gaokao",
+      "zhongkao",
+      "mse-ket",
+      "mse-pet",
+      "jj-s4a",
+      "jj-y1a",
+      "jj-y4a",
+      "jt-g3a-2024",
+      "zhiyu-a1"
+    ],
+    "bookLevels": [
+      "A1",
+      "A2",
+      "B1",
+      "初中",
+      "小学一上",
+      "小学三上",
+      "小学四上",
+      "高中"
+    ],
+    "meanings": [
+      {
+        "pos": "adj.",
+        "zh": "你的；你们的",
+        "en": "belonging to or connected with the person or people you are speaking to"
+      },
+      {
+        "pos": "det.",
+        "zh": "你的；用于名词前，表示某物属于你或与你有关。",
+        "en": "Belonging to or related to you; used before a noun to show that something is yours."
+      }
+    ],
+    "pos": [
+      "adj.",
+      "det.",
+      "pron."
+    ],
+    "meaningZh": "你的；你们的",
+    "meaningEn": "belonging to or connected with the person or people you are speaking to",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "jɔː(r)",
+      "us": "jʊr"
+    },
+    "syllableTypes": [
+      "r-controlled"
+    ],
+    "syllablePattern": "r-controlled",
+    "examples": [
+      {
+        "en": "Please put your shoes by the door.",
+        "zh": "请把你的鞋放在门边。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Choosing a university near your home can reduce living expenses and make higher education more affordable.",
+        "zh": "选择离家近的大学可以减少生活开支，让高等教育更负担得起。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "Is this your book?",
+        "zh": "这是你的书吗？",
+        "source": "imsingee"
+      },
+      {
+        "en": "I like your idea.",
+        "zh": "我喜欢你的想法。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "“Your” 这个单词的词源可以追溯到古英语的 “eower” 或 “geuer”，这两者都是表示“你们的”或“你的”的物主代词形式。在中古英语时期，这些形式逐渐演化为 “your”，并一直保持到现代英语中。\n\n在这个词源演变的过程中，“your” 作为代词（pron.）一直保持着其指示所属关系的功能，即表示某物或某事属于说话人正在提及的特定个人或群体。因此，“your” 在现代英语中仍然广泛地用作第二人称单数或复数的物主代词，表示“你的”或“你们的”。",
+    "level": "A1",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 23,
+        "count": 4610945
+      },
+      "google10k": {
+        "rank": 24
+      },
+      "google20k": {
+        "rank": 24
+      },
+      "norvig": {
+        "rank": 24,
+        "count": 2062066547
+      },
+      "openepdRarity": 34.0,
+      "rank": 23,
+      "band": "1"
+    },
+    "lemma": "your",
+    "family": "your",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/your.mp3",
+      "uk": "word/gb_ryan/your.mp3",
+      "usV9": "word/us_alysa/your.mp3",
+      "ukV9": "word/gb_scott/your.mp3",
+      "cn": "cn/your.mp3",
+      "shagua": "shagua/your.mp3",
+      "splitUs": "split/us_aria/your.mp3",
+      "splitUk": "split/gb_ryan/your.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "yours": {
@@ -2570,6 +6316,209 @@
           ]
         }
       ]
+    },
+    "display": "yours",
+    "bookCodes": [
+      "gaokao",
+      "zhongkao",
+      "mse-ket",
+      "mse-pet",
+      "jj-j7a",
+      "jt-g5a-2026",
+      "pep-g5a-2026",
+      "pep-j7a-2024",
+      "zhiyu-a1"
+    ],
+    "bookLevels": [
+      "A1",
+      "A2",
+      "B1",
+      "初中",
+      "初中七上",
+      "小学五上",
+      "高中"
+    ],
+    "meanings": [
+      {
+        "pos": "pron.",
+        "zh": "你的（东西）；你们的（东西）",
+        "en": "the one or ones belonging to you"
+      },
+      {
+        "pos": "pron.",
+        "zh": "用来表示“属于你（正在被说话的人）”；是“your”的名词性物主代词形式。",
+        "en": "Used to show that something belongs to you (the person being spoken to); the possessive pronoun form of “your.”"
+      },
+      {
+        "pos": "phrase",
+        "zh": "用于信件或邮件结尾的礼貌用语，表示“你这边/你诚挚的”，常与形容词连用（如“Sincerely yours”）。",
+        "en": "A polite way to end a letter or email, meaning “from you / belonging to you,” often followed by an adjective (e.g., “Sincerely yours”)."
+      },
+      {
+        "pos": "pron.",
+        "zh": "你的；你们的",
+        "en": null
+      }
+    ],
+    "pos": [
+      "pron.",
+      "phrase"
+    ],
+    "meaningZh": "你的（东西）；你们的（东西）",
+    "meaningEn": "the one or ones belonging to you",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "jɔːz",
+      "us": "jɔːrz"
+    },
+    "examples": [
+      {
+        "en": "Is this pen yours?",
+        "zh": "这支笔是你的吗？",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "My answer was different from yours.",
+        "zh": "我的答案和你的不一样。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "Is this book yours?",
+        "zh": "这本书是你的吗？",
+        "source": "imsingee"
+      },
+      {
+        "en": "I found a jacket—I'm not sure if it's yours.",
+        "zh": "我找到一件夹克——我不确定是不是你的。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "\"Yours\" 的词源解析：\n\n\"Yours\" 是英语中的一个代词，属于第二人称所有格代词复数形式，用于表示属于或关联于两个或两个以上的人或事物。其词根“you”源自古英语中的“ġeōw”或“ġeō”，意为你或你们。随着时间的推移，这个词逐渐演变并形成了现代的“you”。而“yours”则是“you”的所有格形式，通过在“you”后添加所有格后缀“-s”来构成，表示所属关系。在句子中，“yours”常常用作名词性所有格代词，用来代替前面提到的某个或某些人的所属物，如“This book is mine, and that one is yours.”（这本书是我的，那本是你的。）因此，“yours”的词源包含了“you”这一基础词汇，并通过添加后缀“-s”来表示所有关系，其中的“你的；你们的”正是这一代词的核心含义。",
+    "level": "A1",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 497,
+        "count": 140553
+      },
+      "google10k": {
+        "rank": 3569
+      },
+      "google20k": {
+        "rank": 3600
+      },
+      "norvig": {
+        "rank": 3600,
+        "count": 20672809
+      },
+      "openepdRarity": 2842.0,
+      "rank": 497,
+      "band": "1"
+    },
+    "lemma": "yours",
+    "family": "yours",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/yours__6473.mp3",
+      "uk": "word/gb_ryan/yours__6473.mp3",
+      "usV9": "word/us_alysa/yours__6473.mp3",
+      "ukV9": "word/gb_scott/yours__6473.mp3",
+      "cn": "cn/yours__6473.mp3",
+      "shagua": "shagua/yours__6473.mp3",
+      "splitUs": null,
+      "splitUk": null
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
+    }
+  },
+  "yours truly": {
+    "syllables": {
+      "spelling": "yours truly",
+      "uk": "jɔːz ˈtruːli",
+      "us": "jɔːrz ˈtruːli"
+    },
+    "display": "yours truly",
+    "bookCodes": [
+      "jj-y5a"
+    ],
+    "bookLevels": [
+      "小学五上"
+    ],
+    "meanings": [
+      {
+        "pos": "phrase",
+        "zh": "（书信/邮件落款）“敬上；此致；谨启”，表示“真诚地/由我本人”。",
+        "en": "A polite closing in a letter or email meaning “sincerely; from me,” used before your name."
+      },
+      {
+        "pos": "phrase.",
+        "zh": "您真诚的（书信结尾语）",
+        "en": null
+      }
+    ],
+    "pos": [
+      "phrase",
+      "phrase."
+    ],
+    "meaningZh": "（书信/邮件落款）“敬上；此致；谨启”，表示“真诚地/由我本人”。",
+    "meaningEn": "A polite closing in a letter or email meaning “sincerely; from me,” used before your name.",
+    "meaningEnSource": "imsingee",
+    "phonetic": {
+      "uk": "jɔːz ˈtruːli",
+      "us": "jɔːrz ˈtruːli"
+    },
+    "examples": [
+      {
+        "en": "Thank you for your time. Yours truly, Mei Chen",
+        "zh": "感谢您抽出时间。此致敬礼，陈梅",
+        "source": "imsingee"
+      },
+      {
+        "en": "Yours truly, I don’t think that plan will work.",
+        "zh": "恕我直言，我觉得那个计划行不通。",
+        "source": "imsingee"
+      },
+      {
+        "en": "I'm here to help, yours truly.",
+        "zh": "我是来帮忙的，真诚的我。",
+        "source": "superwords"
+      },
+      {
+        "en": "Goodbye for now, yours truly.",
+        "zh": "暂时再见了，真诚的我。",
+        "source": "superwords"
+      }
+    ],
+    "story": "\"Yours truly\" 这个词组的词源可以追溯到英语书信写作的传统和礼仪。在书信的结尾，写信人通常会使用一种表达敬意和真诚的方式来署名。这些结尾语通常称为“valedictions”或“complimentary close”。\n\n“Yours truly”中的关键词是“yours”和“truly”。\n\n- “Yours”是一个所有格代词，指代收信人，即“你的，你们的”。它用来表达写信人对收信人的尊重。\n- “Truly”是一个副词，意思是“真正地，真诚地”。在这里，它用来强调写信人的真诚和诚意。\n\n结合起来，“Yours truly”字面意思是“你真正地（的）”，但在书信中，它用作一种礼貌和正式的表达方式，表示写信人真诚地希望收信人接受其信件并考虑其内容。这个表达方式在正式和非正式的书信中都很常见，尤其是在那些希望表达尊重和真诚态度的场合。\n\n至于这个词组的起源，它并没有一个确切的、可追溯到特定历史事件的词源。然而，它反映了英语书信写作中长期以来的传统和礼仪，这些传统和礼仪随着时间的推移而演变和发展。",
+    "freq": {
+      "rank": null,
+      "band": "phrase"
+    },
+    "audio": {
+      "us": "word/us_aria/yours truly.mp3",
+      "uk": "word/gb_ryan/yours truly.mp3",
+      "usV9": "word/us_alysa/yours truly.mp3",
+      "ukV9": "word/gb_scott/yours truly.mp3",
+      "cn": "cn/yours truly.mp3",
+      "shagua": null,
+      "splitUs": "split/us_aria/yours truly.mp3",
+      "splitUk": "split/gb_ryan/yours truly.mp3"
+    },
+    "provenance": {
+      "meaning": "imsingee",
+      "meaningEn": "imsingee",
+      "pos": "imsingee",
+      "phonetic": "superwords",
+      "syllables": "superwords_pyphen",
+      "examples": "imsingee"
     }
   },
   "yourself": {
@@ -2659,6 +6608,133 @@
           ]
         }
       ]
+    },
+    "display": "yourself",
+    "bookCodes": [
+      "gaokao",
+      "zhongkao",
+      "mse-ket",
+      "mse-pet",
+      "jj-j7b",
+      "pep-j8a-2025",
+      "zhiyu-a2"
+    ],
+    "bookLevels": [
+      "A2",
+      "B1",
+      "初中",
+      "初中七下",
+      "初中八上",
+      "高中"
+    ],
+    "meanings": [
+      {
+        "pos": "pron.",
+        "zh": "你自己（反身代词，用于第二人称单数）",
+        "en": "used as the object of a verb or preposition when the subject is 'you' (singular), referring back to the same person"
+      },
+      {
+        "pos": "pron.",
+        "zh": "你自己；（用来强调或与他人对比时）你本人。",
+        "en": "The person you are speaking to or writing to (used for emphasis or when contrasting with others)."
+      },
+      {
+        "pos": "pron.",
+        "zh": "（用于 by 之后）表示“独自”或“不靠别人”。",
+        "en": "Used after “by” to mean “alone” or “without help.”"
+      },
+      {
+        "pos": "pron.",
+        "zh": "（较正式/礼貌的强调）您本人；你亲自。",
+        "en": "Used for polite emphasis, especially in formal situations (meaning “you personally”)."
+      },
+      {
+        "pos": "pron.",
+        "zh": "你自己",
+        "en": null
+      }
+    ],
+    "pos": [
+      "pron."
+    ],
+    "meaningZh": "你自己（反身代词，用于第二人称单数）",
+    "meaningEn": "used as the object of a verb or preposition when the subject is 'you' (singular), referring back to the same person",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "jɔːˈself",
+      "us": "jɔːrˈself"
+    },
+    "syllableTypes": [
+      "r-controlled",
+      "closed"
+    ],
+    "syllablePattern": "r-controlled+closed",
+    "examples": [
+      {
+        "en": "Be careful with that knife, or you might cut yourself.",
+        "zh": "用那把刀时要小心，别割伤自己。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Preparing meals yourself can reduce household spending while giving you greater control over nutritional quality.",
+        "zh": "亲自做饭可以减少家庭开支，同时让你更好地把控营养质量。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "You should be proud of yourself.",
+        "zh": "你应该为你自己感到骄傲。",
+        "source": "imsingee"
+      },
+      {
+        "en": "Don’t blame others—look at yourself first.",
+        "zh": "别怪别人——先看看你自己。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "“Yourself” 这个词的词源可以追溯到古英语时期的 \"geārwe\" 和 \"seolf\" 这两个元素，它们分别表示“自己”和“你”的某种形式。但值得注意的是，古英语中的这些形式与现代英语中的 \"yourself\" 并不完全对应，因为语言在漫长的历史过程中经历了许多变化。\n\n在现代英语中，\"yourself\" 是反身代词的一种，用于指称说话人或听话人自己。它通常与动词连用，以强调动作是由主语自己完成的，或者用于强调主语是动作的直接受益者或受害者。在词性上，\"yourself\" 被归类为代词（pronoun），具体来说是反身代词（reflexive pronoun）。\n\n关于“你自己”这个中文表达，它是 \"yourself\" 在中文中的直接翻译，用于在中文语境中表达相同的概念。在这个翻译中，“你”对应于 \"you\"，而“自己”则对应于 \"-self\" 的概念，即强调个体自身。\n\n因此，在词源和现代用法上，\"yourself\" 作为一个代词，用于指代说话人或听话人自己，与“你自己”这个中文表达在意义上是一致的。",
+    "level": "A2",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 268,
+        "count": 302013
+      },
+      "google10k": {
+        "rank": 1594
+      },
+      "google20k": {
+        "rank": 1602
+      },
+      "norvig": {
+        "rank": 1602,
+        "count": 51531914
+      },
+      "openepdRarity": 755.0,
+      "rank": 268,
+      "band": "1"
+    },
+    "lemma": "yourself",
+    "family": "yourself",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/yourself.mp3",
+      "uk": "word/gb_ryan/yourself.mp3",
+      "usV9": "word/us_alysa/yourself.mp3",
+      "ukV9": "word/gb_scott/yourself.mp3",
+      "cn": "cn/yourself.mp3",
+      "shagua": "shagua/yourself.mp3",
+      "splitUs": "split/us_aria/yourself.mp3",
+      "splitUk": "split/gb_ryan/yourself.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "yourselves": {
@@ -2734,6 +6810,111 @@
           ]
         }
       ]
+    },
+    "display": "yourselves",
+    "bookCodes": [
+      "gaokao",
+      "zhongkao",
+      "pep-j8a-2025",
+      "zhiyu-a2"
+    ],
+    "bookLevels": [
+      "A2",
+      "初中",
+      "初中八上",
+      "高中"
+    ],
+    "meanings": [
+      {
+        "pos": "pron.",
+        "zh": "你们自己（用作宾语或强调）",
+        "en": "used as the object of a verb or preposition when the subject is 'you' (plural), or for emphasis"
+      },
+      {
+        "pos": "pron.",
+        "zh": "“你们/您们”的反身代词形式，表示被说话的对象（复数或正式用法）对自己做某事或为自己做某事。",
+        "en": "The reflexive form of “you” used when “you” is plural (or formal), meaning the people being spoken to do something to/for themselves."
+      },
+      {
+        "pos": "pron.",
+        "zh": "用于强调，表示“你们自己/你们本人（而不是别人）”，常跟在 you 后面。",
+        "en": "Used for emphasis to mean “you personally / you and not someone else,” often after “you.”"
+      },
+      {
+        "pos": "pron.",
+        "zh": "你们自己",
+        "en": null
+      }
+    ],
+    "pos": [
+      "pron."
+    ],
+    "meaningZh": "你们自己（用作宾语或强调）",
+    "meaningEn": "used as the object of a verb or preposition when the subject is 'you' (plural), or for emphasis",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "jɔːˈselvz",
+      "us": "jɔːrˈselvz"
+    },
+    "examples": [
+      {
+        "en": "Please help yourselves.",
+        "zh": null,
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Please help yourselves to some tea.",
+        "zh": "请你们随意喝点茶。",
+        "source": "imsingee"
+      },
+      {
+        "en": "Did you hurt yourselves when you fell?",
+        "zh": "你们摔倒时伤到自己了吗？",
+        "source": "imsingee"
+      },
+      {
+        "en": "You yourselves can decide what to do next.",
+        "zh": "你们自己就能决定下一步做什么。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "\"yourselves\" 的词源\n\n\"yourselves\" 这个词来源于古英语的 \"geārselfum\" 或 \"ġērselfum\"，它本身是一个复合词，由 \"ġēr\"（即 \"ye\", \"you\" 的古英语形式，意为“你们”）和 \"-self\"（意为“自己”）构成。在这里，“-self”是一个后缀，用于指代某人或某事物的自身或本质。\n\n随着时间的推移，古英语的 \"ġērselfum\" 演变成了现代英语的 \"yourselves\"，用于第二人称复数的反身代词形式，指代“你们自己”。在词性上，它通常作为代词（pronoun）使用，用于强调或指代前面提到的“你们”这一群体。\n\n因此，在“yourselves”这个词的词源中，我们可以找到“你们自己”这一关键词组，它直接对应了词的基本含义和用法。",
+    "level": "A2",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 2121,
+        "count": 21282
+      },
+      "google20k": {
+        "rank": 17006
+      },
+      "norvig": {
+        "rank": 17006,
+        "count": 2107575
+      },
+      "openepdRarity": 11632.0,
+      "rank": 2121,
+      "band": "2"
+    },
+    "audio": {
+      "us": "word/us_aria/yourselves.mp3",
+      "uk": "word/gb_ryan/yourselves.mp3",
+      "usV9": "word/us_alysa/yourselves.mp3",
+      "ukV9": "word/gb_scott/yourselves.mp3",
+      "cn": "cn/yourselves.mp3",
+      "shagua": null,
+      "splitUs": "split/us_aria/yourselves.mp3",
+      "splitUk": "split/gb_ryan/yourselves.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "youth": {
@@ -2846,6 +7027,125 @@
           ]
         }
       ]
+    },
+    "display": "youth",
+    "bookCodes": [
+      "cet4",
+      "gaokao",
+      "mse-pet",
+      "kew4500",
+      "jj-s-b2",
+      "pep-j8b-2026",
+      "pep-s-b1",
+      "zhiyu-b1"
+    ],
+    "bookLevels": [
+      "A2",
+      "B1",
+      "CET-4",
+      "初中八下",
+      "高中",
+      "高中必修一",
+      "高中必修二"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "青春；青年时期",
+        "en": "the period of life before you become an adult"
+      },
+      {
+        "pos": "n.",
+        "zh": "青春；年少时期：从童年到成年之间的阶段。",
+        "en": "The period of life when someone is young; the time between childhood and full adulthood."
+      },
+      {
+        "pos": "n.",
+        "zh": "青年；年轻人（多用于较正式的语境或谈论社会议题时）。",
+        "en": "A young person (often used in formal writing or when speaking about society)."
+      },
+      {
+        "pos": "n.",
+        "zh": "青春；年轻；青年",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n."
+    ],
+    "meaningZh": "青春；青年时期",
+    "meaningEn": "the period of life before you become an adult",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "juːθ",
+      "us": "juːθ"
+    },
+    "examples": [
+      {
+        "en": "He played football in his youth.",
+        "zh": "他年轻时踢过足球。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Investment in youth services can give young people valuable skills and strengthen their sense of belonging.",
+        "zh": "对青年服务的投资能让年轻人掌握实用技能，并增强他们的归属感。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "In her youth, she traveled a lot and tried many different jobs.",
+        "zh": "在她年轻的时候，她旅行很多，也尝试过许多不同的工作。",
+        "source": "imsingee"
+      },
+      {
+        "en": "He spent his youth playing basketball after school.",
+        "zh": "他把青春时光花在放学后打篮球上。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "youth 这个单词的词源可以追溯到古英语中的 ġeþ 或 giþ，这是一个表示“青春、年轻”的名词。它可能源自于日耳曼语族的共同祖先，并在不同的日耳曼语言中有所变化。在德语中，与“youth”相对应的词汇是 Jugend，在荷兰语中则是 jeugd。\n\n随着语言的演变和发展，这个词汇逐渐在英语中固化为 youth，并保留了其原始的含义，即“青春、年轻、青年”。这个词汇在现代英语中常被用来描述一个人生阶段，特别是从儿童期过渡到成年期的那段时期，也常用来指代这个时期的年轻人。\n\n关键词：青春、年轻、青年、古英语、日耳曼语族、英语",
+    "level": "B1",
+    "topic": "society",
+    "freq": {
+      "subtlex": {
+        "rank": 2447,
+        "count": 17703
+      },
+      "google10k": {
+        "rank": 1598
+      },
+      "google20k": {
+        "rank": 1607
+      },
+      "norvig": {
+        "rank": 1607,
+        "count": 51426255
+      },
+      "openepdRarity": 2843.0,
+      "rank": 2447,
+      "band": "2"
+    },
+    "lemma": "youth",
+    "family": "youth",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/youth.mp3",
+      "uk": "word/gb_ryan/youth.mp3",
+      "usV9": "word/us_alysa/youth.mp3",
+      "ukV9": "word/gb_scott/youth.mp3",
+      "cn": "cn/youth.mp3",
+      "shagua": "shagua/youth.mp3",
+      "splitUs": "split/us_aria/youth.mp3",
+      "splitUk": "split/gb_ryan/youth.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "youthful": {
@@ -2895,6 +7195,108 @@
           "audio": "phonemes/125.mp3"
         }
       ]
+    },
+    "display": "youthful",
+    "bookCodes": [
+      "od-6",
+      "zhiyu-b2"
+    ],
+    "bookLevels": [
+      "B2",
+      "牛津"
+    ],
+    "meanings": [
+      {
+        "pos": "adj.",
+        "zh": "年轻的；有青春活力的",
+        "en": "Looking young or showing the energy and qualities of youth."
+      },
+      {
+        "pos": "adj.",
+        "zh": "年轻的；或具有年轻人那种活力、朝气与特质的。",
+        "en": "Young in age, or having the qualities and energy of a young person."
+      },
+      {
+        "pos": "adj.",
+        "zh": "与青年有关的；或指某事物的早期阶段。",
+        "en": "Relating to young people or the early stage of something."
+      },
+      {
+        "pos": "adj.",
+        "zh": "年轻的；青年人的；青春的",
+        "en": null
+      }
+    ],
+    "pos": [
+      "adj."
+    ],
+    "meaningZh": "年轻的；有青春活力的",
+    "meaningEn": "Looking young or showing the energy and qualities of youth.",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈjuːθf(ə)l",
+      "us": "ˈjuːθf(ə)l"
+    },
+    "examples": [
+      {
+        "en": "My grandfather still has a youthful smile and boundless energy.",
+        "zh": "我祖父依然有着年轻的笑容和充沛的精力。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "A youthful workforce can bring fresh ideas, while experienced employees contribute valuable practical knowledge.",
+        "zh": "年轻的员工队伍能带来新想法，而经验丰富的员工则贡献宝贵的实践经验。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "She has a youthful face and a bright smile.",
+        "zh": "她看起来很年轻，脸庞青春，笑容明亮。",
+        "source": "imsingee"
+      },
+      {
+        "en": "He stays youthful by exercising and sleeping well.",
+        "zh": "他通过运动和良好睡眠来保持年轻状态。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "“youthful” 这个单词的词源可以追溯到古英语中的“geong”或“iug”以及“-ful”这一形容词后缀。其中，“geong”或“iug”与现代英语中的“youth”（青年）有关，它们指的是年轻的状态或生命的初期阶段。而“-ful”这一后缀在形容词中通常表示“充满……的”或“具有……特性的”。\n\n因此，当我们将“youth”（青年）与“-ful”（……的）结合时，就得到了“youthful”，其含义为“充满青春的”或“具有年轻特性的”，即“年轻的；青年人的；青春的”。这里的关键词是“youth”（青年）和“-ful”（……的）。",
+    "level": "B2",
+    "topic": "emotion",
+    "freq": {
+      "subtlex": {
+        "rank": 13554,
+        "count": 1550
+      },
+      "norvig": {
+        "rank": 21772,
+        "count": 1381263
+      },
+      "openepdRarity": 16581.0,
+      "rank": 13554,
+      "band": "5"
+    },
+    "lemma": "youthful",
+    "family": "youthful",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/youthful.mp3",
+      "uk": "word/gb_ryan/youthful.mp3",
+      "usV9": "word/us_alysa/youthful.mp3",
+      "ukV9": "word/gb_scott/youthful.mp3",
+      "cn": "cn/youthful.mp3",
+      "shagua": "shagua/youthful.mp3",
+      "splitUs": "split/us_aria/youthful.mp3",
+      "splitUk": "split/gb_ryan/youthful.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "yoyo": {
@@ -2902,6 +7304,144 @@
       "spelling": "yo-yo",
       "uk": "ˈjəʊ-jəʊ",
       "us": "ˈjəʊ-jəʊ"
+    },
+    "pronunciation": {
+      "phonemes": [
+        {
+          "symbol": "j",
+          "audio": "phonemes/43.mp3",
+          "letterIndexes": [
+            0
+          ]
+        },
+        {
+          "symbol": "əʊ",
+          "audio": "phonemes/136.mp3",
+          "letterIndexes": [
+            1
+          ]
+        },
+        {
+          "symbol": "j",
+          "audio": "phonemes/43.mp3",
+          "letterIndexes": [
+            2
+          ]
+        },
+        {
+          "symbol": "əʊ",
+          "audio": "phonemes/136.mp3",
+          "letterIndexes": [
+            3
+          ]
+        }
+      ]
+    },
+    "display": "yoyo",
+    "bookCodes": [
+      "od-f"
+    ],
+    "bookLevels": [
+      "牛津"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "悠悠球；溜溜球",
+        "en": "a toy consisting of a small round object attached to a string, which is spun up and down"
+      },
+      {
+        "pos": "n.",
+        "zh": "溜溜球（一种用绳子上下抛拉、可做花式的玩具）",
+        "en": "A toy with two round halves on a string that you throw down and pull back up, often doing tricks."
+      },
+      {
+        "pos": "v.",
+        "zh": "（反复）上下波动；来回变化",
+        "en": "To move up and down or back and forth repeatedly; to fluctuate."
+      },
+      {
+        "pos": "v.",
+        "zh": "（常用于“yo-yo dieting”）反复减重又复胖",
+        "en": "(Often in “yo-yo dieting”) To repeatedly lose weight and gain it back."
+      },
+      {
+        "pos": "n.",
+        "zh": "溜溜球",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "meaningZh": "悠悠球；溜溜球",
+    "meaningEn": "a toy consisting of a small round object attached to a string, which is spun up and down",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈjəʊjəʊ",
+      "us": "ˈjoʊjoʊ"
+    },
+    "examples": [
+      {
+        "en": "My little brother got a red yoyo for his birthday.",
+        "zh": "我弟弟生日时得到了一个红色的悠悠球。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "During the break, the students took turns showing off their yoyo tricks in the playground.",
+        "zh": "课间休息时，学生们在操场上轮流展示他们的悠悠球技巧。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "He can do several yo-yo tricks, like “walk the dog.”",
+        "zh": "他会好几种溜溜球花式，比如“遛狗”。",
+        "source": "imsingee"
+      },
+      {
+        "en": "She bought a yo-yo at the toy store.",
+        "zh": "她在玩具店买了一个溜溜球。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "“yoyo”这个词的词源可以追溯到多种来源，但主要与“溜溜球”（yo-yo）这一玩具相关。在英文中，“yo-yo”这个术语是用来描述一种双头带绳的玩具，它可以通过投掷和回收来玩耍。\n\n“Yo-yo”这个词的起源并不十分明确，但有一种说法是它可能源自菲律宾语中的“iyud-iyud”或“hiyud-hiyud”，这些词在菲律宾语中指的是一种类似的玩具。当这种玩具传入其他国家时，它的名称可能经过了一些变化和简化，最终演变成了“yo-yo”。\n\n在词源学的角度上，“yo-yo”这个词并没有直接与“溜溜球”这个中文术语形成关联，但两者都指代同一种玩具。然而，由于“溜溜球”这个词在中国是这种玩具的通用称呼，而“yoyo”在英语中是相对应的词汇，我们可以将“溜溜球”视为“yoyo”在中国文化中的一种描述或解释。\n\n因此，关于“yoyo”这个词的词源，我们可以说它与菲律宾语中的相关词汇有关联，并且最终演变成了指代一种名为“溜溜球”的玩具的英文术语。\n\n词源简述：\n“Yoyo”（溜溜球）这一术语的起源可能源于菲律宾语的相关词汇，经过演变和传播，最终在英语中成为指代一种双头带绳的玩具的术语。在中国，这种玩具被称为“溜溜球”。",
+    "level": "A2",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 33432,
+        "count": 336
+      },
+      "norvig": {
+        "rank": 52957,
+        "count": 301588
+      },
+      "openepdRarity": 48889.0,
+      "rank": 33432,
+      "band": "5"
+    },
+    "lemma": "yoyo",
+    "family": "yoyo",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/yoyo__2201447.mp3",
+      "uk": "word/gb_ryan/yoyo__2201447.mp3",
+      "usV9": "word/us_alysa/yoyo__2201447.mp3",
+      "ukV9": "word/gb_scott/yoyo__2201447.mp3",
+      "cn": "cn/yoyo__2201447.mp3",
+      "shagua": null,
+      "splitUs": "split/us_aria/yoyo__2201447.mp3",
+      "splitUk": "split/gb_ryan/yoyo__2201447.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "yuan": {
@@ -2976,6 +7516,108 @@
           ]
         }
       ]
+    },
+    "display": "yucky",
+    "bookCodes": [
+      "kew4500",
+      "zhiyu-a2"
+    ],
+    "bookLevels": [
+      "A2"
+    ],
+    "meanings": [
+      {
+        "pos": "adj.",
+        "zh": "令人恶心的；令人不快的",
+        "en": "disgusting or very unpleasant"
+      },
+      {
+        "pos": "adj.",
+        "zh": "令人恶心的；讨厌的（常形容味道、气味、外观或行为）。",
+        "en": "Disgusting or unpleasant (often about taste, smell, appearance, or behavior)."
+      },
+      {
+        "pos": "n.",
+        "zh": "恶心的东西；让人不舒服的事物（很口语、带点儿童化的说法）。",
+        "en": "Something unpleasant or disgusting (used in a childlike, informal way)."
+      },
+      {
+        "pos": "adj.",
+        "zh": "恶心的；讨人厌的；不愉快的",
+        "en": null
+      }
+    ],
+    "pos": [
+      "adj.",
+      "n."
+    ],
+    "meaningZh": "令人恶心的；令人不快的",
+    "meaningEn": "disgusting or very unpleasant",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈjʌki",
+      "us": "ˈjʌki"
+    },
+    "examples": [
+      {
+        "en": "This old cheese tastes yucky.",
+        "zh": "这块旧奶酪尝起来很恶心。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "The medicine left a yucky taste in my mouth.",
+        "zh": "这药在我嘴里留下了一股恶心的味道。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "This milk smells yucky—don’t drink it.",
+        "zh": "这牛奶闻起来很恶心——别喝。",
+        "source": "imsingee"
+      },
+      {
+        "en": "The bathroom is yucky after the party.",
+        "zh": "派对之后洗手间变得很脏很讨厌。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "\"Yucky\" 这个词并不是一个标准的英语词汇，因此它没有像标准词汇那样具有明确的词源。然而，从该词的字面构成和用法来看，它很可能是由 \"yuck\"（表示恶心或令人不快的声音或感觉）和形容词后缀 \"-y\"（表示具有某种性质的）组合而成的。\n\n\"Yuck\" 这个词本身可能起源于模仿某种令人不快的声音或感觉的非正式用语，类似于 \"yuck!\" 这样的感叹词，用于表达厌恶或不悦。因此，\"yucky\" 作为一个形容词，被用来描述那些令人恶心、讨人厌或不愉快的事物或情况。\n\n综上所述，\"yucky\" 的词源可以视为非正式用语 \"yuck\" 与形容词后缀 \"-y\" 的结合，用于表达 \"恶心的；讨人厌的；不愉快的\" 这样的意义。关键词包括 \"yuck\"（恶心或令人不快的声音或感觉）和 \"adj.\"（形容词）。",
+    "level": "A2",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 32287,
+        "count": 358
+      },
+      "norvig": {
+        "rank": 77749,
+        "count": 154277
+      },
+      "openepdRarity": 54202.0,
+      "rank": 32287,
+      "band": "5"
+    },
+    "lemma": "yucky",
+    "family": "yucky",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/yucky.mp3",
+      "uk": "word/gb_ryan/yucky.mp3",
+      "usV9": "word/us_alysa/yucky.mp3",
+      "ukV9": null,
+      "cn": "cn/yucky.mp3",
+      "shagua": "shagua/yucky.mp3",
+      "splitUs": "split/us_aria/yucky.mp3",
+      "splitUk": "split/gb_ryan/yucky.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "yugoslavia": {
@@ -3031,6 +7673,111 @@
           ]
         }
       ]
+    },
+    "display": "yum",
+    "bookCodes": [
+      "zhiyu-a2"
+    ],
+    "bookLevels": [
+      "A2"
+    ],
+    "meanings": [
+      {
+        "pos": "interj.",
+        "zh": "（表示食物美味）好吃，真香",
+        "en": "used to express pleasure at how good food tastes"
+      },
+      {
+        "pos": "int.",
+        "zh": "（感叹词）用于表示“真好吃/真香”，表达喜欢某种味道或气味。",
+        "en": "Used to show that something tastes very good or smells very good."
+      },
+      {
+        "pos": "adj.",
+        "zh": "（形容词，非正式）好吃的；美味的（口语/社交媒体常用）。",
+        "en": "Tasty; delicious (often informal, common in speech and social media)."
+      },
+      {
+        "pos": "int.",
+        "zh": "美味的；滋味好的；极好的；妙的",
+        "en": null
+      }
+    ],
+    "pos": [
+      "interj.",
+      "int.",
+      "adj."
+    ],
+    "meaningZh": "（表示食物美味）好吃，真香",
+    "meaningEn": "used to express pleasure at how good food tastes",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "jʌm",
+      "us": "jʌm"
+    },
+    "examples": [
+      {
+        "en": "Yum! This cake is delicious.",
+        "zh": "真好吃！这个蛋糕很美味。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "Yum, the soup smells amazing—I can't wait to try it.",
+        "zh": "真香，这汤闻起来太棒了——我迫不及待想尝尝。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "Yum! This soup is amazing.",
+        "zh": "真好吃！这汤太棒了。",
+        "source": "imsingee"
+      },
+      {
+        "en": "Mmm, yum—fresh strawberries.",
+        "zh": "嗯，真香——新鲜草莓。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "\"yum\" 这个单词的词源并不直接关联到“美味的；滋味好的；极好的；妙的”这些关键词。然而，从现代语境来看，\"yum\" 通常作为“yummy”的缩写来使用，表示食物美味、令人愉悦的意思。\n\n\"Yummy\" 这个词本身并不是英语中的传统词汇，而是现代英语中为了形容食物美味而创造出来的。它可能源于对“yum”（一个表示喜欢的声音或词汇）的扩展使用，或者与“delicious”或“tasty”等词的意义相近。\n\n在词源学上，\"yum\" 或 \"yummy\" 并没有明确的古老词根或词源可以追溯，而是现代语言中为了表达特定含义而创造出来的词汇。因此，如果要与“美味的；滋味好的；极好的；妙的”这些关键词联系起来，可以说 \"yum\" 和 \"yummy\" 是用来描述食物美味和令人满意的现代英语词汇。",
+    "level": "A2",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 8840,
+        "count": 3032
+      },
+      "google20k": {
+        "rank": 15879
+      },
+      "norvig": {
+        "rank": 15879,
+        "count": 2362952
+      },
+      "openepdRarity": 19173.0,
+      "rank": 8840,
+      "band": "4"
+    },
+    "lemma": "yum",
+    "family": "yum",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/yum__2200117.mp3",
+      "uk": "word/gb_ryan/yum__2200117.mp3",
+      "usV9": "word/us_alysa/yum__2200117.mp3",
+      "ukV9": "word/gb_scott/yum__2200117.mp3",
+      "cn": "cn/yum__2200117.mp3",
+      "shagua": null,
+      "splitUs": null,
+      "splitUk": null
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "yummy": {
@@ -3083,6 +7830,116 @@
           ]
         }
       ]
+    },
+    "display": "yummy",
+    "bookCodes": [
+      "gaokao",
+      "kew4500",
+      "jj-j7a",
+      "pep-g3b-2025",
+      "zhiyu-a2"
+    ],
+    "bookLevels": [
+      "A2",
+      "初中七上",
+      "小学三下",
+      "高中"
+    ],
+    "meanings": [
+      {
+        "pos": "adj.",
+        "zh": "美味的；好吃的",
+        "en": "tasting very good; delicious"
+      },
+      {
+        "pos": "adj.",
+        "zh": "味道很好；很好吃的（常用于口语、带点可爱或俏皮的语气）。",
+        "en": "Having a very pleasant taste; delicious (often used in a casual, playful way)."
+      },
+      {
+        "pos": "adj.",
+        "zh": "很诱人、很吸引人（非正式；在不同语境里可能显得幼稚或带暧昧/调情意味）。",
+        "en": "Attractively pleasing or tempting (informal; can sound childish or flirty depending on context)."
+      },
+      {
+        "pos": "adj.",
+        "zh": "美味的；可口的",
+        "en": null
+      }
+    ],
+    "pos": [
+      "adj."
+    ],
+    "meaningZh": "美味的；好吃的",
+    "meaningEn": "tasting very good; delicious",
+    "meaningEnSource": "senses",
+    "phonetic": {
+      "uk": "ˈjʌmi",
+      "us": "ˈjʌmi"
+    },
+    "examples": [
+      {
+        "en": "The cake is yummy and sweet.",
+        "zh": "这个蛋糕又美味又甜。",
+        "role": "basic",
+        "source": "senses"
+      },
+      {
+        "en": "She made a yummy soup with fresh vegetables.",
+        "zh": "她用新鲜蔬菜做了一锅美味的汤。",
+        "role": "ext",
+        "source": "senses"
+      },
+      {
+        "en": "This soup is yummy—can I have some more?",
+        "zh": "这汤真好喝/好吃——我可以再来一点吗？",
+        "source": "imsingee"
+      },
+      {
+        "en": "The cookies smell yummy.",
+        "zh": "饼干闻起来好香。",
+        "source": "imsingee"
+      }
+    ],
+    "story": "“Yummy” 这个单词的词源并不直接指向一个古老或特定的语言起源，因为它是一个相对现代的英语词汇，主要用于非正式场合来描述食物或其他事物美味、可口的特点。\n\n关键词：\n\n Yummy：形容词，用于描述食物或其他事物美味、可口的特点。\n\n虽然“yummy”的具体词源不明确，但它很可能是由“yum”（一个表达喜欢或满足感的词，尤其是指食物）和形容词后缀“-y”结合而成的。这种构词方式在英语中很常见，用于将名词或动词转化为形容词。\n\n值得注意的是，“yummy”这个单词在现代英语中主要用于儿童或轻松、非正式的语境中，因为它传达了一种可爱、愉快的感觉。在更正式或专业的场合，人们可能会使用“delicious”、“tasty”或“flavorful”等词汇来描述食物的美味。",
+    "level": "A2",
+    "topic": "daily",
+    "freq": {
+      "subtlex": {
+        "rank": 8002,
+        "count": 3515
+      },
+      "google20k": {
+        "rank": 19953
+      },
+      "norvig": {
+        "rank": 19953,
+        "count": 1609762
+      },
+      "openepdRarity": 17436.0,
+      "rank": 8002,
+      "band": "4"
+    },
+    "lemma": "yummy",
+    "family": "yummy",
+    "familyRelation": "headword",
+    "audio": {
+      "us": "word/us_aria/yummy__2200238.mp3",
+      "uk": "word/gb_ryan/yummy__2200238.mp3",
+      "usV9": "word/us_alysa/yummy__2200238.mp3",
+      "ukV9": "word/gb_scott/yummy__2200238.mp3",
+      "cn": "cn/yummy__2200238.mp3",
+      "shagua": null,
+      "splitUs": "split/us_aria/yummy__2200238.mp3",
+      "splitUk": "split/gb_ryan/yummy__2200238.mp3"
+    },
+    "provenance": {
+      "meaning": "senses",
+      "meaningEn": "senses",
+      "pos": "senses",
+      "phonetic": "superwords",
+      "syllables": "runtime",
+      "examples": "senses"
     }
   },
   "yupik": {
@@ -3097,6 +7954,87 @@
       "spelling": "Yuri",
       "uk": "ˈjʊəri",
       "us": "ˈjʊri"
+    }
+  },
+  "yuri gagarin": {
+    "syllables": {
+      "spelling": "Yur-i -Gagar-in",
+      "uk": "ˈjuːri ɡəˈɡɑːrɪn",
+      "us": "ˈjuːri ɡəˈɡɑːrɪn"
+    },
+    "display": "yuri gagarin",
+    "bookCodes": [
+      "pep-s-b3"
+    ],
+    "bookLevels": [
+      "高中必修三"
+    ],
+    "meanings": [
+      {
+        "pos": "n.",
+        "zh": "苏联宇航员，人类首位进入外层空间并绕地球飞行的人；1961年4月12日乘“东方1号”（Vostok 1）完成绕地飞行。",
+        "en": "A Soviet cosmonaut who became the first human to travel into outer space, orbiting Earth on April 12, 1961, aboard Vostok 1."
+      },
+      {
+        "pos": "n.",
+        "zh": "尤里·加加林",
+        "en": null
+      }
+    ],
+    "pos": [
+      "n."
+    ],
+    "meaningZh": "苏联宇航员，人类首位进入外层空间并绕地球飞行的人；1961年4月12日乘“东方1号”（Vostok 1）完成绕地飞行。",
+    "meaningEn": "A Soviet cosmonaut who became the first human to travel into outer space, orbiting Earth on April 12, 1961, aboard Vostok 1.",
+    "meaningEnSource": "imsingee",
+    "phonetic": {
+      "uk": "ˈjuːri ɡəˈɡɑːrɪn",
+      "us": "ˈjuːri ɡəˈɡɑːrɪn"
+    },
+    "examples": [
+      {
+        "en": "Yuri Gagarin’s flight in 1961 marked a major milestone in human space exploration.",
+        "zh": "尤里·加加林在1961年的飞行标志着人类太空探索的重大里程碑。",
+        "source": "imsingee"
+      },
+      {
+        "en": "Many museums display photos and artifacts related to Yuri Gagarin and the Vostok 1 mission.",
+        "zh": "许多博物馆展出与尤里·加加林及“东方1号”任务相关的照片和实物。",
+        "source": "imsingee"
+      },
+      {
+        "en": "I know Yuri Gagarin was the first man in space.",
+        "zh": "我知道尤里·加加林是第一位进入太空的人。",
+        "source": "superwords"
+      },
+      {
+        "en": "Yuri Gagarin is a great hero.",
+        "zh": "尤里·加加林是一位伟大的英雄。",
+        "source": "superwords"
+      }
+    ],
+    "story": "Yuri Gagarin的词源解析\n\n1. 单词定义\n\n Yuri Gagarin：n. 尤里·加加林\n\n2. 词源背景\n\n Yuri Gagarin，即尤里·阿列克谢耶维奇·加加林（俄语：Юрий Алексеевич Гагарин；英文：Yuri Alekseyevich Gagarin），是一位苏联航天员，也是世界历史上第一个进入太空的人。\n\n3. 相关信息\n\n 生卒年月：1934年3月9日—1968年3月27日\n 身份地位：苏联英雄，苏联红军上校飞行员\n 主要事迹：1961年4月12日，他乘坐东方1号宇宙飞船进入太空，完成了人类历史上的首次太空飞行。\n 意外去世：1968年3月27日，他在一次飞行训练中因飞机坠毁而罹难。\n\n4. 纪念意义\n\n 为纪念尤里·加加林首次进入太空的壮举，俄罗斯把每年的4月12日定为宇航节。\n\n综上所述，Yuri Gagarin这个单词的词源直接指向了苏联历史上著名的航天员尤里·加加林，他因成为世界上第一个进入太空的人而名垂青史。",
+    "freq": {
+      "rank": null,
+      "band": "phrase"
+    },
+    "audio": {
+      "us": "word/us_aria/Yuri Gagarin.mp3",
+      "uk": "word/gb_ryan/Yuri Gagarin.mp3",
+      "usV9": null,
+      "ukV9": null,
+      "cn": "cn/Yuri Gagarin.mp3",
+      "shagua": "shagua/Yuri Gagarin.mp3",
+      "splitUs": "split/us_aria/Yuri Gagarin.mp3",
+      "splitUk": "split/gb_ryan/Yuri Gagarin.mp3"
+    },
+    "provenance": {
+      "meaning": "imsingee",
+      "meaningEn": "imsingee",
+      "pos": "imsingee",
+      "phonetic": "superwords",
+      "syllables": "superwords_pyphen",
+      "examples": "imsingee"
     }
   },
   "yutu-2": {

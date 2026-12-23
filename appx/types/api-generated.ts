@@ -1948,6 +1948,175 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/vst/sessions": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** 开词汇量测试会话（classic 40 题 / cat ≤30 题） */
+        post: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody?: {
+                content: {
+                    "application/json": components["schemas"]["StartVstSessionBody"];
+                };
+            };
+            responses: {
+                /** @description 成功 */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["VstSessionResponse"];
+                    };
+                };
+                /** @description 请求参数不正确 */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+                /** @description 请求参数不正确 */
+                409: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+            };
+        };
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/vst/sessions/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** 查词汇量测试会话 */
+        get: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path: {
+                    id: string;
+                };
+                cookie?: never;
+            };
+            requestBody?: never;
+            responses: {
+                /** @description 成功 */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["VstSessionResponse"];
+                    };
+                };
+                /** @description 请求参数不正确 */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+                /** @description 请求参数不正确 */
+                404: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+            };
+        };
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/vst/sessions/{id}/answers": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** 提交一题词汇量测试作答 */
+        post: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path: {
+                    id: string;
+                };
+                cookie?: never;
+            };
+            requestBody?: {
+                content: {
+                    "application/json": components["schemas"]["VstAnswerBody"];
+                };
+            };
+            responses: {
+                /** @description 成功 */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["VstAnswerResponse"];
+                    };
+                };
+                /** @description 请求参数不正确 */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+                /** @description 请求参数不正确 */
+                404: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+                /** @description 请求参数不正确 */
+                409: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+            };
+        };
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/api/typing/summary": {
         parameters: {
             query?: never;
@@ -5868,6 +6037,98 @@ export interface components {
             type: "listening" | "speaking" | "reading" | "writing";
             isCorrect: boolean;
             familiar?: boolean;
+        };
+        StartVstSessionBody: {
+            /** @enum {string} */
+            mode: "listening" | "reading";
+            /** @enum {string} */
+            flow: "classic" | "cat";
+        };
+        VstAnswerBody: {
+            index: number | null;
+            optionIndex: number | null;
+        };
+        VstSessionResponse: {
+            /** @enum {boolean} */
+            success: true;
+            data: {
+                id: string;
+                learnerId: string;
+                mode: string;
+                flow: string;
+                status: string;
+                total: number;
+                currentBand: number;
+                wrongStreak: number;
+                answeredCount: number;
+                questions: {
+                    index: number;
+                    band: number;
+                    word: string;
+                    wordId: string;
+                    meaningZh: string;
+                    options: string[];
+                    audio: string | null;
+                }[];
+                answers: {
+                    [key: string]: unknown;
+                }[];
+                score: number;
+                radar: {
+                    score: number;
+                    bands: {
+                        band: number;
+                        size: number;
+                        asked: number;
+                        correct: number;
+                        acc: number;
+                        contribution: number;
+                    }[];
+                };
+                currentQuestionIndex: number | null;
+                finishedAt: string | null;
+                createdAt: string;
+                updatedAt: string;
+            };
+        };
+        VstAnswerResponse: {
+            /** @enum {boolean} */
+            success: true;
+            data: {
+                index: number;
+                word: string;
+                band: number;
+                isCorrect: boolean;
+                optionIndex: number;
+                correctOption: number;
+                correctMeaning: string;
+                answeredCount: number;
+                total: number;
+                currentBand: number;
+                wrongStreak: number;
+                finished: boolean;
+                nextQuestion: {
+                    index: number;
+                    band: number;
+                    word: string;
+                    wordId: string;
+                    meaningZh: string;
+                    options: string[];
+                    audio: string | null;
+                } | null;
+                score: number | null;
+                radar: {
+                    score: number;
+                    bands: {
+                        band: number;
+                        size: number;
+                        asked: number;
+                        correct: number;
+                        acc: number;
+                        contribution: number;
+                    }[];
+                } | null;
+            };
         };
         CompleteSessionBody: {
             bookCode: string;
