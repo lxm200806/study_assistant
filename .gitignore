@@ -33,6 +33,12 @@ server/certs/
 server/openapi.json
 # 本地参考词库（zhiyuwords.sqlite，约 360MB，不入库）
 server/data/build/english/*.sqlite
+# build/english 脚本生成物，不入库（可重建）：
+# enrichment＝shouji/tools/build_enrichment.py（merged/enriched.jsonl 约 105MB）；
+# senses_export＝npm run cidian:export-subset；exports＝runtime:export-assets / diff-book-assets
+server/data/build/english/enrichment/
+server/data/build/english/senses_export/
+server/data/build/english/exports/
 # 下载/本地私有原始文件：不进仓库、不进镜像
 server/data/downloads/english/kb/downloads/
 server/data/downloads/english/kb/md/
