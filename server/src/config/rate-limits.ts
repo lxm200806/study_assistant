@@ -38,6 +38,7 @@ export const RATE_LIMITS = {
   authRefresh: setting('AUTH_REFRESH', 15 * MINUTE, 60),
   authPassword: setting('AUTH_PASSWORD', HOUR, 10, '修改密码过于频繁，请稍后再试'),
   authWechat: setting('AUTH_WECHAT', HOUR, 10, '微信登录请求过于频繁，请稍后再试'),
+  authWechatWeb: setting('AUTH_WECHAT_WEB', HOUR, 60, '微信登录请求过于频繁，请稍后再试'),
   chat: setting('CHAT', MINUTE, 20),
   asrStart: setting('ASR_START', MINUTE, 10),
   asrChunk: setting('ASR_CHUNK', MINUTE, 600),

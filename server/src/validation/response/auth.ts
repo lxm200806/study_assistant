@@ -102,3 +102,16 @@ export const userMutationResponseSchema = z.object({
   success: z.literal(true),
   user: userSummarySchema
 })
+
+export const wechatOAuthUrlResponseSchema = z.object({
+  success: z.literal(true),
+  data: z.object({
+    url: z.string(),
+    mode: z.enum(['web', 'oa']).optional()
+  })
+})
+
+export const wechatBindResponseSchema = z.object({
+  success: z.literal(true),
+  data: z.object({ bound: z.boolean() })
+})

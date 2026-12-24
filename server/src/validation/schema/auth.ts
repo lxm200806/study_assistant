@@ -106,3 +106,19 @@ export type StudentNameBody = z.infer<typeof studentNameBodySchema>
 export type OnboardBody = z.infer<typeof onboardBodySchema>
 export type SubjectBody = z.infer<typeof subjectBodySchema>
 export type RoleBody = z.infer<typeof roleBodySchema>
+
+export const wechatLoginUrlQuerySchema = z.object({
+  mode: z.enum(['web', 'oa']).optional()
+})
+
+export const wechatTicketBodySchema = z.object({
+  ticket: z.string().trim().min(1, '缺少登录凭证').max(256)
+})
+
+export const wechatBindQuerySchema = z.object({
+  redirect: z.string().trim().max(300).optional()
+})
+
+export type WechatLoginUrlQuery = z.infer<typeof wechatLoginUrlQuerySchema>
+export type WechatTicketBody = z.infer<typeof wechatTicketBodySchema>
+export type WechatBindQuery = z.infer<typeof wechatBindQuerySchema>

@@ -45,6 +45,8 @@ const ALLOWLIST: string[] = [
   'POST /api/auth/sms/send',
   'POST /api/auth/username/check',
   'POST /api/auth/wechat',
+  // 浏览器 OAuth 回调：302 跳转回 H5，不返回 JSON 契约
+  'GET /api/auth/wechat/callback',
   'POST /api/billing/wechat/notify',
   'POST /api/billing/wechat/refund-notify',
   // stats / vocab / zhidou

@@ -19,6 +19,12 @@ model User {
   paymentRefunds   PaymentRefund[]
   pushTokens       PushToken[]
   wxOpenId         String?         @unique @map("wx_open_id")
+  /// 公众号网页授权 openid（微信内登录 + JSAPI 支付付款人）
+  wxOaOpenId       String?         @unique @map("wx_oa_open_id")
+  /// 开放平台网站应用 openid（PC 扫码登录）
+  wxWebOpenId      String?         @unique @map("wx_web_open_id")
+  /// 开放平台 UnionID（用于跨网站应用/公众号/小程序打通账号）
+  wxUnionId        String?         @unique @map("wx_union_id")
   phone            String?         @unique
   isGuest          Boolean         @default(false) @map("is_guest")
   hasOnboarded     Boolean         @default(false) @map("has_onboarded")
@@ -919,11 +925,13 @@ model PaymentOrder {
   providerOrderId String?   @map("provider_order_id")
   /// 微信支付 out_trade_no（<=32 位；内部订单仍用 UUID）
   outTradeNo      String?   @unique @map("out_trade_no")
-  /// native / h5（网页版微信支付渠道）
+  /// native / h5 / jsapi（网页版微信支付渠道）
   channel         String?
   /// 拉起支付使用的 appid（区别于登录 appid）
   payAppId        String?   @map("pay_app_id")
   prepayId        String?   @map("prepay_id")
+  /// JSAPI 支付付款人 openid（公众号 openid）
+  payerOpenId     String?   @map("payer_openid")
   codeUrl         String?   @map("code_url")
   h5Url           String?   @map("h5_url")
   payExpiresAt    DateTime? @map("pay_expires_at")

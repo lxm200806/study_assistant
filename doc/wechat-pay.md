@@ -1,9 +1,10 @@
 # 网页版微信支付接入
 
-当前实现范围：**PC/H5 网页微信支付**。
+当前实现范围：**PC/H5/微信内网页微信支付**。
 
 - PC 浏览器：微信支付 **Native**，后端生成二维码，用户微信扫码。
 - 手机浏览器：微信支付 **H5（MWEB）**，跳转微信收银台后返回。
+- 微信内置浏览器：微信支付 **JSAPI（公众号支付）**，前端通过 `WeixinJSBridge.invoke('getBrandWCPayRequest')` 调起，需要公众号 openid（由网页微信登录获取，缺省时引导补授权）。
 - 支付结果：微信异步回调 + 前端轮询订单状态双保险。
 - 小程序/App 的微信支付、支付宝、IAP 尚未接入。
 
@@ -42,6 +43,13 @@ WECHAT_PAY_H5_REDIRECT_URL=https://your-domain/#/pages/membership/membership
 # 可选：退款回调地址；留空时复用 WECHAT_PAY_NOTIFY_URL
 # 同一个回调入口按 event_type 区分支付与退款事件
 WECHAT_PAY_REFUND_NOTIFY_URL=https://your-domain/api/billing/wechat/refund-notify
+
+# JSAPI（微信内置浏览器）额外要求：
+# 1) 公众号 appid 与 WECHAT_PAY_APPID 一致，且已与商户号绑定并开通 JSAPI 支付；
+# 2) 配置公众号 OAuth（用于获取付款人 openid，见 doc/wechat-login.md）：
+# WECHAT_OA_APPID=公众号appid（缺省回退 WECHAT_PAY_APPID）
+# WECHAT_OA_SECRET=公众号AppSecret
+# WECHAT_OAUTH_APP_URL=https://your-domain
 ```
 
 `platform-certs.json` 格式：
@@ -59,10 +67,12 @@ WECHAT_PAY_REFUND_NOTIFY_URL=https://your-domain/api/billing/wechat/refund-notif
 ```text
 前端创建订单 POST /api/billing/orders
   → provider=wechat
-  → POST /api/billing/orders/:id/wechat-pay { channel: native | h5 }
+  → POST /api/billing/orders/:id/wechat-pay { channel: native | h5 | jsapi }
       Native: 返回 codeUrl + 服务端生成的 qrCodeDataUrl
       H5:     返回 h5Url
-  → PC 展示二维码 / 手机跳转微信
+      JSAPI:  返回 jsapi: { appId, timeStamp, nonceStr, package, signType, paySign }
+              （paySign 由商户私钥对 appId\ntimeStamp\nnonceStr\npackage\n 做 RSA-SHA256 签名）
+  → PC 展示二维码 / 手机跳转微信 / 微信内调起 JSAPI 支付
   → 微信回调 POST /api/billing/wechat/notify
       验签 → AES-256-GCM 解密 → 校验 mchid/appid/金额/订单号
       → 订单 paid + Subscription + EntitlementGrant
@@ -102,9 +112,12 @@ POST /api/admin/billing/orders/:id/refund
 
 ## 前端
 
-- PC：`membership.vue` 走 `native`，展示 `qrCodeDataUrl`，每 2 秒轮询订单，成功后刷新权益。
-- 手机浏览器：走 `h5`，跳转 `h5Url`；返回后页面重新加载权益。
-- 微信内置浏览器不支持 H5 支付（需要公众号 JSAPI），当前提示用户使用系统浏览器或 PC 扫码。
+- PC 浏览器：走原生 `native`，展示 `qrCodeDataUrl`，每 2 秒轮询订单，成功后刷新权益。
+- 手机浏览器（非微信）：走 `h5`，跳转 `h5Url`；返回后页面重新加载权益。
+- 微信内置浏览器：走 `jsapi`，用返回的 `jsapi` 参数调起 `WeixinJSBridge.invoke('getBrandWCPayRequest')`；用户支付成功后同样每 2 秒轮询订单，取消不轮询。
+  - 页面通过 `navigator.userAgent` 是否含 `MicroMessenger` 判断（`appx/platform/wechat.ts`）。
+  - 当前账号没有公众号 openid（例如用账号密码登录）时，接口返回 `code: 'WECHAT_OPENID_REQUIRED'`；前端调用 `GET /api/auth/wechat/bind-url` 跳转公众号授权，回调后用一次性 `wechatBindTicket` 调 `POST /api/auth/wechat/bind` 绑定到当前账号，再重新点击购买。
+  - 订单复用要求同 `channel=jsapi`、同 `payAppId`、同 `payerOpenId`（`PaymentOrder.payerOpenId`），每次复用都会重新生成 `timeStamp/nonceStr/paySign`。
 
 ## Docker 部署
 

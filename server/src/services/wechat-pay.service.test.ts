@@ -8,6 +8,8 @@ import { describe, expect, it, vi } from 'vitest'
 import {
   WechatPayClient,
   WechatPayError,
+  buildJsapiPayParams,
+  type WechatJsapiPayParams,
   type WechatPayConfig
 } from './wechat-pay.service'
 
@@ -317,5 +319,83 @@ describe('WechatPayClient', () => {
     await expect(
       client.createPayment({ outTradeNo: 'order-1', amountCents: 100, channel: 'native' })
     ).rejects.toMatchObject({ code: 'PARAM_ERROR', status: 400 })
+  })
+})
+
+describe('WechatPayClient JSAPI', () => {
+  it('creates a JSAPI payment with payer openid and signed pay params', async () => {
+    const fetchImpl = fetchResponse({ prepay_id: 'prepay-jsapi' })
+    const client = new WechatPayClient(config(), fetchImpl)
+
+    const result = await client.createPayment({
+      outTradeNo: 'order-jsapi',
+      amountCents: 100,
+      channel: 'jsapi',
+      payerOpenid: 'openid-1'
+    })
+
+    expect(result).toMatchObject({
+      channel: 'jsapi',
+      appid: 'wx-app-1',
+      prepayId: 'prepay-jsapi'
+    })
+    const jsapi = (result as { jsapi: WechatJsapiPayParams }).jsapi
+    expect(jsapi).toMatchObject({
+      appId: 'wx-app-1',
+      package: 'prepay_id=prepay-jsapi',
+      signType: 'RSA'
+    })
+    const message = `${jsapi.appId}\n${jsapi.timeStamp}\n${jsapi.nonceStr}\n${jsapi.package}\n`
+    expect(
+      createVerify('RSA-SHA256')
+        .update(message)
+        .verify(merchantKeys.publicKey, jsapi.paySign, 'base64')
+    ).toBe(true)
+
+    const [url, init] = (fetchImpl as unknown as ReturnType<typeof vi.fn>).mock.calls[0] as [
+      string,
+      { body: string }
+    ]
+    expect(url).toBe('https://api.mch.weixin.qq.com/v3/pay/transactions/jsapi')
+    const body = JSON.parse(init.body) as Record<string, unknown>
+    expect(body).toMatchObject({
+      appid: 'wx-app-1',
+      out_trade_no: 'order-jsapi',
+      payer: { openid: 'openid-1' }
+    })
+    expect(body.scene_info).toBeUndefined()
+  })
+
+  it('requires payer openid for JSAPI payments', async () => {
+    const fetchImpl = vi.fn()
+    const client = new WechatPayClient(config(), fetchImpl as unknown as typeof fetch)
+
+    await expect(
+      client.createPayment({ outTradeNo: 'order-1', amountCents: 100, channel: 'jsapi' })
+    ).rejects.toMatchObject({ code: 'WECHAT_JSAPI_OPENID_MISSING' })
+    expect(fetchImpl).not.toHaveBeenCalled()
+  })
+
+  it('builds deterministic JSAPI pay params with a verifiable signature', () => {
+    const params = buildJsapiPayParams({
+      appid: 'wx-app-1',
+      prepayId: 'prepay-1',
+      privateKeyPem: merchantKeys.privateKey,
+      timeStamp: '1700000000',
+      nonceStr: 'nonce-1'
+    })
+    expect(params).toMatchObject({
+      appId: 'wx-app-1',
+      timeStamp: '1700000000',
+      nonceStr: 'nonce-1',
+      package: 'prepay_id=prepay-1',
+      signType: 'RSA'
+    })
+    const message = 'wx-app-1\n1700000000\nnonce-1\nprepay_id=prepay-1\n'
+    expect(
+      createVerify('RSA-SHA256')
+        .update(message)
+        .verify(merchantKeys.publicKey, params.paySign, 'base64')
+    ).toBe(true)
   })
 })

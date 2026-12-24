@@ -1,5 +1,15 @@
 import { Request, Response } from 'express'
 import { register, login, refreshToken, getProfile, completeOnboarding, wechatGuestLogin, bindGuestPhone, setActiveSubject, setActiveRole, getTwoFactorStatus, setupTwoFactor, enableTwoFactor, disableTwoFactor, changePassword } from '../services/auth.service'
+import {
+  bindWithWechatTicket,
+  createWechatBindUrl,
+  createWechatLoginUrl,
+  exchangeWechatTicket,
+  handleWechatOAuthCallback
+} from '../services/wechat-oauth.service'
+import { normalizeAppBase, wechatLoginRedirect } from '../services/wechat-oauth-logic'
+import { validatedQuery } from '../validation/validate'
+import type { WechatBindQuery, WechatLoginUrlQuery, WechatTicketBody } from '../validation/schemas'
 import { checkRegisterUsername, sendRegisterSms } from '../services/sms.service'
 import { RegisterWaitError } from '../services/register-throttle'
 import { archiveChild, createChild, listChildren, renameChild, setActiveLearner } from '../services/family.service'
@@ -282,5 +292,84 @@ export async function wechatLoginHandler(req: Request, res: Response) {
     res.status(200).json(result)
   } catch (error) {
     res.status(400).json({ error: (error as Error).message })
+  }
+}
+
+function requestOrigin(req: Request): string {
+  return `${req.protocol}://${req.get('host') || ''}`
+}
+
+export async function wechatLoginUrlHandler(req: Request, res: Response) {
+  try {
+    const query = validatedQuery<WechatLoginUrlQuery>(res)
+    const data = await createWechatLoginUrl({
+      mode: query.mode,
+      userAgent: String(req.headers['user-agent'] || ''),
+      requestOrigin: requestOrigin(req)
+    })
+    res.status(200).json({ success: true, data })
+  } catch (error) {
+    res.status(400).json({ success: false, error: (error as Error).message })
+  }
+}
+
+export async function wechatCallbackHandler(req: Request, res: Response) {
+  try {
+    const result = await handleWechatOAuthCallback({
+      code: typeof req.query.code === 'string' ? req.query.code : '',
+      state: typeof req.query.state === 'string' ? req.query.state : '',
+      error: typeof req.query.error === 'string' ? req.query.error : '',
+      requestOrigin: requestOrigin(req)
+    })
+    res.redirect(302, result.redirectUrl)
+  } catch (error) {
+    const appBase = normalizeAppBase(process.env.WECHAT_OAUTH_APP_URL, requestOrigin(req))
+    res.redirect(302, wechatLoginRedirect(appBase, { error: (error as Error).message || '微信登录失败' }))
+  }
+}
+
+export async function wechatExchangeHandler(req: Request, res: Response) {
+  try {
+    const { ticket } = req.body as WechatTicketBody
+    const result = await exchangeWechatTicket(ticket, sessionContext(req))
+    res.status(200).json(result)
+  } catch (error) {
+    res.status(400).json({ error: (error as Error).message })
+  }
+}
+
+export async function wechatBindUrlHandler(req: Request, res: Response) {
+  try {
+    const query = validatedQuery<WechatBindQuery>(res)
+    const data = await createWechatBindUrl({
+      redirect: query.redirect,
+      requestOrigin: requestOrigin(req)
+    })
+    res.status(200).json({ success: true, data })
+  } catch (error) {
+    res.status(400).json({ success: false, error: (error as Error).message })
+  }
+}
+
+export async function wechatBindHandler(req: Request, res: Response) {
+  try {
+    const { ticket } = req.body as WechatTicketBody
+    const data = await bindWithWechatTicket(req.userId!, ticket)
+    res.status(200).json({ success: true, data })
+  } catch (error) {
+    const code = (error as Error).message
+    if (code === 'WECHAT_OPENID_TAKEN') {
+      res.status(409).json({ success: false, error: '该微信已绑定其他账号', code })
+      return
+    }
+    if (code === 'WECHAT_OA_ALREADY_BOUND') {
+      res.status(409).json({ success: false, error: '当前账号已绑定其他微信', code })
+      return
+    }
+    if (code === 'WECHAT_BIND_TICKET_INVALID') {
+      res.status(400).json({ success: false, error: '微信授权已过期，请重试', code })
+      return
+    }
+    res.status(400).json({ success: false, error: '微信绑定失败', code: code || undefined })
   }
 }

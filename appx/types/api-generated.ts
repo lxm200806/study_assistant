@@ -918,6 +918,190 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/auth/wechat/url": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** 获取网页微信登录授权地址（PC 扫码 / 微信内公众号授权） */
+        get: {
+            parameters: {
+                query?: {
+                    mode?: "web" | "oa";
+                };
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody?: never;
+            responses: {
+                /** @description 成功 */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["WechatOAuthUrlResponse"];
+                    };
+                };
+                /** @description 请求参数不正确 */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+            };
+        };
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/auth/wechat/exchange": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** 用微信网页登录 ticket 兑换会话 */
+        post: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody?: {
+                content: {
+                    "application/json": components["schemas"]["WechatTicketBody"];
+                };
+            };
+            responses: {
+                /** @description 成功 */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["TokenResponse"];
+                    };
+                };
+                /** @description 请求参数不正确 */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+            };
+        };
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/auth/wechat/bind-url": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** 获取微信内补授权地址（绑定公众号 openid，用于 JSAPI 支付） */
+        get: {
+            parameters: {
+                query?: {
+                    redirect?: string;
+                };
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody?: never;
+            responses: {
+                /** @description 成功 */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["WechatOAuthUrlResponse"];
+                    };
+                };
+                /** @description 请求参数不正确 */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+            };
+        };
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/auth/wechat/bind": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** 绑定公众号 openid（用一次性 bind ticket，用于 JSAPI 支付） */
+        post: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody?: {
+                content: {
+                    "application/json": components["schemas"]["WechatTicketBody"];
+                };
+            };
+            responses: {
+                /** @description 成功 */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["WechatBindResponse"];
+                    };
+                };
+                /** @description 请求参数不正确 */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+            };
+        };
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/api/books": {
         parameters: {
             query?: never;
@@ -4569,7 +4753,7 @@ export interface paths {
         };
         get?: never;
         put?: never;
-        /** 创建微信网页支付预支付单（Native/H5） */
+        /** 创建微信网页支付预支付单（Native/H5/JSAPI） */
         post: {
             parameters: {
                 query?: never;
@@ -6146,7 +6330,7 @@ export interface components {
         };
         WechatPayBody: {
             /** @enum {string} */
-            channel: "native" | "h5";
+            channel: "native" | "h5" | "jsapi";
         };
         RegisterPushTokenBody: {
             token: string;
@@ -6304,12 +6488,21 @@ export interface components {
             success: true;
             data: {
                 /** @enum {string} */
-                channel: "native" | "h5";
+                channel: "native" | "h5" | "jsapi";
                 appid: string;
                 prepayId: string;
                 codeUrl?: string;
                 h5Url?: string;
                 qrCodeDataUrl?: string;
+                jsapi?: {
+                    appId: string;
+                    timeStamp: string;
+                    nonceStr: string;
+                    package: string;
+                    /** @enum {string} */
+                    signType: "RSA";
+                    paySign: string;
+                };
             };
         };
         PushTokenRegistrationResponse: {
@@ -7196,6 +7389,32 @@ export interface components {
             success: true;
             data: {
                 [key: string]: unknown;
+            };
+        };
+        WechatLoginUrlQuery: {
+            /** @enum {string} */
+            mode?: "web" | "oa";
+        };
+        WechatTicketBody: {
+            ticket: string;
+        };
+        WechatBindQuery: {
+            redirect?: string;
+        };
+        WechatOAuthUrlResponse: {
+            /** @enum {boolean} */
+            success: true;
+            data: {
+                url: string;
+                /** @enum {string} */
+                mode?: "web" | "oa";
+            };
+        };
+        WechatBindResponse: {
+            /** @enum {boolean} */
+            success: true;
+            data: {
+                bound: boolean;
             };
         };
     };

@@ -16,7 +16,11 @@ import type { PaymentOrderParams, WechatPayBody } from '../validation/schemas'
 function errorStatus(message: string): number {
   if (message === 'ORDER_NOT_FOUND' || message === 'CLASS_GROUP_NOT_FOUND') return 404
   if (message === 'CLASS_GROUP_FORBIDDEN') return 403
-  if (message === 'PAYMENT_PROVIDER_NOT_CONFIGURED' || message === 'WECHAT_PAY_NOT_CONFIGURED') {
+  if (
+    message === 'PAYMENT_PROVIDER_NOT_CONFIGURED' ||
+    message === 'WECHAT_PAY_NOT_CONFIGURED' ||
+    message === 'WECHAT_JSAPI_NOT_CONFIGURED'
+  ) {
     return 503
   }
   if (
@@ -110,6 +114,18 @@ export async function wechatPayHandler(req: Request, res: Response) {
     res.json({ success: true, data: result })
   } catch (error) {
     const message = (error as Error).message
+    if (message === 'WECHAT_OPENID_REQUIRED') {
+      res
+        .status(400)
+        .json({ success: false, error: '请先完成微信授权', code: 'WECHAT_OPENID_REQUIRED' })
+      return
+    }
+    if (message === 'WECHAT_JSAPI_NOT_CONFIGURED') {
+      res
+        .status(503)
+        .json({ success: false, error: '微信内支付暂不可用', code: 'WECHAT_JSAPI_NOT_CONFIGURED' })
+      return
+    }
     res.status(errorStatus(message)).json({ success: false, error: message })
   }
 }

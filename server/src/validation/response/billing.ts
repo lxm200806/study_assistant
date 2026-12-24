@@ -46,13 +46,23 @@ export const paymentOrderSchema = z.object({
   paidAt: z.string().nullable()
 })
 
+export const wechatJsapiPayParamsSchema = z.object({
+  appId: z.string(),
+  timeStamp: z.string(),
+  nonceStr: z.string(),
+  package: z.string(),
+  signType: z.literal('RSA'),
+  paySign: z.string()
+})
+
 export const wechatPaymentDataSchema = z.object({
-  channel: z.enum(['native', 'h5']),
+  channel: z.enum(['native', 'h5', 'jsapi']),
   appid: z.string(),
   prepayId: z.string(),
   codeUrl: z.string().optional(),
   h5Url: z.string().optional(),
-  qrCodeDataUrl: z.string().optional()
+  qrCodeDataUrl: z.string().optional(),
+  jsapi: wechatJsapiPayParamsSchema.optional()
 })
 
 export const wechatPaymentResponseSchema = z.object({

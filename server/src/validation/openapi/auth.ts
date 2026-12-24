@@ -1,4 +1,4 @@
-import { registry, credentials, refresh, activeStudent, onboardBody, subjectBody, studentNameBody, roleBody, idParams, deleteAccountBody, disableTwoFactorBody, changePasswordBody, twoFactorCodeBody, registerPushTokenBody, tokenResponse, refreshResponse, simpleSuccessResponse, reloginRequiredResponse, pushTokenRegistrationResponse, pushTokenRemovalResponse, sessionsResponse, anyDataResponse, twoFactorStatusResponse, twoFactorSetupResponse, twoFactorToggleResponse, activeStudentResponse, profileResponse, studentsResponse, studentMutationResponse, userMutationResponse, badRequest, success } from './registry'
+import { registry, credentials, refresh, activeStudent, onboardBody, subjectBody, studentNameBody, roleBody, idParams, deleteAccountBody, disableTwoFactorBody, changePasswordBody, twoFactorCodeBody, registerPushTokenBody, tokenResponse, refreshResponse, simpleSuccessResponse, reloginRequiredResponse, pushTokenRegistrationResponse, pushTokenRemovalResponse, sessionsResponse, anyDataResponse, twoFactorStatusResponse, twoFactorSetupResponse, twoFactorToggleResponse, activeStudentResponse, profileResponse, studentsResponse, studentMutationResponse, userMutationResponse, wechatLoginUrlQuery, wechatTicketBody, wechatBindQuery, wechatOAuthUrlResponse, wechatBindResponse, badRequest, success } from './registry'
 
 export function registerAuthPaths(): void {
   registry.registerPath({
@@ -190,6 +190,40 @@ export function registerAuthPaths(): void {
     security: [{ bearerAuth: [] }],
     request: { params: idParams },
     responses: { 200: success(userMutationResponse), 400: badRequest }
+  })
+  registry.registerPath({
+    method: 'get',
+    path: '/api/auth/wechat/url',
+    tags: ['auth'],
+    summary: '获取网页微信登录授权地址（PC 扫码 / 微信内公众号授权）',
+    request: { query: wechatLoginUrlQuery },
+    responses: { 200: success(wechatOAuthUrlResponse), 400: badRequest }
+  })
+  registry.registerPath({
+    method: 'post',
+    path: '/api/auth/wechat/exchange',
+    tags: ['auth'],
+    summary: '用微信网页登录 ticket 兑换会话',
+    request: { body: { content: { 'application/json': { schema: wechatTicketBody } } } },
+    responses: { 200: success(tokenResponse), 400: badRequest }
+  })
+  registry.registerPath({
+    method: 'get',
+    path: '/api/auth/wechat/bind-url',
+    tags: ['auth'],
+    summary: '获取微信内补授权地址（绑定公众号 openid，用于 JSAPI 支付）',
+    security: [{ bearerAuth: [] }],
+    request: { query: wechatBindQuery },
+    responses: { 200: success(wechatOAuthUrlResponse), 400: badRequest }
+  })
+  registry.registerPath({
+    method: 'post',
+    path: '/api/auth/wechat/bind',
+    tags: ['auth'],
+    summary: '绑定公众号 openid（用一次性 bind ticket，用于 JSAPI 支付）',
+    security: [{ bearerAuth: [] }],
+    request: { body: { content: { 'application/json': { schema: wechatTicketBody } } } },
+    responses: { 200: success(wechatBindResponse), 400: badRequest }
   })
 }
 

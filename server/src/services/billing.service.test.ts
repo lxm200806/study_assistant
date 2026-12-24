@@ -1,3 +1,4 @@
+import { generateKeyPairSync } from 'node:crypto'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 
 const prismaMock = vi.hoisted(() => ({
@@ -21,7 +22,7 @@ const prismaMock = vi.hoisted(() => ({
   entitlementGrant: { findMany: vi.fn(), deleteMany: vi.fn() },
   creditLedger: { aggregate: vi.fn() },
   creditWallet: { findUnique: vi.fn() },
-  user: { findUniqueOrThrow: vi.fn(), update: vi.fn(), updateMany: vi.fn() },
+  user: { findUnique: vi.fn(), findUniqueOrThrow: vi.fn(), update: vi.fn(), updateMany: vi.fn() },
   $transaction: vi.fn()
 }))
 
@@ -43,6 +44,7 @@ import {
   clearBillingPlansCache,
   closePaymentOrder,
   createPaymentOrder,
+  createWechatPayment,
   listBillingPlans,
   payPaymentOrder,
   refundPaymentOrder,
@@ -465,5 +467,162 @@ describe('billing plans', () => {
     clearBillingPlansCache()
     await listBillingPlans()
     expect(prismaMock.membershipPlan.findMany).toHaveBeenCalledTimes(3)
+  })
+})
+
+describe('wechat jsapi payment', () => {
+  const merchantKeys = generateKeyPairSync('rsa', {
+    modulusLength: 2048,
+    publicKeyEncoding: { type: 'spki', format: 'pem' },
+    privateKeyEncoding: { type: 'pkcs8', format: 'pem' }
+  })
+
+  function stubWechatEnv(extra: Record<string, string> = {}) {
+    vi.stubEnv('PAYMENT_PROVIDER', 'wechat')
+    vi.stubEnv('WECHAT_PAY_MCHID', 'mch-1')
+    vi.stubEnv('WECHAT_PAY_APPID', 'wx-oa-1')
+    vi.stubEnv('WECHAT_PAY_API_V3_KEY', 'x'.repeat(32))
+    vi.stubEnv('WECHAT_PAY_MCH_SERIAL_NO', 'serial-1')
+    vi.stubEnv('WECHAT_PAY_PRIVATE_KEY', merchantKeys.privateKey)
+    vi.stubEnv('WECHAT_PAY_NOTIFY_URL', 'https://example.com/api/billing/wechat/notify')
+    vi.stubEnv('WECHAT_PAY_PLATFORM_CERTS', '{"platform-1":"dummy-cert"}')
+    vi.stubEnv('WECHAT_OA_SECRET', 'oa-secret')
+    for (const [key, value] of Object.entries(extra)) vi.stubEnv(key, value)
+    resetWechatPayClient()
+  }
+
+  function pendingOrder(overrides: Record<string, unknown> = {}) {
+    return {
+      id: 'order-1',
+      userId: 'u1',
+      status: 'pending',
+      provider: 'wechat',
+      amountCents: 2_990,
+      planCode: 'english_core_month',
+      payExpiresAt: new Date(Date.now() + 60_000),
+      outTradeNo: null,
+      channel: null,
+      payAppId: null,
+      prepayId: null,
+      payerOpenId: null,
+      codeUrl: null,
+      h5Url: null,
+      plan: plan(),
+      planSnapshot: null,
+      ...overrides
+    }
+  }
+
+  it('requires the signed-in account to have an OA openid', async () => {
+    stubWechatEnv()
+    prismaMock.paymentOrder.findFirst.mockResolvedValue(pendingOrder())
+    prismaMock.user.findUnique.mockResolvedValue({ wxOaOpenId: null })
+
+    await expect(createWechatPayment('u1', 'order-1', 'jsapi')).rejects.toThrow(
+      'WECHAT_OPENID_REQUIRED'
+    )
+    expect(prismaMock.paymentOrder.update).not.toHaveBeenCalled()
+  })
+
+  it('rejects JSAPI when the OA appid differs from the pay appid', async () => {
+    stubWechatEnv({ WECHAT_OA_APPID: 'wx-other' })
+    prismaMock.paymentOrder.findFirst.mockResolvedValue(pendingOrder())
+
+    await expect(createWechatPayment('u1', 'order-1', 'jsapi')).rejects.toThrow(
+      'WECHAT_JSAPI_NOT_CONFIGURED'
+    )
+    expect(prismaMock.user.findUnique).not.toHaveBeenCalled()
+  })
+
+  it('creates a JSAPI prepay and persists payer openid', async () => {
+    stubWechatEnv()
+    prismaMock.paymentOrder.findFirst.mockResolvedValue(pendingOrder())
+    prismaMock.user.findUnique.mockResolvedValue({ wxOaOpenId: 'openid-1' })
+    const fetchMock = vi.fn(async () => ({
+      ok: true,
+      status: 200,
+      text: async () => JSON.stringify({ prepay_id: 'prepay-new' })
+    }))
+    vi.stubGlobal('fetch', fetchMock)
+    resetWechatPayClient()
+
+    const result = await createWechatPayment('u1', 'order-1', 'jsapi')
+
+    expect(result).toMatchObject({
+      channel: 'jsapi',
+      appid: 'wx-oa-1',
+      prepayId: 'prepay-new'
+    })
+    expect((result as { jsapi: { package: string } }).jsapi.package).toBe('prepay_id=prepay-new')
+    expect(String((fetchMock.mock.calls[0] as unknown[])[0])).toContain(
+      '/v3/pay/transactions/jsapi'
+    )
+    expect(prismaMock.paymentOrder.update).toHaveBeenCalledWith(
+      expect.objectContaining({
+        where: { id: 'order-1' },
+        data: expect.objectContaining({
+          channel: 'jsapi',
+          payAppId: 'wx-oa-1',
+          prepayId: 'prepay-new',
+          payerOpenId: 'openid-1',
+          codeUrl: null,
+          h5Url: null
+        })
+      })
+    )
+  })
+
+  it('reuses a JSAPI prepay for the same payer and refreshes pay params', async () => {
+    stubWechatEnv()
+    prismaMock.paymentOrder.findFirst.mockResolvedValue(
+      pendingOrder({
+        channel: 'jsapi',
+        payAppId: 'wx-oa-1',
+        prepayId: 'prepay-old',
+        payerOpenId: 'openid-1'
+      })
+    )
+    prismaMock.user.findUnique.mockResolvedValue({ wxOaOpenId: 'openid-1' })
+    const fetchMock = vi.fn()
+    vi.stubGlobal('fetch', fetchMock)
+    resetWechatPayClient()
+
+    const result = await createWechatPayment('u1', 'order-1', 'jsapi')
+
+    expect(fetchMock).not.toHaveBeenCalled()
+    expect(prismaMock.paymentOrder.update).not.toHaveBeenCalled()
+    expect(result).toMatchObject({
+      channel: 'jsapi',
+      prepayId: 'prepay-old',
+      jsapi: expect.objectContaining({ package: 'prepay_id=prepay-old', signType: 'RSA' })
+    })
+  })
+
+  it('creates a new JSAPI prepay when the payer openid changed', async () => {
+    stubWechatEnv()
+    prismaMock.paymentOrder.findFirst.mockResolvedValue(
+      pendingOrder({
+        channel: 'jsapi',
+        payAppId: 'wx-oa-1',
+        prepayId: 'prepay-old',
+        payerOpenId: 'old-openid'
+      })
+    )
+    prismaMock.user.findUnique.mockResolvedValue({ wxOaOpenId: 'new-openid' })
+    const fetchMock = vi.fn(async () => ({
+      ok: true,
+      status: 200,
+      text: async () => JSON.stringify({ prepay_id: 'prepay-new' })
+    }))
+    vi.stubGlobal('fetch', fetchMock)
+    resetWechatPayClient()
+
+    const result = await createWechatPayment('u1', 'order-1', 'jsapi')
+    expect(result).toMatchObject({ prepayId: 'prepay-new' })
+    expect(prismaMock.paymentOrder.update).toHaveBeenCalledWith(
+      expect.objectContaining({
+        data: expect.objectContaining({ payerOpenId: 'new-openid' })
+      })
+    )
   })
 })

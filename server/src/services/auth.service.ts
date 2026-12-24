@@ -220,14 +220,19 @@ export async function setActiveRole(userId: string, role?: string, studentId?: s
   throw new Error('请选择家长或学生角色')
 }
 
-async function exchangeWechatCode(code: string): Promise<string> {
+interface WechatCodeIdentity {
+  openid: string
+  unionid: string | null
+}
+
+async function exchangeWechatCode(code: string): Promise<WechatCodeIdentity> {
   const trimmed = code.trim()
   if (trimmed.length === 0) throw new Error('Invalid wechat code')
   const appid = process.env.WECHAT_MP_APPID || 'wx32e635c32f59a0d1'
   const secret = process.env.WECHAT_MP_SECRET || ''
   if (secret.length === 0) {
     if (!isProduction() && process.env.WECHAT_LOGIN_STUB === 'true') {
-      return `wx_${trimmed.slice(0, 16)}`
+      return { openid: `wx_${trimmed.slice(0, 16)}`, unionid: null }
     }
     throw new Error('微信登录未配置')
   }
@@ -237,11 +242,14 @@ async function exchangeWechatCode(code: string): Promise<string> {
   url.searchParams.set('js_code', trimmed)
   url.searchParams.set('grant_type', 'authorization_code')
   const response = await fetch(url)
-  const body = (await response.json()) as { openid?: string; errmsg?: string }
+  const body = (await response.json()) as { openid?: string; unionid?: string; errmsg?: string }
   if (body.openid == null || body.openid.length === 0) {
     throw new Error(body.errmsg || '微信登录失败')
   }
-  return body.openid
+  return {
+    openid: body.openid,
+    unionid: typeof body.unionid === 'string' && body.unionid.length > 0 ? body.unionid : null
+  }
 }
 
 function guestUsername(openId: string): string {
@@ -249,19 +257,75 @@ function guestUsername(openId: string): string {
   return `guest_${tail.length > 0 ? tail : 'user'}`
 }
 
-/** 用小程序 code 换 OpenID。同一个 OpenID 始终回到同一个游客，不另开账号。 */
-export async function wechatGuestLogin(code: string, context?: SessionContext) {
-  const openId = await exchangeWechatCode(code)
-  let user = await prisma.user.findUnique({ where: { wxOpenId: openId } })
-  if (!user) {
-    let username = guestUsername(openId)
-    const taken = await prisma.user.findUnique({ where: { username }, select: { id: true } })
-    if (taken) username = `${username}_${randomBytes(2).toString('hex')}`
-    user = await prisma.user.create({
+export type WechatLoginSource = 'mp' | 'oa' | 'web'
+
+export interface WechatIdentityInput {
+  source: WechatLoginSource
+  openid: string
+  unionid?: string | null
+}
+
+function findUserByWechatOpenId(source: WechatLoginSource, openid: string) {
+  if (source === 'oa') return prisma.user.findUnique({ where: { wxOaOpenId: openid } })
+  if (source === 'web') return prisma.user.findUnique({ where: { wxWebOpenId: openid } })
+  return prisma.user.findUnique({ where: { wxOpenId: openid } })
+}
+
+/**
+ * 按微信来源 openid 找回账号（来源：小程序 mp / 公众号 oa / 网站应用 web）；
+ * 找不到时再按 unionid 找回并补齐来源 openid；仍找不到则新建微信游客。
+ */
+export async function findOrCreateWechatUser(input: WechatIdentityInput) {
+  const openid = input.openid.trim()
+  if (openid.length === 0) throw new Error('Invalid wechat code')
+  const unionid =
+    input.unionid != null && input.unionid.trim().length > 0 ? input.unionid.trim() : null
+
+  let user = await findUserByWechatOpenId(input.source, openid)
+  if (!user && unionid) {
+    user = await prisma.user.findUnique({ where: { wxUnionId: unionid } })
+  }
+
+  if (user) {
+    const sourceField =
+      input.source === 'oa' ? 'wxOaOpenId' : input.source === 'web' ? 'wxWebOpenId' : 'wxOpenId'
+    const patch: {
+      wxOpenId?: string
+      wxOaOpenId?: string
+      wxWebOpenId?: string
+      wxUnionId?: string
+    } = {}
+    if (!user[sourceField]) patch[sourceField] = openid
+    if (unionid && !user.wxUnionId) {
+      const unionOwner = await prisma.user.findUnique({
+        where: { wxUnionId: unionid },
+        select: { id: true }
+      })
+      if (!unionOwner || unionOwner.id === user.id) patch.wxUnionId = unionid
+    }
+    if (Object.keys(patch).length > 0) {
+      user = await prisma.user.update({ where: { id: user.id }, data: patch })
+    }
+    const kids = await listChildren(user.id)
+    if (kids.length === 0) {
+      await createChild(user.id, '我')
+      user = await prisma.user.findUniqueOrThrow({ where: { id: user.id } })
+    }
+    return user
+  }
+
+  let username = guestUsername(openid)
+  const taken = await prisma.user.findUnique({ where: { username }, select: { id: true } })
+  if (taken) username = `${username}_${randomBytes(2).toString('hex')}`
+  try {
+    const created = await prisma.user.create({
       data: {
         username,
         passwordHash: await hashPassword(randomBytes(24).toString('hex')),
-        wxOpenId: openId,
+        wxOpenId: input.source === 'mp' ? openid : null,
+        wxOaOpenId: input.source === 'oa' ? openid : null,
+        wxWebOpenId: input.source === 'web' ? openid : null,
+        wxUnionId: unionid,
         isGuest: true,
         hasOnboarded: true,
         activeRole: 'student',
@@ -269,15 +333,35 @@ export async function wechatGuestLogin(code: string, context?: SessionContext) {
         displayName: '游客'
       }
     })
-    await createChild(user.id, '我')
-    user = await prisma.user.findUniqueOrThrow({ where: { id: user.id } })
-  } else {
-    const kids = await listChildren(user.id)
-    if (kids.length === 0) await createChild(user.id, '我')
-    user = await prisma.user.findUniqueOrThrow({ where: { id: user.id } })
+    await createChild(created.id, '我')
+    return prisma.user.findUniqueOrThrow({ where: { id: created.id } })
+  } catch (error) {
+    // 并发登录可能同时建号触发唯一约束冲突：回读已存在账号
+    if ((error as { code?: string }).code === 'P2002') {
+      const existing = await findUserByWechatOpenId(input.source, openid)
+      if (existing) return existing
+    }
+    throw error
   }
+}
+
+/** 用微信身份（openid/unionid）找回或创建游客并签发会话。 */
+export async function loginWithWechatIdentity(
+  identity: WechatIdentityInput,
+  context?: SessionContext
+) {
+  const user = await findOrCreateWechatUser(identity)
   const tokens = await issueSessionTokens(user, context)
   return { ...tokens, user: await withFamily(user) }
+}
+
+/** 用小程序 code 换 OpenID。同一个 OpenID 始终回到同一个游客，不另开账号。 */
+export async function wechatGuestLogin(code: string, context?: SessionContext) {
+  const identity = await exchangeWechatCode(code)
+  return loginWithWechatIdentity(
+    { source: 'mp', openid: identity.openid, unionid: identity.unionid },
+    context
+  )
 }
 
 export async function bindGuestPhone(userId: string, phone: string, code: string) {

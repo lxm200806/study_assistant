@@ -30,6 +30,14 @@
         />
         <button class="start" :disabled="busy" @tap="handleLogin">{{ busy ? '登录中…' : '登录' }}</button>
         <button class="ghost" @tap="showRegister">注册账号</button>
+        <!-- #ifdef H5 -->
+        <view class="divider">
+          <text class="divider-text">或</text>
+        </view>
+        <button class="wechat" :disabled="wechatLoading" @tap="handleWechatLogin">
+          {{ wechatLoading ? '正在跳转…' : '微信登录' }}
+        </button>
+        <!-- #endif -->
       </view>
     </view>
   </view>
@@ -40,12 +48,37 @@
 import { ref } from 'vue'
 import { useUserStore } from '@/stores/user'
 import { enterAsGuest } from '@/utils/guest'
+import { authAPI } from '@/services/auth'
+import { isWechatBrowser } from '@/platform/wechat'
+import { openExternalUrl, removeHashQueryParams } from '@/platform/window'
+import { parseWechatLoginQuery, wechatAuthErrorMessage } from '@/utils/wechat-auth'
+import { showErrorDialog } from '@/utils/feedback'
 
 const userStore = useUserStore()
 const username = ref('')
 const password = ref('')
 const busy = ref(false)
+const wechatLoading = ref(false)
+const wechatLoginInFlight = ref(false)
 const guestHint = ref('')
+
+onLoad((query: Record<string, unknown>) => {
+  const parsed = parseWechatLoginQuery(query)
+  if (parsed.ticket.length === 0 && parsed.error.length === 0) return
+  removeHashQueryParams(['wechatTicket', 'wechatError'])
+  if (parsed.error.length > 0) {
+    showErrorDialog(wechatAuthErrorMessage(parsed.error), '微信登录失败')
+    return
+  }
+  wechatLoginInFlight.value = true
+  void (async () => {
+    const ok = await userStore.loginWithWechatTicket(parsed.ticket)
+    if (!ok) {
+      wechatLoginInFlight.value = false
+      uni.reLaunch({ url: '/pages/login/login' })
+    }
+  })()
+})
 
 onShow(async () => {
   // #ifdef MP-WEIXIN
@@ -60,9 +93,31 @@ onShow(async () => {
   }
   return
   // #endif
+  if (wechatLoginInFlight.value) return
+  busy.value = false
+  wechatLoading.value = false
   const loggedIn = await userStore.checkLogin()
   if (loggedIn) userStore.goRoles()
 })
+
+async function handleWechatLogin(): Promise<void> {
+  if (busy.value || wechatLoading.value) return
+  const mode: 'web' | 'oa' = isWechatBrowser() ? 'oa' : 'web'
+  wechatLoading.value = true
+  try {
+    const result = await authAPI.wechatLoginUrl(mode)
+    const url = result.data?.url || ''
+    if (url.length === 0) throw new Error(result.error || '微信登录未配置')
+    if (!openExternalUrl(url)) throw new Error('当前环境无法打开微信授权页')
+  } catch (error) {
+    wechatLoading.value = false
+    const message =
+      error != null && typeof error === 'object' && 'message' in error
+        ? String((error as { message: unknown }).message)
+        : '微信登录失败'
+    showErrorDialog(message, '微信登录失败')
+  }
+}
 
 async function handleLogin(): Promise<void> {
   if (busy.value) return
@@ -159,5 +214,31 @@ function showRegister(): void {
   border-width: 1px;
   border-style: solid;
   border-color: var(--appx-border, #e0d7cb);
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 16px;
+}
+
+.divider-text {
+  font-size: 12px;
+  color: var(--appx-text-3, #9a9084);
+}
+
+.wechat {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  line-height: 40px;
+  border-radius: 999px;
+  font-size: 16px;
+  background-color: var(--appx-surface-2, #ffffff);
+  color: var(--appx-accent, #0f6e6a);
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-accent, #0f6e6a);
 }
 </style>

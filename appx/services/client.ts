@@ -70,7 +70,7 @@ export function promptSessionExpired(message = '登录已失效，请重新登�
   })
 }
 
-const AUTH_CREDENTIAL_PATHS = ['/auth/login', '/auth/register', '/auth/refresh', '/auth/wechat']
+const AUTH_CREDENTIAL_PATHS = ['/auth/login', '/auth/register', '/auth/refresh', '/auth/wechat', '/auth/wechat/exchange']
 let refreshInFlight: Promise<boolean> | null = null
 let refreshFailedByNetwork = false
 
@@ -193,7 +193,7 @@ export async function request<T>(
           return
         }
 
-        reject(apiError(errMsg, statusCode))
+        reject(apiError(errMsg, statusCode, body.code))
       },
       fail: (err: any) => {
         reject(networkError(err?.errMsg != null ? String(err.errMsg) : 'Network error'))

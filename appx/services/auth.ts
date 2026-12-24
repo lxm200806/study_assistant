@@ -1,4 +1,5 @@
 import { request, requestDirect } from '@/services/client'
+import { buildQuery } from '@/utils/query'
 import type { ApiResponse, AuthUser, LearnerInfo } from '@/types/auth'
 
 export interface TokenResponse extends ApiResponse<unknown> {
@@ -15,6 +16,28 @@ export interface SetActiveStudentResponse extends ApiResponse<unknown> {
 export const authAPI = {
   wechat(code: string): Promise<TokenResponse> {
     return requestDirect<TokenResponse>('/auth/wechat', 'POST', { code })
+  },
+
+  wechatLoginUrl(mode: 'web' | 'oa'): Promise<ApiResponse<{ url: string }>> {
+    return requestDirect<ApiResponse<{ url: string }>>(
+      `/auth/wechat/url?${buildQuery({ mode })}`,
+      'GET'
+    )
+  },
+
+  wechatExchange(ticket: string): Promise<TokenResponse> {
+    return requestDirect<TokenResponse>('/auth/wechat/exchange', 'POST', { ticket })
+  },
+
+  wechatBindUrl(redirect: string): Promise<ApiResponse<{ url: string }>> {
+    return request<{ url: string }>(
+      `/auth/wechat/bind-url?${buildQuery({ redirect })}`,
+      'GET'
+    )
+  },
+
+  wechatBind(ticket: string): Promise<ApiResponse<{ bound: boolean }>> {
+    return request<{ bound: boolean }>('/auth/wechat/bind', 'POST', { ticket })
   },
 
   bindPhone(phone: string, code: string): Promise<TokenResponse> {

@@ -79,6 +79,44 @@ export function openExternalUrl(url: string): boolean {
   return true
 }
 
+/** 从当前 hash 路由 query 中移除指定参数（保留路径与其它参数），不触发路由跳转。 */
+export function removeHashQueryParams(keys: string[]): void {
+  if (
+    typeof window === 'undefined' ||
+    window.history == null ||
+    typeof window.history.replaceState !== 'function'
+  ) {
+    return
+  }
+  try {
+    const hash = String(window.location.hash || '')
+    if (!hash.startsWith('#/')) return
+    const route = hash.slice(1)
+    const queryIndex = route.indexOf('?')
+    if (queryIndex < 0) return
+    const pathPart = route.slice(0, queryIndex)
+    const removed = new Set(keys)
+    const remaining = route
+      .slice(queryIndex + 1)
+      .split('&')
+      .filter(part => part.length > 0)
+      .filter(part => {
+        let key = part.split('=')[0] || ''
+        try {
+          key = decodeURIComponent(key)
+        } catch (_) {
+          // keep raw key
+        }
+        return !removed.has(key)
+      })
+    const nextHash = `#${pathPart}${remaining.length > 0 ? `?${remaining.join('&')}` : ''}`
+    const base = `${window.location.pathname}${window.location.search}`
+    window.history.replaceState(window.history.state, '', `${base}${nextHash}`)
+  } catch (_) {
+    // ignore
+  }
+}
+
 /** 把 CSS 变量写到 document 根元素（H5 主题变量）；非 H5 环境为空操作。 */
 export function setRootCssVariables(variables: Record<string, string>): void {
   if (typeof document === 'undefined' || document.documentElement == null) return

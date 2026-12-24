@@ -24,13 +24,25 @@ export interface PaymentOrder {
   paidAt?: string | null
 }
 
+export type WechatPayChannel = 'native' | 'h5' | 'jsapi'
+
+export interface WechatJsapiPayParams {
+  appId: string
+  timeStamp: string
+  nonceStr: string
+  package: string
+  signType: 'RSA'
+  paySign: string
+}
+
 export interface WechatPaymentData {
-  channel: 'native' | 'h5'
+  channel: WechatPayChannel
   appid: string
   prepayId: string
   codeUrl?: string
   h5Url?: string
   qrCodeDataUrl?: string
+  jsapi?: WechatJsapiPayParams
 }
 
 export const billingAPI = {
@@ -53,7 +65,7 @@ export const billingAPI = {
     return request<PaymentOrder>(`/billing/orders/${encodeURIComponent(id)}`, 'GET')
   },
 
-  wechatPay(id: string, channel: 'native' | 'h5'): Promise<ApiResponse<WechatPaymentData>> {
+  wechatPay(id: string, channel: WechatPayChannel): Promise<ApiResponse<WechatPaymentData>> {
     return request<WechatPaymentData>(
       `/billing/orders/${encodeURIComponent(id)}/wechat-pay`,
       'POST',

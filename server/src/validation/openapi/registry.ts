@@ -51,6 +51,9 @@ import {
   onboardBodySchema,
   payOrderBodySchema,
   wechatPayBodySchema,
+  wechatLoginUrlQuerySchema,
+  wechatTicketBodySchema,
+  wechatBindQuerySchema,
   pointIdParamsSchema,
   practiceBodySchema,
   randomCountQuerySchema,
@@ -114,6 +117,8 @@ import {
   pushTokenRegistrationResponseSchema,
   pushTokenRemovalResponseSchema,
   wechatPaymentResponseSchema,
+  wechatOAuthUrlResponseSchema,
+  wechatBindResponseSchema,
   refreshResponseSchema,
   reloginRequiredResponseSchema,
   reviewResponseSchema,
@@ -440,6 +445,14 @@ export const chineseObjectResponse = registry.register(
 export const chineseArrayResponse = registry.register('ChineseArrayResponse', chineseArrayResponseSchema)
 export const adminResponse = registry.register('AdminResponse', adminResponseSchema)
 export const speechResponse = registry.register('SpeechResponse', speechResponseSchema)
+export const wechatLoginUrlQuery = registry.register('WechatLoginUrlQuery', wechatLoginUrlQuerySchema)
+export const wechatTicketBody = registry.register('WechatTicketBody', wechatTicketBodySchema)
+export const wechatBindQuery = registry.register('WechatBindQuery', wechatBindQuerySchema)
+export const wechatOAuthUrlResponse = registry.register(
+  'WechatOAuthUrlResponse',
+  wechatOAuthUrlResponseSchema
+)
+export const wechatBindResponse = registry.register('WechatBindResponse', wechatBindResponseSchema)
 
 export const badRequest = { description: '请求参数不正确' }
 export const success = (schema: z.ZodTypeAny) => ({

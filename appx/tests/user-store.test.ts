@@ -4,6 +4,7 @@ import { createPinia, setActivePinia } from 'pinia'
 const authMocks = vi.hoisted(() => ({
   login: vi.fn(),
   register: vi.fn(),
+  wechatExchange: vi.fn(),
   profile: vi.fn(),
   logout: vi.fn(),
   onboard: vi.fn(),
@@ -131,6 +132,40 @@ describe('appx user store', () => {
     expect(await store.checkLogin()).toBe(true)
     expect(store.isChinese).toBe(false)
     expect(authMocks.setSubject).toHaveBeenCalledWith('english')
+  })
+
+  it('logs in with a WeChat OAuth ticket and lands on role selection', async () => {
+    authMocks.wechatExchange.mockResolvedValue({
+      accessToken: 'access-wx',
+      refreshToken: 'refresh-wx',
+      user: demoUser
+    })
+    authMocks.setRole.mockResolvedValue({
+      user: { ...demoUser, activeRole: 'parent' }
+    })
+
+    const store = useUserStore()
+    const ok = await store.loginWithWechatTicket('ticket-1')
+    await vi.runAllTimersAsync()
+
+    expect(ok).toBe(true)
+    expect(authMocks.wechatExchange).toHaveBeenCalledWith('ticket-1')
+    expect(storage.get('accessToken')).toBe('access-wx')
+    expect(storage.get('refreshToken')).toBe('refresh-wx')
+    expect(store.isLoggedIn).toBe(true)
+    expect(reLaunch).toHaveBeenCalledWith({ url: '/pages/family/students' })
+  })
+
+  it('returns false and keeps the session cleared when the WeChat ticket is invalid', async () => {
+    authMocks.wechatExchange.mockRejectedValue(new Error('登录凭证无效或已过期'))
+
+    const store = useUserStore()
+    const ok = await store.loginWithWechatTicket('bad-ticket')
+
+    expect(ok).toBe(false)
+    expect(storage.has('accessToken')).toBe(false)
+    expect(store.isLoggedIn).toBe(false)
+    expect(reLaunch).not.toHaveBeenCalled()
   })
 
   it('clears tokens and returns to login on logout', () => {

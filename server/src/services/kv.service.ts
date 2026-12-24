@@ -140,6 +140,32 @@ export async function kvSet(key: string, value: unknown, ttlMs: number): Promise
   memory.set(key, { value: payload, expiresAt })
 }
 
+/** 读取并立即删除（一次性消费）；Redis 下用 Lua 脚本保证原子性。 */
+export async function kvTake<T>(key: string): Promise<T | null> {
+  const redis = await readyClient()
+  if (redis) {
+    try {
+      const value = (await redis.eval(
+        "local v = redis.call('GET', KEYS[1]); if v then redis.call('DEL', KEYS[1]) end; return v",
+        1,
+        key
+      )) as string | null
+      return value ? (JSON.parse(value) as T) : null
+    } catch {
+      // fall through
+    }
+  }
+  const entry = memory.get(key)
+  if (!entry) return null
+  memory.delete(key)
+  if (entry.expiresAt <= Date.now()) return null
+  try {
+    return JSON.parse(entry.value) as T
+  } catch {
+    return entry.value as T
+  }
+}
+
 export async function kvDelete(key: string): Promise<void> {
   const redis = await readyClient()
   if (redis) {

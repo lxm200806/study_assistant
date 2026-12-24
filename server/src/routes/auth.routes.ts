@@ -8,6 +8,11 @@ import {
   profileHandler,
   onboardHandler,
   wechatLoginHandler,
+  wechatLoginUrlHandler,
+  wechatCallbackHandler,
+  wechatExchangeHandler,
+  wechatBindUrlHandler,
+  wechatBindHandler,
   bindGuestPhoneHandler,
   setSubjectHandler,
   listStudentsHandler,
@@ -29,7 +34,7 @@ import {
 } from '../controllers/auth.controller'
 import { authMiddleware } from '../middleware/auth'
 import { rateLimit } from '../middleware/rate-limit'
-import { validateBody, validateParams } from '../validation/validate'
+import { validateBody, validateParams, validateQuery } from '../validation/validate'
 import {
   changePasswordBodySchema,
   credentialsBodySchema,
@@ -47,7 +52,10 @@ import {
   setActiveStudentBodySchema,
   studentNameBodySchema,
   subjectBodySchema,
-  twoFactorCodeBodySchema
+  twoFactorCodeBodySchema,
+  wechatBindQuerySchema,
+  wechatLoginUrlQuerySchema,
+  wechatTicketBodySchema
 } from '../validation/schemas'
 import { RATE_LIMITS } from '../config/rate-limits'
 
@@ -63,6 +71,7 @@ const refreshLimit = rateLimit({ ...RATE_LIMITS.authRefresh, keyPrefix: 'auth-re
 const passwordLimit = rateLimit({ ...RATE_LIMITS.authPassword, keyPrefix: 'auth-password' })
 
 const smsLimit = rateLimit({ ...RATE_LIMITS.authRegister, keyPrefix: 'auth-sms' })
+const wechatWebLimit = rateLimit({ ...RATE_LIMITS.authWechatWeb, keyPrefix: 'auth-wechat-web' })
 
 router.post('/username/check', validateBody(usernameCheckBodySchema), checkUsernameHandler)
 router.post('/sms/send', smsLimit, validateBody(smsSendBodySchema), sendSmsHandler)
@@ -93,6 +102,33 @@ router.post(
   rateLimit({ ...RATE_LIMITS.authWechat, keyPrefix: 'auth-wechat' }),
   validateBody(wechatCodeBodySchema),
   wechatLoginHandler
+)
+router.get(
+  '/wechat/url',
+  wechatWebLimit,
+  validateQuery(wechatLoginUrlQuerySchema),
+  wechatLoginUrlHandler
+)
+router.get('/wechat/callback', wechatCallbackHandler)
+router.post(
+  '/wechat/exchange',
+  wechatWebLimit,
+  validateBody(wechatTicketBodySchema),
+  wechatExchangeHandler
+)
+router.get(
+  '/wechat/bind-url',
+  authMiddleware,
+  wechatWebLimit,
+  validateQuery(wechatBindQuerySchema),
+  wechatBindUrlHandler
+)
+router.post(
+  '/wechat/bind',
+  authMiddleware,
+  wechatWebLimit,
+  validateBody(wechatTicketBodySchema),
+  wechatBindHandler
 )
 router.post(
   '/guest/phone',

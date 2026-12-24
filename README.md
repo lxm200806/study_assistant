@@ -22,7 +22,7 @@
 
 ## 会员与权限
 
-会员按学科售卖（英语/语文/数学等），功能通过细粒度权限控制：`Permission` → `PlanPermission` → `Subscription/EntitlementGrant`，AI 使用单独的点数钱包。当前英语核心会员已启用，网页版微信支付支持 PC 扫码和手机 H5 跳转；语文/数学/SVIP/AI 包已预留但默认未上架。详见 [doc/entitlements.md](doc/entitlements.md) 和 [doc/wechat-pay.md](doc/wechat-pay.md)。
+会员按学科售卖（英语/语文/数学等），功能通过细粒度权限控制：`Permission` → `PlanPermission` → `Subscription/EntitlementGrant`，AI 使用单独的点数钱包。当前英语核心会员已启用，网页版微信支付支持 PC 扫码（Native）、手机浏览器 H5 跳转和微信内置浏览器 JSAPI 支付，网页版微信登录支持 PC 扫码和微信内公众号授权；语文/数学/SVIP/AI 包已预留但默认未上架。详见 [doc/entitlements.md](doc/entitlements.md)、[doc/wechat-pay.md](doc/wechat-pay.md) 和 [doc/wechat-login.md](doc/wechat-login.md)。
 
 ## 目录结构
 

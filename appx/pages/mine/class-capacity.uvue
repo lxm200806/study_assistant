@@ -69,10 +69,18 @@ import {
   type ClassGroupSummary
 } from '@/services/class'
 import { billingAPI, type PaymentOrder } from '@/services/billing'
+import { authAPI } from '@/services/auth'
 import { isBrowserH5 } from '@/platform/runtime'
+import { isWechatBrowser, payWithWechatJsapi } from '@/platform/wechat'
 import { isNarrowViewport, openExternalUrl } from '@/platform/window'
 import { useUserStore } from '@/stores/user'
 import { showErrorDialog } from '@/utils/feedback'
+import { withQuery } from '@/utils/query'
+import {
+  handleWechatBindQuery,
+  isWechatOpenIdRequiredError,
+  pickWechatPayChannel
+} from '@/utils/wechat-pay'
 
 const userStore = useUserStore()
 const groupId = ref('')
@@ -224,10 +232,40 @@ async function startWechatPay(order: PaymentOrder, plan: ClassCapacityPackage): 
     uni.showToast({ title: '小程序微信支付需要 JSAPI 商户配置，当前暂不可用', icon: 'none' })
     return
   }
-  const mobile = isNarrowViewport()
-  const result = await billingAPI.wechatPay(order.id, mobile ? 'h5' : 'native')
+  const channel = pickWechatPayChannel({
+    isWechat: isWechatBrowser(),
+    isNarrow: isNarrowViewport()
+  })
+  let result
+  try {
+    result = await billingAPI.wechatPay(order.id, channel)
+  } catch (error) {
+    if (channel === 'jsapi' && isWechatOpenIdRequiredError(error)) {
+      const bind = await authAPI.wechatBindUrl(
+        withQuery('/pages/mine/class-capacity', { id: groupId.value })
+      )
+      const url = bind.data?.url || ''
+      if (url.length > 0 && openExternalUrl(url)) {
+        uni.showToast({ title: '正在前往微信授权', icon: 'none' })
+        return
+      }
+    }
+    throw error
+  }
   const data = result.data
   if (data == null) throw new Error('微信支付下单失败')
+  if (data.channel === 'jsapi') {
+    if (data.jsapi == null) throw new Error('微信支付参数缺失')
+    const outcome = await payWithWechatJsapi(data.jsapi)
+    if (outcome === 'cancel') {
+      uni.showToast({ title: '已取消支付', icon: 'none' })
+      return
+    }
+    if (outcome !== 'ok') throw new Error('微信支付未完成，请重试')
+    uni.showToast({ title: '支付完成，正在确认', icon: 'none' })
+    startPolling(order.id)
+    return
+  }
   if (data.channel === 'h5') {
     if (data.h5Url != null && data.h5Url.length > 0) {
       uni.showToast({ title: '正在跳转微信支付', icon: 'none' })
@@ -307,6 +345,7 @@ function buyCapacity(plan: ClassCapacityPackage): void {
 onUnmounted(stopPolling)
 
 onLoad((query: any) => {
+  void handleWechatBindQuery(query)
   groupId.value = String(query?.id || '').trim()
 })
 

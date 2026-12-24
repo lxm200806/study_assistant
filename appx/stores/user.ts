@@ -281,6 +281,29 @@ export const useUserStore = defineStore('user', () => {
     }
   }
 
+  /** 网页版微信登录：用 OAuth 回跳的一次性 ticket 兑换会话，按普通登录完成后续跳转。 */
+  async function loginWithWechatTicket(ticket: string): Promise<boolean> {
+    try {
+      const result = await authAPI.wechatExchange(ticket)
+      if (result.accessToken == null || result.accessToken.length === 0) {
+        throw new Error('微信登录失败')
+      }
+      saveTokenPair(result.accessToken, result.refreshToken)
+      clearRoleChosen()
+      if (result.user != null) persistUser(result.user)
+      isLoggedIn.value = true
+      syncLearnerBookPreferences(true)
+      await useEntitlementsStore().load(true)
+      uni.showToast({ title: '登录成功', icon: 'success' })
+      navigateAfterAuth()
+      return true
+    } catch (error) {
+      const message = errorMessage(error, '微信登录失败')
+      uni.showToast({ title: message, icon: 'none' })
+      return false
+    }
+  }
+
   function clearSession(options: { toast?: string } = {}): void {
     useEntitlementsStore().reset()
     isLoggedIn.value = false
@@ -356,6 +379,7 @@ export const useUserStore = defineStore('user', () => {
     adoptSession,
     login,
     register,
+    loginWithWechatTicket,
     logout,
     clearSession,
     checkLogin,

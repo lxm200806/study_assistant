@@ -6,6 +6,7 @@ import {
   kvIncrWindow,
   kvMget,
   kvSet,
+  kvTake,
   redisEnabled,
   resetKvMemory,
   countStudyingPresence,
@@ -53,6 +54,20 @@ describe('kv service (memory fallback)', () => {
     expect(await kvGet('expire:key')).toBe('value')
     vi.advanceTimersByTime(101)
     expect(await kvGet('expire:key')).toBeNull()
+    vi.useRealTimers()
+  })
+
+  it('takes a value once and deletes it', async () => {
+    await kvSet('take:key', { a: 1 }, 1_000)
+    expect(await kvTake<{ a: number }>('take:key')).toEqual({ a: 1 })
+    expect(await kvTake('take:key')).toBeNull()
+  })
+
+  it('returns null when taking an expired value', async () => {
+    vi.useFakeTimers()
+    await kvSet('take:expired', 'value', 50)
+    vi.advanceTimersByTime(51)
+    expect(await kvTake('take:expired')).toBeNull()
     vi.useRealTimers()
   })
 })

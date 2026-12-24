@@ -27,6 +27,7 @@ import {
   type WechatPayClient,
   type WechatPaymentResult
 } from './wechat-pay.service'
+import { getWechatOAuthConfig } from './wechat-oauth.service'
 import {
   activationForOrder,
   billingOrderAmountCents,
@@ -212,7 +213,7 @@ export async function createPaymentOrder(
 }
 
 /**
- * 网页版微信支付：创建 Native（PC 扫码）或 H5（手机跳转）预支付单。
+ * 网页版微信支付：创建 Native（PC 扫码）、H5（手机浏览器跳转）或 JSAPI（微信内置浏览器）预支付单。
  */
 export async function createWechatPayment(
   userId: string,
@@ -234,6 +235,57 @@ export async function createWechatPayment(
 
   const client = getWechatPayClient()
   const appid = order.payAppId || client.appid
+
+  if (channel === 'jsapi') {
+    // JSAPI 付款人 openid 必须来自与支付同一 appid 的公众号授权（只信任服务端登录态）
+    const oaConfig = getWechatOAuthConfig('oa')
+    if (!oaConfig || oaConfig.appid !== client.appid) {
+      throw new Error('WECHAT_JSAPI_NOT_CONFIGURED')
+    }
+    const user = await prisma.user.findUnique({
+      where: { id: userId },
+      select: { wxOaOpenId: true }
+    })
+    const openid = user?.wxOaOpenId?.trim() || ''
+    if (!openid) throw new Error('WECHAT_OPENID_REQUIRED')
+    if (
+      order.channel === 'jsapi' &&
+      order.payAppId === client.appid &&
+      order.prepayId &&
+      order.payerOpenId === openid
+    ) {
+      return {
+        channel: 'jsapi',
+        appid: client.appid,
+        prepayId: order.prepayId,
+        jsapi: client.createJsapiPayParams(order.prepayId)
+      }
+    }
+    const outTradeNo = order.outTradeNo || order.id.replace(/-/g, '')
+    const result = await client.createPayment({
+      outTradeNo,
+      amountCents: order.amountCents,
+      channel: 'jsapi',
+      clientIp,
+      description: `知语-${order.plan.name}`.slice(0, 100),
+      payerOpenid: openid
+    })
+    await prisma.paymentOrder.update({
+      where: { id: order.id },
+      data: {
+        outTradeNo,
+        channel: 'jsapi',
+        payAppId: result.appid,
+        prepayId: result.prepayId || null,
+        payerOpenId: openid,
+        codeUrl: null,
+        h5Url: null,
+        payExpiresAt: new Date(Date.now() + PAY_TTL_MS)
+      }
+    })
+    return result
+  }
+
   if (order.channel === channel) {
     if (channel === 'native' && order.codeUrl) {
       return {
@@ -269,6 +321,7 @@ export async function createWechatPayment(
       channel: result.channel,
       payAppId: result.appid,
       prepayId: result.prepayId || null,
+      payerOpenId: null,
       codeUrl: result.channel === 'native' ? result.codeUrl : null,
       h5Url: result.channel === 'h5' ? result.h5Url : null,
       payExpiresAt: new Date(Date.now() + PAY_TTL_MS)

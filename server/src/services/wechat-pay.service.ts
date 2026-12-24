@@ -1,7 +1,7 @@
 import fs from 'node:fs'
 import { createDecipheriv, createSign, createVerify, randomBytes } from 'node:crypto'
 
-export type WechatPayChannel = 'native' | 'h5'
+export type WechatPayChannel = 'native' | 'h5' | 'jsapi'
 
 export interface WechatPayConfig {
   mchid: string
@@ -33,7 +33,23 @@ export interface WechatH5Payment {
   h5Url: string
 }
 
-export type WechatPaymentResult = WechatNativePayment | WechatH5Payment
+export interface WechatJsapiPayParams {
+  appId: string
+  timeStamp: string
+  nonceStr: string
+  package: string
+  signType: 'RSA'
+  paySign: string
+}
+
+export interface WechatJsapiPayment {
+  channel: 'jsapi'
+  appid: string
+  prepayId: string
+  jsapi: WechatJsapiPayParams
+}
+
+export type WechatPaymentResult = WechatNativePayment | WechatH5Payment | WechatJsapiPayment
 
 export interface WechatQueryResult {
   tradeState: string
@@ -181,6 +197,32 @@ function headerValue(
   return Array.isArray(value) ? value[0] || '' : value || ''
 }
 
+/** 生成 JSAPI 调起支付参数；paySign 用商户私钥对 appId\ntimeStamp\nnonceStr\npackage\n 做 RSA-SHA256 签名。 */
+export function buildJsapiPayParams(input: {
+  appid: string
+  prepayId: string
+  privateKeyPem: string
+  timeStamp?: string
+  nonceStr?: string
+}): WechatJsapiPayParams {
+  const timeStamp = input.timeStamp ?? String(Math.floor(Date.now() / 1000))
+  const nonceStr = input.nonceStr ?? randomBytes(16).toString('hex')
+  const pkg = `prepay_id=${input.prepayId}`
+  const message = `${input.appid}\n${timeStamp}\n${nonceStr}\n${pkg}\n`
+  const sign = createSign('RSA-SHA256')
+  sign.update(message)
+  sign.end()
+  const paySign = sign.sign(input.privateKeyPem, 'base64')
+  return {
+    appId: input.appid,
+    timeStamp,
+    nonceStr,
+    package: pkg,
+    signType: 'RSA',
+    paySign
+  }
+}
+
 export class WechatPayClient {
   constructor(
     private readonly config: WechatPayConfig,
@@ -195,12 +237,26 @@ export class WechatPayClient {
     return this.config.mchid
   }
 
+  createJsapiPayParams(
+    prepayId: string,
+    overrides?: { timeStamp?: string; nonceStr?: string }
+  ): WechatJsapiPayParams {
+    return buildJsapiPayParams({
+      appid: this.config.appid,
+      prepayId,
+      privateKeyPem: this.config.privateKeyPem,
+      timeStamp: overrides?.timeStamp,
+      nonceStr: overrides?.nonceStr
+    })
+  }
+
   async createPayment(input: {
     outTradeNo: string
     amountCents: number
     channel: WechatPayChannel
     clientIp?: string
     description?: string
+    payerOpenid?: string
   }): Promise<WechatPaymentResult> {
     const base = {
       appid: this.config.appid,
@@ -223,6 +279,27 @@ export class WechatPayClient {
         prepayId: data.prepay_id,
         codeUrl: data.code_url
       }
+    }
+
+    if (input.channel === 'jsapi') {
+      const openid = String(input.payerOpenid || '').trim()
+      if (!openid) throw new WechatPayError('缺少支付 openid', 'WECHAT_JSAPI_OPENID_MISSING')
+      const data = await this.request<{ prepay_id: string }>(
+        'POST',
+        '/v3/pay/transactions/jsapi',
+        { ...base, payer: { openid } }
+      )
+      const prepayId = data.prepay_id || ''
+      return {
+        channel: 'jsapi',
+        appid: this.config.appid,
+        prepayId,
+        jsapi: this.createJsapiPayParams(prepayId)
+      }
+    }
+
+    if (input.channel !== 'h5') {
+      throw new WechatPayError('不支持的支付渠道', 'WECHAT_PAY_CHANNEL_UNSUPPORTED')
     }
 
     const body = {

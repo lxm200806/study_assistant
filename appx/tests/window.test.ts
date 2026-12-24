@@ -7,6 +7,7 @@ import {
   onWindowKeydown,
   onWindowResize,
   openExternalUrl,
+  removeHashQueryParams,
   setRootCssVariables
 } from '@/platform/window'
 
@@ -79,5 +80,16 @@ describe('platform window adapters', () => {
   it('writes theme css variables to the document root', () => {
     setRootCssVariables({ '--appx-accent': '#123456' })
     expect(document.documentElement.style.getPropertyValue('--appx-accent')).toBe('#123456')
+  })
+
+  it('removes named hash query params while keeping the route and other params', () => {
+    window.location.hash = '#/pages/login/login?wechatTicket=abc&keep=1'
+    removeHashQueryParams(['wechatTicket'])
+    expect(window.location.hash).toBe('#/pages/login/login?keep=1')
+
+    window.location.hash = '#/pages/membership/membership?wechatBindTicket=bt'
+    removeHashQueryParams(['wechatBindTicket'])
+    expect(window.location.hash).toBe('#/pages/membership/membership')
+    window.location.hash = ''
   })
 })
