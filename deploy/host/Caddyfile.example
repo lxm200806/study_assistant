@@ -1,0 +1,23 @@
+# 宿主机 Caddy 示例：自动申请 HTTPS 证书 + 反代学员端容器（127.0.0.1:8088）
+# 复制为 /etc/caddy/Caddyfile 后把 app.muxizhiyu.cn 换成实际域名；
+# 微信域名校验文件放在 /var/www/wechat-verify/（例如 MP_verify_xxxx.txt）。
+
+app.muxizhiyu.cn {
+    encode zstd gzip
+
+    # 微信域名校验文件（公众号网页授权 / 小程序 / 开放平台）
+    @wechat_verify path_regexp wechat_verify ^/MP_verify_[A-Za-z0-9_-]+\.txt$
+    handle @wechat_verify {
+        root * /var/www/wechat-verify
+        file_server
+    }
+
+    handle {
+        reverse_proxy 127.0.0.1:8088 {
+            header_up X-Forwarded-Proto https
+            header_up X-Real-IP {remote_host}
+            # 关闭缓冲，保证 /api/chat/stream（SSE）实时输出
+            flush_interval -1
+        }
+    }
+}

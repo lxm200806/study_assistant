@@ -138,16 +138,22 @@ docker compose -f docker-compose.prod.yml down -v
 
 ## HTTPS
 
-生产环境语音功能（麦克风）需要 HTTPS。API 容器不映射宿主机端口；默认学员端在 `8088`、官网在 `8089`。
+生产环境语音功能（麦克风）、网页版微信登录与微信支付都需要 HTTPS。API 容器不映射宿主机端口；默认学员端在 `8088`、官网在 `8089`。
 需要 HTTPS/域名时，推荐在宿主机用 Nginx/Caddy 终止 TLS 再反代到 `127.0.0.1:8088`（学员端）等端口，
-不要把证书加进学员网页容器。例如使用 certbot：
+不要把证书加进学员网页容器。
 
-```bash
-sudo certbot --nginx -d app.muxizhiyu.cn
-```
+- Nginx 示例：`deploy/host/nginx-app.conf.example`（证书可用 `sudo certbot --nginx -d app.muxizhiyu.cn` 申请）
+- Caddy 示例：`deploy/host/Caddyfile.example`（自动申请/续期证书）
 
-Nginx 已内置 gzip、静态资源长缓存、`index.html` no-cache 和基础安全头；
-`/api/chat/stream` 单独关闭代理缓冲，其余 API 保持默认缓冲。
+要点：
+- 反代需带上 `Host`、`X-Real-IP`、`X-Forwarded-For`、`X-Forwarded-Proto https`；`/api/chat/stream`（SSE）关闭代理缓冲。
+- 服务器 `.env.prod` 的 `WECHAT_OAUTH_APP_URL`、`WECHAT_PAY_H5_APP_URL`、`WECHAT_PAY_H5_REDIRECT_URL`、`WECHAT_PAY_NOTIFY_URL` 用 `https://<域名>`。
+- 回调路径 `/api/auth/wechat/callback` 与 `/api/billing/wechat/notify` 都已走现有 `/api/` 反代，无需额外规则。
+- 微信平台要求的域名校验文件（如公众号网页授权域名的 `MP_verify_xxxx.txt`）有两种放置方式：
+  1. **宿主机反代（推荐，新增校验文件无需重打镜像）**：把文件放到 `/var/www/wechat-verify/`，示例配置已包含 `MP_verify_*.txt` 转发规则；
+  2. **随学员网页镜像发布**：把文件放入 `deploy/web/verify/` 后重新发布 web 镜像（Dockerfile 会复制到网页根目录，容器内 Nginx 以 `text/plain` 直接返回，不会落到 SPA）。
+- Nginx 已内置 gzip、静态资源长缓存、`index.html` no-cache 和基础安全头；
+  `/api/chat/stream` 单独关闭代理缓冲，其余 API 保持默认缓冲。
 
 ## 更新版本
 

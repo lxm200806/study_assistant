@@ -13,6 +13,7 @@
 2. 公众号：AppID / AppSecret，后台配置「网页授权域名」为网页域名。
 3. 若要让 PC 扫码与微信内授权落到同一账号：把网站应用和公众号绑定到同一个微信开放平台账号（两者会返回相同 `unionid`）。
 4. JSAPI 支付还需：公众号 AppID 已与微信支付商户号绑定并开通 JSAPI 支付，且与 `WECHAT_PAY_APPID` 一致（见 `doc/wechat-pay.md`）。
+5. 网页授权域名的校验文件 `MP_verify_*.txt` 需放在域名根目录可访问（放置方式见 `deploy/README.md` 的 HTTPS 小节）。
 
 ## 环境变量
 
