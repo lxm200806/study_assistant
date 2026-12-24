@@ -3,54 +3,15 @@ import prisma from '../prisma/client'
 import { todayKey } from '../utils/date-key'
 import { gradeDailyReview } from './screening-logic'
 import { normalizeModeStats, type ModeStats } from './mode-stats'
+import type { ScoreOutcome, WordScoreBreakdown } from './word-score'
 import {
-  applyScoreOutcome,
-  composeWordScore,
-  EMPTY_WORD_SCORE_STATE,
-  scoreLabel,
-  type ScoreOutcome,
-  type WordScoreBreakdown,
-  type WordScoreState
-} from './word-score'
+  buildWordScoreRefreshSnapshot,
+  mapWordScoreListRow,
+  nextScoreColumns,
+  scoreStateOf
+} from './word-score-logic'
 
 type Tx = Prisma.TransactionClient
-
-const TYPING_MODES = ['follow', 'self', 'recall', 'dictation'] as const
-
-interface ScoreColumns {
-  score: number
-  scoreSuccesses: number
-  wrongStreak: number
-  wrongStreakHigh: boolean
-}
-
-function scoreStateOf(row: ScoreColumns | null | undefined): WordScoreState {
-  if (!row) return { ...EMPTY_WORD_SCORE_STATE }
-  return {
-    score: row.score,
-    scoreSuccesses: row.scoreSuccesses,
-    wrongStreak: row.wrongStreak,
-    wrongStreakHigh: row.wrongStreakHigh
-  }
-}
-
-function nextScoreColumns(state: WordScoreState, outcome: ScoreOutcome): ScoreColumns {
-  const next = applyScoreOutcome(state, outcome)
-  return {
-    score: next.score,
-    scoreSuccesses: next.scoreSuccesses,
-    wrongStreak: next.wrongStreak,
-    wrongStreakHigh: next.wrongStreakHigh
-  }
-}
-
-function attempted(row: { practiceCount: number } | null | undefined): boolean {
-  return (row?.practiceCount ?? 0) > 0
-}
-
-function dailyAttempted(row: DailyWordReview | undefined): boolean {
-  return (row?.attempts ?? 0) > 0
-}
 
 /**
  * 把一条日聚合记录结算为「终身掌握分」事件（每个 word×skill×date 只做一次）。
@@ -172,51 +133,8 @@ export async function refreshWordScoreInTx(
     tx.dailyWordReview.findMany({ where: { learnerId, wordId, date: today } })
   ])
 
-  const statByType = new Map(stats.map(row => [row.type, row]))
-  const typingByMode = new Map(typingStats.map(row => [row.mode, row]))
-  const reading = statByType.get('reading')
-  const listening = statByType.get('listening')
-  const writing = statByType.get('writing')
-
-  const breakdown = composeWordScore({
-    reading: { score: reading?.score ?? 0, practiced: attempted(reading) },
-    listening: { score: listening?.score ?? 0, practiced: attempted(listening) },
-    writing: { score: writing?.score ?? 0, practiced: attempted(writing) },
-    typing: {
-      follow: typingByMode.get('follow')?.score ?? 0,
-      self: typingByMode.get('self')?.score ?? 0,
-      recall: typingByMode.get('recall')?.score ?? 0,
-      dictation: typingByMode.get('dictation')?.score ?? 0,
-      practiced: TYPING_MODES.some(mode => attempted(typingByMode.get(mode)))
-    }
-  })
-
-  const dailyBySkill = new Map(dailyRows.map(row => [row.skill, row]))
-  const dailyReading = dailyBySkill.get('reading')
-  const dailyListening = dailyBySkill.get('listening')
-  const dailyWriting = dailyBySkill.get('writing')
-  const dailyTyping = dailyBySkill.get('typing')
-  const todayBreakdown = composeWordScore({
-    reading: { score: dailyReading?.dailyScore ?? 0, practiced: dailyAttempted(dailyReading) },
-    listening: { score: dailyListening?.dailyScore ?? 0, practiced: dailyAttempted(dailyListening) },
-    writing: { score: dailyWriting?.dailyScore ?? 0, practiced: dailyAttempted(dailyWriting) },
-    typing: dailyTyping
-      ? { recall: dailyTyping.dailyScore, practiced: dailyAttempted(dailyTyping) }
-      : null
-  })
-  const hasToday = dailyRows.some(row => dailyAttempted(row))
-  const todayScore = hasToday ? todayBreakdown.overall : 0
-
-  const practiced = breakdown.recognizePracticed || breakdown.writePracticed
-  const data = {
-    score: breakdown.overall,
-    recognizeScore: breakdown.recognize,
-    writeScore: breakdown.write,
-    typingScore: breakdown.typing,
-    todayScore,
-    todayDate: hasToday ? today : '',
-    practiced
-  }
+  const snapshot = buildWordScoreRefreshSnapshot(stats, typingStats, dailyRows, today)
+  const data = snapshot.data
 
   await tx.wordScore.upsert({
     where: { learnerId_wordId: { learnerId, wordId } },
@@ -224,7 +142,7 @@ export async function refreshWordScoreInTx(
     update: data
   })
 
-  return { breakdown, todayScore }
+  return { breakdown: snapshot.breakdown, todayScore: snapshot.todayScore }
 }
 
 /** 闪记没过：把拼写相关分数压到 60 分以下，下次从跟写开始。 */
@@ -400,19 +318,6 @@ export async function getWordScoreList(
 
   return {
     total,
-    words: rows.map(row => ({
-      wordId: row.wordId,
-      word: row.word.word,
-      meaning: row.word.meaning,
-      score: row.score,
-      label: scoreLabel(row.score),
-      recognizeScore: row.recognizeScore,
-      writeScore: row.writeScore,
-      typingScore: row.typingScore,
-      // 今日分只在 today_date 等于今天时有效，避免跨天残留。
-      todayScore: row.todayDate === today ? row.todayScore : 0,
-      practiced: row.practiced,
-      updatedAt: row.updatedAt
-    }))
+    words: rows.map(row => mapWordScoreListRow(row, today))
   }
 }
