@@ -4,22 +4,22 @@ import { runSerializable } from '../prisma/tx'
 import { TtlCache } from '../utils/ttl-cache'
 import { kvDelete, kvGet, kvSet } from '../services/kv.service'
 import { PERMISSIONS_CATALOG, type PermissionKey } from './permissions'
+import {
+  applyUsageCounters,
+  buildAdminPermissions,
+  buildEffectivePermissions,
+  computeSubscriptionEndsAt,
+  mirrorPlanExpiry,
+  planSnapshot,
+  periodKeyFor,
+  quotaPeriodKeys,
+  type EffectivePermission,
+  type PermissionRule,
+  type PlanActivation
+} from './entitlement-logic'
 
-export interface PermissionRule {
-  key: string
-  kind: string
-  unit: string | null
-  limitValue: number | null
-  period: string | null
-}
-
-export interface EffectivePermission extends PermissionRule {
-  active: boolean
-  expiresAt: Date | null
-  used: number
-  remaining: number | null
-  sources: string[]
-}
+export type { EffectivePermission, PermissionRule, PlanActivation } from './entitlement-logic'
+export { periodKeyFor } from './entitlement-logic'
 
 export interface EntitlementsSnapshot {
   accountId: string
@@ -36,30 +36,6 @@ export interface EntitlementsSnapshot {
   }>
   credits: { balance: number }
   legacyPlan: { plan: string; expiresAt: Date | null }
-}
-
-export interface PlanActivation {
-  code: string
-  name: string
-  kind: string
-  subject: string
-  groupKey: string | null
-  days: number
-  priceCents: number
-  creditAmount: number
-  permissions: Array<{
-    permissionKey: string
-    limitValue: number | null
-    period: string | null
-  }>
-}
-
-interface GrantRecord {
-  permissionKey: string
-  sourceType: string
-  endsAt: Date | null
-  limitValue: number | null
-  period: string | null
 }
 
 interface GrantInput {
@@ -112,46 +88,6 @@ async function getFreePermissionKeys(): Promise<Set<string>> {
   return freeKeysCache.get('free') || new Set()
 }
 
-export function periodKeyFor(period: string | null | undefined, now = new Date()): string {
-  const year = now.getFullYear()
-  const month = String(now.getMonth() + 1).padStart(2, '0')
-  const day = String(now.getDate()).padStart(2, '0')
-  if (period === 'month') return `${year}-${month}`
-  if (period === 'day') return `${year}-${month}-${day}`
-  return 'total'
-}
-
-function isActiveGrant(grant: GrantRecord, now: Date): boolean {
-  return !grant.endsAt || grant.endsAt > now
-}
-
-function pickLimit(grants: GrantRecord[]): { limitValue: number | null; period: string | null } {
-  if (grants.some(grant => grant.limitValue == null)) {
-    return { limitValue: null, period: grants.find(grant => grant.limitValue == null)?.period || null }
-  }
-  return grants.reduce(
-    (best, grant) => {
-      if (best.limitValue == null || (grant.limitValue ?? 0) > best.limitValue) {
-        return { limitValue: grant.limitValue, period: grant.period }
-      }
-      return best
-    },
-    { limitValue: grants[0]?.limitValue ?? null, period: grants[0]?.period ?? null } as {
-      limitValue: number | null
-      period: string | null
-    }
-  )
-}
-
-function mergeExpiry(grants: GrantRecord[]): Date | null {
-  if (grants.some(grant => grant.endsAt == null)) return null
-  const latest = grants.reduce<Date | null>(
-    (max, grant) => (!max || (grant.endsAt && grant.endsAt > max) ? grant.endsAt : max),
-    null
-  )
-  return latest
-}
-
 /**
  * 账号级最终权限：免费套餐基线 + 有效授权（付费/赠送/试用），
  * 付费授权覆盖同名免费权限；管理员拥有所有权限。
@@ -174,21 +110,7 @@ export async function getEntitlements(accountId: string): Promise<EntitlementsSn
   }
 
   if (user.isAdmin) {
-    const permissions: Record<string, EffectivePermission> = {}
-    for (const permission of PERMISSIONS_CATALOG) {
-      permissions[permission.key] = {
-        key: permission.key,
-        kind: permission.kind,
-        unit: permission.unit ?? null,
-        limitValue: null,
-        period: null,
-        active: true,
-        expiresAt: null,
-        used: 0,
-        remaining: null,
-        sources: ['admin']
-      }
-    }
+    const permissions = buildAdminPermissions(PERMISSIONS_CATALOG)
     const subscriptions = await activeSubscriptions(accountId, now)
     const wallet = await prisma.creditWallet.findUnique({ where: { accountId } })
     return {
@@ -214,48 +136,7 @@ export async function getEntitlements(accountId: string): Promise<EntitlementsSn
     prisma.creditWallet.findUnique({ where: { accountId } })
   ])
 
-  const freeByKey = new Map(freeRules.map(rule => [rule.key, rule]))
-  const catalogByKey = new Map(PERMISSIONS_CATALOG.map(permission => [permission.key, permission]))
-  const grantsByKey = new Map<string, GrantRecord[]>()
-  for (const grant of grants) {
-    if (!isActiveGrant(grant, now)) continue
-    const list = grantsByKey.get(grant.permissionKey) || []
-    list.push(grant)
-    grantsByKey.set(grant.permissionKey, list)
-  }
-
-  const permissions: Record<string, EffectivePermission> = {}
-  for (const free of freeRules) {
-    permissions[free.key] = {
-      ...free,
-      active: true,
-      expiresAt: null,
-      used: 0,
-      remaining: free.limitValue == null ? null : free.limitValue,
-      sources: ['free']
-    }
-  }
-
-  for (const [key, keyGrants] of grantsByKey) {
-    const paid = keyGrants.filter(grant => grant.sourceType !== 'free')
-    if (!paid.length) continue
-    const permission = catalogByKey.get(key as PermissionKey)
-    const freeRule = freeByKey.get(key)
-    const { limitValue, period } = pickLimit(paid)
-    permissions[key] = {
-      key,
-      kind: permission?.kind || freeRule?.kind || 'access',
-      unit: permission?.unit || freeRule?.unit || null,
-      limitValue,
-      period,
-      active: true,
-      expiresAt: mergeExpiry(paid),
-      used: 0,
-      remaining: limitValue == null ? null : limitValue,
-      sources: [...new Set(paid.map(grant => grant.sourceType))]
-    }
-  }
-
+  const permissions = buildEffectivePermissions(freeRules, grants, PERMISSIONS_CATALOG, now)
   await attachUsage(accountId, permissions, now)
 
   return {
@@ -290,26 +171,16 @@ async function attachUsage(
   permissions: Record<string, EffectivePermission>,
   now: Date
 ): Promise<void> {
-  const quotaRows = Object.values(permissions).filter(
-    permission => permission.active && permission.limitValue != null
-  )
-  if (!quotaRows.length) return
+  const periodKeys = quotaPeriodKeys(permissions, now)
+  if (!periodKeys.length) return
 
-  const periodKeys = new Set(quotaRows.map(permission => periodKeyFor(permission.period, now)))
   const counters = await prisma.usageCounter.findMany({
-    where: { accountId, scopeId: 'account', periodKey: { in: [...periodKeys] } }
+    where: { accountId, scopeId: 'account', periodKey: { in: periodKeys } }
   })
   const usedByKey = new Map(
     counters.map(counter => [`${counter.permissionKey}:${counter.periodKey}`, counter.used])
   )
-
-  for (const permission of quotaRows) {
-    const periodKey = periodKeyFor(permission.period, now)
-    const used = usedByKey.get(`${permission.key}:${periodKey}`) || 0
-    permission.used = used
-    permission.remaining =
-      permission.limitValue == null ? null : Math.max(0, permission.limitValue - used)
-  }
+  applyUsageCounters(permissions, usedByKey, now)
 }
 
 interface CachedPermissionSet {
@@ -426,20 +297,6 @@ export async function revokePermissions(
   return result.count
 }
 
-function planSnapshot(plan: PlanActivation): Prisma.InputJsonValue {
-  return {
-    code: plan.code,
-    name: plan.name,
-    kind: plan.kind,
-    subject: plan.subject,
-    groupKey: plan.groupKey,
-    days: plan.days,
-    priceCents: plan.priceCents,
-    creditAmount: plan.creditAmount,
-    permissions: plan.permissions
-  } as Prisma.InputJsonValue
-}
-
 /**
  * 在订单事务内授予套餐权限。同 groupKey 的订阅从当前到期时间续期。
  * credit 套餐只增加点数，不创建订阅。
@@ -452,7 +309,7 @@ export async function activatePlanInTx(
 ): Promise<string | null> {
   const now = options.now || new Date()
   let subscriptionId: string | null = null
-  let endsAt = new Date(now.getTime() + Math.max(0, plan.days) * 86_400_000)
+  let endsAt = computeSubscriptionEndsAt(now, plan.days)
 
   if (plan.kind !== 'credit') {
     if (plan.groupKey) {
@@ -466,7 +323,7 @@ export async function activatePlanInTx(
         orderBy: { endsAt: 'desc' },
         select: { endsAt: true }
       })
-      if (current) endsAt = new Date(current.endsAt.getTime() + plan.days * 86_400_000)
+      if (current) endsAt = computeSubscriptionEndsAt(now, plan.days, current.endsAt)
     }
     const subscription = await tx.subscription.create({
       data: {
@@ -521,8 +378,7 @@ export async function activatePlanInTx(
       where: { id: accountId },
       select: { planExpiresAt: true }
     })
-    const current = user?.planExpiresAt && user.planExpiresAt > now ? user.planExpiresAt : now
-    const nextExpiry = new Date(Math.max(current.getTime(), endsAt.getTime()))
+    const nextExpiry = mirrorPlanExpiry(now, user?.planExpiresAt, endsAt)
     await tx.user.update({
       where: { id: accountId },
       data: { plan: 'premium', planExpiresAt: nextExpiry }

@@ -1,17 +1,17 @@
 import { describe, expect, it } from 'vitest'
-import { practicedForType, type WordStatEntry } from './mastery-aggregate.service'
+import { aggregateBookWordStats, practicedForType, type WordStatEntry } from './mastery-aggregate.service'
+import { buildCoveredSet } from './coverage-logic'
 
 /** 纯函数抽测：全局已练（同一技能）应视为已覆盖 */
-function buildCoveredSet(
+function coveredIds(
   cycleIds: string[],
   statsByWordId: Map<string, WordStatEntry[]>,
   trainingType?: string
 ): Set<string> {
-  const covered = new Set(cycleIds)
-  for (const [wordId, stats] of statsByWordId) {
-    if (practicedForType(stats, trainingType)) covered.add(wordId)
-  }
-  return covered
+  const aggregated = aggregateBookWordStats([...statsByWordId.keys()], statsByWordId)
+  return buildCoveredSet(cycleIds, aggregated, wordId =>
+    practicedForType(statsByWordId.get(wordId) ?? [], trainingType)
+  )
 }
 
 function stat(type: WordStatEntry['type'], mastery = 5): WordStatEntry {
@@ -32,7 +32,7 @@ describe('cross-book coverage', () => {
       ['pet-new', []],
       ['shared', [stat('reading')]]
     ])
-    const covered = buildCoveredSet([], stats, 'reading')
+    const covered = coveredIds([], stats, 'reading')
     expect(covered.has('ket-only')).toBe(true)
     expect(covered.has('shared')).toBe(true)
     expect(covered.has('pet-new')).toBe(false)
@@ -41,7 +41,7 @@ describe('cross-book coverage', () => {
   it('does not treat another skill as covered', () => {
     const stats = new Map([['reading-only', [stat('reading')]]])
 
-    expect(buildCoveredSet([], stats, 'writing').has('reading-only')).toBe(false)
-    expect(buildCoveredSet([], stats, 'reading').has('reading-only')).toBe(true)
+    expect(coveredIds([], stats, 'writing').has('reading-only')).toBe(false)
+    expect(coveredIds([], stats, 'reading').has('reading-only')).toBe(true)
   })
 })

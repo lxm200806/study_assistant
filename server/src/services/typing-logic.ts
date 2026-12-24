@@ -1,4 +1,4 @@
-import { stableUnit } from './smart-queue'
+import { stableUnit, type SmartQueueCandidate } from './smart-queue'
 
 export type TypingSource = 'smart' | 'wrong' | 'favorite' | 'random'
 
@@ -408,4 +408,212 @@ export function aggregateLearnerHistory(learnerId: string, rows: TypingSessionIn
       .filter(point => point.charsPerMinute > 0)
       .slice(-20)
   }
+}
+
+export interface TypingMarkFlags {
+  favorite: boolean
+  skipMastered: boolean
+  inWrongBook: boolean
+  wrongSource: string
+  wrongStreak: number
+}
+
+export function emptyTypingFlags(): TypingMarkFlags {
+  return { favorite: false, skipMastered: false, inWrongBook: false, wrongSource: '', wrongStreak: 0 }
+}
+
+/** 把 LearnerWordMark 行归一成标记；不在错词本时清空错词来源与连对。 */
+export function typingFlagsFrom(mark?: {
+  favorite: boolean
+  skipMastered: boolean
+  inWrongBook: boolean
+  wrongSource?: string
+  wrongStreak?: number
+} | null): TypingMarkFlags {
+  if (!mark) return emptyTypingFlags()
+  return {
+    favorite: mark.favorite,
+    skipMastered: mark.skipMastered,
+    inWrongBook: mark.inWrongBook,
+    wrongSource: mark.inWrongBook ? (mark.wrongSource || '') : '',
+    wrongStreak: mark.inWrongBook ? (mark.wrongStreak ?? 0) : 0
+  }
+}
+
+export interface TypingQueueStatSnapshot {
+  practiceCount: number
+  due: Date | null
+  recentLapse: boolean
+}
+
+/** 由拼写统计 + 标记构造队列候选；due 只有已到期才计入 dueMs。 */
+export function typingCandidateFrom(
+  id: string,
+  sortOrder: number,
+  stat: TypingQueueStatSnapshot | undefined,
+  mark: TypingMarkFlags,
+  now: number
+): QueueCandidate {
+  const dueMs = stat?.due && stat.due.getTime() <= now ? stat.due.getTime() : null
+  return {
+    id,
+    sortOrder,
+    practiced: (stat?.practiceCount ?? 0) > 0,
+    dueMs,
+    recentLapse: !!stat?.recentLapse,
+    inWrongBook: mark.inWrongBook,
+    favorite: mark.favorite,
+    skipMastered: mark.skipMastered
+  }
+}
+
+export interface TypingSummaryCounts {
+  due: number
+  unseen: number
+  skipped: number
+}
+
+/** 统计一本词书在指定拼写模式下的到期 / 未练 / 已跳过数量。 */
+export function summarizeTypingBook(
+  wordIds: string[],
+  statById: Map<string, TypingQueueStatSnapshot>,
+  markById: Map<string, { skipMastered?: boolean } | undefined>,
+  nowMs: number
+): TypingSummaryCounts {
+  let due = 0
+  let unseen = 0
+  let skipped = 0
+  for (const id of wordIds) {
+    const mark = markById.get(id)
+    if (mark?.skipMastered) {
+      skipped += 1
+      continue
+    }
+    const stat = statById.get(id)
+    const isDue = !!stat && (stat.recentLapse || (stat.due != null && stat.due.getTime() <= nowMs))
+    if (isDue) due += 1
+    else if (!stat || stat.practiceCount === 0) unseen += 1
+  }
+  return { due, unseen, skipped }
+}
+
+export interface TypingDayClassification {
+  mustIds: Set<string>
+  excludedIds: Set<string>
+}
+
+/** 按当天答题记录划分：必须再出现的词 / 当天已掌握应排除的词。 */
+export function classifyTypingDayRows(
+  rows: Array<{ wordId: string }>,
+  dayFlags: Map<string, TypingDayFlags>
+): TypingDayClassification {
+  const mustIds = new Set<string>()
+  const excludedIds = new Set<string>()
+  for (const row of rows) {
+    const flags = dayFlags.get(row.wordId)
+    if (flags?.must) mustIds.add(row.wordId)
+    else if (flags?.exclude) excludedIds.add(row.wordId)
+  }
+  return { mustIds, excludedIds }
+}
+
+export interface TypingSmartCandidateArgs<T extends { wordId: string; sortOrder: number }> {
+  eligible: T[]
+  statById: Map<string, TypingQueueStatSnapshot>
+  flagById: Map<string, TypingMarkFlags>
+  dayFlags: Map<string, TypingDayFlags>
+  mustIds: Set<string>
+  excludedIds: Set<string>
+  now: number
+}
+
+/** 拼写智能队列候选：错词本 > 到期 > 已练 > 新词的简化优先级，并带当天 weak 标记。 */
+export function buildTypingSmartCandidates<T extends { wordId: string; sortOrder: number }>(
+  args: TypingSmartCandidateArgs<T>
+): SmartQueueCandidate[] {
+  const { eligible, statById, flagById, dayFlags, mustIds, excludedIds, now } = args
+  return eligible
+    .filter(link => !mustIds.has(link.wordId) && !excludedIds.has(link.wordId))
+    .map(link => {
+      const candidate = typingCandidateFrom(
+        link.wordId,
+        link.sortOrder,
+        statById.get(link.wordId),
+        flagById.get(link.wordId) || emptyTypingFlags(),
+        now
+      )
+      return {
+        id: candidate.id,
+        order: candidate.sortOrder,
+        score: candidate.recentLapse
+          ? 100
+          : candidate.inWrongBook
+            ? 80
+            : candidate.dueMs != null
+              ? 60
+              : candidate.practiced
+                ? 10
+                : 0,
+        isNew: !candidate.practiced,
+        due: candidate.dueMs != null,
+        weak: candidate.recentLapse || !!dayFlags.get(link.wordId)?.weak,
+        recentWrong: candidate.inWrongBook,
+        lapses: 0
+      }
+    })
+}
+
+export interface TypingSessionInputRaw {
+  date?: unknown
+  durationMs?: unknown
+  typedChars?: unknown
+  correctChars?: unknown
+  itemCount?: unknown
+  correctCount?: unknown
+  kind?: unknown
+}
+
+export interface TypingSessionPayload {
+  date: string
+  durationMs: number
+  typedChars: number
+  correctChars: number
+  itemCount: number
+  correctCount: number
+  kind: 'words' | 'article'
+}
+
+function clampInt(raw: unknown, max: number): number {
+  const value = Number(raw)
+  if (!Number.isFinite(value)) return 0
+  return Math.min(max, Math.max(0, Math.floor(value)))
+}
+
+/** 校验并钳制一次拼写会话上报；日期 / 类型 / 条目数不合法时返回 null。 */
+export function normalizeTypingSessionInput(input: TypingSessionInputRaw): TypingSessionPayload | null {
+  const date = parseHistoryDate(input.date)
+  const kind = input.kind === 'article' ? 'article' : input.kind === 'words' ? 'words' : ''
+  const itemCount = clampInt(input.itemCount, 200)
+  if (!date || !kind || itemCount <= 0) return null
+  return {
+    date,
+    durationMs: clampInt(input.durationMs, 2 * 60 * 60 * 1000),
+    typedChars: clampInt(input.typedChars, 20000),
+    correctChars: clampInt(input.correctChars, 20000),
+    itemCount,
+    correctCount: Math.min(itemCount, clampInt(input.correctCount, 200)),
+    kind
+  }
+}
+
+/** 按小写拼写归并查到的词条；同拼写优先保留默认义项（senseKey 为空）。 */
+export function defaultWordsBySpelling<T extends { word: string; senseKey?: string | null }>(
+  found: T[]
+): Map<string, T> {
+  const bySpelling = new Map<string, T>()
+  for (const word of found) {
+    const key = word.word.toLowerCase()
+    if (!bySpelling.has(key) || word.senseKey === '') bySpelling.set(key, word)
+  }
+  return bySpelling
 }

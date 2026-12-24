@@ -4,18 +4,12 @@ import { formatBookWord } from '../utils/wordFormat'
 import { isPhraseWord } from '../utils/word-kind'
 import {
   aggregateBookWordStats,
-  getPriorityScore,
   getMasteryStatus,
   practicedForType,
   type WordStatEntry
 } from './mastery-aggregate.service'
-import {
-  buildFsrsFieldsFromStat,
-  computeDisplayMastery,
-  computeWeakPriorityScore,
-  getWeakReason
-} from './review-engine.service'
-import { pickSmartQueue, stableUnit, type SmartQueueCandidate } from './smart-queue'
+import { computeDisplayMastery } from './review-engine.service'
+import { pickSmartQueue } from './smart-queue'
 import { getBookByCode } from './book.service'
 import { loadCurriculumUnits } from '../data/vocabulary/curriculum-units'
 import { runSerializable } from '../prisma/tx'
@@ -28,9 +22,22 @@ import {
   settleDailyReviewsInTx,
   type DailyReviewSkill
 } from './daily-review.service'
+import {
+  buildCoveredSet,
+  buildSmartCoverageCandidates,
+  computeCoverageScore,
+  getTypeStat,
+  normalizeUnitId,
+  pickCoverageWords,
+  pickReviewWords,
+  pickWeakWords,
+  resolveUnitBookWords,
+  summarizeBookProgress,
+  type SessionMode
+} from './coverage-logic'
 import type { Prisma } from '@prisma/client'
 
-export type SessionMode = 'coverage' | 'smart' | 'weak' | 'review' | 'unit'
+export type { SessionMode } from './coverage-logic'
 
 export interface BookProgressInfo {
   bookCode: string
@@ -56,20 +63,13 @@ export async function getBookProgress(userId: string, bookCode: string): Promise
   const stats = await loadUserWordStats(userId, wordIds)
   const aggregated = aggregateBookWordStats(wordIds, stats)
 
-  let singleWordCount = 0
-  let phraseCount = 0
-  let practicedSingleWordCount = 0
-  let practicedPhraseCount = 0
-  for (const bv of book.vocabulary) {
-    const phrase = isPhraseWord(bv.word.word)
-    if (phrase) phraseCount += 1
-    else singleWordCount += 1
-    if (aggregated.get(bv.wordId)?.practiced) {
-      if (phrase) practicedPhraseCount += 1
-      else practicedSingleWordCount += 1
-    }
-  }
-  const practicedCount = [...aggregated.values()].filter(m => m.practiced).length
+  const {
+    singleWordCount,
+    phraseCount,
+    practicedCount,
+    practicedSingleWordCount,
+    practicedPhraseCount
+  } = summarizeBookProgress(book.vocabulary, aggregated)
   const progress = await prisma.bookStudyProgress.findUnique({
     where: { learnerId_bookId: { learnerId: userId, bookId: book.id } }
   })
@@ -122,120 +122,6 @@ async function loadUserWordStats(userId: string, wordIds: string[]): Promise<Map
     map.set(stat.wordId, list)
   }
   return map
-}
-
-function getTypeStat(
-  statsMap: Map<string, WordStatEntry[]>,
-  wordId: string,
-  trainingType?: string
-): WordStatEntry | undefined {
-  if (!trainingType) return undefined
-  return statsMap.get(wordId)?.find(s => s.type === trainingType)
-}
-
-function computeScore(
-  bvWordId: string,
-  statsMap: Map<string, WordStatEntry[]>,
-  aggregated: ReturnType<typeof aggregateBookWordStats> extends Map<string, infer V> ? V : never,
-  inCycle: boolean,
-  mode: SessionMode,
-  trainingType?: string
-): number {
-  const typeStat = getTypeStat(statsMap, bvWordId, trainingType)
-  const now = new Date()
-
-  if (mode === 'weak' || mode === 'review') {
-    if (typeStat) {
-      return computeWeakPriorityScore(buildFsrsFieldsFromStat(typeStat, now))
-    }
-    if (!aggregated.practiced) return 500
-    return getPriorityScore(aggregated, inCycle)
-  }
-
-  return getPriorityScore(aggregated, inCycle, typeStat)
-}
-
-/** 智能组卷的紧迫度权重，全部按“小时 / 记忆保持率 / 新词”解释，避免不可读的魔法数。 */
-const SMART_DUE_BASE = 2000
-const SMART_OVERDUE_HOURS_CAP = 24 * 14
-const SMART_OVERDUE_HOUR_WEIGHT = 3
-const SMART_NEW_BASE = 600
-const SMART_NEW_NOT_IN_CYCLE = 800
-const SMART_MASTERED_PENALTY = 1500
-const SMART_FORGETTING_WEIGHT = 300
-const SMART_WEAK_BONUS = 200
-const SMART_LAPSE_WEIGHT = 30
-const SMART_LAPSE_CAP = 180
-const SMART_JITTER = 10
-
-function computeSmartScore(
-  userId: string,
-  bvWordId: string,
-  statsMap: Map<string, WordStatEntry[]>,
-  aggregated: ReturnType<typeof aggregateBookWordStats> extends Map<string, infer V> ? V : never,
-  practiced: boolean,
-  inCycle: boolean,
-  trainingType: string | undefined,
-  dayKey: string
-): number {
-  const typeStat = getTypeStat(statsMap, bvWordId, trainingType)
-  const now = new Date()
-  const fsrs = typeStat ? buildFsrsFieldsFromStat(typeStat, now) : null
-  const due = fsrs?.due != null && fsrs.due.getTime() <= now.getTime()
-  const overdueHours = due ? (now.getTime() - fsrs!.due!.getTime()) / 3_600_000 : 0
-  const overdueUrgency = Math.min(SMART_OVERDUE_HOURS_CAP, overdueHours) * SMART_OVERDUE_HOUR_WEIGHT
-  const forgetting = fsrs ? (1 - fsrs.retrievability) * SMART_FORGETTING_WEIGHT : 0
-  const weakBonus = fsrs && getWeakReason(fsrs, now) ? SMART_WEAK_BONUS : 0
-  const lapsePenalty = fsrs ? Math.min(SMART_LAPSE_CAP, fsrs.lapses * SMART_LAPSE_WEIGHT) : 0
-
-  let score = getPriorityScore(aggregated, inCycle, typeStat)
-
-  if (due) {
-    score += SMART_DUE_BASE + overdueUrgency
-  }
-
-  // 生词优先；其它书已学过且未到期 → 大幅降权，不当新学刷
-  if (!practiced) {
-    score += SMART_NEW_BASE
-    if (!inCycle) score += SMART_NEW_NOT_IN_CYCLE
-  } else if (!due) {
-    score -= SMART_MASTERED_PENALTY
-  }
-
-  // 同一天同一用户的顺序稳定，跨天再变化，避免每次刷新都换一批词。
-  return score + forgetting + weakBonus - lapsePenalty + stableUnit(`${dayKey}:${userId}:${bvWordId}`) * SMART_JITTER
-}
-
-function normalizeUnitId(unitId: string): string {
-  const raw = unitId.trim()
-  if (!raw) return ''
-  return raw.startsWith('u') ? raw : `u${raw}`
-}
-
-/** 优先用课表 units.json 的词序；没有课表时再退回标签。 */
-function resolveUnitBookWords<T extends { wordId: string; word: { word: string; tags?: string[] } }>(
-  bookCode: string,
-  bookWordsAll: T[],
-  unitId: string
-): T[] {
-  const uid = normalizeUnitId(unitId)
-  const unit = loadCurriculumUnits(bookCode).find(u => normalizeUnitId(u.id) === uid)
-  if (unit?.words?.length) {
-    const bySpelling = new Map(bookWordsAll.map(bv => [bv.word.word.trim().toLowerCase(), bv] as const))
-    const ordered: T[] = []
-    const seen = new Set<string>()
-    for (const raw of unit.words) {
-      const key = raw.trim().toLowerCase()
-      const hit = bySpelling.get(key)
-      if (!hit || seen.has(hit.wordId)) continue
-      seen.add(hit.wordId)
-      ordered.push(hit)
-    }
-    if (ordered.length) return ordered
-  }
-
-  const tag = `kew-unit:${uid}`
-  return bookWordsAll.filter(bv => (bv.word.tags || []).includes(tag))
 }
 
 export async function getSessionWords(
@@ -329,14 +215,10 @@ export async function getSessionWords(
     })
   }
 
-  const cycleSet = new Set(progress.practicedWordIds)
   const practicedByType = (wordId: string) =>
     practicedForType(statsMap.get(wordId) ?? [], trainingType)
   // 全局已练（同一技能）= 跨书已学过，覆盖/新学时视同本轮已勾选
-  const coveredSet = new Set(cycleSet)
-  for (const [wordId] of aggregated) {
-    if (practicedByType(wordId)) coveredSet.add(wordId)
-  }
+  const coveredSet = buildCoveredSet(progress.practicedWordIds, aggregated, practicedByType)
 
   if (mode === 'smart') {
     const dayKey = todayKey(now)
@@ -367,34 +249,20 @@ export async function getSessionWords(
       dailyRows.filter(row => repeatRole(row) === 'eligible').map(row => row.wordId)
     )
 
-    const candidates: SmartQueueCandidate[] = bookWords
-      .filter(bv => !remedialIds.has(bv.wordId) && !finishedIds.has(bv.wordId))
-      .map(bv => {
-        const mastery = aggregated.get(bv.wordId)!
-        const inCycle = coveredSet.has(bv.wordId)
-        const typeStat = getTypeStat(statsMap, bv.wordId, trainingType)
-        const fsrs = typeStat ? buildFsrsFieldsFromStat(typeStat, now) : null
-        const due = fsrs?.due != null && fsrs.due.getTime() <= now.getTime()
-        return {
-          id: bv.wordId,
-          order: bv.sortOrder,
-          score: computeSmartScore(
-            userId,
-            bv.wordId,
-            statsMap,
-            mastery,
-            practicedByType(bv.wordId),
-            inCycle,
-            trainingType,
-            dayKey
-          ),
-          isNew: !practicedByType(bv.wordId),
-          due,
-          weak: due || eligibleRepeatIds.has(bv.wordId) || (fsrs ? getWeakReason(fsrs, now) != null : false),
-          recentWrong: typeStat?.recentLapse === true,
-          lapses: typeStat?.lapses ?? 0
-        }
-      })
+    const candidates = buildSmartCoverageCandidates({
+      userId,
+      bookWords,
+      statsMap,
+      aggregated,
+      coveredSet,
+      isPracticed: practicedByType,
+      trainingType,
+      dayKey,
+      now,
+      remedialIds,
+      finishedIds,
+      eligibleRepeatIds
+    })
     // 复习词最多约占一组的七成；没有到期或不稳的词时，整组都是新词。
     const remaining = Math.max(0, count - remedialWords.length)
     const selectedIds = remaining
@@ -418,33 +286,28 @@ export async function getSessionWords(
     }
   }
 
+  const scoreOf = (bv: (typeof bookWords)[number], scoreMode: SessionMode) =>
+    computeCoverageScore(
+      bv.wordId,
+      statsMap,
+      aggregated.get(bv.wordId)!,
+      coveredSet.has(bv.wordId),
+      scoreMode,
+      trainingType
+    )
+  const isDueWord = (bv: (typeof bookWords)[number]) => {
+    const typeStat = getTypeStat(statsMap, bv.wordId, trainingType)
+    return typeStat?.due != null && typeStat.due.getTime() <= now.getTime()
+  }
+
   if (mode === 'review') {
-    const practicedBookWords = bookWords.filter(bv => practicedByType(bv.wordId))
-    const dueWords = bookWords.filter(bv => {
-      const typeStat = getTypeStat(statsMap, bv.wordId, trainingType)
-      return typeStat?.due != null && typeStat.due.getTime() <= now.getTime()
+    const selectedBookWords = pickReviewWords({
+      bookWords,
+      count,
+      isDue: isDueWord,
+      isPracticed: bv => practicedByType(bv.wordId),
+      scoreOf
     })
-
-    let selectedBookWords = dueWords.slice(0, count)
-
-    if (selectedBookWords.length < count) {
-      const dueIds = new Set(selectedBookWords.map(bv => bv.wordId))
-      // 整本从未学过时没有可复习的词，退回新学兜底，避免空会话
-      const fallbackPool = practicedBookWords.length > 0
-        ? practicedBookWords
-        : bookWords.filter(bv => !practicedByType(bv.wordId))
-      const scored = fallbackPool
-        .filter(bv => !dueIds.has(bv.wordId))
-        .map(bv => ({
-          bv,
-          score: computeScore(bv.wordId, statsMap, aggregated.get(bv.wordId)!, coveredSet.has(bv.wordId), 'weak', trainingType)
-        }))
-        .sort((a, b) => b.score - a.score)
-      selectedBookWords = [
-        ...selectedBookWords,
-        ...scored.slice(0, count - selectedBookWords.length).map(s => s.bv)
-      ]
-    }
 
     const progressInfo = await getBookProgress(userId, bookCode)
     return {
@@ -456,37 +319,13 @@ export async function getSessionWords(
 
   // weak：先按薄弱度练已学词；没有已学词或数量不足时，才补新词。
   if (mode === 'weak') {
-    const scoredWeak = bookWords
-      .filter(bv => practicedByType(bv.wordId))
-      .map(bv => ({
-        bv,
-        score: computeScore(bv.wordId, statsMap, aggregated.get(bv.wordId)!, coveredSet.has(bv.wordId), 'weak', trainingType)
-      }))
-      .sort((a, b) => b.score - a.score)
-
-    let selectedBookWords = scoredWeak.slice(0, count).map(s => s.bv)
-
-    if (selectedBookWords.length < count) {
-      const taken = new Set(selectedBookWords.map(bv => bv.wordId))
-      const scoredNew = bookWords
-        .filter(bv => !practicedByType(bv.wordId) && !taken.has(bv.wordId))
-        .map(bv => ({
-          bv,
-          score: computeScore(
-            bv.wordId,
-            statsMap,
-            aggregated.get(bv.wordId)!,
-            coveredSet.has(bv.wordId),
-            mode,
-            trainingType
-          ) + (coveredSet.has(bv.wordId) ? -500 : 800)
-        }))
-        .sort((a, b) => b.score - a.score)
-      selectedBookWords = [
-        ...selectedBookWords,
-        ...scoredNew.slice(0, count - selectedBookWords.length).map(s => s.bv)
-      ]
-    }
+    const selectedBookWords = pickWeakWords({
+      bookWords,
+      count,
+      isPracticed: bv => practicedByType(bv.wordId),
+      isCovered: bv => coveredSet.has(bv.wordId),
+      scoreOf
+    })
 
     const progressInfo = await getBookProgress(userId, bookCode)
     return {
@@ -497,66 +336,14 @@ export async function getSessionWords(
   }
 
   // coverage：新学只抽「全局未练」；缺口再用到期复习补，避免 KET 词在 PET 当生词
-  const newLearning = bookWords.filter(bv => !practicedByType(bv.wordId))
-  const dueReview = bookWords.filter(bv => {
-    if (!practicedByType(bv.wordId)) return false
-    const typeStat = getTypeStat(statsMap, bv.wordId, trainingType)
-    return typeStat?.due != null && typeStat.due.getTime() <= now.getTime()
+  const selectedBookWords = pickCoverageWords({
+    bookWords,
+    count,
+    isPracticed: bv => practicedByType(bv.wordId),
+    isDue: isDueWord,
+    isCovered: bv => coveredSet.has(bv.wordId),
+    scoreOf
   })
-
-  const scoredNew = newLearning
-    .map(bv => ({
-      bv,
-      score: computeScore(
-        bv.wordId,
-        statsMap,
-        aggregated.get(bv.wordId)!,
-        coveredSet.has(bv.wordId),
-        mode,
-        trainingType
-      ) + (coveredSet.has(bv.wordId) ? -500 : 800)
-    }))
-    .sort((a, b) => b.score - a.score)
-
-  let selectedBookWords = scoredNew.slice(0, count).map(s => s.bv)
-
-  if (selectedBookWords.length < count && dueReview.length > 0) {
-    const taken = new Set(selectedBookWords.map(bv => bv.wordId))
-    const scoredDue = dueReview
-      .filter(bv => !taken.has(bv.wordId))
-      .map(bv => ({
-        bv,
-        score: computeScore(bv.wordId, statsMap, aggregated.get(bv.wordId)!, true, 'review', trainingType)
-      }))
-      .sort((a, b) => b.score - a.score)
-    selectedBookWords = [
-      ...selectedBookWords,
-      ...scoredDue.slice(0, count - selectedBookWords.length).map(s => s.bv)
-    ]
-  }
-
-  // 全书几乎都学过且没有 due：才回落到弱词，避免空场
-  if (selectedBookWords.length < count) {
-    const taken = new Set(selectedBookWords.map(bv => bv.wordId))
-    const scoredRest = bookWords
-      .filter(bv => !taken.has(bv.wordId))
-      .map(bv => ({
-        bv,
-        score: computeScore(
-          bv.wordId,
-          statsMap,
-          aggregated.get(bv.wordId)!,
-          coveredSet.has(bv.wordId),
-          'weak',
-          trainingType
-        )
-      }))
-      .sort((a, b) => b.score - a.score)
-    selectedBookWords = [
-      ...selectedBookWords,
-      ...scoredRest.slice(0, count - selectedBookWords.length).map(s => s.bv)
-    ]
-  }
 
   const progressInfo = await getBookProgress(userId, bookCode)
 

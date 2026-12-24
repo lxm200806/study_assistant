@@ -6,8 +6,7 @@ import { seedEntitlementCatalogOnce } from '../entitlements/seed'
 import {
   activatePlanInTx,
   addCreditsInTx,
-  invalidatePermissionCache,
-  type PlanActivation
+  invalidatePermissionCache
 } from '../entitlements/entitlement.service'
 import { TtlCache } from '../utils/ttl-cache'
 import { ensureClassCapacityPlans } from './class-capacity-plans.service'
@@ -28,10 +27,13 @@ import {
   type WechatPayClient,
   type WechatPaymentResult
 } from './wechat-pay.service'
-
-type PlanWithPermissions = Prisma.MembershipPlanGetPayload<{
-  include: { permissions: true }
-}>
+import {
+  activationForOrder,
+  billingOrderAmountCents,
+  planToActivation,
+  resolveBillingOrderLine,
+  resolveRefundRequest
+} from './billing-logic'
 
 type OrderWithPlan = Prisma.PaymentOrderGetPayload<{
   include: { plan: { include: { permissions: true } } }
@@ -142,12 +144,7 @@ export async function createPaymentOrder(
 
   // 班级扩容/激活码额度套餐必须指定自己的班级群；普通会员套餐不带 groupId。
   let classGroupId: string | null = null
-  let classVipQuantity: number | null = null
-  const capacityMembers = parseClassCapacityMembers(plan.code)
-  const isCapacityPlan = plan.kind === CLASS_CAPACITY_KIND || capacityMembers != null
-  const vipCodeType = classVipCodeTypeFromPlan(plan.code)
-  const vipCodePlan = parseClassVipCodePlan(plan.code)
-  const isVipCodePlan = plan.kind === CLASS_VIP_CODE_KIND || vipCodeType != null
+  const { isCapacityPlan, isVipCodePlan, classVipQuantity } = resolveBillingOrderLine(plan, quantity)
   if (isCapacityPlan || isVipCodePlan) {
     const targetId = (groupId || '').trim()
     if (targetId.length === 0) throw new Error('CLASS_GROUP_REQUIRED')
@@ -158,21 +155,7 @@ export async function createPaymentOrder(
     if (!group) throw new Error('CLASS_GROUP_NOT_FOUND')
     if (group.ownerId !== userId) throw new Error('CLASS_GROUP_FORBIDDEN')
     classGroupId = group.id
-    if (isVipCodePlan) {
-      if (vipCodePlan != null) {
-        // 团购包：人数由套餐固定（不支持单个购买，也不能改数量）
-        if (quantity != null && Math.trunc(quantity) !== vipCodePlan.quantity) {
-          throw new Error('INVALID_QUANTITY')
-        }
-        classVipQuantity = vipCodePlan.quantity
-      } else {
-        // 兼容旧版单人激活码套餐（已停用，仅兜底）
-        const qty = quantity == null ? 1 : Math.trunc(quantity)
-        if (!Number.isInteger(qty) || qty < 1 || qty > 1000) throw new Error('INVALID_QUANTITY')
-        classVipQuantity = qty
-      }
-    } else {
-      if (quantity != null && quantity !== 1) throw new Error('INVALID_QUANTITY')
+    if (isCapacityPlan && !isVipCodePlan) {
       // 每个班级每个档位只能购买一次（全额退款后可再次购买）
       const purchased = await prisma.paymentOrder.findMany({
         where: { classGroupId, planCode: plan.code, status: 'paid' },
@@ -219,7 +202,7 @@ export async function createPaymentOrder(
       planCode: plan.code,
       classGroupId,
       classVipQuantity,
-      amountCents: plan.priceCents * (vipCodePlan != null ? 1 : (classVipQuantity ?? 1)),
+      amountCents: billingOrderAmountCents(plan.code, plan.priceCents, classVipQuantity),
       provider,
       outTradeNo: provider === 'wechat' ? randomWechatNo() : null,
       payExpiresAt: new Date(now.getTime() + PAY_TTL_MS),
@@ -802,15 +785,7 @@ export async function refundPaymentOrder(
   if (!order) throw new Error('ORDER_NOT_FOUND')
   if (order.status !== 'paid') throw new Error('ORDER_NOT_REFUNDABLE')
 
-  const remaining = order.amountCents - order.refundedCents
-  const amountCents =
-    input.amountCents == null ? remaining : Math.floor(Number(input.amountCents))
-  if (!Number.isFinite(amountCents) || amountCents <= 0) {
-    throw new Error('INVALID_REFUND_AMOUNT')
-  }
-  if (amountCents > remaining) throw new Error('REFUND_AMOUNT_EXCEEDED')
-
-  const reason = String(input.reason || '').trim().slice(0, 200)
+  const { amountCents, reason } = resolveRefundRequest(order, input)
   const outRefundNo = randomWechatNo()
   const refund = await prisma.$transaction(async tx => {
     const reserved = await tx.paymentOrder.updateMany({
@@ -903,55 +878,4 @@ async function findOrderWithPlan(orderId: string, userId: string): Promise<Order
     where: { id: orderId, userId },
     include: { plan: { include: { permissions: true } } }
   })
-}
-
-function planToActivation(plan: PlanWithPermissions): PlanActivation {
-  return {
-    code: plan.code,
-    name: plan.name,
-    kind: plan.kind,
-    subject: plan.subject,
-    groupKey: plan.groupKey,
-    days: plan.days,
-    priceCents: plan.priceCents,
-    creditAmount: plan.creditAmount,
-    permissions: plan.permissions.map(permission => ({
-      permissionKey: permission.permissionKey,
-      limitValue: permission.limitValue,
-      period: permission.period
-    }))
-  }
-}
-
-function activationForOrder(order: OrderWithPlan): PlanActivation {
-  const fallback = planToActivation(order.plan)
-  const snapshot = order.planSnapshot as unknown
-  if (!snapshot || typeof snapshot !== 'object') return fallback
-
-  const data = snapshot as Record<string, unknown>
-  if (typeof data.code !== 'string' || !Array.isArray(data.permissions)) return fallback
-
-  const permissions = data.permissions
-    .filter((item): item is Record<string, unknown> => !!item && typeof item === 'object')
-    .map(item => ({
-      permissionKey: String(item.permissionKey || ''),
-      limitValue: typeof item.limitValue === 'number' ? item.limitValue : null,
-      period: typeof item.period === 'string' ? item.period : null
-    }))
-    .filter(item => item.permissionKey)
-
-  if (!permissions.length) return fallback
-
-  return {
-    code: String(data.code),
-    name: typeof data.name === 'string' ? data.name : fallback.name,
-    kind: typeof data.kind === 'string' ? data.kind : fallback.kind,
-    subject: typeof data.subject === 'string' ? data.subject : fallback.subject,
-    groupKey: typeof data.groupKey === 'string' ? data.groupKey : null,
-    days: typeof data.days === 'number' ? data.days : fallback.days,
-    priceCents: typeof data.priceCents === 'number' ? data.priceCents : fallback.priceCents,
-    creditAmount:
-      typeof data.creditAmount === 'number' ? data.creditAmount : fallback.creditAmount,
-    permissions
-  }
 }

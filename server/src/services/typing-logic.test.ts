@@ -4,10 +4,18 @@ import {
   answersMatch,
   aggregateLearnerHistory,
   articleKeyFor,
+  buildTypingSmartCandidates,
+  classifyTypingDayRows,
+  defaultWordsBySpelling,
+  emptyTypingFlags,
   liveMarks,
   mergeLexical,
   nextWrongBookState,
+  normalizeTypingSessionInput,
+  summarizeTypingBook,
+  typingCandidateFrom,
   typingDayFlags,
+  typingFlagsFrom,
   parseWordTokens,
   pickDueSentences,
   pickQueueIds,
@@ -16,7 +24,8 @@ import {
   splitPieces,
   splitSentences,
   wordsForWrongBook,
-  type QueueCandidate
+  type QueueCandidate,
+  type TypingMarkFlags
 } from './typing-logic'
 
 function row(partial: Partial<QueueCandidate> & Pick<QueueCandidate, 'id'>): QueueCandidate {
@@ -272,5 +281,218 @@ describe('typing history', () => {
     expect(history.speed).toEqual([
       { at: '2026-05-01T01:00:00.000Z', charsPerMinute: 120, items: 4 }
     ])
+  })
+})
+
+describe('typing queue helpers', () => {
+  const flags = (partial: Partial<TypingMarkFlags> = {}): TypingMarkFlags => ({
+    ...emptyTypingFlags(),
+    ...partial
+  })
+
+  it('normalizes learner word marks and clears wrong-book fields outside the wrong book', () => {
+    expect(typingFlagsFrom(null)).toEqual(emptyTypingFlags())
+    expect(
+      typingFlagsFrom({
+        favorite: true,
+        skipMastered: false,
+        inWrongBook: false,
+        wrongSource: 'sentence',
+        wrongStreak: 2
+      })
+    ).toEqual({
+      favorite: true,
+      skipMastered: false,
+      inWrongBook: false,
+      wrongSource: '',
+      wrongStreak: 0
+    })
+    expect(
+      typingFlagsFrom({
+        favorite: false,
+        skipMastered: true,
+        inWrongBook: true,
+        wrongSource: 'sentence',
+        wrongStreak: 2
+      })
+    ).toEqual({
+      favorite: false,
+      skipMastered: true,
+      inWrongBook: true,
+      wrongSource: 'sentence',
+      wrongStreak: 2
+    })
+  })
+
+  it('builds queue candidates with due timestamps only when due', () => {
+    const now = new Date('2026-12-24T00:00:00Z').getTime()
+    const mark = flags({ favorite: true, inWrongBook: true })
+    expect(typingCandidateFrom('a', 3, undefined, mark, now)).toEqual({
+      id: 'a',
+      sortOrder: 3,
+      practiced: false,
+      dueMs: null,
+      recentLapse: false,
+      inWrongBook: true,
+      favorite: true,
+      skipMastered: false
+    })
+    expect(
+      typingCandidateFrom(
+        'b',
+        1,
+        { practiceCount: 2, due: new Date('2026-12-23T00:00:00Z'), recentLapse: true },
+        emptyTypingFlags(),
+        now
+      )
+    ).toMatchObject({
+      practiced: true,
+      dueMs: new Date('2026-12-23T00:00:00Z').getTime(),
+      recentLapse: true
+    })
+    expect(
+      typingCandidateFrom(
+        'c',
+        2,
+        { practiceCount: 1, due: new Date('2026-12-25T00:00:00Z'), recentLapse: false },
+        emptyTypingFlags(),
+        now
+      )
+    ).toMatchObject({ practiced: true, dueMs: null, recentLapse: false })
+  })
+
+  it('summarizes due, unseen and skipped counts for a book', () => {
+    const now = new Date('2026-12-24T00:00:00Z').getTime()
+    const statById = new Map([
+      ['due', { practiceCount: 2, due: new Date('2026-12-23T00:00:00Z'), recentLapse: false }],
+      ['lapse', { practiceCount: 1, due: null, recentLapse: true }],
+      ['later', { practiceCount: 1, due: new Date('2026-12-26T00:00:00Z'), recentLapse: false }]
+    ])
+    const markById = new Map([['skip', { skipMastered: true }]])
+    expect(summarizeTypingBook(['skip', 'due', 'lapse', 'later', 'new'], statById, markById, now)).toEqual({
+      due: 2,
+      unseen: 1,
+      skipped: 1
+    })
+  })
+
+  it('classifies daily rows into must-repeat and excluded words', () => {
+    const dayFlags = new Map([
+      ['a', typingDayFlags(false, false)],
+      ['b', typingDayFlags(true, false)],
+      ['c', typingDayFlags(true, true)]
+    ])
+    const result = classifyTypingDayRows([{ wordId: 'a' }, { wordId: 'b' }, { wordId: 'c' }], dayFlags)
+    expect([...result.mustIds]).toEqual(['a'])
+    expect([...result.excludedIds]).toEqual(['b'])
+  })
+
+  it('builds smart candidates excluding must-repeat and excluded words', () => {
+    const now = new Date('2026-12-24T00:00:00Z').getTime()
+    const eligible = [
+      { wordId: 'w1', sortOrder: 1 },
+      { wordId: 'w2', sortOrder: 2 },
+      { wordId: 'w3', sortOrder: 3 },
+      { wordId: 'w4', sortOrder: 4 }
+    ]
+    const statById = new Map([
+      ['w1', { practiceCount: 2, due: new Date('2026-12-20T00:00:00Z'), recentLapse: true }]
+    ])
+    const flagById = new Map([['w2', flags({ inWrongBook: true })]])
+    const dayFlags = new Map([['w2', typingDayFlags(true, true)]])
+    const candidates = buildTypingSmartCandidates({
+      eligible,
+      statById,
+      flagById,
+      dayFlags,
+      mustIds: new Set(['w3']),
+      excludedIds: new Set(['w4']),
+      now
+    })
+    expect(candidates).toEqual([
+      {
+        id: 'w1',
+        order: 1,
+        score: 100,
+        isNew: false,
+        due: true,
+        weak: true,
+        recentWrong: false,
+        lapses: 0
+      },
+      {
+        id: 'w2',
+        order: 2,
+        score: 80,
+        isNew: true,
+        due: false,
+        weak: true,
+        recentWrong: true,
+        lapses: 0
+      }
+    ])
+  })
+})
+
+describe('typing session input', () => {
+  it('rejects invalid date, kind and item count', () => {
+    expect(normalizeTypingSessionInput({})).toBeNull()
+    expect(normalizeTypingSessionInput({ date: '2026-02-30', kind: 'words', itemCount: 1 })).toBeNull()
+    expect(normalizeTypingSessionInput({ date: '2026-12-24', kind: 'other', itemCount: 1 })).toBeNull()
+    expect(normalizeTypingSessionInput({ date: '2026-12-24', kind: 'words', itemCount: 0 })).toBeNull()
+    expect(normalizeTypingSessionInput({ date: '2026-12-24', kind: 'words', itemCount: 'abc' })).toBeNull()
+  })
+
+  it('clamps numeric fields and correctCount to itemCount', () => {
+    expect(
+      normalizeTypingSessionInput({
+        date: '2026-12-24',
+        kind: 'article',
+        durationMs: '5000',
+        typedChars: '100',
+        correctChars: '90',
+        itemCount: '12',
+        correctCount: '10'
+      })
+    ).toEqual({
+      date: '2026-12-24',
+      kind: 'article',
+      durationMs: 5000,
+      typedChars: 100,
+      correctChars: 90,
+      itemCount: 12,
+      correctCount: 10
+    })
+    expect(
+      normalizeTypingSessionInput({
+        date: '2026-12-24',
+        kind: 'words',
+        durationMs: 99_999_999,
+        typedChars: 50_000,
+        correctChars: -5,
+        itemCount: 999,
+        correctCount: 999
+      })
+    ).toEqual({
+      date: '2026-12-24',
+      kind: 'words',
+      durationMs: 7_200_000,
+      typedChars: 20_000,
+      correctChars: 0,
+      itemCount: 200,
+      correctCount: 200
+    })
+  })
+
+  it('picks the default sense when merging found words by spelling', () => {
+    const bySpelling = defaultWordsBySpelling([
+      { id: 'heteronym', word: 'China', senseKey: 'country' },
+      { id: 'default', word: 'china', senseKey: '' },
+      { id: 'other', word: 'china', senseKey: 'porcelain' }
+    ])
+    expect(bySpelling.get('china')?.id).toBe('default')
+
+    const onlyHeteronym = defaultWordsBySpelling([{ id: 'h', word: 'May', senseKey: 'month' }])
+    expect(onlyHeteronym.get('may')?.id).toBe('h')
   })
 })

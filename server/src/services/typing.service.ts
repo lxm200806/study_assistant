@@ -10,16 +10,23 @@ import type { WordExample } from '../data/vocabulary/types'
 import {
   mergeLexical,
   aggregateLearnerHistory,
+  buildTypingSmartCandidates,
   charsPerMinute,
+  classifyTypingDayRows,
   contentWords,
-  parseHistoryDate,
+  defaultWordsBySpelling,
+  emptyTypingFlags,
+  normalizeTypingSessionInput,
   pickQueueIds,
   recentDateKeys,
   nextWrongBookState,
+  summarizeTypingBook,
+  typingCandidateFrom,
   typingDayFlags,
+  typingFlagsFrom,
   wordsForWrongBook,
   type LexicalBits,
-  type QueueCandidate,
+  type TypingMarkFlags,
   type TypingMode,
   type TypingSessionInput,
   type TypingSource
@@ -68,18 +75,6 @@ export interface TypingWord {
   writeScore?: number
 }
 
-interface MarkFlags {
-  favorite: boolean
-  skipMastered: boolean
-  inWrongBook: boolean
-  wrongSource: string
-  wrongStreak: number
-}
-
-function emptyFlags(): MarkFlags {
-  return { favorite: false, skipMastered: false, inWrongBook: false, wrongSource: '', wrongStreak: 0 }
-}
-
 async function writeScoreByWord(learnerId: string, wordIds: string[]): Promise<Map<string, number>> {
   if (wordIds.length === 0) return new Map()
   const rows = await prisma.wordScore.findMany({
@@ -89,29 +84,12 @@ async function writeScoreByWord(learnerId: string, wordIds: string[]): Promise<M
   return new Map(rows.map(row => [row.wordId, row.writeScore]))
 }
 
-function flagsFrom(mark?: {
-  favorite: boolean
-  skipMastered: boolean
-  inWrongBook: boolean
-  wrongSource?: string
-  wrongStreak?: number
-} | null): MarkFlags {
-  if (!mark) return emptyFlags()
-  return {
-    favorite: mark.favorite,
-    skipMastered: mark.skipMastered,
-    inWrongBook: mark.inWrongBook,
-    wrongSource: mark.inWrongBook ? (mark.wrongSource || '') : '',
-    wrongStreak: mark.inWrongBook ? (mark.wrongStreak ?? 0) : 0
-  }
-}
-
 async function saveFlags(
   db: Prisma.TransactionClient,
   learnerId: string,
   wordId: string,
-  flags: MarkFlags
-): Promise<MarkFlags> {
+  flags: TypingMarkFlags
+): Promise<TypingMarkFlags> {
   if (!flags.favorite && !flags.skipMastered && !flags.inWrongBook) {
     await db.learnerWordMark.deleteMany({ where: { learnerId, wordId } })
     return flags
@@ -130,26 +108,6 @@ async function requireWord(wordId: string) {
     throw new Error('WORD_NOT_FOUND')
   }
   return word
-}
-
-function candidateFrom(
-  id: string,
-  sortOrder: number,
-  stat: { practiceCount: number; due: Date | null; recentLapse: boolean } | undefined,
-  mark: MarkFlags,
-  now: number
-): QueueCandidate {
-  const dueMs = stat?.due && stat.due.getTime() <= now ? stat.due.getTime() : null
-  return {
-    id,
-    sortOrder,
-    practiced: (stat?.practiceCount ?? 0) > 0,
-    dueMs,
-    recentLapse: !!stat?.recentLapse,
-    inWrongBook: mark.inWrongBook,
-    favorite: mark.favorite,
-    skipMastered: mark.skipMastered
-  }
 }
 
 interface LexicalSource {
@@ -175,7 +133,7 @@ function lexicalFrom(word?: LexicalSource | null): LexicalBits {
 
 function toTypingWord(
   formatted: ReturnType<typeof formatWordForClient>,
-  flags: MarkFlags,
+  flags: TypingMarkFlags,
   word?: LexicalSource | null,
   meta?: { due?: Date | null; practiced?: boolean; recentLapse?: boolean; writeScore?: number }
 ): TypingWord {
@@ -245,20 +203,7 @@ export async function getTypingSummary(learnerId: string, bookCode: string, mode
 
   const statById = new Map(stats.map(stat => [stat.wordId, stat]))
   const markById = new Map(marks.map(mark => [mark.wordId, mark]))
-  let due = 0
-  let unseen = 0
-  let skipped = 0
-  for (const id of wordIds) {
-    const mark = markById.get(id)
-    if (mark?.skipMastered) {
-      skipped += 1
-      continue
-    }
-    const stat = statById.get(id)
-    const isDue = !!stat && (stat.recentLapse || (stat.due != null && stat.due.getTime() <= now.getTime()))
-    if (isDue) due += 1
-    else if (!stat || stat.practiceCount === 0) unseen += 1
-  }
+  const { due, unseen, skipped } = summarizeTypingBook(wordIds, statById, markById, now.getTime())
 
   return {
     bookCode,
@@ -314,11 +259,17 @@ export async function getTypingQueue(
       })
     ])
     const statById = new Map(stats.map(stat => [stat.wordId, stat]))
-    const markById = new Map(marks.map(mark => [mark.wordId, flagsFrom(mark)]))
+    const markById = new Map(marks.map(mark => [mark.wordId, typingFlagsFrom(mark)]))
     const linkById = new Map(book.vocabulary.map(link => [link.wordId, link]))
     const now = Date.now()
     const candidates = book.vocabulary.map(link =>
-      candidateFrom(link.wordId, link.sortOrder, statById.get(link.wordId), markById.get(link.wordId) || emptyFlags(), now)
+      typingCandidateFrom(
+        link.wordId,
+        link.sortOrder,
+        statById.get(link.wordId),
+        markById.get(link.wordId) || emptyTypingFlags(),
+        now
+      )
     )
 
     let ids: string[]
@@ -328,49 +279,23 @@ export async function getTypingQueue(
         dailyRows.map(row => [row.wordId, typingDayFlags(row.lastCorrect, readAllowRepeat(row.modeStats))])
       )
       const eligible = book.vocabulary.filter(link => !markById.get(link.wordId)?.skipMastered)
-      const remedialLinks = dailyRows
-        .filter(row => dayFlags.get(row.wordId)?.must)
-        .map(row => linkById.get(row.wordId))
-        .filter((link): link is (typeof book.vocabulary)[number] => !!link)
-        .filter(link => !markById.get(link.wordId)?.skipMastered)
+      const { mustIds, excludedIds } = classifyTypingDayRows(dailyRows, dayFlags)
+      const remedialLinks = eligible
+        .filter(link => mustIds.has(link.wordId))
         .sort((a, b) => a.sortOrder - b.sortOrder)
         .slice(0, count)
-      const remedialIds = new Set(remedialLinks.map(link => link.wordId))
-      const finishedIds = new Set(
-        dailyRows.filter(row => dayFlags.get(row.wordId)?.exclude).map(row => row.wordId)
-      )
       const remaining = Math.max(0, count - remedialLinks.length)
       const picked = remaining
         ? pickSmartQueue(
-            eligible
-              .filter(link => !remedialIds.has(link.wordId) && !finishedIds.has(link.wordId))
-              .map(link => {
-                const candidate = candidateFrom(
-                  link.wordId,
-                  link.sortOrder,
-                  statById.get(link.wordId),
-                  markById.get(link.wordId) || emptyFlags(),
-                  now
-                )
-                return {
-                  id: candidate.id,
-                  order: candidate.sortOrder,
-                  score: candidate.recentLapse
-                    ? 100
-                    : candidate.inWrongBook
-                      ? 80
-                      : candidate.dueMs != null
-                        ? 60
-                        : candidate.practiced
-                          ? 10
-                          : 0,
-                  isNew: !candidate.practiced,
-                  due: candidate.dueMs != null,
-                  weak: candidate.recentLapse || !!dayFlags.get(link.wordId)?.weak,
-                  recentWrong: candidate.inWrongBook,
-                  lapses: 0
-                }
-              }),
+            buildTypingSmartCandidates({
+              eligible,
+              statById,
+              flagById: markById,
+              dayFlags,
+              mustIds,
+              excludedIds,
+              now
+            }),
             { count: remaining, dailyNewRemaining: remaining }
           )
         : []
@@ -383,7 +308,7 @@ export async function getTypingQueue(
     const words = ids.map(id => {
       const link = linkById.get(id)!
       const stat = statById.get(id)
-      return toTypingWord(formatBookWord(link), markById.get(id) || emptyFlags(), link.word, {
+      return toTypingWord(formatBookWord(link), markById.get(id) || emptyTypingFlags(), link.word, {
         due: stat?.due ?? null,
         practiced: (stat?.practiceCount ?? 0) > 0,
         recentLapse: !!stat?.recentLapse,
@@ -418,7 +343,7 @@ export async function getTypingQueue(
   const overlays = await overlayFromBook(bookCode, ids)
   const now = Date.now()
   const candidates = marks.map((mark, index) =>
-    candidateFrom(mark.wordId, index, statById.get(mark.wordId), flagsFrom(mark), now)
+    typingCandidateFrom(mark.wordId, index, statById.get(mark.wordId), typingFlagsFrom(mark), now)
   )
   const picked = new Set(pickQueueIds(candidates, source, count, { includeMastered: options.includeMastered }))
   const writeScores = await writeScoreByWord(learnerId, ids)
@@ -428,7 +353,7 @@ export async function getTypingQueue(
       const overlay = overlays.get(mark.wordId)
       const base = overlay || formatWordForClient(mark.word)
       const stat = statById.get(mark.wordId)
-      return toTypingWord(base, flagsFrom(mark), mark.word, {
+      return toTypingWord(base, typingFlagsFrom(mark), mark.word, {
         due: stat?.due ?? null,
         practiced: (stat?.practiceCount ?? 0) > 0,
         recentLapse: !!stat?.recentLapse,
@@ -597,11 +522,7 @@ export async function markSentenceContentWrong(
     where: { word: { in: tokens } },
     select: { id: true, word: true, senseKey: true }
   })
-  const bySpelling = new Map<string, (typeof found)[number]>()
-  for (const word of found) {
-    const key = word.word.toLowerCase()
-    if (!bySpelling.has(key) || word.senseKey === '') bySpelling.set(key, word)
-  }
+  const bySpelling = defaultWordsBySpelling(found)
   const selected = [...bySpelling.values()]
   const ids = selected.map(word => word.id)
   const marks = ids.length
@@ -646,12 +567,6 @@ export async function markSentenceContentWrong(
   return added
 }
 
-function clampInt(raw: unknown, max: number): number {
-  const value = Number(raw)
-  if (!Number.isFinite(value)) return 0
-  return Math.min(max, Math.max(0, Math.floor(value)))
-}
-
 export async function recordTypingSession(
   learnerId: string,
   input: {
@@ -664,21 +579,10 @@ export async function recordTypingSession(
     kind?: unknown
   }
 ) {
-  const date = parseHistoryDate(input.date)
-  const kind = input.kind === 'article' ? 'article' : input.kind === 'words' ? 'words' : ''
-  const itemCount = clampInt(input.itemCount, 200)
-  if (!date || !kind || itemCount <= 0) throw new Error('BAD_INPUT')
+  const normalized = normalizeTypingSessionInput(input)
+  if (normalized == null) throw new Error('BAD_INPUT')
   const row = await prisma.typingSessionLog.create({
-    data: {
-      learnerId,
-      date,
-      durationMs: clampInt(input.durationMs, 2 * 60 * 60 * 1000),
-      typedChars: clampInt(input.typedChars, 20000),
-      correctChars: clampInt(input.correctChars, 20000),
-      itemCount,
-      correctCount: Math.min(itemCount, clampInt(input.correctCount, 200)),
-      kind
-    }
+    data: { learnerId, ...normalized }
   })
   return {
     id: row.id,
