@@ -61,3 +61,23 @@ export function splitWordSyllables(display: string, syllableSpelling?: string | 
   if (cursor < text.length) parts.push(text.slice(cursor))
   return parts.length > 1 ? parts : [text]
 }
+
+/** 解析音节音标串（如 `bə·ˈnɑː·nə`）；分段数与音节数一致时返回各段，否则返回空数组。 */
+export function parseSyllablePhonetics(raw: string | null | undefined, count: number): string[] {
+  const value = String(raw ?? '').trim()
+  if (!value) return []
+  const parts = (value.includes('·') ? value.split('·') : value.split('-')).map(part => part.trim()).filter(Boolean)
+  return parts.length === count ? parts : []
+}
+
+/** 音节展示文本：仅首音节的首字母大写。 */
+export function syllableDisplayText(part: string, index: number): string {
+  if (index !== 0 || part.length === 0) return part
+  return part.charAt(0).toUpperCase() + part.slice(1)
+}
+
+/** 音节高亮类名：未播放为 is-all，当前音节 is-on，其余 is-dim。 */
+export function syllableHighlightClass(index: number, activeIndex: number): string {
+  if (activeIndex < 0) return 'is-all'
+  return activeIndex === index ? 'is-on' : 'is-dim'
+}

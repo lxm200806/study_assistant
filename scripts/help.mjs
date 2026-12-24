@@ -42,7 +42,8 @@ const CATALOG = [
       ['appx:compile:mp-weixin', '编译 APPX 微信小程序', ACTIVE],
       ['appx:test', 'APPX 单元测试', ACTIVE],
       ['appx:e2e', 'APPX Playwright E2E', ACTIVE],
-      ['appx:assets', 'APPX 图鉴资源处理/服务', ACTIVE]
+      ['appx:assets', 'APPX 图鉴资源处理/服务', ACTIVE],
+      ['lint:appx', 'APPX 平台边界 ESLint（页面/组件等不得直接访问 window/fetch/uni.getSystemInfoSync）', ACTIVE]
     ]
   },
   {
@@ -53,7 +54,8 @@ const CATALOG = [
       ['test:vocabulary', '词汇多义项/专有名词展示审计（改词书后必跑）', ACTIVE],
       ['content:normalize-senses', '把旧 senseKey 残留收编回默认义项（默认 dry-run，-- --apply 执行）', ACTIVE],
       ['lint:server', '后端 ESLint（零警告）', ACTIVE],
-      ['gen:api', '导出 OpenAPI 并生成 appx/types/api-generated.ts', ACTIVE]
+      ['gen:api', '导出 OpenAPI 并生成 appx/types/api-generated.ts', ACTIVE],
+      ['openapi:check', '检查 Express 已挂载路由与 OpenAPI 注册是否同步（白名单之外的新路由会失败）', ACTIVE]
     ]
   },
   {

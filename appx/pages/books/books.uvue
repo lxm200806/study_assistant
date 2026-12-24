@@ -139,6 +139,7 @@ import { useUserStore } from '@/stores/user'
 import { useVocabularyStore } from '@/stores/vocabulary'
 import { isBookAccessible } from '@/utils/book-access'
 import { countLabel } from '@/utils/wordKind'
+import { getWindowSize, onWindowResize } from '@/platform/window'
 import type { Book, MeaningType } from '@/types/learning'
 
 interface BookGroup {
@@ -301,20 +302,12 @@ const category = ref('全部')
 const stage = ref('全部')
 const windowWidth = ref(0)
 const windowHeight = ref(0)
+let stopResizeListener: (() => void) | null = null
 
 function readWindow(): void {
-  try {
-    const uniAny = uni as unknown as { getWindowInfo?: () => { windowWidth?: number; windowHeight?: number } }
-    const info = uniAny.getWindowInfo?.()
-    const sys = uni.getSystemInfoSync()
-    const width = info?.windowWidth != null ? info.windowWidth : sys.windowWidth
-    const height = info?.windowHeight != null ? info.windowHeight : sys.windowHeight
-    windowWidth.value = Number(width) || 0
-    windowHeight.value = Number(height) || 0
-  } catch (_) {
-    windowWidth.value = 0
-    windowHeight.value = 0
-  }
+  const size = getWindowSize()
+  windowWidth.value = size.width
+  windowHeight.value = size.height
 }
 
 readWindow()
@@ -476,14 +469,13 @@ onLoad((query: any) => {
 
 onMounted(() => {
   readWindow()
-  if (typeof window !== 'undefined' && typeof window.addEventListener === 'function') {
-    window.addEventListener('resize', readWindow)
-  }
+  stopResizeListener = onWindowResize(readWindow)
 })
 
 onUnmounted(() => {
-  if (typeof window !== 'undefined' && typeof window.removeEventListener === 'function') {
-    window.removeEventListener('resize', readWindow)
+  if (stopResizeListener != null) {
+    stopResizeListener()
+    stopResizeListener = null
   }
 })
 

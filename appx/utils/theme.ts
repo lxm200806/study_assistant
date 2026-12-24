@@ -1,3 +1,5 @@
+import { setRootCssVariables } from '@/platform/window'
+
 export type AppxThemeId = 'day-paper' | 'day-mist' | 'night-slate' | 'night-pine'
 
 export interface AppxTheme {
@@ -105,22 +107,17 @@ export function storedThemeId(): string {
 
 export function applyTheme(theme: AppxTheme): void {
   uni.setStorageSync(STORAGE_KEY, theme.id)
-  try {
-    if (typeof document !== 'undefined' && document.documentElement != null) {
-      const style = document.documentElement.style
-      style.setProperty('--appx-main-bg', theme.mainBg)
-      style.setProperty('--appx-surface', theme.surface)
-      style.setProperty('--appx-surface-2', theme.surface2)
-      style.setProperty('--appx-ink', theme.ink)
-      style.setProperty('--appx-text-2', theme.text2)
-      style.setProperty('--appx-text-3', theme.text3)
-      style.setProperty('--appx-accent', theme.accent)
-      style.setProperty('--appx-accent-soft', theme.accentSoft)
-      style.setProperty('--appx-border', theme.border)
-    }
-  } catch (_) {
-    // 小程序端没有 document；CSS 变量使用默认浅色主题
-  }
+  setRootCssVariables({
+    '--appx-main-bg': theme.mainBg,
+    '--appx-surface': theme.surface,
+    '--appx-surface-2': theme.surface2,
+    '--appx-ink': theme.ink,
+    '--appx-text-2': theme.text2,
+    '--appx-text-3': theme.text3,
+    '--appx-accent': theme.accent,
+    '--appx-accent-soft': theme.accentSoft,
+    '--appx-border': theme.border
+  })
   try {
     uni.setNavigationBarColor({
       frontColor: theme.navFront,

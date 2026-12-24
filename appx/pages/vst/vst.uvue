@@ -127,6 +127,7 @@ import { computed, onMounted, onUnmounted, ref } from 'vue'
 import { requireEnglishStudent } from '@/utils/subject'
 import { playNewAudio, stopNewAudio } from '@/platform/audioNew'
 import { speakTts, stopTts, unlockTtsPlayback } from '@/platform/tts'
+import { getWindowWidth } from '@/platform/window'
 import {
   vstAPI,
   type VstAnswerResult,
@@ -206,10 +207,7 @@ onShow(async () => {
 })
 
 onMounted(() => {
-  const uniAny = uni as unknown as { getWindowInfo?: () => { windowWidth?: number } }
-  const info = uniAny.getWindowInfo?.()
-  const width = info?.windowWidth != null ? info.windowWidth : uni.getSystemInfoSync().windowWidth
-  windowWidth.value = Number(width) || 0
+  windowWidth.value = getWindowWidth()
 })
 
 onUnmounted(() => {

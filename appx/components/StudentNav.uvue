@@ -22,6 +22,7 @@
 import { computed, onMounted, onUnmounted, ref } from 'vue'
 import { useUserStore } from '@/stores/user'
 import { openMoreMenu } from '@/utils/more-menu'
+import { getWindowWidth, onWindowResize } from '@/platform/window'
 
 interface NavItem {
   key: string
@@ -52,15 +53,10 @@ const isWide = computed(() => windowWidth.value >= 768)
 // 窄屏用底部导航；宽屏在 PC 壳完成前先保留同样的入口，避免导航消失。
 const visible = computed(() => userStore.isStudentRole && windowWidth.value > 0)
 
+let stopResizeListener: (() => void) | null = null
+
 function readWindowWidth(): void {
-  try {
-    const uniAny = uni as unknown as { getWindowInfo?: () => { windowWidth?: number } }
-    const info = uniAny.getWindowInfo?.()
-    const width = info?.windowWidth != null ? info.windowWidth : uni.getSystemInfoSync().windowWidth
-    windowWidth.value = Number(width) || 0
-  } catch (_) {
-    windowWidth.value = 0
-  }
+  windowWidth.value = getWindowWidth()
 }
 
 function hideNativeTabBar(): void {
@@ -72,14 +68,13 @@ function hideNativeTabBar(): void {
 onMounted(() => {
   readWindowWidth()
   if (visible.value) hideNativeTabBar()
-  if (typeof window !== 'undefined' && typeof window.addEventListener === 'function') {
-    window.addEventListener('resize', readWindowWidth)
-  }
+  stopResizeListener = onWindowResize(readWindowWidth)
 })
 
 onUnmounted(() => {
-  if (typeof window !== 'undefined' && typeof window.removeEventListener === 'function') {
-    window.removeEventListener('resize', readWindowWidth)
+  if (stopResizeListener != null) {
+    stopResizeListener()
+    stopResizeListener = null
   }
 })
 

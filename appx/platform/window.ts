@@ -1,0 +1,93 @@
+/**
+ * 窗口 / 视口 / H5 DOM 适配层。
+ *
+ * 页面与组件不要直接访问 `window` / `document`，统一通过这里的方法；
+ * 非 H5 环境下监听类方法是空操作，跳转返回 false。
+ */
+
+export interface WindowSize {
+  width: number
+  height: number
+}
+
+/** 当前窗口尺寸：优先 getWindowInfo（新 API），回退 getSystemInfoSync；取不到时返回 0。 */
+export function getWindowSize(): WindowSize {
+  try {
+    const uniAny = uni as unknown as {
+      getWindowInfo?: () => { windowWidth?: number; windowHeight?: number }
+    }
+    const info = uniAny.getWindowInfo?.()
+    const sys = uni.getSystemInfoSync()
+    const width = info?.windowWidth != null ? info.windowWidth : sys.windowWidth
+    const height = info?.windowHeight != null ? info.windowHeight : sys.windowHeight
+    return { width: Number(width) || 0, height: Number(height) || 0 }
+  } catch (_) {
+    return { width: 0, height: 0 }
+  }
+}
+
+export function getWindowWidth(): number {
+  return getWindowSize().width
+}
+
+export function getDevicePixelRatio(): number {
+  try {
+    if (typeof uni !== 'undefined' && typeof uni.getSystemInfoSync === 'function') {
+      const info = uni.getSystemInfoSync()
+      const ratio = Number((info as { pixelRatio?: number }).pixelRatio)
+      if (ratio > 0) return ratio
+    }
+  } catch (_) {
+    // ignore
+  }
+  return 1
+}
+
+/** H5 视口宽度小于阈值（默认 768px）时视为窄屏；非 H5 返回 false。 */
+export function isNarrowViewport(maxWidth = 768): boolean {
+  if (typeof window === 'undefined' || typeof window.innerWidth !== 'number') return false
+  return window.innerWidth < maxWidth
+}
+
+/** 监听 H5 窗口 resize，返回取消监听函数；非 H5 / 无法监听时为空操作。 */
+export function onWindowResize(handler: () => void): () => void {
+  if (typeof window === 'undefined' || typeof window.addEventListener !== 'function') return () => {}
+  window.addEventListener('resize', handler)
+  return () => {
+    if (typeof window !== 'undefined' && typeof window.removeEventListener === 'function') {
+      window.removeEventListener('resize', handler)
+    }
+  }
+}
+
+/** 监听 H5 键盘事件，返回取消监听函数；非 H5 / 无法监听时为空操作。 */
+export function onWindowKeydown(handler: (event: KeyboardEvent) => void, capture = false): () => void {
+  if (typeof window === 'undefined' || typeof window.addEventListener !== 'function') return () => {}
+  window.addEventListener('keydown', handler, capture)
+  return () => {
+    if (typeof window !== 'undefined' && typeof window.removeEventListener === 'function') {
+      window.removeEventListener('keydown', handler, capture)
+    }
+  }
+}
+
+/** H5 跳转到外部地址（如微信 H5 支付）；非 H5 环境或地址为空时返回 false。 */
+export function openExternalUrl(url: string): boolean {
+  if (!url) return false
+  if (typeof window === 'undefined' || window.location == null) return false
+  window.location.href = url
+  return true
+}
+
+/** 把 CSS 变量写到 document 根元素（H5 主题变量）；非 H5 环境为空操作。 */
+export function setRootCssVariables(variables: Record<string, string>): void {
+  if (typeof document === 'undefined' || document.documentElement == null) return
+  try {
+    const style = document.documentElement.style
+    for (const key of Object.keys(variables)) {
+      style.setProperty(key, variables[key])
+    }
+  } catch (_) {
+    // 小程序端没有 document；CSS 变量使用默认浅色主题
+  }
+}

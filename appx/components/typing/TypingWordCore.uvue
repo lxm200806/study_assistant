@@ -51,6 +51,7 @@ import { usePracticeWordTyping, type PracticeTypingSettings } from '@/typing-eng
 import { WordPlayTrigger, WordPracticeType } from '@/typing-engine/types'
 import { playTypingBeep, playTypingCorrect, playTypingKeyboard, unlockTypingAudio } from '@/typing-engine/sounds'
 import { isBrowserH5 } from '@/platform/runtime'
+import { onWindowKeydown } from '@/platform/window'
 import { syllableColor } from '@/utils/syllables'
 
 const props = withDefaults(
@@ -180,21 +181,28 @@ watch(
   () => reset(WordPlayTrigger.NewWord)
 )
 
+let stopKeydownListener: (() => void) | null = null
+
+function detachKeydown(): void {
+  if (stopKeydownListener != null) {
+    stopKeydownListener()
+    stopKeydownListener = null
+  }
+}
+
 watch(
   () => props.active,
   active => {
-    if (!isBrowserH5() || typeof window === 'undefined') return
-    if (active) window.addEventListener('keydown', onKeyDown, true)
-    else window.removeEventListener('keydown', onKeyDown, true)
+    if (!isBrowserH5()) return
+    detachKeydown()
+    if (active) stopKeydownListener = onWindowKeydown(onKeyDown, true)
   },
   { immediate: true }
 )
 
 onUnmounted(() => {
   clearDeferredTimers()
-  if (isBrowserH5() && typeof window !== 'undefined') {
-    window.removeEventListener('keydown', onKeyDown, true)
-  }
+  detachKeydown()
 })
 </script>
 

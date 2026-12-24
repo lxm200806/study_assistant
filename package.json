@@ -15,7 +15,9 @@
         "help": "node scripts/help.mjs",
         "help:check": "node scripts/help.mjs --check",
         "lint:server": "eslint --config server/.eslintrc.cjs --resolve-plugins-relative-to . \"server/src/**/*.ts\" --max-warnings 0",
+        "lint:appx": "eslint --config .eslintrc.appx.cjs --resolve-plugins-relative-to . \"appx/**/*.{ts,uvue}\" --max-warnings 0",
         "gen:api": "npm --prefix server run openapi:export && openapi-typescript server/openapi.json -o appx/types/api-generated.ts",
+        "openapi:check": "npm --prefix server run openapi:check",
         "test": "npm --prefix server run test",
         "test:db": "npm --prefix server run test:db",
         "appx:compile:web": "node scripts/dev/appx-hx.mjs launch web --project appx --compile true --continue-on-error true",
@@ -51,6 +53,7 @@
         "typescript": "^5.3.3",
         "vite": "^5.0.12",
         "vitest": "^3.2.7",
+        "vue-eslint-parser": "^9.4.3",
         "vue-tsc": "^2.2.0"
     }
 }

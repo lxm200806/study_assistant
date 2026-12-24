@@ -1,5 +1,11 @@
 import { describe, expect, it } from 'vitest'
-import { splitWordSyllables, syllableColor } from '../utils/syllables'
+import {
+  parseSyllablePhonetics,
+  splitWordSyllables,
+  syllableColor,
+  syllableDisplayText,
+  syllableHighlightClass
+} from '../utils/syllables'
 
 describe('syllable display helpers', () => {
   it('splits display headwords while keeping original casing', () => {
@@ -29,5 +35,25 @@ describe('syllable display helpers', () => {
     expect(syllableColor(0)).toBe('#1d4ed8')
     expect(syllableColor(1)).not.toBe(syllableColor(0))
     expect(syllableColor(6)).toBe(syllableColor(0))
+  })
+
+  it('parses syllable phonetics only when the segment count matches', () => {
+    expect(parseSyllablePhonetics('bə·ˈnɑː·nə', 3)).toEqual(['bə', 'ˈnɑː', 'nə'])
+    expect(parseSyllablePhonetics('bə-ˈnɑː-nə', 3)).toEqual(['bə', 'ˈnɑː', 'nə'])
+    expect(parseSyllablePhonetics('bə·ˈnɑː', 3)).toEqual([])
+    expect(parseSyllablePhonetics('', 3)).toEqual([])
+    expect(parseSyllablePhonetics(null, 3)).toEqual([])
+  })
+
+  it('capitalizes only the first syllable for display', () => {
+    expect(syllableDisplayText('ba', 0)).toBe('Ba')
+    expect(syllableDisplayText('na', 1)).toBe('na')
+    expect(syllableDisplayText('', 0)).toBe('')
+  })
+
+  it('maps syllable highlight classes', () => {
+    expect(syllableHighlightClass(0, -1)).toBe('is-all')
+    expect(syllableHighlightClass(1, 1)).toBe('is-on')
+    expect(syllableHighlightClass(0, 1)).toBe('is-dim')
   })
 })

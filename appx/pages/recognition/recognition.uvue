@@ -265,9 +265,32 @@ import {
 import { screeningAPI } from '@/services/screening'
 import { statsAPI, vocabularyAPI } from '@/services/learning'
 import { formatPhonetics, hasPhonetics } from '@/utils/phonetic'
-import { splitWordSyllables, syllableColor } from '@/utils/syllables'
+import {
+  parseSyllablePhonetics,
+  splitWordSyllables,
+  syllableColor,
+  syllableDisplayText as syllableText,
+  syllableHighlightClass as syllableState
+} from '@/utils/syllables'
+import {
+  averageScore,
+  buildRecognitionRoundRows,
+  parseRecognitionQuery,
+  recognitionExampleList,
+  recognitionNavTitle,
+  recognitionOptionClass,
+  recognitionProgressPct,
+  recognitionReviewMeta,
+  recognitionUnitLabel,
+  shuffleIndexOrder,
+  syllableCueIndex,
+  type RecognitionPhase,
+  type RecognitionRoundRow,
+  type WordScoreSnapshot
+} from '@/utils/recognition-session'
 import { playNewAudio, stopNewAudio } from '@/platform/audioNew'
 import { isTtsSupported, speakTts, stopTts, unlockTtsPlayback } from '@/platform/tts'
+import { getWindowWidth, onWindowResize } from '@/platform/window'
 import {
   atlasThumbUrl,
   displayAtlasUrl,
@@ -277,7 +300,7 @@ import {
 } from '@/utils/wordAtlas'
 import type { Book, SkillStat, Vocabulary, WordExampleItem } from '@/types/learning'
 
-type Phase = 'setup' | 'study' | 'quiz' | 'review' | 'done'
+type Phase = RecognitionPhase
 
 const vocabStore = useVocabularyStore()
 const phase = ref<Phase>('setup')
@@ -287,11 +310,13 @@ const sessionBookCode = ref('')
 const unitCount = ref(20)
 const unitNo = ref(0)
 const unitTitle = ref('')
-const unitLabel = computed(() => {
-  if (unitCode.value.length === 0) return ''
-  if (unitNo.value > 0) return `第${unitNo.value}单元`
-  return unitTitle.value || '单元学习'
-})
+const unitLabel = computed(() =>
+  recognitionUnitLabel({
+    unitCode: unitCode.value,
+    unitNo: unitNo.value,
+    unitTitle: unitTitle.value
+  })
+)
 const studyTitle = computed(() =>
   unitCode.value.length > 0 ? `${unitLabel.value} · 学习` : '学习'
 )
@@ -325,17 +350,7 @@ const newlyCovered = ref(0)
 const reportOpen = ref(false)
 const roundCorrect = ref<Record<string, boolean>>({})
 
-interface RoundRow {
-  id: string
-  word: string
-  meaning: string
-  correct: boolean
-  isNew: boolean
-  score: number
-  todayScore: number
-}
-
-const roundReport = ref<RoundRow[]>([])
+const roundReport = ref<RecognitionRoundRow[]>([])
 const speaking = ref(false)
 const thumb = ref('')
 const readingStats = ref<SkillStat>({ total: 0, mastered: 0, avgMastery: 0 })
@@ -378,27 +393,21 @@ function toggleExampleZh(): void {
   saveRecognitionExampleZhEnabled(showExampleZh.value)
 }
 
+let stopResizeListener: (() => void) | null = null
+
 function readWindowWidth(): void {
-  try {
-    const uniAny = uni as unknown as { getWindowInfo?: () => { windowWidth?: number } }
-    const info = uniAny.getWindowInfo?.()
-    const width = info?.windowWidth != null ? info.windowWidth : uni.getSystemInfoSync().windowWidth
-    windowWidth.value = Number(width) || 0
-  } catch (_) {
-    windowWidth.value = 0
-  }
+  windowWidth.value = getWindowWidth()
 }
 
 onMounted(() => {
   readWindowWidth()
-  if (typeof window !== 'undefined' && typeof window.addEventListener === 'function') {
-    window.addEventListener('resize', readWindowWidth)
-  }
+  stopResizeListener = onWindowResize(readWindowWidth)
 })
 
 onUnmounted(() => {
-  if (typeof window !== 'undefined' && typeof window.removeEventListener === 'function') {
-    window.removeEventListener('resize', readWindowWidth)
+  if (stopResizeListener != null) {
+    stopResizeListener()
+    stopResizeListener = null
   }
 })
 
@@ -435,28 +444,14 @@ const studyPhonics = computed(() => {
   if (word == null) return null
   if (!word.syllables?.spelling && !word.pronunciation?.slowAudio) return null
   const syllables = splitWordSyllables(displayHeadword(word), word.syllables?.spelling || '')
-  const sounds = syllablePhonetics(word, syllables.length)
+  const sounds = parseSyllablePhonetics(
+    String(word.syllables?.uk || word.syllables?.us || ''),
+    syllables.length
+  )
   return { syllables, sounds }
 })
 const activeSyllable = ref(-1)
 let syllableToken = 0
-
-function syllablePhonetics(word: Vocabulary, count: number): string[] {
-  const raw = String(word.syllables?.uk || word.syllables?.us || '').trim()
-  if (!raw) return []
-  const parts = (raw.includes('·') ? raw.split('·') : raw.split('-')).map(part => part.trim()).filter(Boolean)
-  return parts.length === count ? parts : []
-}
-
-function syllableText(part: string, index: number): string {
-  if (index !== 0 || part.length === 0) return part
-  return part.charAt(0).toUpperCase() + part.slice(1)
-}
-
-function syllableState(index: number): string {
-  if (activeSyllable.value < 0) return 'is-all'
-  return activeSyllable.value === index ? 'is-on' : 'is-dim'
-}
 
 async function playWordAudio(word: Vocabulary): Promise<void> {
   const pronunciation = word.pronunciation
@@ -484,11 +479,7 @@ async function playSyllables(word: Vocabulary, count: number, token: number): Pr
       startMs: cueStarts[0],
       onTimeUpdate: (currentMs: number) => {
         if (token !== syllableToken) return
-        let index = 0
-        for (let i = 0; i < cueStarts.length; i++) {
-          if (currentMs + 30 >= cueStarts[i]) index = i
-        }
-        activeSyllable.value = currentMs > lastEnd ? -1 : Math.min(index, count - 1)
+        activeSyllable.value = syllableCueIndex(currentMs, cueStarts, lastEnd, count)
       }
     })
     if (token === syllableToken) activeSyllable.value = -1
@@ -530,31 +521,10 @@ function playStudySyllable(index: number): void {
 
 const isLastQuiz = computed(() => quizIndex.value >= words.value.length - 1)
 
-/** 答题回顾页：优先展示带中文翻译的例句，缺失时逐级降级。 */
-const exampleList = computed<WordExampleItem[]>(() => {
-  const word = currentWord.value
-  if (word == null) return []
-  const items = (word.exampleItems ?? []).filter(item => item.en.trim().length > 0)
-  if (items.length > 0) return items
-  if (word.examples != null && word.examples.length > 0) {
-    return word.examples.filter(en => en.trim().length > 0).map(en => ({ en }))
-  }
-  if (word.example != null && word.example.trim().length > 0) {
-    return [{ en: word.example }]
-  }
-  return []
-})
+/** 答题回顾页例句：优先展示带中文翻译的例句，缺失时逐级降级。 */
+const exampleList = computed<WordExampleItem[]>(() => recognitionExampleList(currentWord.value))
 
-const reviewMeta = computed<string[]>(() => {
-  const word = currentWord.value
-  if (word == null) return []
-  const parts: string[] = []
-  if (word.senseLabel != null && word.senseLabel.length > 0) parts.push(word.senseLabel)
-  if (word.cefr != null && word.cefr.length > 0) parts.push(`CEFR ${word.cefr}`)
-  if (word.topics != null && word.topics.length > 0) parts.push(word.topics.join(' / '))
-  if (word.contentType != null && word.contentType.length > 0) parts.push(word.contentType)
-  return parts
-})
+const reviewMeta = computed<string[]>(() => recognitionReviewMeta(currentWord.value))
 const accuracy = computed(() =>
   answeredCount.value > 0 ? Math.round((correctCount.value / answeredCount.value) * 100) : 0
 )
@@ -565,32 +535,28 @@ const roundEntryTitle = computed(() => {
   return screenMode.value ? base : `${base} · 新 ${newlyCovered.value}`
 })
 
-function averageScore(rows: RoundRow[], key: 'score' | 'todayScore'): number {
-  if (rows.length === 0) return 0
-  let sum = 0
-  for (let i = 0; i < rows.length; i++) sum += rows[i][key]
-  return Math.round(sum / rows.length)
-}
-const progressPct = computed(() => {
-  const total = Math.max(1, words.value.length * 2)
-  if (phase.value === 'study') return Math.min(100, Math.round((studyIndex.value / total) * 100))
-  if (phase.value === 'quiz' || phase.value === 'review') {
-    return Math.min(100, Math.round(((words.value.length + quizIndex.value + (answered.value ? 1 : 0)) / total) * 100))
-  }
-  return 100
-})
+const progressPct = computed(() =>
+  recognitionProgressPct(
+    phase.value,
+    words.value.length,
+    studyIndex.value,
+    quizIndex.value,
+    answered.value
+  )
+)
 
 function setWordsPerGroup(count: number): void {
   vocabStore.setStudySettings({ wordsPerGroup: count, groupCount: 1 })
 }
 
 function optionClass(index: number): string {
-  if (wrongIndexes.value.indexOf(index) >= 0) return 'wrong'
-  if (!answered.value) return ''
-  const option = options.value[index]
-  const current = currentWord.value
-  if (option != null && current != null && option.id === current.id) return 'correct'
-  return ''
+  return recognitionOptionClass(
+    index,
+    wrongIndexes.value,
+    answered.value,
+    options.value,
+    currentWord.value?.id
+  )
 }
 
 async function ensureAccessibleCurrentBook(): Promise<boolean> {
@@ -687,15 +653,7 @@ function prepareQuizCard(): void {
 }
 
 function startQuiz(): void {
-  const order: number[] = []
-  for (let i = 0; i < words.value.length; i++) order.push(i)
-  for (let i = order.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1))
-    const temp = order[i]
-    order[i] = order[j]
-    order[j] = temp
-  }
-  quizOrder.value = order
+  quizOrder.value = shuffleIndexOrder(words.value.length)
   quizIndex.value = 0
   phase.value = 'quiz'
   prepareQuizCard()
@@ -886,9 +844,9 @@ function finishTraining(): void {
   })()
 }
 
-async function buildRoundReport(newIds: string[]): Promise<RoundRow[]> {
+async function buildRoundReport(newIds: string[]): Promise<RecognitionRoundRow[]> {
   const ids = words.value.map((word: Vocabulary) => word.id)
-  const scoreById = new Map<string, { score: number; todayScore: number }>()
+  const scoreById = new Map<string, WordScoreSnapshot>()
   if (ids.length > 0) {
     try {
       const result = await vocabularyAPI.scores(ids.length, 0, undefined, ids.join(','))
@@ -900,19 +858,7 @@ async function buildRoundReport(newIds: string[]): Promise<RoundRow[]> {
       // 分数暂时读不到时，列表仍显示这一局对错。
     }
   }
-  const fresh = new Set(newIds)
-  return words.value.map((word: Vocabulary) => {
-    const score = scoreById.get(word.id)
-    return {
-      id: word.id,
-      word: displayHeadword(word),
-      meaning: word.meaning,
-      correct: roundCorrect.value[word.id] === true,
-      isNew: fresh.has(word.id),
-      score: score?.score ?? 0,
-      todayScore: score?.todayScore ?? 0
-    }
-  })
+  return buildRecognitionRoundRows(words.value, scoreById, roundCorrect.value, newIds)
 }
 
 function restart(): void {
@@ -939,12 +885,11 @@ function openProgress(): void {
 }
 
 function syncPageTitle(): void {
-  const title =
-    unitCode.value.length > 0
-      ? unitNo.value > 0
-        ? `第${unitNo.value}单元`
-        : unitTitle.value || '单元学习'
-      : '认读练习'
+  const title = recognitionNavTitle({
+    unitCode: unitCode.value,
+    unitNo: unitNo.value,
+    unitTitle: unitTitle.value
+  })
   try {
     uni.setNavigationBarTitle({ title })
   } catch (_) {
@@ -953,17 +898,14 @@ function syncPageTitle(): void {
 }
 
 onLoad((query: { unit?: string; count?: string; auto?: string; unitNo?: string; unitTitle?: string; book?: string }) => {
-  const unit = String(query?.unit || '').trim()
-  const count = Number(query?.count)
-  const no = Number(query?.unitNo)
-  unitCode.value = unit
-  sessionBookCode.value = String(query?.book || '').trim()
-  unitNo.value = Number.isFinite(no) && no > 0 ? Math.floor(no) : 0
-  unitTitle.value = String(query?.unitTitle || '').trim()
-  const auto = String(query?.auto || '').trim()
-  autoStart.value = unit.length > 0 && (auto === '1' || auto === 'true')
+  const state = parseRecognitionQuery(query)
+  unitCode.value = state.unitCode
+  sessionBookCode.value = state.sessionBookCode
+  unitNo.value = state.unitNo
+  unitTitle.value = state.unitTitle
+  autoStart.value = state.autoStart
   if (autoStart.value) enteringAuto.value = true
-  if (Number.isFinite(count) && count > 0) unitCount.value = Math.min(100, Math.floor(count))
+  if (state.unitCount != null) unitCount.value = state.unitCount
   syncPageTitle()
 })
 

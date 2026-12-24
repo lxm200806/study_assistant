@@ -1,5 +1,6 @@
 import { loadJsonAsset, tryAssetUrl } from '@/platform/assets'
 import { isMiniProgram } from '@/platform/runtime'
+import { getDevicePixelRatio } from '@/platform/window'
 
 const ATLAS_INDEX_PATH = 'atlas/word-to-id.json'
 const ATLAS_ROOT = 'atlas'
@@ -75,26 +76,13 @@ export async function resolveAtlasId(
   return resolveAtlasIdSync(word, map, senseKey)
 }
 
-function readPixelRatio(): number {
-  try {
-    if (typeof uni !== 'undefined' && typeof uni.getSystemInfoSync === 'function') {
-      const info = uni.getSystemInfoSync()
-      const ratio = Number((info as { pixelRatio?: number }).pixelRatio)
-      if (ratio > 0) return ratio
-    }
-  } catch (_) {
-    // ignore
-  }
-  return 1
-}
-
 /**
  * 按显示宽度和屏幕像素比选最近的图鉴档位。
  * 例：手机 343 CSS px、DPR 3 → 512；桌面 200 CSS px、DPR 1 → 256。
  */
 export function pickAtlasSize(cssPx: number, pixelRatio?: number): AtlasSize {
   if (!Number.isFinite(cssPx) || cssPx <= 0) return DEFAULT_ATLAS_SIZE
-  const ratio = pixelRatio != null && pixelRatio > 0 ? pixelRatio : readPixelRatio()
+  const ratio = pixelRatio != null && pixelRatio > 0 ? pixelRatio : getDevicePixelRatio()
   const needed = cssPx * ratio
   for (const size of ATLAS_SIZES) {
     if (needed <= size) return size

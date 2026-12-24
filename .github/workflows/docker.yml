@@ -56,6 +56,9 @@ jobs:
       - name: Lint backend
         run: npm run lint:server
 
+      - name: Lint APPX boundaries
+        run: npm run lint:appx
+
       - name: Install backend dependencies
         working-directory: server
         run: npm ci
@@ -65,11 +68,17 @@ jobs:
         run: npm run prisma:generate
 
       - name: API contract types up to date
-        run: npm run gen:api && git diff --exit-code -- appx/types/api-generated.ts
+        run: npm run gen:api && git diff --exit-code -- appx/types/api-generated.ts server/openapi.json
+
+      - name: OpenAPI route coverage
+        run: npm run openapi:check
 
       - name: Backend tests (unit + DB integration)
         working-directory: server
         run: npm test
+
+      - name: Vocabulary display tests
+        run: npm run test:vocabulary
 
       - name: Backend build
         working-directory: server
