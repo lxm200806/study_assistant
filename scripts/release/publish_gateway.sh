@@ -10,5 +10,5 @@ publish_init "$@"
 publish_prepare_gateway
 publish_ship
 if [ "$STAGE_DEPLOY" = 1 ]; then
-  printf '  入口容器已更新（默认不发布宿主机端口；域名转发需在 compose 的 gateway 服务加回 ports）\n'
+  printf '  入口容器已更新（Caddy：宿主机 80/443 HTTPS，app → 学员端，www → 官网；证书首次启动自动申请）\n'
 fi

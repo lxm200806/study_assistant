@@ -24,7 +24,7 @@ export interface PaymentOrder {
   paidAt?: string | null
 }
 
-export type WechatPayChannel = 'native' | 'h5' | 'jsapi'
+export type WechatPayChannel = 'native' | 'h5' | 'jsapi' | 'miniprogram'
 
 export interface WechatJsapiPayParams {
   appId: string

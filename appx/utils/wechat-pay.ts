@@ -15,16 +15,18 @@ function safeDecode(value: string): string {
   }
 }
 
-/** 纯函数：微信内置浏览器 → jsapi；否则窄屏 H5 → h5；否则 native。 */
+/** 纯函数：小程序 → miniprogram；微信内置浏览器 → jsapi；否则窄屏 H5 → h5；否则 native。 */
 export function pickWechatPayChannel(args: {
   isWechat: boolean
   isNarrow: boolean
+  isMiniProgram?: boolean
 }): WechatPayChannel {
+  if (args.isMiniProgram === true) return 'miniprogram'
   if (args.isWechat) return 'jsapi'
   return args.isNarrow ? 'h5' : 'native'
 }
 
-/** 当前设备应使用的网页微信支付渠道（仅 H5 有意义）。 */
+/** 当前设备应使用的微信支付渠道（H5 / 小程序）。 */
 export function chooseWechatPayChannel(isNarrow: boolean): WechatPayChannel {
   return pickWechatPayChannel({ isWechat: isWechatBrowser(), isNarrow })
 }

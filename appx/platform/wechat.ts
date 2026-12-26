@@ -1,6 +1,6 @@
 /**
- * 微信内置浏览器适配：UA 判断与 JSAPI 支付桥（getBrandWCPayRequest）。
- * 仅 H5 生效；非 H5 环境下 isWechatBrowser 返回 false、payWithWechatJsapi 返回 'fail'。
+ * 微信支付适配：H5 微信内置浏览器走 JSAPI 支付桥（getBrandWCPayRequest），
+ * 微信小程序走 uni.requestPayment。非对应环境返回 'fail'。
  */
 
 export interface WechatJsapiPayParams {
@@ -90,6 +90,64 @@ export async function payWithWechatJsapi(
           else resolve('fail')
         }
       )
+    } catch (_) {
+      resolve('fail')
+    }
+  })
+}
+
+interface UniRequestPaymentFail {
+  errMsg?: string
+  errCode?: number
+}
+
+interface UniRequestPaymentOptions {
+  provider?: string
+  orderInfo?: string
+  timeStamp?: string
+  nonceStr?: string
+  package?: string
+  signType?: string
+  paySign?: string
+  success?: () => void
+  fail?: (res: UniRequestPaymentFail) => void
+}
+
+function getUniRequestPayment(): ((options: UniRequestPaymentOptions) => void) | null {
+  if (typeof uni === 'undefined') return null
+  const fn = (uni as unknown as { requestPayment?: unknown }).requestPayment
+  return typeof fn === 'function' ? (fn as (options: UniRequestPaymentOptions) => void) : null
+}
+
+/** 在微信小程序内调起微信支付（uni.requestPayment → wx.requestPayment）；返回 ok / cancel / fail。 */
+export async function payWithWechatMiniProgram(
+  params: WechatJsapiPayParams
+): Promise<WechatJsapiPayOutcome> {
+  const requestPayment = getUniRequestPayment()
+  if (requestPayment == null) return 'fail'
+  const payload = {
+    timeStamp: params.timeStamp,
+    nonceStr: params.nonceStr,
+    package: params.package,
+    signType: params.signType,
+    paySign: params.paySign
+  }
+  return new Promise(resolve => {
+    try {
+      requestPayment({
+        provider: 'wxpay',
+        orderInfo: JSON.stringify(payload),
+        ...payload,
+        success: () => resolve('ok'),
+        fail: res => {
+          const message = String(res?.errMsg || '')
+          if (res?.errCode === 700601 || res?.errCode === -2 || /cancel/i.test(message)) {
+            resolve('cancel')
+          } else {
+            resolve('fail')
+          }
+        }
+      })
     } catch (_) {
       resolve('fail')
     }

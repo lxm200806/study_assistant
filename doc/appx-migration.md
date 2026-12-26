@@ -49,7 +49,7 @@
 - 账号：`mptest_20261205` / 学生“小明”（本地测试数据，不入库）
 - 语文：课程/今日/复习、组课、计划、课掌握、全库覆盖、学科切换、知识点/教材/草稿后台
 - 英语：首页、词书/单元、地图/掌握、认读、拼读（跟写/默写/听写/recall、热力图、速度图、逐字反馈、Enter/Alt+R 快捷键）、内置文章、阶段小测、快速筛选、口语录音评估
-- 会员/文字聊天/mine/账号/管理员词库问题页已迁入；AI 聊天已接 SSE 流式回复，会员支持 mock 与 H5 微信 Native/H5 支付
+- 会员/文字聊天/mine/账号/管理员词库问题页已迁入；AI 聊天已接 SSE 流式回复，会员支持 mock 与微信支付（H5 Native/H5/JSAPI、小程序）
 - TTS：认读/拼读/文章/AI 回复均可听；录音与 `/speech/assess` 已接入
 - 认读学习卡恢复词光缩略图与自动标准音；图鉴由 `npm run appx:assets` 在 5174 提供，`appx:web` 会自动启动
 - H5 的 `/api` 改走同源 HBuilderX devServer 代理，修复音频被跨源 CORP 拦截；源码目录改为 `appx/services` 避免与 `/api` 代理冲突
@@ -60,7 +60,7 @@
 ## 已知阻塞
 
 - **App 端**：用户明确要求本轮暂停；恢复时需要 DCloud AppID 和 Android 设备/标准基座。
-- **小程序 JSAPI 微信支付**：后端目前只支持 Native/H5 下单，需补 JSAPI 下单接口和商户证书；H5 微信支付已接。
+- **小程序支付开通**：代码已接入（`channel=miniprogram` + `uni.requestPayment`）；需要在商户平台关联正式小程序 AppID，并配置 `WECHAT_MP_APPID`/`WECHAT_MP_SECRET` 后真机联调。
 - **推送**：需要 APNs/FCM/厂商推送证书；当前使用 noop provider，不阻塞页面功能。
 - **流式语音识别**：当前口语页使用录音后 `/speech/assess`，功能可用；边说边识别需要可用的讯飞/Whisper 流式通道。
 - 微信开发者工具已通过登录/角色/首页/认读图片与自动发音冒烟；真机与正式 HTTPS 域名仍需发布前配置。
@@ -68,7 +68,7 @@
 ## 下一批队列
 
 当前 Web/MP 没有未迁移的页面或核心流程。后续只有两类工作：
-1. 生产接入：小程序 JSAPI 支付、推送证书、正式 HTTPS 域名与发布配置
+1. 生产接入：推送证书、正式 HTTPS 域名与发布配置（小程序支付需正式小程序 AppID 关联商户号）
 2. App 端：用户确认后准备 DCloud AppID + Android 基座，再验证 Vapor 运行
 
 ## 每模块 Definition of Done

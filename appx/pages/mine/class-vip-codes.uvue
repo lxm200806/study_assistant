@@ -63,8 +63,12 @@ import {
 } from '@/services/class'
 import { billingAPI, type PaymentOrder } from '@/services/billing'
 import { authAPI } from '@/services/auth'
-import { isBrowserH5 } from '@/platform/runtime'
-import { isWechatBrowser, payWithWechatJsapi } from '@/platform/wechat'
+import { isBrowserH5, isMiniProgram } from '@/platform/runtime'
+import {
+  isWechatBrowser,
+  payWithWechatJsapi,
+  payWithWechatMiniProgram
+} from '@/platform/wechat'
 import { isNarrowViewport, openExternalUrl } from '@/platform/window'
 import { useUserStore } from '@/stores/user'
 import { showErrorDialog } from '@/utils/feedback'
@@ -210,13 +214,14 @@ function startPolling(orderId: string): void {
 }
 
 async function startWechatPay(order: PaymentOrder, plan: ClassVipCodePackage): Promise<void> {
-  if (!isBrowserH5()) {
-    uni.showToast({ title: '小程序微信支付需要 JSAPI 商户配置，当前暂不可用', icon: 'none' })
+  if (!isBrowserH5() && !isMiniProgram()) {
+    uni.showToast({ title: '当前环境暂不支持微信支付', icon: 'none' })
     return
   }
   const channel = pickWechatPayChannel({
     isWechat: isWechatBrowser(),
-    isNarrow: isNarrowViewport()
+    isNarrow: isNarrowViewport(),
+    isMiniProgram: isMiniProgram()
   })
   let result
   try {
@@ -236,9 +241,11 @@ async function startWechatPay(order: PaymentOrder, plan: ClassVipCodePackage): P
   }
   const data = result.data
   if (data == null) throw new Error('微信支付下单失败')
-  if (data.channel === 'jsapi') {
+  if (data.channel === 'jsapi' || data.channel === 'miniprogram') {
     if (data.jsapi == null) throw new Error('微信支付参数缺失')
-    const outcome = await payWithWechatJsapi(data.jsapi)
+    const outcome = data.channel === 'miniprogram'
+      ? await payWithWechatMiniProgram(data.jsapi)
+      : await payWithWechatJsapi(data.jsapi)
     if (outcome === 'cancel') {
       uni.showToast({ title: '已取消支付', icon: 'none' })
       return

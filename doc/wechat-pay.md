@@ -1,12 +1,13 @@
 # 网页版微信支付接入
 
-当前实现范围：**PC/H5/微信内网页微信支付**。
+当前实现范围：**网页版 + 微信小程序的微信支付**。
 
 - PC 浏览器：微信支付 **Native**，后端生成二维码，用户微信扫码。
 - 手机浏览器：微信支付 **H5（MWEB）**，跳转微信收银台后返回。
 - 微信内置浏览器：微信支付 **JSAPI（公众号支付）**，前端通过 `WeixinJSBridge.invoke('getBrandWCPayRequest')` 调起，需要公众号 openid（由网页微信登录获取，缺省时引导补授权）。
+- 微信小程序：微信支付 **JSAPI 下单**（`appid` 为小程序 AppID，`payer.openid` 为小程序 `User.wxOpenId`），前端通过 `uni.requestPayment` 调起。
 - 支付结果：微信异步回调 + 前端轮询订单状态双保险。
-- 小程序/App 的微信支付、支付宝、IAP 尚未接入。
+- App 的微信支付、支付宝、IAP 尚未接入。
 
 ## 需要准备
 
@@ -17,6 +18,7 @@
 5. 微信支付平台证书（用于回调验签）：把 `证书序列号 -> 证书 PEM` 保存为 JSON。
 6. 一个公网 HTTPS 回调地址，例如 `https://your-domain/api/billing/wechat/notify`。
 7. H5 支付域名在商户平台配置；返回地址与支付域名匹配。
+8. 小程序支付：正式小程序 AppID 已微信认证并与商户号关联（商户平台「产品中心 → AppID 账号管理」发起、小程序后台确认）；测试号不支持支付。小程序支付与 JSAPI 支付共用商户权限，不需要配置支付授权目录。
 
 证书目录建议放 `server/certs/`（已 gitignore），不要提交。
 
@@ -50,6 +52,12 @@ WECHAT_PAY_REFUND_NOTIFY_URL=https://your-domain/api/billing/wechat/refund-notif
 # WECHAT_OA_APPID=公众号appid（缺省回退 WECHAT_PAY_APPID）
 # WECHAT_OA_SECRET=公众号AppSecret
 # WECHAT_OAUTH_APP_URL=https://your-domain
+
+# 小程序支付额外要求：
+# 1) 正式小程序 AppID 已与商户号关联并开通 JSAPI 支付；
+# 2) 配置小程序 AppID / AppSecret（静默登录与支付共用）：
+# WECHAT_MP_APPID=正式小程序appid
+# WECHAT_MP_SECRET=小程序AppSecret
 ```
 
 `platform-certs.json` 格式：
@@ -67,14 +75,16 @@ WECHAT_PAY_REFUND_NOTIFY_URL=https://your-domain/api/billing/wechat/refund-notif
 ```text
 前端创建订单 POST /api/billing/orders
   → provider=wechat
-  → POST /api/billing/orders/:id/wechat-pay { channel: native | h5 | jsapi }
-      Native: 返回 codeUrl + 服务端生成的 qrCodeDataUrl
-      H5:     返回 h5Url
-      JSAPI:  返回 jsapi: { appId, timeStamp, nonceStr, package, signType, paySign }
-              （paySign 由商户私钥对 appId\ntimeStamp\nnonceStr\npackage\n 做 RSA-SHA256 签名）
-  → PC 展示二维码 / 手机跳转微信 / 微信内调起 JSAPI 支付
+  → POST /api/billing/orders/:id/wechat-pay { channel: native | h5 | jsapi | miniprogram }
+      Native:    返回 codeUrl + 服务端生成的 qrCodeDataUrl
+      H5:        返回 h5Url
+      JSAPI:     返回 jsapi: { appId, timeStamp, nonceStr, package, signType, paySign }
+                 （paySign 由商户私钥对 appId\ntimeStamp\nnonceStr\npackage\n 做 RSA-SHA256 签名）
+      miniprogram: 用 WECHAT_MP_APPID + 付款人 User.wxOpenId 调 /v3/pay/transactions/jsapi，
+                 返回同结构的 jsapi 参数（appId 为小程序 AppID）
+  → PC 展示二维码 / 手机跳转微信 / 微信内调起 JSAPI 支付 / 小程序调起 uni.requestPayment
   → 微信回调 POST /api/billing/wechat/notify
-      验签 → AES-256-GCM 解密 → 校验 mchid/appid/金额/订单号
+      验签 → AES-256-GCM 解密 → 校验 mchid/金额/订单号 → 按订单 payAppId 校验 appid
       → 订单 paid + Subscription + EntitlementGrant
   → 前端轮询 GET /api/billing/orders/:id
       发现 pending 会主动查询微信订单，成功后同样落库授权
@@ -83,6 +93,7 @@ WECHAT_PAY_REFUND_NOTIFY_URL=https://your-domain/api/billing/wechat/refund-notif
 - 回调路径不需要 Bearer token，但必须通过微信平台证书验签；原始请求体由 `express.json` 的 `verify` 保存为 `req.rawBody`。
 - 回调会校验时间戳（5 分钟内），防重放。
 - 回调和轮询都调用同一个幂等 `fulfillPaymentOrder`，重复通知不会重复授权。
+- 网页支付与小程序支付使用不同 AppID：订单记录 `payAppId`，回调验签解密后与查单结果都按该订单的 `payAppId` 校验 appid（旧订单缺省回退 `WECHAT_PAY_APPID`）。
 - `/api/billing/orders/:id/pay` 仅供 mock 渠道；微信支付下会拒绝。
 
 ## 订单有效期与关单
@@ -118,6 +129,9 @@ POST /api/admin/billing/orders/:id/refund
   - 页面通过 `navigator.userAgent` 是否含 `MicroMessenger` 判断（`appx/platform/wechat.ts`）。
   - 当前账号没有公众号 openid（例如用账号密码登录）时，接口返回 `code: 'WECHAT_OPENID_REQUIRED'`；前端调用 `GET /api/auth/wechat/bind-url` 跳转公众号授权，回调后用一次性 `wechatBindTicket` 调 `POST /api/auth/wechat/bind` 绑定到当前账号，再重新点击购买。
   - 订单复用要求同 `channel=jsapi`、同 `payAppId`、同 `payerOpenId`（`PaymentOrder.payerOpenId`），每次复用都会重新生成 `timeStamp/nonceStr/paySign`。
+- 微信小程序：走 `miniprogram`，页面用 `isMiniProgram()` 选渠道，用返回的 `jsapi` 参数调用 `uni.requestPayment({ provider: 'wxpay', ... })`；成功后同样每 2 秒轮询订单，取消不轮询。小程序登录后账号已有 `User.wxOpenId`；缺省返回 `code: 'WECHAT_MP_OPENID_REQUIRED'`。
+- 小程序订单复用要求同 `channel=miniprogram`、同小程序 `payAppId`、同 `payerOpenId`（小程序 `wxOpenId`）。
+- 小程序端默认 API 地址为 `https://app.muxizhiyu.cn/api`（`appx/config/env.ts` 的 `MP_API_BASE`），本地调试可在开发者工具 Storage 设置 `appxApiBase` 覆盖。
 
 ## Docker 部署
 
@@ -151,6 +165,7 @@ npx vitest run src/services/wechat-pay.service.test.ts
 
 - 商户请求签名
 - Native/H5 预支付参数
+- JSAPI / 小程序预支付参数（含 appid 覆盖与 paySign 验签）
 - 微信订单查询与关单
 - 微信退款请求与退款回调字段解密
 - 回调解密与验签

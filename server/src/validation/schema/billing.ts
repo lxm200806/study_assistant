@@ -13,7 +13,7 @@ export const payOrderBodySchema = z.object({
 })
 
 export const wechatPayBodySchema = z.object({
-  channel: z.enum(['native', 'h5', 'jsapi'])
+  channel: z.enum(['native', 'h5', 'jsapi', 'miniprogram'])
 })
 
 export const paymentOrderParamsSchema = z.object({

@@ -257,7 +257,8 @@ if [ "$DO_DEPLOY" = "1" ]; then
   test -f "$ARCHIVE" || { echo "服务器缺少镜像包 $ARCHIVE，请先执行 --stage upload" >&2; exit 1; }
   docker load -i "$ARCHIVE"
 
-  prefix=$(sed -n 's/^CONTAINER_PREFIX=//p' .env.prod | tail -n 1)
+  # .env.prod 可能由 Windows 编辑（CRLF）：去掉行尾 \r，避免拼出的容器名带 \r 查不到
+  prefix=$(sed -n 's/^CONTAINER_PREFIX=//p' .env.prod | tail -n 1 | tr -d '\r')
   prefix=${prefix//\"/}
   prefix=${prefix:-prod-}
 
@@ -265,8 +266,8 @@ if [ "$DO_DEPLOY" = "1" ]; then
     local container="$1"
     docker inspect "$container" >/dev/null 2>&1 || return 0
     mkdir -p backups
-    user=$(sed -n 's/^POSTGRES_USER=//p' .env.prod | tail -n 1)
-    db=$(sed -n 's/^POSTGRES_DB=//p' .env.prod | tail -n 1)
+    user=$(sed -n 's/^POSTGRES_USER=//p' .env.prod | tail -n 1 | tr -d '\r')
+    db=$(sed -n 's/^POSTGRES_DB=//p' .env.prod | tail -n 1 | tr -d '\r')
     user=${user//\"/}
     db=${db//\"/}
     user=${user:-study}

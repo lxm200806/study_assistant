@@ -17,7 +17,7 @@ cli publish web --project appx
 ./scripts/release/publish_remote.sh
 ```
 
-浏览器访问：`http://服务器IP:8088`（学员端，默认对外端口）；官网 `:8089`；客户端后台 `:5081`、运维后台 `:5082`（仅内网）。端口由服务器 `.env.prod` 的 `WEB_HTTP_PORT` / `WWW_HTTP_PORT` / `ADMIN_HTTP_PORT` / `OPS_HTTP_PORT` 控制。
+浏览器访问：`https://app.muxizhiyu.cn`（学员端）、`https://www.muxizhiyu.cn`（官网）；入口容器 `gateway`（Caddy）监听宿主机 `80/443` 并自动申请 HTTPS 证书。直连端口仍可用：学员端 `:8088`、官网 `:8089`、客户端后台 `:5081`、运维后台 `:5082`（仅内网），端口由服务器 `.env.prod` 的 `WEB_HTTP_PORT` / `WWW_HTTP_PORT` / `ADMIN_HTTP_PORT` / `OPS_HTTP_PORT` 控制。
 
 > `DATABASE_URL` 必须显式填写，compose 不再用 `POSTGRES_PASSWORD` 拼接连接串。
 > 密码含 `@ : / # ? &` 等字符时必须先 URL 编码（如 `p@ss` → `p%40ss`），
@@ -86,17 +86,17 @@ REMOTE_HOST=192.168.31.99 ./scripts/release/publish_app.sh
 
 | 容器 | 说明 |
 |------|------|
-| `prod-zhiyu-gateway` | 入口（按域名转发）。默认不发布宿主机端口；直接用 IP 访问返回 444，什么都不返回 |
-| `prod-zhiyu-web` | 学员端静态页，反代 `/api` 到学员接口。宿主机 `8088`（对外） |
+| `prod-zhiyu-gateway` | 入口（Caddy）：宿主机 `80/443`，自动申请 HTTPS 证书；`app.muxizhiyu.cn` → 学员端，`www.muxizhiyu.cn` / `muxizhiyu.cn` → 官网，`admin.muxizhiyu.cn` → 客户端后台；`/MP_verify_*.txt` 从 `/opt/zhiyuguanji/wechat-verify/` 返回 |
+| `prod-zhiyu-web` | 学员端静态页，反代 `/api` 到学员接口。宿主机 `8088`（直连备用） |
 | `prod-zhiyu-api` | 学员接口。启动时迁移数据库并同步词书 |
 | `prod-zhiyu-admin-api` | 管理接口（同一镜像的另一个进程）。登录、用户、知豆、机器状态。不跑词书同步 |
 | `prod-zhiyu-admin-web` | 客户端后台。宿主机 `5081`（仅内网） |
 | `prod-zhiyu-ops-web` | 运维后台。宿主机 `5082`（仅内网） |
-| `prod-zhiyu-www` | 公司官网：首页、知语观己、定制开发。宿主机 `8089`（对外） |
+| `prod-zhiyu-www` | 公司官网：首页、知语观己、定制开发。宿主机 `8089`（直连备用） |
 | `prod-zhiyu-db` | PostgreSQL 16 |
 | `prod-zhiyu-redis` | Redis |
 
-默认按 IP:端口 访问，不走 80 端口/域名转发：学员端 `8088`、官网 `8089` 对外；客户端后台 `5081`、运维后台 `5082` 仅内网。服务器防火墙/安全组对外只需放开 `8088`、`8089`，`5081`/`5082` 只对内网放开；80 端口不发布，直接用 IP 不带端口什么都进不去。入口容器仍保留按域名转发配置（`app` / `admin` / `ops` / `www`），需要域名访问时自行在 compose 的 gateway 服务加回 `ports` 并完成 DNS/备案。`cdn` 图鉴在另一台机器。
+域名访问通过 `gateway` 容器：它监听 `80/443`（`.env.prod` 可用 `HTTP_PORT`/`HTTPS_PORT` 覆盖），自动申请证书并按 Host 转发到内网 `web:80` / `www:80`。使用域名访问时，安全组/防火墙对外需放开 `80`、`443`；直连端口 `8088`、`8089` 可按需保留或关闭，`5081`/`5082` 只对内网放开。首次启动或 DNS/80/443 未通时 Caddy 申请证书会失败并重试，日志见 `docker logs prod-zhiyu-gateway`。`cdn` 图鉴在另一台机器。
 
 ### 测试 / 线上两套环境
 
@@ -106,8 +106,8 @@ REMOTE_HOST=192.168.31.99 ./scripts/release/publish_app.sh
 | Compose project | `zhiyu_test` | `zhiyu_prod` |
 | 容器名 | `test-zhiyu-db` | `prod-zhiyu-{gateway,www,web,api,admin-api,admin-web,ops-web,db,redis}` |
 | 数据库容器端口 | `5433:5432`（`TEST_POSTGRES_PORT`） | 仅内网 `5432`，不映射宿主机 |
-| 其他端口 | API `3005`、APPX Web `8088`、管理后台 `5081`、运维后台 `5082`（宿主机进程） | 学员端 `8088`、官网 `8089`（对外，默认值）；后台 `5081`/`5082`（仅内网）；API `3004`、Redis `6379` 仅内网 |
-| 数据库 volume | 自动前缀 `zhiyu_test_postgres_data` | 显式固定为 `zhiyu_postgres_data` 等 |
+| 其他端口 | API `3005`、APPX Web `8088`、管理后台 `5081`、运维后台 `5082`（宿主机进程） | 入口 `80`/`443`（域名 HTTPS）；直连备用 `8088`、`8089`；后台 `5081`/`5082`（仅内网）；API `3004`、Redis `6379` 仅内网 |
+| 数据库 volume | 自动前缀 `zhiyu_test_postgres_data` | 显式固定为 `zhiyu_postgres_data`、`zhiyu_caddy_data` 等 |
 | 启动入口 | `node scripts/dev/dev.mjs start all` / `scripts/db/start-db.sh` | 开发机 `./scripts/release/publish_remote.sh` |
 
 - `CONTAINER_PREFIX` 可覆盖容器前缀；`COMPOSE_PROJECT_NAME` 可覆盖 project name
@@ -138,21 +138,22 @@ docker compose -f docker-compose.prod.yml down -v
 
 ## HTTPS
 
-生产环境语音功能（麦克风）、网页版微信登录与微信支付都需要 HTTPS。API 容器不映射宿主机端口；默认学员端在 `8088`、官网在 `8089`。
-需要 HTTPS/域名时，推荐在宿主机用 Nginx/Caddy 终止 TLS 再反代到 `127.0.0.1:8088`（学员端）等端口，
-不要把证书加进学员网页容器。
+生产环境语音功能（麦克风）、网页版微信登录与微信支付都需要 HTTPS。`gateway` 容器内置 Caddy（`deploy/gateway/Caddyfile`），发布 `./scripts/release/publish_gateway.sh` 后自动：
 
-- Nginx 示例：`deploy/host/nginx-app.conf.example`（证书可用 `sudo certbot --nginx -d app.muxizhiyu.cn` 申请）
-- Caddy 示例：`deploy/host/Caddyfile.example`（自动申请/续期证书）
+- 监听宿主机 `80/443`（`.env.prod` 可用 `HTTP_PORT`/`HTTPS_PORT` 覆盖），80 自动跳转 443；
+- 通过 Let's Encrypt / ZeroSSL 自动申请并续期 `app.muxizhiyu.cn`、`www.muxizhiyu.cn`、`muxizhiyu.cn`、`admin.muxizhiyu.cn` 证书，证书存在 `zhiyu_caddy_data` 卷；
+- `app.muxizhiyu.cn` 反代 `web:80`（含 `/api/` 与 SSE `/api/chat/stream`），`www.muxizhiyu.cn` / `muxizhiyu.cn` 反代 `www:80`，`admin.muxizhiyu.cn` 反代 `admin-web:80`（含 `/api/`）。
+
+前提：DNS 已解析到服务器，且安全组/防火墙放行 TCP `80`、`443`；服务器需能访问 Let's Encrypt（`https://acme-v02.api.letsencrypt.org`）。
 
 要点：
-- 反代需带上 `Host`、`X-Real-IP`、`X-Forwarded-For`、`X-Forwarded-Proto https`；`/api/chat/stream`（SSE）关闭代理缓冲。
 - 服务器 `.env.prod` 的 `WECHAT_OAUTH_APP_URL`、`WECHAT_PAY_H5_APP_URL`、`WECHAT_PAY_H5_REDIRECT_URL`、`WECHAT_PAY_NOTIFY_URL` 用 `https://<域名>`。
-- 回调路径 `/api/auth/wechat/callback` 与 `/api/billing/wechat/notify` 都已走现有 `/api/` 反代，无需额外规则。
+- 回调路径 `/api/auth/wechat/callback` 与 `/api/billing/wechat/notify` 已走现有 `/api/` 反代，无需额外规则。
 - 微信平台要求的域名校验文件（如公众号网页授权域名的 `MP_verify_xxxx.txt`）有两种放置方式：
-  1. **宿主机反代（推荐，新增校验文件无需重打镜像）**：把文件放到 `/var/www/wechat-verify/`，示例配置已包含 `MP_verify_*.txt` 转发规则；
+  1. **gateway 直接返回（推荐，新增校验文件无需重打镜像）**：把文件放到服务器 `/opt/zhiyuguanji/wechat-verify/`（compose 挂载为容器内 `/var/www/wechat-verify/`），`https://app.muxizhiyu.cn/MP_verify_xxxx.txt` 可直接访问；
   2. **随学员网页镜像发布**：把文件放入 `deploy/web/verify/` 后重新发布 web 镜像（Dockerfile 会复制到网页根目录，容器内 Nginx 以 `text/plain` 直接返回，不会落到 SPA）。
-- Nginx 已内置 gzip、静态资源长缓存、`index.html` no-cache 和基础安全头；
+- 如不想使用 gateway 的 80/443，仍可用宿主机 Nginx/Caddy 示例：`deploy/host/nginx-app.conf.example`、`deploy/host/Caddyfile.example`。
+- 学员网页容器 Nginx 已内置 gzip、静态资源长缓存、`index.html` no-cache 和基础安全头；
   `/api/chat/stream` 单独关闭代理缓冲，其余 API 保持默认缓冲。
 
 ## 更新版本

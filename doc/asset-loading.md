@@ -23,7 +23,7 @@
 { "assetBase": "https://zhiyuguanji-1558810284.cos.ap-beijing.myqcloud.com/zhiyu", "audioRoot": "us-female" }
 ```
 
-API 根 `getApiBaseUrl()` 同理：本地存储 `appxApiBase` → 内置 `LAN_API_BASE`；H5 固定走同源 `/api`（开发由 HBuilderX 代理、生产由 Nginx 反代）。
+API 根 `getApiBaseUrl()` 同理：本地存储 `appxApiBase` → 内置默认；H5 固定走同源 `/api`（开发由 HBuilderX 代理、生产由 Nginx 反代），微信小程序默认 `https://app.muxizhiyu.cn/api`（可用本地存储 `appxApiBase` 覆盖）。
 
 ## 平台策略
 

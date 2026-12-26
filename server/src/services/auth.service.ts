@@ -228,7 +228,7 @@ interface WechatCodeIdentity {
 async function exchangeWechatCode(code: string): Promise<WechatCodeIdentity> {
   const trimmed = code.trim()
   if (trimmed.length === 0) throw new Error('Invalid wechat code')
-  const appid = process.env.WECHAT_MP_APPID || 'wx32e635c32f59a0d1'
+  const appid = process.env.WECHAT_MP_APPID || 'wx1168f8eb7a664106'
   const secret = process.env.WECHAT_MP_SECRET || ''
   if (secret.length === 0) {
     if (!isProduction() && process.env.WECHAT_LOGIN_STUB === 'true') {

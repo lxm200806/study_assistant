@@ -5,6 +5,9 @@
  * 发布后改服务器上的 config.json 即可，不必重打网页包。
  */
 const LAN_API_BASE = 'http://192.168.31.245:3005/api'
+// 微信小程序没有同源 /api 和 HBuilderX 代理，默认走线上 HTTPS 域名；
+// 本地调试可在开发者工具 Storage 里设置 appxApiBase 覆盖。
+const MP_API_BASE = 'https://app.muxizhiyu.cn/api'
 // 内置默认（/config.json 缺失或字段为空时使用）
 // 资源根：COS 上的 /zhiyu 前缀（图鉴 atlas/...、音频 audio/us-female/...）
 const LAN_ASSET_BASE = 'https://zhiyuguanji-1558810284.cos.ap-beijing.myqcloud.com/zhiyu'
@@ -106,6 +109,9 @@ export function getApiBaseUrl(): string {
   }
 
   let base = LAN_API_BASE
+  // #ifdef MP-WEIXIN
+  base = MP_API_BASE
+  // #endif
   // #ifdef H5
   // H5 走同源 /api（HBuilderX devServer 代理，生产由 Nginx 代理），
   // 避免音频元素被跨源 CORP 策略拦截。

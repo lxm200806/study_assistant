@@ -53,7 +53,7 @@ export function registerBillingPaths(): void {
     method: 'post',
     path: '/api/billing/orders/{id}/wechat-pay',
     tags: ['billing'],
-    summary: '创建微信网页支付预支付单（Native/H5/JSAPI）',
+    summary: '创建微信支付预支付单（Native/H5/JSAPI/小程序）',
     security: [{ bearerAuth: [] }],
     request: {
       params: paymentOrderParams,

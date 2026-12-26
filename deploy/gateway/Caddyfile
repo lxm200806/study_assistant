@@ -1,0 +1,34 @@
+# 入口：按域名转发 + 自动 HTTPS（Let's Encrypt / ZeroSSL）。
+#   app.muxizhiyu.cn                 → 学员网页 web:80（含 /api 反代）
+#   www.muxizhiyu.cn / muxizhiyu.cn  → 官网 www:80
+#   admin.muxizhiyu.cn               → 客户端后台 admin-web:80（含 /api 反代）
+# 证书存于容器 /data 卷（compose 的 caddy_data），首次启动自动申请。
+# 微信域名校验文件（MP_verify_*.txt）由 compose 挂载到 /var/www/wechat-verify。
+
+app.muxizhiyu.cn {
+    encode zstd gzip
+
+    # 公众号网页授权 / 小程序 / 开放平台域名校验文件
+    @wechat_verify path_regexp ^/MP_verify_[A-Za-z0-9_-]+\.txt$
+    handle @wechat_verify {
+        root * /var/www/wechat-verify
+        file_server
+    }
+
+    handle {
+        reverse_proxy web:80 {
+            # 关闭缓冲，保证 /api/chat/stream（SSE）实时输出
+            flush_interval -1
+        }
+    }
+}
+
+www.muxizhiyu.cn, muxizhiyu.cn {
+    encode zstd gzip
+    reverse_proxy www:80
+}
+
+admin.muxizhiyu.cn {
+    encode zstd gzip
+    reverse_proxy admin-web:80
+}

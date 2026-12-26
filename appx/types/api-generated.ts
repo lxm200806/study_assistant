@@ -4753,7 +4753,7 @@ export interface paths {
         };
         get?: never;
         put?: never;
-        /** 创建微信网页支付预支付单（Native/H5/JSAPI） */
+        /** 创建微信支付预支付单（Native/H5/JSAPI/小程序） */
         post: {
             parameters: {
                 query?: never;
@@ -6330,7 +6330,7 @@ export interface components {
         };
         WechatPayBody: {
             /** @enum {string} */
-            channel: "native" | "h5" | "jsapi";
+            channel: "native" | "h5" | "jsapi" | "miniprogram";
         };
         RegisterPushTokenBody: {
             token: string;
@@ -6488,7 +6488,7 @@ export interface components {
             success: true;
             data: {
                 /** @enum {string} */
-                channel: "native" | "h5" | "jsapi";
+                channel: "native" | "h5" | "jsapi" | "miniprogram";
                 appid: string;
                 prepayId: string;
                 codeUrl?: string;

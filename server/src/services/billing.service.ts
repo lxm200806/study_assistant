@@ -20,6 +20,7 @@ import {
 
 import {
   WechatPayError,
+  getWechatMiniProgramAppId,
   getWechatPayClient,
   isWechatPayConfigured,
   type WechatNotifyResult,
@@ -286,6 +287,55 @@ export async function createWechatPayment(
     return result
   }
 
+  if (channel === 'miniprogram') {
+    // 小程序支付复用 JSAPI 下单接口，但 appid 必须是小程序 AppID、openid 是小程序 openid
+    const mpAppId = getWechatMiniProgramAppId()
+    if (!mpAppId) throw new Error('WECHAT_MP_PAY_NOT_CONFIGURED')
+    const user = await prisma.user.findUnique({
+      where: { id: userId },
+      select: { wxOpenId: true }
+    })
+    const openid = user?.wxOpenId?.trim() || ''
+    if (!openid) throw new Error('WECHAT_MP_OPENID_REQUIRED')
+    if (
+      order.channel === 'miniprogram' &&
+      order.payAppId === mpAppId &&
+      order.prepayId &&
+      order.payerOpenId === openid
+    ) {
+      return {
+        channel: 'miniprogram',
+        appid: mpAppId,
+        prepayId: order.prepayId,
+        jsapi: client.createJsapiPayParams(order.prepayId, { appid: mpAppId })
+      }
+    }
+    const outTradeNo = order.outTradeNo || order.id.replace(/-/g, '')
+    const result = await client.createPayment({
+      outTradeNo,
+      amountCents: order.amountCents,
+      channel: 'miniprogram',
+      payAppId: mpAppId,
+      clientIp,
+      description: `知语-${order.plan.name}`.slice(0, 100),
+      payerOpenid: openid
+    })
+    await prisma.paymentOrder.update({
+      where: { id: order.id },
+      data: {
+        outTradeNo,
+        channel: 'miniprogram',
+        payAppId: result.appid,
+        prepayId: result.prepayId || null,
+        payerOpenId: openid,
+        codeUrl: null,
+        h5Url: null,
+        payExpiresAt: new Date(Date.now() + PAY_TTL_MS)
+      }
+    })
+    return result
+  }
+
   if (order.channel === channel) {
     if (channel === 'native' && order.codeUrl) {
       return {
@@ -352,7 +402,7 @@ export async function getPaymentOrder(userId: string, orderId: string): Promise<
       if (!result.mchid || result.mchid !== client.mchid) {
         throw new Error('WECHAT_PAY_MCHID_MISMATCH')
       }
-      if (!result.appid || result.appid !== client.appid) {
+      if (!result.appid || result.appid !== (order.payAppId || client.appid)) {
         throw new Error('WECHAT_PAY_APPID_MISMATCH')
       }
       if (result.outTradeNo && result.outTradeNo !== outTradeNo) {
@@ -407,9 +457,6 @@ export async function handleWechatNotification(
   if (!resource.mchid || resource.mchid !== client.mchid) {
     throw new Error('WECHAT_PAY_MCHID_MISMATCH')
   }
-  if (!resource.appid || resource.appid !== client.appid) {
-    throw new Error('WECHAT_PAY_APPID_MISMATCH')
-  }
 
   const outTradeNo = String(resource.outTradeNo || '')
   if (!outTradeNo) throw new Error('WECHAT_PAY_OUT_TRADE_NO_MISSING')
@@ -421,6 +468,10 @@ export async function handleWechatNotification(
   })
   if (!order) throw new Error('ORDER_NOT_FOUND')
   if (order.provider !== 'wechat') throw new Error('ORDER_NOT_WECHAT_PAY')
+  // 小程序支付使用独立的 appid，按订单记录的 payAppId 校验（旧订单回退到网页支付 appid）
+  if (!resource.appid || resource.appid !== (order.payAppId || client.appid)) {
+    throw new Error('WECHAT_PAY_APPID_MISMATCH')
+  }
   if (!Number.isFinite(resource.amountCents) || resource.amountCents !== order.amountCents) {
     throw new Error('WECHAT_PAY_AMOUNT_MISMATCH')
   }

@@ -19,7 +19,8 @@ function errorStatus(message: string): number {
   if (
     message === 'PAYMENT_PROVIDER_NOT_CONFIGURED' ||
     message === 'WECHAT_PAY_NOT_CONFIGURED' ||
-    message === 'WECHAT_JSAPI_NOT_CONFIGURED'
+    message === 'WECHAT_JSAPI_NOT_CONFIGURED' ||
+    message === 'WECHAT_MP_PAY_NOT_CONFIGURED'
   ) {
     return 503
   }
@@ -124,6 +125,18 @@ export async function wechatPayHandler(req: Request, res: Response) {
       res
         .status(503)
         .json({ success: false, error: '微信内支付暂不可用', code: 'WECHAT_JSAPI_NOT_CONFIGURED' })
+      return
+    }
+    if (message === 'WECHAT_MP_PAY_NOT_CONFIGURED') {
+      res
+        .status(503)
+        .json({ success: false, error: '小程序支付暂不可用', code: 'WECHAT_MP_PAY_NOT_CONFIGURED' })
+      return
+    }
+    if (message === 'WECHAT_MP_OPENID_REQUIRED') {
+      res
+        .status(400)
+        .json({ success: false, error: '请重新进入小程序登录', code: 'WECHAT_MP_OPENID_REQUIRED' })
       return
     }
     res.status(errorStatus(message)).json({ success: false, error: message })

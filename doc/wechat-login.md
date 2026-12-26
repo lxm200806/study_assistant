@@ -5,7 +5,7 @@
 - **PC 浏览器**：微信开放平台「网站应用」扫码登录（`qrconnect`，`scope=snsapi_login`）。
 - **微信内置浏览器**：公众号网页授权（`oauth2/authorize`，`scope=snsapi_base` 静默授权）。
 
-小程序静默登录（`POST /api/auth/wechat`，`jscode2session`）保持不变。
+小程序静默登录（`POST /api/auth/wechat`，`jscode2session`）保持不变；小程序支付见 `doc/wechat-pay.md`（小程序 AppID/AppSecret 配 `WECHAT_MP_APPID`/`WECHAT_MP_SECRET`）。
 
 ## 需要准备
 

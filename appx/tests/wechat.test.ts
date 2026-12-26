@@ -3,6 +3,7 @@ import {
   isWechatBrowser,
   isWechatBrowserUserAgent,
   payWithWechatJsapi,
+  payWithWechatMiniProgram,
   type WechatJsapiPayParams
 } from '@/platform/wechat'
 import {
@@ -92,6 +93,41 @@ describe('platform wechat helpers', () => {
     clearBridge()
     await expect(payWithWechatJsapi(payParams, { timeoutMs: 5 })).resolves.toBe('fail')
   })
+
+  it('invokes uni.requestPayment in a mini-program and maps ok/cancel/fail', async () => {
+    const requestPayment = vi.fn(
+      (options: { success?: () => void }) => {
+        options.success?.()
+      }
+    )
+    vi.stubGlobal('uni', { requestPayment })
+    await expect(payWithWechatMiniProgram(payParams)).resolves.toBe('ok')
+    expect(requestPayment).toHaveBeenCalledWith(
+      expect.objectContaining({
+        provider: 'wxpay',
+        timeStamp: '1700000000',
+        nonceStr: 'nonce-1',
+        package: 'prepay_id=prepay-1',
+        signType: 'RSA',
+        paySign: 'sign-1'
+      })
+    )
+
+    vi.stubGlobal('uni', {
+      requestPayment: (options: { fail?: (res: { errCode?: number; errMsg?: string }) => void }) =>
+        options.fail?.({ errCode: 700601, errMsg: 'requestPayment:fail cancel' })
+    })
+    await expect(payWithWechatMiniProgram(payParams)).resolves.toBe('cancel')
+
+    vi.stubGlobal('uni', {
+      requestPayment: (options: { fail?: (res: { errCode?: number; errMsg?: string }) => void }) =>
+        options.fail?.({ errCode: 1, errMsg: 'requestPayment:fail' })
+    })
+    await expect(payWithWechatMiniProgram(payParams)).resolves.toBe('fail')
+
+    vi.stubGlobal('uni', {})
+    await expect(payWithWechatMiniProgram(payParams)).resolves.toBe('fail')
+  })
 })
 
 describe('wechat pay helpers', () => {
@@ -100,6 +136,9 @@ describe('wechat pay helpers', () => {
     expect(pickWechatPayChannel({ isWechat: true, isNarrow: false })).toBe('jsapi')
     expect(pickWechatPayChannel({ isWechat: false, isNarrow: true })).toBe('h5')
     expect(pickWechatPayChannel({ isWechat: false, isNarrow: false })).toBe('native')
+    expect(pickWechatPayChannel({ isWechat: false, isNarrow: true, isMiniProgram: true })).toBe(
+      'miniprogram'
+    )
   })
 
   it('detects the WECHAT_OPENID_REQUIRED error', () => {

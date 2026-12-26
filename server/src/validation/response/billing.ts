@@ -56,7 +56,7 @@ export const wechatJsapiPayParamsSchema = z.object({
 })
 
 export const wechatPaymentDataSchema = z.object({
-  channel: z.enum(['native', 'h5', 'jsapi']),
+  channel: z.enum(['native', 'h5', 'jsapi', 'miniprogram']),
   appid: z.string(),
   prepayId: z.string(),
   codeUrl: z.string().optional(),

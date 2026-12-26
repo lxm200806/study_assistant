@@ -1,7 +1,7 @@
 import fs from 'node:fs'
 import { createDecipheriv, createSign, createVerify, randomBytes } from 'node:crypto'
 
-export type WechatPayChannel = 'native' | 'h5' | 'jsapi'
+export type WechatPayChannel = 'native' | 'h5' | 'jsapi' | 'miniprogram'
 
 export interface WechatPayConfig {
   mchid: string
@@ -49,7 +49,19 @@ export interface WechatJsapiPayment {
   jsapi: WechatJsapiPayParams
 }
 
-export type WechatPaymentResult = WechatNativePayment | WechatH5Payment | WechatJsapiPayment
+/** 小程序支付：与 JSAPI 共用下单接口，但 appid 是小程序 AppID、openid 是小程序 openid。 */
+export interface WechatMiniprogramPayment {
+  channel: 'miniprogram'
+  appid: string
+  prepayId: string
+  jsapi: WechatJsapiPayParams
+}
+
+export type WechatPaymentResult =
+  | WechatNativePayment
+  | WechatH5Payment
+  | WechatJsapiPayment
+  | WechatMiniprogramPayment
 
 export interface WechatQueryResult {
   tradeState: string
@@ -181,6 +193,11 @@ export function isWechatPayConfigured(): boolean {
   return getWechatPayConfig() !== null
 }
 
+/** 小程序 AppID（小程序静默登录与小程序支付共用）；未配置时返回空字符串。 */
+export function getWechatMiniProgramAppId(): string {
+  return envValue('WECHAT_MP_APPID')
+}
+
 export function assertWechatPayConfigured(): WechatPayConfig {
   const config = getWechatPayConfig()
   if (!config) {
@@ -239,10 +256,10 @@ export class WechatPayClient {
 
   createJsapiPayParams(
     prepayId: string,
-    overrides?: { timeStamp?: string; nonceStr?: string }
+    overrides?: { timeStamp?: string; nonceStr?: string; appid?: string }
   ): WechatJsapiPayParams {
     return buildJsapiPayParams({
-      appid: this.config.appid,
+      appid: overrides?.appid?.trim() || this.config.appid,
       prepayId,
       privateKeyPem: this.config.privateKeyPem,
       timeStamp: overrides?.timeStamp,
@@ -254,6 +271,8 @@ export class WechatPayClient {
     outTradeNo: string
     amountCents: number
     channel: WechatPayChannel
+    /** 小程序支付时为小程序 AppID；缺省使用商户配置的网页支付 AppID。 */
+    payAppId?: string
     clientIp?: string
     description?: string
     payerOpenid?: string
@@ -281,21 +300,25 @@ export class WechatPayClient {
       }
     }
 
-    if (input.channel === 'jsapi') {
+    if (input.channel === 'jsapi' || input.channel === 'miniprogram') {
       const openid = String(input.payerOpenid || '').trim()
       if (!openid) throw new WechatPayError('缺少支付 openid', 'WECHAT_JSAPI_OPENID_MISSING')
+      const appid = String(input.payAppId || '').trim() || (input.channel === 'miniprogram' ? '' : this.config.appid)
+      if (!appid) throw new WechatPayError('缺少小程序 appid', 'WECHAT_MP_APPID_MISSING')
       const data = await this.request<{ prepay_id: string }>(
         'POST',
         '/v3/pay/transactions/jsapi',
-        { ...base, payer: { openid } }
+        { ...base, appid, payer: { openid } }
       )
       const prepayId = data.prepay_id || ''
-      return {
-        channel: 'jsapi',
-        appid: this.config.appid,
+      const payment = {
+        appid,
         prepayId,
-        jsapi: this.createJsapiPayParams(prepayId)
+        jsapi: this.createJsapiPayParams(prepayId, { appid })
       }
+      return input.channel === 'miniprogram'
+        ? { channel: 'miniprogram', ...payment }
+        : { channel: 'jsapi', ...payment }
     }
 
     if (input.channel !== 'h5') {

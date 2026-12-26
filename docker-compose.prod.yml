@@ -226,20 +226,27 @@ services:
     image: ${GATEWAY_IMAGE:-zhiyu-gateway:${IMAGE_TAG:-latest}}
     container_name: ${CONTAINER_PREFIX:-prod-}zhiyu-gateway
     restart: unless-stopped
-    # 默认不发布宿主机端口：直接用 IP 访问 80 什么都进不去。
-    # 需要按域名转发（app/admin/ops/www）时再在这里加回 ports，例如 "${HTTP_PORT:-80}:80"。
+    # 入口 Caddy：监听宿主机 80/443，自动申请/续期 HTTPS 证书并按域名转发：
+    #   app.muxizhiyu.cn → web；www.muxizhiyu.cn / muxizhiyu.cn → www
+    # 用 IP 或不匹配的 Host 访问不会命中任何站点。
+    ports:
+      - "${HTTP_PORT:-80}:80"
+      - "${HTTPS_PORT:-443}:443"
+      - "${HTTPS_PORT:-443}:443/udp"
+    volumes:
+      # 证书与 Caddy 状态需持久化，避免容器重建后重复申请证书
+      - caddy_data:/data
+      - caddy_config:/config
+      # 微信域名校验文件（公众号网页授权 / 小程序 / 开放平台）
+      - ./wechat-verify:/var/www/wechat-verify:ro
     depends_on:
       web:
-        condition: service_started
-      admin-web:
-        condition: service_started
-      ops-web:
         condition: service_started
       www:
         condition: service_started
     healthcheck:
-      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1/ || exit 1"]
-      interval: 30s
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1:2019/config/ || exit 1"]
+      interval: 10s
       timeout: 5s
       retries: 3
     logging:
@@ -260,6 +267,10 @@ volumes:
     name: ${PROD_OBJECT_STORE_VOLUME:-zhiyu_object_store}
   redis_data:
     name: ${PROD_REDIS_VOLUME:-zhiyu_redis_data}
+  caddy_data:
+    name: ${PROD_CADDY_DATA_VOLUME:-zhiyu_caddy_data}
+  caddy_config:
+    name: ${PROD_CADDY_CONFIG_VOLUME:-zhiyu_caddy_config}
 
 networks:
   internal:
