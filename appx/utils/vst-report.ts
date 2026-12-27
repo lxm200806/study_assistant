@@ -1,17 +1,25 @@
-import type { VstAnswerRecord, VstQuestionView, VstRadar } from '@/services/vst'
+import type {
+  VstAnswerRecord,
+  VstDeepReport,
+  VstGroupStat,
+  VstQuestionView,
+  VstRadar
+} from '@/services/vst'
 
 /**
  * VST 报告页纯计算（方案 §五 step 4）：分带条形图、错题列表、选项判色、进度。
- * 页面只负责渲染；估分本身在服务端（vst-logic.estimateRadar）。
+ * 页面只负责渲染；估分本身在服务端（vst-logic.assessVocabulary）。
  */
 
 export interface VstBandRow {
   band: number
+  /** 难度名次范围，如 1–500；旧版记录显示档号 */
+  label: string
   asked: number
   correct: number
-  /** 答对率百分比（acc × 100 取整） */
+  /** 这一段掌握率百分比（acc × 100 取整） */
   accPct: number
-  /** 贡献占比（contribution / 最大 contribution × 100，条形图宽度） */
+  /** 条形图宽度 */
   pct: number
 }
 
@@ -22,25 +30,75 @@ export interface VstWrongRow {
   band: number
 }
 
-/** 分带行：按 band 升序；条形宽度以最大贡献为 100%。 */
+/** 难度段行：从易到难；条形宽度就是这一段的掌握率。 */
 export function buildBandRows(radar: VstRadar | null): VstBandRow[] {
-  const bands = radar?.bands ?? []
-  let max = 1
-  for (const item of bands) {
-    if (item.contribution > max) max = item.contribution
-  }
-  return [...bands]
+  return [...(radar?.bands ?? [])]
     .sort((a, b) => a.band - b.band)
     .map((item) => {
+      const accPct = Math.round(item.acc * 100)
       const row: VstBandRow = {
         band: item.band,
+        label: item.from != null && item.to != null ? `${item.from}–${item.to}` : `带 ${item.band}`,
         asked: item.asked,
         correct: item.correct,
-        accPct: Math.round(item.acc * 100),
-        pct: Math.round((item.contribution / max) * 100)
+        accPct,
+        pct: accPct
       }
       return row
     })
+}
+
+/** 估分的九成区间；旧版记录没有区间时返回空串。 */
+export function formatScoreRange(radar: VstRadar | null): string {
+  if (radar?.low == null || radar.high == null || radar.high <= 0) return ''
+  return `九成把握在 ${radar.low}～${radar.high} 词之间`
+}
+export interface VstGroupRow {
+  id: string
+  label: string
+  pct: number
+  text: string
+  range: string
+  /** 偏强 / 偏弱；持平为空串 */
+  trend: string
+}
+
+export function buildGroupRows(groups: VstGroupStat[]): VstGroupRow[] {
+  return groups.map((group) => {
+    const row: VstGroupRow = {
+      id: group.id,
+      label: group.label,
+      pct: group.size > 0 ? Math.round((group.known / group.size) * 100) : 0,
+      text: `约 ${group.known} / ${group.size} 词`,
+      range: `可能在 ${group.low}～${group.high} 之间`,
+      trend: group.trend === 'strong' ? '偏强' : group.trend === 'weak' ? '偏弱' : ''
+    }
+    return row
+  })
+}
+
+/** 短板和建议：偏弱、偏强的分类，以及下一步该学的考试词表。 */
+export function buildAdvice(report: VstDeepReport): string[] {
+  const all = [...report.stages, ...report.lists, ...report.themes]
+  const names = (trend: string) => all.filter((group) => group.trend === trend).map((group) => group.label)
+  const weak = names('weak')
+  const strong = names('strong')
+  const lines: string[] = []
+  lines.push(weak.length > 0 ? `短板：${weak.join('、')}，明显低于你的整体水平。` : '没有发现明显的短板。')
+  if (strong.length > 0) lines.push(`长处：${strong.join('、')}，高于你的整体水平。`)
+  lines.push(
+    report.nextBook != null
+      ? `${report.nextBook.label}词表还没掌握到九成，建议先补这一本。`
+      : '各考试词表都已掌握九成以上。'
+  )
+  return lines
+}
+
+/** 测试类型名称；classic / cat 是旧版记录。 */
+export function flowText(flow: string): string {
+  if (flow === 'deep') return '深度'
+  if (flow === 'normal') return '普通'
+  return flow === 'cat' ? '自适应' : '经典'
 }
 
 /** 错题行：answers 里 isCorrect=false 的，按 index 回查题目视图拿中文义。 */

@@ -10,7 +10,9 @@ export const vstQuestionViewSchema = z
     wordId: z.string(),
     meaningZh: z.string().optional(),
     options: z.array(z.string()),
-    audio: z.string().nullable()
+    audio: z.string().nullable(),
+    /** 主题加测题的主题 id */
+    theme: z.string().optional()
   })
   .passthrough()
 
@@ -21,14 +23,39 @@ export const vstBandStatSchema = z
     asked: z.number(),
     correct: z.number(),
     acc: z.number(),
-    contribution: z.number()
+    contribution: z.number(),
+    /** 难度名次范围；旧版记录没有。 */
+    from: z.number().optional(),
+    to: z.number().optional()
   })
   .passthrough()
+
+export const vstGroupStatSchema = z.object({
+  id: z.string(),
+  label: z.string(),
+  size: z.number(),
+  known: z.number(),
+  low: z.number(),
+  high: z.number(),
+  asked: z.number(),
+  correct: z.number(),
+  trend: z.enum(['strong', 'even', 'weak'])
+})
+
+export const vstDeepReportSchema = z.object({
+  stages: z.array(vstGroupStatSchema),
+  lists: z.array(vstGroupStatSchema),
+  themes: z.array(vstGroupStatSchema),
+  nextBook: z.object({ code: z.string(), label: z.string() }).nullable()
+})
 
 export const vstRadarSchema = z
   .object({
     score: z.number(),
-    bands: z.array(vstBandStatSchema)
+    low: z.number().optional(),
+    high: z.number().optional(),
+    bands: z.array(vstBandStatSchema),
+    deep: vstDeepReportSchema.optional()
   })
   .passthrough()
 
@@ -41,7 +68,6 @@ export const vstSessionDataSchema = z
     status: z.string(),
     total: z.number(),
     currentBand: z.number(),
-    wrongStreak: z.number(),
     answeredCount: z.number(),
     questions: z.array(vstQuestionViewSchema),
     answers: z.array(anyObject),
@@ -99,7 +125,6 @@ export const vstAnswerDataSchema = z
     answeredCount: z.number(),
     total: z.number(),
     currentBand: z.number(),
-    wrongStreak: z.number(),
     finished: z.boolean(),
     nextQuestion: vstQuestionViewSchema.nullable(),
     score: z.number().nullable(),

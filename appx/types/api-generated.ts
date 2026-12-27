@@ -1936,6 +1936,7 @@ export interface paths {
                     topic?: string;
                     unit?: string;
                     exclude?: string;
+                    extraNew?: "0" | "1" | "true" | "false";
                 };
                 header?: never;
                 path: {
@@ -2603,7 +2604,7 @@ export interface paths {
             };
         };
         put?: never;
-        /** 开词汇量测试会话（classic 40 题 / cat ≤30 题） */
+        /** 开词汇量测试会话（normal 60–120 题；deep 会员，再加主题题） */
         post: {
             parameters: {
                 query?: never;
@@ -2935,6 +2936,7 @@ export interface paths {
                     bookCode?: string;
                     includeMastered?: "0" | "1" | "true" | "false";
                     allBooks?: "0" | "1" | "true" | "false";
+                    extraNew?: "0" | "1" | "true" | "false";
                 };
                 header?: never;
                 path?: never;
@@ -6471,6 +6473,8 @@ export interface components {
             topic?: string;
             unit?: string;
             exclude?: string;
+            /** @enum {string} */
+            extraNew?: "0" | "1" | "true" | "false";
         };
         BookPreferencesBody: {
             activeBookCode?: string;
@@ -6562,6 +6566,8 @@ export interface components {
             includeMastered?: "0" | "1" | "true" | "false";
             /** @enum {string} */
             allBooks?: "0" | "1" | "true" | "false";
+            /** @enum {string} */
+            extraNew?: "0" | "1" | "true" | "false";
         };
         ScreeningQueueQuery: {
             bookCode: string;
@@ -6817,7 +6823,8 @@ export interface components {
             /** @enum {string} */
             mode: "listening" | "reading";
             /** @enum {string} */
-            flow: "classic" | "cat";
+            flow: "normal" | "deep";
+            fromSessionId?: string;
         };
         VstAnswerBody: {
             index: number | null;
@@ -6839,7 +6846,6 @@ export interface components {
                 status: string;
                 total: number;
                 currentBand: number;
-                wrongStreak: number;
                 answeredCount: number;
                 questions: {
                     index: number;
@@ -6849,6 +6855,7 @@ export interface components {
                     meaningZh?: string;
                     options: string[];
                     audio: string | null;
+                    theme?: string;
                 }[];
                 answers: {
                     [key: string]: unknown;
@@ -6856,6 +6863,8 @@ export interface components {
                 score: number;
                 radar: {
                     score: number;
+                    low?: number;
+                    high?: number;
                     bands: {
                         band: number;
                         size: number;
@@ -6863,7 +6872,51 @@ export interface components {
                         correct: number;
                         acc: number;
                         contribution: number;
+                        from?: number;
+                        to?: number;
                     }[];
+                    deep?: {
+                        stages: {
+                            id: string;
+                            label: string;
+                            size: number;
+                            known: number;
+                            low: number;
+                            high: number;
+                            asked: number;
+                            correct: number;
+                            /** @enum {string} */
+                            trend: "strong" | "even" | "weak";
+                        }[];
+                        lists: {
+                            id: string;
+                            label: string;
+                            size: number;
+                            known: number;
+                            low: number;
+                            high: number;
+                            asked: number;
+                            correct: number;
+                            /** @enum {string} */
+                            trend: "strong" | "even" | "weak";
+                        }[];
+                        themes: {
+                            id: string;
+                            label: string;
+                            size: number;
+                            known: number;
+                            low: number;
+                            high: number;
+                            asked: number;
+                            correct: number;
+                            /** @enum {string} */
+                            trend: "strong" | "even" | "weak";
+                        }[];
+                        nextBook: {
+                            code: string;
+                            label: string;
+                        } | null;
+                    };
                 };
                 currentQuestionIndex: number | null;
                 finishedAt: string | null;
@@ -6882,7 +6935,6 @@ export interface components {
                 status: string;
                 total: number;
                 currentBand: number;
-                wrongStreak: number;
                 answeredCount: number;
                 questions: {
                     index: number;
@@ -6892,6 +6944,7 @@ export interface components {
                     meaningZh?: string;
                     options: string[];
                     audio: string | null;
+                    theme?: string;
                 }[];
                 answers: {
                     [key: string]: unknown;
@@ -6899,6 +6952,8 @@ export interface components {
                 score: number;
                 radar: {
                     score: number;
+                    low?: number;
+                    high?: number;
                     bands: {
                         band: number;
                         size: number;
@@ -6906,7 +6961,51 @@ export interface components {
                         correct: number;
                         acc: number;
                         contribution: number;
+                        from?: number;
+                        to?: number;
                     }[];
+                    deep?: {
+                        stages: {
+                            id: string;
+                            label: string;
+                            size: number;
+                            known: number;
+                            low: number;
+                            high: number;
+                            asked: number;
+                            correct: number;
+                            /** @enum {string} */
+                            trend: "strong" | "even" | "weak";
+                        }[];
+                        lists: {
+                            id: string;
+                            label: string;
+                            size: number;
+                            known: number;
+                            low: number;
+                            high: number;
+                            asked: number;
+                            correct: number;
+                            /** @enum {string} */
+                            trend: "strong" | "even" | "weak";
+                        }[];
+                        themes: {
+                            id: string;
+                            label: string;
+                            size: number;
+                            known: number;
+                            low: number;
+                            high: number;
+                            asked: number;
+                            correct: number;
+                            /** @enum {string} */
+                            trend: "strong" | "even" | "weak";
+                        }[];
+                        nextBook: {
+                            code: string;
+                            label: string;
+                        } | null;
+                    };
                 };
                 currentQuestionIndex: number | null;
                 finishedAt: string | null;
@@ -6947,7 +7046,6 @@ export interface components {
                 answeredCount: number;
                 total: number;
                 currentBand: number;
-                wrongStreak: number;
                 finished: boolean;
                 nextQuestion: {
                     index: number;
@@ -6957,10 +7055,13 @@ export interface components {
                     meaningZh?: string;
                     options: string[];
                     audio: string | null;
+                    theme?: string;
                 } | null;
                 score: number | null;
                 radar: {
                     score: number;
+                    low?: number;
+                    high?: number;
                     bands: {
                         band: number;
                         size: number;
@@ -6968,7 +7069,51 @@ export interface components {
                         correct: number;
                         acc: number;
                         contribution: number;
+                        from?: number;
+                        to?: number;
                     }[];
+                    deep?: {
+                        stages: {
+                            id: string;
+                            label: string;
+                            size: number;
+                            known: number;
+                            low: number;
+                            high: number;
+                            asked: number;
+                            correct: number;
+                            /** @enum {string} */
+                            trend: "strong" | "even" | "weak";
+                        }[];
+                        lists: {
+                            id: string;
+                            label: string;
+                            size: number;
+                            known: number;
+                            low: number;
+                            high: number;
+                            asked: number;
+                            correct: number;
+                            /** @enum {string} */
+                            trend: "strong" | "even" | "weak";
+                        }[];
+                        themes: {
+                            id: string;
+                            label: string;
+                            size: number;
+                            known: number;
+                            low: number;
+                            high: number;
+                            asked: number;
+                            correct: number;
+                            /** @enum {string} */
+                            trend: "strong" | "even" | "weak";
+                        }[];
+                        nextBook: {
+                            code: string;
+                            label: string;
+                        } | null;
+                    };
                 } | null;
             };
         };
@@ -7569,6 +7714,7 @@ export interface components {
                 };
                 mode: string;
                 sessionToken: string;
+                newLimitReached?: boolean;
             };
         };
         BookMapResponse: {
@@ -7665,6 +7811,7 @@ export interface components {
                     [key: string]: unknown;
                 }[];
                 sessionToken?: string;
+                newLimitReached?: boolean;
             };
         };
         TypingAnswerResponse: {

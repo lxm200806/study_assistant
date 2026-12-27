@@ -1,7 +1,11 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest'
 import {
   buildBandRows,
+  buildAdvice,
+  buildGroupRows,
   buildWrongRows,
+  flowText,
+  formatScoreRange,
   formatVstTime,
   optionClassFor,
   progressPct
@@ -58,22 +62,62 @@ describe('vst report helpers', () => {
     expect(buildBandRows(null)).toEqual([])
   })
 
-  it('buildBandRows: 按 band 升序，acc 取整百分比，条形宽度按最大贡献归一', () => {
+  it('buildBandRows: 按 band 升序，条形宽度就是掌握率，旧记录显示档号', () => {
     const rows = buildBandRows(radar())
     expect(rows.map(row => row.band)).toEqual([1, 2, 3, 4, 5])
-    expect(rows[0].accPct).toBe(72)
-    expect(rows[2].accPct).toBe(75)
-    // band3 贡献最大（919）→ 100%；band1 622/919 ≈ 68%
-    expect(rows[2].pct).toBe(100)
-    expect(rows[0].pct).toBe(68)
+    expect(rows[0]).toMatchObject({ label: '带 1', accPct: 72, pct: 72 })
     expect(rows[3].pct).toBe(0)
   })
 
-  it('buildBandRows: 贡献全 0 时不除零', () => {
+  it('buildBandRows: 有名次范围时显示范围', () => {
     const rows = buildBandRows(
-      radar({ bands: [{ band: 1, size: 861, asked: 0, correct: 0, acc: 0, contribution: 0 }] })
+      radar({ bands: [{ band: 1, size: 500, from: 1, to: 500, asked: 3, correct: 3, acc: 0.96, contribution: 480 }] })
     )
-    expect(rows[0].pct).toBe(0)
+    expect(rows[0].label).toBe('1–500')
+  })
+
+  it('formatScoreRange: 有区间才显示', () => {
+    expect(formatScoreRange(radar({ low: 250, high: 400 }))).toBe('九成把握在 250～400 词之间')
+    expect(formatScoreRange(radar())).toBe('')
+    expect(formatScoreRange(null)).toBe('')
+  })
+  const group = (over: Record<string, unknown> = {}) => ({
+    id: 'gaokao',
+    label: '高考',
+    size: 3670,
+    known: 1835,
+    low: 1600,
+    high: 2100,
+    asked: 30,
+    correct: 15,
+    trend: 'even' as const,
+    ...over
+  })
+
+  it('buildGroupRows: 比例、词数、区间和强弱', () => {
+    const [row, weak] = buildGroupRows([group(), group({ id: 'mind', trend: 'weak', size: 0, known: 0 })])
+    expect(row).toMatchObject({ pct: 50, text: '约 1835 / 3670 词', range: '可能在 1600～2100 之间', trend: '' })
+    expect(weak).toMatchObject({ pct: 0, trend: '偏弱' })
+  })
+
+  it('buildAdvice: 列出短板、长处和下一本词书', () => {
+    const lines = buildAdvice({
+      stages: [],
+      lists: [group()],
+      themes: [group({ label: '科普', trend: 'strong' }), group({ label: '情感思维', trend: 'weak' })],
+      nextBook: { code: 'gaokao', label: '高考' }
+    })
+    expect(lines[0]).toContain('情感思维')
+    expect(lines[1]).toContain('科普')
+    expect(lines[2]).toContain('高考词表')
+    expect(buildAdvice({ stages: [], lists: [], themes: [], nextBook: null })).toEqual([
+      '没有发现明显的短板。',
+      '各考试词表都已掌握九成以上。'
+    ])
+  })
+
+  it('flowText: 新旧测试类型', () => {
+    expect(['normal', 'deep', 'classic', 'cat'].map(flowText)).toEqual(['普通', '深度', '经典', '自适应'])
   })
 
   it('buildWrongRows: 只留错题，按 index 回查中文义', () => {
@@ -127,10 +171,10 @@ describe('vstAPI wrapper', () => {
 
   it('start: POST /vst/sessions 带 mode+flow', async () => {
     client.request.mockResolvedValue({ success: true, data: {} })
-    await vstAPI.start({ mode: 'listening', flow: 'cat' })
+    await vstAPI.start({ mode: 'listening', flow: 'deep' })
     expect(client.request).toHaveBeenCalledWith('/vst/sessions', 'POST', {
       mode: 'listening',
-      flow: 'cat'
+      flow: 'deep'
     })
   })
 

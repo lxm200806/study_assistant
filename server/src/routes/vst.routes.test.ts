@@ -64,8 +64,15 @@ const auth = vi.hoisted(() => ({
   studyUserId: vi.fn()
 }))
 
+const entitlement = vi.hoisted(() => ({ hasPermission: vi.fn() }))
+
+vi.mock('../entitlements/entitlement.service', () => ({
+  hasPermission: entitlement.hasPermission
+}))
+
 vi.mock('../middleware/auth', () => ({
-  authMiddleware: (req: { learnerId?: string }, _res: unknown, next: () => void) => {
+  authMiddleware: (req: { userId?: string; learnerId?: string }, _res: unknown, next: () => void) => {
+    req.userId = 'account-1'
     req.learnerId = auth.learnerId ?? undefined
     next()
   },
@@ -103,11 +110,10 @@ function makeSession(over: Record<string, unknown> = {}) {
     id: 'sess-1',
     learnerId: 'learner-1',
     mode: 'reading',
-    flow: 'classic',
+    flow: 'normal',
     status: 'active',
     total: 40,
     currentBand: 0,
-    wrongStreak: 0,
     answeredCount: 0,
     questions: [makeQuestion()],
     answers: [],
@@ -126,12 +132,43 @@ beforeEach(() => {
 })
 
 describe('POST /api/vst/sessions', () => {
+  it('深度测试要会员：非会员 403，普通测试不校验', async () => {
+    entitlement.hasPermission.mockResolvedValue(false)
+
+    const denied = await request(buildApp()).post('/api/vst/sessions').send({ mode: 'reading', flow: 'deep' })
+    expect(denied.status).toBe(403)
+    expect(denied.body.code).toBe('PERMISSION_DENIED')
+    expect(entitlement.hasPermission).toHaveBeenCalledWith('account-1', 'english.books.all')
+    expect(svc.startVstSession).not.toHaveBeenCalled()
+
+    entitlement.hasPermission.mockClear()
+    svc.startVstSession.mockResolvedValue(makeSession())
+    const normal = await request(buildApp()).post('/api/vst/sessions').send({ mode: 'reading', flow: 'normal' })
+    expect(normal.status).toBe(200)
+    expect(entitlement.hasPermission).not.toHaveBeenCalled()
+  })
+
+  it('会员可以开深度测试，可带上要接着做的普通测试', async () => {
+    entitlement.hasPermission.mockResolvedValue(true)
+    svc.startVstSession.mockResolvedValue(makeSession({ flow: 'deep' }))
+
+    const res = await request(buildApp())
+      .post('/api/vst/sessions')
+      .send({ mode: 'reading', flow: 'deep', fromSessionId: 'sess-0' })
+
+    expect(res.status).toBe(200)
+    expect(svc.startVstSession).toHaveBeenCalledWith('learner-1', {
+      mode: 'reading',
+      flow: 'deep',
+      fromSessionId: 'sess-0'
+    })
+  })
   it('开会话成功：题目视图剥 correctOption 与 meaningZh，附 currentQuestionIndex 与 ISO 日期', async () => {
     svc.startVstSession.mockResolvedValue(makeSession())
 
     const res = await request(buildApp())
       .post('/api/vst/sessions')
-      .send({ mode: 'reading', flow: 'classic' })
+      .send({ mode: 'reading', flow: 'normal' })
 
     expect(res.status).toBe(200)
     expect(res.body.success).toBe(true)
@@ -145,7 +182,7 @@ describe('POST /api/vst/sessions', () => {
     expect(res.body.data.createdAt).toBe('2026-12-23T00:00:00.000Z')
     expect(svc.startVstSession).toHaveBeenCalledWith('learner-1', {
       mode: 'reading',
-      flow: 'classic'
+      flow: 'normal'
     })
     expect(svc.noteStudying).toHaveBeenCalledWith('learner-1', 'english')
   })
@@ -153,7 +190,7 @@ describe('POST /api/vst/sessions', () => {
   it('body 非法（mode 不在枚举）→ 400 INVALID_REQUEST', async () => {
     const res = await request(buildApp())
       .post('/api/vst/sessions')
-      .send({ mode: 'speaking', flow: 'classic' })
+      .send({ mode: 'speaking', flow: 'normal' })
 
     expect(res.status).toBe(400)
     expect(res.body.code).toBe('INVALID_REQUEST')
@@ -165,7 +202,7 @@ describe('POST /api/vst/sessions', () => {
 
     const res = await request(buildApp())
       .post('/api/vst/sessions')
-      .send({ mode: 'reading', flow: 'cat' })
+      .send({ mode: 'reading', flow: 'normal' })
 
     expect(res.status).toBe(409)
     expect(res.body.error).toBe('请先添加学生')
@@ -178,7 +215,7 @@ describe('GET /api/vst/sessions/:id', () => {
     svc.getVstSession.mockResolvedValue(
       makeSession({
         answeredCount: 3,
-        flow: 'cat',
+        flow: 'deep',
         questions: [0, 1, 2, 3].map(i => makeQuestion({ index: i }))
       })
     )
@@ -248,7 +285,6 @@ describe('POST /api/vst/sessions/:id/answers', () => {
       answeredCount: 1,
       total: 30,
       currentBand: 4,
-      wrongStreak: 0,
       finished: false,
       nextQuestion: makeQuestion({ index: 1, band: 4, word: 'abroad' }),
       score: null,
@@ -283,7 +319,6 @@ describe('POST /api/vst/sessions/:id/answers', () => {
       answeredCount: 5,
       total: 30,
       currentBand: 2,
-      wrongStreak: 2,
       finished: true,
       nextQuestion: null,
       score: 350,
@@ -379,7 +414,7 @@ describe('GET /api/vst/sessions', () => {
         {
           id: 'sess-2',
           mode: 'reading',
-          flow: 'classic',
+          flow: 'normal',
           status: 'completed',
           total: 40,
           answeredCount: 40,

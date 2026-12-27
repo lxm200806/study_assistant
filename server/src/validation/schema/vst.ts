@@ -1,17 +1,19 @@
 import { z } from 'zod'
 
 export const vstModeSchema = z.enum(['listening', 'reading'])
-export const vstFlowSchema = z.enum(['classic', 'cat'])
+export const vstFlowSchema = z.enum(['normal', 'deep'])
 
 export const startVstSessionBodySchema = z.object({
   mode: vstModeSchema,
-  flow: vstFlowSchema
+  flow: vstFlowSchema,
+  /** 从哪次普通测试接着做深度测试 */
+  fromSessionId: z.string().trim().min(1).max(64).optional()
 })
 
-/** index 上限 39＝经典 40 题最后一题；CAT ≤30 题自然被服务层顺序校验挡住。 */
+/** index 上限 239＝估词汇量最多 120 题＋主题加测 120 题；optionIndex -1 表示「不认识」。 */
 export const vstAnswerBodySchema = z.object({
-  index: z.coerce.number().int().min(0).max(39),
-  optionIndex: z.coerce.number().int().min(0).max(3)
+  index: z.coerce.number().int().min(0).max(239),
+  optionIndex: z.coerce.number().int().min(-1).max(3)
 })
 
 export const vstSessionListQuerySchema = z.object({

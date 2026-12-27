@@ -2,9 +2,9 @@ import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { ENGLISH_RUNTIME } from '../paths'
 import {
-  VST_BANDS,
   buildVstPool,
   clearVstPoolCache,
+  curriculumStage,
   loadVstPool,
   posClassOf,
   posClassesOf
@@ -37,78 +37,69 @@ describe('posClassOf / posClassesOf', () => {
   })
 })
 
+describe('curriculumStage', () => {
+  it('takes the earliest textbook stage a word appears in', () => {
+    expect(curriculumStage(['CET-4', '小学三上'])).toBe(1)
+    expect(curriculumStage(['高中必修一', '初中七上'])).toBe(2)
+    expect(curriculumStage(['B1'])).toBe(3)
+    expect(curriculumStage(['CET-6'])).toBe(5)
+    expect(curriculumStage(['牛津'])).toBe(6)
+    expect(curriculumStage(undefined)).toBe(6)
+  })
+})
+
 describe('buildVstPool（真实分片）', () => {
-  it('bands 1–5 all populated; band1–4 合计 5,917（方案 §7 口径）', () => {
-    const pool = buildVstPool(ENRICHMENT_DIR)
-    for (const band of VST_BANDS) {
-      expect(pool.words[band].length).toBe(pool.bandSizes[band])
-      expect(pool.bandSizes[band]).toBeGreaterThan(500)
-    }
-    const sum14 = pool.bandSizes[1] + pool.bandSizes[2] + pool.bandSizes[3] + pool.bandSizes[4]
-    expect(sum14).toBe(5917)
-    // band 5 含 >10,000 与 unranked（§4.2），应明显大于 band 4
-    expect(pool.bandSizes[5]).toBeGreaterThan(pool.bandSizes[4])
+  const pool = buildVstPool(ENRICHMENT_DIR)
+
+  it('has over ten thousand words with unique spelling and matching positions', () => {
+    expect(pool.words.length).toBeGreaterThan(10_000)
+    expect(pool.positions.size).toBe(pool.words.length)
+    pool.words.forEach((w, i) => expect(pool.positions.get(w.word)).toBe(i))
   })
 
   it('every entry: lowercase word, non-empty meaningZh, pos classes, audio shape', () => {
-    const pool = buildVstPool(ENRICHMENT_DIR)
-    for (const band of VST_BANDS) {
-      for (const w of pool.words[band]) {
-        expect(w.word).toBe(w.word.trim().toLowerCase())
-        expect(w.meaningZh.length).toBeGreaterThan(0)
-        expect(w.posClasses.length).toBeGreaterThan(0)
-        for (const c of w.posClasses) expect(['n', 'v', 'adj', 'adv', 'other']).toContain(c)
-        expect(w.audio === null || typeof w.audio === 'string').toBe(true)
-      }
+    for (const w of pool.words) {
+      expect(w.word).toBe(w.word.trim().toLowerCase())
+      expect(w.meaningZh.length).toBeGreaterThan(0)
+      expect(w.posClasses.length).toBeGreaterThan(0)
+      for (const c of w.posClasses) expect(['n', 'v', 'adj', 'adv', 'other']).toContain(c)
+      expect(w.audio === null || typeof w.audio === 'string').toBe(true)
     }
   })
 
-  it('words are unique within a band and sorted', () => {
-    const pool = buildVstPool(ENRICHMENT_DIR)
-    for (const band of VST_BANDS) {
-      const seen = new Set<string>()
-      let prev = ''
-      for (const w of pool.words[band]) {
-        expect(seen.has(w.word)).toBe(false)
-        seen.add(w.word)
-        expect(w.word >= prev).toBe(true)
-        prev = w.word
-      }
+  it('drops person names and meanings that give the word away', () => {
+    for (const w of pool.words) {
+      expect(w.meaningZh).not.toMatch(/人名|男子名|女子名|姓氏/)
+      if (w.word.length > 2) expect(w.meaningZh.toLowerCase()).not.toContain(w.word)
     }
   })
 
-  it('distractor feasibility: every band×posClass has ≥4 words (3 干扰 + 1 正确)', () => {
-    const pool = buildVstPool(ENRICHMENT_DIR)
-    for (const band of VST_BANDS) {
-      const classes = new Map<string, number>()
-      for (const w of pool.words[band]) {
-        for (const c of w.posClasses) classes.set(c, (classes.get(c) || 0) + 1)
-      }
-      for (const [c, n] of classes) {
-        expect(n, `band${band}.${c}`).toBeGreaterThanOrEqual(4)
-      }
-    }
+  it('orders textbook basics early even when corpus frequency ranks them low', () => {
+    const at = (word: string) => pool.positions.get(word) as number
+    for (const word of ['the', 'teacher', 'apple']) expect(at(word), word).toBeLessThan(2000)
+    for (const word of ['pencil', 'banana']) expect(at(word), word).toBeLessThan(3000)
+    expect(at('sustainable')).toBeGreaterThan(at('apple'))
+    expect(at('eradicate')).toBeGreaterThan(8000)
+  })
+
+  it('tags each word with textbook stage, theme and exam lists', () => {
+    const word = (w: string) => pool.words[pool.positions.get(w) as number]
+    expect(word('apple')).toMatchObject({ stage: 1 })
+    // 动物、天文都归「科普」；只有一部分词带主题标签
+    expect(word('tiger').theme).toBe('science')
+    expect(word('planet').theme).toBe('science')
+    expect(word('abandon').lists).toContain('gaokao')
+    expect(pool.words.filter(w => w.theme === 'science').length).toBeGreaterThan(500)
   })
 
   it('listening coverage: audio present for the vast majority', () => {
-    const pool = buildVstPool(ENRICHMENT_DIR)
-    let withAudio = 0
-    let total = 0
-    for (const band of VST_BANDS) {
-      for (const w of pool.words[band]) {
-        total++
-        if (w.audio) withAudio++
-      }
-    }
-    expect(withAudio / total).toBeGreaterThan(0.95)
+    expect(pool.words.filter(w => w.audio).length / pool.words.length).toBeGreaterThan(0.95)
   })
 
   it('deterministic build; loadVstPool caches and clearVstPoolCache resets', () => {
-    const a = buildVstPool(ENRICHMENT_DIR)
-    const b = buildVstPool(ENRICHMENT_DIR)
-    expect(a).toEqual(b)
+    expect(buildVstPool(ENRICHMENT_DIR).words).toEqual(pool.words)
     clearVstPoolCache()
-    expect(loadVstPool()).toEqual(a)
+    expect(loadVstPool().words).toEqual(pool.words)
     clearVstPoolCache()
   })
 })

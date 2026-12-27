@@ -1,46 +1,44 @@
 import { Prisma } from '@prisma/client'
-import {
-  VST_BANDS,
-  loadVstPool,
-  type VstBand,
-  type VstPool,
-  type VstPoolWord
-} from '../data/vocabulary/vst-pool'
+import { loadVstPool, type VstPool } from '../data/vocabulary/vst-pool'
 import prisma from '../prisma/client'
 import {
-  VST_CAT_MAX_QUESTIONS,
-  VST_CAT_START_BAND,
-  VST_CAT_WRONG_STOP,
-  VST_CLASSIC_PER_BAND,
-  VST_CLASSIC_QUESTIONS,
+  VST_MAX_QUESTIONS,
+  VST_DONT_KNOW,
   VST_OPTION_COUNT,
   assembleQuestion,
-  estimateRadar,
-  nextCatBand,
+  assessVocabulary,
+  isEstimateDone,
+  levelAt,
+  outcomeOf,
   pickDistractors,
   shuffled,
+  type VstAnswerInput,
   type VstAnswerRecord,
   type VstFlow,
+  type VstLevel,
   type VstMode,
   type VstQuestion,
   type VstRadar
 } from './vst-logic'
+import { VST_DEEP_QUESTIONS, buildDeepReport, nextThemeSlot } from './vst-deep'
 
 /**
- * VST 服务（方案 §4.3 / §五 step 3）：
- * - startVstSession：classic 一次抽满 40 题（每带 8）；cat 只抽 band3 首题；
+ * 词汇量测试服务：
+ * - startVstSession：开会话并抽第一题，之后每答一题抽下一题；
  * - recordVstAnswer：判分 → TrainingRecord(type='vst') ＋ VocabularyStat(type='vst')
  *   轻量落库（无 FSRS 字段，复习队列按 TRAINING_TYPES 过滤不受影响）；
- *   cat 对→升带 / 错→降带，连错 2 或答满即 completed 并出估分雷达；
+ *   先估词汇量（估得够准就停），深度测试再按主题加测，完成时出分类报告；
+ *   做完普通测试可以接着做深度测试，已答的题带过去不重做；
  * - getVstSession：会话全量（题序 + 作答 + 估分）。
  *
  * wordId 解析：抽中的词按 word 原文查 zy_cf_vocabulary（senseKey '' 优先）；
- * 查不到（理论上池 100% 在库）→ 换同带下一候选重抽。
+ * 查不到（理论上池 100% 在库）→ 换同层下一候选重抽。
  */
-
 export interface VstStartDto {
   mode: VstMode
   flow: VstFlow
+  /** 从哪次普通测试接着做深度测试 */
+  fromSessionId?: string
 }
 
 export interface VstAnswerDto {
@@ -59,7 +57,6 @@ export interface VstSessionRecord {
   status: VstSessionStatus
   total: number
   currentBand: number
-  wrongStreak: number
   answeredCount: number
   questions: VstQuestion[]
   answers: VstAnswerRecord[]
@@ -91,7 +88,7 @@ export interface ListVstSessionsOptions {
 export interface VstAnswerResult {
   index: number
   word: string
-  band: VstBand
+  band: number
   isCorrect: boolean
   optionIndex: number
   correctOption: number
@@ -99,9 +96,8 @@ export interface VstAnswerResult {
   answeredCount: number
   total: number
   currentBand: number
-  wrongStreak: number
   finished: boolean
-  /** CAT 未结束时抽出的下一题；classic 恒 null（题已预抽） */
+  /** 未结束时抽出的下一题 */
   nextQuestion: VstQuestion | null
   score: number | null
   radar: VstRadar | null
@@ -144,75 +140,113 @@ async function resolveWordIds(words: readonly string[]): Promise<Map<string, str
   return map
 }
 
-function buildQuestionFrom(
-  pool: VstPool,
-  band: VstBand,
-  target: VstPoolWord,
-  wordId: string,
-  index: number,
-  rnd: () => number
-): VstQuestion {
-  const distractors = pickDistractors(pool, band, target, VST_OPTION_COUNT - 1, rnd)
-  return assembleQuestion({ index, band, target, wordId }, distractors, rnd)
-}
-
-/** CAT 单题抽取：同带随机候选，id 解析失败顺延下一候选。 */
+/** 单题抽取：同层随机候选，id 解析失败顺延下一候选。 */
 const DRAW_CANDIDATE_LIMIT = 30
 
 async function drawQuestion(
   pool: VstPool,
-  band: VstBand,
+  level: VstLevel,
   index: number,
   usedWords: ReadonlySet<string>,
-  rnd: () => number
+  rnd: () => number,
+  theme?: string
 ): Promise<VstQuestion> {
+  const levelWords = pool.words.slice(level.from - 1, level.to)
   const candidates = shuffled(
-    pool.words[band].filter(w => !usedWords.has(w.word)),
+    levelWords.filter(w => !usedWords.has(w.word) && (!theme || w.theme === theme)),
     rnd
   )
-  if (!candidates.length) throw new VstDrawError(`band ${band} 无可用词`)
   for (const target of candidates.slice(0, DRAW_CANDIDATE_LIMIT)) {
-    const ids = await resolveWordIds([target.word])
-    const wordId = ids.get(target.word)
+    const wordId = (await resolveWordIds([target.word])).get(target.word)
     if (!wordId) continue
-    return buildQuestionFrom(pool, band, target, wordId, index, rnd)
+    const distractors = pickDistractors(levelWords, target, VST_OPTION_COUNT - 1, rnd)
+    const question = assembleQuestion({ index, band: level.band, target, wordId }, distractors, rnd)
+    return theme ? { ...question, theme } : question
   }
-  throw new VstDrawError(`band ${band} 词 id 解析全部失败`)
+  throw new VstDrawError(`第 ${level.band} 层抽不到可用词`)
 }
 
-/** classic 每带抽 count 题（批内解析 id，失败顺延）。 */
-const DRAW_BATCH_SIZE = 20
+/** 会话里记的是单词，估分需要它在题库里的难度位置；题库里已删掉的词不计。 */
+function answerInputs(pool: VstPool, answers: readonly VstAnswerRecord[]): VstAnswerInput[] {
+  return answers.flatMap(answer => {
+    const position = pool.positions.get(answer.word)
+    return position === undefined ? [] : [{ position, outcome: outcomeOf(answer) }]
+  })
+}
 
-async function drawQuestionsForBand(
+function assess(pool: VstPool, answers: readonly VstAnswerRecord[]) {
+  return assessVocabulary(pool.words.length, answerInputs(pool, answers))
+}
+
+/** 抽下一道主题加测题；各主题都问够了返回 null。 */
+async function drawThemeQuestion(
   pool: VstPool,
-  band: VstBand,
-  count: number,
-  startIndex: number,
-  usedWords: Set<string>,
+  questions: readonly VstQuestion[],
+  answers: readonly VstAnswerRecord[],
   rnd: () => number
-): Promise<VstQuestion[]> {
-  const out: VstQuestion[] = []
-  const candidates = shuffled(pool.words[band], rnd)
-  for (let i = 0; i < candidates.length && out.length < count; i += DRAW_BATCH_SIZE) {
-    const batch = candidates
-      .slice(i, i + DRAW_BATCH_SIZE)
-      .filter(w => !usedWords.has(w.word))
-    if (!batch.length) continue
-    const ids = await resolveWordIds(batch.map(w => w.word))
-    for (const target of batch) {
-      if (out.length >= count) break
-      const wordId = ids.get(target.word)
-      if (!wordId) continue
-      usedWords.add(target.word)
-      out.push(buildQuestionFrom(pool, band, target, wordId, startIndex + out.length, rnd))
-    }
-  }
-  if (out.length < count) {
-    throw new VstDrawError(`band ${band} 仅抽出 ${out.length}/${count} 题`)
-  }
-  return out
+): Promise<VstQuestion | null> {
+  const asked = questions.flatMap(q =>
+    q.theme ? [{ theme: q.theme, position: pool.positions.get(q.word) ?? 0 }] : []
+  )
+  const usedWords = new Set(questions.map(q => q.word))
+  const slot = nextThemeSlot(pool, answerInputs(pool, answers), asked, usedWords)
+  return slot ? drawQuestion(pool, slot.level, questions.length, usedWords, rnd, slot.theme) : null
 }
 
+/** 做完普通测试接着做深度：把已答的题带到新会话，不重做、不重复记练习记录。 */
+async function startFromNormal(
+  learnerId: string,
+  sourceId: string,
+  rnd: () => number
+): Promise<VstSessionRecord> {
+  const source = await getVstSession(learnerId, sourceId)
+  if (source.flow !== 'normal' || source.status !== 'completed') {
+    throw new VstAnswerConflictError('只能从做完的普通测试继续')
+  }
+  const pool = loadVstPool()
+  const next = await drawThemeQuestion(pool, source.questions, source.answers, rnd)
+  if (!next) throw new VstDrawError('没有可用的主题词')
+  return createSession(learnerId, {
+    mode: source.mode,
+    flow: 'deep',
+    total: source.answeredCount + VST_DEEP_QUESTIONS,
+    currentBand: next.band,
+    answeredCount: source.answeredCount,
+    questions: [...source.questions, next],
+    answers: source.answers,
+    radar: source.radar
+  })
+}
+
+async function createSession(
+  learnerId: string,
+  data: Pick<
+    VstSessionRecord,
+    'mode' | 'flow' | 'total' | 'currentBand' | 'answeredCount' | 'questions' | 'answers' | 'radar'
+  >
+): Promise<VstSessionRecord> {
+  // 同一学习者每次只保留一个进行中的会话；新开测试时把旧的未完成会话标记为已放弃。
+  await prisma.vstSession.updateMany({
+    where: { learnerId, status: 'active' },
+    data: { status: 'abandoned' }
+  })
+  const row = await prisma.vstSession.create({
+    data: {
+      learnerId,
+      mode: data.mode,
+      flow: data.flow,
+      status: 'active',
+      total: data.total,
+      currentBand: data.currentBand,
+      answeredCount: data.answeredCount,
+      questions: data.questions as unknown as Prisma.InputJsonValue,
+      answers: data.answers as unknown as Prisma.InputJsonValue,
+      score: data.radar.score,
+      radar: data.radar as unknown as Prisma.InputJsonValue
+    }
+  })
+  return parseSession(row)
+}
 interface VstSessionRow {
   id: string
   learnerId: string
@@ -221,7 +255,6 @@ interface VstSessionRow {
   status: string
   total: number
   currentBand: number
-  wrongStreak: number
   answeredCount: number
   questions: unknown
   answers: unknown
@@ -236,7 +269,7 @@ function normalizeRadar(raw: unknown): VstRadar {
   if (raw && typeof raw === 'object' && Array.isArray((raw as { bands?: unknown }).bands)) {
     return raw as VstRadar
   }
-  return { score: 0, bands: [] }
+  return { score: 0, low: 0, high: 0, bands: [] }
 }
 
 function parseStatus(raw: string): VstSessionStatus {
@@ -253,7 +286,6 @@ function parseSession(row: VstSessionRow): VstSessionRecord {
     status: parseStatus(row.status),
     total: row.total,
     currentBand: row.currentBand,
-    wrongStreak: row.wrongStreak,
     answeredCount: row.answeredCount,
     questions: Array.isArray(row.questions) ? (row.questions as VstQuestion[]) : [],
     answers: Array.isArray(row.answers) ? (row.answers as VstAnswerRecord[]) : [],
@@ -265,54 +297,26 @@ function parseSession(row: VstSessionRow): VstSessionRecord {
   }
 }
 
-/** 开会话：classic 预抽 40 题；cat 抽 band3 首题。 */
+/** 开会话并抽第一题；带 fromSessionId 时接着普通测试做深度部分。 */
 export async function startVstSession(
   learnerId: string,
   dto: VstStartDto,
   rnd: () => number = Math.random
 ): Promise<VstSessionRecord> {
+  if (dto.fromSessionId) return startFromNormal(learnerId, dto.fromSessionId, rnd)
   const pool = loadVstPool()
-  const usedWords = new Set<string>()
-  const questions: VstQuestion[] = []
-  if (dto.flow === 'classic') {
-    for (const band of VST_BANDS) {
-      const picked = await drawQuestionsForBand(
-        pool,
-        band,
-        VST_CLASSIC_PER_BAND,
-        questions.length,
-        usedWords,
-        rnd
-      )
-      questions.push(...picked)
-    }
-  } else {
-    questions.push(await drawQuestion(pool, VST_CAT_START_BAND, 0, usedWords, rnd))
-  }
-  // 同一学习者每次只保留一个进行中的会话；新开测试时把旧的未完成会话标记为已放弃。
-  await prisma.vstSession.updateMany({
-    where: { learnerId, status: 'active' },
-    data: { status: 'abandoned' }
+  const { radar, nextLevel: level } = assess(pool, [])
+  return createSession(learnerId, {
+    mode: dto.mode,
+    flow: dto.flow,
+    total: dto.flow === 'deep' ? VST_MAX_QUESTIONS + VST_DEEP_QUESTIONS : VST_MAX_QUESTIONS,
+    currentBand: level.band,
+    answeredCount: 0,
+    questions: [await drawQuestion(pool, level, 0, new Set(), rnd)],
+    answers: [],
+    radar
   })
-  const row = await prisma.vstSession.create({
-    data: {
-      learnerId,
-      mode: dto.mode,
-      flow: dto.flow,
-      status: 'active',
-      total: dto.flow === 'classic' ? VST_CLASSIC_QUESTIONS : VST_CAT_MAX_QUESTIONS,
-      currentBand: dto.flow === 'cat' ? VST_CAT_START_BAND : 0,
-      wrongStreak: 0,
-      answeredCount: 0,
-      questions: questions as unknown as Prisma.InputJsonValue,
-      answers: [] as unknown as Prisma.InputJsonValue,
-      score: 0,
-      radar: estimateRadar(pool, []) as unknown as Prisma.InputJsonValue
-    }
-  })
-  return parseSession(row)
 }
-
 /** 查会话（learner 归属校验）。 */
 export async function getVstSession(
   learnerId: string,
@@ -408,7 +412,7 @@ export async function recordVstAnswer(
   if (dto.index !== session.answeredCount) throw new VstAnswerConflictError()
   const question = session.questions[session.answeredCount]
   if (!question) throw new VstDrawError('会话缺少当前题目')
-  if (dto.optionIndex < 0 || dto.optionIndex >= question.options.length) {
+  if (dto.optionIndex < VST_DONT_KNOW || dto.optionIndex >= question.options.length) {
     throw new VstAnswerConflictError('选项不存在')
   }
 
@@ -427,31 +431,31 @@ export async function recordVstAnswer(
     }
   ]
   const answeredCount = session.answeredCount + 1
-  const wrongStreak = isCorrect ? 0 : session.wrongStreak + 1
-  const maxQuestions =
-    session.flow === 'cat' ? VST_CAT_MAX_QUESTIONS : VST_CLASSIC_QUESTIONS
-  // 连错停只属于 CAT；classic 固定答满 40 题，不能因为前两题连错提前结束。
-  const finished =
-    (session.flow === 'cat' && wrongStreak >= VST_CAT_WRONG_STOP) ||
-    answeredCount >= maxQuestions
-  const nextBand: VstBand | null =
-    session.flow === 'cat' ? nextCatBand(question.band, isCorrect) : null
-  const currentBand = nextBand ?? session.currentBand
-  const radar = estimateRadar(
-    pool,
-    answers.map(a => ({ band: a.band, isCorrect: a.isCorrect }))
-  )
-  const status = finished ? 'completed' : 'active'
+  const { radar, sd, nextLevel } = assess(pool, answers)
 
-  // CAT：未结束则就地抽下一题（事务冲突时丢弃，无副作用）
+  // 未结束则就地抽下一题（事务冲突时丢弃，无副作用）
   const questions: VstQuestion[] = [...session.questions]
+  let total = session.total
   let nextQuestion: VstQuestion | null = null
-  if (nextBand !== null && !finished) {
+  let finished = false
+  if (question.theme) {
+    nextQuestion = await drawThemeQuestion(pool, questions, answers, rnd)
+    finished = !nextQuestion
+  } else if (!isEstimateDone(answeredCount, sd)) {
     const usedWords = new Set(questions.map(q => q.word))
-    nextQuestion = await drawQuestion(pool, nextBand, questions.length, usedWords, rnd)
-    questions.push(nextQuestion)
+    nextQuestion = await drawQuestion(pool, nextLevel, questions.length, usedWords, rnd)
+  } else if (session.flow === 'deep') {
+    total = answeredCount + VST_DEEP_QUESTIONS
+    nextQuestion = await drawThemeQuestion(pool, questions, answers, rnd)
+    finished = !nextQuestion
+  } else {
+    finished = true
   }
-
+  if (nextQuestion) questions.push(nextQuestion)
+  const currentBand =
+    nextQuestion?.band ?? levelAt(pool.words.length, pool.positions.get(question.word) ?? 0).band
+  if (finished && session.flow === 'deep') radar.deep = buildDeepReport(pool, answerInputs(pool, answers))
+  const status = finished ? 'completed' : 'active'
   const finishedAt = finished ? new Date() : null
   await prisma.$transaction(async tx => {
     // 乐观锁：answeredCount 未变才认领这题（并发/重试防双记）
@@ -464,11 +468,11 @@ export async function recordVstAnswer(
       },
       data: {
         status,
+        total,
         answeredCount,
         questions: questions as unknown as Prisma.InputJsonValue,
         answers: answers as unknown as Prisma.InputJsonValue,
         currentBand,
-        wrongStreak,
         score: radar.score,
         radar: radar as unknown as Prisma.InputJsonValue,
         ...(finishedAt ? { finishedAt } : {})
@@ -505,9 +509,8 @@ export async function recordVstAnswer(
     correctOption: question.correctOption,
     correctMeaning: question.meaningZh,
     answeredCount,
-    total: session.total,
+    total,
     currentBand,
-    wrongStreak,
     finished,
     nextQuestion,
     score: finished ? radar.score : null,

@@ -8,7 +8,7 @@
     <view v-else-if="phase === 'setup'" class="setup">
       <text class="eyebrow">词汇量测试 · VST</text>
       <text class="setup-title">你认识多少英语单词？</text>
-      <text class="lede">从 1.2 万词库按 5 个难度带抽题，四选一选中文义，测完给出词汇量估分和分带报告。</text>
+      <text class="lede">在 1.2 万词里从易到难抽题，四选一选中文意思。不认识的词请点“不认识”，不要猜，结果才准。</text>
 
       <text class="field-label">测试模式</text>
       <view class="choice-row">
@@ -22,15 +22,15 @@
         </view>
       </view>
 
-      <text class="field-label">出题方式</text>
+      <text class="field-label">测试类型</text>
       <view class="choice-row">
-        <view :class="['choice', flow === 'classic' ? 'on' : '']" @tap="pickFlow('classic')">
-          <text class="choice-name">经典 40 题</text>
-          <text class="choice-desc">每带 8 题，固定题量测得稳</text>
+        <view :class="['choice', flow === 'normal' ? 'on' : '']" @tap="pickFlow('normal')">
+          <text class="choice-name">普通测试</text>
+          <text class="choice-desc">测总词汇量，60～120 题</text>
         </view>
-        <view :class="['choice', flow === 'cat' ? 'on' : '']" @tap="pickFlow('cat')">
-          <text class="choice-name">自适应 CAT</text>
-          <text class="choice-desc">答对升带答错降带，连错 2 题或满 30 题结束</text>
+        <view :class="['choice', flow === 'deep' ? 'on' : '']" @tap="pickFlow('deep')">
+          <text class="choice-name">深度测试 · 会员</text>
+          <text class="choice-desc">多做主题题，看考试词表和强弱项</text>
         </view>
       </view>
 
@@ -54,7 +54,7 @@
           </view>
           <text class="history-time">{{ historyTime(item) }}</text>
         </view>
-        <text class="history-hint">点一条记录可回看分带报告</text>
+        <text class="history-hint">点一条记录可回看分段报告</text>
       </view>
     </view>
 
@@ -65,9 +65,8 @@
           <view class="progress-fill" :style="{ width: progressPercent + '%' }" />
         </view>
         <view class="topbar">
-          <text class="top-meta">{{ modeLabel }} · 第 {{ position }}/{{ totalLabel }} 题</text>
+          <text class="top-meta">{{ modeLabel }} · {{ questionLabel }}</text>
           <view class="topbar-right">
-            <text v-if="activeFlow === 'cat'" class="band-chip">难度带 {{ currentBand }}</text>
             <text class="top-link" @tap="confirmRestart">重选</text>
             <text class="top-link" @tap="exitQuiz">退出</text>
           </view>
@@ -94,10 +93,11 @@
             <text class="option-label">{{ option }}</text>
           </view>
         </view>
+        <view v-if="!answered" class="dont-know" @tap="selectOption(DONT_KNOW)">不认识</view>
 
         <view v-if="answered && lastResult != null" class="feedback">
           <text :class="['feedback-verdict', lastResult.isCorrect ? 'good' : 'bad']">
-            {{ lastResult.isCorrect ? '答对了' : '答错了' }}
+            {{ lastResult.optionIndex === DONT_KNOW ? '记一下这个词' : lastResult.isCorrect ? '答对了' : '答错了' }}
           </text>
           <view class="feedback-word-row">
             <text class="feedback-word">{{ lastResult.word }}</text>
@@ -118,11 +118,18 @@
       <text class="lede">
         词汇量估分 · 答对 {{ correctCount }}/{{ answeredTotal }}（{{ modeLabel }} · {{ flowLabel }}）
       </text>
+      <text v-if="scoreRange.length > 0" class="range">{{ scoreRange }}</text>
 
+      <view v-if="canDeepen" class="band-card">
+        <text class="band-title">想知道哪里是短板？</text>
+        <text class="deepen-text">接着做深度测试，看课本阶段、考试词表和主题强弱。已答过的题不用重做。</text>
+        <button class="start deepen" :disabled="starting" @tap="continueDeep">继续做深度测试（会员）</button>
+      </view>
+      <VstDeepReport v-if="reportRadar != null && reportRadar.deep != null" :report="reportRadar.deep" @learn="learnBook" />
       <view class="band-card">
-        <text class="band-title">分带表现</text>
+        <text class="band-title">各难度段掌握率</text>
         <view v-for="row in bandRows" :key="row.band" class="band-row">
-          <text class="band-name">带 {{ row.band }}</text>
+          <text class="band-name">{{ row.label }}</text>
           <view class="band-bar-track">
             <view class="band-bar-fill" :style="{ width: row.pct + '%' }" />
           </view>
@@ -131,13 +138,12 @@
       </view>
 
       <view v-if="wrongRows.length > 0" class="band-card">
-        <text class="band-title">错题 {{ wrongRows.length }}</text>
+        <text class="band-title">没掌握的词 {{ wrongRows.length }}</text>
         <view v-for="row in wrongRows" :key="row.index" class="wrong-row">
           <view class="wrong-main">
             <text class="wrong-word">{{ row.word }}</text>
             <text class="wrong-meaning">{{ row.meaning }}</text>
           </view>
-          <text class="wrong-band">带 {{ row.band }}</text>
         </view>
       </view>
       <text v-else class="all-right">全部答对，没有错题。</text>
@@ -150,6 +156,10 @@
 
 <script setup lang="ts">
 import { computed, onMounted, onUnmounted, ref } from 'vue'
+import VstDeepReport from '@/components/VstDeepReport.uvue'
+import { useEntitlementsStore } from '@/stores/entitlements'
+import { useVocabularyStore } from '@/stores/vocabulary'
+import { PERMISSIONS } from '@/utils/permissions'
 import { requireEnglishStudent } from '@/utils/subject'
 import { playNewAudio, stopNewAudio } from '@/platform/audioNew'
 import { speakTts, stopTts, unlockTtsPlayback } from '@/platform/tts'
@@ -161,12 +171,15 @@ import {
   type VstMode,
   type VstQuestionView,
   type VstRadar,
+  type VstStartBody,
   type VstSessionSummary,
   type VstSessionView
 } from '@/services/vst'
 import {
   buildBandRows,
   buildWrongRows,
+  flowText,
+  formatScoreRange,
   formatVstTime,
   optionClassFor,
   progressPct
@@ -181,12 +194,17 @@ import {
 
 type Phase = 'setup' | 'quiz' | 'done'
 
+/** 与服务端一致：选「不认识」提交 -1。 */
+const DONT_KNOW = -1
+
 const SESSION_KEY = 'vstSessionId'
 
 const booting = ref(true)
 const phase = ref<Phase>('setup')
 const mode = ref<VstMode>('listening')
-const flow = ref<VstFlow>('classic')
+const flow = ref<VstFlow>('normal')
+const entitlements = useEntitlementsStore()
+const vocabStore = useVocabularyStore()
 const starting = ref(false)
 const session = ref<VstSessionView | null>(null)
 const currentQ = ref<VstQuestionView | null>(null)
@@ -203,21 +221,23 @@ let entered = false
 const activeMode = computed<VstMode>(() => session.value?.mode ?? mode.value)
 const activeFlow = computed<VstFlow>(() => session.value?.flow ?? flow.value)
 const modeLabel = computed(() => (activeMode.value === 'listening' ? '听力' : '阅读'))
-const flowLabel = computed(() => (activeFlow.value === 'cat' ? '自适应' : '经典'))
+const flowLabel = computed(() => flowText(activeFlow.value))
 const totalLabel = computed(() => session.value?.total ?? 0)
 const answeredCount = computed(() => session.value?.answeredCount ?? 0)
 const answeredTotal = computed(() => session.value?.answers.length ?? 0)
+/** 普通部分题数不固定，只显示第几题；主题加测显示进度。 */
+const questionLabel = computed(() => {
+  const q = currentQ.value
+  if (q == null) return ''
+  if (q.theme == null) return `第 ${q.index + 1} 题`
+  const first = session.value?.questions.findIndex((item: VstQuestionView) => item.theme != null) ?? 0
+  return `主题加测 第 ${q.index - first + 1}/${totalLabel.value - first} 题`
+})
+const canDeepen = computed(() => session.value?.status === 'completed' && session.value?.flow === 'normal')
 const correctCount = computed(
   () => (session.value?.answers ?? []).filter((item: { isCorrect: boolean }) => item.isCorrect).length
 )
-const currentBand = computed(() => session.value?.currentBand ?? 0)
 const progressPercent = computed(() => progressPct(answeredCount.value, totalLabel.value))
-const position = computed(() => {
-  const total = totalLabel.value
-  if (total <= 0) return 0
-  const pos = answered.value ? answeredCount.value : answeredCount.value + 1
-  return Math.min(pos, total)
-})
 
 const reportRadar = computed<VstRadar | null>(
   () => lastResult.value?.radar ?? session.value?.radar ?? null
@@ -225,6 +245,7 @@ const reportRadar = computed<VstRadar | null>(
 const reportScore = computed(() => reportRadar.value?.score ?? session.value?.score ?? 0)
 
 const bandRows = computed(() => buildBandRows(reportRadar.value))
+const scoreRange = computed(() => formatScoreRange(reportRadar.value))
 
 const wrongRows = computed(() => {
   const s = session.value
@@ -397,46 +418,88 @@ function modeText(value: string): string {
   return value === 'listening' ? '听力' : '阅读'
 }
 
-function flowText(value: string): string {
-  return value === 'cat' ? '自适应' : '经典'
-}
-
 function historyTime(item: VstSessionSummary): string {
   return formatVstTime(item.finishedAt ?? item.createdAt)
 }
 
 async function startTest(): Promise<void> {
   if (starting.value) return
+  if (flow.value === 'deep' && !(await ensureMember())) return
+  await openSession({ mode: mode.value, flow: flow.value })
+}
+
+/** 普通测试做完接着做深度，已答的题由服务端带过去。 */
+async function continueDeep(): Promise<void> {
+  const s = session.value
+  if (s == null || starting.value) return
+  if (!(await ensureMember())) return
+  await openSession({ mode: s.mode, flow: 'deep', fromSessionId: s.id })
+}
+
+async function openSession(body: VstStartBody): Promise<void> {
   starting.value = true
   try {
-    if (mode.value === 'listening') void unlockTtsPlayback()
-    const res = await vstAPI.start({ mode: mode.value, flow: flow.value })
+    if (body.mode === 'listening') void unlockTtsPlayback()
+    const res = await vstAPI.start(body)
     const s = res.data
     if (res.success !== true || s == null) {
       uni.showToast({ title: errorMessage(res.error, '开始测试失败'), icon: 'none' })
       return
     }
-    session.value = s
     uni.setStorageSync(SESSION_KEY, s.id)
-    const q = s.questions.length > 0 ? s.questions[0] : null
-    currentQ.value = q
-    answered.value = false
-    selectedIndex.value = -1
-    lastResult.value = null
-    phase.value = 'quiz'
-    if (q != null) playQuestionAudio(q)
+    applySession(s)
   } catch (error) {
+    if ((error as { code?: string }).code === 'PERMISSION_DENIED') {
+      offerMembership()
+      return
+    }
     uni.showToast({ title: errorMessage(unknownMessage(error), '开始测试失败'), icon: 'none' })
   } finally {
     starting.value = false
   }
 }
 
+async function ensureMember(): Promise<boolean> {
+  await entitlements.load(true)
+  if (entitlements.has(PERMISSIONS.ENGLISH_BOOKS_ALL)) return true
+  offerMembership()
+  return false
+}
+
+function offerMembership(): void {
+  uni.showModal({
+    title: '深度测试是会员功能',
+    content: '开通会员后可以看课本阶段、考试词表、主题强弱和词书建议。',
+    confirmText: '去开通',
+    cancelText: '暂不',
+    success: (res) => {
+      if (res.confirm) uni.navigateTo({ url: '/pages/membership/membership' })
+    }
+  })
+}
+
+function offerDeepTest(): void {
+  uni.showModal({
+    title: '普通测试完成',
+    content: '要接着做深度测试吗？已答过的题不用重做。',
+    confirmText: '继续深测',
+    cancelText: '看报告',
+    success: (res) => {
+      if (res.confirm) void continueDeep()
+    }
+  })
+}
+
+function learnBook(bookCode: string): void {
+  vocabStore.setCurrentBook(bookCode)
+  uni.reLaunch({ url: '/pages/vocabulary-practice/index' })
+}
+
 async function selectOption(index: number): Promise<void> {
   const s = session.value
   const q = currentQ.value
   if (s == null || q == null || answered.value || submitting.value) return
-  if (index < 0 || index >= q.options.length) return
+  if (index < DONT_KNOW || index >= q.options.length) return
   submitting.value = true
   try {
     const res = await vstAPI.answer(s.id, { index: q.index, optionIndex: index })
@@ -451,6 +514,7 @@ async function selectOption(index: number): Promise<void> {
     lastResult.value = r
     // 本地会话同步（answers/questions/status 以服务端返回为准补记）
     s.answeredCount = r.answeredCount
+    s.total = r.total
     s.currentBand = r.currentBand
     const answeredQ = s.questions.find((item: VstQuestionView) => item.index === q.index)
     if (answeredQ != null) answeredQ.meaningZh = r.correctMeaning
@@ -485,6 +549,7 @@ function goNext(): void {
   if (r == null || s == null) return
   if (r.finished) {
     phase.value = 'done'
+    if (canDeepen.value) offerDeepTest()
     return
   }
   // CAT 用服务端就地抽的下一题；classic 题已预抽，按 answeredCount 取
@@ -717,14 +782,6 @@ function unknownMessage(error: unknown): string | undefined {
   color: var(--appx-accent, #0f6e6a);
 }
 
-.band-chip {
-  font-size: 11px;
-  padding: 2px 8px;
-  border-radius: 999px;
-  background-color: var(--appx-accent-soft, #e7f3ef);
-  color: var(--appx-accent, #0f6e6a);
-}
-
 .stage {
   display: flex;
   flex-direction: column;
@@ -841,6 +898,35 @@ function unknownMessage(error: unknown): string | undefined {
   font-size: 17px;
   line-height: 1.4;
   color: var(--appx-ink, #1f1a14);
+}
+
+.dont-know {
+  margin-bottom: 10px;
+  padding: 12px 16px;
+  border-radius: 14px;
+  border-width: 1px;
+  border-style: dashed;
+  border-color: var(--appx-border, #e0d7cb);
+  text-align: center;
+  font-size: 15px;
+  color: var(--appx-text-2, #5c5348);
+}
+
+.deepen-text {
+  display: block;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--appx-text-2, #5c5348);
+}
+
+.start.deepen {
+  margin-top: 10px;
+}
+
+.range {
+  display: block;
+  font-size: 13px;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .feedback {
@@ -972,7 +1058,7 @@ function unknownMessage(error: unknown): string | undefined {
 }
 
 .band-name {
-  width: 44px;
+  width: 88px;
   flex-shrink: 0;
   font-size: 13px;
   color: var(--appx-text-2, #5c5348);
@@ -1026,13 +1112,6 @@ function unknownMessage(error: unknown): string | undefined {
   margin-top: 2px;
   font-size: 12px;
   color: var(--appx-text-2, #5c5348);
-}
-
-.wrong-band {
-  flex-shrink: 0;
-  margin-left: 10px;
-  font-size: 11px;
-  color: var(--appx-text-3, #8a8175);
 }
 
 .all-right {

@@ -8,7 +8,8 @@ import type { ApiResponse } from '@/types/auth'
  */
 
 export type VstMode = 'listening' | 'reading'
-export type VstFlow = 'classic' | 'cat'
+/** normal 普通测试；deep 深度测试（会员）。旧记录里还有 classic / cat。 */
+export type VstFlow = 'normal' | 'deep'
 export type VstSessionStatus = 'active' | 'completed' | 'abandoned'
 
 /** 题目视图（作答中无 correctOption / meaningZh；audio 为音频包相对路径，null → 客户端 TTS）。 */
@@ -21,6 +22,8 @@ export interface VstQuestionView {
   meaningZh?: string
   options: string[]
   audio: string | null
+  /** 主题加测题才有 */
+  theme?: string
 }
 
 export interface VstBandStat {
@@ -30,11 +33,35 @@ export interface VstBandStat {
   correct: number
   acc: number
   contribution: number
+  from?: number
+  to?: number
+}
+
+export interface VstGroupStat {
+  id: string
+  label: string
+  size: number
+  known: number
+  low: number
+  high: number
+  asked: number
+  correct: number
+  trend: 'strong' | 'even' | 'weak'
+}
+
+export interface VstDeepReport {
+  stages: VstGroupStat[]
+  lists: VstGroupStat[]
+  themes: VstGroupStat[]
+  nextBook: { code: string; label: string } | null
 }
 
 export interface VstRadar {
   score: number
+  low?: number
+  high?: number
   bands: VstBandStat[]
+  deep?: VstDeepReport
 }
 
 /** 作答记录（报告页错题列表用）。 */
@@ -56,7 +83,6 @@ export interface VstSessionView {
   status: VstSessionStatus
   total: number
   currentBand: number
-  wrongStreak: number
   answeredCount: number
   questions: VstQuestionView[]
   answers: VstAnswerRecord[]
@@ -99,9 +125,8 @@ export interface VstAnswerResult {
   answeredCount: number
   total: number
   currentBand: number
-  wrongStreak: number
   finished: boolean
-  /** CAT 未结束时抽出的下一题；classic 恒 null（题已预抽） */
+  /** 未结束时抽出的下一题 */
   nextQuestion: VstQuestionView | null
   score: number | null
   radar: VstRadar | null
@@ -110,6 +135,8 @@ export interface VstAnswerResult {
 export interface VstStartBody {
   mode: VstMode
   flow: VstFlow
+  /** 从哪次普通测试接着做深度测试 */
+  fromSessionId?: string
 }
 
 export interface VstAnswerBody {

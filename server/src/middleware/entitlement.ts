@@ -62,6 +62,15 @@ export const requireScreeningPermission: RequestHandler = async (req, res, next)
   }
 }
 
+/** 词汇量深度测试是会员功能（和全部词书同一个权限），普通测试不限。 */
+export const requireVstPermission: RequestHandler = async (req, res, next) => {
+  if (req.body?.flow !== 'deep') {
+    next()
+    return
+  }
+  return requirePermission(PERMISSIONS.ENGLISH_BOOKS_ALL)(req, res, next)
+}
+
 /** 训练接口按 body/query 的 type（listening/speaking/reading/writing）映射权限。 */
 export const requireTrainingPermission: RequestHandler = async (req, res, next) => {
   try {

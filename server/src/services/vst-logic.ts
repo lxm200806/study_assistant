@@ -1,30 +1,326 @@
-import {
-  VST_BANDS,
-  type VstBand,
-  type VstPool,
-  type VstPoolWord
-} from '../data/vocabulary/vst-pool'
+import type { VstPoolWord } from '../data/vocabulary/vst-pool'
 
 /**
- * VST 纯逻辑（无 DB / 无 fs，随机源注入 rnd，便于单测）：
- * 抽题、干扰项、选项组装、CAT 升降带、分带估分。
+ * 词汇量测试纯逻辑（无 DB / 无 fs，随机源注入 rnd，便于单测）：
+ * 估词汇量、决定下一题出在哪个难度层、组题。
  *
- * 估分＝Σ(带词数 × 该带答对率)（方案 §4.3）：
- * - 已答带：Laplace 平滑 (correct+0.5)/(asked+1)，避免 8/8＝100% 的过自信；
- * - 未答带（仅 CAT 可能出现；CAT 已答带连续）：
- *   低于最低已答带 → 1.0（单调性假设：难的都会了，易的默认会）；
- *   高于最高已答带 → 0（没有更难带答对的记录 → 按不会算；
- *   两连错停在 band3 的人不应白拿 band4/5 的词数）。
- * logistic 拟合 P(known) 是后续可选精化，v1 用此分段插值。
+ * 模型：题库按难度排序，学生认识第 p 个词的概率＝floor + (1 − floor) / (1 + e^((p − mid) / spread))。
+ * floor 是「额外认识率」，让懂一批领域难词的学生不被少算。
+ * 作答分三种：答对、答错、不认识。不认识的词他可能去猜（概率 guess），猜中的概率 hit。
+ * mid、spread、floor、guess、hit 都不知道，在网格上算后验；词汇量＝各位置认识概率之和的后验期望。
+ * 因此猜对一两题不会把分数抬高几百词，爱猜的学生也会被识别出来。
  */
 
 export type VstMode = 'listening' | 'reading'
-export type VstFlow = 'classic' | 'cat'
+/** normal＝只估词汇量；deep＝再按主题加测，出分阶段、考试词表和主题报告。 */
+export type VstFlow = 'normal' | 'deep'
+export type VstOutcome = 'correct' | 'wrong' | 'unknown'
+
+export const VST_OPTION_COUNT = 4
+/** 作答时选「不认识」提交的选项下标。 */
+export const VST_DONT_KNOW = -1
+/** 估词汇量部分：答够最少题数且估计标准差不超过 VST_STOP_SD 个词就结束。 */
+export const VST_MIN_QUESTIONS = 60
+export const VST_MAX_QUESTIONS = 120
+export const VST_STOP_SD = 400
+
+/** 难度层分界（词数）。出题和报告按层走，低段分得更细。 */
+const LEVEL_EDGES = [0, 500, 1000, 1500, 2000, 3000, 4000, 5000, 6000, 7000, 8000, 9000, 10000, 11000]
+
+export interface VstLevel {
+  /** 层号，从 1 开始 */
+  band: number
+  /** 这一层的难度名次范围（从 1 开始，含两端） */
+  from: number
+  to: number
+  size: number
+}
+
+export function vstLevels(total: number): VstLevel[] {
+  const edges = [...LEVEL_EDGES.filter(edge => edge < total), total]
+  return edges.slice(0, -1).map((start, i) => ({
+    band: i + 1,
+    from: start + 1,
+    to: edges[i + 1],
+    size: edges[i + 1] - start
+  }))
+}
+
+export function levelAt(total: number, position: number): VstLevel {
+  const levels = vstLevels(total)
+  return levels.find(level => position < level.to) ?? levels[levels.length - 1]
+}
+
+export interface VstBandStat extends VstLevel {
+  asked: number
+  correct: number
+  /** 这一层估计认识的比例，4 位小数 */
+  acc: number
+  /** 这一层估计认识的词数 */
+  contribution: number
+}
+
+export interface VstRadar {
+  /** 估计词汇量＝Σ contribution */
+  score: number
+  /** 九成把握的区间 */
+  low: number
+  high: number
+  bands: VstBandStat[]
+  /** 深度测试完成后才有 */
+  deep?: VstDeepReport
+}
+
+export type VstTrend = 'strong' | 'even' | 'weak'
+
+export interface VstGroupStat {
+  id: string
+  label: string
+  /** 题库里这一类的词数 */
+  size: number
+  /** 估计认识的词数和九成区间 */
+  known: number
+  low: number
+  high: number
+  asked: number
+  correct: number
+  /** 相对本人整体水平偏强、持平还是偏弱 */
+  trend: VstTrend
+}
+
+export interface VstDeepReport {
+  stages: VstGroupStat[]
+  lists: VstGroupStat[]
+  themes: VstGroupStat[]
+  /** 建议下一步学的词书；各考试词表都掌握九成以上时为 null */
+  nextBook: { code: string; label: string } | null
+}
+
+export interface VstAnswerInput {
+  /** 词在题库里的难度位置（从 0 开始） */
+  position: number
+  outcome: VstOutcome
+}
+
+const SLIP = 0.06
+const SPREADS = [300, 700, 1200, 2000, 3000]
+const GUESS_RATES = [0.05, 0.3, 0.6, 0.95]
+const HIT_RATES = [0.26, 0.35, 0.45]
+/** 额外认识率：和难度无关也认识的比例（兴趣领域的难词），大多数人接近 0。 */
+const FLOORS = [
+  { floor: 0, prior: 0.7 },
+  { floor: 0.04, prior: 0.2 },
+  { floor: 0.08, prior: 0.1 }
+]
+const MID_STEP = 150
+const LEVEL_SAMPLES = 20
+
+/** 一条掌握曲线 (mid, spread, floor)；猜测习惯另算，曲线部分只需算一次。 */
+interface Curve {
+  mid: number
+  spread: number
+  floor: number
+  prior: number
+  /** 各层认识比例 */
+  levelMeans: number[]
+  /** 这条曲线对应的词汇量 */
+  size: number
+}
+
+const STYLES = GUESS_RATES.flatMap(guess => HIT_RATES.map(hit => ({ guess, hit })))
+
+const known = (position: number, mid: number, spread: number) => 1 / (1 + Math.exp((position + 0.5 - mid) / spread))
+
+const gridCache = new Map<number, Curve[]>()
+
+function curvesFor(total: number): Curve[] {
+  const cached = gridCache.get(total)
+  if (cached) return cached
+  const levels = vstLevels(total)
+  const curves: Curve[] = []
+  for (let mid = -1000; mid <= total + 1500; mid += MID_STEP) {
+    for (const spread of SPREADS) {
+      const levelMeans = levels.map(level => {
+        let sum = 0
+        for (let i = 0; i < LEVEL_SAMPLES; i++) {
+          sum += known(level.from - 1 + ((i + 0.5) * level.size) / LEVEL_SAMPLES - 0.5, mid, spread)
+        }
+        return sum / LEVEL_SAMPLES
+      })
+      for (const { floor, prior } of FLOORS) {
+        const means = levelMeans.map(mean => floor + (1 - floor) * mean)
+        const size = levels.reduce((sum, level, i) => sum + level.size * means[i], 0)
+        curves.push({ mid, spread, floor, prior, levelMeans: means, size })
+      }
+    }
+  }
+  gridCache.set(total, curves)
+  return curves
+}
+
+/** 后验：每条曲线的权重（对猜测习惯求和），以及猜测概率和猜中率的期望。 */
+function posteriorOf(curves: Curve[], answers: readonly VstAnswerInput[]) {
+  const logs = new Float64Array(curves.length * STYLES.length)
+  let top = -Infinity
+  curves.forEach((curve, c) => {
+    const probs = answers.map(a => curve.floor + (1 - curve.floor) * known(a.position, curve.mid, curve.spread))
+    STYLES.forEach(({ guess, hit }, s) => {
+      let sum = Math.log(curve.prior)
+      for (let i = 0; i < answers.length; i++) sum += Math.log(answerProbability(probs[i], answers[i].outcome, guess, hit))
+      logs[c * STYLES.length + s] = sum
+      if (sum > top) top = sum
+    })
+  })
+  const weights = new Float64Array(curves.length)
+  let z = 0
+  let guess = 0
+  let hit = 0
+  for (let i = 0; i < logs.length; i++) {
+    const value = Math.exp(logs[i] - top)
+    weights[Math.floor(i / STYLES.length)] += value
+    z += value
+    guess += value * STYLES[i % STYLES.length].guess
+    hit += value * STYLES[i % STYLES.length].hit
+  }
+  for (let c = 0; c < weights.length; c++) weights[c] /= z
+  return { weights, guess: guess / z, hit: hit / z }
+}
+
+const CURVE_STEP = 100
+const CURVE_MARGIN = 3200
+
+export interface VstFit {
+  /** 认识难度位置 p 的词的后验平均概率 */
+  known: (position: number) => number
+  guess: number
+  hit: number
+}
+
+/** 整体掌握曲线，深度报告在它的基础上按分类修正。 */
+export function fitVocabulary(total: number, answers: readonly VstAnswerInput[]): VstFit {
+  const curves = curvesFor(total)
+  const { weights, guess, hit } = posteriorOf(curves, answers)
+  const points: number[] = []
+  for (let p = -CURVE_MARGIN; p <= total + CURVE_MARGIN; p += CURVE_STEP) {
+    let value = 0
+    curves.forEach((curve, c) => {
+      if (weights[c] < 1e-6) return
+      value += weights[c] * (curve.floor + (1 - curve.floor) * known(p, curve.mid, curve.spread))
+    })
+    points.push(value)
+  }
+  return {
+    guess,
+    hit,
+    known: position => {
+      const x = Math.min(points.length - 1.001, Math.max(0, (position + CURVE_MARGIN) / CURVE_STEP))
+      const i = Math.floor(x)
+      return points[i] + (points[i + 1] - points[i]) * (x - i)
+    }
+  }
+}
+
+/** 一题在给定认识概率下各种作答的概率。 */
+export function answerProbability(k: number, outcome: VstOutcome, guess: number, hit: number): number {
+  if (outcome === 'correct') return k * (1 - SLIP) + (1 - k) * guess * hit
+  if (outcome === 'wrong') return k * SLIP + (1 - k) * guess * (1 - hit)
+  return (1 - k) * (1 - guess) + 1e-4
+}
+
+/**
+ * 下一题出在哪一层：先每层各问一题（从易到难），
+ * 之后挑「再问一题能让总词数误差降得最多」的层，题目自然集中在会与不会的分界附近。
+ */
+function pickLevel(levels: VstLevel[], asked: number[], means: number[]): VstLevel {
+  const untouched = asked.indexOf(0)
+  if (untouched >= 0) return levels[untouched]
+  let best = 0
+  let bestGain = -1
+  levels.forEach((level, h) => {
+    const p = Math.min(0.98, Math.max(0.02, means[h]))
+    const gain = (level.size ** 2 * p * (1 - p)) / (asked[h] * (asked[h] + 1))
+    if (gain > bestGain) {
+      best = h
+      bestGain = gain
+    }
+  })
+  return levels[best]
+}
+
+export interface VstAssessment {
+  radar: VstRadar
+  /** 词汇量估计的标准差 */
+  sd: number
+  nextLevel: VstLevel
+}
+
+/** 按全部作答估词汇量和各层掌握情况，并给出下一题的难度层。没有作答时记 0。 */
+export function assessVocabulary(total: number, answers: readonly VstAnswerInput[]): VstAssessment {
+  const levels = vstLevels(total)
+  const curves = curvesFor(total)
+  const weights = answers.length ? posteriorOf(curves, answers).weights : null
+
+  const means = levels.map(() => 0)
+  let mean = 0
+  let square = 0
+  if (weights) {
+    curves.forEach((curve, c) => {
+      const weight = weights[c]
+      mean += weight * curve.size
+      square += weight * curve.size ** 2
+      for (let h = 0; h < levels.length; h++) means[h] += weight * curve.levelMeans[h]
+    })
+  }
+
+  const asked = levels.map(() => 0)
+  const correct = levels.map(() => 0)
+  for (const answer of answers) {
+    const h = levelAt(total, answer.position).band - 1
+    asked[h] += 1
+    if (answer.outcome === 'correct') correct[h] += 1
+  }
+  const bands = levels.map((level, h) => ({
+    ...level,
+    asked: asked[h],
+    correct: correct[h],
+    acc: Math.round(means[h] * 10000) / 10000,
+    contribution: Math.round(level.size * means[h])
+  }))
+  const score = bands.reduce((sum, band) => sum + band.contribution, 0)
+
+  const sorted = weights
+    ? curves.map((curve, c) => [curve.size, weights[c]] as const).sort((a, b) => a[0] - b[0])
+    : []
+  const quantile = (q: number) => {
+    let sum = 0
+    for (const [size, weight] of sorted) {
+      sum += weight
+      if (sum >= q) return size
+    }
+    return score
+  }
+
+  return {
+    radar: {
+      score,
+      low: Math.round(Math.min(quantile(0.05), score)),
+      high: Math.round(Math.max(quantile(0.95), score)),
+      bands
+    },
+    sd: weights ? Math.sqrt(Math.max(0, square - mean * mean)) : total,
+    nextLevel: pickLevel(levels, asked, means)
+  }
+}
+/** 估词汇量部分是否够了。 */
+export function isEstimateDone(asked: number, sd: number): boolean {
+  return asked >= VST_MAX_QUESTIONS || (asked >= VST_MIN_QUESTIONS && sd <= VST_STOP_SD)
+}
 
 export interface VstQuestion {
   /** 会话内题序（0 起） */
   index: number
-  band: VstBand
+  /** 难度层号 */
+  band: number
   word: string
   /** zy_cf_vocabulary 行 id（TrainingRecord/VocabularyStat 落库用） */
   wordId: string
@@ -35,6 +331,8 @@ export interface VstQuestion {
   correctOption: number
   /** 真人音频相对路径；null → 客户端 TTS（听力模式） */
   audio: string | null
+  /** 主题加测题的主题 id；估词汇量部分没有 */
+  theme?: string
 }
 
 /** 客户端题目视图：剥掉 correctOption 与 meaningZh（防提前看答案；作答响应才揭示正确释义）。 */
@@ -50,7 +348,8 @@ export function toQuestionView(question: VstQuestion): VstQuestionView {
     word: question.word,
     wordId: question.wordId,
     options: question.options,
-    audio: question.audio
+    audio: question.audio,
+    ...(question.theme ? { theme: question.theme } : {})
   }
 }
 
@@ -62,47 +361,22 @@ export function toRevealedQuestionView(question: VstQuestion): VstQuestionView {
   }
 }
 
-export interface VstBandStat {
-  band: VstBand
-  /** 带词数（池分母） */
-  size: number
-  asked: number
-  correct: number
-  /** 答对率（Laplace 平滑 / 单调性插值），4 位小数 */
-  acc: number
-  /** size × acc */
-  contribution: number
-}
-
-export interface VstRadar {
-  /** Σ contribution＝总词汇量估计 */
-  score: number
-  bands: VstBandStat[]
-}
-
-/** 估分输入（每道已答题的带 + 对错）。 */
-export interface VstAnswerInput {
-  band: VstBand
-  isCorrect: boolean
-}
-
 /** 会话 answers Json 里的单条作答记录。 */
 export interface VstAnswerRecord {
   index: number
   word: string
   wordId: string
-  band: VstBand
+  band: number
+  /** VST_DONT_KNOW 表示「不认识」 */
   optionIndex: number
   correctOption: number
   isCorrect: boolean
 }
 
-export const VST_OPTION_COUNT = 4
-export const VST_CLASSIC_PER_BAND = 8
-export const VST_CLASSIC_QUESTIONS = VST_CLASSIC_PER_BAND * VST_BANDS.length
-export const VST_CAT_START_BAND: VstBand = 3
-export const VST_CAT_MAX_QUESTIONS = 30
-export const VST_CAT_WRONG_STOP = 2
+export function outcomeOf(record: Pick<VstAnswerRecord, 'optionIndex' | 'isCorrect'>): VstOutcome {
+  if (record.optionIndex === VST_DONT_KNOW) return 'unknown'
+  return record.isCorrect ? 'correct' : 'wrong'
+}
 
 /** Fisher–Yates（rnd 注入：生产 Math.random，测试 seeded）。 */
 export function shuffled<T>(items: readonly T[], rnd: () => number): T[] {
@@ -117,17 +391,15 @@ export function shuffled<T>(items: readonly T[], rnd: () => number): T[] {
 }
 
 /**
- * 同带选 count 个干扰词：优先同词性类（∩ 目标词 posClasses），
- * 要求词不同且中文义不同（防重复释义泄题）；不足时同带任意词性兜底。
+ * 从同一难度层选 count 个干扰词：优先同词性类，
+ * 要求词不同且中文义不同（防重复释义泄题）；不足时任意词性兜底。
  */
 export function pickDistractors(
-  pool: VstPool,
-  band: VstBand,
+  candidates: readonly VstPoolWord[],
   target: VstPoolWord,
   count: number,
   rnd: () => number
 ): VstPoolWord[] {
-  const list = pool.words[band]
   const usedWords = new Set<string>([target.word])
   const usedMeanings = new Set<string>([target.meaningZh])
   const picked: VstPoolWord[] = []
@@ -136,11 +408,11 @@ export function pickDistractors(
     () => true
   ]
   for (const match of tiers) {
-    const candidates = shuffled(
-      list.filter(w => !usedWords.has(w.word) && !usedMeanings.has(w.meaningZh) && match(w)),
+    const matching = shuffled(
+      candidates.filter(w => !usedWords.has(w.word) && !usedMeanings.has(w.meaningZh) && match(w)),
       rnd
     )
-    for (const w of candidates) {
+    for (const w of matching) {
       if (picked.length >= count) break
       picked.push(w)
       usedWords.add(w.word)
@@ -153,7 +425,7 @@ export function pickDistractors(
 
 /** 组装题目：正确释义 + count 个干扰释义洗牌成 4 选 1。 */
 export function assembleQuestion(
-  input: { index: number; band: VstBand; target: VstPoolWord; wordId: string },
+  input: { index: number; band: number; target: VstPoolWord; wordId: string },
   distractors: readonly VstPoolWord[],
   rnd: () => number
 ): VstQuestion {
@@ -171,43 +443,4 @@ export function assembleQuestion(
     correctOption: options.indexOf(input.target.meaningZh),
     audio: input.target.audio
   }
-}
-
-/** CAT 升降带：对→升 1（封顶 5），错→降 1（保底 1）。 */
-export function nextCatBand(band: VstBand, isCorrect: boolean): VstBand {
-  const next = isCorrect ? band + 1 : band - 1
-  if (next < 1) return 1
-  if (next > 5) return 5
-  return next as VstBand
-}
-
-/** 分带估分（雷达图 + 总词汇量）。 */
-export function estimateRadar(pool: VstPool, answers: readonly VstAnswerInput[]): VstRadar {
-  const byBand = new Map<VstBand, { asked: number; correct: number }>()
-  for (const a of answers) {
-    const rec = byBand.get(a.band) || { asked: 0, correct: 0 }
-    rec.asked++
-    if (a.isCorrect) rec.correct++
-    byBand.set(a.band, rec)
-  }
-  const askedBands = VST_BANDS.filter(b => (byBand.get(b)?.asked || 0) > 0)
-  const minAsked = askedBands.length ? askedBands[0] : null
-  let score = 0
-  const bands: VstBandStat[] = VST_BANDS.map(band => {
-    const size = pool.bandSizes[band]
-    const rec = byBand.get(band)
-    let acc: number
-    if (rec && rec.asked > 0) {
-      acc = (rec.correct + 0.5) / (rec.asked + 1)
-    } else if (minAsked !== null && band < minAsked) {
-      acc = 1
-    } else {
-      acc = 0
-    }
-    acc = Math.round(acc * 10000) / 10000
-    const contribution = Math.round(size * acc)
-    score += contribution
-    return { band, size, asked: rec?.asked ?? 0, correct: rec?.correct ?? 0, acc, contribution }
-  })
-  return { score, bands }
 }

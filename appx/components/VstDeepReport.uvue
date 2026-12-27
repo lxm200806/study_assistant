@@ -1,0 +1,149 @@
+<template>
+  <view class="deep">
+    <view v-for="section in sections" :key="section.title" class="card">
+      <text class="card-title">{{ section.title }}</text>
+      <view v-for="row in section.rows" :key="row.id" class="row">
+        <view class="row-head">
+          <text class="row-label">{{ row.label }}</text>
+          <text v-if="row.trend.length > 0" :class="['tag', row.trend === '偏强' ? 'good' : 'bad']">{{ row.trend }}</text>
+          <text class="row-count">{{ row.text }}</text>
+        </view>
+        <view class="track">
+          <view class="fill" :style="{ width: row.pct + '%' }" />
+        </view>
+        <text class="row-range">{{ row.range }}</text>
+      </view>
+    </view>
+
+    <view class="card">
+      <text class="card-title">短板和下一步</text>
+      <text v-for="(line, i) in advice" :key="i" class="advice">{{ line }}</text>
+      <button v-if="report.nextBook != null" class="learn" @tap="emit('learn', report.nextBook.code)">
+        去学{{ report.nextBook.label }}词书
+      </button>
+      <text class="note">分类词数按本场实际答题修正。主题只统计带主题标签的约一半单词，每类 20 题，只能看出比较明显的强弱。</text>
+    </view>
+  </view>
+</template>
+
+<script setup lang="ts">
+import { computed } from 'vue'
+import { buildAdvice, buildGroupRows } from '@/utils/vst-report'
+import type { VstDeepReport } from '@/services/vst'
+
+const props = defineProps<{ report: VstDeepReport }>()
+const emit = defineEmits<{ (e: 'learn', bookCode: string): void }>()
+
+const sections = computed(() => [
+  { title: '课本阶段词', rows: buildGroupRows(props.report.stages) },
+  { title: '考试词表', rows: buildGroupRows(props.report.lists) },
+  { title: '主题强弱', rows: buildGroupRows(props.report.themes) }
+])
+const advice = computed(() => buildAdvice(props.report))
+</script>
+
+<style>
+.card {
+  margin-top: 14px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+  background-color: var(--appx-surface-2, #ffffff);
+}
+
+.card-title {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 14px;
+  font-weight: bold;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.row {
+  margin-bottom: 10px;
+}
+
+.row-head {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.row-label {
+  font-size: 13px;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.tag {
+  margin-left: 8px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+}
+
+.tag.good {
+  color: var(--appx-accent, #0f6e6a);
+  background-color: var(--appx-accent-soft, #e7f3ef);
+}
+
+.tag.bad {
+  color: var(--appx-danger, #b91c1c);
+  background-color: var(--appx-danger-soft, #fdecec);
+}
+
+.row-count {
+  flex: 1;
+  text-align: right;
+  font-size: 12px;
+  color: var(--appx-text-2, #5c5348);
+}
+
+.track {
+  height: 8px;
+  border-radius: 4px;
+  overflow: hidden;
+  background-color: var(--appx-main-bg, #f4f1ea);
+}
+
+.fill {
+  height: 8px;
+  border-radius: 4px;
+  background-color: var(--appx-accent, #0f6e6a);
+}
+
+.row-range {
+  display: block;
+  margin-top: 2px;
+  font-size: 11px;
+  text-align: right;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.advice {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--appx-text-2, #5c5348);
+}
+
+.learn {
+  margin-top: 8px;
+  line-height: 42px;
+  border-radius: 999px;
+  font-size: 15px;
+  color: #ffffff;
+  background-color: var(--appx-accent, #0f6e6a);
+}
+
+.note {
+  display: block;
+  margin-top: 10px;
+  font-size: 11px;
+  line-height: 1.5;
+  color: var(--appx-text-3, #8a8175);
+}
+</style>

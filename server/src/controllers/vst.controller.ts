@@ -26,9 +26,9 @@ import type {
  * VST 词汇量测试接口（方案 §4.3）：
  * GET  /vst/sessions/active 查进行中的会话（续测兜底）；
  * GET  /vst/sessions 测试历史摘要；
- * POST /vst/sessions 开会话（classic 预抽 40 题 / cat 抽 band3 首题）；
+ * POST /vst/sessions 开会话并抽第一题；
  * GET  /vst/sessions/:id 查会话；
- * POST /vst/sessions/:id/answers 提交一题（顺序作答，cat 就地抽下一题）；
+ * POST /vst/sessions/:id/answers 提交一题（顺序作答，就地抽下一题；optionIndex -1＝不认识）；
  * POST /vst/sessions/:id/abandon 放弃进行中的会话。
  * 题目视图作答中剥掉 correctOption/meaningZh，作答响应揭示正确释义；已完成会话的报告才带 meaningZh。
  */
@@ -52,7 +52,6 @@ function sessionView(session: VstSessionRecord) {
     status: session.status,
     total: session.total,
     currentBand: session.currentBand,
-    wrongStreak: session.wrongStreak,
     answeredCount: session.answeredCount,
     questions: session.questions.map(q =>
       session.status === 'completed' || q.index < session.answeredCount
@@ -127,12 +126,18 @@ export async function startVstHandler(req: Request, res: Response) {
   try {
     const userId = studyOrReply(req, res)
     if (!userId) return
-    const { mode, flow } = req.body as StartVstSessionBody
+    const { mode, flow, fromSessionId } = req.body as StartVstSessionBody
 
-    const session = await startVstSession(userId, { mode, flow })
+    const session = await startVstSession(userId, { mode, flow, fromSessionId })
     noteStudying(userId, 'english')
     res.status(200).json({ success: true, data: sessionView(session) })
   } catch (error) {
+    if (error instanceof VstSessionNotFoundError) {
+      return res.status(404).json({ success: false, error: error.message })
+    }
+    if (error instanceof VstAnswerConflictError) {
+      return res.status(409).json({ success: false, error: error.message })
+    }
     internalError(res, error)
   }
 }

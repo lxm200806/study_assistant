@@ -8,6 +8,7 @@ import {
   startVstHandler
 } from '../controllers/vst.controller'
 import { authMiddleware } from '../middleware/auth'
+import { requireVstPermission } from '../middleware/entitlement'
 import { idempotency } from '../middleware/idempotency'
 import { validateBody, validateParams, validateQuery } from '../validation/validate'
 import {
@@ -23,6 +24,7 @@ router.post(
   '/sessions',
   authMiddleware,
   validateBody(startVstSessionBodySchema),
+  requireVstPermission,
   idempotency(),
   startVstHandler
 )

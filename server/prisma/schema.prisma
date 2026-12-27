@@ -724,7 +724,7 @@ model VstSession {
   total         Int       @default(0)
   /// CAT 当前带（classic 不用，恒 0）
   currentBand   Int       @map("current_band") @default(0)
-  /// CAT 连错计数（≥2 结束）
+  /// 已停用：旧版自适应按连错 2 题结束，现在不再读写。
   wrongStreak   Int       @default(0) @map("wrong_streak")
   answeredCount Int       @default(0) @map("answered_count")
   questions     Json      @default("[]")

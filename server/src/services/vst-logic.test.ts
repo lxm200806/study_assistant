@@ -1,14 +1,23 @@
 import { describe, expect, it } from 'vitest'
-import type { VstBand, VstPool, VstPoolWord } from '../data/vocabulary/vst-pool'
+import { loadVstPool, type VstPoolWord } from '../data/vocabulary/vst-pool'
 import {
+  VST_DONT_KNOW,
+  VST_MAX_QUESTIONS,
+  VST_MIN_QUESTIONS,
+  VST_STOP_SD,
   VST_OPTION_COUNT,
   assembleQuestion,
-  estimateRadar,
-  nextCatBand,
+  assessVocabulary,
+  isEstimateDone,
+  levelAt,
+  outcomeOf,
   pickDistractors,
   shuffled,
   toQuestionView,
-  toRevealedQuestionView
+  toRevealedQuestionView,
+  vstLevels,
+  type VstAnswerInput,
+  type VstOutcome
 } from './vst-logic'
 
 /** seeded RNG（测试确定性）。 */
@@ -23,187 +32,192 @@ function mulberry32(seed: number): () => number {
   }
 }
 
-function pw(word: string, meaningZh: string, posClasses: string[]): VstPoolWord {
-  return { word, meaningZh, posClasses, audio: null }
-}
+const pw = (word: string, meaningZh: string, posClasses: string[]): VstPoolWord => ({
+  word,
+  meaningZh,
+  posClasses,
+  audio: null,
+  stage: 1,
+  theme: null,
+  lists: []
+})
 
-/**
- * 合成池：band1/2/4/5 各 4n+4v；band3 只有 1n+7v（测同词性兜底）；
- * band4 另含一个与目标同释义的词（测释义去重）。
- * bandSizes 独立设值（估分分母与词数解耦）。
- */
-function makePool(): VstPool {
-  const words: Record<VstBand, VstPoolWord[]> = { 1: [], 2: [], 3: [], 4: [], 5: [] }
-  for (const band of [1, 2, 4, 5] as VstBand[]) {
-    for (let i = 1; i <= 4; i++) {
-      words[band].push(pw(`b${band}n${i}`, `义-b${band}n${i}`, ['n']))
-      words[band].push(pw(`b${band}v${i}`, `义-b${band}v${i}`, ['v']))
-    }
-  }
-  words[3].push(pw('b3n1', '义-b3n1', ['n']))
-  for (let i = 1; i <= 7; i++) words[3].push(pw(`b3v${i}`, `义-b3v${i}`, ['v']))
-  return {
-    bandSizes: { 1: 100, 2: 200, 3: 300, 4: 400, 5: 500 },
-    words
-  }
-}
-
-const pool = makePool()
-const rnd = mulberry32(42)
+const words = [
+  ...[1, 2, 3, 4].map(i => pw(`n${i}`, `义-n${i}`, ['n'])),
+  ...[1, 2, 3, 4].map(i => pw(`v${i}`, `义-v${i}`, ['v']))
+]
 
 describe('shuffled', () => {
   it('keeps the same multiset and is seed-deterministic', () => {
     const items = [1, 2, 3, 4, 5, 6, 7, 8]
     const a = shuffled(items, mulberry32(7))
-    const b = shuffled(items, mulberry32(7))
-    expect(a).toEqual(b)
+    expect(a).toEqual(shuffled(items, mulberry32(7)))
     expect([...a].sort((x, y) => x - y)).toEqual(items)
-    expect(shuffled(items, mulberry32(99))).not.toEqual(a)
-    expect(items).toEqual([1, 2, 3, 4, 5, 6, 7, 8]) // 不改原数组
+    expect(items).toEqual([1, 2, 3, 4, 5, 6, 7, 8])
   })
 })
 
 describe('pickDistractors', () => {
-  it('same band, distinct words and meanings', () => {
-    const target = pool.words[1][0]
-    const picked = pickDistractors(pool, 1, target, 3, rnd)
+  it('distinct words and meanings, same pos class first', () => {
+    const picked = pickDistractors(words, words[0], 3, mulberry32(1))
     expect(picked).toHaveLength(3)
     for (const d of picked) {
-      expect(pool.words[1].some(w => w.word === d.word)).toBe(true)
-      expect(d.word).not.toBe(target.word)
-      expect(d.meaningZh).not.toBe(target.meaningZh)
+      expect(d.word).not.toBe(words[0].word)
+      expect(d.posClasses).toContain('n')
     }
-    const meanings = picked.map(d => d.meaningZh)
-    expect(new Set(meanings).size).toBe(3)
+    expect(new Set(picked.map(d => d.meaningZh)).size).toBe(3)
   })
 
-  it('prefers the same pos class', () => {
-    const target = pool.words[1][0] // b1n1，类 n
-    const picked = pickDistractors(pool, 1, target, 3, rnd)
-    for (const d of picked) expect(d.posClasses).toContain('n')
-  })
-
-  it('falls back to any pos in band when same class is short', () => {
-    const target = pool.words[3][0] // b3n1，band3 唯一 n
-    const picked = pickDistractors(pool, 3, target, 3, rnd)
+  it('falls back to any pos and skips words sharing the target meaning', () => {
+    const list = [pw('a', '甲', ['n']), pw('a2', '甲', ['n']), ...words.slice(4)]
+    const picked = pickDistractors(list, list[0], 3, mulberry32(2))
     expect(picked).toHaveLength(3)
     for (const d of picked) expect(d.posClasses).toContain('v')
   })
-
-  it('excludes words sharing the target meaning', () => {
-    // band4 加入与 b4n1 同释义的词
-    pool.words[4].push(pw('b4n1-dup', '义-b4n1', ['n']))
-    const target = pool.words[4][0]
-    const picked = pickDistractors(pool, 4, target, 3, rnd)
-    expect(picked).toHaveLength(3)
-    for (const d of picked) expect(d.word).not.toBe('b4n1-dup')
-    pool.words[4] = pool.words[4].filter(w => w.word !== 'b4n1-dup')
-  })
 })
 
-describe('assembleQuestion / toQuestionView', () => {
+describe('question views', () => {
+  const rnd = mulberry32(3)
+  const question = assembleQuestion(
+    { index: 0, band: 2, target: words[0], wordId: 'wid' },
+    pickDistractors(words, words[0], VST_OPTION_COUNT - 1, rnd),
+    rnd
+  )
+
   it('builds 4 unique options with the correct one located', () => {
-    const target = pool.words[2][0]
-    const distractors = pickDistractors(pool, 2, target, VST_OPTION_COUNT - 1, rnd)
-    const q = assembleQuestion({ index: 3, band: 2, target, wordId: 'wid-2' }, distractors, rnd)
-    expect(q.index).toBe(3)
-    expect(q.band).toBe(2)
-    expect(q.word).toBe(target.word)
-    expect(q.wordId).toBe('wid-2')
-    expect(q.options).toHaveLength(VST_OPTION_COUNT)
-    expect(q.options).toContain(target.meaningZh)
-    expect(q.options[q.correctOption]).toBe(target.meaningZh)
-    expect(new Set(q.options).size).toBe(VST_OPTION_COUNT)
+    expect(new Set(question.options).size).toBe(VST_OPTION_COUNT)
+    expect(question.options[question.correctOption]).toBe(words[0].meaningZh)
   })
 
-  it('view drops correctOption and meaningZh, keeps the rest', () => {
-    const target = pool.words[5][0]
-    const distractors = pickDistractors(pool, 5, target, 3, rnd)
-    const q = assembleQuestion({ index: 0, band: 5, target, wordId: 'wid-5' }, distractors, rnd)
-    const view = toQuestionView(q)
-    expect(view).not.toHaveProperty('correctOption')
-    expect(view).not.toHaveProperty('meaningZh')
-    expect(view.word).toBe(q.word)
-    expect(view.options).toEqual(q.options)
-    expect(view.wordId).toBe('wid-5')
-    expect(view.audio).toBeNull()
+  it('hides the answer while testing and reveals meaning only in reports', () => {
+    expect(toQuestionView(question)).not.toHaveProperty('correctOption')
+    expect(toQuestionView(question)).not.toHaveProperty('meaningZh')
+    expect(toRevealedQuestionView(question).meaningZh).toBe(words[0].meaningZh)
   })
 
-  it('revealed view adds meaningZh for completed reports only', () => {
-    const target = pool.words[5][0]
-    const distractors = pickDistractors(pool, 5, target, 3, rnd)
-    const q = assembleQuestion({ index: 0, band: 5, target, wordId: 'wid-5' }, distractors, rnd)
-    const view = toRevealedQuestionView(q)
-    expect(view).not.toHaveProperty('correctOption')
-    expect(view.meaningZh).toBe(q.meaningZh)
+  it('reads the outcome of a stored answer', () => {
+    expect(outcomeOf({ optionIndex: VST_DONT_KNOW, isCorrect: false })).toBe('unknown')
+    expect(outcomeOf({ optionIndex: 2, isCorrect: false })).toBe('wrong')
+    expect(outcomeOf({ optionIndex: 2, isCorrect: true })).toBe('correct')
   })
 })
 
-describe('nextCatBand', () => {
-  it('up on correct (cap 5), down on wrong (floor 1)', () => {
-    expect(nextCatBand(3, true)).toBe(4)
-    expect(nextCatBand(4, true)).toBe(5)
-    expect(nextCatBand(5, true)).toBe(5)
-    expect(nextCatBand(3, false)).toBe(2)
-    expect(nextCatBand(2, false)).toBe(1)
-    expect(nextCatBand(1, false)).toBe(1)
+describe('difficulty levels', () => {
+  it('covers the whole pool without gaps, finer at the low end', () => {
+    const levels = vstLevels(12517)
+    expect(levels[0]).toEqual({ band: 1, from: 1, to: 500, size: 500 })
+    expect(levels.reduce((sum, level) => sum + level.size, 0)).toBe(12517)
+    levels.slice(1).forEach((level, i) => expect(level.from).toBe(levels[i].to + 1))
+    expect(levelAt(12517, 0).band).toBe(1)
+    expect(levelAt(12517, 499).band).toBe(1)
+    expect(levelAt(12517, 500).band).toBe(2)
+    expect(levelAt(12517, 12516).band).toBe(levels.length)
   })
 })
 
-describe('estimateRadar', () => {
-  const inputs = (band: VstBand, asked: number, correct: number) =>
-    Array.from({ length: asked }, (_, i) => ({ band, isCorrect: i < correct }))
+describe('isEstimateDone', () => {
+  it('asks at least the minimum, then stops once precise enough or at the cap', () => {
+    expect(isEstimateDone(VST_MIN_QUESTIONS - 1, 0)).toBe(false)
+    expect(isEstimateDone(VST_MIN_QUESTIONS, VST_STOP_SD)).toBe(true)
+    expect(isEstimateDone(VST_MIN_QUESTIONS, VST_STOP_SD + 1)).toBe(false)
+    expect(isEstimateDone(VST_MAX_QUESTIONS, 9999)).toBe(true)
+  })
+})
+const knows = (position: number, mid: number) => 1 / (1 + Math.exp((position - mid) / 800))
 
-  it('empty answers → score 0', () => {
-    const radar = estimateRadar(pool, [])
-    expect(radar.score).toBe(0)
-    expect(radar.bands).toHaveLength(5)
-    for (const b of radar.bands) {
-      expect(b.asked).toBe(0)
-      expect(b.acc).toBe(0)
-      expect(b.contribution).toBe(0)
-    }
+/** 找出认识中点，使模拟学生期望认识的词数正好是 vocabulary。 */
+function midpointFor(total: number, vocabulary: number): number {
+  let low = -20_000
+  let high = total + 20_000
+  for (let step = 0; step < 40; step++) {
+    const mid = (low + high) / 2
+    let count = 0
+    for (let p = 0; p < total; p++) count += knows(p, mid)
+    if (count < vocabulary) low = mid
+    else high = mid
+  }
+  return low
+}
+
+/**
+ * 模拟学生走完整场测试：认识第 p 个词的概率随难度平滑下降，期望认识词数＝vocabulary。
+ * guessRate：不会时去猜的概率（否则点「不认识」）。
+ */
+async function simulate(vocabulary: number, guessRate: number, seed: number): Promise<number> {
+  // 计算是同步的，场与场之间让出事件循环，避免测试进程通信超时。
+  await new Promise(resolve => setImmediate(resolve))
+  const total = loadVstPool().words.length
+  const rnd = mulberry32(seed)
+  const midpoint = midpointFor(total, vocabulary)
+  const used = new Set<number>()
+  const answers: VstAnswerInput[] = []
+  let state = assessVocabulary(total, answers)
+  while (!isEstimateDone(answers.length, state.sd)) {
+    const level = state.nextLevel
+    let position: number
+    do position = level.from - 1 + Math.floor(rnd() * level.size)
+    while (used.has(position))
+    used.add(position)
+    let outcome: VstOutcome
+    if (rnd() < knows(position, midpoint)) outcome = rnd() < 0.95 ? 'correct' : 'wrong'
+    else if (rnd() < guessRate) outcome = rnd() < 0.3 ? 'correct' : 'wrong'
+    else outcome = 'unknown'
+    answers.push({ position, outcome })
+    state = assessVocabulary(total, answers)
+  }
+  return state.radar.score
+}
+
+describe('估词汇量', () => {
+  const total = loadVstPool().words.length
+
+  it('没有作答记 0；全部不认识接近 0；全部答对接近题库总量', () => {
+    expect(assessVocabulary(total, []).radar.score).toBe(0)
+    const answers = (outcome: VstOutcome) =>
+      Array.from({ length: 100 }, (_, i) => ({ position: Math.floor((i * total) / 100), outcome }))
+    expect(assessVocabulary(total, answers('unknown')).radar.score).toBeLessThan(300)
+    expect(assessVocabulary(total, answers('correct')).radar.score).toBeGreaterThan(total - 500)
   })
 
-  it('classic all-correct: Laplace 8.5/9 per band', () => {
-    const answers = [
-      ...inputs(1, 8, 8),
-      ...inputs(2, 8, 8),
-      ...inputs(3, 8, 8),
-      ...inputs(4, 8, 8),
-      ...inputs(5, 8, 8)
-    ]
-    const radar = estimateRadar(pool, answers)
-    expect(radar.bands[0].acc).toBe(0.9444)
-    // round(100×.9444)+round(200×.9444)+round(300×.9444)+round(400×.9444)+round(500×.9444)
-    expect(radar.bands.map(b => b.contribution)).toEqual([94, 189, 283, 378, 472])
-    expect(radar.score).toBe(1416)
+  it('一道蒙对的难词几乎不抬高分数', () => {
+    const answers: VstAnswerInput[] = Array.from({ length: 40 }, (_, i) => ({
+      position: i * 300,
+      outcome: i * 300 < 1000 ? 'correct' : 'unknown'
+    }))
+    const before = assessVocabulary(total, answers).radar.score
+    const after = assessVocabulary(total, [...answers, { position: 11000, outcome: 'correct' }]).radar.score
+    expect(after - before).toBeLessThan(200)
   })
 
-  it('classic all-wrong: 0.5/9 per band', () => {
-    const answers = [
-      ...inputs(1, 8, 0),
-      ...inputs(2, 8, 0),
-      ...inputs(3, 8, 0),
-      ...inputs(4, 8, 0),
-      ...inputs(5, 8, 0)
-    ]
-    const radar = estimateRadar(pool, answers)
-    expect(radar.bands[0].acc).toBe(0.0556)
-    expect(radar.bands.map(b => b.contribution)).toEqual([6, 11, 17, 22, 28])
-    expect(radar.score).toBe(84)
+  it.each([300, 1000, 3000, 6000, 10000])(
+    '实际 %i 词：普通测试的中位数误差 500 以内，单次误差基本在 1000 内',
+    async vocabulary => {
+      const scores: number[] = []
+      for (let i = 0; i < 10; i++) scores.push(await simulate(vocabulary, i % 2 ? 0.9 : 0.1, vocabulary + i))
+      scores.sort((a, b) => a - b)
+      expect(Math.abs(scores[5] - vocabulary)).toBeLessThanOrEqual(500)
+      expect(scores.filter(s => Math.abs(s - vocabulary) <= 1000).length).toBeGreaterThanOrEqual(9)
+    },
+    60_000
+  )
+
+  it('认对一批难词的学生比一个没认对的分数高', () => {
+    const base: VstAnswerInput[] = Array.from({ length: 60 }, (_, i) => ({
+      position: i * 200,
+      outcome: i * 200 < 3000 ? 'correct' : 'unknown'
+    }))
+    // 同样的作答，6000 名以后有 5 道也认识（兴趣领域的难词）
+    const withTopic = base.map((a, i) => (i >= 30 && i % 6 === 0 ? { ...a, outcome: 'correct' as const } : a))
+    const gain = assessVocabulary(total, withTopic).radar.score - assessVocabulary(total, base).radar.score
+    expect(gain).toBeGreaterThan(300)
   })
 
-  it('CAT stopped at band 2–3: band1 → 1.0, bands 4/5 → 0', () => {
-    const answers = [...inputs(3, 2, 1), ...inputs(2, 2, 1)]
-    const radar = estimateRadar(pool, answers)
-    const byBand = Object.fromEntries(radar.bands.map(b => [b.band, b]))
-    expect(byBand[1].acc).toBe(1)
-    expect(byBand[1].contribution).toBe(100)
-    expect(byBand[2].acc).toBe(0.5)
-    expect(byBand[3].acc).toBe(0.5)
-    expect(byBand[4].acc).toBe(0)
-    expect(byBand[5].acc).toBe(0)
-    expect(radar.score).toBe(100 + 100 + 150)
-  })
+  // 从不点「不认识」是最难估的情况：100 次模拟里仍有约一成会到 2000 以上。
+  it('只认识 1000 词又一直瞎猜的学生，大多测不到 2000', async () => {
+    const scores: number[] = []
+    for (let i = 0; i < 10; i++) scores.push(await simulate(1000, 1, 500 + i))
+    scores.sort((a, b) => a - b)
+    expect(scores[5]).toBeLessThan(2000)
+    expect(scores.filter(s => s >= 2000).length).toBeLessThanOrEqual(2)
+  }, 60_000)
 })
