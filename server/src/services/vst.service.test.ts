@@ -325,6 +325,38 @@ describe('recordVstAnswer', () => {
     expect(store!.questions).toHaveLength(40)
   })
 
+  it('classic 前两题连错也不提前结束，仍答满 40 题（连错停只属于 CAT）', async () => {
+    await startVstSession('learner-1', { mode: 'reading', flow: 'classic' }, rnd)
+
+    let result
+    for (let i = 0; i < 40; i++) {
+      const q = store!.questions[i] as { correctOption: number }
+      const wrong = i < 2
+      const optionIndex = wrong ? (q.correctOption === 0 ? 1 : 0) : q.correctOption
+      result = await recordVstAnswer('learner-1', 'sess-1', { index: i, optionIndex }, rnd)
+      if (i === 1) {
+        expect(result.finished).toBe(false)
+        expect(result.answeredCount).toBe(2)
+        expect(result.wrongStreak).toBe(2)
+        expect(result.currentBand).toBe(0)
+        expect(result.nextQuestion).toBeNull()
+        expect(result.score).toBeNull()
+        expect(store!.status).toBe('active')
+      }
+    }
+
+    expect(result!.finished).toBe(true)
+    expect(result!.answeredCount).toBe(40)
+    expect(result!.score).not.toBeNull()
+    expect(store!.status).toBe('completed')
+
+    const radar = store!.radar as { bands: { band: number; asked: number; correct: number }[] }
+    for (const b of radar.bands) {
+      expect(b.asked).toBe(8)
+      expect(b.correct).toBe(b.band === 1 ? 6 : 8)
+    }
+  })
+
   it('会话已结束 → 409', async () => {
     await startVstSession('learner-1', { mode: 'reading', flow: 'cat' }, rnd)
     store!.status = 'completed'

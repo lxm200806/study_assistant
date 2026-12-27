@@ -175,9 +175,10 @@ describe('typing flow helpers', () => {
     const activeSameMode = rebuildCardsForExamToggle({
       cards: [
         { wordIndex: 0, mode: 'follow' },
+        { wordIndex: 0, mode: 'recall' },
         { wordIndex: 0, mode: 'dictation' }
       ],
-      cardIndex: 0,
+      cardIndex: 1,
       mode: 'recall',
       examRecall: true,
       examDictation: true,
@@ -186,7 +187,28 @@ describe('typing flow helpers', () => {
     })
     expect(activeSameMode).toEqual([
       { wordIndex: 0, mode: 'follow' },
+      { wordIndex: 0, mode: 'recall' },
       { wordIndex: 0, mode: 'dictation' }
+    ])
+
+    const restoredLater = rebuildCardsForExamToggle({
+      cards: [
+        { wordIndex: 0, mode: 'follow' },
+        { wordIndex: 0, mode: 'recall' },
+        { wordIndex: 1, mode: 'follow' }
+      ],
+      cardIndex: 1,
+      mode: 'recall',
+      examRecall: true,
+      examDictation: true,
+      words: [{ writeScore: 85 }, { writeScore: 85 }],
+      activeMode: 'recall'
+    })
+    expect(restoredLater).toEqual([
+      { wordIndex: 0, mode: 'follow' },
+      { wordIndex: 0, mode: 'recall' },
+      { wordIndex: 1, mode: 'follow' },
+      { wordIndex: 1, mode: 'recall' }
     ])
   })
 

@@ -65,6 +65,8 @@ export function pickSmartQueue(candidates: SmartQueueCandidate[], options: Smart
 
   const take = (candidate: SmartQueueCandidate): boolean => {
     if (used.has(candidate.id)) return false
+    // 新词额度是硬上限：任何循环（含补救/薄弱补位）都不能绕过。
+    if (candidate.isNew && newTaken >= dailyNewRemaining) return false
     const isLeech = candidate.lapses >= leechLapses
     if (isLeech && leeches >= leechCap) return false
     used.add(candidate.id)
@@ -82,7 +84,7 @@ export function pickSmartQueue(candidates: SmartQueueCandidate[], options: Smart
 
   for (const candidate of sorted) {
     if (selected.length >= weakTarget) break
-    if (candidate.recentWrong) continue
+    if (candidate.recentWrong || candidate.isNew) continue
     if (!candidate.due && !candidate.weak) continue
     take(candidate)
   }
@@ -96,7 +98,7 @@ export function pickSmartQueue(candidates: SmartQueueCandidate[], options: Smart
   // 新词额度用完仍不满时，只补到期或不稳的词。最近错词停在前面的两成，没到期的熟词不补。
   for (const candidate of sorted) {
     if (selected.length >= count) break
-    if (candidate.recentWrong) continue
+    if (candidate.recentWrong || candidate.isNew) continue
     if (!candidate.due && !candidate.weak) continue
     take(candidate)
   }

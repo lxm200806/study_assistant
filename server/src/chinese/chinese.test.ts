@@ -74,6 +74,28 @@ describe('chinese sm2', () => {
     expect(isMastered({ n: 5, interval: 6 })).toBe(true)
     expect(isMastered({ n: 3, interval: 21 })).toBe(true)
   })
+
+  it('placement pass jumps straight to a 21-day interval', () => {
+    const first = schedule(null, 5, '2026-01-01', true)
+    expect(first).toMatchObject({
+      n: 4,
+      ef: 2.5,
+      interval: 21,
+      due: addDays('2026-01-01', 21),
+      lapses: 0,
+      last: '2026-01-01'
+    })
+
+    const existing = schedule({ n: 2, ef: 2.3, interval: 6, lapses: 1 }, 5, '2026-03-01', true)
+    expect(existing).toMatchObject({
+      n: 4,
+      ef: 2.3,
+      interval: 21,
+      due: addDays('2026-03-01', 21),
+      lapses: 1,
+      last: '2026-03-01'
+    })
+  })
 })
 
 describe('chinese study modes', () => {
@@ -164,6 +186,31 @@ describe('chinese cards', () => {
     const rows = [{ id: 'new', kind: 'poem', question_type: 'recite', answer: '床前明月光，疑是地上霜。' }]
     expect(planTodayGroups(rows, new Set(), '2026-01-01', 5, 20, 0).cards).toBe(0)
     expect(planTodayGroups(rows, new Set(), '2026-01-01', 5, 20, 5).cards).toBe(1)
+  })
+
+  it('does not give new cards the full budget again after reviews use it up', () => {
+    const planned = planTodayGroups(
+      [
+        {
+          id: 'review',
+          kind: 'zi',
+          question_type: 'dictation',
+          answer: '旧',
+          energy: 24,
+          last: '2026-01-01',
+          due: '2026-01-02'
+        },
+        { id: 'new', kind: 'zi', question_type: 'dictation', answer: '新', energy: 1 }
+      ],
+      new Set(),
+      '2026-01-02',
+      5,
+      0,
+      0
+    )
+    expect(planned.groups.map(group => group.role)).toEqual(['review'])
+    expect(planned.newEnergy).toBe(0)
+    expect(planned.reviewEnergy).toBe(24)
   })
 
   it('serializes recognizable knowledge points and minute estimates', () => {
@@ -360,6 +407,7 @@ describe('chinese filter mode', () => {
     const pass = reviewOutcome('filter', { quality: 5, correct: true }, false)
     expect(pass.update_sm2).toBe(true)
     expect(pass.quality).toBe(5)
+    expect(pass.placement).toBe(true)
   })
 })
 

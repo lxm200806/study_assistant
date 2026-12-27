@@ -41,7 +41,15 @@ export function addDays(dayText: string, dayCount: number): string {
   return formatDay(parsed)
 }
 
-export function schedule(state: Partial<Sm2State> | null | undefined, quality: number, today?: string): Sm2State {
+export const PLACEMENT_INTERVAL_DAYS = 21
+export const PLACEMENT_REPS = 4
+
+export function schedule(
+  state: Partial<Sm2State> | null | undefined,
+  quality: number,
+  today?: string,
+  placement = false
+): Sm2State {
   const safeToday = today || todayText()
   const prev = state && typeof state === 'object' ? state : {}
   let n = Number(prev.n || 0)
@@ -50,6 +58,18 @@ export function schedule(state: Partial<Sm2State> | null | undefined, quality: n
   let lapses = Number(prev.lapses || 0)
   let score = Number(quality)
   if (!Number.isFinite(score)) score = 0
+
+  // 快速筛选判定为「已经认识」：直接进入长间隔抽查，不占用 1 天/6 天学习阶梯。
+  if (placement) {
+    return {
+      n: PLACEMENT_REPS,
+      ef: Math.round((Number.isFinite(ef) && ef > 0 ? ef : 2.5) * 100) / 100,
+      interval: PLACEMENT_INTERVAL_DAYS,
+      due: addDays(safeToday, PLACEMENT_INTERVAL_DAYS),
+      lapses: Math.max(0, Math.floor(lapses)),
+      last: safeToday
+    }
+  }
 
   if (score < 3) {
     n = 0

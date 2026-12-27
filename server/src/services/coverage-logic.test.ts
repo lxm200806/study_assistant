@@ -105,11 +105,25 @@ describe('coverage logic', () => {
     const dueStat = stat({ wordId: 'w', due: new Date('2026-12-20T00:00:00Z') })
     const statsMap = new Map([['w', [dueStat]]])
     expect(computeCoverageScore('w', statsMap, agg(true, 2), false, 'weak', 'reading', now)).toBe(
-      computeWeakPriorityScore(buildFsrsFieldsFromStat(dueStat, now))
+      computeWeakPriorityScore(buildFsrsFieldsFromStat(dueStat, now), now)
     )
     expect(
       computeCoverageScore('w', statsMap, agg(true, 2), false, 'coverage', 'reading', now)
     ).toBeGreaterThan(0)
+
+    const reviewStat = stat({
+      wordId: 'w',
+      due: new Date('2026-12-20T00:00:00Z'),
+      stability: 5,
+      reps: 2,
+      fsrsState: 'Review',
+      lastReview: new Date('2026-12-15T00:00:00Z'),
+      retrievability: 0.4
+    })
+    const fixedMap = new Map([['w', [reviewStat]]])
+    expect(computeCoverageScore('w', fixedMap, agg(true, 2), false, 'coverage', 'reading', now)).toBe(
+      computeWeakPriorityScore(buildFsrsFieldsFromStat(reviewStat, now), now)
+    )
   })
 
   it('adds smart urgency deterministically per day and boosts due/new words', () => {

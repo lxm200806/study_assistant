@@ -417,7 +417,7 @@ export function planTodayGroups(
     freshPool,
     'new',
     newPerDay,
-    remainingEnergy || available,
+    remainingEnergy,
     entry => pickEntryCards(entry.rows, INTRO_TYPES, entry.kind === 'idiom' ? 2 : 1)
   )
   return wrapToday([...reviews.sessions, ...news.sessions], news.energy, reviews.energy, {

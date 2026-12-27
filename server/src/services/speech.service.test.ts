@@ -1,5 +1,5 @@
-import { describe, it, expect } from 'vitest'
-import { computeSpeechScore, normalizeSpeechText } from './speech.service'
+import { afterEach, describe, it, expect } from 'vitest'
+import { computeSpeechScore, getPassThreshold, normalizeSpeechText } from './speech.service'
 
 describe('normalizeSpeechText', () => {
   it('lowercases and strips punctuation', () => {
@@ -26,5 +26,24 @@ describe('computeSpeechScore', () => {
     const ref = 'I am afraid of traffic'
     const trans = 'i am afraid of the traffic'
     expect(computeSpeechScore(ref, trans)).toBeGreaterThanOrEqual(85)
+  })
+})
+
+describe('speech pass threshold', () => {
+  const original = process.env.SPEECH_PASS_THRESHOLD
+  afterEach(() => {
+    if (original == null) delete process.env.SPEECH_PASS_THRESHOLD
+    else process.env.SPEECH_PASS_THRESHOLD = original
+  })
+
+  it('falls back to 70 for invalid config and clamps to 0..100', () => {
+    process.env.SPEECH_PASS_THRESHOLD = 'abc'
+    expect(getPassThreshold()).toBe(70)
+    process.env.SPEECH_PASS_THRESHOLD = '120'
+    expect(getPassThreshold()).toBe(100)
+    process.env.SPEECH_PASS_THRESHOLD = '-5'
+    expect(getPassThreshold()).toBe(0)
+    process.env.SPEECH_PASS_THRESHOLD = '55'
+    expect(getPassThreshold()).toBe(55)
   })
 })

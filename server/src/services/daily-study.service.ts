@@ -5,35 +5,49 @@ import { runSerializable } from '../prisma/tx'
 import type { Prisma } from '@prisma/client'
 import { getWordScoreSummary } from './word-score.service'
 
+async function streakFromPreviousDay(
+  tx: Prisma.TransactionClient,
+  userId: string,
+  today: string
+): Promise<number> {
+  const yesterday = addDaysToKey(today, -1)
+  const prev = await tx.dailyStudyLog.findUnique({
+    where: { learnerId_date: { learnerId: userId, date: yesterday } }
+  })
+  const hadStudy = prev != null && prev.wordCount + prev.phraseCount > 0
+  return hadStudy && prev ? prev.streak + 1 : 1
+}
+
 /** 在调用方事务内累加当日学习量；单词和短语分开累计。 */
 export async function recordDailyStudyInTx(
   tx: Prisma.TransactionClient,
   userId: string,
   wordCount: number,
-  phraseCount = 0
+  phraseCount = 0,
+  now: Date = new Date()
 ) {
-  const today = todayKey()
+  const today = todayKey(now)
   const existing = await tx.dailyStudyLog.findUnique({
     where: { learnerId_date: { learnerId: userId, date: today } }
   })
 
   if (existing) {
+    const hasStudyAfter = existing.wordCount + existing.phraseCount + wordCount + phraseCount > 0
+    // 当天行可能先被计时/知语分快照以 streak=0 建出来；首次真正学词时补算连续天数。
+    const streak = hasStudyAfter && existing.streak <= 0
+      ? await streakFromPreviousDay(tx, userId, today)
+      : undefined
     return tx.dailyStudyLog.update({
       where: { learnerId_date: { learnerId: userId, date: today } },
       data: {
         wordCount: { increment: wordCount },
-        phraseCount: { increment: phraseCount }
+        phraseCount: { increment: phraseCount },
+        ...(streak != null ? { streak } : {})
       }
     })
   }
 
-  const yesterday = addDaysToKey(today, -1)
-  const prev = await tx.dailyStudyLog.findUnique({
-    where: { learnerId_date: { learnerId: userId, date: yesterday } }
-  })
-
-  const hadStudy = prev != null && prev.wordCount + prev.phraseCount > 0
-  const streak = hadStudy && prev ? prev.streak + 1 : 1
+  const streak = await streakFromPreviousDay(tx, userId, today)
 
   return tx.dailyStudyLog.create({
     data: { learnerId: userId, date: today, wordCount, phraseCount, streak }

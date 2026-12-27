@@ -40,13 +40,13 @@ export function computeCoverageScore(
 
   if (mode === 'weak' || mode === 'review') {
     if (typeStat) {
-      return computeWeakPriorityScore(buildFsrsFieldsFromStat(typeStat, now))
+      return computeWeakPriorityScore(buildFsrsFieldsFromStat(typeStat, now), now)
     }
     if (!aggregated.practiced) return 500
-    return getPriorityScore(aggregated, inCycle)
+    return getPriorityScore(aggregated, inCycle, undefined, now)
   }
 
-  return getPriorityScore(aggregated, inCycle, typeStat)
+  return getPriorityScore(aggregated, inCycle, typeStat, now)
 }
 
 /** 智能组卷的紧迫度权重，全部按“小时 / 记忆保持率 / 新词”解释，避免不可读的魔法数。 */
@@ -83,7 +83,7 @@ export function computeSmartCoverageScore(
   const weakBonus = fsrs && getWeakReason(fsrs, now) ? SMART_WEAK_BONUS : 0
   const lapsePenalty = fsrs ? Math.min(SMART_LAPSE_CAP, fsrs.lapses * SMART_LAPSE_WEIGHT) : 0
 
-  let score = getPriorityScore(aggregated, inCycle, typeStat)
+  let score = getPriorityScore(aggregated, inCycle, typeStat, now)
 
   if (due) {
     score += SMART_DUE_BASE + overdueUrgency

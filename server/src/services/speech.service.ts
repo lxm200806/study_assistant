@@ -5,8 +5,14 @@ import { getBillingUser } from './billing-user'
 import { consumeQuota, refundQuota } from '../entitlements/entitlement.service'
 import { PERMISSIONS } from '../entitlements/permissions'
 
+const DEFAULT_PASS_THRESHOLD = 70
+
 function passThreshold(): number {
-  return Number(process.env.SPEECH_PASS_THRESHOLD || 70)
+  const raw = process.env.SPEECH_PASS_THRESHOLD
+  if (raw == null || raw.trim() === '') return DEFAULT_PASS_THRESHOLD
+  const value = Number(raw)
+  if (!Number.isFinite(value)) return DEFAULT_PASS_THRESHOLD
+  return Math.max(0, Math.min(100, value))
 }
 
 export interface TranscribeResult {

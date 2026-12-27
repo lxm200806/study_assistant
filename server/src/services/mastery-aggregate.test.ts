@@ -86,5 +86,28 @@ describe('skillSnapshot / aggregation', () => {
     expect(aggregated.get('missing')?.practiced).toBe(false)
     expect(aggregated.get('missing')?.skillLabel).toBe('未练习')
   })
+
+  it('keeps a real primary state at retrievability 1 and the earliest due across skills', () => {
+    const aggregated = aggregateWordMastery([
+      stat({
+        type: 'reading',
+        mastery: 5,
+        retrievability: 1,
+        fsrsState: 'Review',
+        due: new Date('2027-01-10T00:00:00Z')
+      }),
+      stat({
+        type: 'writing',
+        mastery: 2,
+        retrievability: 1,
+        fsrsState: 'Learning',
+        due: new Date('2026-12-30T00:00:00Z')
+      })
+    ])
+
+    expect(aggregated?.retrievability).toBe(1)
+    expect(aggregated?.fsrsState).toBe('Review')
+    expect(aggregated?.due).toEqual(new Date('2026-12-30T00:00:00Z'))
+  })
 })
 

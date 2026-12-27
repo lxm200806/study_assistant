@@ -8,6 +8,8 @@
 
 一句话：调度看 FSRS，理解看分数。分数不参与 FSRS 的间隔计算。
 
+> 详细设计、边界条件、数据流与审计结论见 [`doc/algorithms/03-word-score.md`](algorithms/03-word-score.md)；本文保留快速规则说明。
+
 ## 终身掌握分（0–99）
 
 每个 `learner × word × skill` 独立维护 `score / score_successes / wrong_streak / wrong_streak_high`。
@@ -151,8 +153,9 @@ overall = round(writeScore × 0.6 + recognizeEff × 0.4)
 }
 ```
 
-- 总计分 = 所有已学单词综合分的平均值，体现单词综合能力；
-- 今日分 = 今天练过的单词今日分的平均值，体现今天的学习情况；
+- `summary.totalScore`（知语分）= 所有已学单词综合分的**总和**（`getWordScoreSummary` 对 `WordScore.practiced=true` 的 `score` 求和）；每日轨迹的 `zhiyuScore` 与学习历史的 `practiceScore` 也是求和口径；
+- `summary.todayScore` = 今天有练习的单词今日分的**总和**（`todayDate === 当天` 的 `todayScore` 求和）；
+- 图谱接口的 `scoreSummary` 使用**平均值**口径（`graph-logic.buildScoreSummary`：已学词综合分平均、今天练过词今日分平均），与知语分是两种展示口径，不要混用；
 - 总计分随每日结算更新；今日分随作答更新。
 
 ## 历史数据回填
@@ -180,4 +183,5 @@ npm run backfill:word-scores -- --learner <learnerId>
 - 快速筛选接入：`server/src/services/screen.service.ts`
 - 图鉴/词表读取：`server/src/services/graph.service.ts`
 - 回填脚本：`server/scripts/backfill-word-scores.ts`
-- 前端：`src/pages/vocabulary-map/vocabulary-map.vue`、`src/components/map/WordMasteryList.vue`
+- 快照/列表映射：`server/src/services/word-score-logic.ts`
+- 前端：`appx/pages/vocabulary-map/vocabulary-map.uvue`、`appx/pages/progress/progress.uvue`

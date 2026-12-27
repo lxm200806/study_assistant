@@ -50,6 +50,25 @@ describe('smart queue quotas', () => {
     expect(picked).toHaveLength(4)
   })
 
+  it('never lets a weak-flagged new word bypass the daily allowance', () => {
+    const candidates = [
+      ...Array.from({ length: 5 }, (_, i) =>
+        candidate({ id: `new-weak-${i}`, order: i, isNew: true, weak: true, score: 2000 - i })
+      ),
+      ...Array.from({ length: 10 }, (_, i) =>
+        candidate({ id: `weak-${i}`, order: i, weak: true, score: 100 - i })
+      )
+    ]
+
+    const none = pickSmartQueue(candidates, { count: 10, dailyNewRemaining: 0 })
+    expect(none.filter(id => id.startsWith('new-'))).toHaveLength(0)
+    expect(none).toHaveLength(10)
+
+    const one = pickSmartQueue(candidates, { count: 10, dailyNewRemaining: 1 })
+    expect(one.filter(id => id.startsWith('new-'))).toHaveLength(1)
+    expect(one).toHaveLength(10)
+  })
+
   it('limits leeches and recent wrong words', () => {
     const candidates = [
       ...Array.from({ length: 10 }, (_, i) =>

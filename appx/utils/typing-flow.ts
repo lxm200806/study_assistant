@@ -154,12 +154,12 @@ export interface ExamToggleInput {
   examRecall: boolean
   examDictation: boolean
   words: Array<{ writeScore?: number }>
-  activeMode: SpellMode
+  activeMode?: SpellMode
 }
 
 /** 切换默写 / 听写开关后重排后续步骤：过滤被关闭的模式，必要时补回被开启的模式。 */
 export function rebuildCardsForExamToggle(input: ExamToggleInput): SpellCard[] {
-  const { cards, cardIndex, mode, examRecall, examDictation, words, activeMode } = input
+  const { cards, cardIndex, mode, examRecall, examDictation, words } = input
   const done = cards.slice(0, cardIndex + 1)
   let future = cards.slice(cardIndex + 1).filter(card => {
     if (card.mode === 'recall') return examRecall
@@ -167,10 +167,16 @@ export function rebuildCardsForExamToggle(input: ExamToggleInput): SpellCard[] {
     return true
   })
   const enabled = mode === 'recall' ? examRecall : examDictation
-  if (enabled && !future.some(card => card.mode === mode) && activeMode !== mode) {
+  if (enabled) {
+    // 已完成的同模式卡（含当前卡）不能重复补；只补还没做过该模式且未来也没有的词。
+    const covered = new Set<string>()
+    for (const card of done.concat(future)) {
+      if (card.mode === mode) covered.add(String(card.wordIndex))
+    }
     const extra = words
       .map((word, wordIndex) => ({ wordIndex, mode, score: word.writeScore ?? 0 }))
       .filter(card => spellModesForScore(card.score).indexOf(mode) >= 0)
+      .filter(card => !covered.has(String(card.wordIndex)))
       .map(card => ({ wordIndex: card.wordIndex, mode: card.mode }))
     future = future.concat(extra)
   }

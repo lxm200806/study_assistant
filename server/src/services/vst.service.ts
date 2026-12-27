@@ -430,8 +430,10 @@ export async function recordVstAnswer(
   const wrongStreak = isCorrect ? 0 : session.wrongStreak + 1
   const maxQuestions =
     session.flow === 'cat' ? VST_CAT_MAX_QUESTIONS : VST_CLASSIC_QUESTIONS
+  // 连错停只属于 CAT；classic 固定答满 40 题，不能因为前两题连错提前结束。
   const finished =
-    wrongStreak >= VST_CAT_WRONG_STOP || answeredCount >= maxQuestions
+    (session.flow === 'cat' && wrongStreak >= VST_CAT_WRONG_STOP) ||
+    answeredCount >= maxQuestions
   const nextBand: VstBand | null =
     session.flow === 'cat' ? nextCatBand(question.band, isCorrect) : null
   const currentBand = nextBand ?? session.currentBand

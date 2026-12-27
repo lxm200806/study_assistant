@@ -74,7 +74,12 @@ export async function reviewPoint(courseId: string, userId: string, body: { poin
     result.correct = Boolean(outcome.correct)
     let nextState: sm2.Sm2State = { ...prevState, due: '', last: '' }
     if (outcome.update_sm2) {
-      nextState = sm2.schedule(prevState, result.quality, today)
+      nextState = sm2.schedule(
+        prevState,
+        result.quality,
+        today,
+        Boolean(outcome.placement && result.correct)
+      )
       await tx.chineseReviewState.upsert({
         where: { learnerId_courseId_pointId: { learnerId: userId, courseId, pointId: item.pointId } },
         create: {

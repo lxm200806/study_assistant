@@ -270,7 +270,8 @@ export function pickWeakestTopics(
   minWords = 2,
   limit = 3
 ): TopicCategory[] {
-  return byTopic
+  return [...byTopic]
+    .sort((a, b) => a.avgMastery - b.avgMastery)
     .filter(t => t.wordCount >= minWords)
     .slice(0, limit)
     .map(t => t.topic)

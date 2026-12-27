@@ -128,7 +128,7 @@ export function aggregateWordMastery(stats: WordStatEntry[]): AggregatedWordMast
   const byType: Partial<Record<WordType | 'recognize' | 'write', number>> = {}
   let totalPractice = 0
   let lastPractice: Date | null = null
-  let lowestRetrievability = 1
+  let lowestRetrievability = Infinity
   let earliestDue: Date | null = null
   let primaryState = 'New'
 
@@ -138,12 +138,16 @@ export function aggregateWordMastery(stats: WordStatEntry[]): AggregatedWordMast
     if (stat.lastPractice && (!lastPractice || stat.lastPractice > lastPractice)) {
       lastPractice = stat.lastPractice
     }
-    if ((stat.retrievability ?? 1) < lowestRetrievability) {
-      lowestRetrievability = stat.retrievability ?? 1
+    const retrievability = stat.retrievability ?? 1
+    if (retrievability < lowestRetrievability) {
+      lowestRetrievability = retrievability
       primaryState = stat.fsrsState ?? 'New'
-      earliestDue = stat.due ?? null
+    }
+    if (stat.due && (!earliestDue || stat.due.getTime() < earliestDue.getTime())) {
+      earliestDue = stat.due
     }
   }
+  if (!Number.isFinite(lowestRetrievability)) lowestRetrievability = 1
 
   const skill = skillSnapshot(stats)
   if (skill.recognize != null) byType.recognize = skill.recognize
@@ -195,10 +199,11 @@ export function aggregateBookWordStats(
 export function getPriorityScore(
   mastery: AggregatedWordMastery,
   inCurrentCycle: boolean,
-  typeStat?: WordStatEntry
+  typeStat?: WordStatEntry,
+  now: Date = new Date()
 ): number {
   if (typeStat) {
-    return computeWeakPriorityScore(buildFsrsFieldsFromStat(typeStat))
+    return computeWeakPriorityScore(buildFsrsFieldsFromStat(typeStat, now), now)
   }
 
   if (!mastery.practiced) return 1000

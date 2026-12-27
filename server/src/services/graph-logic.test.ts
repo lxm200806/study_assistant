@@ -241,4 +241,13 @@ describe('graph logic', () => {
     expect(pickWeakestTopics([...byTopic])).toEqual(['education', 'science', 'work'])
     expect(pickWeakestTopics([...byTopic], 3, 1)).toEqual(['science'])
   })
+
+  it('sorts weakest topics itself instead of trusting the input order', () => {
+    const unsorted = [
+      { topic: 'work', label: '工作职场', avgMastery: 4, weakCount: 0, wordCount: 2, mastered: 1 },
+      { topic: 'education', label: '教育学习', avgMastery: 2, weakCount: 1, wordCount: 2, mastered: 0 },
+      { topic: 'science', label: '科学', avgMastery: 3, weakCount: 0, wordCount: 2, mastered: 1 }
+    ] as const
+    expect(pickWeakestTopics([...unsorted])).toEqual(['education', 'science', 'work'])
+  })
 })

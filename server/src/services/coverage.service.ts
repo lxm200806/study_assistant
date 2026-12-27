@@ -294,7 +294,8 @@ export async function getSessionWords(
       aggregated.get(bv.wordId)!,
       coveredSet.has(bv.wordId),
       scoreMode,
-      trainingType
+      trainingType,
+      now
     )
   const isDueWord = (bv: (typeof bookWords)[number]) => {
     const typeStat = getTypeStat(statsMap, bv.wordId, trainingType)
