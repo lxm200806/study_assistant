@@ -1,6 +1,6 @@
 <template>
   <view :class="['page', userStore.isStudentRole ? 'appx-student-page' : '']">
-    <text v-if="loading" class="state">正在读取记录…</text>
+    <text v-if="loading" class="state">正在加载学习记录…</text>
     <template v-else>
       <view class="zhiyu-head">
         <text class="zhiyu-label">知语分</text>
@@ -171,24 +171,24 @@ const selected = computed(() => {
 })
 const zhiyuReadout = computed(() => {
   const day = selected.value
-  if (day == null) return '点一根柱子看当天知语分'
+  if (day == null) return '点击柱子查看当天知语分'
   return `${shortDate(day.date)}　${day.zhiyuScore} 分`
 })
 const wordReadout = computed(() => {
   const day = selected.value
-  if (day == null) return '点一根柱子看当天数量'
+  if (day == null) return '点击柱子查看当天新学词数'
   const phraseCount = day.phraseCount ?? 0
   const phraseText = phraseCount > 0 ? ` · 短语 ${phraseCount}` : ''
   return `${shortDate(day.date)}　${day.wordCount} 词${phraseText}`
 })
 const scoreReadout = computed(() => {
   const day = selected.value
-  if (day == null) return '点一根柱子看当天分数'
+  if (day == null) return '点击柱子查看当天得分'
   return `${shortDate(day.date)}　${day.practiceScore} 分`
 })
 const timeReadout = computed(() => {
   const day = selected.value
-  if (day == null) return '点一根柱子看当天时间'
+  if (day == null) return '点击柱子查看当天学习时间'
   return `${shortDate(day.date)}　${day.minutes} 分钟`
 })
 
@@ -219,7 +219,7 @@ onShow(async () => {
       zhiyuScore.value = '—'
     }
   } catch (_) {
-    uni.showToast({ title: '进度没读出来', icon: 'none' })
+    uni.showToast({ title: '学习记录加载失败，请稍后重试', icon: 'none' })
   } finally {
     loading.value = false
   }
@@ -340,7 +340,7 @@ onShow(async () => {
 }
 
 .bar.score {
-  background-color: var(--appx-ink, #1f1a14);
+  background-color: var(--appx-solid, #1f1a14);
 }
 
 .bar.time {

@@ -1360,6 +1360,7 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     expect(setup.status).toBe(200)
     const secret = String(setup.body.data.secret)
     expect(secret).toBeTruthy()
+    expect(String(setup.body.data.qrCodeDataUrl)).toMatch(/^data:image\/png;base64,/)
 
     const enabled = await authed(api.post('/api/auth/2fa/enable')).send({
       code: generateTotp(secret)

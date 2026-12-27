@@ -9,6 +9,9 @@ import {
   adminUserPatchBodySchema,
   adminUserSessionsQuerySchema,
   adminWechatBillBodySchema,
+  adminWechatOaConversationQuerySchema,
+  adminWechatOaMessagesQuerySchema,
+  adminWechatOaReplyBodySchema,
   feedbackCreateBodySchema
 } from './schemas'
 
@@ -87,5 +90,26 @@ describe('管理后台扩展 schema', () => {
     expect(feedbackCreateBodySchema.safeParse({ content: '' }).success).toBe(false)
     expect(adminFeedbackPatchBodySchema.safeParse({ status: 'resolved' }).success).toBe(true)
     expect(adminFeedbackPatchBodySchema.safeParse({}).success).toBe(false)
+  })
+
+  it('服务号客服消息 schema 校验 openid 与回复内容', () => {
+    expect(adminWechatOaConversationQuerySchema.safeParse({}).success).toBe(true)
+    expect(adminWechatOaConversationQuerySchema.parse({}).limit).toBe(20)
+    expect(adminWechatOaMessagesQuerySchema.safeParse({ openid: 'oUser_123456' }).success).toBe(true)
+    expect(adminWechatOaMessagesQuerySchema.safeParse({ openid: 'bad openid' }).success).toBe(false)
+    expect(adminWechatOaMessagesQuerySchema.safeParse({}).success).toBe(false)
+    expect(
+      adminWechatOaReplyBodySchema.safeParse({ openid: 'oUser_123456', content: ' 已处理 ' }).success
+    ).toBe(true)
+    expect(
+      adminWechatOaReplyBodySchema.parse({ openid: 'oUser_123456', content: ' 已处理 ' }).content
+    ).toBe('已处理')
+    expect(
+      adminWechatOaReplyBodySchema.safeParse({ openid: 'oUser_123456', content: '   ' }).success
+    ).toBe(false)
+    expect(
+      adminWechatOaReplyBodySchema.safeParse({ openid: 'oUser_123456', content: 'x'.repeat(1001) })
+        .success
+    ).toBe(false)
   })
 })

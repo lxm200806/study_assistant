@@ -73,6 +73,13 @@ const ALLOWLIST: string[] = [
   'GET /api/auth/wechat/callback',
   'POST /api/billing/wechat/notify',
   'POST /api/billing/wechat/refund-notify',
+  // 服务号消息与事件回调（微信服务器调用，XML 协议）
+  'GET /api/wechat/oa/webhook',
+  'POST /api/wechat/oa/webhook',
+  // 管理后台服务号客服消息
+  'GET /api/admin/wechat-oa/conversations',
+  'GET /api/admin/wechat-oa/messages',
+  'POST /api/admin/wechat-oa/reply',
   // stats / vocab / zhidou
   'GET /api/stats/history',
   'POST /api/stats/duration',

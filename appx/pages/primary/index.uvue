@@ -2,7 +2,7 @@
   <view :class="['container', userStore.isStudentRole ? 'appx-student-page' : '']">
     <view class="hero">
       <text class="hero-title">选择文章课本</text>
-      <text class="hero-desc">第一次请先选一册；之后从「文章练习」入口可继续。文章练习按单元顺序推进，与词汇书进度独立。</text>
+      <text class="hero-desc">选择一册课本开始练习；之后也可以从「文章练习」入口继续。文章练习按单元顺序推进，不会影响词汇书进度。</text>
     </view>
 
     <view class="filters">
@@ -44,7 +44,7 @@
     </view>
 
     <view class="bottom-space"></view>
-    <StudentNav active="article" />
+    <StudentNav active="vocab" />
   </view>
 </template>
 
@@ -164,7 +164,7 @@ function openBook(code: string): void {
   padding: 6px 12px;
   border-radius: 999px;
   background-color: var(--appx-surface-2, #ffffff);
-  color: #555555;
+  color: var(--appx-text-2, #555555);
   margin-right: 8px;
   margin-bottom: 8px;
   border-width: 1px;

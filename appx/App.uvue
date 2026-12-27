@@ -61,6 +61,8 @@
 	page {
 		/* 页面画在标题栏下面。根节点若用 100vh，会把标题栏高度再算一遍，每页都多出一截可滑空间。 */
 		min-height: calc(100vh - var(--window-top, 0px));
+		/* H5 的主题变量写在 :root（theme.ts），page 上不能重复声明默认值，否则会覆盖 :root 主题；小程序端保留默认浅色。 */
+		/* #ifndef H5 */
 		--appx-main-bg: #f4f1ea;
 		--appx-surface: #fffdf8;
 		--appx-surface-2: #ffffff;
@@ -69,12 +71,27 @@
 		--appx-text-3: #8a8175;
 		--appx-accent: #0f6e6a;
 		--appx-accent-soft: #e7f3ef;
+		--appx-on-accent: #ffffff;
+		--appx-on-accent-soft: #d9ece8;
 		--appx-border: #e0d7cb;
+		--appx-border-strong: rgba(31, 26, 20, 0.14);
+		--appx-solid: #1f1a14;
+		--appx-on-solid: #f4f1ea;
 		--appx-danger: #b91c1c;
 		--appx-danger-soft: #fdecec;
+		--appx-warning: #b45309;
+		--appx-warning-soft: #fff3e0;
+		--appx-success: #16a34a;
+		--appx-highlight: #fff1c9;
 		--appx-track: #efe7da;
 		--appx-line: #f0eee9;
-		--appx-border-strong: rgba(31, 26, 20, 0.1);
+		--appx-syllable-0: #1d4ed8;
+		--appx-syllable-1: #c2410c;
+		--appx-syllable-2: #0f6e6a;
+		--appx-syllable-3: #7c3aed;
+		--appx-syllable-4: #be185d;
+		--appx-syllable-5: #0e7490;
+		/* #endif */
 	}
 
 	page > view {

@@ -88,6 +88,7 @@
     "tts:verify": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/tts-verify.ts",
     "migrate:fsrs": "node ./node_modules/ts-node/dist/bin.js scripts/migrate-fsrs.ts",
     "seed:admin": "node ./node_modules/ts-node/dist/bin.js scripts/seed-admin.ts",
+    "wechat:oa-menu": "node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/publish-wechat-oa-menu.ts",
     "fill:meanings": "node ./node_modules/ts-node/dist/bin.js scripts/fill-missing-meanings.ts",
     "build:idioms": "node scripts/idiom-rebuild/build-pack.js",
     "audit:idioms": "node scripts/idiom-rebuild/audit-cards.js",

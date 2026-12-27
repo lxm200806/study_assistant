@@ -11,7 +11,7 @@ import {
   pickWechatPayChannel,
   wechatAuthErrorMessage
 } from '@/utils/wechat-pay'
-import { parseWechatLoginQuery } from '@/utils/wechat-auth'
+import { parseWechatLoginQuery, shouldAutoWechatLogin } from '@/utils/wechat-auth'
 
 const payParams: WechatJsapiPayParams = {
   appId: 'wx-app',
@@ -159,10 +159,20 @@ describe('wechat auth query parsing', () => {
     })
   })
 
+  it('auto triggers WeChat login only for oa=1 inside WeChat browser', () => {
+    expect(shouldAutoWechatLogin({ oa: '1' }, { isWechatBrowser: true })).toBe(true)
+    expect(shouldAutoWechatLogin({ oa: ' true ' }, { isWechatBrowser: true })).toBe(true)
+    expect(shouldAutoWechatLogin({ oa: '1' }, { isWechatBrowser: false })).toBe(false)
+    expect(shouldAutoWechatLogin({ oa: '0' }, { isWechatBrowser: true })).toBe(false)
+    expect(shouldAutoWechatLogin({ oa: 1 }, { isWechatBrowser: true })).toBe(false)
+    expect(shouldAutoWechatLogin(null, { isWechatBrowser: true })).toBe(false)
+    expect(shouldAutoWechatLogin({}, { isWechatBrowser: true })).toBe(false)
+  })
+
   it('maps known oauth error codes to friendly messages', () => {
     expect(wechatAuthErrorMessage('WECHAT_OPENID_TAKEN')).toBe('该微信已绑定其他账号')
     expect(wechatAuthErrorMessage('state_invalid')).toBe('微信授权已过期，请重试')
-    expect(wechatAuthErrorMessage('not_configured')).toBe('微信授权暂未配置')
+    expect(wechatAuthErrorMessage('not_configured')).toBe('微信授权暂不可用，请稍后重试')
     expect(wechatAuthErrorMessage('')).toBe('微信授权失败，请重试')
     expect(wechatAuthErrorMessage('已取消微信授权')).toBe('已取消微信授权')
   })

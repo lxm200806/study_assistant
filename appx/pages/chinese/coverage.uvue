@@ -65,7 +65,7 @@ onShow(async () => {
     return
   }
   if (!userStore.isChinese || !userStore.isParent) {
-    uni.showToast({ title: '请到账号里查看覆盖', icon: 'none' })
+    uni.showToast({ title: '请切换到家长账号查看全库覆盖', icon: 'none' })
     uni.reLaunch({ url: '/pages/home/home' })
     return
   }
@@ -157,7 +157,7 @@ onShow(async () => {
   margin-top: 8px;
   font-size: 13px;
   line-height: 1.5;
-  color: #434b65;
+  color: var(--appx-text-2, #434b65);
 }
 
 .ghost {

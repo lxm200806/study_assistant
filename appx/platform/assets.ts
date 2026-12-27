@@ -27,7 +27,7 @@ export async function loadJsonAsset<T>(path: string): Promise<T> {
         url,
         controller != null ? { signal: controller.signal } : undefined
       )
-      if (!response.ok) throw new Error(`资源加载失败: ${response.status}`)
+      if (!response.ok) throw new Error('资源加载失败，请稍后重试')
       return (await response.json()) as T
     } finally {
       if (timer != null) clearTimeout(timer)
@@ -35,7 +35,7 @@ export async function loadJsonAsset<T>(path: string): Promise<T> {
   }
 
   if (typeof uni === 'undefined' || typeof uni.request !== 'function') {
-    throw new Error('当前环境不支持加载远程资源')
+    throw new Error('当前版本不支持加载资源')
   }
 
   return new Promise<T>((resolve, reject) => {
@@ -45,17 +45,17 @@ export async function loadJsonAsset<T>(path: string): Promise<T> {
       timeout: 15000,
       success: (res: any) => {
         if (res.statusCode < 200 || res.statusCode >= 300) {
-          reject(new Error(`资源加载失败: ${res.statusCode}`))
+          reject(new Error('资源加载失败，请稍后重试'))
           return
         }
         try {
           const data = typeof res.data === 'string' ? JSON.parse(res.data) : res.data
           resolve(data as T)
         } catch (_) {
-          reject(new Error('资源 JSON 解析失败'))
+          reject(new Error('资源加载失败，请稍后重试'))
         }
       },
-      fail: (error: any) => reject(new Error(error?.errMsg != null ? String(error.errMsg) : '资源加载失败'))
+      fail: () => reject(new Error('资源加载失败，请稍后重试'))
     })
   })
 }

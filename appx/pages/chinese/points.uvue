@@ -1,9 +1,9 @@
 <template>
   <view class="page">
     <view class="head">
-      <text class="eyebrow">语文 · 已发布库</text>
+      <text class="eyebrow">语文 · 知识点</text>
       <text class="title">全部知识点</text>
-      <text class="desc">按类型、级别和年级浏览；组课不会自动改动已有课程。</text>
+      <text class="desc">按类型、级别和年级浏览全部知识点；组课不会改动已有课程。</text>
     </view>
 
     <view class="card">
@@ -249,7 +249,7 @@ function errorMessage(error: unknown, fallback: string): string {
 
 .chip.on {
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
 }
 
 .point-title {
@@ -273,7 +273,7 @@ function errorMessage(error: unknown, fallback: string): string {
 }
 
 .pager-btn.disabled {
-  color: #b8b2a8;
+  color: var(--appx-text-3, #b8b2a8);
 }
 
 .pager-info {

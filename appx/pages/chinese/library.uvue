@@ -3,7 +3,7 @@
     <view class="head">
       <text class="eyebrow">家长 · 语文</text>
       <text class="title">组课</text>
-      <text class="desc">按年级、类型筛选后生成课程。组课页不显示答案。</text>
+      <text class="desc">按年级、类型筛选后生成课程；学生练习时不会提前看到答案。</text>
     </view>
 
     <view class="card">
@@ -217,7 +217,7 @@ onShow(async () => {
     return
   }
   if (!userStore.isParent) {
-    uni.showToast({ title: '请到账号里组课', icon: 'none' })
+    uni.showToast({ title: '请切换到家长账号后组课', icon: 'none' })
     uni.reLaunch({ url: '/pages/home/home' })
     return
   }
@@ -291,6 +291,7 @@ function errorMessage(error: unknown, fallback: string): string {
   border-radius: 10px;
   padding: 10px 12px;
   font-size: 15px;
+  color: var(--appx-ink, #1f1a14);
 }
 
 .chips {
@@ -311,7 +312,7 @@ function errorMessage(error: unknown, fallback: string): string {
 
 .chip.on {
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
 }
 
 .muted {
@@ -333,7 +334,7 @@ function errorMessage(error: unknown, fallback: string): string {
 
 .primary {
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
 }
 
 .ghost {

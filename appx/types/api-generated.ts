@@ -7414,6 +7414,7 @@ export interface components {
             data: {
                 secret: string;
                 otpauth: string;
+                qrCodeDataUrl: string;
             };
         };
         TwoFactorToggleResponse: {

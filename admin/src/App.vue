@@ -11,6 +11,7 @@ import Operations from './Operations.vue'
 import Content from './Content.vue'
 import Audit from './Audit.vue'
 import Feedback from './Feedback.vue'
+import WechatService from './WechatService.vue'
 import Classes from './Classes.vue'
 import Config from './Config.vue'
 
@@ -24,6 +25,7 @@ type Page =
   | 'content'
   | 'audit'
   | 'feedback'
+  | 'wechat'
   | 'classes'
   | 'config'
 
@@ -56,6 +58,7 @@ const navItems: Array<{ key: Page; label: string }> = [
   { key: 'content', label: '内容资产' },
   { key: 'audit', label: '审计日志' },
   { key: 'feedback', label: '反馈工单' },
+  { key: 'wechat', label: '客服消息' },
   { key: 'classes', label: '班级' },
   { key: 'config', label: '配置' },
   { key: 'board', label: '机器状态' }
@@ -180,6 +183,7 @@ onMounted(async () => {
     <Content v-else-if="page === 'content'" @logout="logout" />
     <Audit v-else-if="page === 'audit'" @logout="logout" />
     <Feedback v-else-if="page === 'feedback'" :role="adminRole" @logout="logout" />
+    <WechatService v-else-if="page === 'wechat'" :role="adminRole" @logout="logout" />
     <Classes v-else-if="page === 'classes'" @logout="logout" />
     <Config v-else-if="page === 'config'" :role="adminRole" @logout="logout" />
 

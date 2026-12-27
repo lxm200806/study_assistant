@@ -31,7 +31,7 @@
               <text class="practice-name">认读练习</text>
               <text v-if="lastMode === 'recognition'" class="last-tag">上次</text>
             </view>
-            <text class="practice-desc">先学后测，认词义、听音辨词，按记忆曲线复习到期词。</text>
+            <text class="practice-desc">先学后测，认词义、听音辨词，按记忆曲线安排复习。</text>
           </view>
           <text class="practice-go">进入 ›</text>
         </view>
@@ -44,7 +44,7 @@
               <text class="practice-name">拼写练习</text>
               <text v-if="lastMode === 'typing'" class="last-tag">上次</text>
             </view>
-            <text class="practice-desc">键盘拼写，按拼写分走跟写、闪记、默写或听写。</text>
+            <text class="practice-desc">键盘拼写，按掌握情况安排跟写、闪记、默写或听写。</text>
           </view>
           <text class="practice-go">进入 ›</text>
         </view>
@@ -150,7 +150,7 @@ const progressText = computed(() => {
   const pct = wordTotal > 0 ? Math.round((wordPracticed / wordTotal) * 100) : 0
   const phraseText = phraseTotal > 0 ? ` · 短语 ${phrasePracticed}/${phraseTotal}` : ''
   const due = vocabStore.dueCount.dueCount
-  const dueText = due > 0 ? ` · 到期 ${due}` : ''
+  const dueText = due > 0 ? ` · 待复习 ${due}` : ''
   return `已学 ${wordPracticed}/${wordTotal} 词（${pct}%）${phraseText}${dueText}`
 })
 
@@ -260,7 +260,7 @@ function start(mode: PracticeMode): void {
   background-color: var(--appx-surface-2, #ffffff);
   border-width: 1px;
   border-style: solid;
-  border-color: rgba(31, 26, 20, 0.1);
+  border-color: var(--appx-border, #e0d7cb);
   border-radius: 14px;
 }
 
@@ -349,13 +349,13 @@ function start(mode: PracticeMode): void {
 
 .group-divider {
   height: 1px;
-  background-color: rgba(31, 26, 20, 0.08);
+  background-color: var(--appx-line, #f0eee9);
   margin: 12px 0 2px;
 }
 
 .row-divider {
   height: 1px;
-  background-color: rgba(31, 26, 20, 0.08);
+  background-color: var(--appx-line, #f0eee9);
 }
 
 .practice-row {
@@ -414,7 +414,7 @@ function start(mode: PracticeMode): void {
 }
 
 .btn.primary {
-  background-color: var(--appx-ink, #1f1a14);
-  color: #f4f1ea;
+  background-color: var(--appx-solid, #1f1a14);
+  color: var(--appx-on-solid, #f4f1ea);
 }
 </style>

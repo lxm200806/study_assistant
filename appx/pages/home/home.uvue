@@ -17,7 +17,7 @@
       <template v-if="userStore.isChinese">
         <view v-if="chineseCourses.length === 0" class="card">
           <text class="action-title">还没有语文课程</text>
-          <text class="action-desc">先由家长在账号里组课，课程会出现在这里。</text>
+          <text class="action-desc">请家长先组课，课程会出现在这里。</text>
         </view>
         <view
           v-for="course in chineseCourses"
@@ -40,7 +40,7 @@
           <view class="action-card" @tap="refreshChinese">
             <text class="action-icon">🔄</text>
             <text class="action-title">刷新课程</text>
-            <text class="action-desc">重新读取今日课程</text>
+            <text class="action-desc">重新加载今日课程</text>
           </view>
         </view>
       </template>
@@ -184,7 +184,7 @@ function errorMessage(error: unknown, fallback: string): string {
 .avatar {
   width: 44px;
   height: 44px;
-  background-color: var(--appx-ink, #1f1a14);
+  background-color: var(--appx-solid, #1f1a14);
   border-radius: 22px;
   display: flex;
   align-items: center;
@@ -194,7 +194,7 @@ function errorMessage(error: unknown, fallback: string): string {
 
 .avatar-text {
   font-size: 18px;
-  color: #f4f1ea;
+  color: var(--appx-on-solid, #f4f1ea);
   font-weight: bold;
 }
 
@@ -376,16 +376,16 @@ function errorMessage(error: unknown, fallback: string): string {
   margin-right: 10px;
   margin-bottom: 10px;
   font-size: 14px;
-  color: #555555;
+  color: var(--appx-text-2, #555555);
   border-width: 1px;
   border-style: solid;
   border-color: var(--appx-border, #e0d7cb);
 }
 
 .child-chip.active {
-  color: #ffffff;
-  background-color: var(--appx-ink, #1f1a14);
-  border-color: var(--appx-ink, #1f1a14);
+  color: var(--appx-on-solid, #ffffff);
+  background-color: var(--appx-solid, #1f1a14);
+  border-color: var(--appx-solid, #1f1a14);
 }
 
 .child-chip.add {

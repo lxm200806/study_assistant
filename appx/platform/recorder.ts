@@ -8,7 +8,7 @@ let activeAudio: any = null
 function ensureRecorder(): any {
   if (recorder != null) return recorder
   if (typeof uni === 'undefined' || typeof uni.getRecorderManager !== 'function') {
-    throw new Error('当前环境不支持录音')
+    throw new Error('当前版本不支持录音')
   }
   recorder = uni.getRecorderManager()
   recorder.onStart(() => {
@@ -28,7 +28,7 @@ function ensureRecorder(): any {
     }
   })
   recorder.onError((err: any) => {
-    const error = new Error(err?.errMsg != null ? String(err.errMsg) : '录音失败')
+    const error = new Error('录音失败，请重试')
     if (startReject != null) startReject(error)
     if (stopReject != null) stopReject(error)
     startResolve = null
@@ -53,7 +53,7 @@ export function startRecording(): Promise<void> {
         encodeBitRate: 48000
       })
     } catch (error) {
-      reject(error instanceof Error ? error : new Error('无法开始录音'))
+      reject(error instanceof Error ? error : new Error('开始录音失败，请重试'))
     }
   })
 }
@@ -66,7 +66,7 @@ export function stopRecording(): Promise<string> {
       stopReject = reject
       manager.stop()
     } catch (error) {
-      reject(error instanceof Error ? error : new Error('无法停止录音'))
+      reject(error instanceof Error ? error : new Error('停止录音失败，请重试'))
     }
   })
 }
@@ -78,7 +78,7 @@ function blobToBase64(blob: Blob): Promise<string> {
       const dataUrl = String(reader.result || '')
       resolve(dataUrl.indexOf(',') >= 0 ? dataUrl.split(',')[1] : dataUrl)
     }
-    reader.onerror = () => reject(new Error('读取录音失败'))
+    reader.onerror = () => reject(new Error('录音处理失败，请重试'))
     reader.readAsDataURL(blob)
   })
 }
@@ -86,7 +86,7 @@ function blobToBase64(blob: Blob): Promise<string> {
 export async function recordingToBase64(
   path: string
 ): Promise<{ base64: string; mimeType: string }> {
-  if (path.length === 0) throw new Error('录音文件为空')
+  if (path.length === 0) throw new Error('没有录到声音，请重新录制')
 
   try {
     const uniAny = uni as unknown as {
@@ -105,7 +105,7 @@ export async function recordingToBase64(
           filePath: path,
           encoding: 'base64',
           success: res => resolve(res.data),
-          fail: err => reject(new Error(err.errMsg || '读取录音失败'))
+          fail: () => reject(new Error('录音处理失败，请重试'))
         })
       })
       return { base64, mimeType: 'audio/mp3' }
@@ -120,7 +120,7 @@ export async function recordingToBase64(
     return { base64: await blobToBase64(blob), mimeType: blob.type || 'audio/mp3' }
   }
 
-  throw new Error('当前环境无法读取录音')
+  throw new Error('录音处理失败，请重试')
 }
 
 export function playRecording(path: string): Promise<void> {
@@ -136,11 +136,11 @@ export function playRecording(path: string): Promise<void> {
       })
       audio.onError(() => {
         stopRecordingPlayback()
-        reject(new Error('回放失败'))
+        reject(new Error('回放失败，请重试'))
       })
       audio.play()
     } catch (error) {
-      reject(error instanceof Error ? error : new Error('回放失败'))
+      reject(error instanceof Error ? error : new Error('回放失败，请重试'))
     }
   })
 }

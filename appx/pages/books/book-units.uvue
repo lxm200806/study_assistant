@@ -115,7 +115,7 @@ const isCurrent = computed(() => data.value != null && data.value.book.code === 
 function loadBook(): void {
   void (async () => {
     if (code.value.length === 0) {
-      error.value = '缺少词书编码'
+      error.value = '未能打开这本词书，请返回重试'
       return
     }
     loading.value = true
@@ -591,7 +591,7 @@ onUnload(() => {
 
 .primary {
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
 }
 
 .ghost {
@@ -733,7 +733,7 @@ onUnload(() => {
 }
 
 .word-syllable.is-letter-on {
-  background-color: #ffe9a8;
+  background-color: var(--appx-highlight, #ffe9a8);
   text-decoration-line: underline;
 }
 

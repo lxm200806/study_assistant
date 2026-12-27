@@ -88,7 +88,7 @@ import { requireChineseStudent } from '@/utils/subject'
 
 const modeOptions = [
   { id: 'learn', label: '学一学', hint: '新题＋提示' },
-  { id: 'test', label: '复习测验', hint: '只测到期' },
+  { id: 'test', label: '复习测验', hint: '只测待复习' },
   { id: 'filter', label: '快速筛选', hint: '标出会的词' },
   { id: 'recite', label: '朗读背诵', hint: '不计成绩' }
 ]
@@ -273,8 +273,8 @@ function errorMessage(error: unknown, fallback: string): string {
 }
 
 .mode-btn.active {
-  background-color: #1a2035;
-  border-color: #1a2035;
+  background-color: var(--appx-solid, #1a2035);
+  border-color: var(--appx-solid, #1a2035);
 }
 
 .mode-label {
@@ -286,7 +286,7 @@ function errorMessage(error: unknown, fallback: string): string {
 
 .mode-btn.active .mode-label,
 .mode-btn.active .mode-hint {
-  color: #f6f1e7;
+  color: var(--appx-on-solid, #f6f1e7);
 }
 
 .mode-hint {
@@ -379,6 +379,7 @@ function errorMessage(error: unknown, fallback: string): string {
   border-radius: 10px;
   padding: 10px;
   font-size: 15px;
+  color: var(--appx-ink, #1f1a14);
   margin-bottom: 8px;
 }
 
@@ -393,7 +394,7 @@ function errorMessage(error: unknown, fallback: string): string {
 
 .primary {
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
 }
 
 .ghost {

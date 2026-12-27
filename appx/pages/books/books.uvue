@@ -128,7 +128,7 @@
         </view>
       </view>
     </view>
-    <StudentNav active="books" />
+    <StudentNav active="vocab" />
   </view>
 </template>
 
@@ -487,7 +487,7 @@ onShow(async () => {
     return
   }
   if (userStore.isChinese) {
-    uni.showToast({ title: '词书页暂只支持英语', icon: 'none' })
+    uni.showToast({ title: '这里暂只支持英语词书', icon: 'none' })
   }
   vocabStore.loadSettings()
   await vocabStore.loadBooks()
@@ -496,14 +496,14 @@ onShow(async () => {
   const current = vocabStore.getCurrentBook
   if (current != null && !isBookAccessible(code, current.isFree)) {
     vocabStore.setCurrentBook('mse-ket')
-    uni.showToast({ title: '当前词书未解锁，已切回 KET', icon: 'none' })
+    uni.showToast({ title: '当前词书需要会员，已切换到免费 KET 词书', icon: 'none' })
   }
   const unitCode = vocabStore.unitBookCode
   if (unitCode.length > 0) {
     const unitBook = vocabStore.getUnitBook
     if (unitBook != null && !isBookAccessible(unitCode, unitBook.isFree)) {
       vocabStore.setUnitBook('')
-      uni.showToast({ title: '课本词书未解锁，已恢复跟刷词词书一致', icon: 'none' })
+      uni.showToast({ title: '课本词书需要会员，已恢复为当前词汇书', icon: 'none' })
     }
   }
 })
@@ -526,20 +526,20 @@ onShow(async () => {
 
 .current-label {
   font-size: 12px;
-  color: #d9ece8;
+  color: var(--appx-on-accent-soft, #d9ece8);
   margin-right: 8px;
 }
 
 .current-name {
   font-size: 19px;
   font-weight: bold;
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
   margin-right: 10px;
 }
 
 .current-meta {
   font-size: 12px;
-  color: #d9ece8;
+  color: var(--appx-on-accent-soft, #d9ece8);
 }
 
 .filters {
@@ -574,7 +574,7 @@ onShow(async () => {
   padding: 6px 12px;
   border-radius: 999px;
   background-color: var(--appx-surface-2, #ffffff);
-  color: #555555;
+  color: var(--appx-text-2, #555555);
   margin-right: 8px;
   margin-bottom: 8px;
   border-width: 1px;
@@ -668,11 +668,11 @@ onShow(async () => {
 
 .badge.on {
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
 }
 
 .badge.lock {
-  background-color: #f0eee9;
+  background-color: var(--appx-line, #f0eee9);
   color: var(--appx-text-3, #8a8175);
 }
 
@@ -693,7 +693,7 @@ onShow(async () => {
 .book-desc {
   display: block;
   font-size: 12px;
-  color: #999999;
+  color: var(--appx-text-3, #999999);
   line-height: 1.35;
   height: 48px;
   overflow: hidden;
@@ -736,7 +736,7 @@ onShow(async () => {
   flex-direction: row;
   align-items: center;
   padding: 12px;
-  background-color: #f8f6f1;
+  background-color: var(--appx-main-bg, #f8f6f1);
   border-radius: 12px;
   margin-bottom: 8px;
   border-width: 2px;
@@ -769,7 +769,7 @@ onShow(async () => {
   text-align: center;
   background-color: var(--appx-accent, #0f6e6a);
   border-radius: 11px;
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
   font-size: 12px;
 }
 
@@ -826,7 +826,7 @@ onShow(async () => {
 }
 
 .cat-item.on .cat-text {
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
   font-weight: bold;
 }
 

@@ -6,7 +6,7 @@
 
     <!-- 开始页：模式 + 出题方式 -->
     <view v-else-if="phase === 'setup'" class="setup">
-      <text class="eyebrow">词汇量测试 · VST</text>
+      <text class="eyebrow">词汇量测试</text>
       <text class="setup-title">你认识多少英语单词？</text>
       <text class="lede">在 1.2 万词里从易到难抽题，四选一选中文意思。不认识的词请点“不认识”，不要猜，结果才准。</text>
 
@@ -18,7 +18,7 @@
         </view>
         <view :class="['choice', mode === 'reading' ? 'on' : '']" @tap="pickMode('reading')">
           <text class="choice-name">阅读词汇</text>
-          <text class="choice-desc">看单词选意思，无声模式</text>
+          <text class="choice-desc">看单词选意思，不播放发音</text>
         </view>
       </view>
 
@@ -408,9 +408,9 @@ async function viewHistory(id: string): Promise<void> {
       applySession(res.data)
       return
     }
-    uni.showToast({ title: errorMessage(res.error, '读取记录失败'), icon: 'none' })
+    uni.showToast({ title: errorMessage(res.error, '加载记录失败'), icon: 'none' })
   } catch (error) {
-    uni.showToast({ title: errorMessage(unknownMessage(error), '读取记录失败'), icon: 'none' })
+    uni.showToast({ title: errorMessage(unknownMessage(error), '加载记录失败'), icon: 'none' })
   }
 }
 
@@ -505,7 +505,7 @@ async function selectOption(index: number): Promise<void> {
     const res = await vstAPI.answer(s.id, { index: q.index, optionIndex: index })
     if (res.success !== true || res.data == null) {
       // 409（进度不一致/会话已结束）→ 提示重进，onShow resume 会拉回权威状态
-      uni.showToast({ title: errorMessage(res.error, '提交失败，请重进页面'), icon: 'none' })
+      uni.showToast({ title: errorMessage(res.error, '提交失败，请退出后重新进入'), icon: 'none' })
       return
     }
     const r = res.data
@@ -537,7 +537,7 @@ async function selectOption(index: number): Promise<void> {
       void loadHistory()
     }
   } catch (error) {
-    uni.showToast({ title: errorMessage(unknownMessage(error), '提交失败，请重进页面'), icon: 'none' })
+    uni.showToast({ title: errorMessage(unknownMessage(error), '提交失败，请退出后重新进入'), icon: 'none' })
   } finally {
     submitting.value = false
   }
@@ -610,7 +610,7 @@ function confirmRestart(): void {
   if (submitting.value) return
   uni.showModal({
     title: '重新选择测试',
-    content: '当前测试进度将作废，确定重新开始吗？',
+    content: '当前测试进度不会保留，确定重新开始吗？',
     success: (res) => {
       if (res.confirm) void restart()
     }
@@ -726,7 +726,7 @@ function unknownMessage(error: unknown): string | undefined {
   line-height: 46px;
   border-radius: 999px;
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
   font-size: 16px;
 }
 
@@ -749,7 +749,7 @@ function unknownMessage(error: unknown): string | undefined {
 
 .progress-track {
   height: 6px;
-  background-color: #e7dfd2;
+  background-color: var(--appx-track, #e7dfd2);
 }
 
 .progress-fill {

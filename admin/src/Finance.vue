@@ -278,7 +278,7 @@ onMounted(() => {
       <p v-if="!canFinance" class="muted small">CSV 导出与账单导入仅超级管理员 / 财务角色可用。</p>
 
       <template v-if="data">
-        <div class="kpi-grid">
+        <div class="kpi-grid kpi-grid-5">
           <div class="kpi-card"><span>支付订单数</span><strong>{{ data.summary.paidOrders }}</strong></div>
           <div class="kpi-card ok"><span>实付金额</span><strong>{{ yuan(data.summary.paidAmountCents) }}</strong></div>
           <div class="kpi-card danger"><span>已退款（成功）</span><strong>{{ yuan(data.summary.refundedCents) }}</strong></div>

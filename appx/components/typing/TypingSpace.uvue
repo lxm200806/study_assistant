@@ -24,15 +24,15 @@ defineProps<{
 }
 
 .word-space.wrong {
-  border-bottom-color: #dc2626;
+  border-bottom-color: var(--appx-danger, #dc2626);
 }
 
 .word-space.correct {
-  border-bottom-color: #16a34a;
+  border-bottom-color: var(--appx-success, #16a34a);
 }
 
 .word-space.wait {
-  border-bottom-color: #94a3b8;
+  border-bottom-color: var(--appx-text-3, #94a3b8);
 }
 
 .word-space.wait.hide {

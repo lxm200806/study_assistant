@@ -96,7 +96,7 @@ import { enterAsGuest } from '@/utils/guest'
 import { authAPI } from '@/services/auth'
 import { isWechatBrowser } from '@/platform/wechat'
 import { openExternalUrl, removeHashQueryParams } from '@/platform/window'
-import { parseWechatLoginQuery, wechatAuthErrorMessage } from '@/utils/wechat-auth'
+import { parseWechatLoginQuery, shouldAutoWechatLogin, wechatAuthErrorMessage } from '@/utils/wechat-auth'
 import { showErrorDialog } from '@/utils/feedback'
 
 const userStore = useUserStore()
@@ -112,6 +112,7 @@ const busy = ref(false)
 const wechatLoading = ref(false)
 const wechatLoginInFlight = ref(false)
 const guestHint = ref('')
+const autoWechat = ref(false)
 
 const smsButton = computed(() => {
   if (cooldown.value >= 60) return `${Math.ceil(cooldown.value / 60)} 分钟`
@@ -183,6 +184,7 @@ onUnmounted(() => {
 })
 
 onLoad((query: Record<string, unknown>) => {
+  autoWechat.value = shouldAutoWechatLogin(query, { isWechatBrowser: isWechatBrowser() })
   const parsed = parseWechatLoginQuery(query)
   if (parsed.ticket.length === 0 && parsed.error.length === 0) return
   removeHashQueryParams(['wechatTicket', 'wechatError'])
@@ -217,7 +219,14 @@ onShow(async () => {
   busy.value = false
   wechatLoading.value = false
   const loggedIn = await userStore.checkLogin()
-  if (loggedIn) userStore.goRoles()
+  if (loggedIn) {
+    userStore.goRoles()
+    return
+  }
+  if (autoWechat.value) {
+    autoWechat.value = false
+    if (isWechatBrowser()) void handleWechatLogin()
+  }
 })
 
 async function handleWechatLogin(): Promise<void> {
@@ -227,8 +236,10 @@ async function handleWechatLogin(): Promise<void> {
   try {
     const result = await authAPI.wechatLoginUrl(mode)
     const url = result.data?.url || ''
-    if (url.length === 0) throw new Error(result.error || '微信登录未配置')
-    if (!openExternalUrl(url)) throw new Error('当前环境无法打开微信授权页')
+    if (url.length === 0) {
+      throw new Error(wechatAuthErrorMessage(result.error || '', '微信登录暂不可用，请先使用账号密码登录'))
+    }
+    if (!openExternalUrl(url)) throw new Error('无法打开微信授权页，请更换浏览器或关闭弹窗拦截后重试')
   } catch (error) {
     wechatLoading.value = false
     const message =
@@ -319,7 +330,7 @@ function showRegister(): void {
 .start {
   margin-top: 12px;
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
 }
 
 .hint {
@@ -392,7 +403,7 @@ function showRegister(): void {
   border-radius: 12px;
   font-size: 14px;
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
 }
 
 .login-hint {

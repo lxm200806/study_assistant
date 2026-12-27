@@ -27,6 +27,23 @@ function networkError(message: string): ApiError {
   return error
 }
 
+const SERVER_ERROR_MESSAGES: Record<string, string> = {
+  'Book not found': '没有找到这本词书',
+  'Word not found': '没有找到这个单词',
+  'Unit not found': '没有找到这个单元',
+  'Audio not found': '没有找到发音音频',
+  'Invalid request body': '请求内容有误，请重试',
+  'User not found': '账号不存在，请检查后重试',
+  'Username already exists': '这个用户名已被占用',
+  'Invalid credentials': '用户名或密码错误',
+  'Invalid wechat code': '微信授权已失效，请重试'
+}
+
+function friendlyServerMessage(message: string): string {
+  const text = message.trim()
+  return SERVER_ERROR_MESSAGES[text] ?? message
+}
+
 function clearLocalSession(): void {
   removeStored('accessToken')
   removeStored('refreshToken')
@@ -134,7 +151,7 @@ export async function request<T>(
 ): Promise<ApiResponse<T>> {
   const baseUrl = getApiBaseUrl()
   if (baseUrl.length === 0) {
-    throw apiError('未配置 API 地址', 0)
+    throw apiError('服务暂时不可用，请稍后重试', 0)
   }
   const token = getAuthToken()
   const requestHeaders: Record<string, string> = { 'Content-Type': 'application/json' }
@@ -160,7 +177,7 @@ export async function request<T>(
 
         const body = (res.data ?? {}) as ApiResponse<T>
         const detailMessage = extractValidationMessage(body)
-        const errMsg = detailMessage.length > 0 ? detailMessage : (body.error ?? 'Request failed')
+        const errMsg = detailMessage.length > 0 ? detailMessage : (body.error ?? '请求失败，请稍后重试')
 
         if (statusCode === 401) {
           const isCredentialCall = AUTH_CREDENTIAL_PATHS.indexOf(url) >= 0
@@ -182,29 +199,39 @@ export async function request<T>(
                 }
               }
               if (refreshFailedByNetwork) {
-                reject(networkError('Network error'))
+                reject(networkError('网络连接失败，请检查网络后重试'))
                 return
               }
             }
             promptSessionExpired()
           }
-          reject(apiError(`Unauthorized: ${errMsg}`, 401))
+          const credentialMessage =
+            isCredentialCall && errMsg !== 'Unauthorized' && errMsg !== '请求失败，请稍后重试'
+              ? friendlyServerMessage(errMsg)
+              : (isCredentialCall ? '登录失败，请检查账号或密码' : '登录已失效，请重新登录')
+          reject(apiError(credentialMessage, 401))
           return
         }
 
         if (statusCode === 403) {
           const code = body.code === 'PERMISSION_DENIED' ? 'PERMISSION_DENIED' : 'BOOK_LOCKED'
-          reject(apiError(`${code}: ${errMsg}`, 403, code))
+          const forbiddenMessage =
+            code === 'BOOK_LOCKED' || errMsg === 'BOOK_LOCKED'
+              ? '当前词书需开通会员后使用'
+              : (errMsg === 'PERMISSION_DENIED' || errMsg === '需要开通相应会员'
+                ? '需要开通相应会员'
+                : friendlyServerMessage(errMsg))
+          reject(apiError(forbiddenMessage, 403, code))
           return
         }
 
-        const error = apiError(errMsg, statusCode, body.code)
+        const error = apiError(friendlyServerMessage(errMsg), statusCode, body.code)
         const conflict = (body as { conflict?: unknown }).conflict
         if (conflict != null) error.conflict = conflict
         reject(error)
       },
-      fail: (err: any) => {
-        reject(networkError(err?.errMsg != null ? String(err.errMsg) : 'Network error'))
+      fail: () => {
+        reject(networkError('网络连接失败，请检查网络后重试'))
       }
     })
   })

@@ -156,7 +156,7 @@ function copyCode(code: string): void {
 
 async function load(): Promise<void> {
   if (groupId.value.length === 0) {
-    error.value = '缺少班级 ID'
+    error.value = '未找到班级信息，请返回重试'
     return
   }
   error.value = ''
@@ -340,6 +340,10 @@ onShow(async () => {
   border-width: 1px;
   border-style: solid;
   border-color: var(--appx-border, #e0d7cb);
+  margin-right: 0;
+}
+
+.type-btn:nth-child(odd) {
   margin-right: 8px;
 }
 
@@ -396,6 +400,7 @@ onShow(async () => {
   border-radius: 12px;
   padding-left: 12px;
   font-size: 16px;
+  color: var(--appx-ink, #1f1a14);
 }
 
 .primary,
@@ -409,7 +414,7 @@ onShow(async () => {
 
 .primary {
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
 }
 
 .ghost {
@@ -531,12 +536,15 @@ onShow(async () => {
   justify-content: center;
   align-items: center;
   z-index: 1000;
-  padding: 0 24px;
+  padding: 16px 24px;
+  box-sizing: border-box;
 }
 
 .dialog {
   width: 100%;
   max-width: 336px;
+  max-height: calc(100vh - 32px);
+  overflow-y: auto;
   background-color: var(--appx-surface-2, #ffffff);
   border-radius: 16px;
   padding: 18px;

@@ -43,6 +43,7 @@ npm run appx:compile:web   # compile-only validation for APPX Web
 npm run appx:compile:mp-weixin
 npm run appx:test          # APPX unit tests (Vitest, appx/vitest.config.ts)
 npm run dev:restart -- appx   # restart APPX (also api / admin / ops / all)
+npm run wechat:oa-menu      # 发布服务号自定义菜单（-- --dry-run 预览；-- --with-miniprogram 增加小程序入口）
 
 cd server
 npm run dev                # prisma generate + nodemon + ts-node on src/server.ts
@@ -164,7 +165,7 @@ This is the most important cross-cutting concept:
 - Express 4 does not catch rejected promises from async route handlers. Wrap them with `asyncHandler` from `server/src/utils/async-handler.ts` (or catch and call `next(error)`); unknown routes return the JSON `{ success: false, error: 'Not found', code: 'NOT_FOUND' }` envelope.
 - Routers are mounted at both `/api` and `/api/v1`; `/api` remains the compatibility surface. `POST /training/practice` and `/training/session/complete` accept an optional `Idempotency-Key` header (10 min; Redis via `REDIS_URL`, memory fallback).
 - Observability: `middleware/request-context.ts` generates or forwards `X-Request-Id`; `middleware/access-log.ts` emits JSON `http_request` records (method, path, status, duration, user/learner; skips `/health`, `/ready`, `/metrics`, `/api-docs`); `errorMiddleware` logs 4xx/5xx with request id and stack. `GET /metrics` exports Prometheus counters/histogram (optional `METRICS_TOKEN`). `server.ts` handles SIGTERM/SIGINT and disconnects Prisma. Set `SENTRY_DSN` to report 5xx to Sentry/APM (`server/src/instrument.ts`). `NODE_ENV=test` silences structured logs.
-- Public routes: `GET /api/books`, `GET /api/chinese/meta`, `GET /api/tts`, `POST /api/auth/register|login|refresh`, `GET /api/auth/wechat/url|callback`, `POST /api/auth/wechat/exchange`, `POST /api/auth/wechat` (mini-program; `WECHAT_LOGIN_STUB=true` outside production stubs a missing MP secret), plus `/`, `/health`, `/ready`. Everything else under `/api` requires a Bearer token. Web WeChat login (PC 网站应用扫码 + 微信内公众号授权) and WeChat JSAPI pay are documented in `doc/wechat-login.md` / `doc/wechat-pay.md`.
+- Public routes: `GET /api/books`, `GET /api/chinese/meta`, `GET /api/tts`, `POST /api/auth/register|login|refresh`, `GET /api/auth/wechat/url|callback`, `POST /api/auth/wechat/exchange`, `POST /api/auth/wechat` (mini-program; `WECHAT_LOGIN_STUB=true` outside production stubs a missing MP secret), `GET|POST /api/wechat/oa/webhook` (服务号消息回调，`WECHAT_OA_TOKEN` 验签，XML 明文), plus `/`, `/health`, `/ready`. Everything else under `/api` requires a Bearer token. Web WeChat login (PC 网站应用扫码 + 微信内公众号授权) and WeChat JSAPI pay are documented in `doc/wechat-login.md` / `doc/wechat-pay.md`; 服务号菜单、关注欢迎语与后台「客服消息」见 `doc/wechat-oa.md`（`npm run wechat:oa-menu` 发布菜单，`admin/` 的 `WechatService.vue` 查看并回复留言）。
 - After `listen`, startup runs `ensureAdminUser()` (env `ADMIN_USERNAME`/`ADMIN_PASSWORD`), `initVocabulary()`, `initBooks()` (sync built vocabulary JSON into DB, skipping books whose counts already match), then `seedChineseIfEmpty()`.
 
 ### English learning domain
@@ -203,7 +204,7 @@ This is the most important cross-cutting concept:
 - **Theming:** colors must come from `--pc-*` CSS variables (defaults in `appx/App.uvue`, applied by `appx/utils/theme.ts` — `APPX_THEMES`, `applyTheme`, `initTheme`). Do not hardcode `#fff`/`#000` or bypass layers; see `doc/theme-layers.md`.
 - Training and typing pages live under `appx/pages/`. Keep new pure logic in `appx/utils/` when a page file is already large.
 - Primary-school article pages (`appx/pages/primary/*`) read bundled JSON from `appx/data/primary/`; word training still goes through the API.
-- Admin web lives in `admin/` (`src/App.vue`, `Board.vue`, `Users.vue`, `Classes.vue`, `Config.vue`, `api.ts`), built with Vite (`admin/vite.config.ts`, `/api` proxied to `127.0.0.1:3005`, port 5081).
+- Admin web lives in `admin/` (`src/App.vue`, `Board.vue`, `Users.vue`, `Classes.vue`, `Config.vue`, `Feedback.vue`, `WechatService.vue`, `api.ts`), built with Vite (`admin/vite.config.ts`, `/api` proxied to `127.0.0.1:3005`, port 5081).
 
 ### Content data pipelines
 

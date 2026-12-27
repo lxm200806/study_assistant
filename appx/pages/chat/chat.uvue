@@ -1,9 +1,9 @@
 <template>
   <view class="page">
     <view class="head">
-      <text class="eyebrow">AI · 文字版</text>
+      <text class="eyebrow">AI 文字陪聊</text>
       <text class="title">AI 陪聊</text>
-      <text class="desc">文字聊天已接入流式回复；语音对话和情景角色仍待后续批次。</text>
+      <text class="desc">和 AI 自由聊天，或用当前词书里的单词完成用词挑战。</text>
     </view>
 
     <view class="mode-tabs">
@@ -82,7 +82,7 @@ function updateMessage(id: string, patch: Partial<Message>): void {
 
 function speak(text: string): void {
   if (!isTtsSupported()) {
-    uni.showToast({ title: '当前环境暂不支持发音', icon: 'none' })
+    uni.showToast({ title: '当前版本暂不支持发音', icon: 'none' })
     return
   }
   void speakTts(text).catch(() => {
@@ -118,7 +118,7 @@ function send(): void {
           })
           if (payload.remainingFree != null) quota.value = payload.remainingFree
           if (payload.usedFallback) {
-            uni.showToast({ title: '模型未连通，已使用备用回复', icon: 'none' })
+            uni.showToast({ title: 'AI 暂时无法连接，已使用备用回复', icon: 'none' })
           }
         },
         onError: message => {
@@ -222,7 +222,7 @@ function errorMessage(error: unknown, fallback: string): string {
 
 .mode-tab.on {
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
   border-color: var(--appx-accent, #0f6e6a);
 }
 
@@ -262,7 +262,7 @@ function errorMessage(error: unknown, fallback: string): string {
   border-radius: 12px;
   font-size: 14px;
   line-height: 1.5;
-  background-color: #f1ece3;
+  background-color: var(--appx-main-bg, #f1ece3);
   color: var(--appx-ink, #1f1a14);
 }
 
@@ -281,7 +281,7 @@ function errorMessage(error: unknown, fallback: string): string {
 
 .message.user .bubble {
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
 }
 
 .composer {
@@ -302,6 +302,7 @@ function errorMessage(error: unknown, fallback: string): string {
   padding-left: 14px;
   padding-right: 14px;
   font-size: 14px;
+  color: var(--appx-ink, #1f1a14);
 }
 
 .send {
@@ -311,7 +312,7 @@ function errorMessage(error: unknown, fallback: string): string {
   margin-left: 8px;
   border-radius: 999px;
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
   font-size: 14px;
 }
 </style>

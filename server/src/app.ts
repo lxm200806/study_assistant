@@ -23,6 +23,7 @@ import zhidouRoutes from './routes/zhidou.routes'
 import classRoutes from './routes/class.routes'
 import vstRoutes from './routes/vst.routes'
 import feedbackRoutes from './routes/feedback.routes'
+import wechatOaRoutes from './routes/wechat-oa.routes'
 import { getSiteAnnouncement, getSiteFeatureFlags } from './services/settings.service'
 import { requireFeatureFlag } from './middleware/feature-flag'
 import { errorMiddleware } from './middleware/error'
@@ -71,6 +72,11 @@ export function createApp() {
   app.use(accessLog())
   app.use(securityHeaders())
   app.use(cors({ origin: resolveCorsOrigin(), credentials: true }))
+  // 微信服务号消息回调使用 XML 明文（text/xml），单独按文本接收
+  app.use(
+    ['/api/wechat/oa', '/api/v1/wechat/oa'],
+    express.text({ type: ['text/xml', 'application/xml'], limit: '256kb' })
+  )
   // 语音接口需要上传 base64 音频分片；其余接口限制为 2MB，避免大包拖垮进程
   app.use(
     ['/api/speech', '/api/v1/speech'],
@@ -100,6 +106,7 @@ export function createApp() {
     app.use(`${base}/class`, classRoutes)
     app.use(`${base}/vst`, vstRoutes)
     app.use(`${base}/feedback`, feedbackRoutes)
+    app.use(`${base}/wechat/oa`, wechatOaRoutes)
     app.get(`${base}/public/site`, async (_req, res, next) => {
       try {
         const [announcement, featureFlags] = await Promise.all([

@@ -341,8 +341,8 @@ onMounted(() => {
 
   <section>
     <h2>缺词统计</h2>
-    <p class="muted">来自已同步词书的释义缺失 / 解析异常审计（对应 `npm run test:vocabulary` 的同一口径）。</p>
-    <div class="table-wrap">
+    <p class="muted">来自已同步词书的释义缺失 / 解析异常审计（对应 <code>npm run test:vocabulary</code> 的同一口径）。</p>
+    <div v-if="missingSummary.length" class="table-wrap">
       <table class="data-table compact">
         <thead>
           <tr>
@@ -378,6 +378,7 @@ onMounted(() => {
         </tbody>
       </table>
     </div>
+    <p v-else class="muted">{{ loading ? '加载中…' : '暂无缺词统计' }}</p>
   </section>
 
   <section v-if="missingBook" id="missing-words-detail">

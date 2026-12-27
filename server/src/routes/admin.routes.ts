@@ -45,6 +45,11 @@ import {
   patchAdminFeedbackHandler
 } from '../controllers/admin-feedback.controller'
 import {
+  getWechatOaConversationHandler,
+  listWechatOaConversationsHandler,
+  replyWechatOaHandler
+} from '../controllers/admin-wechat-oa.controller'
+import {
   createClassCapacityCodeHandler,
   getAdminSettingsHandler,
   getClassGroupAdminHandler,
@@ -79,6 +84,9 @@ import {
   adminUserQuerySchema,
   adminUserSessionsQuerySchema,
   adminWechatBillBodySchema,
+  adminWechatOaConversationQuerySchema,
+  adminWechatOaMessagesQuerySchema,
+  adminWechatOaReplyBodySchema,
   adminZhidouAdjustBodySchema,
   idParamsSchema,
   paymentOrderParamsSchema,
@@ -181,6 +189,25 @@ router.patch(
   validateParams(idParamsSchema),
   validateBody(adminFeedbackPatchBodySchema),
   patchAdminFeedbackHandler
+)
+
+router.get(
+  '/wechat-oa/conversations',
+  supportAdmin,
+  validateQuery(adminWechatOaConversationQuerySchema),
+  listWechatOaConversationsHandler
+)
+router.get(
+  '/wechat-oa/messages',
+  supportAdmin,
+  validateQuery(adminWechatOaMessagesQuerySchema),
+  getWechatOaConversationHandler
+)
+router.post(
+  '/wechat-oa/reply',
+  supportAdmin,
+  validateBody(adminWechatOaReplyBodySchema),
+  replyWechatOaHandler
 )
 
 router.get('/content/overview', getContentOverviewHandler)

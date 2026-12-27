@@ -193,3 +193,5 @@ POST /api/billing/orders/:id/wechat-pay { channel:'jsapi' }
 账号昵称修改走 `PUT /api/auth/profile { displayName }`（账号资料接口，与微信登录独立）。
 
 除 callback（302 跳转，登记在 `scripts/check-openapi-coverage.ts` 白名单）外，其余接口均登记在 OpenAPI 文档中。
+
+服务号菜单、关注欢迎语、消息回调与后台「客服消息」页面见 `doc/wechat-oa.md`。

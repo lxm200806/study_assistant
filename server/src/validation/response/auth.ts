@@ -68,7 +68,8 @@ export const twoFactorSetupResponseSchema = z.object({
   success: z.literal(true),
   data: z.object({
     secret: z.string(),
-    otpauth: z.string()
+    otpauth: z.string(),
+    qrCodeDataUrl: z.string()
   })
 })
 

@@ -20,7 +20,7 @@
       </view>
       <view v-if="days.length === 0" class="card">
         <text class="card-title">暂无计划</text>
-        <text class="muted">请先确认课程已组好知识点。</text>
+        <text class="muted">这门课程还没有学习内容，请先重新组课。</text>
       </view>
     </template>
 
@@ -74,7 +74,7 @@ onLoad((query: any) => {
       return
     }
     if (!userStore.isChinese || !userStore.isParent) {
-      uni.showToast({ title: '请到账号里查看计划', icon: 'none' })
+      uni.showToast({ title: '请切换到家长账号查看学习计划', icon: 'none' })
       uni.reLaunch({ url: '/pages/home/home' })
       return
     }
@@ -162,7 +162,7 @@ onLoad((query: any) => {
 .row {
   margin-top: 6px;
   font-size: 13px;
-  color: #434b65;
+  color: var(--appx-text-2, #434b65);
 }
 
 .ghost {

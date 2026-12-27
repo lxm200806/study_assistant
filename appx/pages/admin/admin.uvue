@@ -3,7 +3,7 @@
     <view class="head">
       <text class="eyebrow">管理员</text>
       <text class="title">词库问题</text>
-      <text class="desc">缺释义 / 解析错误排查 · {{ userStore.username }}</text>
+      <text class="desc">缺少释义 / 数据格式检查 · {{ userStore.username }}</text>
     </view>
 
     <view v-if="!userStore.isAdmin" class="card">
@@ -36,7 +36,7 @@
         <view class="word-top">
           <text class="word">{{ item.word }}</text>
           <text :class="['tag', item.issueType === 'parse_error' ? 'parse' : '']">
-            {{ item.issueType === 'parse_error' ? '解析错误' : '缺释义' }}
+            {{ item.issueType === 'parse_error' ? '格式错误' : '缺少释义' }}
           </text>
         </view>
         <text class="muted">{{ item.meaning || '（无释义）' }}</text>
@@ -64,8 +64,8 @@ const PAGE_SIZE = 50
 const userStore = useUserStore()
 const issueTabs = [
   { label: '全部', value: '' },
-  { label: '缺释义', value: 'missing_cn' },
-  { label: '解析错误', value: 'parse_error' }
+  { label: '缺少释义', value: 'missing_cn' },
+  { label: '格式错误', value: 'parse_error' }
 ]
 const summary = ref<MissingSummaryItem[]>([])
 const words = ref<MissingWordItem[]>([])
@@ -232,7 +232,7 @@ function errorMessage(error: unknown, fallback: string): string {
 .chip.on,
 .book-chip.on {
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
   border-color: var(--appx-accent, #0f6e6a);
 }
 
@@ -250,8 +250,8 @@ function errorMessage(error: unknown, fallback: string): string {
 
 .tag {
   font-size: 11px;
-  color: #b45309;
-  background-color: #fff3e0;
+  color: var(--appx-warning, #b45309);
+  background-color: var(--appx-warning-soft, #fff3e0);
   border-radius: 999px;
   padding: 2px 8px;
 }
@@ -275,7 +275,7 @@ function errorMessage(error: unknown, fallback: string): string {
 }
 
 .pager-btn.disabled {
-  color: #b8b2a8;
+  color: var(--appx-text-3, #b8b2a8);
 }
 
 .pager-info {
