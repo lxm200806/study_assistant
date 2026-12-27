@@ -21,7 +21,8 @@
       <button v-if="report.nextBook != null" class="learn" @tap="emit('learn', report.nextBook.code)">
         去学{{ report.nextBook.label }}词书
       </button>
-      <text class="note">分类词数按本场实际答题修正。主题只统计带主题标签的约一半单词，每类 20 题，只能看出比较明显的强弱。</text>
+      <text class="note">分类词数按本场实际答题修正。</text>
+      <text v-if="report.themes.length > 0" class="note">主题只统计带主题标签的约一半单词，每类 20 题，只能看出比较明显的强弱。</text>
     </view>
   </view>
 </template>
@@ -38,7 +39,7 @@ const sections = computed(() => [
   { title: '课本阶段词', rows: buildGroupRows(props.report.stages) },
   { title: '考试词表', rows: buildGroupRows(props.report.lists) },
   { title: '主题强弱', rows: buildGroupRows(props.report.themes) }
-])
+].filter((section) => section.rows.length > 0))
 const advice = computed(() => buildAdvice(props.report))
 </script>
 

@@ -248,7 +248,7 @@ describe('recordVstAnswer', () => {
 
     const result = await answerUntilDone()
 
-    expect(result.answeredCount).toBeGreaterThanOrEqual(60)
+    expect(result.answeredCount).toBeGreaterThanOrEqual(30)
     expect(result.answeredCount).toBeLessThanOrEqual(120)
     expect(result.nextQuestion).toBeNull()
     expect(store!.status).toBe('completed')
@@ -297,6 +297,37 @@ describe('recordVstAnswer', () => {
     expect(deep.questions.slice(0, -1).map(q => q.word)).toEqual(normalQuestions)
     expect(deep.questions.at(-1)!.theme).toBeDefined()
     expect(prismaMock.tx.trainingRecord.create).not.toHaveBeenCalled()
+  }, 60_000)
+
+  /** 全点「不认识」直到结束。 */
+  async function giveUpUntilDone() {
+    let result = await answerCurrent(() => -1)
+    while (!result.finished) result = await answerCurrent(() => -1)
+    return result
+  }
+
+  it('全都不认识的普通测试 30 题就结束，也不能接着做深度', async () => {
+    await startVstSession('learner-1', { mode: 'reading', flow: 'normal' }, rnd)
+
+    const result = await giveUpUntilDone()
+
+    expect(result.answeredCount).toBe(30)
+    expect(result.radar!.score).toBeLessThan(500)
+    await expect(
+      startVstSession('learner-1', { mode: 'reading', flow: 'deep', fromSessionId: 'sess-1' }, rnd)
+    ).rejects.toThrow('暂时不用做主题加测')
+  }, 60_000)
+
+  it('直接做深度但词汇量很低：跳过主题加测，报告只给阶段和词表', async () => {
+    await startVstSession('learner-1', { mode: 'reading', flow: 'deep' }, rnd)
+
+    const result = await giveUpUntilDone()
+
+    expect(result.answeredCount).toBe(30)
+    expect(store!.questions.some(q => q.theme)).toBe(false)
+    expect(result.radar!.deep!.themes).toEqual([])
+    expect(result.radar!.deep!.stages).toHaveLength(3)
+    expect(result.radar!.deep!.nextBook).toEqual({ code: 'zhongkao', label: '中考' })
   }, 60_000)
 
   it('只能从做完的普通测试继续深度', async () => {

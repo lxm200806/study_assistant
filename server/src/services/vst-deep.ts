@@ -117,7 +117,12 @@ const STAGES = [
   { id: '3', label: '高中课本新增' }
 ]
 
-export function buildDeepReport(pool: VstPool, answers: readonly VstAnswerInput[]): VstDeepReport {
+/** withThemes：做过主题加测才给主题结果。 */
+export function buildDeepReport(
+  pool: VstPool,
+  answers: readonly VstAnswerInput[],
+  withThemes = true
+): VstDeepReport {
   const fit = fitVocabulary(pool.words.length, answers)
   const stat = (group: { id: string; label: string }, member: (word: VstPoolWord) => boolean) =>
     groupStat(group, pool, answers, fit, member)
@@ -127,7 +132,9 @@ export function buildDeepReport(pool: VstPool, answers: readonly VstAnswerInput[
   return {
     stages: STAGES.map(stage => stat(stage, w => w.textbook === Number(stage.id))),
     lists,
-    themes: VST_THEMES.map(theme => stat({ id: theme.id, label: theme.label }, w => w.theme === theme.id)),
+    themes: withThemes
+      ? VST_THEMES.map(theme => stat({ id: theme.id, label: theme.label }, w => w.theme === theme.id))
+      : [],
     nextBook: next ? { code: next.id, label: next.label } : null
   }
 }

@@ -65,7 +65,8 @@ describe('vst report helpers', () => {
   it('buildBandRows: 按 band 升序，条形宽度就是掌握率，旧记录显示档号', () => {
     const rows = buildBandRows(radar())
     expect(rows.map(row => row.band)).toEqual([1, 2, 3, 4, 5])
-    expect(rows[0]).toMatchObject({ label: '带 1', accPct: 72, pct: 72 })
+    expect(rows[0]).toMatchObject({ label: '带 1', accPct: 72, pct: 72, meta: '8 题对 6 · 72%' })
+    expect(rows[3].meta).toBe('未出题 · 0%')
     expect(rows[3].pct).toBe(0)
   })
 
@@ -112,6 +113,7 @@ describe('vst report helpers', () => {
     expect(lines[2]).toContain('高考词表')
     expect(buildAdvice({ stages: [], lists: [], themes: [], nextBook: null })).toEqual([
       '没有发现明显的短板。',
+      '词汇量还不到 1500 词，这次没有做主题加测。',
       '各考试词表都已掌握九成以上。'
     ])
   })

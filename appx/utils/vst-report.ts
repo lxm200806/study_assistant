@@ -21,6 +21,8 @@ export interface VstBandRow {
   accPct: number
   /** 条形图宽度 */
   pct: number
+  /** 右侧说明；没出过题的段只给估计值 */
+  meta: string
 }
 
 export interface VstWrongRow {
@@ -42,7 +44,8 @@ export function buildBandRows(radar: VstRadar | null): VstBandRow[] {
         asked: item.asked,
         correct: item.correct,
         accPct,
-        pct: accPct
+        pct: accPct,
+        meta: item.asked > 0 ? `${item.asked} 题对 ${item.correct} · ${accPct}%` : `未出题 · ${accPct}%`
       }
       return row
     })
@@ -85,6 +88,7 @@ export function buildAdvice(report: VstDeepReport): string[] {
   const strong = names('strong')
   const lines: string[] = []
   lines.push(weak.length > 0 ? `短板：${weak.join('、')}，明显低于你的整体水平。` : '没有发现明显的短板。')
+  if (report.themes.length === 0) lines.push('词汇量还不到 1500 词，这次没有做主题加测。')
   if (strong.length > 0) lines.push(`长处：${strong.join('、')}，高于你的整体水平。`)
   lines.push(
     report.nextBook != null

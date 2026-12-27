@@ -26,7 +26,7 @@
       <view class="choice-row">
         <view :class="['choice', flow === 'normal' ? 'on' : '']" @tap="pickFlow('normal')">
           <text class="choice-name">普通测试</text>
-          <text class="choice-desc">测总词汇量，60～120 题</text>
+          <text class="choice-desc">测总词汇量，30～120 题</text>
         </view>
         <view :class="['choice', flow === 'deep' ? 'on' : '']" @tap="pickFlow('deep')">
           <text class="choice-name">深度测试 · 会员</text>
@@ -125,6 +125,10 @@
         <text class="deepen-text">接着做深度测试，看课本阶段、考试词表和主题强弱。已答过的题不用重做。</text>
         <button class="start deepen" :disabled="starting" @tap="continueDeep">继续做深度测试（会员）</button>
       </view>
+      <view v-else-if="needsBasics" class="band-card">
+        <text class="band-title">先打基础</text>
+        <text class="deepen-text">词汇量超过 1500 词后，深度测试的主题强弱才有参考意义。建议先选一本基础词书学起来。</text>
+      </view>
       <VstDeepReport v-if="reportRadar != null && reportRadar.deep != null" :report="reportRadar.deep" @learn="learnBook" />
       <view class="band-card">
         <text class="band-title">各难度段掌握率</text>
@@ -133,7 +137,7 @@
           <view class="band-bar-track">
             <view class="band-bar-fill" :style="{ width: row.pct + '%' }" />
           </view>
-          <text class="band-meta">{{ row.asked }} 题对 {{ row.correct }} · {{ row.accPct }}%</text>
+          <text class="band-meta">{{ row.meta }}</text>
         </view>
       </view>
 
@@ -233,7 +237,6 @@ const questionLabel = computed(() => {
   const first = session.value?.questions.findIndex((item: VstQuestionView) => item.theme != null) ?? 0
   return `主题加测 第 ${q.index - first + 1}/${totalLabel.value - first} 题`
 })
-const canDeepen = computed(() => session.value?.status === 'completed' && session.value?.flow === 'normal')
 const correctCount = computed(
   () => (session.value?.answers ?? []).filter((item: { isCorrect: boolean }) => item.isCorrect).length
 )
@@ -243,6 +246,12 @@ const reportRadar = computed<VstRadar | null>(
   () => lastResult.value?.radar ?? session.value?.radar ?? null
 )
 const reportScore = computed(() => reportRadar.value?.score ?? session.value?.score ?? 0)
+
+/** 与服务端一致：估出的词汇量不到这个数时不做主题加测。 */
+const DEEP_MIN_SCORE = 1500
+const finishedNormal = computed(() => session.value?.status === 'completed' && session.value?.flow === 'normal')
+const canDeepen = computed(() => finishedNormal.value && reportScore.value >= DEEP_MIN_SCORE)
+const needsBasics = computed(() => finishedNormal.value && reportScore.value < DEEP_MIN_SCORE)
 
 const bandRows = computed(() => buildBandRows(reportRadar.value))
 const scoreRange = computed(() => formatScoreRange(reportRadar.value))

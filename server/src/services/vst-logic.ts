@@ -20,9 +20,13 @@ export const VST_OPTION_COUNT = 4
 /** 作答时选「不认识」提交的选项下标。 */
 export const VST_DONT_KNOW = -1
 /** 估词汇量部分：答够最少题数且估计标准差不超过 VST_STOP_SD 个词就结束。 */
-export const VST_MIN_QUESTIONS = 60
+export const VST_MIN_QUESTIONS = 30
 export const VST_MAX_QUESTIONS = 120
 export const VST_STOP_SD = 400
+/** 估出的词汇量不到这个数时不做主题加测：分主题看强弱没有意义。 */
+export const VST_DEEP_MIN_SCORE = 1500
+/** 开头从易到难试探时，连续这么多层一题都没答对，就不再往更难的层试。 */
+const PROBE_STOP_LEVELS = 3
 
 /** 难度层分界（词数）。出题和报告按层走，低段分得更细。 */
 const LEVEL_EDGES = [0, 500, 1000, 1500, 2000, 3000, 4000, 5000, 6000, 7000, 8000, 9000, 10000, 11000]
@@ -228,15 +232,18 @@ export function answerProbability(k: number, outcome: VstOutcome, guess: number,
 }
 
 /**
- * 下一题出在哪一层：先每层各问一题（从易到难），
- * 之后挑「再问一题能让总词数误差降得最多」的层，题目自然集中在会与不会的分界附近。
+ * 下一题出在哪一层：先每层各问一题（从易到难，连续几层全没答对就停止试探），
+ * 之后在问过的层里挑「再问一题能让总词数误差降得最多」的层，题目自然集中在会与不会的分界附近。
  */
-function pickLevel(levels: VstLevel[], asked: number[], means: number[]): VstLevel {
+function pickLevel(levels: VstLevel[], asked: number[], correct: number[], means: number[]): VstLevel {
   const untouched = asked.indexOf(0)
-  if (untouched >= 0) return levels[untouched]
+  const tooHard =
+    untouched >= PROBE_STOP_LEVELS && correct.slice(untouched - PROBE_STOP_LEVELS, untouched).every(n => n === 0)
+  if (untouched >= 0 && !tooHard) return levels[untouched]
   let best = 0
   let bestGain = -1
   levels.forEach((level, h) => {
+    if (!asked[h]) return
     const p = Math.min(0.98, Math.max(0.02, means[h]))
     const gain = (level.size ** 2 * p * (1 - p)) / (asked[h] * (asked[h] + 1))
     if (gain > bestGain) {
@@ -308,7 +315,7 @@ export function assessVocabulary(total: number, answers: readonly VstAnswerInput
       bands
     },
     sd: weights ? Math.sqrt(Math.max(0, square - mean * mean)) : total,
-    nextLevel: pickLevel(levels, asked, means)
+    nextLevel: pickLevel(levels, asked, correct, means)
   }
 }
 /** 估词汇量部分是否够了。 */

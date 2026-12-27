@@ -115,6 +115,33 @@ describe('difficulty levels', () => {
   })
 })
 
+describe('下一题出在哪层', () => {
+  const total = 12000
+
+  /** 按服务端给的层依次作答，返回每题所在层号。 */
+  function probe(questions: number, outcomeAt: (band: number) => VstOutcome): number[] {
+    const answers: VstAnswerInput[] = []
+    const bands: number[] = []
+    for (let i = 0; i < questions; i++) {
+      const level = assessVocabulary(total, answers).nextLevel
+      bands.push(level.band)
+      answers.push({ position: level.from - 1 + i, outcome: outcomeAt(level.band) })
+    }
+    return bands
+  }
+
+  it('开头连续三层全不会就停止往难处出题', () => {
+    const bands = probe(20, () => 'unknown')
+    expect(bands.slice(0, 3)).toEqual([1, 2, 3])
+    expect(Math.max(...bands)).toBe(3)
+  })
+
+  it('还答得对就继续往难处试探', () => {
+    const bands = probe(14, () => 'correct')
+    expect(bands).toEqual(vstLevels(total).map(level => level.band))
+  })
+})
+
 describe('isEstimateDone', () => {
   it('asks at least the minimum, then stops once precise enough or at the cap', () => {
     expect(isEstimateDone(VST_MIN_QUESTIONS - 1, 0)).toBe(false)

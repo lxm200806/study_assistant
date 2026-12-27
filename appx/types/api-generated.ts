@@ -2604,7 +2604,7 @@ export interface paths {
             };
         };
         put?: never;
-        /** 开词汇量测试会话（normal 60–120 题；deep 会员，再加主题题） */
+        /** 开词汇量测试会话（normal 30–120 题；deep 会员，再加主题题） */
         post: {
             parameters: {
                 query?: never;

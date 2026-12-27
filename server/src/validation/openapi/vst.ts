@@ -17,7 +17,7 @@ export function registerVstPaths(): void {
     method: 'post',
     path: '/api/vst/sessions',
     tags: ['vst'],
-    summary: '开词汇量测试会话（normal 60–120 题；deep 会员，再加主题题）',
+    summary: '开词汇量测试会话（normal 30–120 题；deep 会员，再加主题题）',
     security: [{ bearerAuth: [] }],
     request: { body: { content: { 'application/json': { schema: startVstSessionBody } } } },
     responses: { 200: success(vstSessionResponse), 400: badRequest, 409: badRequest }

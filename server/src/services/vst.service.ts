@@ -3,6 +3,7 @@ import { loadVstPool, type VstPool } from '../data/vocabulary/vst-pool'
 import prisma from '../prisma/client'
 import {
   VST_MAX_QUESTIONS,
+  VST_DEEP_MIN_SCORE,
   VST_DONT_KNOW,
   VST_OPTION_COUNT,
   assembleQuestion,
@@ -27,7 +28,7 @@ import { VST_DEEP_QUESTIONS, buildDeepReport, nextThemeSlot } from './vst-deep'
  * - startVstSession：开会话并抽第一题，之后每答一题抽下一题；
  * - recordVstAnswer：判分 → TrainingRecord(type='vst') ＋ VocabularyStat(type='vst')
  *   轻量落库（无 FSRS 字段，复习队列按 TRAINING_TYPES 过滤不受影响）；
- *   先估词汇量（估得够准就停），深度测试再按主题加测，完成时出分类报告；
+ *   先估词汇量（估得够准就停），深度测试再按主题加测（估分太低则跳过），完成时出分类报告；
  *   做完普通测试可以接着做深度测试，已答的题带过去不重做；
  * - getVstSession：会话全量（题序 + 作答 + 估分）。
  *
@@ -202,6 +203,9 @@ async function startFromNormal(
   const source = await getVstSession(learnerId, sourceId)
   if (source.flow !== 'normal' || source.status !== 'completed') {
     throw new VstAnswerConflictError('只能从做完的普通测试继续')
+  }
+  if (source.score < VST_DEEP_MIN_SCORE) {
+    throw new VstAnswerConflictError(`词汇量不到 ${VST_DEEP_MIN_SCORE} 词，暂时不用做主题加测`)
   }
   const pool = loadVstPool()
   const next = await drawThemeQuestion(pool, source.questions, source.answers, rnd)
@@ -444,7 +448,7 @@ export async function recordVstAnswer(
   } else if (!isEstimateDone(answeredCount, sd)) {
     const usedWords = new Set(questions.map(q => q.word))
     nextQuestion = await drawQuestion(pool, nextLevel, questions.length, usedWords, rnd)
-  } else if (session.flow === 'deep') {
+  } else if (session.flow === 'deep' && radar.score >= VST_DEEP_MIN_SCORE) {
     total = answeredCount + VST_DEEP_QUESTIONS
     nextQuestion = await drawThemeQuestion(pool, questions, answers, rnd)
     finished = !nextQuestion
@@ -454,7 +458,9 @@ export async function recordVstAnswer(
   if (nextQuestion) questions.push(nextQuestion)
   const currentBand =
     nextQuestion?.band ?? levelAt(pool.words.length, pool.positions.get(question.word) ?? 0).band
-  if (finished && session.flow === 'deep') radar.deep = buildDeepReport(pool, answerInputs(pool, answers))
+  if (finished && session.flow === 'deep') {
+    radar.deep = buildDeepReport(pool, answerInputs(pool, answers), questions.some(q => q.theme))
+  }
   const status = finished ? 'completed' : 'active'
   const finishedAt = finished ? new Date() : null
   await prisma.$transaction(async tx => {
