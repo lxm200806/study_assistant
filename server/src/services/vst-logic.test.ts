@@ -37,7 +37,7 @@ const pw = (word: string, meaningZh: string, posClasses: string[]): VstPoolWord 
   meaningZh,
   posClasses,
   audio: null,
-  stage: 1,
+  textbook: null,
   theme: null,
   lists: []
 })

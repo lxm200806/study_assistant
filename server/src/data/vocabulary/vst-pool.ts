@@ -10,8 +10,9 @@ import type { WordEnrichment } from './enrichment'
  * 数据源＝enrichment 分片（runtime/english/enrichment/*.json）里带 freq 的单词（短语和无词频的不测）。
  * words 按难度从易到难排好序，下标就是难度位置：词汇量 N 约等于认识前 N 个词。
  * 难度＝词频名次与课本进度名次的平均。只按词频会把 pencil、kite 这类小学词排到几千名以后。
+ * 课本进度只认课本和中高考、四六级词表；国际分级标签里混着 plumbing 这类偏难词，不用。
  *
- * 剔除两类坏题：人名；中文释义里直接出现英文原词（等于泄题）。
+ * 剔除三类：人名；中文释义里直接出现英文原词（等于泄题）；was、cars 这类纯变形（避免重复计数）。
  */
 
 /** 深度测试的 6 类主题。「科普」含自然、科学、科技、环境、健康，动物植物归在里面。 */
@@ -45,8 +46,8 @@ export interface VstPoolWord {
   posClasses: string[]
   /** 真人音频相对路径（flat 包 wordAudio 优先，voice 包 audio.us 兜底）；null → 客户端 TTS */
   audio: string | null
-  /** 课本阶段：小学 1、初中 2、高中 3、四级 4、六级 5、其他 6 */
-  stage: number
+  /** 第一次出现在哪个课本：小学 1、初中 2、高中 3；不在课本为 null */
+  textbook: 1 | 2 | 3 | null
   /** 没有主题标签时为 null */
   theme: VstThemeId | null
   /** 收录它的考试词表 */
@@ -96,19 +97,23 @@ export function posClassesOf(pos: string[] | undefined): string[] {
   return out.length ? out : ['other']
 }
 
-/** 课本进度：小学 1、初中 2、高中 3、四级 4、六级 5、其余 6；取词出现过的最早阶段。 */
-export function curriculumStage(levels: string[] | undefined): number {
-  let stage = 6
-  for (const level of levels || []) {
-    if (level.startsWith('小学') || level === 'A1') stage = Math.min(stage, 1)
-    else if (level.startsWith('初中') || level === 'A2') stage = Math.min(stage, 2)
-    else if (level.startsWith('高中') || level === 'B1') stage = Math.min(stage, 3)
-    else if (level === 'CET-4' || level === 'B2') stage = Math.min(stage, 4)
-    else if (level === 'CET-6' || level === 'C1') stage = Math.min(stage, 5)
-  }
-  return stage
+export function textbookOf(levels: string[] | undefined): 1 | 2 | 3 | null {
+  if (levels?.some(level => level.startsWith('小学'))) return 1
+  if (levels?.some(level => level.startsWith('初中'))) return 2
+  if (levels?.some(level => level.startsWith('高中'))) return 3
+  return null
 }
 
+/** 难度排序用的课本进度：小学 1、初中/中考 2、高中/高考 3、四级 4、六级 5、其他 6。 */
+export function curriculumStage(levels: string[] | undefined, lists: string[]): number {
+  const textbook = textbookOf(levels)
+  if (textbook === 1) return 1
+  if (textbook === 2 || lists.includes('zhongkao')) return 2
+  if (textbook === 3 || lists.includes('gaokao')) return 3
+  if (lists.includes('cet4')) return 4
+  if (lists.includes('cet6')) return 5
+  return 6
+}
 const PERSON_NAME = /人名|男子名|女子名|姓氏/
 
 function themeOf(topic: string | undefined): VstThemeId | null {
@@ -118,6 +123,24 @@ function themeOf(topic: string | undefined): VstThemeId | null {
 
 interface Candidate extends VstPoolWord {
   rank: number
+  stage: number
+  lemma: string
+}
+
+const VERB_OR_DEGREE_NOTE = /过去式|过去分词|现在分词|第三人称|比较级|最高级/
+
+/** 释义的第一个义项，去掉括号说明。 */
+const headGloss = (meaning: string) => meaning.replace(/（[^）]*）|\([^)]*\)/g, '').split(/[；，,。;]/)[0].trim()
+
+/**
+ * 是不是原形的纯变形：释义写明是过去式、比较级等，或者是意思和原形一样的复数。
+ * interesting、savings、glasses 这类有自己意思的词要单独记，保留。
+ */
+function isPlainForm(item: Candidate, base: Candidate | undefined): boolean {
+  if (!base || base.word === item.word) return false
+  if (VERB_OR_DEGREE_NOTE.test(item.meaningZh)) return true
+  const plural = item.word === `${base.word}s` || item.word === `${base.word}es`
+  return plural && headGloss(item.meaningZh) === headGloss(base.meaningZh)
 }
 
 function candidateOf(word: string, entry: WordEnrichment | undefined): Candidate | null {
@@ -127,15 +150,18 @@ function candidateOf(word: string, entry: WordEnrichment | undefined): Candidate
   if (!meaningZh || PERSON_NAME.test(meaningZh)) return null
   if (word.length > 2 && meaningZh.toLowerCase().includes(word)) return null
   const rank = Number(entry.freq?.rank)
+  const lists = VST_EXAM_LISTS.map(list => list.code).filter(code => entry.bookCodes?.includes(code))
   return {
     word,
     meaningZh,
     posClasses: posClassesOf(entry.pos),
     audio: entry.pronunciation?.wordAudio || entry.audio?.us || null,
     rank: rank > 0 ? rank : Number.MAX_SAFE_INTEGER,
-    stage: curriculumStage(entry.bookLevels),
+    textbook: textbookOf(entry.bookLevels),
+    stage: curriculumStage(entry.bookLevels, lists),
+    lemma: String(entry.lemma || ''),
     theme: themeOf(entry.topic),
-    lists: VST_EXAM_LISTS.map(list => list.code).filter(code => entry.bookCodes?.includes(code))
+    lists
   }
 }
 
@@ -160,17 +186,20 @@ export function buildVstPool(dir: string): VstPool {
     }
   }
 
+  const bySpelling = new Map(candidates.map(item => [item.word, item]))
+  const counted = candidates.filter(item => !isPlainForm(item, bySpelling.get(item.lemma)))
+
   const byWord = (a: Candidate, b: Candidate) => (a.word < b.word ? -1 : 1)
   const byFrequency = (a: Candidate, b: Candidate) => a.rank - b.rank || byWord(a, b)
-  const frequencyOrder = [...candidates].sort(byFrequency)
-  const bookOrder = [...candidates].sort((a, b) => a.stage - b.stage || byFrequency(a, b))
+  const frequencyOrder = [...counted].sort(byFrequency)
+  const bookOrder = [...counted].sort((a, b) => a.stage - b.stage || byFrequency(a, b))
   const score = new Map<string, number>()
   for (const order of [frequencyOrder, bookOrder]) {
     order.forEach((item, index) => score.set(item.word, (score.get(item.word) ?? 0) + index))
   }
   const words: VstPoolWord[] = frequencyOrder
     .sort((a, b) => score.get(a.word)! - score.get(b.word)! || byFrequency(a, b))
-    .map(({ rank: _rank, ...word }) => word)
+    .map(({ rank: _rank, stage: _stage, lemma: _lemma, ...word }) => word)
 
   return { words, positions: new Map(words.map((item, index) => [item.word, index])) }
 }

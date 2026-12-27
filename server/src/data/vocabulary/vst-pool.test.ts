@@ -5,6 +5,7 @@ import {
   buildVstPool,
   clearVstPoolCache,
   curriculumStage,
+  textbookOf,
   loadVstPool,
   posClassOf,
   posClassesOf
@@ -37,17 +38,17 @@ describe('posClassOf / posClassesOf', () => {
   })
 })
 
-describe('curriculumStage', () => {
-  it('takes the earliest textbook stage a word appears in', () => {
-    expect(curriculumStage(['CET-4', '小学三上'])).toBe(1)
-    expect(curriculumStage(['高中必修一', '初中七上'])).toBe(2)
-    expect(curriculumStage(['B1'])).toBe(3)
-    expect(curriculumStage(['CET-6'])).toBe(5)
-    expect(curriculumStage(['牛津'])).toBe(6)
-    expect(curriculumStage(undefined)).toBe(6)
+describe('课本阶段', () => {
+  it('只认课本和中高考、四六级词表，不认国际分级标签', () => {
+    expect(curriculumStage(['CET-4', '小学三上'], [])).toBe(1)
+    expect(curriculumStage(['高中必修一', '初中七上'], [])).toBe(2)
+    expect(curriculumStage(['A2'], [])).toBe(6)
+    expect(curriculumStage(['B1'], ['gaokao'])).toBe(3)
+    expect(curriculumStage(undefined, ['cet6'])).toBe(5)
+    expect(textbookOf(['A2', 'B1'])).toBeNull()
+    expect(textbookOf(['高中必修二'])).toBe(3)
   })
 })
-
 describe('buildVstPool（真实分片）', () => {
   const pool = buildVstPool(ENRICHMENT_DIR)
 
@@ -74,6 +75,11 @@ describe('buildVstPool（真实分片）', () => {
     }
   })
 
+  it('drops plain inflections but keeps forms with their own meaning', () => {
+    for (const word of ['was', 'took', 'cars']) expect(pool.positions.has(word), word).toBe(false)
+    for (const word of ['interesting', 'savings', 'car', 'be']) expect(pool.positions.has(word), word).toBe(true)
+  })
+
   it('orders textbook basics early even when corpus frequency ranks them low', () => {
     const at = (word: string) => pool.positions.get(word) as number
     for (const word of ['the', 'teacher', 'apple']) expect(at(word), word).toBeLessThan(2000)
@@ -84,7 +90,7 @@ describe('buildVstPool（真实分片）', () => {
 
   it('tags each word with textbook stage, theme and exam lists', () => {
     const word = (w: string) => pool.words[pool.positions.get(w) as number]
-    expect(word('apple')).toMatchObject({ stage: 1 })
+    expect(word('apple')).toMatchObject({ textbook: 1 })
     // 动物、天文都归「科普」；只有一部分词带主题标签
     expect(word('tiger').theme).toBe('science')
     expect(word('planet').theme).toBe('science')

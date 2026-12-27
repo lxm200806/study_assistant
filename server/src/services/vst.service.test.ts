@@ -272,7 +272,7 @@ describe('recordVstAnswer', () => {
     const deep = result.radar!.deep!
     expect(deep.themes.map(t => t.label)).toEqual(['生活', '学习', '科普', '社会', '文体', '情感思维'])
     expect(deep.lists.map(l => l.label)).toEqual(['中考', 'KET', '高考', 'PET', '四级', '六级'])
-    expect(deep.stages.map(s => s.label)).toEqual(['小学', '初中新增', '高中新增'])
+    expect(deep.stages.map(s => s.label)).toEqual(['小学课本', '初中课本新增', '高中课本新增'])
     for (const group of [...deep.stages, ...deep.lists, ...deep.themes]) {
       expect(group.known).toBeGreaterThanOrEqual(0)
       expect(group.known).toBeLessThanOrEqual(group.size)

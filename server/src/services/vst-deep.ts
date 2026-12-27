@@ -110,11 +110,11 @@ function groupStat(
   }
 }
 
-/** 课本阶段按单词第一次出现算，后面阶段只含新增的词。 */
+/** 只算课本里的词；按第一次出现算，后面阶段只含新增的词。 */
 const STAGES = [
-  { id: '1', label: '小学' },
-  { id: '2', label: '初中新增' },
-  { id: '3', label: '高中新增' }
+  { id: '1', label: '小学课本' },
+  { id: '2', label: '初中课本新增' },
+  { id: '3', label: '高中课本新增' }
 ]
 
 export function buildDeepReport(pool: VstPool, answers: readonly VstAnswerInput[]): VstDeepReport {
@@ -125,7 +125,7 @@ export function buildDeepReport(pool: VstPool, answers: readonly VstAnswerInput[
   const lists = VST_EXAM_LISTS.map(list => stat({ id: list.code, label: list.label }, w => w.lists.includes(list.code)))
   const next = lists.find(list => list.size > 0 && list.known / list.size < 0.9)
   return {
-    stages: STAGES.map(stage => stat(stage, w => w.stage === Number(stage.id))),
+    stages: STAGES.map(stage => stat(stage, w => w.textbook === Number(stage.id))),
     lists,
     themes: VST_THEMES.map(theme => stat({ id: theme.id, label: theme.label }, w => w.theme === theme.id)),
     nextBook: next ? { code: next.id, label: next.label } : null
