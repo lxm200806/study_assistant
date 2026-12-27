@@ -129,12 +129,29 @@ describe('appx vocabulary store', () => {
     const store = useVocabularyStore()
     store.setCurrentBook('mse-ket')
     await store.loadSessionVocabulary(5, 'reading', 'unit', 'u1', 'pep-g3a-2024')
-    expect(learningMocks.bookSession).toHaveBeenCalledWith('pep-g3a-2024', 5, 'unit', 'reading', 'u1')
+    expect(learningMocks.bookSession).toHaveBeenCalledWith('pep-g3a-2024', 5, 'unit', 'reading', 'u1', undefined)
 
     const done = await store.completeSession(['w1'], 'pep-g3a-2024')
     expect(learningMocks.completeSession).toHaveBeenCalledWith('pep-g3a-2024', ['w1'], ['token-1'])
     expect(done.newlyCovered).toBe(2)
     expect(store.currentBookCode).toBe('mse-ket')
+  })
+
+  it('reports the daily new word limit and can ask for one more group', async () => {
+    learningMocks.bookSession
+      .mockResolvedValueOnce({ data: { words: [], progress: null, newLimitReached: true } })
+      .mockResolvedValueOnce({ data: { words: [{ id: 'w1' }], progress: null } })
+
+    const store = useVocabularyStore()
+    store.setCurrentBook('mse-ket')
+
+    await store.loadSessionVocabulary(5, 'reading', 'smart')
+    expect(store.newLimitReached).toBe(true)
+
+    const extra = await store.loadSessionVocabulary(5, 'reading', 'smart', undefined, undefined, true)
+    expect(learningMocks.bookSession).toHaveBeenLastCalledWith('mse-ket', 5, 'smart', 'reading', undefined, true)
+    expect(extra).toHaveLength(1)
+    expect(store.newLimitReached).toBe(false)
   })
 
   it('syncs the local selection to the server on first sync', async () => {

@@ -11,7 +11,13 @@ import {
   listBookSourceFiles,
   type BookManifest
 } from './book-layout'
-import { VOCABULARY_BOOK_CODES } from './index'
+import { VOCABULARY_BOOK_CODES, loadBook } from './index'
+
+describe('未归类的词书编码', () => {
+  it('读不到 JSON 时返回 undefined，不抛错', () => {
+    expect(loadBook('it-book-1')).toBeUndefined()
+  })
+})
 
 const ALLOWED_WORD_KEYS = new Set(['word', 'tags', 'senseKey', 'senseLabel'])
 

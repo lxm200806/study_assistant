@@ -1,5 +1,11 @@
 import { describe, expect, it } from 'vitest'
-import { pickSmartQueue, stableUnit, type SmartQueueCandidate } from './smart-queue'
+import {
+  DAILY_NEW_WORD_LIMIT,
+  pickSmartQueue,
+  planDailyNew,
+  stableUnit,
+  type SmartQueueCandidate
+} from './smart-queue'
 
 function candidate(partial: Partial<SmartQueueCandidate> & Pick<SmartQueueCandidate, 'id'>): SmartQueueCandidate {
   return {
@@ -108,6 +114,22 @@ describe('smart queue quotas', () => {
       candidate({ id: 'old', order: 1, due: true, dueMs: 100, score: 60 })
     ]
     expect(pickSmartQueue(candidates, { count: 1, dailyNewRemaining: 0 })).toEqual(['old'])
+  })
+
+  it('plans new words against the daily limit', () => {
+    const fresh = [{ isNew: true }]
+    const plan = (learnedToday: number, extraNew?: boolean) =>
+      planDailyNew(fresh, { count: 10, learnedToday, extraNew })
+
+    expect(plan(0)).toEqual({ dailyNewRemaining: 10, newLimitReached: false })
+    expect(plan(DAILY_NEW_WORD_LIMIT - 2)).toEqual({ dailyNewRemaining: 2, newLimitReached: false })
+    expect(plan(DAILY_NEW_WORD_LIMIT)).toEqual({ dailyNewRemaining: 0, newLimitReached: true })
+    expect(plan(DAILY_NEW_WORD_LIMIT + 10, true)).toEqual({ dailyNewRemaining: 10, newLimitReached: false })
+  })
+
+  it('does not offer another group when the book has no new words left', () => {
+    const plan = planDailyNew([{ isNew: false }], { count: 10, learnedToday: DAILY_NEW_WORD_LIMIT })
+    expect(plan.newLimitReached).toBe(false)
   })
 
   it('keeps the daily jitter stable within a day', () => {

@@ -24,6 +24,24 @@ export const SMART_NEW_RATIO = 0.3
 export const SMART_RECENT_WRONG_RATIO = 0.2
 export const SMART_LEECH_LAPSES = 3
 export const SMART_LEECH_CAP = 3
+/** 智能推荐每天最多引入的新词数，认读、拼读等各技能分开计。 */
+export const DAILY_NEW_WORD_LIMIT = 30
+
+/**
+ * 本组还能放几个新词。extraNew 是用户手动点的「再学一组」，不受当天上限限制。
+ * newLimitReached：因为上限而没给新词，且词书里还有新词可学。
+ */
+export function planDailyNew(
+  candidates: Array<Pick<SmartQueueCandidate, 'isNew'>>,
+  options: { count: number; learnedToday: number; extraNew?: boolean }
+): { dailyNewRemaining: number; newLimitReached: boolean } {
+  if (options.extraNew) return { dailyNewRemaining: options.count, newLimitReached: false }
+  const left = Math.max(0, DAILY_NEW_WORD_LIMIT - options.learnedToday)
+  return {
+    dailyNewRemaining: Math.min(options.count, left),
+    newLimitReached: left === 0 && candidates.some(candidate => candidate.isNew)
+  }
+}
 
 /** FNV-1a，给同一天同一用户同一词一个稳定的微小扰动。 */
 export function stableUnit(seed: string): number {

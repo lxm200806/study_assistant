@@ -1,6 +1,6 @@
 import prisma from '../prisma/client'
 import { WORD_TYPES, WordType } from '../types'
-import { computeDisplayMastery } from './review-engine.service'
+import { buildFsrsFieldsFromStat } from './review-engine.service'
 import { isPhraseWord } from '../utils/word-kind'
 
 export async function getVocabulary(page: number = 1, limit: number = 20) {
@@ -37,13 +37,7 @@ export async function getVocabularyStats(userId: string, type?: WordType) {
 export async function getTrainingStats(userId: string) {
   const stats = await prisma.vocabularyStat.findMany({
     where: { learnerId: userId, type: { in: WORD_TYPES } },
-    select: {
-      type: true,
-      practiceCount: true,
-      reps: true,
-      retrievability: true,
-      word: { select: { word: true } }
-    }
+    include: { word: { select: { word: true } } }
   })
 
   type TrainingStatRow = (typeof stats)[number]
@@ -60,8 +54,7 @@ export async function getTrainingStats(userId: string) {
     reading: { total: 0, mastered: 0, avgMastery: 0, phraseTotal: 0, phraseMastered: 0 },
     writing: { total: 0, mastered: 0, avgMastery: 0, phraseTotal: 0, phraseMastered: 0 }
   }
-  const masteryOf = (stat: TrainingStatRow) =>
-    computeDisplayMastery(stat.reps, stat.retrievability)
+  const masteryOf = (stat: TrainingStatRow) => buildFsrsFieldsFromStat(stat).mastery
 
   for (const key of Object.keys(result)) {
     const typeStats = stats.filter(s => s.type === key)

@@ -44,6 +44,7 @@ export interface TypingQueueData {
   scopedToBook: boolean
   bookCode?: string
   words: TypingQueueWord[]
+  newLimitReached?: boolean
 }
 
 export interface TypingAnswerData {
@@ -109,13 +110,15 @@ export const typingAPI = {
     count: number
     bookCode?: string
     mode?: string
+    extraNew?: boolean
   }): Promise<ApiResponse<TypingQueueData>> {
     return request<TypingQueueData>(
       `/typing/queue?${buildQuery({
         source: options.source,
         count: options.count,
         bookCode: options.bookCode,
-        mode: options.mode
+        mode: options.mode,
+        extraNew: options.extraNew ? '1' : undefined
       })}`,
       'GET'
     )

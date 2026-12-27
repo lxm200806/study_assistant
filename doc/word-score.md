@@ -77,13 +77,13 @@ recognizeEff = max(reading, listening, round(typingScore / 99 × 85))
 writeScore   = max(writing, typingScore)
 ```
 
-两者都有证据时：
+综合分固定按权重合成，没练过的一项按 0：
 
 ```text
 overall = round(writeScore × 0.6 + recognizeEff × 0.4)
 ```
 
-只有一项有证据时取该项。拼读满分也只能把「拼读推算的认读」推到 85，不会直接推出 90+ 的「认读掌握」。
+所以答对只会加分，只练认读最高约 40 分。今日分的合成用同一规则。拼读满分也只能把「拼读推算的认读」推到 85，不会直接推出 90+ 的「认读掌握」。
 
 ## 今日分（0–100）
 

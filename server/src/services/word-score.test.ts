@@ -175,7 +175,7 @@ describe('拼读分与综合分', () => {
     })
     expect(breakdown.typing).toBe(0)
     expect(breakdown.writePracticed).toBe(false)
-    expect(breakdown.overall).toBe(99)
+    expect(breakdown.overall).toBe(Math.round(99 * 0.4))
   })
 
   it('拼读可以带动认读，综合分按 60% 拼写 + 40% 认读', () => {
@@ -187,7 +187,7 @@ describe('拼读分与综合分', () => {
     expect(breakdown.overall).toBe(Math.round(99 * 0.6 + 85 * 0.4))
   })
 
-  it('两项都有时按权重合成，只有一项时取该项', () => {
+  it('固定按拼写 60% + 认读 40% 合成，没练的一项按 0', () => {
     expect(composeWordScore({
       reading: { score: 90, practiced: true },
       typing: { dictation: 80, practiced: true }
@@ -195,13 +195,32 @@ describe('拼读分与综合分', () => {
 
     expect(composeWordScore({
       reading: { score: 70, practiced: true }
-    }).overall).toBe(70)
+    }).overall).toBe(28)
+
+    expect(composeWordScore({
+      writing: { score: 90, practiced: true }
+    }).overall).toBe(54)
 
     expect(composeWordScore({
       typing: { recall: 85, practiced: true }
     }).overall).toBe(Math.round(85 * 0.6 + recognizeFromTypingScore(85) * 0.4))
 
     expect(composeWordScore({}).overall).toBe(0)
+  })
+
+  it('认读 90 的词再练任何拼读模式，综合分只升不降', () => {
+    const reading = { score: 90, practiced: true }
+    const before = composeWordScore({ reading }).overall
+    expect(before).toBe(36)
+
+    for (const mode of ['follow', 'self', 'recall', 'dictation'] as const) {
+      for (const score of [0, 60, 99]) {
+        const after = composeWordScore({ reading, typing: { [mode]: score, practiced: true } }).overall
+        expect(after).toBeGreaterThanOrEqual(before)
+      }
+    }
+    expect(composeWordScore({ reading, typing: { follow: 60, practiced: true } }).overall).toBe(47)
+    expect(composeWordScore({ reading, typing: { dictation: 60, practiced: true } }).overall).toBe(72)
   })
 
   it('拼读满分也不能把认读推到 90', () => {

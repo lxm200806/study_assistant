@@ -423,6 +423,26 @@ export async function settleDailyReviews(
   return runSerializable(tx => settleDailyReviewsInTx(tx, learnerId, options))
 }
 
+/**
+ * 当天第一次学的词数，用于每日新词上限。
+ * 快速筛选写的行带 settledAt，不占名额；普通新词的行不走结算，settledAt 一直为空。
+ */
+export async function countNewWordsToday(
+  learnerId: string,
+  skill: DailyReviewSkill | undefined,
+  now: Date = new Date()
+): Promise<number> {
+  return prisma.dailyWordReview.count({
+    where: {
+      learnerId,
+      date: todayKey(now),
+      wasReview: false,
+      settledAt: null,
+      ...(skill ? { skill } : {})
+    }
+  })
+}
+
 /** 当天仍需补救（最后一次没对）或已完成的词，用于智能队列去重/补救。 */
 export async function getTodayDailyReviews(
   learnerId: string,

@@ -1,8 +1,10 @@
 import fs from 'fs'
 import type { BookData, WordData } from './types'
-import { bookRuntimePath } from './book-layout'
+import { bookRuntimePath, classifyBookCode } from './book-layout'
 
 function loadBookJson(code: string): BookData | null {
+  // 数据库里可能有本地没有归类的词书，按「没有 JSON」处理，不能让书单接口整体报错。
+  if (!classifyBookCode(code)) return null
   const file = bookRuntimePath(code)
   if (!fs.existsSync(file)) return null
 

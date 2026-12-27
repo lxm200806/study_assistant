@@ -71,9 +71,10 @@ export const bookAPI = {
     count: number,
     mode: string,
     type?: string,
-    unit?: string
+    unit?: string,
+    extraNew?: boolean
   ): Promise<ApiResponse<BookSessionData>> {
-    const query = buildQuery({ count, mode, type, unit })
+    const query = buildQuery({ count, mode, type, unit, extraNew: extraNew ? '1' : undefined })
     return request<BookSessionData>(
       `/books/${encodeURIComponent(code)}/session?${query}`,
       'GET'

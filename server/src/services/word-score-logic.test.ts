@@ -144,13 +144,14 @@ describe('word score logic', () => {
       '2026-12-24'
     )
     expect(snapshot.practiced).toBe(false)
-    expect(snapshot.todayScore).toBe(50)
+    // 今日分和综合分同一套权重：只有认读时乘 40%。
+    expect(snapshot.todayScore).toBe(20)
     expect(snapshot.data).toEqual({
       score: 0,
       recognizeScore: 0,
       writeScore: 0,
       typingScore: 0,
-      todayScore: 50,
+      todayScore: 20,
       todayDate: '2026-12-24',
       practiced: false
     })

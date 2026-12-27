@@ -121,6 +121,7 @@ export interface BookSessionData {
   mode?: string
   sessionToken?: string
   unit?: SessionUnitMeta | null
+  newLimitReached?: boolean
 }
 
 export interface BookUnitMeta {

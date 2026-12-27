@@ -9,13 +9,14 @@ import {
   practicedForType,
   type WordStatEntry
 } from './mastery-aggregate.service'
-import { computeDisplayMastery } from './review-engine.service'
-import { pickSmartQueue } from './smart-queue'
+import { buildFsrsFieldsFromStat } from './review-engine.service'
+import { pickSmartQueue, planDailyNew } from './smart-queue'
 import { getBookByCode } from './book.service'
 import { loadCurriculumUnits } from '../data/vocabulary/curriculum-units'
 import { runSerializable } from '../prisma/tx'
 import { recordDailyStudyInTx } from './daily-study.service'
 import {
+  countNewWordsToday,
   getTodayDailyReviews,
   readAllowRepeat,
   sameDayRepeatRole,
@@ -103,12 +104,14 @@ async function loadUserWordStats(userId: string, wordIds: string[]): Promise<Map
   const map = new Map<string, WordStatEntry[]>()
   for (const stat of stats) {
     const list = map.get(stat.wordId) || []
+    // 记忆保持率随时间下降，按现在算，不用上次复习时存下的值。
+    const current = buildFsrsFieldsFromStat(stat)
     list.push({
       wordId: stat.wordId,
       type: stat.type as WordStatEntry['type'],
       practiceCount: stat.practiceCount,
       correctCount: stat.correctCount,
-      mastery: computeDisplayMastery(stat.reps, stat.retrievability),
+      mastery: current.mastery,
       lastPractice: stat.lastPractice,
       due: stat.due,
       stability: stat.stability,
@@ -117,7 +120,7 @@ async function loadUserWordStats(userId: string, wordIds: string[]): Promise<Map
       lapses: stat.lapses,
       fsrsState: stat.fsrsState,
       lastReview: stat.lastReview,
-      retrievability: stat.retrievability,
+      retrievability: current.retrievability,
       recentLapse: stat.recentLapse
     })
     map.set(stat.wordId, list)
@@ -132,7 +135,7 @@ export async function getSessionWords(
   mode: SessionMode = 'coverage',
   trainingType?: string,
   topic?: string,
-  opts?: { unitId?: string; excludeIds?: string[] }
+  opts?: { unitId?: string; excludeIds?: string[]; extraNew?: boolean }
 ) {
   if ((mode as string) === 'random') {
     mode = 'smart'
@@ -264,13 +267,15 @@ export async function getSessionWords(
       finishedIds,
       eligibleRepeatIds
     })
-    // 复习词最多约占一组的七成；没有到期或不稳的词时，整组都是新词。
+    // 复习词最多约占一组的七成；没有到期或不稳的词时，整组都是新词（受每日上限约束）。
     const remaining = Math.max(0, count - remedialWords.length)
+    const { dailyNewRemaining, newLimitReached } = planDailyNew(candidates, {
+      count: remaining,
+      learnedToday: await countNewWordsToday(userId, trainingType as DailyReviewSkill | undefined, now),
+      extraNew: opts?.extraNew
+    })
     const selectedIds = remaining
-      ? pickSmartQueue(candidates, {
-          count: remaining,
-          dailyNewRemaining: remaining
-        })
+      ? pickSmartQueue(candidates, { count: remaining, dailyNewRemaining })
       : []
     const selected = [
       ...remedialWords,
@@ -286,7 +291,8 @@ export async function getSessionWords(
         practiced: practicedByType(bv.wordId)
       })),
       progress: progressInfo,
-      mode
+      mode,
+      newLimitReached
     }
   }
 

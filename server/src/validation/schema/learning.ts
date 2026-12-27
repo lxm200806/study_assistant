@@ -9,7 +9,8 @@ export const bookSessionQuerySchema = z.object({
   type: wordTypeSchema.optional(),
   topic: z.string().trim().max(80).optional(),
   unit: z.string().trim().max(80).optional(),
-  exclude: z.string().max(200_000).optional()
+  exclude: z.string().max(200_000).optional(),
+  extraNew: z.enum(['0', '1', 'true', 'false']).optional()
 })
 
 export const bookMapQuerySchema = z.object({

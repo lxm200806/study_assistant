@@ -208,7 +208,8 @@ export async function getBookSessionHandler(req: Request, res: Response) {
 
     await assertBookAccess(userId, code)
     await assertCanPlay(userId)
-    const result = await getSessionWords(userId, code, count, mode, type, topic, { unitId, excludeIds })
+    const extraNew = query.extraNew === '1' || query.extraNew === 'true'
+    const result = await getSessionWords(userId, code, count, mode, type, topic, { unitId, excludeIds, extraNew })
     noteStudying(userId, 'english')
     // 词表凭证：完成会话时只接受本次下发过的词，防止客户端伪造 wordIds。
     const sessionToken = signSessionToken(

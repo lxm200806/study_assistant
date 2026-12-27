@@ -182,19 +182,15 @@ writePracticed = writing practiced || typing != null
 ### 4.3 综合分
 
 ```text
-if recognizePracticed and writePracticed:
-  overall = round(write * 0.6 + recognize * 0.4)
-else if recognizePracticed:
-  overall = recognize
-else if writePracticed:
-  overall = write
-else:
-  overall = 0
+overall = round(write * 0.6 + recognize * 0.4)      // 没练过的一项按 0
 ```
+
+固定权重，所以任何一次答对都只会让综合分持平或上升。只练认读最高约 40 分。迁移 `20261227190000_word_score_fixed_weights` 按此规则重算了已缓存的 `zy_usr_word_score.score`。
 
 所有返回字段经 `clampScore` 到 0–99。例：
 
-- 只有 reading 70 → overall 70；
+- 只有 reading 70 → overall 28；
+- reading 90，再默写答对一次（60）→ 36 升到 72；
 - 只有 recall 90 → typing 90，recognize `round(90/99*85)=77`，write 90，overall `round(90*0.6+77*0.4)=85`；
 - 只有 recall 满分 → typing 被封顶为 99，recognize 85，overall `round(99*0.6+85*0.4)=round(93.4)=93`。
 

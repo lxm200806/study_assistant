@@ -62,6 +62,23 @@ describe('review-engine', () => {
     expect(reviewed.due).toEqual(startOfDayKey(todayKey(reviewed.due!)))
   })
 
+  it('counts elapsed days from local midnight, not 08:00', () => {
+    const stat = {
+      practiceCount: 3,
+      correctCount: 3,
+      stability: 5,
+      difficulty: 5,
+      reps: 3,
+      fsrsState: 'Review',
+      lastReview: new Date('2027-01-01T20:00:00+08:00'),
+      due: new Date('2027-01-02T00:00:00+08:00')
+    }
+    const stabilityAt = (time: string) => processPractice(stat, true, new Date(time)).stability
+
+    expect(stabilityAt('2027-01-02T07:00:00+08:00')).toBe(stabilityAt('2027-01-02T09:00:00+08:00'))
+    expect(stabilityAt('2027-01-02T07:00:00+08:00')).not.toBe(stabilityAt('2027-01-01T21:00:00+08:00'))
+  })
+
   it('keeps a same-day short step at its exact time', () => {
     const now = new Date('2027-01-01T20:00:00+08:00')
     const missed = processPractice({ practiceCount: 0, correctCount: 0 }, false, now)

@@ -6,7 +6,7 @@ import {
   type Card,
   type Grade
 } from 'ts-fsrs'
-import { startOfDayKey, todayKey } from '../utils/date-key'
+import { fromAppWallClock, startOfDayKey, toAppWallClock, todayKey } from '../utils/date-key'
 
 export type MasteryStatus = 'mastered' | 'learning' | 'unfamiliar' | 'unpracticed'
 export type WeakReason = 'overdue' | 'low_retention' | 'recent_lapse'
@@ -212,6 +212,27 @@ export function getWeakReason(
 }
 
 /**
+ * ts-fsrs 按 UTC 日期数两次复习隔了几天，北京时间会变成早上 8 点换日。
+ * 换成应用时区的钟面时间再算，算完换回来。
+ */
+function scheduleNext(card: Card, now: Date, rating: Grade): Card {
+  const { card: next } = scheduler.next(
+    {
+      ...card,
+      due: toAppWallClock(card.due),
+      last_review: card.last_review ? toAppWallClock(card.last_review) : undefined
+    },
+    toAppWallClock(now),
+    rating
+  )
+  return {
+    ...next,
+    due: fromAppWallClock(next.due),
+    last_review: next.last_review ? fromAppWallClock(next.last_review) : undefined
+  }
+}
+
+/**
  * Apply an explicit FSRS grade. Used by flows that know more than a boolean
  * (e.g. screening: first-try Good, corrected Hard, failed Again).
  */
@@ -222,7 +243,7 @@ export function processPracticeWithRating(
   now: Date = new Date()
 ): FsrsStatFields {
   const card = statToCard(stat, now)
-  const { card: nextCard } = scheduler.next(card, now, rating)
+  const nextCard = scheduleNext(card, now, rating)
 
   const practiceCount = (stat.practiceCount ?? 0) + 1
   const correctCount = (stat.correctCount ?? 0) + (isCorrect ? 1 : 0)

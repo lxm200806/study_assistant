@@ -34,7 +34,7 @@ settleDailyReviews(userId, { wordIds, includeToday: true, settleOnlyFinished: tr
 
 `loadUserWordStats` 只读取 `VocabularyStat` 中 `type in ['listening','speaking','reading','writing']` 的记录（VST 的 `type='vst'` 不参与）。
 
-`WordStatEntry` 的 `mastery = computeDisplayMastery(stat.reps, stat.retrievability)`（0–5），同时保留 FSRS 原始字段。
+`WordStatEntry` 的 `mastery` 与 `retrievability` 由 `buildFsrsFieldsFromStat` 按读取时刻现算（0–5 掌握度随时间下降），不用上次复习时存下的值；同时保留其余 FSRS 原始字段。
 
 `skillSnapshot(stats)`：
 
@@ -204,9 +204,10 @@ weakTarget  = max(0, count - newQuota)
     - `recentWrong = typeStat?.recentLapse === true`；
     - `lapses = typeStat?.lapses ?? 0`；
     - `score = computeSmartCoverageScore(...)`。
-  - `pickSmartQueue(candidates, { count: remaining, dailyNewRemaining: remaining })`，其中 `remaining = count - remedialWords.length`；结果 = `remedialWords + picked` 再截断到 `count`。
+  - `pickSmartQueue(candidates, { count: remaining, dailyNewRemaining })`，其中 `remaining = count - remedialWords.length`；结果 = `remedialWords + picked` 再截断到 `count`。
+  - 每日新词上限（`planDailyNew`）：`dailyNewRemaining = min(remaining, 30 - 当天新学词数)`，按技能分开计。当天新学词数 = 当天 `wasReview=false` 且 `settledAt` 为空的日聚合行（快速筛选的行带 `settledAt`，不占名额；单元顺序学的新词占名额但不受限）。到上限且词书还有新词时返回 `newLimitReached=true`；请求带 `extraNew=1`（页面上的「再学一组」）时本组不受限。
   - 返回的每个词带 `practiced`（该技能练过没有）。认读页面只让没练过的词进学习页，练过的直接检测；`unit` 模式不带此字段，全部先学。
-- **拼读 smart**（`typing.service.ts`）：候选 `buildTypingSmartCandidates`，`recentWrong = inWrongBook`、`lapses: 0`、`score` 简化分（recentLapse 100 > wrongbook 80 > due 60 > practiced 10 > new 0）；`dailyNewRemaining` 同样传 `remaining`。详见 `05-typing.md`。
+- **拼读 smart**（`typing.service.ts`）：候选 `buildTypingSmartCandidates`，`recentWrong = inWrongBook`、`lapses: 0`、`score` 简化分（recentLapse 100 > wrongbook 80 > due 60 > practiced 10 > new 0）；同样经 `planDailyNew` 限制每日新词（技能 `typing`）。详见 `05-typing.md`。
 
 ---
 

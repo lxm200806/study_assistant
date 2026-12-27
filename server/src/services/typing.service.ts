@@ -34,8 +34,9 @@ import {
 } from './typing-logic'
 import { cardInputFrom, scheduleCard } from './typing-schedule'
 import { fsrsWriteFields } from './review-engine.service'
-import { pickSmartQueue } from './smart-queue'
+import { pickSmartQueue, planDailyNew } from './smart-queue'
 import {
+  countNewWordsToday,
   getTodayDailyReviews,
   readAllowRepeat,
   recordDailyReviewAttemptInTx,
@@ -227,6 +228,7 @@ export async function getTypingQueue(
     mode: TypingMode
     includeMastered?: boolean
     allBooks?: boolean
+    extraNew?: boolean
   }
 ) {
   const { source, count, mode } = options
@@ -274,6 +276,7 @@ export async function getTypingQueue(
     )
 
     let ids: string[]
+    let newLimitReached = false
     if (source === 'smart') {
       const dailyRows = await getTodayDailyReviews(learnerId, wordIds, 'typing', new Date(now))
       const dayFlags = new Map(
@@ -286,19 +289,23 @@ export async function getTypingQueue(
         .sort((a, b) => a.sortOrder - b.sortOrder)
         .slice(0, count)
       const remaining = Math.max(0, count - remedialLinks.length)
+      const smartCandidates = buildTypingSmartCandidates({
+        eligible,
+        statById,
+        flagById: markById,
+        dayFlags,
+        mustIds,
+        excludedIds,
+        now
+      })
+      const plan = planDailyNew(smartCandidates, {
+        count: remaining,
+        learnedToday: await countNewWordsToday(learnerId, 'typing', new Date(now)),
+        extraNew: options.extraNew
+      })
+      newLimitReached = plan.newLimitReached
       const picked = remaining
-        ? pickSmartQueue(
-            buildTypingSmartCandidates({
-              eligible,
-              statById,
-              flagById: markById,
-              dayFlags,
-              mustIds,
-              excludedIds,
-              now
-            }),
-            { count: remaining, dailyNewRemaining: remaining }
-          )
+        ? pickSmartQueue(smartCandidates, { count: remaining, dailyNewRemaining: plan.dailyNewRemaining })
         : []
       ids = [...remedialLinks.map(link => link.wordId), ...picked].slice(0, count)
     } else {
@@ -316,7 +323,16 @@ export async function getTypingQueue(
         writeScore: writeScores.get(id) ?? 0
       })
     })
-    return { source, mode, scopedToBook: true, bookCode, words, missing: [] as string[], rejected: [] }
+    return {
+      source,
+      mode,
+      scopedToBook: true,
+      bookCode,
+      words,
+      missing: [] as string[],
+      rejected: [],
+      newLimitReached
+    }
   }
 
   let scopedWordIds: Set<string> | undefined

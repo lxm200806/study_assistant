@@ -223,6 +223,7 @@ import { useUserStore } from '@/stores/user'
 import { isBookAccessible } from '@/utils/book-access'
 import { isTypingMatch, todayKey } from '@/utils/typing'
 import { displayHeadword } from '@/utils/headword'
+import { askExtraNewWords } from '@/utils/new-word-limit'
 import { formatPhonetics, hasPhonetics } from '@/utils/phonetic'
 import { splitWordSyllables } from '@/utils/syllables'
 import { atlasThumbUrl, displayAtlasUrl, pickAtlasSize, preloadWordAtlasIndex, resolveAtlasId } from '@/utils/wordAtlas'
@@ -542,12 +543,17 @@ async function startWords(): Promise<void> {
         return
       }
     } else {
-      const result = await typingAPI.queue({
-        source: 'smart',
+      const options = {
+        source: 'smart' as const,
         count: vocabStore.studySettings.wordsPerGroup,
         bookCode: activeBookCode.value,
         mode: 'follow'
-      })
+      }
+      let result = await typingAPI.queue(options)
+      if ((result.data?.words ?? []).length === 0 && result.data?.newLimitReached) {
+        if (!(await askExtraNewWords())) return
+        result = await typingAPI.queue({ ...options, extraNew: true })
+      }
       words.value = result.data?.words ?? []
       if (words.value.length === 0) {
         uni.showToast({ title: '暂无拼写词，请换一本词书', icon: 'none' })

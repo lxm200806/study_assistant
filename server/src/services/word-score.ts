@@ -179,7 +179,7 @@ export interface WordScoreParts {
  * 合成一个词的综合分：
  * - 认读 = max(reading, listening, 拼读推算)；
  * - 拼写 = max(writing, 拼读综合)；
- * - 两项都有证据时 = 拼写 60% + 认读 40%，否则取有证据的一项。
+ * - 综合分 = 拼写 60% + 认读 40%，没练过的一项按 0 算；所以答对只会加分，只练认读最高约 40。
  */
 export function composeWordScore(parts: WordScoreParts): WordScoreBreakdown {
   const reading = parts.reading?.practiced ? parts.reading.score : null
@@ -197,14 +197,7 @@ export function composeWordScore(parts: WordScoreParts): WordScoreBreakdown {
   const write = Math.max(0, ...writeCandidates)
   const writePracticed = writeCandidates.length > 0
 
-  let overall = 0
-  if (recognizePracticed && writePracticed) {
-    overall = Math.round(write * WRITE_WEIGHT + recognize * RECOGNIZE_WEIGHT)
-  } else if (recognizePracticed) {
-    overall = recognize
-  } else if (writePracticed) {
-    overall = write
-  }
+  const overall = Math.round(write * WRITE_WEIGHT + recognize * RECOGNIZE_WEIGHT)
 
   return {
     recognize: clampScore(recognize),

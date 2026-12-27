@@ -256,6 +256,7 @@ import { ensureCanPlay, zhidouAPI } from '@/services/zhidou'
 import { isBookAccessible } from '@/utils/book-access'
 import { buildMeaningOptions, type QuizOption } from '@/utils/quiz-options'
 import { displayHeadword } from '@/utils/headword'
+import { askExtraNewWords } from '@/utils/new-word-limit'
 import {
   loadRecognitionExampleZhEnabled,
   loadRecognitionSoundEnabled,
@@ -705,9 +706,13 @@ async function startTraining(): Promise<void> {
       return
     }
 
-    const loaded = unitCode.value.length > 0
+    let loaded = unitCode.value.length > 0
       ? await vocabStore.loadSessionVocabulary(unitCount.value, 'reading', 'unit', unitCode.value, bookCode)
       : await vocabStore.loadSessionVocabulary(count, 'reading', 'smart', undefined, bookCode)
+    if (loaded.length === 0 && vocabStore.newLimitReached) {
+      if (!(await askExtraNewWords())) return
+      loaded = await vocabStore.loadSessionVocabulary(count, 'reading', 'smart', undefined, bookCode, true)
+    }
     words.value = loaded
     if (words.value.length === 0) {
       uni.showToast({ title: '暂无可用词汇，请换一本词书', icon: 'none' })

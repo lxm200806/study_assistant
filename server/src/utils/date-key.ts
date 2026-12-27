@@ -41,6 +41,16 @@ function timezoneOffsetMs(date: Date): number {
   return asUtc - Math.floor(date.getTime() / 1000) * 1000
 }
 
+/** 平移时间，使它的 UTC 字段等于应用时区的钟面时间。给只认 UTC 日期的库用。 */
+export function toAppWallClock(date: Date): Date {
+  return new Date(date.getTime() + timezoneOffsetMs(date))
+}
+
+/** toAppWallClock 的逆运算。 */
+export function fromAppWallClock(date: Date): Date {
+  return new Date(date.getTime() - timezoneOffsetMs(date))
+}
+
 /** 指定 YYYY-MM-DD（应用时区）当天 00:00 对应的绝对时间。 */
 export function startOfDayKey(key: string): Date {
   const [year, month, day] = key.split('-').map(Number)

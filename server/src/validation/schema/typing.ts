@@ -9,7 +9,8 @@ export const typingQueueQuerySchema = z.object({
   count: z.coerce.number().int().min(1).max(50).default(20),
   bookCode: z.string().trim().min(1).max(64).optional(),
   includeMastered: z.enum(['0', '1', 'true', 'false']).optional(),
-  allBooks: z.enum(['0', '1', 'true', 'false']).optional()
+  allBooks: z.enum(['0', '1', 'true', 'false']).optional(),
+  extraNew: z.enum(['0', '1', 'true', 'false']).optional()
 })
 
 export const typingSummaryQuerySchema = z.object({

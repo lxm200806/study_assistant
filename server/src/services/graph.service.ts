@@ -8,7 +8,7 @@ import {
   type WordStatEntry
 } from './mastery-aggregate.service'
 import { loadWordScoreMap } from './word-score.service'
-import { computeDisplayMastery } from './review-engine.service'
+import { buildFsrsFieldsFromStat } from './review-engine.service'
 import { countWordKinds } from '../utils/word-kind'
 import { coarseTheme, normalizeTopic, presentCoarseThemes } from '../data/taxonomy'
 import { asFlatSense, loadSenseHeads } from '../data/vocabulary/senses'
@@ -46,12 +46,14 @@ async function loadStatsMap(userId: string, wordIds: string[]): Promise<Map<stri
 }
 
 function statToWordEntry(stat: any): WordStatEntry {
+  // 记忆保持率随时间下降，按现在算，不用上次复习时存下的值。
+  const current = buildFsrsFieldsFromStat(stat)
   return {
     wordId: stat.wordId,
     type: stat.type as WordStatEntry['type'],
     practiceCount: stat.practiceCount,
     correctCount: stat.correctCount,
-    mastery: computeDisplayMastery(stat.reps ?? 0, stat.retrievability ?? 0),
+    mastery: current.mastery,
     lastPractice: stat.lastPractice,
     due: stat.due,
     stability: stat.stability,
@@ -60,7 +62,7 @@ function statToWordEntry(stat: any): WordStatEntry {
     lapses: stat.lapses,
     fsrsState: stat.fsrsState,
     lastReview: stat.lastReview,
-    retrievability: stat.retrievability,
+    retrievability: current.retrievability,
     recentLapse: stat.recentLapse
   }
 }

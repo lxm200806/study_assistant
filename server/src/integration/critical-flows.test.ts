@@ -297,19 +297,20 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     const wordScore = await prisma.wordScore.findUnique({
       where: { learnerId_wordId: { learnerId, wordId: sessionWordIds[0] } }
     })
-    expect(wordScore?.score).toBe(60)
+    // 只练了认读：综合分和今日分都是 60 × 40%。
+    expect(wordScore?.score).toBe(24)
     expect(wordScore?.practiced).toBe(true)
-    expect(wordScore?.todayScore).toBe(60)
+    expect(wordScore?.todayScore).toBe(24)
 
     const scores = await authed(api.get('/api/vocab/scores'))
     expect(scores.status).toBe(200)
-    expect(scores.body.data.summary.totalScore).toBe(60)
+    expect(scores.body.data.summary.totalScore).toBe(24)
     expect(scores.body.data.summary.practicedWords).toBe(1)
     expect(scores.body.data.summary.todayWords).toBe(1)
     expect(scores.body.data.words[0]).toMatchObject({
       wordId: sessionWordIds[0],
-      score: 60,
-      label: '了解'
+      score: 24,
+      label: '生疏'
     })
   })
 
@@ -846,6 +847,49 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
       expect(after.lastReview).toEqual(answeredAt)
       expect(todayKey(after.due!)).toBe(todayKey(new Date(answeredAt.getTime() + after.scheduledDays * 86_400_000)))
     }
+  })
+
+  it('stops new words at the daily limit until one more group is requested', async () => {
+    const stamp = Date.now()
+    const code = `it-limit-${stamp}`
+    const book = await prisma.book.create({
+      data: { id: bookContentId(code), name: `新词上限测试书 ${stamp}`, code, level: 'test', wordCount: 2, isFree: true }
+    })
+    const createWord = (word: string) =>
+      prisma.vocabulary.create({ data: { id: vocabularyContentId(word), word, meaning: word } })
+    const fresh = await Promise.all([createWord(`fresh-a-${stamp}`), createWord(`fresh-b-${stamp}`)])
+    await prisma.bookVocabulary.createMany({
+      data: fresh.map((word, index) => ({ bookId: book.id, wordId: word.id, sortOrder: index, meaning: word.meaning }))
+    })
+
+    const learned = await Promise.all(
+      Array.from({ length: 30 }, (_, index) => createWord(`learned-${index}-${stamp}`))
+    )
+    // 用口语技能造当天记录，不影响其它用例的认读和拼读。
+    const rows = learned.map(word => ({ learnerId, wordId: word.id, skill: 'speaking', date: todayKey() }))
+    await prisma.dailyWordReview.createMany({ data: rows.slice(0, 29) })
+    // 快速筛选写的行带 settledAt，不占新词名额。
+    await prisma.dailyWordReview.create({ data: { ...rows[29], settledAt: new Date() } })
+
+    const session = (extra: Record<string, string> = {}) =>
+      authed(api.get(`/api/books/${code}/session`)).query({ count: 5, mode: 'smart', type: 'speaking', ...extra })
+
+    const oneLeft = await session()
+    expect(oneLeft.body.data.words).toHaveLength(1)
+    expect(oneLeft.body.data.newLimitReached).toBe(false)
+
+    await prisma.dailyWordReview.update({
+      where: { learnerId_wordId_skill_date: { ...rows[29] } },
+      data: { settledAt: null }
+    })
+    const full = await session()
+    expect(full.body.data.words).toHaveLength(0)
+    expect(full.body.data.newLimitReached).toBe(true)
+
+    const extra = await session({ extraNew: '1' })
+    expect(extra.body.data.words).toHaveLength(2)
+
+    await prisma.dailyWordReview.deleteMany({ where: { learnerId, skill: 'speaking' } })
   })
 
   it('runs the typing queue, answer, mark and list flow', async () => {

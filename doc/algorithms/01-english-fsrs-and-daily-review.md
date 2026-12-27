@@ -57,6 +57,7 @@ fsrs({
 
 - `retrievability = computeRetrievability(card, now)`；
 - `lastReview = card.last_review ?? now`；
+- 间隔天数按应用时区的日期计算：`ts-fsrs` 只认 UTC 日期，`scheduleNext` 把时间换成当地钟面时间传入、结果再换回，换日点是当地零点而不是北京时间 8 点；
 - `due`：FSRS 算出的时间落在 `now` 之后的日期时，记为那天 00:00（应用时区），按天到期；同一天内的短步骤保留精确时间。此前写入的精确时间在下次复习时自动改为按天；
 - `recentLapse` 不在 `cardToStatFields` 中，由 `processPracticeWithRating` 按 `rating === Again` 单独赋值。
 

@@ -28,7 +28,9 @@ export const bookSessionDataSchema = z
     words: z.array(bookWordSchema),
     progress: anyObject.optional(),
     mode: z.string(),
-    sessionToken: z.string()
+    sessionToken: z.string(),
+    /** 智能推荐：今天新词到上限、词书里还有新词时为 true。 */
+    newLimitReached: z.boolean().optional()
   })
   .passthrough()
 

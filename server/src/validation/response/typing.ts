@@ -31,7 +31,8 @@ export const typingQueueDataSchema = z
     words: z.array(typingWordSchema),
     missing: z.array(z.string()).optional(),
     rejected: z.array(anyObject).optional(),
-    sessionToken: z.string().optional()
+    sessionToken: z.string().optional(),
+    newLimitReached: z.boolean().optional()
   })
   .passthrough()
 

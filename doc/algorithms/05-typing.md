@@ -44,7 +44,7 @@
        - `weak = recentLapse || dayFlags.get(wordId)?.weak`；
        - `recentWrong = inWrongBook`；
        - `lapses = 0`；
-   - 调用共用 `pickSmartQueue(candidates, { count: remaining, dailyNewRemaining: remaining })`（配额/轮次规则见 `02-english-session-selection.md` §3）；
+   - 调用共用 `pickSmartQueue(candidates, { count: remaining, dailyNewRemaining })`（配额/轮次和每日新词上限见 `02-english-session-selection.md` §3）；
 9. `ids = [...remedialIds, ...picked].slice(0, count)`；
 10. 批量查 `WordScore(writeScore, practiced)` 拼回 `TypingWord`。
 

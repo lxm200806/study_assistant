@@ -102,6 +102,7 @@ import { isTtsSupported, speakTts, stopTts } from '@/platform/tts'
 import { requireEnglishStudent } from '@/utils/subject'
 import { isBookAccessible } from '@/utils/book-access'
 import { displayHeadword } from '@/utils/headword'
+import { askExtraNewWords } from '@/utils/new-word-limit'
 import { formatPhonetics, hasPhonetics } from '@/utils/phonetic'
 import type { SkillStat, Vocabulary } from '@/types/learning'
 
@@ -171,7 +172,11 @@ function startTraining(): void {
       if (!(await requireEnglishStudent())) return
       if (!(await ensureAccessibleBook())) return
       vocabStore.resetSessionTokens()
-      const loaded = await vocabStore.loadSessionVocabulary(groupSize.value, 'speaking', 'smart')
+      let loaded = await vocabStore.loadSessionVocabulary(groupSize.value, 'speaking', 'smart')
+      if (loaded.length === 0 && vocabStore.newLimitReached) {
+        if (!(await askExtraNewWords())) return
+        loaded = await vocabStore.loadSessionVocabulary(groupSize.value, 'speaking', 'smart', undefined, undefined, true)
+      }
       words.value = loaded
       if (words.value.length === 0) {
         uni.showToast({ title: '暂无口语词，请换一本词书', icon: 'none' })

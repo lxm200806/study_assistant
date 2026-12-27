@@ -80,6 +80,7 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
   const vocabularyList = ref<Vocabulary[]>([])
   const sessionTokens = ref<string[]>([])
   const lastSessionUnit = ref<SessionUnitMeta | null>(null)
+  const newLimitReached = ref(false)
   const bookMapData = ref<VocabularyMapData | null>(null)
   const mineMapData = ref<VocabularyMapData | null>(null)
   const globalMapData = ref<VocabularyMapData | null>(null)
@@ -361,14 +362,16 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
     trainingType: SkillType = 'reading',
     mode: SessionMode = 'smart',
     unit?: string,
-    bookCode?: string
+    bookCode?: string,
+    extraNew?: boolean
   ): Promise<Vocabulary[]> {
+    newLimitReached.value = false
     const code = bookCode != null && bookCode.length > 0 ? canonicalBookCode(bookCode) : currentBookCode.value
     if (code.length === 0) {
       vocabularyList.value = []
       return []
     }
-    const result = await bookAPI.session(code, count, mode, trainingType, unit)
+    const result = await bookAPI.session(code, count, mode, trainingType, unit, extraNew)
     const data = result.data
     if (data == null) {
       vocabularyList.value = []
@@ -377,6 +380,7 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
     vocabularyList.value = data.words ?? []
     if (data.progress != null) bookProgress.value = data.progress
     lastSessionUnit.value = data.unit ?? null
+    newLimitReached.value = data.newLimitReached === true
     if (data.sessionToken != null && data.sessionToken.length > 0) {
       addSessionToken(data.sessionToken)
     }
@@ -520,6 +524,7 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
     vocabularyList,
     sessionTokens,
     lastSessionUnit,
+    newLimitReached,
     bookMapData,
     mineMapData,
     globalMapData,
