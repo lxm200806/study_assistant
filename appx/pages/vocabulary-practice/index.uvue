@@ -96,6 +96,16 @@
         </view>
         <text class="practice-go">进入 ›</text>
       </view>
+      <view class="row-divider"></view>
+      <view class="practice-row" @tap="openReading">
+        <view class="practice-main">
+          <view class="practice-top">
+            <text class="practice-name">能读懂多少</text>
+          </view>
+          <text class="practice-desc">粘贴一段英文，看看认识百分之多少的词。</text>
+        </view>
+        <text class="practice-go">进入 ›</text>
+      </view>
     </view>
 
     <SiteFooter />
@@ -210,6 +220,10 @@ function studyByUnit(): void {
   uni.navigateTo({
     url: `/pages/books/book-units?code=${encodeURIComponent(code)}`
   })
+}
+
+function openReading(): void {
+  uni.navigateTo({ url: '/pages/reading/reading' })
 }
 
 function openVst(): void {

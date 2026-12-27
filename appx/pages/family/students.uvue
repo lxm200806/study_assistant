@@ -67,6 +67,18 @@
           :disabled="entering"
           @tap="enterStudent"
         >{{ entering ? '进入中…' : '进入' }}</button>
+
+        <template v-if="userStore.children.length > 0 && !userStore.isChinese">
+          <text class="section">家长看一看</text>
+          <view class="card report-card" @tap="openPage('/pages/report/weekly')">
+            <text class="name">学习周报</text>
+            <text class="muted">这周记住了什么，接下来只做哪件事</text>
+          </view>
+          <view class="card" @tap="openPage('/pages/reading/reading')">
+            <text class="name">能读懂多少</text>
+            <text class="muted">粘贴一段英文，看认识百分之多少的词</text>
+          </view>
+        </template>
       </template>
 
       <button class="btn-logout" @tap="logout">退出登录</button>
@@ -236,6 +248,10 @@ async function selectStudent(id: string): Promise<void> {
   } catch (error) {
     uni.showToast({ title: errorMessage(error, '切换失败'), icon: 'none' })
   }
+}
+
+function openPage(url: string): void {
+  uni.navigateTo({ url })
 }
 
 function editAccountName(): void {
@@ -442,6 +458,10 @@ function errorMessage(error: unknown, fallback: string): string {
 
 .enter-btn {
   margin-top: 16px;
+}
+
+.report-card {
+  margin-top: 12px;
 }
 
 .btn-logout {

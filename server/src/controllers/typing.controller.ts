@@ -78,7 +78,8 @@ export async function typingQueueHandler(req: Request, res: Response) {
       count: query.count,
       includeMastered: query.includeMastered === '1' || query.includeMastered === 'true',
       allBooks: query.allBooks === '1' || query.allBooks === 'true',
-      extraNew: query.extraNew === '1' || query.extraNew === 'true'
+      extraNew: query.extraNew === '1' || query.extraNew === 'true',
+      wordIds: (query.wordIds || '').split(',').map(id => id.trim()).filter(Boolean)
     })
     // 按书取词时同样签发词表凭证，拼读练习结束会用它完成词汇会话。
     const sessionToken =

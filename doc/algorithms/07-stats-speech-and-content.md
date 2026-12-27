@@ -78,11 +78,25 @@ return hadStudy ? prev.streak + 1 : 1
 - 按日期从 `since` 到今天补齐序列，缺日期填 0：`{date, wordCount, phraseCount, practiceScore, minutes: round(durationMs/60000), zhiyuScore}`；
 - 返回 `{streak, days}`。
 
-### 1.7 周报 `getWeeklyReport(userId)`
+### 1.7 家长周报 `getWeeklyReport(learnerId, week?)`
 
-- 日志查询 `date >= todayKey() - 7`（`gte`，即包含今天在内最多 8 个日历日；按升序）；
-- `totalWords/totalPhrases` 累加；`activeDays = wordCount+phraseCount>0 的日志数`（不要求连续）；`streak = 最后一条日志的 streak`（没有日志 0，最后一条是今天/最近记录；若最近日志本身是纯计时零行可能为 0）；
-- 正确率：`TrainingRecord` 中 `type in WORD_TYPES`（listening/speaking/reading/writing）且 `createdAt >= now - 7*86400000`（滚动 7 天），`accuracy = round(correct / total * 100)`，`practiceCount = 记录数`；没有记录 accuracy=0。
+- 自然周（周一到周日，应用时区）；`week` 是那一周里任意一天，缺省或超过今天时取本周；同时算上一周用于对比。
+- 来源：`DailyWordReview`（每词每天作答）、`DailyStudyLog`（认读时长、新词计数）、`typingSessionLog`（拼写时长）。时长按天累加两处。
+- 练习天数：当天有作答、学习计数或时长。
+- 新学：`wasReview=false` 且 `settledAt` 为空（快速筛选写的行不算）。
+- 卡住：本周答错两次以上，或最后一次仍没答对。
+- 真正记住：本周复习时第一次就答对、且本周没卡住。
+- 正确率：`correctCount / attempts`；本周没有作答为 `null`。
+- 「这周只做一件事」按顺序取第一条：没练过→做一组认读；有卡住词→听写最多 10 个（`/api/typing/queue?source=list&wordIds=`）；练习不足 4 天→约定天数；否则保持。
+- 纯逻辑在 `weekly-report-logic.ts`。免费可用。
+
+### 1.8 能读懂多少 `analyzeReading`
+
+- 覆盖率 = 认识的词次 / 全部词次（按认识概率求和）；人名和句中大写的题库外词不计。只说明认不认识单词，页面明确写「不等于读懂全文」。
+- 认识概率：练过的词看记忆记录（遗忘中 0.3，否则当前可提取概率；标记掌握 1、错词本 0.2）；没练过的词按最近一次词汇量测评的难度曲线；题库外 0.05。没测过返回 `needTest`。
+- `setting`、`interested` 这类词条取它和原形里更熟的一个；题库外的 `-ly` 副词按形容词算。
+- 档位：≥98% 轻松、≥95% 可独立、≥90% 需帮助、其余偏难。
+- 百分比免费；生词清单（最多 50 个）和考试词表差距需 `english.books.all`。粘贴内容不保存。内置短文是自写原创（`data/graded-readings.ts`）。
 
 ---
 

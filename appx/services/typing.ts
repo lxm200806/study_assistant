@@ -106,7 +106,8 @@ export const typingAPI = {
   },
 
   queue(options: {
-    source: 'smart' | 'wrong' | 'favorite' | 'random'
+    source: 'smart' | 'wrong' | 'favorite' | 'random' | 'list'
+    wordIds?: string[]
     count: number
     bookCode?: string
     mode?: string
@@ -115,6 +116,7 @@ export const typingAPI = {
     return request<TypingQueueData>(
       `/typing/queue?${buildQuery({
         source: options.source,
+        wordIds: options.wordIds?.join(','),
         count: options.count,
         bookCode: options.bookCode,
         mode: options.mode,
@@ -122,6 +124,10 @@ export const typingAPI = {
       })}`,
       'GET'
     )
+  },
+
+  mark(wordId: string, flags: { favorite?: boolean; skipMastered?: boolean }): Promise<ApiResponse<unknown>> {
+    return request<unknown>('/typing/marks', 'PUT', { wordId, ...flags })
   },
 
   answer(

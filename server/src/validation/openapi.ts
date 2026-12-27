@@ -11,6 +11,7 @@ import { registerSpeechPaths } from './openapi/speech'
 import { registerBillingPaths } from './openapi/billing'
 import { registerStatsPaths } from './openapi/stats'
 import { registerClassPaths } from './openapi/class'
+import { registerReadingPaths } from './openapi/reading'
 
 registerAuthPaths()
 registerLearningPaths()
@@ -24,6 +25,7 @@ registerSpeechPaths()
 registerBillingPaths()
 registerPushPaths()
 registerStatsPaths()
+registerReadingPaths()
 registerClassPaths()
 registerAdminClassPaths()
 

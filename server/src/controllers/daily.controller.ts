@@ -1,5 +1,8 @@
 import { Request, Response } from 'express'
-import { addDailyStudyDuration, getDailyStats, getStudyHistory, getWeeklyReport } from '../services/daily-study.service'
+import { addDailyStudyDuration, getDailyStats, getStudyHistory } from '../services/daily-study.service'
+import { getWeeklyReport } from '../services/weekly-report.service'
+import { validatedQuery } from '../validation/validate'
+import type { WeeklyReportQuery } from '../validation/schemas'
 import { internalError } from '../utils/http-errors'
 
 export async function getDailyStatsHandler(req: Request, res: Response) {
@@ -42,7 +45,7 @@ export async function getWeeklyReportHandler(req: Request, res: Response) {
   try {
     const userId = req.learnerId
     if (!userId) return res.status(409).json({ success: false, error: '请先添加学生' })
-    const data = await getWeeklyReport(userId)
+    const data = await getWeeklyReport(userId, validatedQuery<WeeklyReportQuery>(res).week)
     res.status(200).json({ success: true, data })
   } catch (error) {
     internalError(res, error)

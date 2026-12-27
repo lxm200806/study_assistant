@@ -1,5 +1,4 @@
 import prisma from '../prisma/client'
-import { WORD_TYPES } from '../types'
 import { addDaysToKey, todayKey } from '../utils/date-key'
 import { runSerializable } from '../prisma/tx'
 import type { Prisma } from '@prisma/client'
@@ -198,36 +197,4 @@ export async function getStudyHistory(userId: string, days = 30): Promise<{
     })
   }
   return { streak: stats.streak, days: series }
-}
-
-export async function getWeeklyReport(userId: string) {
-  const since = addDaysToKey(todayKey(), -7)
-  const logs = await prisma.dailyStudyLog.findMany({
-    where: { learnerId: userId, date: { gte: since } },
-    orderBy: { date: 'asc' }
-  })
-
-  const totalWords = logs.reduce((s, l) => s + l.wordCount, 0)
-  const totalPhrases = logs.reduce((s, l) => s + l.phraseCount, 0)
-  const activeDays = logs.filter(l => l.wordCount + l.phraseCount > 0).length
-  const streak = logs.length ? logs[logs.length - 1].streak : 0
-
-  const records = await prisma.trainingRecord.findMany({
-    where: {
-      learnerId: userId,
-      type: { in: WORD_TYPES },
-      createdAt: { gte: new Date(Date.now() - 7 * 86400000) }
-    }
-  })
-  const correct = records.filter(r => r.isCorrect).length
-  const accuracy = records.length ? Math.round((correct / records.length) * 100) : 0
-
-  return {
-    totalWords,
-    totalPhrases,
-    activeDays,
-    streak,
-    accuracy,
-    practiceCount: records.length
-  }
 }

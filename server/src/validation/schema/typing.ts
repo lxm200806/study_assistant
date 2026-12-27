@@ -1,7 +1,8 @@
 import { z } from 'zod'
 
 export const typingModeSchema = z.enum(['follow', 'dictation', 'self', 'recall'])
-export const typingSourceSchema = z.enum(['smart', 'wrong', 'favorite', 'random'])
+/** list：按 wordIds 指定单词（周报里的「听写卡住的词」）。 */
+export const typingSourceSchema = z.enum(['smart', 'wrong', 'favorite', 'random', 'list'])
 
 export const typingQueueQuerySchema = z.object({
   source: typingSourceSchema.default('smart'),
@@ -10,7 +11,9 @@ export const typingQueueQuerySchema = z.object({
   bookCode: z.string().trim().min(1).max(64).optional(),
   includeMastered: z.enum(['0', '1', 'true', 'false']).optional(),
   allBooks: z.enum(['0', '1', 'true', 'false']).optional(),
-  extraNew: z.enum(['0', '1', 'true', 'false']).optional()
+  extraNew: z.enum(['0', '1', 'true', 'false']).optional(),
+  /** source=list 时的单词 id，逗号分隔 */
+  wordIds: z.string().max(2000).optional()
 })
 
 export const typingSummaryQuerySchema = z.object({

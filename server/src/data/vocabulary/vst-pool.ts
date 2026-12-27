@@ -59,6 +59,10 @@ export interface VstPool {
   words: VstPoolWord[]
   /** 单词 → 难度位置（words 下标） */
   positions: Map<string, number>
+  /** 没计入题库的纯变形 → 原形（was → be） */
+  forms: Map<string, string>
+  /** 人名，阅读分析时不算生词 */
+  names: Set<string>
 }
 /** 词性标签 → 粗类：vt./vi./aux. 并入 v；其余（prep/conj/pron/num…）归 other。 */
 const POS_CLASS_MAP: Record<string, string> = {
@@ -168,6 +172,7 @@ function candidateOf(word: string, entry: WordEnrichment | undefined): Candidate
 /** 扫描目录内全部分片构建抽样池（导出供测试注入目录）。 */
 export function buildVstPool(dir: string): VstPool {
   const candidates: Candidate[] = []
+  const names = new Set<string>()
   if (fs.existsSync(dir)) {
     for (const file of fs.readdirSync(dir).filter(f => /^[a-z_]\.json$/.test(f)).sort()) {
       let data: Record<string, WordEnrichment> = {}
@@ -180,6 +185,7 @@ export function buildVstPool(dir: string): VstPool {
         continue
       }
       for (const [word, entry] of Object.entries(data)) {
+        if (PERSON_NAME.test(String(entry?.meaningZh || ''))) names.add(word)
         const candidate = candidateOf(word, entry)
         if (candidate) candidates.push(candidate)
       }
@@ -187,7 +193,12 @@ export function buildVstPool(dir: string): VstPool {
   }
 
   const bySpelling = new Map(candidates.map(item => [item.word, item]))
-  const counted = candidates.filter(item => !isPlainForm(item, bySpelling.get(item.lemma)))
+  const forms = new Map<string, string>()
+  const counted = candidates.filter(item => {
+    if (!isPlainForm(item, bySpelling.get(item.lemma))) return true
+    forms.set(item.word, item.lemma)
+    return false
+  })
 
   const byWord = (a: Candidate, b: Candidate) => (a.word < b.word ? -1 : 1)
   const byFrequency = (a: Candidate, b: Candidate) => a.rank - b.rank || byWord(a, b)
@@ -201,7 +212,7 @@ export function buildVstPool(dir: string): VstPool {
     .sort((a, b) => score.get(a.word)! - score.get(b.word)! || byFrequency(a, b))
     .map(({ rank: _rank, stage: _stage, lemma: _lemma, ...word }) => word)
 
-  return { words, positions: new Map(words.map((item, index) => [item.word, index])) }
+  return { words, positions: new Map(words.map((item, index) => [item.word, index])), forms, names }
 }
 
 const ENRICHMENT_DIR = path.join(ENGLISH_RUNTIME, 'enrichment')

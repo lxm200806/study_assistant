@@ -54,6 +54,16 @@ function shuffle<T>(list: T[], random: () => number): T[] {
   return copy
 }
 
+/** 指定词表的听写：每个词一张卡，打乱顺序。 */
+export function buildListCards(
+  count: number,
+  mode: 'dictation' | 'recall',
+  random: () => number = Math.random
+): SpellCard[] {
+  const cards: SpellCard[] = Array.from({ length: count }, (_, wordIndex) => ({ wordIndex, mode }))
+  return shuffle(cards, random)
+}
+
 /**
  * 先按词序走学习，再检测。
  * 默写和听写都开时，先整组默写（打乱），再整组听写（再打乱）。

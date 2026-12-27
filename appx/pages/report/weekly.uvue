@@ -1,0 +1,335 @@
+<template>
+  <view class="page">
+    <view v-if="children.length > 1" class="chips">
+      <view
+        v-for="child in children"
+        :key="child.id"
+        :class="['chip', child.id === userStore.activeLearnerId ? 'on' : '']"
+        @tap="pickChild(child.id)"
+      >{{ child.name }}</view>
+    </view>
+
+    <view v-if="report != null" class="week-bar">
+      <text class="week-nav" @tap="move(-1)">‹ 上周</text>
+      <text class="week-title">{{ weekTitle(report.weekStart, report.weekEnd, report.isCurrent) }}</text>
+      <text :class="['week-nav', report.isCurrent ? 'off' : '']" @tap="move(1)">下周 ›</text>
+    </view>
+
+    <text v-if="loading" class="hint">正在整理周报…</text>
+    <text v-else-if="errorText.length > 0" class="hint">{{ errorText }}</text>
+
+    <template v-if="report != null && !loading">
+      <view class="card">
+        <text class="card-title">这周只做一件事</text>
+        <text class="advice">{{ report.advice.text }}</text>
+        <button v-if="report.advice.type === 'dictation'" class="primary" @tap="dictate">现在一起听写</button>
+      </view>
+
+      <view class="card grid">
+        <view v-for="item in metrics" :key="item.label" class="metric">
+          <text class="metric-value">{{ item.value }}</text>
+          <text class="metric-label">{{ item.label }}</text>
+          <text class="metric-delta">{{ item.delta }}</text>
+        </view>
+      </view>
+
+      <view class="card">
+        <text class="card-title">每天练了几个词</text>
+        <view class="days">
+          <view v-for="(day, i) in report.days" :key="day.date" class="day">
+            <text class="day-count">{{ day.words }}</text>
+            <view class="day-track">
+              <view class="day-fill" :style="{ height: dayHeight(day.words) + 'px' }" />
+            </view>
+            <text class="day-name">{{ WEEKDAY_LABELS[i] }}</text>
+          </view>
+        </view>
+      </view>
+
+      <view v-if="report.stuckWords.length > 0" class="card">
+        <text class="card-title">卡住的词</text>
+        <view v-for="word in report.stuckWords" :key="word.wordId" class="word-row">
+          <text class="word">{{ word.word }}</text>
+          <text class="meaning">{{ word.meaning }}</text>
+          <text class="wrong">错 {{ word.wrong }} 次</text>
+        </view>
+      </view>
+      <text class="hint">「真正记住」指本周复习时第一次就答对的词。</text>
+    </template>
+  </view>
+</template>
+
+<script setup lang="ts">
+import { computed, ref } from 'vue'
+import { useUserStore } from '@/stores/user'
+import { reportAPI, type WeeklyReport } from '@/services/report'
+import { shiftWeek, weekDelta, weekTitle, WEEKDAY_LABELS } from '@/utils/weekly-report'
+import type { LearnerInfo } from '@/types/auth'
+
+const userStore = useUserStore()
+const report = ref<WeeklyReport | null>(null)
+const loading = ref(false)
+const errorText = ref('')
+const week = ref('')
+
+const children = computed<LearnerInfo[]>(() => userStore.children)
+
+const metrics = computed(() => {
+  const data = report.value
+  if (data == null) return []
+  const now = data.current
+  const before = data.previous
+  return [
+    { label: '练习天数', value: `${now.activeDays}`, delta: weekDelta(now.activeDays, before.activeDays) },
+    { label: '练习分钟', value: `${now.minutes}`, delta: weekDelta(now.minutes, before.minutes) },
+    { label: '新学的词', value: `${now.newWords}`, delta: weekDelta(now.newWords, before.newWords) },
+    { label: '真正记住', value: `${now.remembered}`, delta: weekDelta(now.remembered, before.remembered) },
+    { label: '练过的词', value: `${now.practicedWords}`, delta: weekDelta(now.practicedWords, before.practicedWords) },
+    {
+      label: '正确率',
+      value: now.accuracy == null ? '—' : `${now.accuracy}%`,
+      delta: now.accuracy != null && before.accuracy != null ? weekDelta(now.accuracy, before.accuracy, ' 个百分点') : ''
+    }
+  ]
+})
+
+const maxWords = computed(() => Math.max(1, ...(report.value?.days.map(day => day.words) ?? [])))
+
+function dayHeight(words: number): number {
+  return Math.round((words / maxWords.value) * 60)
+}
+
+async function load(): Promise<void> {
+  loading.value = true
+  errorText.value = ''
+  try {
+    const res = await reportAPI.weekly(week.value.length > 0 ? week.value : undefined)
+    report.value = res.data ?? null
+  } catch (error) {
+    report.value = null
+    errorText.value = error instanceof Error ? error.message : '周报读取失败'
+  } finally {
+    loading.value = false
+  }
+}
+
+function move(weeks: number): void {
+  const data = report.value
+  if (data == null || (weeks > 0 && data.isCurrent)) return
+  week.value = shiftWeek(data.weekStart, weeks)
+  void load()
+}
+
+async function pickChild(id: string): Promise<void> {
+  try {
+    await userStore.switchStudent(id)
+    await load()
+  } catch (error) {
+    uni.showToast({ title: '切换失败', icon: 'none' })
+  }
+}
+
+/** 听写要用学生身份练习。 */
+async function dictate(): Promise<void> {
+  const data = report.value
+  if (data == null) return
+  try {
+    await userStore.chooseStudentRole(userStore.activeLearnerId)
+    uni.navigateTo({ url: `/pages/typing/typing?words=${encodeURIComponent(data.advice.wordIds.join(','))}` })
+  } catch (error) {
+    uni.showToast({ title: '进入听写失败', icon: 'none' })
+  }
+}
+
+onShow(async () => {
+  if (!(await userStore.checkLogin())) {
+    uni.reLaunch({ url: '/pages/login/login' })
+    return
+  }
+  await load()
+})
+</script>
+
+<style>
+.page {
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 16px 18px 40px;
+  background-color: var(--appx-main-bg, #f4f1ea);
+  color: var(--appx-ink, #1f1a14);
+}
+
+.chips,
+.week-bar,
+.days,
+.word-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.chips {
+  flex-wrap: wrap;
+}
+
+.chip {
+  margin: 0 8px 8px 0;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+}
+
+.chip.on {
+  color: var(--appx-accent, #0f6e6a);
+  background-color: var(--appx-accent-soft, #e7f3ef);
+  border-color: var(--appx-accent, #0f6e6a);
+}
+
+.week-bar {
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.week-title {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.week-nav {
+  font-size: 13px;
+  color: var(--appx-accent, #0f6e6a);
+}
+
+.week-nav.off {
+  opacity: 0.3;
+}
+
+.card {
+  margin-bottom: 12px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+  background-color: var(--appx-surface-2, #ffffff);
+}
+
+.card-title {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.advice {
+  display: block;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.primary {
+  margin-top: 10px;
+  line-height: 42px;
+  border-radius: 999px;
+  font-size: 15px;
+  color: #ffffff;
+  background-color: var(--appx-accent, #0f6e6a);
+}
+
+.grid {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.metric {
+  width: 33%;
+  margin-bottom: 8px;
+}
+
+.metric-value {
+  display: block;
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--appx-accent, #0f6e6a);
+}
+
+.metric-label {
+  display: block;
+  font-size: 12px;
+}
+
+.metric-delta {
+  display: block;
+  font-size: 11px;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.days {
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 36px;
+}
+
+.day-count,
+.day-name {
+  font-size: 11px;
+  color: var(--appx-text-2, #5c5348);
+}
+
+.day-track {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  height: 60px;
+  width: 16px;
+  margin: 4px 0;
+}
+
+.day-fill {
+  width: 16px;
+  border-radius: 4px;
+  background-color: var(--appx-accent, #0f6e6a);
+}
+
+.word-row {
+  padding: 8px 0;
+  border-top-width: 1px;
+  border-top-style: solid;
+  border-top-color: var(--appx-border, #e0d7cb);
+}
+
+.word {
+  width: 110px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.meaning {
+  flex: 1;
+  font-size: 12px;
+  color: var(--appx-text-2, #5c5348);
+}
+
+.wrong {
+  margin-left: 8px;
+  font-size: 12px;
+  color: var(--appx-danger, #b91c1c);
+}
+
+.hint {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  color: var(--appx-text-3, #8a8175);
+}
+</style>

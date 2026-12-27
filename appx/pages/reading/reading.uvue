@@ -1,0 +1,299 @@
+<template>
+  <view class="page">
+    <text class="lede">粘贴一段英文，看看认识百分之多少的词。</text>
+    <textarea
+      v-model="text"
+      class="input"
+      :maxlength="20000"
+      placeholder="把课文、绘本或任意一段英文粘贴到这里"
+    />
+    <button class="primary" :disabled="busy" @tap="analyze">{{ busy ? '分析中…' : '分析这段文章' }}</button>
+    <text class="hint">粘贴的内容只用于这次分析，不会保存。</text>
+
+    <view v-if="passages.length > 0" class="samples">
+      <text class="section">也可以先试试这几篇短文</text>
+      <view class="chips">
+        <view
+          v-for="item in passages"
+          :key="item.id"
+          :class="['chip', picked === item.id ? 'on' : '']"
+          @tap="pick(item)"
+        >{{ item.level }} · {{ item.title }}</view>
+      </view>
+    </view>
+
+    <view v-if="result != null && result.needTest" class="card">
+      <text class="card-title">先测一次词汇量</text>
+      <text class="hint">没练过的词需要根据词汇量测试来判断。</text>
+      <button class="primary" @tap="goTest">去测试</button>
+    </view>
+
+    <template v-else-if="result != null">
+      <view class="card">
+        <text class="percent">{{ result.coverage }}%</text>
+        <text class="level">{{ readingLevelText(result.level ?? '') }}</text>
+        <text class="hint">共 {{ result.tokens }} 个词，估计有 {{ result.unknownCount }} 个不认识（不计人名、地名）。</text>
+        <text class="hint">这是认得单词的比例，不等于读懂全文。研究上认识 95%～98% 的词才能顺利独立阅读。</text>
+      </view>
+
+      <view v-if="result.locked" class="card">
+        <text class="card-title">生词清单和词表差距</text>
+        <text class="hint">开通会员后，可以看到是哪些词不认识，以及离中考词表还差多少。</text>
+        <button class="primary" @tap="openPlans">了解会员</button>
+      </view>
+
+      <template v-else>
+        <view v-if="(result.lists ?? []).length > 0" class="card">
+          <text class="card-title">词表掌握</text>
+          <view v-for="list in result.lists" :key="list.code" class="row">
+            <text class="row-name">{{ list.label }}</text>
+            <text class="row-side">约认识 {{ list.known }} / {{ list.size }}，还差 {{ list.size - list.known }}</text>
+          </view>
+        </view>
+
+        <view v-if="(result.unknownWords ?? []).length > 0" class="card">
+          <text class="card-title">这篇里可能不认识的词</text>
+          <view v-for="word in result.unknownWords" :key="word.word" class="row">
+            <view class="row-main">
+              <text class="word">{{ word.word }}<text v-if="word.count > 1" class="times"> ×{{ word.count }}</text></text>
+              <text class="meaning">{{ word.meaning }}</text>
+              <text v-if="word.lists.length > 0" class="tags">{{ word.lists.join('、') }}</text>
+            </view>
+            <text v-if="word.wordId" :class="['fav', saved[word.wordId] ? 'on' : '']" @tap="favorite(word.wordId)">{{ saved[word.wordId] ? '已收藏' : '收藏' }}</text>
+          </view>
+        </view>
+      </template>
+    </template>
+  </view>
+</template>
+
+<script setup lang="ts">
+import { ref } from 'vue'
+import { useUserStore } from '@/stores/user'
+import { readingAPI, type GradedReading, type ReadingAnalysis } from '@/services/reading'
+import { typingAPI } from '@/services/typing'
+import { readingLevelText } from '@/utils/reading-report'
+
+const userStore = useUserStore()
+const text = ref('')
+const picked = ref('')
+const busy = ref(false)
+const passages = ref<GradedReading[]>([])
+const result = ref<ReadingAnalysis | null>(null)
+const saved = ref<Record<string, boolean>>({})
+
+function pick(item: GradedReading): void {
+  picked.value = item.id
+  text.value = item.body
+  void analyze()
+}
+
+async function analyze(): Promise<void> {
+  if (busy.value) return
+  if (text.value.trim().length < 20) {
+    uni.showToast({ title: '请粘贴长一点的英文', icon: 'none' })
+    return
+  }
+  busy.value = true
+  try {
+    const res = await readingAPI.analyze(text.value)
+    result.value = res.data ?? null
+  } catch (error) {
+    result.value = null
+    uni.showToast({ title: error instanceof Error ? error.message : '分析失败', icon: 'none' })
+  } finally {
+    busy.value = false
+  }
+}
+
+async function favorite(wordId: string): Promise<void> {
+  if (saved.value[wordId]) return
+  try {
+    await typingAPI.mark(wordId, { favorite: true })
+    saved.value = { ...saved.value, [wordId]: true }
+  } catch (error) {
+    uni.showToast({ title: '收藏失败', icon: 'none' })
+  }
+}
+
+function goTest(): void {
+  uni.navigateTo({ url: '/pages/vst/vst' })
+}
+
+function openPlans(): void {
+  uni.navigateTo({ url: '/pages/membership/membership' })
+}
+
+onShow(async () => {
+  if (!(await userStore.checkLogin())) {
+    uni.reLaunch({ url: '/pages/login/login' })
+    return
+  }
+  if (passages.value.length > 0) return
+  try {
+    const res = await readingAPI.passages()
+    passages.value = res.data ?? []
+  } catch (error) {
+    passages.value = []
+  }
+})
+</script>
+
+<style>
+.page {
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 16px 18px 40px;
+  background-color: var(--appx-main-bg, #f4f1ea);
+  color: var(--appx-ink, #1f1a14);
+}
+
+.lede {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.input {
+  width: 100%;
+  box-sizing: border-box;
+  height: 180px;
+  padding: 12px;
+  font-size: 14px;
+  line-height: 1.6;
+  border-radius: 12px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+  background-color: var(--appx-surface-2, #ffffff);
+  color: var(--appx-ink, #1f1a14);
+}
+
+.primary {
+  margin-top: 10px;
+  line-height: 42px;
+  border-radius: 999px;
+  font-size: 15px;
+  color: #ffffff;
+  background-color: var(--appx-accent, #0f6e6a);
+}
+
+.hint {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.samples {
+  margin-top: 16px;
+}
+
+.section,
+.card-title {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.chips {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.chip {
+  margin: 0 8px 8px 0;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+}
+
+.chip.on {
+  color: var(--appx-accent, #0f6e6a);
+  background-color: var(--appx-accent-soft, #e7f3ef);
+  border-color: var(--appx-accent, #0f6e6a);
+}
+
+.card {
+  margin-top: 14px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+  background-color: var(--appx-surface-2, #ffffff);
+}
+
+.percent {
+  display: block;
+  font-size: 44px;
+  font-weight: bold;
+  color: var(--appx-accent, #0f6e6a);
+}
+
+.level {
+  display: block;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-top-width: 1px;
+  border-top-style: solid;
+  border-top-color: var(--appx-border, #e0d7cb);
+}
+
+.row-name {
+  font-size: 14px;
+}
+
+.row-side {
+  font-size: 12px;
+  color: var(--appx-text-2, #5c5348);
+}
+
+.row-main {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.word {
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.times,
+.tags {
+  font-size: 11px;
+  font-weight: normal;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.meaning {
+  font-size: 12px;
+  color: var(--appx-text-2, #5c5348);
+}
+
+.fav {
+  margin-left: 10px;
+  font-size: 13px;
+  color: var(--appx-accent, #0f6e6a);
+}
+
+.fav.on {
+  color: var(--appx-text-3, #8a8175);
+}
+</style>

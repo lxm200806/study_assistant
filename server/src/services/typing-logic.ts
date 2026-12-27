@@ -1,6 +1,6 @@
 import { stableUnit, type SmartQueueCandidate } from './smart-queue'
 
-export type TypingSource = 'smart' | 'wrong' | 'favorite' | 'random'
+export type TypingSource = 'smart' | 'wrong' | 'favorite' | 'random' | 'list'
 
 export interface QueueCandidate {
   id: string

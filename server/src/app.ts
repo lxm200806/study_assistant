@@ -22,6 +22,7 @@ import entitlementRoutes from './routes/entitlement.routes'
 import zhidouRoutes from './routes/zhidou.routes'
 import classRoutes from './routes/class.routes'
 import vstRoutes from './routes/vst.routes'
+import readingRoutes from './routes/reading.routes'
 import feedbackRoutes from './routes/feedback.routes'
 import wechatOaRoutes from './routes/wechat-oa.routes'
 import { getSiteAnnouncement, getSiteFeatureFlags } from './services/settings.service'
@@ -105,6 +106,7 @@ export function createApp() {
     app.use(`${base}/zhidou`, zhidouRoutes)
     app.use(`${base}/class`, classRoutes)
     app.use(`${base}/vst`, vstRoutes)
+    app.use(`${base}/reading`, readingRoutes)
     app.use(`${base}/feedback`, feedbackRoutes)
     app.use(`${base}/wechat/oa`, wechatOaRoutes)
     app.get(`${base}/public/site`, async (_req, res, next) => {

@@ -7,7 +7,9 @@ import request from 'supertest'
 import { PrismaClient } from '@prisma/client'
 import { generateTotp } from '../utils/totp'
 import { hashPassword } from '../utils/password'
-import { todayKey } from '../utils/date-key'
+import { addDaysToKey, todayKey } from '../utils/date-key'
+import { weekStartOf } from '../services/weekly-report-logic'
+import { loadVstPool } from '../data/vocabulary/vst-pool'
 import { bookContentId, vocabularyContentId } from '../utils/content-id'
 
 const TEST_BASE_URL = process.env.TEST_DATABASE_URL || process.env.DATABASE_URL || ''
@@ -935,6 +937,69 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
 
     const lists = await authed(api.get('/api/typing/lists'))
     expect(lists.status).toBe(404)
+  })
+
+  it('builds a past week report and queues the stuck words for dictation', async () => {
+    const text = `stuck-${Date.now()}`
+    const word = await prisma.vocabulary.create({
+      data: { id: vocabularyContentId(text), word: text, meaning: '卡住的词' }
+    })
+    const weekStart = addDaysToKey(weekStartOf(todayKey()), -21)
+    await prisma.dailyWordReview.create({
+      data: { learnerId, wordId: word.id, skill: 'writing', date: weekStart, attempts: 3, correctCount: 1, wasReview: true }
+    })
+    await prisma.typingSessionLog.create({
+      data: { learnerId, date: weekStart, durationMs: 120_000, typedChars: 9, correctChars: 9, itemCount: 1, correctCount: 1, kind: 'words' }
+    })
+
+    const report = await authed(api.get('/api/stats/weekly-report')).query({ week: addDaysToKey(weekStart, 3) })
+    expect(report.status).toBe(200)
+    expect(report.body.data).toMatchObject({
+      weekStart,
+      isCurrent: false,
+      current: { activeDays: 1, minutes: 2, practicedWords: 1, remembered: 0, accuracy: 33 },
+      stuckWords: [{ wordId: word.id, word: text, wrong: 2 }],
+      advice: { type: 'dictation', wordIds: [word.id] }
+    })
+
+    const queue = await authed(api.get('/api/typing/queue')).query({ source: 'list', wordIds: word.id })
+    expect(queue.status).toBe(200)
+    expect(queue.body.data.words.map((item: { id: string }) => item.id)).toEqual([word.id])
+  })
+
+  it('analyzes a passage after a vocabulary test and keeps word details for members', async () => {
+    const pool = loadVstPool()
+    const rare = pool.words.slice(8000).find(item => /^[a-z]{7,}$/.test(item.word))!.word
+    const text = `We like the ${rare} and we like the ${rare}. This is a good day for you and me.`
+    const analyze = () => authed(api.post('/api/reading/analyze')).send({ text })
+
+    expect((await authed(api.post('/api/reading/analyze')).send({ text: 'too short' })).status).toBe(400)
+    expect((await analyze()).body.data).toEqual({ needTest: true })
+
+    // 认识前 3000 个难度位置的词，之后都选「不认识」。
+    const answers = Array.from({ length: 60 }, (_, index) => {
+      const position = index * 180
+      const known = position < 3000
+      return { index, word: pool.words[position].word, optionIndex: known ? 0 : -1, isCorrect: known }
+    })
+    await prisma.vstSession.create({
+      data: { learnerId, mode: 'reading', flow: 'normal', status: 'completed', answers, finishedAt: new Date() }
+    })
+
+    const free = await analyze()
+    expect(free.status).toBe(200)
+    expect(free.body.data).toMatchObject({ needTest: false, locked: true, unknownWords: [], lists: [] })
+    expect(free.body.data.coverage).toBeLessThan(100)
+
+    const grant = await prisma.entitlementGrant.create({
+      data: { accountId: accountUserId, permissionKey: 'english.books.all', sourceType: 'admin' }
+    })
+    const member = await analyze()
+    await prisma.entitlementGrant.delete({ where: { id: grant.id } })
+    await prisma.vstSession.deleteMany({ where: { learnerId } })
+    expect(member.body.data.locked).toBe(false)
+    expect(member.body.data.unknownWords).toEqual([expect.objectContaining({ word: rare, count: 2 })])
+    expect(member.body.data.lists.length).toBeGreaterThan(0)
   })
 
   it('runs the typing activity, history, session and built-in article flow', async () => {

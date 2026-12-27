@@ -385,6 +385,17 @@ export function outcomeOf(record: Pick<VstAnswerRecord, 'optionIndex' | 'isCorre
   return record.isCorrect ? 'correct' : 'wrong'
 }
 
+/** 会话里记的是单词，估分需要它在题库里的难度位置；题库里已删掉的词不计。 */
+export function answerInputs(
+  positions: ReadonlyMap<string, number>,
+  answers: readonly VstAnswerRecord[]
+): VstAnswerInput[] {
+  return answers.flatMap(answer => {
+    const position = positions.get(answer.word)
+    return position === undefined ? [] : [{ position, outcome: outcomeOf(answer) }]
+  })
+}
+
 /** Fisher–Yates（rnd 注入：生产 Math.random，测试 seeded）。 */
 export function shuffled<T>(items: readonly T[], rnd: () => number): T[] {
   const out = [...items]

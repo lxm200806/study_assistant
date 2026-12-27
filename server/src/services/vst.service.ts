@@ -6,14 +6,13 @@ import {
   VST_DEEP_MIN_SCORE,
   VST_DONT_KNOW,
   VST_OPTION_COUNT,
+  answerInputs,
   assembleQuestion,
   assessVocabulary,
   isEstimateDone,
   levelAt,
-  outcomeOf,
   pickDistractors,
   shuffled,
-  type VstAnswerInput,
   type VstAnswerRecord,
   type VstFlow,
   type VstLevel,
@@ -167,16 +166,8 @@ async function drawQuestion(
   throw new VstDrawError(`第 ${level.band} 层抽不到可用词`)
 }
 
-/** 会话里记的是单词，估分需要它在题库里的难度位置；题库里已删掉的词不计。 */
-function answerInputs(pool: VstPool, answers: readonly VstAnswerRecord[]): VstAnswerInput[] {
-  return answers.flatMap(answer => {
-    const position = pool.positions.get(answer.word)
-    return position === undefined ? [] : [{ position, outcome: outcomeOf(answer) }]
-  })
-}
-
 function assess(pool: VstPool, answers: readonly VstAnswerRecord[]) {
-  return assessVocabulary(pool.words.length, answerInputs(pool, answers))
+  return assessVocabulary(pool.words.length, answerInputs(pool.positions, answers))
 }
 
 /** 抽下一道主题加测题；各主题都问够了返回 null。 */
@@ -190,7 +181,7 @@ async function drawThemeQuestion(
     q.theme ? [{ theme: q.theme, position: pool.positions.get(q.word) ?? 0 }] : []
   )
   const usedWords = new Set(questions.map(q => q.word))
-  const slot = nextThemeSlot(pool, answerInputs(pool, answers), asked, usedWords)
+  const slot = nextThemeSlot(pool, answerInputs(pool.positions, answers), asked, usedWords)
   return slot ? drawQuestion(pool, slot.level, questions.length, usedWords, rnd, slot.theme) : null
 }
 
@@ -459,7 +450,7 @@ export async function recordVstAnswer(
   const currentBand =
     nextQuestion?.band ?? levelAt(pool.words.length, pool.positions.get(question.word) ?? 0).band
   if (finished && session.flow === 'deep') {
-    radar.deep = buildDeepReport(pool, answerInputs(pool, answers), questions.some(q => q.theme))
+    radar.deep = buildDeepReport(pool, answerInputs(pool.positions, answers), questions.some(q => q.theme))
   }
   const status = finished ? 'completed' : 'active'
   const finishedAt = finished ? new Date() : null

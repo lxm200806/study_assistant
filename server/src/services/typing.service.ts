@@ -229,6 +229,7 @@ export async function getTypingQueue(
     includeMastered?: boolean
     allBooks?: boolean
     extraNew?: boolean
+    wordIds?: string[]
   }
 ) {
   const { source, count, mode } = options
@@ -333,6 +334,33 @@ export async function getTypingQueue(
       rejected: [],
       newLimitReached
     }
+  }
+
+  if (source === 'list') {
+    const ids = (options.wordIds || []).slice(0, count)
+    const [rows, stats, marks] = await Promise.all([
+      prisma.vocabulary.findMany({ where: { id: { in: ids } } }),
+      prisma.typingModeStat.findMany({ where: { learnerId, wordId: { in: ids } } }),
+      prisma.learnerWordMark.findMany({ where: { learnerId, wordId: { in: ids } } })
+    ])
+    const rowById = new Map(rows.map(row => [row.id, row]))
+    const statById = mergeModeStats(stats)
+    const markById = new Map(marks.map(mark => [mark.wordId, typingFlagsFrom(mark)]))
+    const writeScores = await writeScoreByWord(learnerId, ids)
+    const words = ids.flatMap(id => {
+      const row = rowById.get(id)
+      if (!row) return []
+      const stat = statById.get(id)
+      return [
+        toTypingWord(formatWordForClient(row), markById.get(id) || emptyTypingFlags(), row, {
+          due: stat?.due ?? null,
+          practiced: (stat?.practiceCount ?? 0) > 0,
+          recentLapse: !!stat?.recentLapse,
+          writeScore: writeScores.get(id) ?? 0
+        })
+      ]
+    })
+    return { source, mode, scopedToBook: false, bookCode: null, words, missing: [] as string[], rejected: [] }
   }
 
   let scopedWordIds: Set<string> | undefined

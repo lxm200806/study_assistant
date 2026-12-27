@@ -45,6 +45,8 @@ import {
   disableTwoFactorBodySchema,
   draftIdParamsSchema,
   dueCountQuerySchema,
+  weeklyReportQuerySchema,
+  readingAnalyzeBodySchema,
   globalMapQuerySchema,
   historyQuerySchema,
   idParamsSchema,
@@ -162,6 +164,8 @@ import {
   typingSessionResponseSchema,
   typingSummaryResponseSchema,
   weeklyReportResponseSchema,
+  readingPassagesResponseSchema,
+  readingAnalyzeResponseSchema,
   vstActiveSessionResponseSchema,
   vstAnswerResponseSchema,
   vstSessionListResponseSchema,
@@ -185,6 +189,10 @@ export const wordScoresQuery = registry.register('WordScoresQuery', wordScoresQu
 export const randomCountQuery = registry.register('RandomCountQuery', randomCountQuerySchema)
 export const globalMapQuery = registry.register('GlobalMapQuery', globalMapQuerySchema)
 export const dueCountQuery = registry.register('DueCountQuery', dueCountQuerySchema)
+export const weeklyReportQuery = registry.register('WeeklyReportQuery', weeklyReportQuerySchema)
+export const readingAnalyzeBody = registry.register('ReadingAnalyzeBody', readingAnalyzeBodySchema)
+export const readingPassagesResponse = registry.register('ReadingPassagesResponse', readingPassagesResponseSchema)
+export const readingAnalyzeResponse = registry.register('ReadingAnalyzeResponse', readingAnalyzeResponseSchema)
 export const bookSessionQuery = registry.register('BookSessionQuery', bookSessionQuerySchema)
 export const bookPreferencesBody = registry.register('BookPreferencesBody', bookPreferencesBodySchema)
 export const createClassGroupBody = registry.register('CreateClassGroupBody', createClassGroupBodySchema)

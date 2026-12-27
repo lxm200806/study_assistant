@@ -116,6 +116,12 @@ export const dueCountQuerySchema = z.object({
   type: wordTypeSchema.optional()
 })
 
+export const weeklyReportQuerySchema = z.object({
+  /** 那一周里的任意一天 */
+  week: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional()
+})
+export type WeeklyReportQuery = z.infer<typeof weeklyReportQuerySchema>
+
 export type BookSessionQuery = z.infer<typeof bookSessionQuerySchema>
 export type BookMapQuery = z.infer<typeof bookMapQuerySchema>
 export type BookMapPageQuery = z.infer<typeof bookMapPageQuerySchema>

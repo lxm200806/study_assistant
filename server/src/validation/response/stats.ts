@@ -12,14 +12,30 @@ export const dailyStatsResponseSchema = z.object({
   })
 })
 
+const weekSummarySchema = z.object({
+  activeDays: z.number().int(),
+  minutes: z.number().int(),
+  newWords: z.number().int(),
+  remembered: z.number().int(),
+  practicedWords: z.number().int(),
+  accuracy: z.number().int().nullable()
+})
+
 export const weeklyReportResponseSchema = z.object({
   success: z.literal(true),
   data: z.object({
-    totalWords: z.number().int(),
-    totalPhrases: z.number().int(),
-    activeDays: z.number().int(),
+    weekStart: z.string(),
+    weekEnd: z.string(),
+    isCurrent: z.boolean(),
     streak: z.number().int(),
-    accuracy: z.number().int(),
-    practiceCount: z.number().int()
+    current: weekSummarySchema,
+    previous: weekSummarySchema,
+    days: z.array(z.object({ date: z.string(), words: z.number().int(), minutes: z.number().int() })),
+    stuckWords: z.array(z.object({ wordId: z.string(), word: z.string(), meaning: z.string(), wrong: z.number().int() })),
+    advice: z.object({
+      type: z.enum(['start', 'dictation', 'more_days', 'keep']),
+      text: z.string(),
+      wordIds: z.array(z.string())
+    })
   })
 })

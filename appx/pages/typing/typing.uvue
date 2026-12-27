@@ -2,7 +2,7 @@
   <view class="desk">
     <view v-if="stage === 'setup' && lane === 'words' && autoStarting" class="setup">
       <view class="auto-starting">
-        <text class="auto-starting-text">正在进入{{ unitLabel }} · 拼写…</text>
+        <text class="auto-starting-text">{{ listIds.length > 0 ? '正在进入听写…' : `正在进入${unitLabel} · 拼写…` }}</text>
       </view>
     </view>
 
@@ -26,7 +26,10 @@
         <text class="summary-item">待复习 {{ vocabStore.dueCount.dueCount }}</text>
       </view>
 
-      <template v-if="unitCode.length > 0">
+      <template v-if="listIds.length > 0">
+        <text class="hint">听写周报里卡住的 {{ listIds.length }} 个词。</text>
+      </template>
+      <template v-else-if="unitCode.length > 0">
         <text class="hint">只拼写这一单元的词，用键盘输入英文。</text>
       </template>
       <template v-else>
@@ -228,7 +231,7 @@ import { formatPhonetics, hasPhonetics } from '@/utils/phonetic'
 import { splitWordSyllables } from '@/utils/syllables'
 import { atlasThumbUrl, displayAtlasUrl, pickAtlasSize, preloadWordAtlasIndex, resolveAtlasId } from '@/utils/wordAtlas'
 import { vocabularyAPI } from '@/services/learning'
-import { buildSpellCards, noteSpellWordResult, spellAnswerCorrect, type SpellCard, type SpellMode, type SpellWordResult } from '@/utils/typing-session'
+import { buildListCards, buildSpellCards, noteSpellWordResult, spellAnswerCorrect, type SpellCard, type SpellMode, type SpellWordResult } from '@/utils/typing-session'
 import { loadSpellingEnglishEnabled, loadSpellingSoundEnabled, saveSpellingEnglishEnabled, saveSpellingSoundEnabled } from '@/utils/spelling-settings'
 import { averageScore, scoreSnapshotsById, type RoundReportRow, type WordScoreSnapshot } from '@/utils/round-report'
 import {
@@ -257,6 +260,7 @@ const unitCount = ref(20)
 const unitNo = ref(0)
 const unitTitle = ref('')
 const autoStart = ref(false)
+const listIds = ref<string[]>([])
 const enteringAuto = ref(false)
 const autoStarting = computed(() => enteringAuto.value && stage.value === 'setup')
 const unitLabel = computed(() =>
@@ -433,6 +437,7 @@ onLoad((query: any) => {
   unitNo.value = state.unitNo
   unitTitle.value = state.unitTitle
   autoStart.value = state.autoStart
+  listIds.value = state.wordIds
   if (autoStart.value) enteringAuto.value = true
   syncTitle()
 })
@@ -505,10 +510,20 @@ async function startWords(): Promise<void> {
     const zhidou = await ensureCanPlay()
     if (zhidou == null || !zhidou.canPlay) return
     if (!(await requireEnglishStudent())) return
-    if (!(await ensureAccessibleCurrentBook())) return
-    const inUnit = unitCode.value.length > 0
-    screenMode.value = !inUnit && sourceMode.value === 'screen'
-    if (inUnit) {
+    const fromList = listIds.value.length > 0
+    if (!fromList && !(await ensureAccessibleCurrentBook())) return
+    const inUnit = !fromList && unitCode.value.length > 0
+    screenMode.value = !fromList && !inUnit && sourceMode.value === 'screen'
+    if (fromList) {
+      const result = await typingAPI.queue({ source: 'list', wordIds: listIds.value, count: listIds.value.length })
+      words.value = result.data?.words ?? []
+      if (words.value.length === 0) {
+        uni.showToast({ title: '这些词暂时读不到', icon: 'none' })
+        return
+      }
+      cards.value = buildListCards(words.value.length, soundEnabled.value ? 'dictation' : 'recall')
+      cardIndex.value = 0
+    } else if (inUnit) {
       const loaded = await vocabStore.loadSessionVocabulary(
         unitCount.value,
         'writing',
@@ -899,6 +914,7 @@ async function buildRoundReport(): Promise<RoundReportRow[]> {
 
 function restart(): void {
   stage.value = 'setup'
+  listIds.value = []
   words.value = []
   cards.value = []
   cardIndex.value = 0

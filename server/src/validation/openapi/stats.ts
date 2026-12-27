@@ -1,4 +1,4 @@
-import { registry, dailyStatsResponse, weeklyReportResponse, success } from './registry'
+import { registry, dailyStatsResponse, weeklyReportQuery, weeklyReportResponse, success } from './registry'
 
 export function registerStatsPaths(): void {
   registry.registerPath({
@@ -13,8 +13,9 @@ export function registerStatsPaths(): void {
     method: 'get',
     path: '/api/stats/weekly-report',
     tags: ['stats'],
-    summary: '近 7 天学习报告',
+    summary: '自然周家长周报',
     security: [{ bearerAuth: [] }],
+    request: { query: weeklyReportQuery },
     responses: { 200: success(weeklyReportResponse) }
   })
 }

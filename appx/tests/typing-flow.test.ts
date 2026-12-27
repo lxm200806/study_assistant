@@ -32,8 +32,10 @@ describe('typing flow helpers', () => {
       unitCount: 20,
       unitNo: 0,
       unitTitle: '',
-      autoStart: false
+      autoStart: false,
+      wordIds: []
     })
+    expect(parseTypingQuery({ words: 'a%2Cb, ,c' })).toMatchObject({ autoStart: true, wordIds: ['a', 'b', 'c'] })
     expect(
       parseTypingQuery({
         unit: ' u1 ',

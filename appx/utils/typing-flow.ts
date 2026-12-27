@@ -48,13 +48,20 @@ export function parseTypingQuery(query: TypingQueryInput | null | undefined): Ty
       unitCount: 20,
       unitNo: 0,
       unitTitle: '',
-      autoStart: false
+      autoStart: false,
+      wordIds: []
     }
   }
   const unit = String(query?.unit || '').trim()
   const count = Number(query?.count)
   const no = Number(query?.unitNo)
   const auto = String(query?.auto || '').trim()
+  // 指定词表（如周报里卡住的词），直接开始听写
+  const wordIds = decodeURIComponent(String(query?.words || ''))
+    .split(',')
+    .map(id => id.trim())
+    .filter(id => id.length > 0)
+    .slice(0, 50)
   return {
     lane: 'words',
     articleId: '',
@@ -63,7 +70,8 @@ export function parseTypingQuery(query: TypingQueryInput | null | undefined): Ty
     unitCount: Number.isFinite(count) && count > 0 ? Math.min(100, Math.floor(count)) : 20,
     unitNo: Number.isFinite(no) && no > 0 ? Math.floor(no) : 0,
     unitTitle: String(query?.unitTitle || '').trim(),
-    autoStart: unit.length > 0 && (auto === '1' || auto === 'true')
+    autoStart: wordIds.length > 0 || (unit.length > 0 && (auto === '1' || auto === 'true')),
+    wordIds
   }
 }
 

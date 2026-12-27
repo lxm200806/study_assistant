@@ -24,6 +24,14 @@
         <text class="row-label">会员</text>
         <text class="row-value">{{ planTitle }}</text>
       </view>
+      <view v-if="!userStore.isChinese" class="row" @tap="openPage('/pages/report/weekly')">
+        <text class="row-label">学习周报</text>
+        <text class="row-value">这周记住了什么 ›</text>
+      </view>
+      <view v-if="!userStore.isChinese" class="row" @tap="openPage('/pages/reading/reading')">
+        <text class="row-label">能读懂多少</text>
+        <text class="row-value">分析一段英文 ›</text>
+      </view>
       <view class="row" @tap="goLedger">
         <text class="row-label">知豆</text>
         <text class="row-value">{{ zhidouText }} ›</text>
@@ -118,6 +126,10 @@ async function loadSiteInfo(): Promise<void> {
   } catch (_) {
     announcement.value = ''
   }
+}
+
+function openPage(url: string): void {
+  uni.navigateTo({ url })
 }
 
 function goLedger(): void {
