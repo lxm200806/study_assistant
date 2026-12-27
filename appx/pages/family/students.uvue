@@ -96,7 +96,7 @@ const enterTargetId = computed(() => {
 
 function isDefaultDisplayName(value: string): boolean {
   const trimmed = value.trim()
-  return trimmed.length === 0 || trimmed === '游客' || trimmed === userStore.username
+  return trimmed.length === 0 || trimmed === '游客' || trimmed === '微信用户' || trimmed === userStore.username
 }
 
 // 网页版微信登录的新游客：先设置账号昵称，再给默认的「我」起学习者昵称；小程序游客保持游客模式，不强制引导。

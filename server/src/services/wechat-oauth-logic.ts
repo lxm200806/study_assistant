@@ -18,8 +18,12 @@ export interface WechatLoginTicketPayload {
 }
 
 export interface WechatBindTicketPayload {
+  /** 旧 ticket 可能没有 source，默认按公众号 oa 处理。 */
+  source?: 'oa' | 'web'
   openid: string
   unionid: string | null
+  nickname?: string | null
+  avatarUrl?: string | null
 }
 
 export const WECHAT_LOGIN_PAGE_PATH = '/pages/login/login'
@@ -89,12 +93,16 @@ export function normalizeAppBase(configured: string | null | undefined, requestO
   return (value.length > 0 ? value : String(requestOrigin ?? '')).replace(/\/+$/, '')
 }
 
-/** 微信 OAuth 授权页地址：PC 为开放平台网站应用扫码，微信内为公众号网页授权（静默 snsapi_base）。 */
+/**
+ * 微信 OAuth 授权页地址：PC 为开放平台网站应用扫码，微信内为公众号网页授权。
+ * 登录默认静默 snsapi_base（仅拿 openid）；绑定微信时传 scope: 'userinfo' 以获取 UnionID/昵称头像。
+ */
 export function buildWechatAuthorizeUrl(args: {
   mode: WechatOAuthMode
   appid: string
   redirectUri: string
   state: string
+  scope?: 'base' | 'userinfo'
 }): string {
   const appid = encodeURIComponent(args.appid)
   const redirect = encodeURIComponent(args.redirectUri)
@@ -102,7 +110,8 @@ export function buildWechatAuthorizeUrl(args: {
   if (args.mode === 'web') {
     return `https://open.weixin.qq.com/connect/qrconnect?appid=${appid}&redirect_uri=${redirect}&response_type=code&scope=snsapi_login&state=${state}#wechat_redirect`
   }
-  return `https://open.weixin.qq.com/connect/oauth2/authorize?appid=${appid}&redirect_uri=${redirect}&response_type=code&scope=snsapi_base&state=${state}#wechat_redirect`
+  const scope = args.scope === 'userinfo' ? 'snsapi_userinfo' : 'snsapi_base'
+  return `https://open.weixin.qq.com/connect/oauth2/authorize?appid=${appid}&redirect_uri=${redirect}&response_type=code&scope=${scope}&state=${state}#wechat_redirect`
 }
 
 export function oauthStateKey(state: string): string {

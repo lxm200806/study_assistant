@@ -3,7 +3,7 @@ import { removeHashQueryParams } from '@/platform/window'
 import { authAPI } from '@/services/auth'
 import type { WechatPayChannel } from '@/services/billing'
 import { showErrorDialog } from '@/utils/feedback'
-import { wechatAuthErrorMessage } from '@/utils/wechat-auth'
+import { bindingConflictFromError, wechatAuthErrorMessage } from '@/utils/wechat-auth'
 
 export { wechatAuthErrorMessage }
 
@@ -63,6 +63,17 @@ export async function handleWechatBindQuery(
     await authAPI.wechatBind(ticket)
     uni.showToast({ title: '微信授权成功，请重新点击购买', icon: 'none' })
   } catch (error) {
+    if (bindingConflictFromError(error) != null) {
+      uni.showModal({
+        title: '微信已绑定其他账号',
+        content: '该微信已经绑定另一个账号，请前往「账号与绑定」合并账号，统一后再继续操作。',
+        confirmText: '去处理',
+        success: modal => {
+          if (modal.confirm) uni.navigateTo({ url: '/pages/mine/bindings' })
+        }
+      })
+      return
+    }
     const message =
       error != null && typeof error === 'object' && 'message' in error
         ? String((error as { message: unknown }).message)

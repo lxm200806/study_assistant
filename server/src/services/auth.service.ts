@@ -2,7 +2,7 @@ import { randomBytes } from 'crypto'
 import prisma from '../prisma/client'
 import { hashPassword, comparePassword } from '../utils/password'
 import { LoginDto, RegisterDto, TokenResponse } from '../types'
-import { assertRegisterSms } from './sms.service'
+import { assertPhoneLoginSms, assertRegisterSms } from './sms.service'
 import { createChild, ensureActiveLearner, listChildren, setActiveLearner, type LearnerSummary } from './family.service'
 import { todayKey } from '../utils/date-key'
 import { isProduction, isRegisterSmsRequired } from '../config/env'
@@ -34,6 +34,13 @@ function passwordLoginSource(context?: SessionContext): string {
   const ua = String(context?.userAgent || '')
   if (/Android|iPhone|iPad|iPod|Mobile|HarmonyOS/i.test(ua)) return 'mobile_web'
   return 'desktop_web'
+}
+
+/** 手机号验证码登录来源：与密码登录区分，便于后台展示。 */
+function phoneLoginSource(context?: SessionContext): string {
+  const ua = String(context?.userAgent || '')
+  if (/Android|iPhone|iPad|iPod|Mobile|HarmonyOS/i.test(ua)) return 'phone_mobile'
+  return 'phone_desktop'
 }
 
 /** 记录最近登录时间与来源；失败不影响登录。 */
@@ -179,6 +186,47 @@ export async function login(dto: LoginDto, context?: SessionContext): Promise<To
   }
 }
 
+interface PhoneLoginLike {
+  id: string
+  username: string
+  passwordHash: string
+  isAdmin: boolean
+  plan: string
+  phone: string | null
+  isGuest: boolean
+  hasOnboarded: boolean
+  activeSubject: string
+  displayName: string | null
+  activeLearnerId: string | null
+  activeRole: string
+  tokenVersion: number
+  disabledAt: Date | null
+  mergedIntoId: string | null
+  twoFactorEnabled: boolean
+}
+
+/** 手机号 + 短信验证码登录（需先在登录页获取验证码）。 */
+export async function loginWithPhone(
+  phoneInput: string,
+  code: string,
+  context?: SessionContext
+): Promise<TokenResponse> {
+  const phone = await assertPhoneLoginSms(phoneInput, code)
+  let user: PhoneLoginLike | null = await prisma.user.findUnique({ where: { phone } })
+  if (!user) throw new Error('该手机号还没有注册')
+  user = await resolveMergedAccount(user)
+  if (user.disabledAt) throw new Error('账号已被禁用，请联系管理员')
+  if (user.twoFactorEnabled) {
+    throw new Error('该账号已开启两步验证，请使用用户名密码登录')
+  }
+  await recordUserLogin(user.id, phoneLoginSource(context))
+  const tokens = await issueSessionTokens(user, context)
+  return {
+    ...tokens,
+    user: await withFamily(user)
+  }
+}
+
 export async function refreshToken(
   token: string,
   context?: SessionContext
@@ -273,7 +321,7 @@ interface WechatCodeIdentity {
   unionid: string | null
 }
 
-async function exchangeWechatCode(code: string): Promise<WechatCodeIdentity> {
+export async function exchangeWechatCode(code: string): Promise<WechatCodeIdentity> {
   const trimmed = code.trim()
   if (trimmed.length === 0) throw new Error('Invalid wechat code')
   const appid = process.env.WECHAT_MP_APPID || 'wx1168f8eb7a664106'
@@ -322,9 +370,25 @@ function findUserByWechatOpenId(source: WechatLoginSource, openid: string) {
   return prisma.user.findUnique({ where: { wxOpenId: openid } })
 }
 
+/** 被合并停用的旧账号：沿 mergedIntoId 找到最终保留的账号。 */
+export async function resolveMergedAccount<T extends { mergedIntoId: string | null }>(
+  user: T
+): Promise<T> {
+  let current = user
+  for (let hops = 0; current.mergedIntoId && hops < 5; hops++) {
+    const next = (await prisma.user.findUnique({
+      where: { id: current.mergedIntoId }
+    })) as T | null
+    if (!next) break
+    current = next
+  }
+  return current
+}
+
 /**
  * 按微信来源 openid 找回账号（来源：小程序 mp / 公众号 oa / 网站应用 web）；
  * 找不到时再按 unionid 找回并补齐来源 openid；仍找不到则新建微信游客。
+ * 被合并的旧账号会跳到合并后的目标账号，避免同一微信再次建号。
  */
 export async function findOrCreateWechatUser(input: WechatIdentityInput) {
   const openid = input.openid.trim()
@@ -337,8 +401,12 @@ export async function findOrCreateWechatUser(input: WechatIdentityInput) {
     input.avatarUrl != null && input.avatarUrl.trim().length > 0 ? input.avatarUrl.trim().slice(0, 500) : null
 
   let user = await findUserByWechatOpenId(input.source, openid)
+  if (user) {
+    user = await resolveMergedAccount(user)
+  }
   if (!user && unionid) {
-    user = await prisma.user.findUnique({ where: { wxUnionId: unionid } })
+    const byUnion = await prisma.user.findUnique({ where: { wxUnionId: unionid } })
+    if (byUnion) user = await resolveMergedAccount(byUnion)
   }
 
   if (user) {
@@ -397,7 +465,7 @@ export async function findOrCreateWechatUser(input: WechatIdentityInput) {
         hasOnboarded: true,
         activeRole: 'student',
         activeSubject: 'english',
-        displayName: '游客'
+        displayName: '微信用户'
       }
     })
     await createChild(created.id, '我')
@@ -406,7 +474,7 @@ export async function findOrCreateWechatUser(input: WechatIdentityInput) {
     // 并发登录可能同时建号触发唯一约束冲突：回读已存在账号
     if ((error as { code?: string }).code === 'P2002') {
       const existing = await findUserByWechatOpenId(input.source, openid)
-      if (existing) return existing
+      if (existing) return resolveMergedAccount(existing)
     }
     throw error
   }

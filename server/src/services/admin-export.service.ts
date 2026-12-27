@@ -16,6 +16,9 @@ function loginSourceLabel(code?: string | null): string {
   if (code === 'web') return '电脑网页（微信扫码）'
   if (code === 'mobile_web') return '手机网页（账号密码）'
   if (code === 'desktop_web') return '电脑网页（账号密码）'
+  if (code === 'phone_mobile') return '手机网页（手机号验证码）'
+  if (code === 'phone_desktop') return '电脑网页（手机号验证码）'
+  if (code === 'account_merge') return '账号合并（切换保留）'
   return code || ''
 }
 
@@ -53,7 +56,7 @@ export async function exportOrdersCsv(input: { q?: string; status?: string; sort
       '用户名',
       '昵称',
       '手机号',
-      '是否游客',
+      '是否未绑定手机号',
       '商户订单号',
       '微信支付单号'
     ],
@@ -142,7 +145,7 @@ export async function exportUsersCsv(input: { q?: string; sort?: string }) {
       '昵称',
       '微信昵称',
       '手机号',
-      '是否游客',
+      '是否未绑定手机号',
       '套餐',
       '知豆',
       '学习者',

@@ -14,6 +14,14 @@ import {
   wechatExchangeHandler,
   wechatBindUrlHandler,
   wechatBindHandler,
+  accountBindingsHandler,
+  phoneLoginSendCodeHandler,
+  phoneLoginHandler,
+  bindPhoneSendCodeHandler,
+  bindPhoneHandler,
+  bindWechatPhoneHandler,
+  bindWechatMiniProgramHandler,
+  resolveBindingConflictHandler,
   bindGuestPhoneHandler,
   setSubjectHandler,
   listStudentsHandler,
@@ -38,17 +46,21 @@ import { requireFeatureFlag } from '../middleware/feature-flag'
 import { rateLimit } from '../middleware/rate-limit'
 import { validateBody, validateParams, validateQuery } from '../validation/validate'
 import {
+  bindingConflictResolveBodySchema,
   changePasswordBodySchema,
   credentialsBodySchema,
   deleteAccountBodySchema,
   disableTwoFactorBodySchema,
   idParamsSchema,
   onboardBodySchema,
+  phoneCodeBodySchema,
+  phoneLoginBodySchema,
   refreshBodySchema,
   registerBodySchema,
   smsSendBodySchema,
   usernameCheckBodySchema,
   wechatCodeBodySchema,
+  wechatPhoneBindBodySchema,
   guestPhoneBodySchema,
   roleBodySchema,
   setActiveStudentBodySchema,
@@ -74,6 +86,17 @@ const refreshLimit = rateLimit({ ...RATE_LIMITS.authRefresh, keyPrefix: 'auth-re
 const passwordLimit = rateLimit({ ...RATE_LIMITS.authPassword, keyPrefix: 'auth-password' })
 
 const smsLimit = rateLimit({ ...RATE_LIMITS.authRegister, keyPrefix: 'auth-sms' })
+const phoneSmsLimit = rateLimit({
+  ...RATE_LIMITS.authRegister,
+  keyPrefix: 'auth-phone-sms',
+  key: req => `${req.ip || 'unknown'}:${String(req.body?.phone || '')}`
+})
+const phoneLoginLimit = rateLimit({
+  ...RATE_LIMITS.authLogin,
+  keyPrefix: 'auth-phone-login',
+  key: req => `${req.ip || 'unknown'}:${String(req.body?.phone || '')}`
+})
+const bindSmsLimit = rateLimit({ ...RATE_LIMITS.authRegister, keyPrefix: 'auth-bind-sms' })
 const wechatWebLimit = rateLimit({ ...RATE_LIMITS.authWechatWeb, keyPrefix: 'auth-wechat-web' })
 const wechatLoginGate = requireFeatureFlag('wechat_login')
 
@@ -146,6 +169,55 @@ router.post(
   smsLimit,
   validateBody(guestPhoneBodySchema),
   bindGuestPhoneHandler
+)
+router.get('/bindings', authMiddleware, accountBindingsHandler)
+router.post(
+  '/phone/login/send-code',
+  phoneSmsLimit,
+  validateBody(phoneCodeBodySchema),
+  phoneLoginSendCodeHandler
+)
+router.post(
+  '/phone/login',
+  phoneLoginLimit,
+  validateBody(phoneLoginBodySchema),
+  phoneLoginHandler
+)
+router.post(
+  '/bindings/phone/send-code',
+  authMiddleware,
+  bindSmsLimit,
+  validateBody(phoneCodeBodySchema),
+  bindPhoneSendCodeHandler
+)
+router.post(
+  '/bindings/phone',
+  authMiddleware,
+  bindSmsLimit,
+  validateBody(phoneLoginBodySchema),
+  bindPhoneHandler
+)
+router.post(
+  '/bindings/phone/wechat',
+  wechatLoginGate,
+  authMiddleware,
+  wechatWebLimit,
+  validateBody(wechatPhoneBindBodySchema),
+  bindWechatPhoneHandler
+)
+router.post(
+  '/bindings/wechat/mp',
+  wechatLoginGate,
+  authMiddleware,
+  wechatWebLimit,
+  validateBody(wechatCodeBodySchema),
+  bindWechatMiniProgramHandler
+)
+router.post(
+  '/bindings/conflict',
+  authMiddleware,
+  validateBody(bindingConflictResolveBodySchema),
+  resolveBindingConflictHandler
 )
 
 export default router

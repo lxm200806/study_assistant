@@ -1,6 +1,6 @@
 import { randomBytes } from 'node:crypto'
-import prisma from '../prisma/client'
 import { loginWithWechatIdentity } from './auth.service'
+import { bindWechatIdentity, type BindWechatResult } from './account-binding.service'
 import type { SessionContext } from './auth-session.service'
 import { kvSet, kvTake } from './kv.service'
 import {
@@ -89,28 +89,36 @@ export async function createWechatLoginUrl(args: {
   return { url, mode }
 }
 
-/** 已登录账号在微信内补授权公众号 openid（用于 JSAPI 支付）。 */
+/**
+ * 已登录账号绑定微信：
+ * - 微信内：公众号网页授权 userinfo（拿 openid + unionid + 昵称头像；JSAPI 支付补 openid 也走这里）
+ * - 电脑浏览器：开放平台网站应用扫码 snsapi_login
+ */
 export async function createWechatBindUrl(args: {
   redirect?: string | null
+  mode?: string | null
+  userAgent?: string | null
   requestOrigin: string
-}): Promise<{ url: string }> {
-  const config = getWechatOAuthConfig('oa')
-  if (!config) throw new Error(missingConfigMessage('oa'))
+}): Promise<{ url: string; mode: WechatOAuthMode }> {
+  const mode = resolveWechatOAuthMode(args.mode, args.userAgent)
+  const config = getWechatOAuthConfig(mode)
+  if (!config) throw new Error(missingConfigMessage(mode))
   const appBase = appBaseFor(args.requestOrigin)
   const state = randomBytes(16).toString('hex')
   const payload: WechatOAuthStatePayload = {
-    mode: 'oa',
+    mode,
     purpose: 'bind',
     redirect: sanitizeInAppRedirect(args.redirect)
   }
   await kvSet(oauthStateKey(state), payload, OAUTH_STATE_TTL_MS)
   const url = buildWechatAuthorizeUrl({
-    mode: 'oa',
+    mode,
     appid: config.appid,
     redirectUri: buildWechatCallbackUri(appBase),
-    state
+    state,
+    scope: mode === 'oa' ? 'userinfo' : undefined
   })
-  return { url }
+  return { url, mode }
 }
 
 async function exchangeCodeForIdentity(
@@ -213,9 +221,13 @@ export async function handleWechatOAuthCallback(args: {
     const identity = await exchangeCodeForIdentity(payload.mode, code)
     const ticket = randomBytes(24).toString('hex')
     if (payload.purpose === 'bind') {
+      const profile = await fetchWechatProfile(payload.mode, identity)
       const ticketPayload: WechatBindTicketPayload = {
+        source: payload.mode,
         openid: identity.openid,
-        unionid: identity.unionid
+        unionid: identity.unionid,
+        ...(profile.nickname ? { nickname: profile.nickname } : {}),
+        ...(profile.avatarUrl ? { avatarUrl: profile.avatarUrl } : {})
       }
       await kvSet(oauthBindTicketKey(ticket), ticketPayload, OAUTH_TICKET_TTL_MS)
       return {
@@ -262,56 +274,20 @@ export async function exchangeWechatTicket(ticket: string, context?: SessionCont
   return loginWithWechatIdentity(identity, context)
 }
 
-async function bindWechatIdentityToUser(args: {
-  userId: string
-  openid: string
-  unionid: string | null
-}): Promise<{ bound: boolean }> {
-  if (!args.userId) throw new Error('WECHAT_BIND_TICKET_INVALID')
-  const user = await prisma.user.findUnique({ where: { id: args.userId } })
-  if (!user) throw new Error('WECHAT_BIND_TICKET_INVALID')
-  if (user.wxOaOpenId && user.wxOaOpenId !== args.openid) {
-    throw new Error('WECHAT_OA_ALREADY_BOUND')
-  }
-  const owner = await prisma.user.findUnique({
-    where: { wxOaOpenId: args.openid },
-    select: { id: true }
-  })
-  if (owner && owner.id !== user.id) throw new Error('WECHAT_OPENID_TAKEN')
-
-  const data: { wxOaOpenId?: string; wxUnionId?: string } = {}
-  if (!user.wxOaOpenId) data.wxOaOpenId = args.openid
-  if (args.unionid && !user.wxUnionId) {
-    const unionOwner = await prisma.user.findUnique({
-      where: { wxUnionId: args.unionid },
-      select: { id: true }
-    })
-    // unionid 被其他账号占用时只绑 openid，不做账号合并
-    if (!unionOwner || unionOwner.id === user.id) data.wxUnionId = args.unionid
-  }
-  if (Object.keys(data).length > 0) {
-    try {
-      await prisma.user.update({ where: { id: user.id }, data })
-    } catch (error) {
-      if ((error as { code?: string }).code === 'P2002') throw new Error('WECHAT_OPENID_TAKEN')
-      throw error
-    }
-  }
-  return { bound: true }
-}
-
-/** 已登录用户用一次性 bind ticket 绑定公众号 openid（须在 Bearer 鉴权下调用）。 */
+/** 已登录用户用一次性 bind ticket 绑定微信（公众号/网站应用，须在 Bearer 鉴权下调用）。 */
 export async function bindWithWechatTicket(
   userId: string,
   ticket: string
-): Promise<{ bound: boolean }> {
+): Promise<BindWechatResult> {
   const value = String(ticket ?? '').trim()
   if (value.length === 0) throw new Error('WECHAT_BIND_TICKET_INVALID')
   const payload = await kvTake<WechatBindTicketPayload>(oauthBindTicketKey(value))
   if (!payload?.openid) throw new Error('WECHAT_BIND_TICKET_INVALID')
-  return bindWechatIdentityToUser({
-    userId,
+  return bindWechatIdentity(userId, {
+    source: payload.source === 'web' ? 'web' : 'oa',
     openid: payload.openid,
-    unionid: payload.unionid
+    unionid: payload.unionid,
+    nickname: payload.nickname ?? null,
+    avatarUrl: payload.avatarUrl ?? null
   })
 }

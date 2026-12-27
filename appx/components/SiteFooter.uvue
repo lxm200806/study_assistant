@@ -1,0 +1,70 @@
+<template>
+  <view class="site-footer">
+    <text class="site-footer-brand">知语观己 · 天津沐兮科技有限公司</text>
+    <view class="site-footer-row">
+      <text class="site-footer-text">muxizhiyu.cn · </text>
+      <text class="site-footer-link" @tap="openIcp">津ICP备2026020787号-1</text>
+    </view>
+  </view>
+</template>
+
+<script setup lang="ts">
+import { openExternalUrl } from '@/platform/window'
+
+const ICP_CODE = '津ICP备2026020787号-1'
+
+function openIcp(): void {
+  // #ifdef H5
+  openExternalUrl('https://beian.miit.gov.cn/')
+  // #endif
+  // #ifdef MP-WEIXIN
+  uni.setClipboardData({
+    data: ICP_CODE,
+    success: () => {
+      uni.showToast({ title: '备案号已复制', icon: 'none' })
+    }
+  })
+  // #endif
+}
+</script>
+
+<style>
+.site-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  margin-top: 24px;
+  padding-top: 14px;
+  padding-bottom: 20px;
+  border-top-width: 1px;
+  border-top-style: solid;
+  border-top-color: var(--appx-border, #e0d7cb);
+}
+
+.site-footer-brand {
+  font-size: 11px;
+  line-height: 18px;
+  color: var(--appx-text-3, #8a8175);
+  text-align: center;
+}
+
+.site-footer-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+
+.site-footer-text {
+  font-size: 11px;
+  line-height: 18px;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.site-footer-link {
+  font-size: 11px;
+  line-height: 18px;
+  color: var(--appx-text-2, #6d645b);
+}
+</style>

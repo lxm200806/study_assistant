@@ -492,7 +492,7 @@ onMounted(() => {
                 <strong>{{ row.user.nickname }}</strong>
                 <span class="muted small">
                   {{ row.user.username }}
-                  <span v-if="row.user.isGuest" class="tag warn">游客</span>
+                  <span v-if="row.user.isGuest" class="tag warn">未绑定手机号</span>
                   <template v-if="row.user.phone"> · {{ row.user.phone }}</template>
                 </span>
               </td>

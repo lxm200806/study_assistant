@@ -6,6 +6,8 @@ h1 { font-size: 1.35rem; margin: 0; }
 h2 { font-size: 1.05rem; margin: 0 0 0.6rem; }
 h3 { font-size: 0.95rem; margin: 1.1rem 0 0.5rem; }
 .muted { color: #5c6b7a; margin: 0.2rem 0 0; }
+.site-icp { margin-top: 1.2rem; padding-top: 0.8rem; border-top: 1px solid #e6edf3; color: #5c6b7a; font-size: 0.82rem; text-align: center; }
+.site-icp a { color: #5c6b7a; }
 .small { font-size: 0.82rem; }
 .top { display: flex; justify-content: space-between; gap: 0.75rem; align-items: flex-start; margin-bottom: 1rem; }
 nav { display: flex; gap: 0.4rem; flex-wrap: wrap; }

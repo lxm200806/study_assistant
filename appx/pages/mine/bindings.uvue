@@ -1,0 +1,713 @@
+<template>
+  <view class="page">
+    <view class="head">
+      <text class="eyebrow">账号</text>
+      <text class="title">账号与绑定</text>
+      <text class="desc">绑定微信和手机号后，微信小程序、微信内网页、电脑扫码和手机号登录都会进入同一个账号。</text>
+    </view>
+
+    <text v-if="loading && bindings == null" class="empty">加载中…</text>
+
+    <template v-else>
+      <view class="card">
+        <view class="section-head">
+          <text class="section-title">绑定微信</text>
+          <text :class="['badge', bindings != null && bindings.wechat.bound ? 'badge-ok' : '']">
+            {{ bindings != null && bindings.wechat.bound ? '已绑定' : '未绑定' }}
+          </text>
+        </view>
+        <text class="section-desc">绑定后，微信小程序、微信内网页和电脑扫码登录将进入同一个账号。</text>
+
+        <view v-if="bindings != null && bindings.wechat.bound" class="status-box">
+          <text class="status-line">已绑定渠道：{{ wechatSourcesText }}</text>
+          <text class="status-line">
+            UnionID：{{ bindings.wechat.unionIdBound ? '已获取，多平台账号可统一' : '未获取（需将公众号、小程序、网站应用绑定到同一个微信开放平台账号）' }}
+          </text>
+          <text v-if="bindings.wechat.nickname != null && bindings.wechat.nickname.length > 0" class="status-line">
+            微信昵称：{{ bindings.wechat.nickname }}
+          </text>
+        </view>
+
+        <button class="primary" :disabled="wechatBusy" @tap="bindWechat">{{ wechatButtonText }}</button>
+        <text class="hint">
+          {{ bindings != null && bindings.wechat.bound
+            ? '重新授权可刷新微信资料并尝试获取 UnionID。'
+            : '绑定后可用于身份识别；公众号需要授权一次用户信息才能获取 UnionID。' }}
+        </text>
+      </view>
+
+      <view class="card">
+        <view class="section-head">
+          <text class="section-title">绑定手机号</text>
+          <text :class="['badge', bindings != null && bindings.phone != null ? 'badge-ok' : '']">
+            {{ bindings != null && bindings.phone != null ? '已绑定' : '未绑定' }}
+          </text>
+        </view>
+        <text class="section-desc">绑定后，可以使用手机号验证码登录，也方便找回账号。</text>
+
+        <view v-if="bindings != null && bindings.phone != null" class="status-box">
+          <text class="status-line">已绑定手机号：{{ bindings.phoneMasked }}</text>
+        </view>
+        <template v-else>
+          <!-- #ifdef MP-WEIXIN -->
+          <button
+            class="primary"
+            open-type="getPhoneNumber"
+            :disabled="phoneBusy"
+            @getphonenumber="onGetPhoneNumber"
+          >
+            {{ phoneBusy ? '绑定中…' : '微信一键绑定手机号' }}
+          </button>
+          <text class="hint">将使用微信手机号快速验证授权，仅用于账号绑定和登录。</text>
+          <!-- #endif -->
+          <!-- #ifndef MP-WEIXIN -->
+          <input
+            class="field"
+            type="number"
+            maxlength="11"
+            v-model="phone"
+            placeholder="11 位手机号"
+          />
+          <view class="code-row">
+            <input
+              class="field code-field"
+              type="number"
+              maxlength="6"
+              v-model="smsCode"
+              placeholder="6 位验证码"
+            />
+            <button class="code-btn" :disabled="sending || cooldown > 0" @tap="sendBindCode">
+              {{ sendButtonText }}
+            </button>
+          </view>
+          <button class="primary" :disabled="phoneBusy" @tap="bindPhoneBySms">
+            {{ phoneBusy ? '绑定中…' : '绑定手机号' }}
+          </button>
+          <text class="hint">网页版需通过短信验证码验证手机号；如果手机号已被其他账号绑定，下一步可选择合并账号。</text>
+          <!-- #endif -->
+        </template>
+      </view>
+
+      <view v-if="bindings != null" class="card summary-card">
+        <text class="summary-title">{{ unifiedTitle }}</text>
+        <text class="section-desc">{{ unifiedDesc }}</text>
+      </view>
+
+      <SiteFooter />
+    </template>
+
+    <!-- 绑定冲突选择弹窗 -->
+    <view v-if="conflict != null" class="modal-mask">
+      <view class="modal">
+        <text class="modal-title">{{ conflictTitle }}</text>
+        <text class="modal-desc">请选择要保留的账号。另一个账号会合并到保留的账号中并停用，学习记录、订单、会员和知豆都会保留。</text>
+
+        <view class="account-box">
+          <text class="account-label">当前登录账号</text>
+          <text class="account-name">{{ conflict.current.displayName }}</text>
+          <text class="account-meta">{{ accountMeta(conflict.current) }}</text>
+        </view>
+
+        <view class="account-box">
+          <text class="account-label">已绑定该{{ conflict.field === 'phone' ? '手机号' : '微信' }}的账号</text>
+          <text class="account-name">{{ conflict.other.displayName }}</text>
+          <text class="account-meta">{{ accountMeta(conflict.other) }}</text>
+        </view>
+
+        <button class="primary" :disabled="resolving" @tap="resolveConflict('keep_current')">
+          {{ resolving ? '处理中…' : '保留当前账号并合并' }}
+        </button>
+        <button class="ghost" :disabled="resolving" @tap="resolveConflict('keep_other')">
+          保留原账号并切换
+        </button>
+        <button class="ghost" :disabled="resolving" @tap="closeConflict">取消</button>
+      </view>
+    </view>
+  </view>
+</template>
+
+<script setup lang="ts">
+import { computed, onUnmounted, ref } from 'vue'
+import SiteFooter from '@/components/SiteFooter.uvue'
+import {
+  authAPI,
+  type AccountBindings,
+  type AccountBindingSummary,
+  type BindingConflict,
+  type BindingResult
+} from '@/services/auth'
+import { useUserStore } from '@/stores/user'
+import { openExternalUrl, removeHashQueryParams } from '@/platform/window'
+import { showErrorDialog } from '@/utils/feedback'
+import {
+  bindingConflictFromError,
+  parseWechatBindQuery,
+  wechatAuthErrorMessage
+} from '@/utils/wechat-auth'
+import { readWechatLoginCode } from '@/utils/guest'
+import type { ApiResponse } from '@/types/auth'
+
+interface PhoneNumberEvent {
+  detail?: {
+    code?: string
+    errMsg?: string
+  }
+}
+
+const userStore = useUserStore()
+const bindings = ref<AccountBindings | null>(null)
+const loading = ref(true)
+const wechatBusy = ref(false)
+const phoneBusy = ref(false)
+const sending = ref(false)
+const cooldown = ref(0)
+const phone = ref('')
+const smsCode = ref('')
+const conflict = ref<BindingConflict | null>(null)
+const resolving = ref(false)
+let cooldownTimer = 0
+
+const wechatButtonText = computed(() => {
+  if (wechatBusy.value) return '处理中…'
+  if (bindings.value == null || !bindings.value.wechat.bound) return '绑定微信'
+  return bindings.value.wechat.unionIdBound ? '重新授权微信' : '重新授权微信（获取 UnionID）'
+})
+
+const wechatSourcesText = computed(() => {
+  const w = bindings.value?.wechat
+  if (w == null) return ''
+  const parts: string[] = []
+  if (w.miniProgramBound) parts.push('小程序')
+  if (w.officialAccountBound) parts.push('公众号网页')
+  if (w.websiteAppBound) parts.push('电脑扫码')
+  return parts.length > 0 ? parts.join('、') : '微信'
+})
+
+function hasOfficialAndWebsite(): boolean {
+  const w = bindings.value?.wechat
+  return w != null && w.officialAccountBound && w.websiteAppBound
+}
+
+const unifiedTitle = computed(() => {
+  const b = bindings.value
+  if (b == null) return ''
+  if (b.phone != null && (b.wechat.unionIdBound || hasOfficialAndWebsite())) return '账号已统一'
+  if (b.phone != null && b.wechat.bound) return '手机号与当前微信渠道已绑定'
+  if (b.phone != null || b.wechat.bound) return '继续绑定即可统一多端账号'
+  return '绑定微信和手机号，跨平台登录更省心'
+})
+
+const unifiedDesc = computed(() => {
+  const b = bindings.value
+  if (b == null) return ''
+  if (b.phone != null && b.wechat.unionIdBound) {
+    return '手机号已绑定，微信 UnionID 已获取：小程序、微信内网页、电脑扫码和手机号登录都会进入本账号。'
+  }
+  if (b.phone != null && hasOfficialAndWebsite()) {
+    return '手机号已绑定，公众号网页和电脑扫码微信都已绑定到本账号：这些入口和手机号登录都会进入本账号。'
+  }
+  if (b.phone != null && b.wechat.bound) {
+    return '手机号与当前微信渠道已绑定。再绑定另一个微信渠道，或在开放平台绑定后重新授权获取 UnionID，其他入口也会进入本账号。'
+  }
+  const missing: string[] = []
+  if (b.phone == null) missing.push('手机号')
+  if (!b.wechat.bound) missing.push('微信')
+  else if (!b.wechat.unionIdBound && !hasOfficialAndWebsite()) {
+    missing.push('另一个微信渠道（公众号网页 / 电脑扫码，或获取 UnionID）')
+  }
+  if (missing.length === 0) return '当前绑定已满足账号统一条件。'
+  return `还需要绑定：${missing.join('、')}。`
+})
+
+const sendButtonText = computed(() => {
+  if (cooldown.value >= 60) return `${Math.ceil(cooldown.value / 60)} 分钟`
+  if (cooldown.value > 0) return `${cooldown.value} 秒`
+  return '获取验证码'
+})
+
+const conflictTitle = computed(() =>
+  conflict.value?.field === 'phone' ? '该手机号已绑定另一个账号' : '该微信已绑定另一个账号'
+)
+
+function errorMessage(error: unknown, fallback: string): string {
+  if (error != null && typeof error === 'object' && 'message' in error) {
+    const message = String((error as { message: unknown }).message || '').trim()
+    if (message.length > 0) return message
+  }
+  return fallback
+}
+
+function showToast(title: string): void {
+  uni.showToast({ title, icon: 'none' })
+}
+
+function accountMeta(summary: AccountBindingSummary): string {
+  const parts: string[] = []
+  if (summary.phoneMasked != null) parts.push(`手机 ${summary.phoneMasked}`)
+  if (summary.wechatBound) parts.push('已绑微信')
+  parts.push(`学习者 ${summary.learners} 个`)
+  if (summary.hasMembership) parts.push('有会员')
+  if (summary.paidOrders > 0) parts.push(`订单 ${summary.paidOrders} 笔`)
+  if (summary.zhidou > 0) parts.push(`知豆 ${summary.zhidou}`)
+  return parts.join(' · ')
+}
+
+async function loadBindings(): Promise<void> {
+  loading.value = true
+  try {
+    const result = await authAPI.bindings()
+    if (result.success === true && result.data != null) bindings.value = result.data
+  } catch (error) {
+    showToast(errorMessage(error, '加载绑定信息失败'))
+  } finally {
+    loading.value = false
+  }
+}
+
+function applyBoundUser(result: ApiResponse<BindingResult>): void {
+  if (result.data?.user != null) userStore.applyProfile(result.data.user)
+}
+
+async function completeWechatBind(ticket: string): Promise<void> {
+  if (wechatBusy.value) return
+  wechatBusy.value = true
+  try {
+    const result = await authAPI.wechatBind(ticket)
+    applyBoundUser(result)
+    uni.showToast({ title: '微信绑定成功', icon: 'success' })
+    await loadBindings()
+  } catch (error) {
+    const conflictItem = bindingConflictFromError(error)
+    if (conflictItem != null) {
+      conflict.value = conflictItem
+      return
+    }
+    showErrorDialog(
+      wechatAuthErrorMessage(errorMessage(error, '微信绑定失败')),
+      '微信绑定失败'
+    )
+  } finally {
+    wechatBusy.value = false
+  }
+}
+
+async function bindWechat(): Promise<void> {
+  if (wechatBusy.value) return
+  // #ifdef MP-WEIXIN
+  wechatBusy.value = true
+  try {
+    const code = await readWechatLoginCode()
+    const result = await authAPI.bindWechatByMiniProgram(code)
+    applyBoundUser(result)
+    uni.showToast({ title: '微信绑定成功', icon: 'success' })
+    await loadBindings()
+  } catch (error) {
+    const conflictItem = bindingConflictFromError(error)
+    if (conflictItem != null) {
+      conflict.value = conflictItem
+    } else {
+      showErrorDialog(errorMessage(error, '微信绑定失败'), '微信绑定失败')
+    }
+  } finally {
+    wechatBusy.value = false
+  }
+  return
+  // #endif
+  // #ifndef MP-WEIXIN
+  wechatBusy.value = true
+  try {
+    const result = await authAPI.wechatBindUrl('/pages/mine/bindings')
+    const url = result.data?.url || ''
+    if (url.length === 0) throw new Error(result.error || '微信授权未配置')
+    if (!openExternalUrl(url)) throw new Error('当前环境无法打开微信授权页')
+  } catch (error) {
+    wechatBusy.value = false
+    showErrorDialog(errorMessage(error, '微信绑定失败'), '微信绑定失败')
+  }
+  // #endif
+}
+
+async function handlePhoneBind(request: Promise<ApiResponse<BindingResult>>): Promise<void> {
+  if (phoneBusy.value) return
+  phoneBusy.value = true
+  try {
+    const result = await request
+    applyBoundUser(result)
+    phone.value = ''
+    smsCode.value = ''
+    uni.showToast({ title: '手机号绑定成功', icon: 'success' })
+    await loadBindings()
+  } catch (error) {
+    const conflictItem = bindingConflictFromError(error)
+    if (conflictItem != null) {
+      conflict.value = conflictItem
+      return
+    }
+    showToast(errorMessage(error, '手机号绑定失败'))
+  } finally {
+    phoneBusy.value = false
+  }
+}
+
+function onGetPhoneNumber(event: PhoneNumberEvent): void {
+  const code = event?.detail?.code != null ? String(event.detail.code) : ''
+  if (code.length === 0) {
+    showToast('已取消手机号授权')
+    return
+  }
+  void handlePhoneBind(authAPI.bindPhoneByWechat(code))
+}
+
+function phoneOk(): boolean {
+  return /^1[3-9]\d{9}$/.test(phone.value.trim())
+}
+
+function bindPhoneBySms(): void {
+  if (phoneBusy.value) return
+  if (!phoneOk()) {
+    showToast('请输入正确的手机号')
+    return
+  }
+  const code = smsCode.value.trim()
+  if (code.length !== 6) {
+    showToast('请输入 6 位验证码')
+    return
+  }
+  void handlePhoneBind(authAPI.bindPhoneBySms(phone.value.trim(), code))
+}
+
+async function sendBindCode(): Promise<void> {
+  if (sending.value || cooldown.value > 0) return
+  if (!phoneOk()) {
+    showToast('请输入正确的手机号')
+    return
+  }
+  sending.value = true
+  try {
+    const result = await authAPI.bindPhoneSendCode(phone.value.trim())
+    showToast('验证码已发送')
+    const seconds = Math.max(1, Math.ceil(Number(result.data?.cooldownMs || 60_000) / 1000))
+    cooldown.value = seconds
+    if (cooldownTimer > 0) clearInterval(cooldownTimer)
+    cooldownTimer = setInterval(() => {
+      cooldown.value -= 1
+      if (cooldown.value <= 0) {
+        clearInterval(cooldownTimer)
+        cooldownTimer = 0
+      }
+    }, 1000) as unknown as number
+  } catch (error) {
+    showToast(errorMessage(error, '发送失败'))
+  } finally {
+    sending.value = false
+  }
+}
+
+async function resolveConflict(action: 'keep_current' | 'keep_other'): Promise<void> {
+  const current = conflict.value
+  if (current == null || resolving.value) return
+  resolving.value = true
+  try {
+    const result = await authAPI.resolveBindingConflict(current.token, action)
+    const data = result.data
+    if (data == null) throw new Error('操作失败')
+    if (data.kept === 'other') {
+      await userStore.applyAccountSwitch({
+        accessToken: data.accessToken,
+        refreshToken: data.refreshToken,
+        user: data.user
+      })
+      uni.showToast({ title: '已切换到原账号', icon: 'none' })
+    } else {
+      userStore.applyProfile(data.user)
+      uni.showToast({ title: '账号已合并', icon: 'success' })
+    }
+    conflict.value = null
+    phone.value = ''
+    smsCode.value = ''
+    await loadBindings()
+  } catch (error) {
+    conflict.value = null
+    showErrorDialog(errorMessage(error, '合并账号失败'), '合并账号失败')
+    await loadBindings()
+  } finally {
+    resolving.value = false
+  }
+}
+
+function closeConflict(): void {
+  if (resolving.value) return
+  conflict.value = null
+}
+
+onLoad((query: Record<string, unknown>) => {
+  const parsed = parseWechatBindQuery(query)
+  if (parsed.ticket.length === 0 && parsed.error.length === 0) return
+  removeHashQueryParams(['wechatBindTicket', 'wechatBindError'])
+  if (parsed.error.length > 0) {
+    showErrorDialog(wechatAuthErrorMessage(parsed.error), '微信绑定失败')
+    return
+  }
+  void completeWechatBind(parsed.ticket)
+})
+
+onShow(async () => {
+  const loggedIn = await userStore.checkLogin()
+  if (!loggedIn) {
+    uni.reLaunch({ url: '/pages/login/login' })
+    return
+  }
+  await loadBindings()
+})
+
+onUnmounted(() => {
+  if (cooldownTimer > 0) clearInterval(cooldownTimer)
+})
+</script>
+
+<style>
+.page {
+  min-height: 100vh;
+  background-color: var(--appx-main-bg, #f4f1ea);
+  color: var(--appx-ink, #1f1a14);
+  padding: 22px 18px 96px;
+  box-sizing: border-box;
+}
+
+.head {
+  margin-bottom: 16px;
+}
+
+.eyebrow {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.title {
+  display: block;
+  margin-top: 4px;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.desc {
+  display: block;
+  margin-top: 6px;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--appx-text-2, #6d645b);
+}
+
+.card {
+  background-color: var(--appx-surface, #fffdf8);
+  border-radius: 14px;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+}
+
+.section-head {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.section-title {
+  font-size: 16px;
+  font-weight: bold;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.badge {
+  font-size: 12px;
+  color: var(--appx-text-3, #8a8175);
+  background-color: var(--appx-main-bg, #f4f1ea);
+  border-radius: 999px;
+  padding: 3px 10px;
+}
+
+.badge-ok {
+  color: var(--appx-accent, #0f6e6a);
+  background-color: var(--appx-accent-soft, #e7f3ef);
+}
+
+.section-desc {
+  display: block;
+  margin-top: 8px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--appx-text-2, #5c5348);
+}
+
+.hint {
+  display: block;
+  margin-top: 8px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.status-box {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background-color: var(--appx-main-bg, #f4f1ea);
+}
+
+.status-line {
+  display: block;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--appx-text-2, #5c5348);
+}
+
+.field {
+  display: block;
+  width: 100%;
+  height: 40px;
+  margin-top: 10px;
+  box-sizing: border-box;
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+  background-color: var(--appx-surface-2, #ffffff);
+  border-radius: 12px;
+  padding-left: 12px;
+  padding-right: 12px;
+  font-size: 16px;
+  color: var(--appx-ink, #1f1a14);
+  line-height: 40px;
+}
+
+.code-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.code-row .code-field {
+  flex: 1;
+  width: 0;
+}
+
+.code-btn {
+  width: 112px;
+  margin-top: 10px;
+  margin-left: 8px;
+  line-height: 40px;
+  border-radius: 12px;
+  font-size: 14px;
+  background-color: var(--appx-accent, #0f6e6a);
+  color: #ffffff;
+}
+
+.primary,
+.ghost {
+  width: 100%;
+  margin-top: 12px;
+  line-height: 44px;
+  border-radius: 999px;
+  font-size: 15px;
+}
+
+.primary {
+  background-color: var(--appx-accent, #0f6e6a);
+  color: #ffffff;
+}
+
+.ghost {
+  background-color: transparent;
+  color: var(--appx-ink, #1f1a14);
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+}
+
+.summary-card {
+  background-color: var(--appx-accent-soft, #e7f3ef);
+}
+
+.summary-title {
+  display: block;
+  font-size: 15px;
+  font-weight: bold;
+  color: var(--appx-accent, #0f6e6a);
+}
+
+.empty {
+  display: block;
+  margin-top: 24px;
+  text-align: center;
+  font-size: 14px;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.modal-mask {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 100;
+  background-color: rgba(0, 0, 0, 0.45);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 20px;
+}
+
+.modal {
+  background-color: var(--appx-surface, #fffdf8);
+  border-radius: 16px;
+  padding: 18px 16px;
+}
+
+.modal-title {
+  display: block;
+  font-size: 18px;
+  font-weight: bold;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.modal-desc {
+  display: block;
+  margin-top: 8px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--appx-text-2, #5c5348);
+}
+
+.account-box {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background-color: var(--appx-main-bg, #f4f1ea);
+}
+
+.account-label {
+  display: block;
+  font-size: 11px;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.account-name {
+  display: block;
+  margin-top: 2px;
+  font-size: 15px;
+  font-weight: bold;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.account-meta {
+  display: block;
+  margin-top: 3px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--appx-text-2, #5c5348);
+}
+</style>

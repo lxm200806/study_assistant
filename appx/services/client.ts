@@ -7,7 +7,12 @@ export function getAuthToken(): string | null {
   return token == null || token.length === 0 ? null : token
 }
 
-type ApiError = Error & { status?: number; network?: boolean; code?: string }
+type ApiError = Error & {
+  status?: number
+  network?: boolean
+  code?: string
+  conflict?: unknown
+}
 
 function apiError(message: string, status?: number, code?: string): ApiError {
   const error = new Error(message) as ApiError
@@ -193,7 +198,10 @@ export async function request<T>(
           return
         }
 
-        reject(apiError(errMsg, statusCode, body.code))
+        const error = apiError(errMsg, statusCode, body.code)
+        const conflict = (body as { conflict?: unknown }).conflict
+        if (conflict != null) error.conflict = conflict
+        reject(error)
       },
       fail: (err: any) => {
         reject(networkError(err?.errMsg != null ? String(err.errMsg) : 'Network error'))

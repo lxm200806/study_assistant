@@ -406,7 +406,7 @@ onMounted(() => {
               <strong>{{ row.user.nickname }}</strong>
               <span class="muted small">
                 {{ row.user.username }}
-                <span v-if="row.user.isGuest" class="tag warn">游客</span>
+                <span v-if="row.user.isGuest" class="tag warn">未绑定手机号</span>
               </span>
             </td>
             <td>
@@ -470,7 +470,7 @@ onMounted(() => {
         <span>付款人</span>
         <strong>
           {{ order.user.nickname }}（{{ order.user.username }}）
-          <span v-if="order.user.isGuest" class="tag warn">游客</span>
+          <span v-if="order.user.isGuest" class="tag warn">未绑定手机号</span>
         </strong>
       </div>
       <div><span>手机号</span><strong>{{ order.user.phone || '未绑定' }}</strong></div>

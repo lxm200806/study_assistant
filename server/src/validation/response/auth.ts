@@ -114,5 +114,62 @@ export const wechatOAuthUrlResponseSchema = z.object({
 
 export const wechatBindResponseSchema = z.object({
   success: z.literal(true),
-  data: z.object({ bound: z.boolean() })
+  data: z.object({ bound: z.boolean() }).passthrough()
+})
+
+export const accountBindingsResponseSchema = z.object({
+  success: z.literal(true),
+  data: z.object({
+    phone: z.string().nullable(),
+    phoneMasked: z.string().nullable(),
+    isGuest: z.boolean(),
+    wechat: z.object({
+      bound: z.boolean(),
+      unionIdBound: z.boolean(),
+      miniProgramBound: z.boolean(),
+      officialAccountBound: z.boolean(),
+      websiteAppBound: z.boolean(),
+      nickname: z.string().nullable(),
+      avatarUrl: z.string().nullable(),
+      profileUpdatedAt: z.string().nullable()
+    })
+  })
+})
+
+export const bindingConflictSummarySchema = z.object({
+  displayName: z.string(),
+  isGuest: z.boolean(),
+  phoneMasked: z.string().nullable(),
+  wechatBound: z.boolean(),
+  learners: z.number(),
+  paidOrders: z.number(),
+  hasMembership: z.boolean(),
+  zhidou: z.number(),
+  createdAt: z.string()
+})
+
+export const bindingConflictSchema = z.object({
+  field: z.enum(['phone', 'wechat']),
+  token: z.string(),
+  current: bindingConflictSummarySchema,
+  other: bindingConflictSummarySchema
+})
+
+export const bindingResultResponseSchema = z.object({
+  success: z.literal(true),
+  data: z.object({
+    bound: z.literal(true),
+    user: userSummarySchema
+  })
+})
+
+export const bindingConflictResolveResponseSchema = z.object({
+  success: z.literal(true),
+  data: z.object({
+    kept: z.enum(['current', 'other']),
+    user: userSummarySchema,
+    merge: anyObject,
+    accessToken: z.string().optional(),
+    refreshToken: z.string().optional()
+  })
 })

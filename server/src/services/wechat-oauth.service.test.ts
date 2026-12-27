@@ -5,17 +5,17 @@ const kvMock = vi.hoisted(() => ({
   kvTake: vi.fn()
 }))
 
-const prismaMock = vi.hoisted(() => ({
-  user: { findUnique: vi.fn(), update: vi.fn() }
-}))
-
 const authMock = vi.hoisted(() => ({
   loginWithWechatIdentity: vi.fn()
 }))
 
+const bindingMock = vi.hoisted(() => ({
+  bindWechatIdentity: vi.fn()
+}))
+
 vi.mock('./kv.service', () => kvMock)
-vi.mock('../prisma/client', () => ({ default: prismaMock }))
 vi.mock('./auth.service', () => authMock)
+vi.mock('./account-binding.service', () => bindingMock)
 
 import {
   bindWithWechatTicket,
@@ -115,13 +115,15 @@ describe('wechat login url', () => {
     ).rejects.toThrow('微信扫码登录未配置')
   })
 
-  it('creates a bind url that stores the sanitized redirect', async () => {
+  it('creates a bind url that stores the sanitized redirect (OA userinfo for unionid)', async () => {
     stubOAuthEnv()
     const result = await createWechatBindUrl({
       redirect: '/pages/mine/class-capacity?id=1',
+      userAgent: 'Mozilla/5.0 MicroMessenger/8.0',
       requestOrigin: 'http://localhost:3005'
     })
-    expect(result.url).toContain('scope=snsapi_base')
+    expect(result.mode).toBe('oa')
+    expect(result.url).toContain('scope=snsapi_userinfo')
     const [, payload, ttl] = kvMock.kvSet.mock.calls[0]
     expect(payload).toEqual({
       mode: 'oa',
@@ -129,6 +131,18 @@ describe('wechat login url', () => {
       redirect: '/pages/mine/class-capacity?id=1'
     })
     expect(ttl).toBeGreaterThan(0)
+  })
+
+  it('creates a website app bind url on non-WeChat browsers', async () => {
+    stubOAuthEnv()
+    const result = await createWechatBindUrl({
+      redirect: '/pages/mine/bindings',
+      userAgent: 'Mozilla/5.0 Chrome/120',
+      requestOrigin: 'http://localhost:3005'
+    })
+    expect(result.mode).toBe('web')
+    expect(result.url).toContain('https://open.weixin.qq.com/connect/qrconnect?appid=wx-web')
+    expect(result.url).toContain('scope=snsapi_login')
   })
 })
 
@@ -248,7 +262,7 @@ describe('wechat oauth callback', () => {
     expect(fetchMock).not.toHaveBeenCalled()
   })
 
-  it('stores a bind ticket and redirects back to the app page', async () => {
+  it('stores a bind ticket (with source/profile) and redirects back to the app page', async () => {
     stubOAuthEnv()
     kvMock.kvTake.mockResolvedValue({
       mode: 'oa',
@@ -257,7 +271,20 @@ describe('wechat oauth callback', () => {
     })
     vi.stubGlobal(
       'fetch',
-      vi.fn(async () => jsonResponse({ openid: 'oa-openid', unionid: 'union-1' }))
+      vi.fn(async (url: string) => {
+        if (String(url).includes('/sns/oauth2/access_token')) {
+          return jsonResponse({
+            openid: 'oa-openid',
+            unionid: 'union-1',
+            access_token: 'user-token',
+            scope: 'snsapi_userinfo'
+          })
+        }
+        return jsonResponse({
+          nickname: '微信小明',
+          headimgurl: 'https://img.example/a.png'
+        })
+      })
     )
 
     const result = await handleWechatOAuthCallback({
@@ -268,7 +295,13 @@ describe('wechat oauth callback', () => {
 
     const [ticketKey, ticketPayload] = kvMock.kvSet.mock.calls[0]
     expect(ticketKey).toMatch(/^wechat:bind:ticket:/)
-    expect(ticketPayload).toEqual({ openid: 'oa-openid', unionid: 'union-1' })
+    expect(ticketPayload).toEqual({
+      source: 'oa',
+      openid: 'oa-openid',
+      unionid: 'union-1',
+      nickname: '微信小明',
+      avatarUrl: 'https://img.example/a.png'
+    })
     const ticket = String(ticketKey).split(':').pop()
     expect(result.redirectUrl).toBe(
       `${APP_URL}/#/pages/mine/class-capacity?id=1&wechatBindTicket=${ticket}`
@@ -349,62 +382,69 @@ describe('wechat ticket exchange', () => {
 })
 
 describe('wechat bind ticket', () => {
-  it('binds the OA openid and unionid to the signed-in user', async () => {
-    kvMock.kvTake.mockResolvedValue({ openid: 'oa-openid', unionid: 'union-1' })
-    prismaMock.user.findUnique
-      .mockResolvedValueOnce({ id: 'u1', wxOaOpenId: null, wxUnionId: null })
-      .mockResolvedValueOnce(null)
-      .mockResolvedValueOnce(null)
-    prismaMock.user.update.mockResolvedValue({ id: 'u1' })
+  it('delegates OA bind ticket to account-binding with source/profile', async () => {
+    kvMock.kvTake.mockResolvedValue({
+      source: 'oa',
+      openid: 'oa-openid',
+      unionid: 'union-1',
+      nickname: '微信小明',
+      avatarUrl: 'https://img.example/a.png'
+    })
+    bindingMock.bindWechatIdentity.mockResolvedValue({
+      status: 'bound',
+      bound: true,
+      user: { id: 'u1' }
+    })
 
     const result = await bindWithWechatTicket('u1', 'bind-ticket')
 
     expect(kvMock.kvTake).toHaveBeenCalledWith(oauthBindTicketKey('bind-ticket'))
-    expect(result).toEqual({ bound: true })
-    expect(prismaMock.user.update).toHaveBeenCalledWith({
-      where: { id: 'u1' },
-      data: { wxOaOpenId: 'oa-openid', wxUnionId: 'union-1' }
+    expect(bindingMock.bindWechatIdentity).toHaveBeenCalledWith('u1', {
+      source: 'oa',
+      openid: 'oa-openid',
+      unionid: 'union-1',
+      nickname: '微信小明',
+      avatarUrl: 'https://img.example/a.png'
+    })
+    expect(result).toEqual({ status: 'bound', bound: true, user: { id: 'u1' } })
+  })
+
+  it('defaults legacy bind tickets without source to OA and web source to web', async () => {
+    bindingMock.bindWechatIdentity.mockResolvedValue({
+      status: 'bound',
+      bound: true,
+      user: { id: 'u1' }
+    })
+    kvMock.kvTake.mockResolvedValueOnce({ openid: 'legacy-openid', unionid: null })
+    await bindWithWechatTicket('u1', 'legacy')
+    expect(bindingMock.bindWechatIdentity).toHaveBeenLastCalledWith('u1', {
+      source: 'oa',
+      openid: 'legacy-openid',
+      unionid: null,
+      nickname: null,
+      avatarUrl: null
+    })
+
+    kvMock.kvTake.mockResolvedValueOnce({
+      source: 'web',
+      openid: 'web-openid',
+      unionid: 'union-2'
+    })
+    await bindWithWechatTicket('u1', 'web-ticket')
+    expect(bindingMock.bindWechatIdentity).toHaveBeenLastCalledWith('u1', {
+      source: 'web',
+      openid: 'web-openid',
+      unionid: 'union-2',
+      nickname: null,
+      avatarUrl: null
     })
   })
 
-  it('rejects when another account owns the OA openid', async () => {
-    kvMock.kvTake.mockResolvedValue({ openid: 'oa-openid', unionid: null })
-    prismaMock.user.findUnique
-      .mockResolvedValueOnce({ id: 'u1', wxOaOpenId: null, wxUnionId: null })
-      .mockResolvedValueOnce({ id: 'other' })
-
-    await expect(bindWithWechatTicket('u1', 'bind-ticket')).rejects.toThrow(
-      'WECHAT_OPENID_TAKEN'
-    )
-    expect(prismaMock.user.update).not.toHaveBeenCalled()
-  })
-
-  it('rejects when the account is already bound to a different OA openid', async () => {
-    kvMock.kvTake.mockResolvedValue({ openid: 'oa-openid', unionid: null })
-    prismaMock.user.findUnique.mockResolvedValueOnce({
-      id: 'u1',
-      wxOaOpenId: 'another-openid',
-      wxUnionId: null
-    })
-
-    await expect(bindWithWechatTicket('u1', 'bind-ticket')).rejects.toThrow(
-      'WECHAT_OA_ALREADY_BOUND'
-    )
-  })
-
-  it('keeps the openid binding when unionid belongs to another account', async () => {
-    kvMock.kvTake.mockResolvedValue({ openid: 'oa-openid', unionid: 'union-1' })
-    prismaMock.user.findUnique
-      .mockResolvedValueOnce({ id: 'u1', wxOaOpenId: null, wxUnionId: null })
-      .mockResolvedValueOnce(null)
-      .mockResolvedValueOnce({ id: 'other' })
-    prismaMock.user.update.mockResolvedValue({ id: 'u1' })
-
-    await bindWithWechatTicket('u1', 'bind-ticket')
-    expect(prismaMock.user.update).toHaveBeenCalledWith({
-      where: { id: 'u1' },
-      data: { wxOaOpenId: 'oa-openid' }
-    })
+  it('passes through conflict result', async () => {
+    kvMock.kvTake.mockResolvedValue({ source: 'oa', openid: 'oa-openid', unionid: 'union-1' })
+    const conflict = { status: 'conflict', code: 'WECHAT_UNIONID_TAKEN', message: 'x', conflict: {} }
+    bindingMock.bindWechatIdentity.mockResolvedValue(conflict)
+    await expect(bindWithWechatTicket('u1', 'ticket')).resolves.toBe(conflict)
   })
 
   it('rejects invalid bind tickets', async () => {

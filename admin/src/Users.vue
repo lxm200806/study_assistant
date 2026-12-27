@@ -135,7 +135,10 @@ const loginSourceLabels: Record<string, string> = {
   oa: '微信内网页（公众号）',
   web: '电脑网页（微信扫码）',
   mobile_web: '手机网页（账号密码）',
-  desktop_web: '电脑网页（账号密码）'
+  desktop_web: '电脑网页（账号密码）',
+  phone_mobile: '手机网页（手机号验证码）',
+  phone_desktop: '电脑网页（手机号验证码）',
+  account_merge: '账号合并（切换保留）'
 }
 
 const planLabels: Record<string, string> = {
@@ -237,7 +240,7 @@ function bindingTags(u: UserDetail): string[] {
   const tags: string[] = []
   if (u.disabledAt) tags.push('已禁用')
   if (u.mergedIntoId) tags.push('已合并')
-  if (u.isGuest) tags.push('游客账号')
+  if (u.isGuest) tags.push('未绑定手机号')
   if (u.isAdmin) tags.push(`管理员 · ${roleLabel(u.adminRole)}`)
   if (u.phone) tags.push('已绑定手机号')
   if (u.wechat.bound.miniProgram) tags.push('微信小程序')
@@ -649,7 +652,7 @@ onMounted(() => {
                   <strong>{{ row.nickname }}</strong>
                   <span class="muted small">
                     {{ row.username }}
-                    <span v-if="row.isGuest" class="tag warn">游客</span>
+                    <span v-if="row.isGuest" class="tag warn">未绑定手机号</span>
                     <span v-if="row.disabledAt" class="tag danger">已禁用</span>
                     <span v-if="row.mergedIntoId" class="tag danger">已合并</span>
                     <span v-if="row.isAdmin" class="tag">管理员</span>
@@ -711,8 +714,8 @@ onMounted(() => {
         <strong>{{ user.phone || '未绑定手机号' }}</strong>
       </div>
       <div>
-        <span>游客状态</span>
-        <strong>{{ user.isGuest ? '微信游客' : '正式账号' }}</strong>
+        <span>账号类型</span>
+        <strong>{{ user.isGuest ? '微信账号（未绑定手机号）' : '正式账号' }}</strong>
       </div>
       <div>
         <span>当前套餐</span>

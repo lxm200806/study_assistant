@@ -13,6 +13,53 @@ export interface SetActiveStudentResponse extends ApiResponse<unknown> {
   learner?: LearnerInfo
 }
 
+export interface AccountBindings {
+  phone: string | null
+  phoneMasked: string | null
+  isGuest: boolean
+  wechat: {
+    bound: boolean
+    unionIdBound: boolean
+    miniProgramBound: boolean
+    officialAccountBound: boolean
+    websiteAppBound: boolean
+    nickname: string | null
+    avatarUrl: string | null
+    profileUpdatedAt: string | null
+  }
+}
+
+export interface AccountBindingSummary {
+  displayName: string
+  isGuest: boolean
+  phoneMasked: string | null
+  wechatBound: boolean
+  learners: number
+  paidOrders: number
+  hasMembership: boolean
+  zhidou: number
+  createdAt: string
+}
+
+export interface BindingConflict {
+  field: 'phone' | 'wechat'
+  token: string
+  current: AccountBindingSummary
+  other: AccountBindingSummary
+}
+
+export interface BindingResult {
+  bound: boolean
+  user?: AuthUser
+}
+
+export interface BindingConflictResolution {
+  kept: 'current' | 'other'
+  user: AuthUser
+  accessToken?: string
+  refreshToken?: string
+}
+
 export const authAPI = {
   wechat(code: string): Promise<TokenResponse> {
     return requestDirect<TokenResponse>('/auth/wechat', 'POST', { code })
@@ -29,15 +76,53 @@ export const authAPI = {
     return requestDirect<TokenResponse>('/auth/wechat/exchange', 'POST', { ticket })
   },
 
-  wechatBindUrl(redirect: string): Promise<ApiResponse<{ url: string }>> {
-    return request<{ url: string }>(
-      `/auth/wechat/bind-url?${buildQuery({ redirect })}`,
+  wechatBindUrl(redirect: string, mode?: 'web' | 'oa'): Promise<ApiResponse<{ url: string; mode?: string }>> {
+    const query = mode != null
+      ? `${buildQuery({ redirect })}&mode=${encodeURIComponent(mode)}`
+      : buildQuery({ redirect })
+    return request<{ url: string; mode?: string }>(
+      `/auth/wechat/bind-url?${query}`,
       'GET'
     )
   },
 
-  wechatBind(ticket: string): Promise<ApiResponse<{ bound: boolean }>> {
-    return request<{ bound: boolean }>('/auth/wechat/bind', 'POST', { ticket })
+  wechatBind(ticket: string): Promise<ApiResponse<BindingResult>> {
+    return request<BindingResult>('/auth/wechat/bind', 'POST', { ticket })
+  },
+
+  bindings(): Promise<ApiResponse<AccountBindings>> {
+    return request<AccountBindings>('/auth/bindings', 'GET')
+  },
+
+  phoneLoginSendCode(phone: string): Promise<ApiResponse<{ cooldownMs: number; tomorrow: boolean }>> {
+    return requestDirect('/auth/phone/login/send-code', 'POST', { phone })
+  },
+
+  loginByPhone(phone: string, code: string): Promise<TokenResponse> {
+    return requestDirect<TokenResponse>('/auth/phone/login', 'POST', { phone, code })
+  },
+
+  bindPhoneSendCode(phone: string): Promise<ApiResponse<{ cooldownMs: number; tomorrow: boolean }>> {
+    return requestDirect('/auth/bindings/phone/send-code', 'POST', { phone })
+  },
+
+  bindPhoneBySms(phone: string, code: string): Promise<ApiResponse<BindingResult>> {
+    return request<BindingResult>('/auth/bindings/phone', 'POST', { phone, code })
+  },
+
+  bindPhoneByWechat(code: string): Promise<ApiResponse<BindingResult>> {
+    return request<BindingResult>('/auth/bindings/phone/wechat', 'POST', { code })
+  },
+
+  bindWechatByMiniProgram(code: string): Promise<ApiResponse<BindingResult>> {
+    return request<BindingResult>('/auth/bindings/wechat/mp', 'POST', { code })
+  },
+
+  resolveBindingConflict(
+    token: string,
+    action: 'keep_current' | 'keep_other'
+  ): Promise<ApiResponse<BindingConflictResolution>> {
+    return request<BindingConflictResolution>('/auth/bindings/conflict', 'POST', { token, action })
   },
 
   bindPhone(phone: string, code: string): Promise<TokenResponse> {

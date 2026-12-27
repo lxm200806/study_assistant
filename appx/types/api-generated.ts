@@ -1048,11 +1048,12 @@ export interface paths {
             path?: never;
             cookie?: never;
         };
-        /** 获取微信内补授权地址（绑定公众号 openid，用于 JSAPI 支付） */
+        /** 获取绑定微信授权地址（微信内公众号 userinfo / 电脑网站应用扫码） */
         get: {
             parameters: {
                 query?: {
                     redirect?: string;
+                    mode?: "web" | "oa";
                 };
                 header?: never;
                 path?: never;
@@ -1095,7 +1096,7 @@ export interface paths {
         };
         get?: never;
         put?: never;
-        /** 绑定公众号 openid（用一次性 bind ticket，用于 JSAPI 支付） */
+        /** 用一次性 bind ticket 绑定微信（冲突时返回 409 + conflict 选择凭证） */
         post: {
             parameters: {
                 query?: never;
@@ -1120,6 +1121,406 @@ export interface paths {
                 };
                 /** @description 请求参数不正确 */
                 400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+                /** @description 请求参数不正确 */
+                409: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+            };
+        };
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/auth/bindings": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** 当前账号手机号与微信绑定状态 */
+        get: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody?: never;
+            responses: {
+                /** @description 成功 */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["AccountBindingsResponse"];
+                    };
+                };
+            };
+        };
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/auth/phone/login/send-code": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** 发送手机号登录验证码 */
+        post: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody?: {
+                content: {
+                    "application/json": components["schemas"]["PhoneCodeBody"];
+                };
+            };
+            responses: {
+                /** @description 成功 */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["AnyDataResponse"];
+                    };
+                };
+                /** @description 请求参数不正确 */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+            };
+        };
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/auth/phone/login": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** 手机号验证码登录 */
+        post: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody?: {
+                content: {
+                    "application/json": components["schemas"]["PhoneLoginBody"];
+                };
+            };
+            responses: {
+                /** @description 成功 */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["TokenResponse"];
+                    };
+                };
+                /** @description 请求参数不正确 */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+            };
+        };
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/auth/bindings/phone/send-code": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** 发送绑定手机号验证码 */
+        post: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody?: {
+                content: {
+                    "application/json": components["schemas"]["PhoneCodeBody"];
+                };
+            };
+            responses: {
+                /** @description 成功 */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["AnyDataResponse"];
+                    };
+                };
+                /** @description 请求参数不正确 */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+            };
+        };
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/auth/bindings/phone": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** 验证码绑定手机号（被其他账号占用时返回 409 + conflict 选择凭证） */
+        post: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody?: {
+                content: {
+                    "application/json": components["schemas"]["PhoneLoginBody"];
+                };
+            };
+            responses: {
+                /** @description 成功 */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["BindingResultResponse"];
+                    };
+                };
+                /** @description 请求参数不正确 */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+                /** @description 请求参数不正确 */
+                409: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+            };
+        };
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/auth/bindings/phone/wechat": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** 小程序微信手机号授权 code 绑定手机号 */
+        post: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody?: {
+                content: {
+                    "application/json": components["schemas"]["WechatPhoneBindBody"];
+                };
+            };
+            responses: {
+                /** @description 成功 */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["BindingResultResponse"];
+                    };
+                };
+                /** @description 请求参数不正确 */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+                /** @description 请求参数不正确 */
+                409: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+            };
+        };
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/auth/bindings/wechat/mp": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** 小程序 wx.login code 绑定当前微信 */
+        post: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody?: {
+                content: {
+                    "application/json": components["schemas"]["WechatCodeBody"];
+                };
+            };
+            responses: {
+                /** @description 成功 */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["BindingResultResponse"];
+                    };
+                };
+                /** @description 请求参数不正确 */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+                /** @description 请求参数不正确 */
+                409: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+            };
+        };
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/auth/bindings/conflict": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** 处理绑定冲突：保留当前账号合并或保留原账号切换 */
+        post: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody?: {
+                content: {
+                    "application/json": components["schemas"]["BindingConflictResolveBody"];
+                };
+            };
+            responses: {
+                /** @description 成功 */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["BindingConflictResolveResponse"];
+                    };
+                };
+                /** @description 请求参数不正确 */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+                /** @description 请求参数不正确 */
+                409: {
                     headers: {
                         [name: string]: unknown;
                     };
@@ -7662,6 +8063,26 @@ export interface components {
         };
         WechatBindQuery: {
             redirect?: string;
+            /** @enum {string} */
+            mode?: "web" | "oa";
+        };
+        WechatCodeBody: {
+            code: string;
+        };
+        PhoneCodeBody: {
+            phone: string;
+        };
+        PhoneLoginBody: {
+            phone: string;
+            code: string;
+        };
+        WechatPhoneBindBody: {
+            code: string;
+        };
+        BindingConflictResolveBody: {
+            token: string;
+            /** @enum {string} */
+            action: "keep_current" | "keep_other";
         };
         WechatOAuthUrlResponse: {
             /** @enum {boolean} */
@@ -7677,6 +8098,92 @@ export interface components {
             success: true;
             data: {
                 bound: boolean;
+            };
+        };
+        AccountBindingsResponse: {
+            /** @enum {boolean} */
+            success: true;
+            data: {
+                phone: string | null;
+                phoneMasked: string | null;
+                isGuest: boolean;
+                wechat: {
+                    bound: boolean;
+                    unionIdBound: boolean;
+                    miniProgramBound: boolean;
+                    officialAccountBound: boolean;
+                    websiteAppBound: boolean;
+                    nickname: string | null;
+                    avatarUrl: string | null;
+                    profileUpdatedAt: string | null;
+                };
+            };
+        };
+        BindingResultResponse: {
+            /** @enum {boolean} */
+            success: true;
+            data: {
+                /** @enum {boolean} */
+                bound: true;
+                user: {
+                    id: string;
+                    username: string;
+                    isAdmin?: boolean;
+                    adminRole?: string | null;
+                    hasOnboarded?: boolean;
+                    plan?: string;
+                    activeSubject?: string;
+                    accountType?: string;
+                    displayName?: string;
+                    activeLearnerId?: string | null;
+                    activeRole?: string;
+                    learner?: {
+                        id: string;
+                        name: string;
+                        activeSubject?: string;
+                    } | null;
+                    children?: {
+                        id: string;
+                        name: string;
+                        activeSubject?: string;
+                    }[];
+                };
+            };
+        };
+        BindingConflictResolveResponse: {
+            /** @enum {boolean} */
+            success: true;
+            data: {
+                /** @enum {string} */
+                kept: "current" | "other";
+                user: {
+                    id: string;
+                    username: string;
+                    isAdmin?: boolean;
+                    adminRole?: string | null;
+                    hasOnboarded?: boolean;
+                    plan?: string;
+                    activeSubject?: string;
+                    accountType?: string;
+                    displayName?: string;
+                    activeLearnerId?: string | null;
+                    activeRole?: string;
+                    learner?: {
+                        id: string;
+                        name: string;
+                        activeSubject?: string;
+                    } | null;
+                    children?: {
+                        id: string;
+                        name: string;
+                        activeSubject?: string;
+                    }[];
+                };
+                merge: {
+                    [key: string]: unknown;
+                };
+                accessToken?: string;
+                refreshToken?: string;
             };
         };
     };

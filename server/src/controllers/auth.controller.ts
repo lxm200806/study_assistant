@@ -1,5 +1,5 @@
 import { Request, Response } from 'express'
-import { register, login, refreshToken, getProfile, updateDisplayName, completeOnboarding, wechatGuestLogin, bindGuestPhone, setActiveSubject, setActiveRole, getTwoFactorStatus, setupTwoFactor, enableTwoFactor, disableTwoFactor, changePassword } from '../services/auth.service'
+import { register, login, loginWithPhone, refreshToken, getProfile, updateDisplayName, completeOnboarding, wechatGuestLogin, bindGuestPhone, setActiveSubject, setActiveRole, getTwoFactorStatus, setupTwoFactor, enableTwoFactor, disableTwoFactor, changePassword } from '../services/auth.service'
 import {
   bindWithWechatTicket,
   createWechatBindUrl,
@@ -7,10 +7,31 @@ import {
   exchangeWechatTicket,
   handleWechatOAuthCallback
 } from '../services/wechat-oauth.service'
+import {
+  BindingError,
+  bindPhoneWithSms,
+  bindPhoneWithWechatCode,
+  bindWechatWithMiniProgramCode,
+  getAccountBindings,
+  resolveBindingConflict
+} from '../services/account-binding.service'
 import { normalizeAppBase, wechatLoginRedirect } from '../services/wechat-oauth-logic'
 import { validatedQuery } from '../validation/validate'
-import type { WechatBindQuery, WechatLoginUrlQuery, WechatTicketBody } from '../validation/schemas'
-import { checkRegisterUsername, sendRegisterSms } from '../services/sms.service'
+import type {
+  BindingConflictResolveBody,
+  PhoneCodeBody,
+  PhoneLoginBody,
+  WechatBindQuery,
+  WechatLoginUrlQuery,
+  WechatPhoneBindBody,
+  WechatTicketBody
+} from '../validation/schemas'
+import {
+  checkRegisterUsername,
+  sendBindPhoneSms,
+  sendPhoneLoginSms,
+  sendRegisterSms
+} from '../services/sms.service'
 import { RegisterWaitError } from '../services/register-throttle'
 import { archiveChild, createChild, listChildren, renameChild, setActiveLearner } from '../services/family.service'
 import { listSessions, revokeAllSessions, revokeSession, type SessionContext } from '../services/auth-session.service'
@@ -352,6 +373,8 @@ export async function wechatBindUrlHandler(req: Request, res: Response) {
     const query = validatedQuery<WechatBindQuery>(res)
     const data = await createWechatBindUrl({
       redirect: query.redirect,
+      mode: query.mode,
+      userAgent: String(req.headers['user-agent'] || ''),
       requestOrigin: requestOrigin(req)
     })
     res.status(200).json({ success: true, data })
@@ -360,25 +383,154 @@ export async function wechatBindUrlHandler(req: Request, res: Response) {
   }
 }
 
+function sendBindingError(res: Response, error: unknown) {
+  if (error instanceof BindingError) {
+    return res.status(error.status).json({
+      success: false,
+      error: error.message,
+      code: error.code
+    })
+  }
+  const code = (error as Error).message
+  if (code === 'WECHAT_OPENID_TAKEN' || code === 'WECHAT_UNIONID_TAKEN') {
+    return res.status(409).json({ success: false, error: '该微信已绑定其他账号', code })
+  }
+  if (code === 'WECHAT_OA_ALREADY_BOUND' || code === 'WECHAT_ALREADY_BOUND') {
+    return res.status(409).json({ success: false, error: '当前账号已绑定其他微信', code })
+  }
+  if (code === 'WECHAT_BIND_TICKET_INVALID') {
+    return res.status(400).json({ success: false, error: '微信授权已过期，请重试', code })
+  }
+  if (code === 'CONFLICT_EXPIRED') {
+    return res.status(400).json({ success: false, error: '操作已过期，请重新验证', code })
+  }
+  const message = typeof (error as Error)?.message === 'string' && (error as Error).message.length > 0
+    ? (error as Error).message
+    : '绑定失败，请重试'
+  return res.status(400).json({ success: false, error: message, code: code || undefined })
+}
+
 export async function wechatBindHandler(req: Request, res: Response) {
   try {
     const { ticket } = req.body as WechatTicketBody
-    const data = await bindWithWechatTicket(req.userId!, ticket)
+    const result = await bindWithWechatTicket(req.userId!, ticket)
+    if (result.status === 'conflict') {
+      return res.status(409).json({
+        success: false,
+        error: result.message,
+        code: result.code,
+        conflict: result.conflict
+      })
+    }
+    res.status(200).json({ success: true, data: { bound: true, user: result.user } })
+  } catch (error) {
+    sendBindingError(res, error)
+  }
+}
+
+export async function accountBindingsHandler(req: Request, res: Response) {
+  try {
+    const data = await getAccountBindings(req.userId!)
     res.status(200).json({ success: true, data })
   } catch (error) {
-    const code = (error as Error).message
-    if (code === 'WECHAT_OPENID_TAKEN') {
-      res.status(409).json({ success: false, error: '该微信已绑定其他账号', code })
-      return
+    sendBindingError(res, error)
+  }
+}
+
+export async function phoneLoginSendCodeHandler(req: Request, res: Response) {
+  try {
+    const data = await sendPhoneLoginSms(req.body.phone, String(req.ip || ''))
+    res.status(200).json({ success: true, data })
+  } catch (error) {
+    res.status(400).json({ success: false, error: (error as Error).message, ...waitBody(error) })
+  }
+}
+
+export async function phoneLoginHandler(req: Request, res: Response) {
+  try {
+    const body = req.body as PhoneLoginBody
+    const result = await loginWithPhone(body.phone, body.code, sessionContext(req))
+    res.status(200).json(result)
+  } catch (error) {
+    res.status(400).json({ error: (error as Error).message })
+  }
+}
+
+export async function bindPhoneSendCodeHandler(req: Request, res: Response) {
+  try {
+    const body = req.body as PhoneCodeBody
+    const data = await sendBindPhoneSms(body.phone, String(req.ip || ''))
+    res.status(200).json({ success: true, data })
+  } catch (error) {
+    res.status(400).json({ success: false, error: (error as Error).message, ...waitBody(error) })
+  }
+}
+
+export async function bindPhoneHandler(req: Request, res: Response) {
+  try {
+    const body = req.body as PhoneLoginBody
+    const result = await bindPhoneWithSms(req.userId!, body.phone, body.code)
+    if (result.status === 'conflict') {
+      return res.status(409).json({
+        success: false,
+        error: result.message,
+        code: result.code,
+        conflict: result.conflict
+      })
     }
-    if (code === 'WECHAT_OA_ALREADY_BOUND') {
-      res.status(409).json({ success: false, error: '当前账号已绑定其他微信', code })
-      return
+    res.status(200).json({ success: true, data: { bound: true, user: result.user } })
+  } catch (error) {
+    sendBindingError(res, error)
+  }
+}
+
+export async function bindWechatPhoneHandler(req: Request, res: Response) {
+  try {
+    const body = req.body as WechatPhoneBindBody
+    const result = await bindPhoneWithWechatCode(req.userId!, body.code)
+    if (result.status === 'conflict') {
+      return res.status(409).json({
+        success: false,
+        error: result.message,
+        code: result.code,
+        conflict: result.conflict
+      })
     }
-    if (code === 'WECHAT_BIND_TICKET_INVALID') {
-      res.status(400).json({ success: false, error: '微信授权已过期，请重试', code })
-      return
+    res.status(200).json({ success: true, data: { bound: true, user: result.user } })
+  } catch (error) {
+    sendBindingError(res, error)
+  }
+}
+
+export async function bindWechatMiniProgramHandler(req: Request, res: Response) {
+  try {
+    const code = String(req.body?.code || '')
+    const result = await bindWechatWithMiniProgramCode(req.userId!, code)
+    if (result.status === 'conflict') {
+      return res.status(409).json({
+        success: false,
+        error: result.message,
+        code: result.code,
+        conflict: result.conflict
+      })
     }
-    res.status(400).json({ success: false, error: '微信绑定失败', code: code || undefined })
+    res.status(200).json({ success: true, data: { bound: true, user: result.user } })
+  } catch (error) {
+    sendBindingError(res, error)
+  }
+}
+
+export async function resolveBindingConflictHandler(req: Request, res: Response) {
+  try {
+    const body = req.body as BindingConflictResolveBody
+    const data = await resolveBindingConflict(
+      req.userId!,
+      body.token,
+      body.action,
+      sessionContext(req)
+    )
+    res.status(200).json({ success: true, data })
+  } catch (error) {
+    sendBindingError(res, error)
   }
 }

@@ -21,8 +21,18 @@ import { sendTencentSms } from './tencent-sms'
 
 const QUOTA_TTL_MS = 48 * 60 * 60 * 1000
 
-function keyOf(phone: string) {
-  return `sms:register:${phone}`
+type SmsPurpose = 'register' | 'login' | 'bind'
+
+function keyOf(phone: string, purpose: SmsPurpose = 'register') {
+  return `sms:${purpose}:${phone}`
+}
+
+function quotaKeyOf(phone: string, purpose: SmsPurpose): string {
+  return purpose === 'register' ? `sms:quota:${phone}` : `sms:quota:${purpose}:${phone}`
+}
+
+function ipQuotaKeyOf(ip: string, purpose: SmsPurpose): string {
+  return purpose === 'register' ? `sms:quota:ip:${ip}` : `sms:quota:${purpose}:ip:${ip}`
 }
 
 function randomCode() {
@@ -64,33 +74,86 @@ export async function checkRegisterUsername(username: string, ip: string) {
   }
 }
 
-export async function sendRegisterSms(phoneInput: string, ip = ''): Promise<{ debugCode?: string; cooldownMs: number; tomorrow: boolean }> {
-  const phone = normalizeMainlandPhone(phoneInput)
-  if (!phone) throw new Error('请输入正确的手机号')
-  const taken = await prisma.user.findUnique({ where: { phone }, select: { id: true } })
-  if (taken) throw new Error('这个手机号已经注册')
+interface SmsSendResult {
+  debugCode?: string
+  cooldownMs: number
+  tomorrow: boolean
+}
+
+async function sendSmsForPurpose(
+  purpose: SmsPurpose,
+  phone: string,
+  ip = ''
+): Promise<SmsSendResult> {
   const now = Date.now()
   const today = todayKey(new Date(now))
-  const phoneDecision = await reserveVisit(`sms:quota:${phone}`, SMS_WAITS_MS, 'sms', now, today)
+  const phoneQuotaKey = quotaKeyOf(phone, purpose)
+  const phoneDecision = await reserveVisit(phoneQuotaKey, SMS_WAITS_MS, 'sms', now, today)
   const trackIp = Boolean(ip) && process.env.NODE_ENV !== 'test'
-  const ipDecision = trackIp ? await reserveVisit(`sms:quota:ip:${ip}`, SMS_WAITS_MS, 'sms', now, today) : null
+  const ipQuotaKey = ipQuotaKeyOf(ip, purpose)
+  const ipDecision = trackIp ? await reserveVisit(ipQuotaKey, SMS_WAITS_MS, 'sms', now, today) : null
   const code = randomCode()
   if (process.env.NODE_ENV !== 'test') await sendTencentSms(phone, code)
-  await kvSet(keyOf(phone), makeSmsChallenge(phone, code, now), SMS_TTL_MS)
-  await saveVisit(`sms:quota:${phone}`, phoneDecision.count, now, today)
-  if (ipDecision) await saveVisit(`sms:quota:ip:${ip}`, ipDecision.count, now, today)
+  await kvSet(keyOf(phone, purpose), makeSmsChallenge(phone, code, now), SMS_TTL_MS)
+  await saveVisit(phoneQuotaKey, phoneDecision.count, now, today)
+  if (ipDecision) await saveVisit(ipQuotaKey, ipDecision.count, now, today)
   const next = cooldownAfter(phoneDecision.count, SMS_WAITS_MS)
   if (process.env.NODE_ENV === 'test') return { debugCode: code, ...next }
   return next
 }
 
-export async function assertRegisterSms(phoneInput: string, code: string): Promise<string> {
+async function assertSmsForPurpose(
+  purpose: SmsPurpose,
+  phoneInput: string,
+  code: string
+): Promise<string> {
   const phone = normalizeMainlandPhone(phoneInput)
   if (!phone) throw new Error('请输入正确的手机号')
-  const challenge = await kvGet<SmsChallenge>(keyOf(phone))
+  const key = keyOf(phone, purpose)
+  const challenge = await kvGet<SmsChallenge>(key)
   const result = checkSmsChallenge(phone, code, challenge, Date.now())
   if (result === 'expired') throw new Error('验证码已过期')
   if (result !== 'ok') throw new Error('验证码不正确')
-  await kvDelete(keyOf(phone))
+  await kvDelete(key)
   return phone
+}
+
+export async function sendRegisterSms(phoneInput: string, ip = ''): Promise<SmsSendResult> {
+  const phone = normalizeMainlandPhone(phoneInput)
+  if (!phone) throw new Error('请输入正确的手机号')
+  const taken = await prisma.user.findUnique({ where: { phone }, select: { id: true } })
+  if (taken) throw new Error('这个手机号已经注册')
+  return sendSmsForPurpose('register', phone, ip)
+}
+
+export async function assertRegisterSms(phoneInput: string, code: string): Promise<string> {
+  return assertSmsForPurpose('register', phoneInput, code)
+}
+
+/** 手机号验证码登录：只给已绑定手机号的账号发送。 */
+export async function sendPhoneLoginSms(phoneInput: string, ip = ''): Promise<SmsSendResult> {
+  const phone = normalizeMainlandPhone(phoneInput)
+  if (!phone) throw new Error('请输入正确的手机号')
+  const user = await prisma.user.findUnique({
+    where: { phone },
+    select: { id: true, disabledAt: true }
+  })
+  if (!user) throw new Error('该手机号还没有注册')
+  if (user.disabledAt) throw new Error('账号已被禁用，请联系管理员')
+  return sendSmsForPurpose('login', phone, ip)
+}
+
+export async function assertPhoneLoginSms(phoneInput: string, code: string): Promise<string> {
+  return assertSmsForPurpose('login', phoneInput, code)
+}
+
+/** 已登录账号绑定/换绑手机号：无论手机号是否被占用都先发验证码，验证后再走冲突选择。 */
+export async function sendBindPhoneSms(phoneInput: string, ip = ''): Promise<SmsSendResult> {
+  const phone = normalizeMainlandPhone(phoneInput)
+  if (!phone) throw new Error('请输入正确的手机号')
+  return sendSmsForPurpose('bind', phone, ip)
+}
+
+export async function assertBindPhoneSms(phoneInput: string, code: string): Promise<string> {
+  return assertSmsForPurpose('bind', phoneInput, code)
 }

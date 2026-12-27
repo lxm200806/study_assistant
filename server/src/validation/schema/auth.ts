@@ -33,6 +33,24 @@ export const guestPhoneBodySchema = z.object({
   code: z.string().regex(/^\d{6}$/, '请输入 6 位验证码')
 })
 
+export const phoneCodeBodySchema = z.object({
+  phone: mainlandPhoneSchema
+})
+
+export const phoneLoginBodySchema = z.object({
+  phone: mainlandPhoneSchema,
+  code: z.string().regex(/^\d{6}$/, '请输入 6 位验证码')
+})
+
+export const wechatPhoneBindBodySchema = z.object({
+  code: z.string().trim().min(1, '缺少手机号授权凭证').max(512)
+})
+
+export const bindingConflictResolveBodySchema = z.object({
+  token: z.string().trim().min(8, '缺少冲突凭证').max(128),
+  action: z.enum(['keep_current', 'keep_other'])
+})
+
 export const registerBodySchema = z
   .object({
     username: z.string().trim().min(1, '用户名不能为空').max(64, '用户名过长'),
@@ -99,6 +117,10 @@ export const roleBodySchema = z.object({
 
 export type CredentialsBody = z.infer<typeof credentialsBodySchema>
 export type RegisterBody = z.infer<typeof registerBodySchema>
+export type PhoneCodeBody = z.infer<typeof phoneCodeBodySchema>
+export type PhoneLoginBody = z.infer<typeof phoneLoginBodySchema>
+export type WechatPhoneBindBody = z.infer<typeof wechatPhoneBindBodySchema>
+export type BindingConflictResolveBody = z.infer<typeof bindingConflictResolveBodySchema>
 export type ChangePasswordBody = z.infer<typeof changePasswordBodySchema>
 export type TwoFactorCodeBody = z.infer<typeof twoFactorCodeBodySchema>
 export type DisableTwoFactorBody = z.infer<typeof disableTwoFactorBodySchema>
@@ -121,7 +143,8 @@ export const wechatTicketBodySchema = z.object({
 })
 
 export const wechatBindQuerySchema = z.object({
-  redirect: z.string().trim().max(300).optional()
+  redirect: z.string().trim().max(300).optional(),
+  mode: z.enum(['web', 'oa']).optional()
 })
 
 export type WechatLoginUrlQuery = z.infer<typeof wechatLoginUrlQuerySchema>

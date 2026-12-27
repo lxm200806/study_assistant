@@ -24,7 +24,8 @@ const passwordMock = vi.hoisted(() => ({
 }))
 
 const smsMock = vi.hoisted(() => ({
-  assertRegisterSms: vi.fn()
+  assertRegisterSms: vi.fn(),
+  assertPhoneLoginSms: vi.fn()
 }))
 
 vi.mock('../prisma/client', () => ({ default: prismaMock }))

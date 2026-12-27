@@ -6,7 +6,7 @@ import { useVocabularyStore } from '@/stores/vocabulary'
 const PRACTICE_URL = '/pages/vocabulary-practice/index'
 let pending: Promise<void> | null = null
 
-function readLoginCode(): Promise<string> {
+export function readWechatLoginCode(): Promise<string> {
   return new Promise((resolve, reject) => {
     uni.login({
       provider: 'weixin',
@@ -42,7 +42,7 @@ async function enterAsGuestOnce(): Promise<void> {
     uni.reLaunch({ url: PRACTICE_URL })
     return
   }
-  const code = await readLoginCode()
+  const code = await readWechatLoginCode()
   const result = await authAPI.wechat(code)
   userStore.adoptSession(result)
   await vocabStore.syncBookPreferences(userStore.activeLearnerId, { force: true })

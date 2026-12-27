@@ -49,9 +49,14 @@ import {
   historyQuerySchema,
   idParamsSchema,
   onboardBodySchema,
+  bindingConflictResolveBodySchema,
   payOrderBodySchema,
+  phoneCodeBodySchema,
+  phoneLoginBodySchema,
   wechatPayBodySchema,
   wechatLoginUrlQuerySchema,
+  wechatCodeBodySchema,
+  wechatPhoneBindBodySchema,
   wechatTicketBodySchema,
   wechatBindQuerySchema,
   pointIdParamsSchema,
@@ -87,8 +92,11 @@ import {
   vstSessionListQuerySchema
 } from '../schemas'
 import {
+  accountBindingsResponseSchema,
   adminResponseSchema,
   anyDataResponseSchema,
+  bindingConflictResolveResponseSchema,
+  bindingResultResponseSchema,
   billingOrderResponseSchema,
   billingOrdersResponseSchema,
   billingPlansResponseSchema,
@@ -465,11 +473,31 @@ export const speechResponse = registry.register('SpeechResponse', speechResponse
 export const wechatLoginUrlQuery = registry.register('WechatLoginUrlQuery', wechatLoginUrlQuerySchema)
 export const wechatTicketBody = registry.register('WechatTicketBody', wechatTicketBodySchema)
 export const wechatBindQuery = registry.register('WechatBindQuery', wechatBindQuerySchema)
+export const wechatCodeBody = registry.register('WechatCodeBody', wechatCodeBodySchema)
+export const phoneCodeBody = registry.register('PhoneCodeBody', phoneCodeBodySchema)
+export const phoneLoginBody = registry.register('PhoneLoginBody', phoneLoginBodySchema)
+export const wechatPhoneBindBody = registry.register('WechatPhoneBindBody', wechatPhoneBindBodySchema)
+export const bindingConflictResolveBody = registry.register(
+  'BindingConflictResolveBody',
+  bindingConflictResolveBodySchema
+)
 export const wechatOAuthUrlResponse = registry.register(
   'WechatOAuthUrlResponse',
   wechatOAuthUrlResponseSchema
 )
 export const wechatBindResponse = registry.register('WechatBindResponse', wechatBindResponseSchema)
+export const accountBindingsResponse = registry.register(
+  'AccountBindingsResponse',
+  accountBindingsResponseSchema
+)
+export const bindingResultResponse = registry.register(
+  'BindingResultResponse',
+  bindingResultResponseSchema
+)
+export const bindingConflictResolveResponse = registry.register(
+  'BindingConflictResolveResponse',
+  bindingConflictResolveResponseSchema
+)
 
 export const badRequest = { description: '请求参数不正确' }
 export const success = (schema: z.ZodTypeAny) => ({

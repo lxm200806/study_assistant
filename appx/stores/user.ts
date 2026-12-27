@@ -265,6 +265,43 @@ export const useUserStore = defineStore('user', () => {
     }
   }
 
+  /** 手机号 + 短信验证码登录（网页版绑定手机号后可用）。 */
+  async function loginWithPhone(phone: string, code: string): Promise<void> {
+    try {
+      const result = await authAPI.loginByPhone(phone, code)
+      if (result.accessToken != null && result.accessToken.length > 0) {
+        saveTokenPair(result.accessToken, result.refreshToken)
+        clearRoleChosen()
+        if (result.user != null) persistUser(result.user)
+        isLoggedIn.value = true
+        syncLearnerBookPreferences(true)
+        await useEntitlementsStore().load(true)
+        uni.showToast({ title: '登录成功', icon: 'success' })
+        navigateAfterAuth()
+      }
+    } catch (error) {
+      const message = errorMessage(error, '登录失败')
+      uni.showToast({ title: message, icon: 'none' })
+    }
+  }
+
+  /** 绑定冲突时选择保留原账号：换用新账号令牌并刷新本地资料。 */
+  async function applyAccountSwitch(payload: {
+    accessToken?: string
+    refreshToken?: string
+    user?: AuthUser
+  }): Promise<void> {
+    if (payload.accessToken == null || payload.accessToken.length === 0) {
+      throw new Error('账号切换失败')
+    }
+    saveTokenPair(payload.accessToken, payload.refreshToken)
+    if (payload.user != null) persistUser(payload.user)
+    markRoleChosen()
+    isLoggedIn.value = true
+    syncLearnerBookPreferences(true)
+    await useEntitlementsStore().load(true)
+  }
+
   async function register(user: string, password: string, phone?: string, code?: string): Promise<void> {
     try {
       const result = await authAPI.register(user, password, phone, code)
@@ -383,6 +420,8 @@ export const useUserStore = defineStore('user', () => {
     isGuest,
     adoptSession,
     login,
+    loginWithPhone,
+    applyAccountSwitch,
     register,
     loginWithWechatTicket,
     logout,

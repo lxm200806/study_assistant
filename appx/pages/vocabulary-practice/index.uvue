@@ -98,12 +98,14 @@
       </view>
     </view>
 
+    <SiteFooter />
     <StudentNav active="vocab" />
   </view>
 </template>
 
 <script setup lang="ts">
 import { computed, ref } from 'vue'
+import SiteFooter from '@/components/SiteFooter.uvue'
 import StudentNav from '@/components/StudentNav.uvue'
 import { useUserStore } from '@/stores/user'
 import { useVocabularyStore } from '@/stores/vocabulary'

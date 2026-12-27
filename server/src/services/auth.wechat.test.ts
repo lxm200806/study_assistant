@@ -26,7 +26,8 @@ const passwordMock = vi.hoisted(() => ({
 }))
 
 const smsMock = vi.hoisted(() => ({
-  assertRegisterSms: vi.fn()
+  assertRegisterSms: vi.fn(),
+  assertPhoneLoginSms: vi.fn()
 }))
 
 vi.mock('../prisma/client', () => ({ default: prismaMock }))
@@ -37,6 +38,7 @@ vi.mock('./sms.service', () => smsMock)
 
 import {
   findOrCreateWechatUser,
+  loginWithPhone,
   loginWithWechatIdentity,
   wechatGuestLogin
 } from './auth.service'
@@ -48,6 +50,10 @@ function user(overrides: Record<string, unknown> = {}) {
     passwordHash: 'hashed',
     isAdmin: false,
     plan: 'free',
+    phone: null,
+    disabledAt: null,
+    mergedIntoId: null,
+    twoFactorEnabled: false,
     wxOpenId: null,
     wxOaOpenId: null,
     wxWebOpenId: null,
@@ -164,7 +170,7 @@ describe('wechat identity resolver', () => {
         hasOnboarded: true,
         activeRole: 'student',
         activeSubject: 'english',
-        displayName: '游客'
+        displayName: '微信用户'
       })
     })
     expect(familyMock.createChild).toHaveBeenCalledWith('new-user', '我')
@@ -235,6 +241,99 @@ describe('wechat identity resolver', () => {
 
     expect(result).toBe(raced)
     expect(familyMock.createChild).not.toHaveBeenCalled()
+  })
+
+  it('follows mergedIntoId when the account found by openid was merged', async () => {
+    const merged = user({ id: 'old', wxOaOpenId: 'oa-merged', mergedIntoId: 'u1' })
+    const target = user({ id: 'u1', wxOaOpenId: 'oa-merged' })
+    prismaMock.user.findUnique
+      .mockResolvedValueOnce(merged) // by source openid
+      .mockResolvedValueOnce(target) // mergedIntoId target
+    familyMock.listChildren.mockResolvedValueOnce([{ id: 'child-1', name: '我' }])
+
+    const result = await findOrCreateWechatUser({ source: 'oa', openid: 'oa-merged' })
+
+    expect(result).toBe(target)
+    expect(prismaMock.user.create).not.toHaveBeenCalled()
+  })
+})
+
+describe('phone sms login', () => {
+  it('logs in by verified phone and records mobile vs desktop source', async () => {
+    smsMock.assertPhoneLoginSms.mockResolvedValue('13800138000')
+    const existing = user({ phone: '13800138000', isGuest: false })
+    prismaMock.user.findUnique.mockResolvedValueOnce(existing)
+    prismaMock.user.update.mockResolvedValue(existing)
+
+    const result = await loginWithPhone('13800138000', '123456', {
+      userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile',
+      ip: '1.2.3.4'
+    })
+
+    expect(smsMock.assertPhoneLoginSms).toHaveBeenCalledWith('13800138000', '123456')
+    expect(prismaMock.user.update).toHaveBeenCalledWith({
+      where: { id: 'u1' },
+      data: { lastLoginAt: expect.any(Date), lastLoginSource: 'phone_mobile' }
+    })
+    expect(sessionMock.issueSessionTokens).toHaveBeenCalledWith(existing, {
+      userAgent: expect.stringContaining('iPhone'),
+      ip: '1.2.3.4'
+    })
+    expect(result).toMatchObject({ accessToken: 'access', refreshToken: 'refresh' })
+
+    vi.clearAllMocks()
+    smsMock.assertPhoneLoginSms.mockResolvedValue('13800138000')
+    prismaMock.user.findUnique.mockResolvedValueOnce(existing)
+    prismaMock.user.update.mockResolvedValue(existing)
+    sessionMock.issueSessionTokens.mockResolvedValue({
+      accessToken: 'access',
+      refreshToken: 'refresh'
+    })
+    await loginWithPhone('13800138000', '123456', { userAgent: 'Mozilla/5.0 Windows', ip: '' })
+    expect(prismaMock.user.update).toHaveBeenCalledWith({
+      where: { id: 'u1' },
+      data: { lastLoginAt: expect.any(Date), lastLoginSource: 'phone_desktop' }
+    })
+  })
+
+  it('follows mergedIntoId to the retained account after phone login', async () => {
+    smsMock.assertPhoneLoginSms.mockResolvedValue('13800138000')
+    const merged = user({
+      id: 'old',
+      phone: '13800138000',
+      isGuest: false,
+      mergedIntoId: 'u1'
+    })
+    const target = user({ id: 'u1', phone: '13800138000', isGuest: false })
+    prismaMock.user.findUnique
+      .mockResolvedValueOnce(merged) // by phone
+      .mockResolvedValueOnce(target) // mergedIntoId target
+    prismaMock.user.update.mockResolvedValue(target)
+
+    const result = await loginWithPhone('13800138000', '123456')
+    expect(prismaMock.user.update).toHaveBeenCalledWith({
+      where: { id: 'u1' },
+      data: { lastLoginAt: expect.any(Date), lastLoginSource: 'phone_desktop' }
+    })
+    expect(sessionMock.issueSessionTokens).toHaveBeenCalledWith(target, undefined)
+    expect(result).toMatchObject({ accessToken: 'access', refreshToken: 'refresh' })
+  })
+
+  it('rejects missing, disabled, or 2FA accounts', async () => {
+    smsMock.assertPhoneLoginSms.mockResolvedValue('13800138000')
+    prismaMock.user.findUnique.mockResolvedValueOnce(null)
+    await expect(loginWithPhone('13800138000', '123456')).rejects.toThrow('该手机号还没有注册')
+
+    prismaMock.user.findUnique.mockResolvedValueOnce(
+      user({ phone: '13800138000', disabledAt: new Date() })
+    )
+    await expect(loginWithPhone('13800138000', '123456')).rejects.toThrow('账号已被禁用')
+
+    prismaMock.user.findUnique.mockResolvedValueOnce(
+      user({ phone: '13800138000', twoFactorEnabled: true })
+    )
+    await expect(loginWithPhone('13800138000', '123456')).rejects.toThrow('两步验证')
+    expect(sessionMock.issueSessionTokens).not.toHaveBeenCalled()
   })
 })
 

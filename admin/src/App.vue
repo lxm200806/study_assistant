@@ -182,5 +182,10 @@ onMounted(async () => {
     <Feedback v-else-if="page === 'feedback'" :role="adminRole" @logout="logout" />
     <Classes v-else-if="page === 'classes'" @logout="logout" />
     <Config v-else-if="page === 'config'" :role="adminRole" @logout="logout" />
+
+    <footer class="site-icp">
+      <span>天津沐兮科技有限公司 · muxizhiyu.cn · </span>
+      <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">津ICP备2026020787号-1</a>
+    </footer>
   </main>
 </template>

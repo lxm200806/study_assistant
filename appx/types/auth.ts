@@ -29,6 +29,7 @@ export interface ApiResponse<T = unknown> {
   data?: T
   error?: string
   code?: string
+  conflict?: unknown
   details?: Array<{ path?: string; message?: string }>
   accessToken?: string
   refreshToken?: string

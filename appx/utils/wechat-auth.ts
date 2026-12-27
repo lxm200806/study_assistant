@@ -1,6 +1,41 @@
+import type { BindingConflict } from '@/services/auth'
+
 export interface WechatLoginQuery {
   ticket: string
   error: string
+}
+
+export interface WechatBindQuery {
+  ticket: string
+  error: string
+}
+
+/** 取错误对象里服务端返回的 binding conflict（账号绑定冲突选择凭证）。 */
+export function bindingConflictFromError(error: unknown): BindingConflict | null {
+  if (error == null || typeof error !== 'object') return null
+  const conflict = (error as { conflict?: unknown }).conflict
+  if (conflict == null || typeof conflict !== 'object') return null
+  const item = conflict as Partial<BindingConflict>
+  if (
+    (item.field !== 'phone' && item.field !== 'wechat') ||
+    typeof item.token !== 'string' ||
+    item.current == null ||
+    item.other == null
+  ) {
+    return null
+  }
+  return item as BindingConflict
+}
+
+/** 解析微信绑定回跳参数（wechatBindTicket / wechatBindError）。 */
+export function parseWechatBindQuery(
+  query: Record<string, unknown> | null | undefined
+): WechatBindQuery {
+  const ticket =
+    query != null && typeof query.wechatBindTicket === 'string' ? query.wechatBindTicket.trim() : ''
+  const rawError =
+    query != null && typeof query.wechatBindError === 'string' ? query.wechatBindError.trim() : ''
+  return { ticket, error: rawError.length > 0 ? safeDecode(rawError) : '' }
 }
 
 function safeDecode(value: string): string {
@@ -30,8 +65,8 @@ export function wechatAuthErrorMessage(raw: string, fallback = '微信授权失�
   }
   if (message === 'denied') return '已取消微信授权'
   if (message === 'not_configured') return '微信授权暂未配置'
-  if (message === 'WECHAT_OPENID_TAKEN') return '该微信已绑定其他账号'
-  if (message === 'WECHAT_OA_ALREADY_BOUND') return '当前账号已绑定其他微信'
+  if (message === 'WECHAT_OPENID_TAKEN' || message === 'WECHAT_UNIONID_TAKEN') return '该微信已绑定其他账号'
+  if (message === 'WECHAT_OA_ALREADY_BOUND' || message === 'WECHAT_ALREADY_BOUND') return '当前账号已绑定其他微信'
   if (message === 'oauth_failed') return fallback
   return message
 }
