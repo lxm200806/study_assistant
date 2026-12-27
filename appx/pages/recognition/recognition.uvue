@@ -30,7 +30,7 @@
         </view>
         <text class="hint">{{ sourceMode === 'screen'
           ? '快速筛选只测不学：看英文选中文，一次选择直接写筛选结果，不再学习一遍。'
-          : '智能推荐：优先到期、薄弱词；先学后测，检测为看英文选中文。' }}</text>
+          : '智能推荐：优先到期、薄弱词；新词先学后测，复习词直接考。检测为看英文选中文。' }}</text>
 
         <text class="label">本组词数</text>
         <view class="chips">
@@ -51,7 +51,7 @@
         <view class="progress-fill" :style="{ width: progressPct + '%' }" />
       </view>
       <view class="topbar">
-        <text class="top-meta">{{ studyTitle }} · {{ studyIndex + 1 }}/{{ words.length }}</text>
+        <text class="top-meta">{{ studyTitle }} · {{ studyIndex + 1 }}/{{ studyWords.length }}</text>
         <view class="top-actions">
           <text class="settings-link" @tap="openSettings">设置</text>
         </view>
@@ -276,11 +276,13 @@ import {
   averageScore,
   buildRecognitionRoundRows,
   parseRecognitionQuery,
+  recognitionChoiceResult,
   recognitionExampleList,
   recognitionNavTitle,
   recognitionOptionClass,
   recognitionProgressPct,
   recognitionReviewMeta,
+  recognitionStudyWords,
   recognitionUnitLabel,
   shuffleIndexOrder,
   syllableCueIndex,
@@ -411,8 +413,10 @@ onUnmounted(() => {
   }
 })
 
+const studyWords = computed<Vocabulary[]>(() => recognitionStudyWords(words.value))
+
 const currentWord = computed<Vocabulary | null>(() => {
-  if (phase.value === 'study') return words.value[studyIndex.value] ?? null
+  if (phase.value === 'study') return studyWords.value[studyIndex.value] ?? null
   if (phase.value === 'quiz' || phase.value === 'review') {
     const index = quizOrder.value[quizIndex.value]
     return index != null ? words.value[index] ?? null : null
@@ -431,7 +435,7 @@ watch(currentWord, (word: Vocabulary | null) => {
     const local = await displayAtlasUrl(atlasThumbUrl(id, pickAtlasSize(360)))
     if (currentWord.value?.id !== token) return
     thumb.value = local
-    const next = phase.value === 'study' ? words.value[studyIndex.value + 1] : null
+    const next = phase.value === 'study' ? studyWords.value[studyIndex.value + 1] : null
     if (next == null) return
     const nextId = await resolveAtlasId(next.word, next.senseKey)
     await displayAtlasUrl(atlasThumbUrl(nextId, pickAtlasSize(360)))
@@ -539,6 +543,7 @@ const progressPct = computed(() =>
   recognitionProgressPct(
     phase.value,
     words.value.length,
+    screenMode.value ? 0 : studyWords.value.length,
     studyIndex.value,
     quizIndex.value,
     answered.value
@@ -708,6 +713,10 @@ async function startTraining(): Promise<void> {
       uni.showToast({ title: '暂无可用词汇，请换一本词书', icon: 'none' })
       return
     }
+    if (studyWords.value.length === 0) {
+      startQuiz()
+      return
+    }
     phase.value = 'study'
     autoPlayCurrent()
   } catch (error) {
@@ -723,7 +732,7 @@ function markStudy(familiar: boolean): void {
   if (word != null) {
     familiarity.value = { ...familiarity.value, [word.id]: familiar }
   }
-  if (studyIndex.value + 1 >= words.value.length) {
+  if (studyIndex.value + 1 >= studyWords.value.length) {
     startQuiz()
     return
   }
@@ -738,7 +747,8 @@ function selectOption(index: number): void {
   const option = options.value[index]
   if (current == null || option == null) return
 
-  if (option.id !== current.id) {
+  const result = recognitionChoiceResult(screenMode.value, option.id === current.id, missed.value)
+  if (result == null) {
     missed.value = true
     wrongIndexes.value = wrongIndexes.value.concat(index)
     return
@@ -746,7 +756,7 @@ function selectOption(index: number): void {
 
   selectedIndex.value = index
   // 中途选错过，就算最后选对，这题也记为答错。
-  isCorrect.value = !missed.value
+  isCorrect.value = result.firstTryCorrect
   roundCorrect.value = { ...roundCorrect.value, [current.id]: isCorrect.value }
   answered.value = true
   answeredCount.value += 1
@@ -759,8 +769,7 @@ function selectOption(index: number): void {
         bookCode: activeBookCode.value,
         wordId: current.id,
         skill: 'reading',
-        firstTryCorrect: isCorrect.value,
-        eventuallyCorrect: true
+        ...result
       })
       .then(() => {
         if (!isCorrect.value) return markZhidouAfterWrong()

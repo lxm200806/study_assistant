@@ -4,8 +4,10 @@ import {
   averageScore,
   buildRecognitionRoundRows,
   parseRecognitionQuery,
+  recognitionChoiceResult,
   recognitionExampleList,
   recognitionNavTitle,
+  recognitionStudyWords,
   recognitionOptionClass,
   recognitionProgressPct,
   recognitionReviewMeta,
@@ -28,13 +30,32 @@ describe('recognition session helpers', () => {
   })
 
   it('computes progress across study, quiz, review and done phases', () => {
-    expect(recognitionProgressPct('study', 10, 5, 0, false)).toBe(25)
-    expect(recognitionProgressPct('quiz', 10, 0, 0, false)).toBe(50)
-    expect(recognitionProgressPct('quiz', 10, 0, 0, true)).toBe(55)
-    expect(recognitionProgressPct('review', 10, 0, 9, true)).toBe(100)
-    expect(recognitionProgressPct('setup', 10, 0, 0, false)).toBe(100)
-    expect(recognitionProgressPct('done', 10, 0, 0, false)).toBe(100)
-    expect(recognitionProgressPct('study', 0, 0, 0, false)).toBe(0)
+    expect(recognitionProgressPct('study', 10, 10, 5, 0, false)).toBe(25)
+    expect(recognitionProgressPct('quiz', 10, 10, 0, 0, false)).toBe(50)
+    expect(recognitionProgressPct('quiz', 10, 10, 0, 0, true)).toBe(55)
+    expect(recognitionProgressPct('review', 10, 10, 0, 9, true)).toBe(100)
+    expect(recognitionProgressPct('setup', 10, 10, 0, 0, false)).toBe(100)
+    expect(recognitionProgressPct('done', 10, 10, 0, 0, false)).toBe(100)
+    expect(recognitionProgressPct('study', 0, 0, 0, 0, false)).toBe(0)
+  })
+
+  it('counts only the words that are actually studied in the progress bar', () => {
+    expect(recognitionProgressPct('study', 10, 4, 2, 0, false)).toBe(14)
+    expect(recognitionProgressPct('quiz', 10, 4, 0, 0, false)).toBe(29)
+    expect(recognitionProgressPct('quiz', 10, 0, 0, 0, false)).toBe(0)
+  })
+
+  it('takes the first choice as final in screening and allows retries in practice', () => {
+    expect(recognitionChoiceResult(true, false, false)).toEqual({ firstTryCorrect: false, eventuallyCorrect: false })
+    expect(recognitionChoiceResult(true, true, false)).toEqual({ firstTryCorrect: true, eventuallyCorrect: true })
+    expect(recognitionChoiceResult(false, false, false)).toBeNull()
+    expect(recognitionChoiceResult(false, true, false)).toEqual({ firstTryCorrect: true, eventuallyCorrect: true })
+    expect(recognitionChoiceResult(false, true, true)).toEqual({ firstTryCorrect: false, eventuallyCorrect: true })
+  })
+
+  it('studies only words that have not been practiced yet', () => {
+    const words = [word('old', { practiced: true }), word('new', { practiced: false }), word('unflagged')]
+    expect(recognitionStudyWords(words).map(item => item.id)).toEqual(['new', 'unflagged'])
   })
 
   it('resolves option classes for wrong, unanswered and answered states', () => {

@@ -768,6 +768,48 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     await prisma.learnerWordMark.deleteMany({ where: { learnerId, wordId: screened.id } })
   })
 
+  it('marks practiced words in the smart session and sends a failed screening word back', async () => {
+    const stamp = Date.now()
+    const code = `it-screen-${stamp}`
+    const book = await prisma.book.create({
+      data: { id: bookContentId(code), name: `筛选测试书 ${stamp}`, code, level: 'test', wordCount: 2, isFree: true }
+    })
+    const [fresh, failed] = await Promise.all(
+      ['fresh', 'failed'].map(word =>
+        prisma.vocabulary.create({
+          data: { id: vocabularyContentId(`${word}-${stamp}`), word: `${word}-${stamp}`, meaning: word }
+        })
+      )
+    )
+    await prisma.bookVocabulary.createMany({
+      data: [fresh, failed].map((word, index) => ({
+        bookId: book.id,
+        wordId: word.id,
+        sortOrder: index,
+        meaning: word.meaning
+      }))
+    })
+
+    const screened = await authed(api.post('/api/screening/answer')).send({
+      bookCode: code,
+      wordId: failed.id,
+      skill: 'reading',
+      firstTryCorrect: false,
+      eventuallyCorrect: false
+    })
+    expect(screened.body.data).toMatchObject({ grade: 'again', inWrongBook: true })
+
+    const session = await authed(
+      api.get(`/api/books/${code}/session`).query({ count: 2, mode: 'smart', type: 'reading' })
+    )
+    expect(session.status).toBe(200)
+    const words = session.body.data.words as Array<{ id: string; practiced?: boolean }>
+    expect(words.map(word => [word.id, word.practiced])).toEqual([
+      [failed.id, true],
+      [fresh.id, false]
+    ])
+  })
+
   it('runs the typing queue, answer, mark and list flow', async () => {
     const queue = await authed(api.get('/api/typing/queue')).query({
       bookCode,

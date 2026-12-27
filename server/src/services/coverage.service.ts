@@ -281,7 +281,10 @@ export async function getSessionWords(
 
     const progressInfo = await getBookProgress(userId, bookCode)
     return {
-      words: selected.map(bv => formatBookWord(bv, { seed: `${userId}:${bv.wordId}:${todayKey(now)}`, rotate: true })),
+      words: selected.map(bv => ({
+        ...formatBookWord(bv, { seed: `${userId}:${bv.wordId}:${todayKey(now)}`, rotate: true }),
+        practiced: practicedByType(bv.wordId)
+      })),
       progress: progressInfo,
       mode
     }

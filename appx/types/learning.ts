@@ -106,6 +106,8 @@ export interface Vocabulary {
   topics?: string[]
   tags?: string[]
   contentType?: string
+  /** 智能推荐返回：当前技能练过没有。 */
+  practiced?: boolean
 }
 
 export interface SessionUnitMeta {

@@ -26,20 +26,36 @@ export function shuffleIndexOrder(length: number, random: () => number = Math.ra
   return order
 }
 
-/** 认读练习进度百分比：学习占前一半，检测与回顾占后一半。 */
+/** 认读练习进度百分比：按实际要学的词数加要考的词数计算。 */
 export function recognitionProgressPct(
   phase: RecognitionPhase,
   wordCount: number,
+  studyCount: number,
   studyIndex: number,
   quizIndex: number,
   answered: boolean
 ): number {
-  const total = Math.max(1, wordCount * 2)
+  const total = Math.max(1, studyCount + wordCount)
   if (phase === 'study') return Math.min(100, Math.round((studyIndex / total) * 100))
   if (phase === 'quiz' || phase === 'review') {
-    return Math.min(100, Math.round(((wordCount + quizIndex + (answered ? 1 : 0)) / total) * 100))
+    return Math.min(100, Math.round(((studyCount + quizIndex + (answered ? 1 : 0)) / total) * 100))
   }
   return 100
+}
+
+/** 一次点选的结果；null 表示可以重选。筛选只认第一次选择。 */
+export function recognitionChoiceResult(
+  screenMode: boolean,
+  isRight: boolean,
+  missedBefore: boolean
+): { firstTryCorrect: boolean; eventuallyCorrect: boolean } | null {
+  if (!isRight && !screenMode) return null
+  return { firstTryCorrect: isRight && !missedBefore, eventuallyCorrect: isRight }
+}
+
+/** 进学习页的只有没练过的词；复习词直接考。 */
+export function recognitionStudyWords(words: Vocabulary[]): Vocabulary[] {
+  return words.filter(word => !word.practiced)
 }
 
 /** 选项样式：选错过的选项保持 wrong；答对后正确项显示 correct。 */
