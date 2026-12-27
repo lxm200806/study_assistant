@@ -4,6 +4,8 @@ export interface SmartQueueCandidate {
   score: number
   isNew: boolean
   due: boolean
+  /** 到期时间；给出时，同分的词按逾期最久优先。 */
+  dueMs?: number | null
   weak: boolean
   recentWrong: boolean
   lapses: number
@@ -57,7 +59,8 @@ export function pickSmartQueue(candidates: SmartQueueCandidate[], options: Smart
   const wrongQuota = count < 5 ? 0 : Math.floor(count * wrongRatio)
   const weakTarget = Math.max(0, count - newQuota)
 
-  const sorted = [...candidates].sort((a, b) => b.score - a.score || a.order - b.order)
+  const dueAt = (candidate: SmartQueueCandidate) => candidate.dueMs ?? Number.MAX_SAFE_INTEGER
+  const sorted = [...candidates].sort((a, b) => b.score - a.score || dueAt(a) - dueAt(b) || a.order - b.order)
   const selected: SmartQueueCandidate[] = []
   const used = new Set<string>()
   let leeches = 0

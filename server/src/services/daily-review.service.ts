@@ -10,6 +10,7 @@ import {
   type VocabularyStatInput
 } from './review-engine.service'
 import { gradeDailyReview } from './screening-logic'
+import { TYPING_MODE_ORDER } from './typing-logic'
 import { normalizeModeStats, type ModeAttempt, type ModeStats } from './mode-stats'
 import { nextDailyScore } from './word-score'
 import { applyScoreForDailyRowInTx, refreshWordScoreInTx } from './word-score.service'
@@ -76,8 +77,6 @@ export interface SettleDailyReviewsOptions {
   settleOnlyFinished?: boolean
   now?: Date
 }
-
-const TYPING_MODE_ORDER = ['follow', 'self', 'recall', 'dictation'] as const
 
 export { normalizeModeStats }
 

@@ -10,6 +10,7 @@ import {
   emptyTypingFlags,
   liveMarks,
   mergeLexical,
+  mergeModeStats,
   nextWrongBookState,
   normalizeTypingSessionInput,
   summarizeTypingBook,
@@ -416,6 +417,7 @@ describe('typing queue helpers', () => {
         score: 100,
         isNew: false,
         due: true,
+        dueMs: new Date('2026-12-20T00:00:00Z').getTime(),
         weak: true,
         recentWrong: false,
         lapses: 0
@@ -426,11 +428,44 @@ describe('typing queue helpers', () => {
         score: 80,
         isNew: true,
         due: false,
+        dueMs: null,
         weak: true,
         recentWrong: true,
         lapses: 0
       }
     ])
+  })
+})
+
+describe('merged mode stats', () => {
+  const stat = (mode: string, lastReview: string | null, due: string, recentLapse = false, practiceCount = 1) => ({
+    wordId: 'w',
+    mode,
+    practiceCount,
+    lastReview: lastReview ? new Date(lastReview) : null,
+    due: new Date(due),
+    recentLapse
+  })
+
+  it('takes the schedule of the latest reviewed mode and counts practice in any mode', () => {
+    const merged = mergeModeStats([
+      stat('dictation', '2026-03-01', '2026-04-01'),
+      stat('follow', '2026-01-01', '2026-01-05', true, 2),
+      stat('self', null, '2025-01-01', false, 0)
+    ])
+    expect(merged.get('w')).toMatchObject({
+      practiceCount: 3,
+      due: new Date('2026-04-01'),
+      recentLapse: false
+    })
+  })
+
+  it('prefers the harder mode when two modes were reviewed at the same moment', () => {
+    const merged = mergeModeStats([
+      stat('dictation', '2026-03-01', '2026-03-02', true),
+      stat('follow', '2026-03-01', '2026-04-01')
+    ])
+    expect(merged.get('w')).toMatchObject({ due: new Date('2026-03-02'), recentLapse: true })
   })
 })
 

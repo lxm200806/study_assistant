@@ -102,6 +102,14 @@ describe('smart queue quotas', () => {
     expect(picked.filter(id => id.startsWith('old-'))).toHaveLength(0)
   })
 
+  it('takes the most overdue word first when scores tie', () => {
+    const candidates = [
+      candidate({ id: 'recent', order: 0, due: true, dueMs: 200, score: 60 }),
+      candidate({ id: 'old', order: 1, due: true, dueMs: 100, score: 60 })
+    ]
+    expect(pickSmartQueue(candidates, { count: 1, dailyNewRemaining: 0 })).toEqual(['old'])
+  })
+
   it('keeps the daily jitter stable within a day', () => {
     expect(stableUnit('2026-11-25:user:word')).toBe(stableUnit('2026-11-25:user:word'))
     expect(stableUnit('2026-11-25:user:word')).not.toBe(stableUnit('2026-11-26:user:word'))

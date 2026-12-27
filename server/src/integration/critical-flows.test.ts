@@ -709,6 +709,65 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     expect(state).not.toBeNull()
   })
 
+  it('schedules typing reviews from every mode, most overdue first', async () => {
+    const stamp = Date.now()
+    const code = `it-due-${stamp}`
+    const book = await prisma.book.create({
+      data: { id: bookContentId(code), name: `到期测试书 ${stamp}`, code, level: 'test', wordCount: 4, isFree: true }
+    })
+    const [mastered, screened, slightlyDue, longDue] = await Promise.all(
+      ['mastered', 'screened', 'slightly', 'long'].map(word =>
+        prisma.vocabulary.create({
+          data: { id: vocabularyContentId(`${word}-${stamp}`), word: `${word}-${stamp}`, meaning: word }
+        })
+      )
+    )
+    await prisma.bookVocabulary.createMany({
+      data: [mastered, screened, slightlyDue, longDue].map((word, index) => ({
+        bookId: book.id,
+        wordId: word.id,
+        sortOrder: index,
+        meaning: word.meaning
+      }))
+    })
+
+    const days = (offset: number) => new Date(Date.now() + offset * 24 * 60 * 60 * 1000)
+    const stat = (wordId: string, mode: string, reviewed: number, due: number) => ({
+      learnerId,
+      wordId,
+      mode,
+      practiceCount: 1,
+      lastReview: days(reviewed),
+      due: days(due)
+    })
+    await prisma.typingModeStat.createMany({
+      data: [
+        stat(mastered.id, 'follow', -20, -10),
+        stat(mastered.id, 'dictation', -5, 30),
+        stat(screened.id, 'recall', -1, 7),
+        stat(slightlyDue.id, 'follow', -5, -1),
+        stat(longDue.id, 'follow', -20, -10)
+      ]
+    })
+    await prisma.learnerWordMark.create({ data: { learnerId, wordId: screened.id, favorite: true } })
+
+    const summary = await authed(api.get('/api/typing/summary')).query({ bookCode: code, mode: 'follow' })
+    expect(summary.body.data).toMatchObject({ due: 2, unseen: 0 })
+
+    const queue = async (query: Record<string, string | number>) => {
+      const res = await authed(api.get('/api/typing/queue')).query({ bookCode: code, mode: 'follow', ...query })
+      expect(res.status).toBe(200)
+      return res.body.data.words as Array<{ id: string; practiced: boolean }>
+    }
+    const smart = await queue({ source: 'smart', count: 4 })
+    expect(smart.map(word => word.id)).toEqual([longDue.id, slightlyDue.id])
+
+    const favorite = await queue({ source: 'favorite', count: 4 })
+    expect(favorite).toMatchObject([{ id: screened.id, practiced: true }])
+
+    await prisma.learnerWordMark.deleteMany({ where: { learnerId, wordId: screened.id } })
+  })
+
   it('runs the typing queue, answer, mark and list flow', async () => {
     const queue = await authed(api.get('/api/typing/queue')).query({
       bookCode,

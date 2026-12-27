@@ -20,6 +20,7 @@ import {
   pickQueueIds,
   recentDateKeys,
   nextWrongBookState,
+  mergeModeStats,
   summarizeTypingBook,
   typingCandidateFrom,
   typingDayFlags,
@@ -191,8 +192,8 @@ export async function getTypingSummary(learnerId: string, bookCode: string, mode
   const now = new Date()
   const [stats, marks, wrong, favorite] = await Promise.all([
     prisma.typingModeStat.findMany({
-      where: { learnerId, mode, wordId: { in: wordIds } },
-      select: { wordId: true, practiceCount: true, due: true, recentLapse: true }
+      where: { learnerId, wordId: { in: wordIds } },
+      select: { wordId: true, mode: true, practiceCount: true, lastReview: true, due: true, recentLapse: true }
     }),
     prisma.learnerWordMark.findMany({
       where: { learnerId, wordId: { in: wordIds } }
@@ -201,7 +202,7 @@ export async function getTypingSummary(learnerId: string, bookCode: string, mode
     prisma.learnerWordMark.count({ where: { learnerId, favorite: true } })
   ])
 
-  const statById = new Map(stats.map(stat => [stat.wordId, stat]))
+  const statById = mergeModeStats(stats)
   const markById = new Map(marks.map(mark => [mark.wordId, mark]))
   const { due, unseen, skipped } = summarizeTypingBook(wordIds, statById, markById, now.getTime())
 
@@ -252,13 +253,13 @@ export async function getTypingQueue(
     }
     const [stats, marks] = await Promise.all([
       prisma.typingModeStat.findMany({
-        where: { learnerId, mode, wordId: { in: wordIds } }
+        where: { learnerId, wordId: { in: wordIds } }
       }),
       prisma.learnerWordMark.findMany({
         where: { learnerId, wordId: { in: wordIds } }
       })
     ])
-    const statById = new Map(stats.map(stat => [stat.wordId, stat]))
+    const statById = mergeModeStats(stats)
     const markById = new Map(marks.map(mark => [mark.wordId, typingFlagsFrom(mark)]))
     const linkById = new Map(book.vocabulary.map(link => [link.wordId, link]))
     const now = Date.now()
@@ -336,10 +337,10 @@ export async function getTypingQueue(
   const ids = marks.map(mark => mark.wordId)
   const stats = ids.length
     ? await prisma.typingModeStat.findMany({
-        where: { learnerId, mode, wordId: { in: ids } }
+        where: { learnerId, wordId: { in: ids } }
       })
     : []
-  const statById = new Map(stats.map(stat => [stat.wordId, stat]))
+  const statById = mergeModeStats(stats)
   const overlays = await overlayFromBook(bookCode, ids)
   const now = Date.now()
   const candidates = marks.map((mark, index) =>

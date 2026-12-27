@@ -446,6 +446,32 @@ export interface TypingQueueStatSnapshot {
   recentLapse: boolean
 }
 
+export interface TypingModeStatRow extends TypingQueueStatSnapshot {
+  wordId: string
+  mode: string
+  lastReview: Date | null
+}
+
+/** 拼读方式，按难度从低到高。 */
+export const TYPING_MODE_ORDER = ['follow', 'self', 'recall', 'dictation'] as const
+
+/**
+ * 读取时把一个词各方式的记录合成一份：任一方式练过即算练过，
+ * 到期和最近答错取最近复习的方式；同一时刻复习的取更难的方式。
+ */
+export function mergeModeStats(rows: TypingModeStatRow[]): Map<string, TypingQueueStatSnapshot> {
+  const difficulty = (mode: string) => TYPING_MODE_ORDER.indexOf(mode as TypingMode)
+  const ordered = [...rows].sort((a, b) =>
+    (a.lastReview?.getTime() ?? 0) - (b.lastReview?.getTime() ?? 0) || difficulty(a.mode) - difficulty(b.mode)
+  )
+  const merged = new Map<string, TypingQueueStatSnapshot>()
+  for (const { wordId, practiceCount, due, recentLapse } of ordered) {
+    const total = (merged.get(wordId)?.practiceCount ?? 0) + practiceCount
+    merged.set(wordId, { practiceCount: total, due, recentLapse })
+  }
+  return merged
+}
+
 /** 由拼写统计 + 标记构造队列候选；due 只有已到期才计入 dueMs。 */
 export function typingCandidateFrom(
   id: string,
@@ -556,6 +582,7 @@ export function buildTypingSmartCandidates<T extends { wordId: string; sortOrder
                 : 0,
         isNew: !candidate.practiced,
         due: candidate.dueMs != null,
+        dueMs: candidate.dueMs,
         weak: candidate.recentLapse || !!dayFlags.get(link.wordId)?.weak,
         recentWrong: candidate.inWrongBook,
         lapses: 0
