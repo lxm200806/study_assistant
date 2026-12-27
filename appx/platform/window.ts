@@ -129,3 +129,28 @@ export function setRootCssVariables(variables: Record<string, string>): void {
     // 小程序端没有 document；CSS 变量使用默认浅色主题
   }
 }
+
+const NAV_STYLE_ID = 'appx-theme-nav-style'
+
+/**
+ * H5 顶部导航栏（uni-page-head）跟随主题。
+ * 页面级样式会被 uni-app x 隔离，命不中导航栏 DOM，所以向 document.head 注入一条全局样式，
+ * 颜色读取 :root 上的 --appx-nav-* 变量；!important 用于覆盖 uni 运行时写入的行内默认浅色。
+ * 非 H5 环境为空操作。
+ */
+export function ensureNavBarThemeStyle(): void {
+  if (typeof document === 'undefined' || document.head == null) return
+  if (document.getElementById(NAV_STYLE_ID) != null) return
+  try {
+    const style = document.createElement('style')
+    style.id = NAV_STYLE_ID
+    style.textContent = [
+      'uni-page-head .uni-page-head{background-color:var(--appx-nav-bg,#f4f1ea)!important;color:var(--appx-nav-front,#000000)!important;}',
+      'uni-page-head .uni-page-head__title{color:var(--appx-nav-front,#000000)!important;}',
+      'uni-page-head .uni-page-head svg path{fill:var(--appx-nav-front,#000000)!important;}'
+    ].join('\n')
+    document.head.appendChild(style)
+  } catch (_) {
+    // ignore
+  }
+}

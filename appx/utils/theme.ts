@@ -1,4 +1,4 @@
-import { setRootCssVariables } from '@/platform/window'
+import { ensureNavBarThemeStyle, setRootCssVariables } from '@/platform/window'
 
 export type AppxThemeId = 'day-paper' | 'day-mist' | 'night-slate' | 'night-pine'
 
@@ -199,12 +199,15 @@ export function applyTheme(theme: AppxTheme): void {
     '--appx-warning': theme.warning,
     '--appx-warning-soft': theme.warningSoft,
     '--appx-success': theme.success,
-    '--appx-highlight': theme.highlight
+    '--appx-highlight': theme.highlight,
+    '--appx-nav-bg': theme.navBg,
+    '--appx-nav-front': theme.navFront
   }
   for (let i = 0; i < theme.syllableColors.length; i++) {
     vars['--appx-syllable-' + i] = theme.syllableColors[i]
   }
   setRootCssVariables(vars)
+  ensureNavBarThemeStyle()
   try {
     uni.setNavigationBarColor({
       frontColor: theme.navFront,

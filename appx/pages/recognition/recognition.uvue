@@ -1584,15 +1584,15 @@ function errorMessage(error: unknown, fallback: string): string {
   align-items: center;
   background-color: var(--appx-surface-2, #ffffff);
   border-radius: 14px;
-  padding: 14px 16px;
-  margin-bottom: 10px;
+  padding: 17px 16px;
+  margin-bottom: 12px;
   border-width: 2px;
   border-style: solid;
   border-color: var(--appx-border, #e0d7cb);
 }
 
 .option-wide {
-  width: 49%;
+  width: 48.8%;
   box-sizing: border-box;
 }
 
