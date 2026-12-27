@@ -5,6 +5,7 @@ import cors from 'cors'
 import authRoutes from './routes/auth.routes'
 import adminRoutes from './routes/admin.routes'
 import opsRoutes from './routes/ops.routes'
+import chineseRoutes from './chinese/chinese.routes'
 import { errorMiddleware } from './middleware/error'
 import { requestContext } from './middleware/request-context'
 import { accessLog } from './middleware/access-log'
@@ -33,12 +34,13 @@ export function createAdminApp() {
   app.use(accessLog())
   app.use(securityHeaders())
   app.use(cors({ origin: resolveCorsOrigin(), credentials: true }))
-  app.use(express.json({ limit: '2mb' }))
+  app.use(express.json({ limit: '8mb' }))
 
   const mountApi = (base: string) => {
     app.use(`${base}/auth`, authRoutes)
     app.use(`${base}/admin`, adminRoutes)
     app.use(`${base}/ops`, opsRoutes)
+    app.use(`${base}/chinese`, chineseRoutes)
   }
   mountApi('/api')
   mountApi('/api/v1')

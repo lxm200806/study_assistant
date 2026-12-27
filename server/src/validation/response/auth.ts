@@ -12,6 +12,7 @@ export const userSummarySchema = z
     id: z.string(),
     username: z.string(),
     isAdmin: z.boolean().optional(),
+    adminRole: z.string().nullable().optional(),
     hasOnboarded: z.boolean().optional(),
     plan: z.string().optional(),
     activeSubject: z.string().optional(),

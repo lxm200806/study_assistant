@@ -62,7 +62,7 @@ admin/                         # 客户端后台管理网页（Vue 3 + Vite，�
 server/
 ├── src/
 │   ├── server.ts              # 进程入口：listen + bootstrap
-│   ├── admin-server.ts        # 管理接口进程入口（同一镜像）
+│   ├── admin-server.ts        # 管理接口进程入口（同一 Dockerfile，独立镜像名 zhiyu-admin-api）
 │   ├── app.ts / admin-app.ts  # createApp() / createAdminApp()：中间件与路由，不 listen
 │   ├── bootstrap.ts           # 启动后内容同步与 /ready 状态
 │   ├── routes/                # 路由层
@@ -233,7 +233,7 @@ npm run gen:api   # 导出 server/openapi.json → appx/types/api-generated.ts
 
 ```bash
 cp .env.prod.example .env.prod
-./scripts/release/publish_remote.sh
+./scripts/release/publish_all.sh
 ```
 
 容器包括网关、学员 Web、Express API、管理接口、客户端后台网页、运维后台、官网、PostgreSQL 和 Redis。默认按 IP:端口访问：学员端 `8088`、官网 `8089`（对外），客户端后台 `5081`、运维后台 `5082`（仅内网）；80 端口默认不发布（入口容器 gateway 默认不映射端口，需要时自行加回）。详细说明见 [../deploy/README.md](../deploy/README.md)。

@@ -73,13 +73,38 @@ publish_prompt_default() {
   fi
 }
 
+publish_resolve_version() {
+  if [ -n "${BUILD_VERSION:-}" ]; then
+    printf '%s' "$BUILD_VERSION"
+    return 0
+  fi
+  local sha="" stamp=""
+  if command -v git >/dev/null 2>&1 && git rev-parse --short HEAD >/dev/null 2>&1; then
+    sha="$(git rev-parse --short HEAD)"
+    stamp="$(git log -1 --format='%cd' --date=format-local:'%Y%m%d-%H%M%S' 2>/dev/null || true)"
+    if [ -n "$(git status --porcelain -- server 2>/dev/null || true)" ]; then
+      sha="${sha}-dirty"
+    fi
+  fi
+  if [ -z "$sha" ]; then
+    printf '%s-local' "$(date +%Y%m%d-%H%M%S)"
+    return 0
+  fi
+  if [ -z "$stamp" ]; then
+    stamp="$(date +%Y%m%d-%H%M%S)"
+  fi
+  printf '%s-%s' "$stamp" "$sha"
+}
+
 publish_init() {
   publish_parse_args "$@"
   REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[1]}")/../.." && pwd)"
   cd "$REPO_DIR"
   PUBLISH_NO_DEPS=1
   SSH_PORT="${SSH_PORT:-22}"
-  API_TAG="${API_TAG:-zhiyu-api:publish}"
+  BUILD_VERSION="$(publish_resolve_version)"
+  API_TAG="${API_TAG:-zhiyu-api:${BUILD_VERSION}}"
+  ADMIN_API_TAG="${ADMIN_API_TAG:-zhiyu-admin-api:${BUILD_VERSION}}"
   WEB_TAG="${WEB_TAG:-zhiyu-web:publish}"
   ADMIN_WEB_TAG="${ADMIN_WEB_TAG:-zhiyu-admin-web:publish}"
   OPS_WEB_TAG="${OPS_WEB_TAG:-zhiyu-ops-web:publish}"
@@ -151,15 +176,24 @@ publish_add() {
   esac
 }
 
-publish_build_api() {
+publish_build_api_image() {
   [ "$STAGE_BUILD" = 1 ] || return 0
-  log "构建学员/管理接口镜像 $API_TAG"
-  docker build -f server/Dockerfile -t "$API_TAG" .
+  local tag="$1"
+  log "构建接口镜像 $tag"
+  docker build -f server/Dockerfile -t "$tag" .
+}
+
+publish_build_api() {
+  publish_build_api_image "$API_TAG"
+}
+
+publish_build_admin_api() {
+  publish_build_api_image "$ADMIN_API_TAG"
 }
 
 publish_build_web() {
   [ "$STAGE_BUILD" = 1 ] || return 0
-  [ -f "$WEB_DIR/index.html" ] || die "缺少 $WEB_DIR/index.html。先执行 ./scripts/release/publish_appx_web.sh --build-only"
+  [ -f "$WEB_DIR/index.html" ] || die "缺少 $WEB_DIR/index.html。先执行 ./scripts/release/publish_app_web.sh --build-only"
   log "构建学员网页镜像 $WEB_TAG"
   docker build -f deploy/web/Dockerfile -t "$WEB_TAG" .
 }
@@ -192,7 +226,7 @@ publish_build_gateway() {
 }
 
 publish_prepare_api() { publish_build_api; publish_add api "$API_TAG"; }
-publish_prepare_admin_api() { publish_build_api; publish_add admin-api "$API_TAG"; }
+publish_prepare_admin_api() { publish_build_admin_api; publish_add admin-api "$ADMIN_API_TAG"; }
 publish_prepare_web() { publish_build_web; publish_add web "$WEB_TAG"; }
 publish_prepare_admin_web() { publish_build_admin_web; publish_add admin-web "$ADMIN_WEB_TAG"; }
 publish_prepare_ops() { publish_build_ops; publish_add ops-web "$OPS_WEB_TAG"; }
@@ -297,7 +331,7 @@ if [ "$DO_DEPLOY" = "1" ]; then
     deps="--no-deps"
   fi
   # shellcheck disable=SC2086
-  API_IMAGE="$API_TAG" WEB_IMAGE="$WEB_TAG" ADMIN_WEB_IMAGE="$ADMIN_WEB_TAG" OPS_WEB_IMAGE="$OPS_WEB_TAG" GATEWAY_IMAGE="$GATEWAY_TAG" WWW_IMAGE="$WWW_TAG" \
+  API_IMAGE="$API_TAG" ADMIN_API_IMAGE="$ADMIN_API_TAG" WEB_IMAGE="$WEB_TAG" ADMIN_WEB_IMAGE="$ADMIN_WEB_TAG" OPS_WEB_IMAGE="$OPS_WEB_TAG" GATEWAY_IMAGE="$GATEWAY_TAG" WWW_IMAGE="$WWW_TAG" \
     docker compose -f docker-compose.prod.yml --env-file .env.prod up -d --no-build --pull never $deps $SERVICES
 
   container_for() {
@@ -371,7 +405,7 @@ publish_remote_apply() {
 
   local script_b64 remote_cmd
   script_b64="$(publish_remote_script | base64 | tr -d '\r\n')"
-  remote_cmd="export SCRIPT_B64='$script_b64' DO_UPLOAD='$upload' DO_DEPLOY='$deploy' DIR='$REMOTE_DIR' ARCHIVE='$REMOTE_ARCHIVE' SERVICES='$PUBLISH_SERVICES' BACKUP='$PUBLISH_BACKUP' NO_DEPS='$PUBLISH_NO_DEPS' STAMP='$STAMP' API_TAG='$API_TAG' WEB_TAG='$WEB_TAG' ADMIN_WEB_TAG='$ADMIN_WEB_TAG' OPS_WEB_TAG='$OPS_WEB_TAG' GATEWAY_TAG='$GATEWAY_TAG' WWW_TAG='$WWW_TAG' LEGACY_DB_CONTAINER='$LEGACY_DB_CONTAINER'; bash -c \"\$(printf %s \"\$SCRIPT_B64\" | base64 -d)\""
+  remote_cmd="export SCRIPT_B64='$script_b64' DO_UPLOAD='$upload' DO_DEPLOY='$deploy' DIR='$REMOTE_DIR' ARCHIVE='$REMOTE_ARCHIVE' SERVICES='$PUBLISH_SERVICES' BACKUP='$PUBLISH_BACKUP' NO_DEPS='$PUBLISH_NO_DEPS' STAMP='$STAMP' API_TAG='$API_TAG' ADMIN_API_TAG='$ADMIN_API_TAG' WEB_TAG='$WEB_TAG' ADMIN_WEB_TAG='$ADMIN_WEB_TAG' OPS_WEB_TAG='$OPS_WEB_TAG' GATEWAY_TAG='$GATEWAY_TAG' WWW_TAG='$WWW_TAG' LEGACY_DB_CONTAINER='$LEGACY_DB_CONTAINER'; bash -c \"\$(printf %s \"\$SCRIPT_B64\" | base64 -d)\""
 
   if [ "$upload" = "1" ]; then
     local files=(logs/zhiyu-publish.tar docker-compose.prod.yml)

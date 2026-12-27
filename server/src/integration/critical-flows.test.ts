@@ -868,6 +868,12 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     expect(profile.status).toBe(200)
     expect(profile.body.data.username).toBeTruthy()
 
+    const renamed = await authed(api.put('/api/auth/profile')).send({ displayName: '集成测试昵称' })
+    expect(renamed.status).toBe(200)
+    expect(renamed.body.user.displayName).toBe('集成测试昵称')
+    const invalidName = await authed(api.put('/api/auth/profile')).send({ displayName: '   ' })
+    expect(invalidName.status).toBe(400)
+
     const vocab = await authed(api.get('/api/vocab')).query({ page: 1, limit: 2 })
     expect(vocab.status).toBe(200)
     expect(Array.isArray(vocab.body.data)).toBe(true)
@@ -1603,6 +1609,7 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     expect(afterSecond.body.data.purchasedCapacityMembers).toEqual([100, 200])
 
     const refund = await authed(api.post(`/api/admin/billing/orders/${orderId}/refund`)).send({
+      password: 'TestPass123!',
       reason: '测试退款'
     })
     expect(refund.status).toBe(200)
@@ -1692,6 +1699,7 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     expect(adminVipDetail.body.data.vipCodeOrders[0].id).toBe(vipOrderId)
 
     const vipRefund = await authed(api.post(`/api/admin/billing/orders/${vipOrderId}/refund`)).send({
+      password: 'TestPass123!',
       reason: '测试退款'
     })
     expect(vipRefund.status).toBe(200)
@@ -1879,9 +1887,15 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     const paid = await authed(api.post(`/api/billing/orders/${orderId}/pay`)).send({})
     expect(paid.status).toBe(200)
 
+    const wrongPassword = await authed(
+      api.post(`/api/admin/billing/orders/${orderId}/refund`)
+    ).send({ password: 'wrong-password', reason: '密码错误不应退款' })
+    expect(wrongPassword.status).toBe(400)
+    expect(wrongPassword.body.code).toBe('INVALID_ADMIN_PASSWORD')
+
     const refunded = await authed(
       api.post(`/api/admin/billing/orders/${orderId}/refund`)
-    ).send({ reason: '集成测试退款' })
+    ).send({ password: 'TestPass123!', reason: '集成测试退款' })
     expect(refunded.status).toBe(200)
     expect(refunded.body.data.status).toBe('succeeded')
     expect(refunded.body.data.amountCents).toBe(paid.body.data.amountCents)
@@ -2006,5 +2020,373 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     expect(oldLogin.status).toBe(400)
     const newLogin = await api.post('/api/auth/login').send({ username, password: newPassword })
     expect(newLogin.status).toBe(200)
+  })
+
+  it('serves admin console dashboards, finance, content and exports', async () => {
+    await prisma.user.update({
+      where: { id: accountUserId },
+      data: { isAdmin: true, adminRole: 'super_admin' }
+    })
+    const me = await authed(api.get('/api/admin/me'))
+    expect(me.status).toBe(200)
+    expect(me.body.data).toMatchObject({ adminRole: 'super_admin', isSuperAdmin: true })
+
+    const dashboard = await authed(api.get('/api/admin/dashboard')).query({ days: 7 })
+    expect(dashboard.status).toBe(200)
+    expect(dashboard.body.data.summary.users.total).toBeGreaterThan(0)
+    expect(dashboard.body.data.trend).toHaveLength(7)
+    expect(Array.isArray(dashboard.body.data.planRanking)).toBe(true)
+
+    const finance = await authed(api.get('/api/admin/finance/reconciliation'))
+    expect(finance.status).toBe(200)
+    expect(finance.body.data.range.from <= finance.body.data.range.to).toBe(true)
+    expect(Array.isArray(finance.body.data.anomalies)).toBe(true)
+    expect(Array.isArray(finance.body.data.daily)).toBe(true)
+
+    const bill = await authed(api.post('/api/admin/finance/wechat-bill/verify')).send({
+      filename: 'test.csv',
+      content: '商户订单号,微信订单号,交易状态,订单金额\nNOT_FOUND_ORDER,4200000,SUCCESS,1.00'
+    })
+    expect(bill.status).toBe(200)
+    expect(bill.body.data).toMatchObject({ kind: 'transactions', total: 1, notFound: 1 })
+
+    const overview = await authed(api.get('/api/admin/content/overview'))
+    expect(overview.status).toBe(200)
+    expect(typeof overview.body.data.books.total).toBe('number')
+    expect(typeof overview.body.data.chinese.published).toBe('number')
+    expect(Array.isArray(overview.body.data.audio.profiles)).toBe(true)
+
+    const books = await authed(api.get('/api/admin/content/books'))
+    expect(books.status).toBe(200)
+    expect(Array.isArray(books.body.data.items)).toBe(true)
+
+    const permissions = await authed(api.get('/api/admin/operations/permissions'))
+    expect(permissions.status).toBe(200)
+    expect(permissions.body.data.some((item: { key: string }) => item.key === 'english.books.all')).toBe(true)
+
+    const subscriptions = await authed(api.get('/api/admin/operations/subscriptions')).query({
+      status: 'all'
+    })
+    expect(subscriptions.status).toBe(200)
+    expect(Array.isArray(subscriptions.body.data.items)).toBe(true)
+
+    const orders = await authed(api.get('/api/admin/orders')).query({ sort: 'recent_paid' })
+    expect(orders.status).toBe(200)
+    expect(Array.isArray(orders.body.data.items)).toBe(true)
+
+    const exportOrders = await authed(api.get('/api/admin/exports/orders')).query({ sort: 'recent_created' })
+    expect(exportOrders.status).toBe(200)
+    expect(exportOrders.headers['content-type']).toContain('text/csv')
+    expect(exportOrders.headers['content-disposition']).toContain('attachment')
+    expect(exportOrders.text).toContain('订单号')
+
+    const exportUsers = await authed(api.get('/api/admin/exports/users'))
+    expect(exportUsers.status).toBe(200)
+    expect(exportUsers.text).toContain('用户ID')
+
+    const exportRevenue = await authed(api.get('/api/admin/exports/revenue')).query({ days: 7 })
+    expect(exportRevenue.status).toBe(200)
+    expect(exportRevenue.text).toContain('净收入')
+
+    const alertTest = await authed(api.post('/api/admin/alerts/test'))
+    expect(alertTest.status).toBe(200)
+    expect(typeof alertTest.body.data.sent).toBe('boolean')
+
+    const audit = await authed(api.get('/api/admin/audit')).query({ limit: 100 })
+    expect(audit.status).toBe(200)
+    expect(
+      audit.body.data.items.some((item: { action: string }) => item.action === 'export.orders')
+    ).toBe(true)
+
+    // 站点公告与功能开关：公开接口可读，关闭 chat 后 /api/chat 返回 FEATURE_DISABLED
+    const putSettings = await authed(api.put('/api/admin/settings')).send({
+      announcement: '集成测试公告',
+      featureFlags: { chat: false }
+    })
+    expect(putSettings.status).toBe(200)
+    expect(putSettings.body.data.announcement).toBe('集成测试公告')
+    expect(putSettings.body.data.featureFlags.chat).toBe(false)
+
+    const site = await api.get('/api/public/site')
+    expect(site.status).toBe(200)
+    expect(site.body.data.announcement).toBe('集成测试公告')
+    expect(site.body.data.featureFlags.chat).toBe(false)
+
+    const disabledChat = await authed(api.post('/api/chat/send')).send({ message: '你好' })
+    expect(disabledChat.status).toBe(403)
+    expect(disabledChat.body.code).toBe('FEATURE_DISABLED')
+
+    const restoreSettings = await authed(api.put('/api/admin/settings')).send({
+      announcement: '',
+      featureFlags: { chat: true, speech: true, wechat_login: true, wechat_pay: true }
+    })
+    expect(restoreSettings.status).toBe(200)
+    expect(restoreSettings.body.data.featureFlags.chat).toBe(true)
+  })
+
+  it('enforces admin roles across console endpoints', async () => {
+    const stamp = Date.now()
+    async function createAdmin(username: string, adminRole: string) {
+      const user = await prisma.user.create({
+        data: {
+          username,
+          passwordHash: await hashPassword('TestPass123!'),
+          isAdmin: true,
+          adminRole
+        }
+      })
+      const login = await api.post('/api/auth/login').send({
+        username,
+        password: 'TestPass123!'
+      })
+      expect(login.status).toBe(200)
+      const token = String(login.body.accessToken)
+      return { user, auth: (req: request.Test) => req.set('Authorization', `Bearer ${token}`) }
+    }
+
+    const normal = await prisma.user.create({
+      data: { username: `role_target_${stamp}`, passwordHash: await hashPassword('TestPass123!') }
+    })
+
+    const ops = await createAdmin(`role_ops_${stamp}`, 'ops')
+    const opsMe = await ops.auth(api.get('/api/admin/me'))
+    expect(opsMe.status).toBe(200)
+    expect(opsMe.body.data).toMatchObject({ adminRole: 'ops', isSuperAdmin: false })
+
+    const opsPatch = await ops.auth(api.patch(`/api/admin/users/${normal.id}`)).send({
+      displayName: '运营修改'
+    })
+    expect(opsPatch.status).toBe(200)
+    expect(opsPatch.body.data.displayName).toBe('运营修改')
+
+    const opsRefund = await ops
+      .auth(api.post('/api/admin/billing/orders/00000000-0000-0000-0000-000000000000/refund'))
+      .send({ password: 'TestPass123!' })
+    expect(opsRefund.status).toBe(403)
+    expect(opsRefund.body.code).toBe('ADMIN_ROLE_FORBIDDEN')
+
+    const opsMerge = await ops.auth(api.post('/api/admin/users/merge')).send({
+      sourceUserId: normal.id,
+      targetUserId: ops.user.id,
+      password: 'TestPass123!'
+    })
+    expect(opsMerge.status).toBe(403)
+    expect(opsMerge.body.code).toBe('ADMIN_ROLE_FORBIDDEN')
+
+    const opsRoleChange = await ops.auth(api.patch(`/api/admin/users/${normal.id}`)).send({
+      adminRole: 'finance'
+    })
+    expect(opsRoleChange.status).toBe(403)
+    expect(opsRoleChange.body.code).toBe('ADMIN_ROLE_FORBIDDEN')
+
+    const opsExport = await ops.auth(api.get('/api/admin/exports/orders'))
+    expect(opsExport.status).toBe(403)
+
+    const support = await createAdmin(`role_support_${stamp}`, 'support')
+    const supportRead = await support.auth(api.get('/api/admin/dashboard'))
+    expect(supportRead.status).toBe(200)
+    const supportPatchUser = await support.auth(api.patch(`/api/admin/users/${normal.id}`)).send({
+      displayName: '客服修改'
+    })
+    expect(supportPatchUser.status).toBe(403)
+    expect(supportPatchUser.body.code).toBe('ADMIN_ROLE_FORBIDDEN')
+
+    const finance = await createAdmin(`role_finance_${stamp}`, 'finance')
+    const financeExport = await finance.auth(api.get('/api/admin/exports/users'))
+    expect(financeExport.status).toBe(200)
+    const financeVerify = await finance
+      .auth(api.post('/api/admin/finance/wechat-bill/verify'))
+      .send({ content: '商户订单号,交易状态,订单金额\nNOPE,SUCCESS,1.00' })
+    expect(financeVerify.status).toBe(200)
+    const financeSettings = await finance.auth(api.put('/api/admin/settings')).send({
+      announcement: '不应成功'
+    })
+    expect(financeSettings.status).toBe(403)
+
+    // 超级管理员不能修改自己的角色或禁用自己
+    const selfRole = await authed(api.patch(`/api/admin/users/${accountUserId}`)).send({
+      adminRole: 'support'
+    })
+    expect(selfRole.status).toBe(400)
+    expect(selfRole.body.code).toBe('CANNOT_CHANGE_OWN_ROLE')
+    const selfDisable = await authed(api.patch(`/api/admin/users/${accountUserId}`)).send({
+      disabled: true
+    })
+    expect(selfDisable.status).toBe(400)
+    expect(selfDisable.body.code).toBe('CANNOT_DISABLE_SELF')
+  })
+
+  it('supports user risk controls, feedback tickets and account merge', async () => {
+    const stamp = Date.now()
+    const username = `risk_user_${stamp}`
+    const phone = `139${String(Math.floor(Math.random() * 1e8)).padStart(8, '0')}`
+    const riskUser = await prisma.user.create({
+      data: { username, passwordHash: await hashPassword('TestPass123!') }
+    })
+    const login = await api.post('/api/auth/login').send({
+      username,
+      password: 'TestPass123!'
+    })
+    expect(login.status).toBe(200)
+    const userToken = String(login.body.accessToken)
+    const userAuth = (req: request.Test) => req.set('Authorization', `Bearer ${userToken}`)
+
+    // 手机号/备注/标签/管理员角色
+    const phonePatch = await authed(api.patch(`/api/admin/users/${riskUser.id}`)).send({ phone })
+    expect(phonePatch.status).toBe(200)
+    expect(phonePatch.body.data.phone).toBe(phone)
+    const metaPatch = await authed(api.patch(`/api/admin/users/${riskUser.id}`)).send({
+      adminNote: '重点跟进',
+      tags: '家长,重点',
+      adminRole: 'support'
+    })
+    expect(metaPatch.status).toBe(200)
+    expect(metaPatch.body.data).toMatchObject({
+      adminNote: '重点跟进',
+      tags: '家长,重点',
+      isAdmin: true,
+      adminRole: 'support'
+    })
+    const clearRole = await authed(api.patch(`/api/admin/users/${riskUser.id}`)).send({
+      adminRole: null
+    })
+    expect(clearRole.status).toBe(200)
+    expect(clearRole.body.data.isAdmin).toBe(false)
+
+    // 完整登录设备记录
+    const sessions = await authed(api.get(`/api/admin/users/${riskUser.id}/sessions`))
+    expect(sessions.status).toBe(200)
+    expect(sessions.body.data.total).toBeGreaterThanOrEqual(1)
+    expect(sessions.body.data.items.length).toBeGreaterThanOrEqual(1)
+
+    // 强制下线
+    const forceLogout = await authed(api.post(`/api/admin/users/${riskUser.id}/logout-all`))
+    expect(forceLogout.status).toBe(200)
+    const afterForceLogout = await userAuth(api.get('/api/auth/profile'))
+    expect(afterForceLogout.status).toBe(401)
+
+    // 禁用后无法登录，解禁后恢复
+    const relogin = await api.post('/api/auth/login').send({
+      username,
+      password: 'TestPass123!'
+    })
+    expect(relogin.status).toBe(200)
+    const reloginToken = String(relogin.body.accessToken)
+    const disabled = await authed(api.patch(`/api/admin/users/${riskUser.id}`)).send({
+      disabled: true,
+      disabledReason: '测试禁用'
+    })
+    expect(disabled.status).toBe(200)
+    expect(disabled.body.data.disabledAt).toBeTruthy()
+    const blockedLogin = await api.post('/api/auth/login').send({
+      username,
+      password: 'TestPass123!'
+    })
+    expect(blockedLogin.status).toBe(400)
+    expect(String(blockedLogin.body.error)).toContain('禁用')
+    const revokedAfterDisable = await api
+      .get('/api/auth/profile')
+      .set('Authorization', `Bearer ${reloginToken}`)
+    expect(revokedAfterDisable.status).toBe(401)
+    const enabled = await authed(api.patch(`/api/admin/users/${riskUser.id}`)).send({
+      disabled: false
+    })
+    expect(enabled.status).toBe(200)
+    const loginAgain = await api.post('/api/auth/login').send({
+      username,
+      password: 'TestPass123!'
+    })
+    expect(loginAgain.status).toBe(200)
+    const riskToken = String(loginAgain.body.accessToken)
+
+    // 用户反馈 + 后台处理
+    const feedback = await api
+      .post('/api/feedback')
+      .set('Authorization', `Bearer ${riskToken}`)
+      .send({ category: 'bug', content: '练习页面偶尔白屏', contact: '13900000000' })
+    expect(feedback.status).toBe(201)
+    const feedbackId = String(feedback.body.data.id)
+    const mine = await api.get('/api/feedback/mine').set('Authorization', `Bearer ${riskToken}`)
+    expect(mine.status).toBe(200)
+    expect(mine.body.data.some((item: { id: string }) => item.id === feedbackId)).toBe(true)
+    const adminList = await authed(api.get('/api/admin/feedback')).query({ status: 'open' })
+    expect(adminList.status).toBe(200)
+    expect(
+      adminList.body.data.items.some((item: { id: string }) => item.id === feedbackId)
+    ).toBe(true)
+    const patchedFeedback = await authed(api.patch(`/api/admin/feedback/${feedbackId}`)).send({
+      status: 'resolved',
+      adminNote: '已修复'
+    })
+    expect(patchedFeedback.status).toBe(200)
+    expect(patchedFeedback.body.data).toMatchObject({ status: 'resolved', adminNote: '已修复' })
+    expect(patchedFeedback.body.data.resolvedAt).toBeTruthy()
+
+    // 合并重复账号：需要管理员密码，迁移学习者/手机号并停用来源账号
+    const source = await prisma.user.create({
+      data: { username: `merge_src_${stamp}`, passwordHash: await hashPassword('TestPass123!') }
+    })
+    const sourceLogin = await api.post('/api/auth/login').send({
+      username: source.username,
+      password: 'TestPass123!'
+    })
+    expect(sourceLogin.status).toBe(200)
+    const sourceToken = String(sourceLogin.body.accessToken)
+    const learner = await api
+      .post('/api/auth/students')
+      .set('Authorization', `Bearer ${sourceToken}`)
+      .send({ name: '合并学习者' })
+    expect(learner.status).toBe(201)
+    const sourceWithPhone = await authed(api.patch(`/api/admin/users/${source.id}`)).send({
+      phone: `137${String(Math.floor(Math.random() * 1e8)).padStart(8, '0')}`
+    })
+    expect(sourceWithPhone.status).toBe(200)
+    const movedPhone = String(sourceWithPhone.body.data.phone)
+    const target = await prisma.user.create({
+      data: { username: `merge_dst_${stamp}`, passwordHash: await hashPassword('TestPass123!') }
+    })
+
+    const sameMerge = await authed(api.post('/api/admin/users/merge')).send({
+      sourceUserId: source.id,
+      targetUserId: source.id,
+      password: 'TestPass123!'
+    })
+    expect(sameMerge.status).toBe(400)
+    expect(sameMerge.body.code).toBe('MERGE_SAME_USER')
+
+    const wrongPassword = await authed(api.post('/api/admin/users/merge')).send({
+      sourceUserId: source.id,
+      targetUserId: target.id,
+      password: 'WrongPass!'
+    })
+    expect(wrongPassword.status).toBe(400)
+    expect(wrongPassword.body.code).toBe('INVALID_ADMIN_PASSWORD')
+
+    const merged = await authed(api.post('/api/admin/users/merge')).send({
+      sourceUserId: source.id,
+      targetUserId: target.id,
+      password: 'TestPass123!'
+    })
+    expect(merged.status).toBe(200)
+    expect(merged.body.data.moved.learners).toBeGreaterThanOrEqual(1)
+    expect(merged.body.data.moved.identifiers).toBeGreaterThanOrEqual(1)
+
+    const sourceAfter = await prisma.user.findUnique({ where: { id: source.id } })
+    expect(sourceAfter?.mergedIntoId).toBe(target.id)
+    expect(sourceAfter?.disabledAt).toBeTruthy()
+    expect(sourceAfter?.phone).toBeNull()
+    const targetAfter = await prisma.user.findUnique({ where: { id: target.id } })
+    expect(targetAfter?.phone).toBe(movedPhone)
+    const targetLearners = await prisma.learner.findMany({ where: { accountId: target.id } })
+    expect(targetLearners.length).toBeGreaterThanOrEqual(1)
+    const sourceAfterLogin = await api.post('/api/auth/login').send({
+      username: source.username,
+      password: 'TestPass123!'
+    })
+    expect(sourceAfterLogin.status).toBe(400)
+    const sourceProfile = await api
+      .get('/api/auth/profile')
+      .set('Authorization', `Bearer ${sourceToken}`)
+    expect(sourceProfile.status).toBe(401)
   })
 })

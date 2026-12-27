@@ -1,5 +1,5 @@
 import { Request, Response } from 'express'
-import { register, login, refreshToken, getProfile, completeOnboarding, wechatGuestLogin, bindGuestPhone, setActiveSubject, setActiveRole, getTwoFactorStatus, setupTwoFactor, enableTwoFactor, disableTwoFactor, changePassword } from '../services/auth.service'
+import { register, login, refreshToken, getProfile, updateDisplayName, completeOnboarding, wechatGuestLogin, bindGuestPhone, setActiveSubject, setActiveRole, getTwoFactorStatus, setupTwoFactor, enableTwoFactor, disableTwoFactor, changePassword } from '../services/auth.service'
 import {
   bindWithWechatTicket,
   createWechatBindUrl,
@@ -193,6 +193,15 @@ export async function profileHandler(req: Request, res: Response) {
     res.status(200).json({ success: true, data: user })
   } catch (error) {
     res.status(404).json({ error: (error as Error).message })
+  }
+}
+
+export async function updateProfileHandler(req: Request, res: Response) {
+  try {
+    const user = await updateDisplayName(req.userId!, String(req.body?.displayName || ''))
+    res.status(200).json({ success: true, user })
+  } catch (error) {
+    res.status(400).json({ error: (error as Error).message })
   }
 }
 

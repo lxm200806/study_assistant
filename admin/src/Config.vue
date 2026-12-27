@@ -1,7 +1,9 @@
 <script setup lang="ts">
-import { onMounted, ref } from 'vue'
+import { computed, onMounted, ref } from 'vue'
 import { AdminAuthError, api } from './api'
+import { canManageOperations, isSuperAdmin, normalizeRole, type AdminRole } from './roles'
 
+const props = defineProps<{ role?: AdminRole }>()
 const emit = defineEmits<{ logout: [] }>()
 
 type PriceRow = { members: number; yuan: number }
@@ -15,7 +17,16 @@ type SettingsResponse = {
     month: Array<{ quantity: number; priceCents: number }>
     year: Array<{ quantity: number; priceCents: number }>
   }
+  announcement?: string
+  featureFlags?: Record<string, boolean>
 }
+
+const knownFlags: Array<{ key: string; label: string; desc: string }> = [
+  { key: 'chat', label: 'AI 对话', desc: '关闭后 /api/chat 返回 FEATURE_DISABLED' },
+  { key: 'speech', label: '口语 / 语音评测', desc: '关闭后 /api/speech 返回 FEATURE_DISABLED' },
+  { key: 'wechat_login', label: '微信登录', desc: '关闭后微信网页 / 公众号 / 小程序登录入口不可用' },
+  { key: 'wechat_pay', label: '微信支付', desc: '关闭后创建微信支付请求返回 FEATURE_DISABLED' }
+]
 
 const dailyZhidou = ref(200)
 const defaultCapacity = ref(10)
@@ -23,9 +34,37 @@ const defaultGroupQuota = ref(1)
 const priceRows = ref<PriceRow[]>([])
 const vipMonthRows = ref<PackageRow[]>([])
 const vipYearRows = ref<PackageRow[]>([])
+const announcement = ref('')
+const featureFlags = ref<Record<string, boolean>>({})
+const newFlagKey = ref('')
 const error = ref('')
 const notice = ref('')
 const busy = ref(false)
+const alertBusy = ref(false)
+const alertResult = ref('')
+
+const twoFactorEnabled = ref(false)
+const twoFactorBusy = ref(false)
+const twoFactorError = ref('')
+const twoFactorNotice = ref('')
+const setupSecret = ref('')
+const setupOtpauth = ref('')
+const enableCode = ref('')
+const disablePassword = ref('')
+
+const role = computed(() => normalizeRole(props.role))
+const canEdit = computed(() => canManageOperations(role.value))
+const canTestAlert = computed(() => isSuperAdmin(role.value))
+
+const flagItems = computed(() => {
+  const items = knownFlags.map(item => ({ ...item }))
+  for (const key of Object.keys(featureFlags.value)) {
+    if (!items.some(item => item.key === key)) {
+      items.push({ key, label: key, desc: '自定义开关' })
+    }
+  }
+  return items
+})
 
 function fail(err: unknown) {
   if (err instanceof AdminAuthError) {
@@ -51,6 +90,103 @@ function applySettings(data: SettingsResponse) {
     quantity: item.quantity,
     yuan: item.priceCents / 100
   }))
+  announcement.value = data.announcement || ''
+  featureFlags.value = { ...(data.featureFlags || {}) }
+}
+
+function addFlag() {
+  const key = newFlagKey.value.trim()
+  if (!/^[a-zA-Z][a-zA-Z0-9_.-]{0,39}$/.test(key)) {
+    error.value = '开关 key 只能包含字母、数字、下划线、点和短横线，且以字母开头'
+    return
+  }
+  featureFlags.value = { ...featureFlags.value, [key]: true }
+  newFlagKey.value = ''
+  error.value = ''
+}
+
+async function loadTwoFactorStatus() {
+  try {
+    const data = await api<{ isAdmin: boolean; enabled: boolean }>('/api/auth/2fa/status')
+    twoFactorEnabled.value = Boolean(data.enabled)
+  } catch (err) {
+    fail(err)
+  }
+}
+
+async function setupTwoFactor() {
+  if (twoFactorBusy.value) return
+  twoFactorBusy.value = true
+  twoFactorError.value = ''
+  twoFactorNotice.value = ''
+  try {
+    const data = await api<{ secret: string; otpauth: string }>('/api/auth/2fa/setup', { method: 'POST' })
+    setupSecret.value = data.secret
+    setupOtpauth.value = data.otpauth
+  } catch (err) {
+    if (err instanceof AdminAuthError) {
+      emit('logout')
+      return
+    }
+    twoFactorError.value = err instanceof Error ? err.message : '生成密钥失败'
+  } finally {
+    twoFactorBusy.value = false
+  }
+}
+
+async function enableTwoFactor() {
+  if (twoFactorBusy.value) return
+  const code = enableCode.value.trim()
+  if (!/^\d{6}$/.test(code)) {
+    twoFactorError.value = '请输入 6 位验证码'
+    return
+  }
+  twoFactorBusy.value = true
+  twoFactorError.value = ''
+  try {
+    await api('/api/auth/2fa/enable', { method: 'POST', body: JSON.stringify({ code }) })
+    twoFactorEnabled.value = true
+    setupSecret.value = ''
+    setupOtpauth.value = ''
+    enableCode.value = ''
+    twoFactorNotice.value = '两步验证已开启，之后登录与财务/高危操作需要输入验证码'
+  } catch (err) {
+    if (err instanceof AdminAuthError) {
+      emit('logout')
+      return
+    }
+    twoFactorError.value = err instanceof Error ? err.message : '开启失败'
+  } finally {
+    twoFactorBusy.value = false
+  }
+}
+
+async function disableTwoFactor() {
+  if (twoFactorBusy.value) return
+  if (!disablePassword.value) {
+    twoFactorError.value = '请输入管理员密码'
+    return
+  }
+  twoFactorBusy.value = true
+  twoFactorError.value = ''
+  twoFactorNotice.value = ''
+  try {
+    await api('/api/auth/2fa/disable', {
+      method: 'POST',
+      body: JSON.stringify({ password: disablePassword.value })
+    })
+    twoFactorEnabled.value = false
+    disablePassword.value = ''
+    twoFactorNotice.value = '两步验证已关闭'
+  } catch (err) {
+    if (err instanceof AdminAuthError) {
+      emit('logout')
+      return
+    }
+    twoFactorError.value = err instanceof Error ? err.message : '关闭失败'
+  } finally {
+    twoFactorBusy.value = false
+  }
 }
 
 async function loadSettings() {
@@ -124,7 +260,9 @@ async function saveSettings() {
             quantity: Math.trunc(Number(row.quantity)),
             priceCents: Math.round(Number(row.yuan) * 100)
           }))
-        }
+        },
+        announcement: announcement.value.trim(),
+        featureFlags: featureFlags.value
       })
     })
     applySettings(data)
@@ -136,8 +274,31 @@ async function saveSettings() {
   }
 }
 
+async function testAlert() {
+  if (alertBusy.value) return
+  alertBusy.value = true
+  error.value = ''
+  alertResult.value = ''
+  try {
+    const data = await api<{ channels: Record<string, boolean>; sent: boolean }>('/api/admin/alerts/test', {
+      method: 'POST'
+    })
+    const active = Object.entries(data.channels || {})
+      .filter(([, ok]) => ok)
+      .map(([name]) => name)
+    alertResult.value = active.length
+      ? `已发送到：${active.join('、')}`
+      : '没有配置任何通知渠道（WECOM_WEBHOOK_URL / DINGTALK_WEBHOOK_URL / ADMIN_ALERT_WEBHOOK_URL）'
+  } catch (err) {
+    fail(err)
+  } finally {
+    alertBusy.value = false
+  }
+}
+
 onMounted(() => {
   void loadSettings()
+  void loadTwoFactorStatus()
 })
 </script>
 
@@ -191,9 +352,100 @@ onMounted(() => {
     </div>
   </section>
 
-  <div class="actions">
+  <section>
+    <h2>站点公告</h2>
+    <p class="muted">公告会显示在 App「我的」页面顶部，留空表示不显示公告。</p>
+    <label>公告内容（最多 500 字）
+      <textarea v-model="announcement" maxlength="500" placeholder="例如：本周六 0:00-1:00 进行服务器维护" />
+    </label>
+  </section>
+
+  <section>
+    <h2>功能开关</h2>
+    <p class="muted">保存后立即生效，并通过公开接口 <code>/api/public/site</code> 提供给客户端读取。</p>
+    <div class="checkbox-grid">
+      <label v-for="item in flagItems" :key="item.key">
+        <input v-model="featureFlags[item.key]" type="checkbox" />
+        <span>
+          <strong>{{ item.label }}</strong>
+          <span class="muted small"><code>{{ item.key }}</code> · {{ item.desc }}</span>
+        </span>
+      </label>
+    </div>
+    <div class="actions">
+      <input v-model="newFlagKey" maxlength="40" placeholder="新增自定义开关 key" style="max-width: 16rem" />
+      <button type="button" class="ghost" @click="addFlag">添加开关</button>
+    </div>
+  </section>
+
+  <section>
+    <h2>管理员两步验证（2FA）</h2>
+    <p class="muted">
+      开启后，管理员登录以及退款、合并账号等敏感操作需要输入 6 位动态验证码；建议财务与超级管理员开启。
+    </p>
+    <p>
+      当前状态：
+      <span class="tag" :class="twoFactorEnabled ? 'ok' : 'warn'">{{ twoFactorEnabled ? '已开启' : '未开启' }}</span>
+    </p>
+    <template v-if="!twoFactorEnabled">
+      <template v-if="!setupSecret">
+        <div class="actions">
+          <button type="button" class="ghost" :disabled="twoFactorBusy" @click="setupTwoFactor">
+            {{ twoFactorBusy ? '生成中…' : '生成 2FA 密钥' }}
+          </button>
+        </div>
+      </template>
+      <template v-else>
+        <div class="summary-box">
+          <p>密钥：<code>{{ setupSecret }}</code></p>
+          <p class="muted small">在验证器 App（如 Microsoft Authenticator / Google Authenticator）中手动输入密钥，或使用以下 otpauth 链接：</p>
+          <p class="muted small" style="word-break: break-all"><code>{{ setupOtpauth }}</code></p>
+        </div>
+        <div class="split-2">
+          <label>验证器 6 位验证码
+            <input v-model="enableCode" inputmode="numeric" maxlength="6" placeholder="输入验证码" />
+          </label>
+        </div>
+        <div class="actions">
+          <button type="button" :disabled="twoFactorBusy || enableCode.trim().length !== 6" @click="enableTwoFactor">
+            {{ twoFactorBusy ? '启用中…' : '启用两步验证' }}
+          </button>
+          <button type="button" class="ghost" :disabled="twoFactorBusy" @click="setupSecret = ''; setupOtpauth = ''">取消</button>
+        </div>
+      </template>
+    </template>
+    <template v-else>
+      <label>关闭两步验证（需要输入当前管理员密码）
+        <input v-model="disablePassword" type="password" autocomplete="current-password" placeholder="管理员密码" />
+      </label>
+      <div class="actions">
+        <button type="button" class="danger" :disabled="twoFactorBusy || disablePassword.length === 0" @click="disableTwoFactor">
+          {{ twoFactorBusy ? '关闭中…' : '关闭两步验证' }}
+        </button>
+      </div>
+    </template>
+    <p class="error">{{ twoFactorError }}</p>
+    <p v-if="twoFactorNotice" class="notice">{{ twoFactorNotice }}</p>
+  </section>
+
+  <section>
+    <h2>运营通知测试</h2>
+    <p class="muted">新支付订单、退款成功/失败、微信回调失败、服务端 5xx、新用户反馈会推送到已配置的企业微信 / 钉钉 / 通用 Webhook。</p>
+    <template v-if="canTestAlert">
+      <div class="actions">
+        <button type="button" class="ghost" :disabled="alertBusy" @click="testAlert">
+          {{ alertBusy ? '发送中…' : '发送测试通知' }}
+        </button>
+      </div>
+      <p v-if="alertResult" class="muted">{{ alertResult }}</p>
+    </template>
+    <p v-else class="muted small">仅超级管理员可以发送测试通知。</p>
+  </section>
+
+  <div v-if="canEdit" class="actions">
     <button type="button" :disabled="busy" @click="saveSettings">保存配置</button>
   </div>
+  <p v-else class="muted">当前角色只读，保存配置需要超级管理员或运营角色。</p>
   <p v-if="notice" class="muted">{{ notice }}</p>
   <p class="error">{{ error }}</p>
 </template>

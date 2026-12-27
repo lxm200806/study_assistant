@@ -6,6 +6,7 @@ const authMocks = vi.hoisted(() => ({
   register: vi.fn(),
   wechatExchange: vi.fn(),
   profile: vi.fn(),
+  updateProfile: vi.fn(),
   logout: vi.fn(),
   onboard: vi.fn(),
   setSubject: vi.fn(),
@@ -166,6 +167,21 @@ describe('appx user store', () => {
     expect(storage.has('accessToken')).toBe(false)
     expect(store.isLoggedIn).toBe(false)
     expect(reLaunch).not.toHaveBeenCalled()
+  })
+
+  it('updates the account nickname through the profile endpoint', async () => {
+    storage.set('accessToken', 'access-1')
+    storage.set('user', demoUser)
+    authMocks.updateProfile.mockResolvedValue({
+      user: { ...demoUser, displayName: '张三' }
+    })
+
+    const store = useUserStore()
+    expect(await store.checkLogin()).toBe(true)
+    await store.setDisplayName('  张三  ')
+
+    expect(authMocks.updateProfile).toHaveBeenCalledWith('张三')
+    expect(store.displayName).toBe('张三')
   })
 
   it('clears tokens and returns to login on logout', () => {

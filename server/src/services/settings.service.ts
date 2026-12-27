@@ -38,10 +38,24 @@ export const CLASS_DEFAULT_GROUP_QUOTA_KEY = 'class.default_group_quota'
 export const DEFAULT_CLASS_DEFAULT_GROUP_QUOTA = 1
 export const MAX_CLASS_DEFAULT_GROUP_QUOTA = 100
 
+export const SITE_ANNOUNCEMENT_KEY = 'site.announcement'
+export const MAX_SITE_ANNOUNCEMENT_LENGTH = 500
+
+export const SITE_FEATURE_FLAGS_KEY = 'site.feature_flags'
+export const DEFAULT_FEATURE_FLAGS: Record<string, boolean> = {
+  chat: true,
+  speech: true,
+  wechat_login: true,
+  wechat_pay: true
+}
+const MAX_FEATURE_FLAG_KEYS = 30
+
 const settingsCache = new TtlCache<string, number>(30_000)
+const featureFlagsCache = new TtlCache<string, Record<string, boolean>>(10_000)
 
 export function clearSettingsCache(): void {
   settingsCache.clear()
+  featureFlagsCache.clear()
 }
 
 async function getNumberSetting(key: string, fallback: number): Promise<number> {
@@ -170,6 +184,44 @@ export interface AppSettings {
   classDefaultGroupQuota: number
   classCapacityPrices: ClassCapacityPrice[]
   classVipCodePackages: ClassVipCodePackageList
+  announcement: string
+  featureFlags: Record<string, boolean>
+}
+
+/** 站点公告（空字符串表示不展示）。 */
+export async function getSiteAnnouncement(): Promise<string> {
+  const row = await prisma.systemSetting.findUnique({ where: { key: SITE_ANNOUNCEMENT_KEY } })
+  return (row?.value || '').trim().slice(0, MAX_SITE_ANNOUNCEMENT_LENGTH)
+}
+
+function sanitizeFeatureFlags(input: unknown): Record<string, boolean> {
+  const result: Record<string, boolean> = { ...DEFAULT_FEATURE_FLAGS }
+  if (!input || typeof input !== 'object' || Array.isArray(input)) return result
+  let count = 0
+  for (const [rawKey, rawValue] of Object.entries(input as Record<string, unknown>)) {
+    const key = rawKey.trim()
+    if (!/^[a-zA-Z][a-zA-Z0-9_.-]{0,39}$/.test(key) || typeof rawValue !== 'boolean') continue
+    result[key] = rawValue
+    count += 1
+    if (count >= MAX_FEATURE_FLAG_KEYS) break
+  }
+  return result
+}
+
+/** 站点功能开关；未配置的开关默认开启。 */
+export async function getSiteFeatureFlags(): Promise<Record<string, boolean>> {
+  const cached = featureFlagsCache.get('flags')
+  if (cached != null) return cached
+  const row = await prisma.systemSetting.findUnique({ where: { key: SITE_FEATURE_FLAGS_KEY } })
+  let parsed: unknown = null
+  try {
+    parsed = row?.value ? JSON.parse(row.value) : null
+  } catch {
+    parsed = null
+  }
+  const flags = sanitizeFeatureFlags(parsed)
+  featureFlagsCache.set('flags', flags)
+  return flags
 }
 
 export interface ClassCapacityPackage {
@@ -202,20 +254,26 @@ export async function getAppSettings(): Promise<AppSettings> {
     classDefaultCapacity,
     classDefaultGroupQuota,
     classCapacityPrices,
-    classVipCodePackages
+    classVipCodePackages,
+    announcement,
+    featureFlags
   ] = await Promise.all([
     getClassDailyZhidou(),
     getClassDefaultCapacity(),
     getClassDefaultGroupQuota(),
     getClassCapacityPrices(),
-    getClassVipCodePackages()
+    getClassVipCodePackages(),
+    getSiteAnnouncement(),
+    getSiteFeatureFlags()
   ])
   return {
     classDailyZhidou,
     classDefaultCapacity,
     classDefaultGroupQuota,
     classCapacityPrices,
-    classVipCodePackages
+    classVipCodePackages,
+    announcement,
+    featureFlags
   }
 }
 
@@ -225,6 +283,8 @@ export interface AppSettingsPatch {
   classDefaultGroupQuota?: number
   classCapacityPrices?: ClassCapacityPrice[]
   classVipCodePackages?: ClassVipCodePackageList
+  announcement?: string
+  featureFlags?: Record<string, boolean>
 }
 
 function normalizeVipCodePackages(input: ClassVipCodePackageList): ClassVipCodePackageList {
@@ -290,6 +350,23 @@ export async function updateAppSettings(patch: AppSettingsPatch): Promise<AppSet
     const packages = normalizeVipCodePackages(patch.classVipCodePackages)
     await syncClassVipCodePlans(packages)
     clearBillingPlansCache()
+  }
+  if (patch.announcement != null) {
+    const value = String(patch.announcement).trim().slice(0, MAX_SITE_ANNOUNCEMENT_LENGTH)
+    await prisma.systemSetting.upsert({
+      where: { key: SITE_ANNOUNCEMENT_KEY },
+      create: { key: SITE_ANNOUNCEMENT_KEY, value },
+      update: { value }
+    })
+  }
+  if (patch.featureFlags != null) {
+    const flags = sanitizeFeatureFlags(patch.featureFlags)
+    await prisma.systemSetting.upsert({
+      where: { key: SITE_FEATURE_FLAGS_KEY },
+      create: { key: SITE_FEATURE_FLAGS_KEY, value: JSON.stringify(flags) },
+      update: { value: JSON.stringify(flags) }
+    })
+    featureFlagsCache.clear()
   }
   return getAppSettings()
 }

@@ -193,19 +193,19 @@ cp .env.prod.example .env.prod
 API、网页等镜像在开发机打好/备齐后传到服务器启动，服务器不需要源码，也不依赖外网拉镜像。开发机需运行 Docker Desktop；服务器已有 `/opt/zhiyuguanji/.env.prod`；每次发布只建立一次 SSH 连接（只提示一次密码），配置 SSH key 后可完全免密（或先 `eval "$(ssh-agent -s)"; ssh-add ~/.ssh/<你的key>`）。
 
 ```bash
-./scripts/release/publish_appx_web.sh       # HBuilderX 打 APPX Web 包 → 学员网页 + 学员接口
+./scripts/release/publish_app_web.sh       # HBuilderX 打 APPX Web 包 → 学员网页 + 学员接口
 ./scripts/release/publish_admin.sh          # 客户端后台网页 + 管理接口
-./scripts/release/publish_app.sh            # 网页包已打好时，只发学员网页 + 学员接口
-./scripts/release/publish_remote.sh         # 首次 / 全量：所有镜像和容器（db、redis、网关、官网等）
-REMOTE_HOST=192.168.31.99 ./scripts/release/publish_app.sh  # 发布到其他服务器（所有 publish_*.sh 都支持）
+./scripts/release/publish_app_web_nobuild.sh            # 网页包已打好时，只发学员网页 + 学员接口
+./scripts/release/publish_all.sh         # 首次 / 全量：所有镜像和容器（db、redis、网关、官网等）
+REMOTE_HOST=192.168.31.99 ./scripts/release/publish_app_web_nobuild.sh  # 发布到其他服务器（所有 publish_*.sh 都支持）
 ```
 
-- 只改学员端/接口：`publish_app.sh`（需先有 Web 产物）或 `publish_appx_web.sh`（重新打 Web 包）
+- 只改学员端/接口：`publish_app_web_nobuild.sh`（需先有 Web 产物）或 `publish_app_web.sh`（重新打 Web 包）
 - 只改后台/管理接口：`publish_admin.sh`
-- 服务器容器都停着、或首次部署：直接 `./scripts/release/publish_remote.sh`（分组脚本带 `--no-deps`，不会拉起没点名的 db/redis）
+- 服务器容器都停着、或首次部署：直接 `./scripts/release/publish_all.sh`（分组脚本带 `--no-deps`，不会拉起没点名的 db/redis）
 - 脚本默认依次执行 **打包 → 上传 → 运行** 三个阶段；可用 `--stage build|upload|deploy` 只执行其中一个阶段（同一组服务请用同一个脚本依次执行，`--stage upload/deploy` 会校验打包记录 `logs/zhiyu-publish.meta`）。本地镜像包为 `logs/zhiyu-publish.tar`
 - 运行脚本时会依次提示输入远程主机 / SSH 用户名 / 远程目录，直接回车使用默认值：`tx.muxizhiyu.cn` / `zhiyu` / `/opt/zhiyuguanji`
-- 也可用环境变量 `REMOTE_HOST`、`REMOTE_USER`、`REMOTE_DIR`、`SSH_PORT`（默认 `22`）或 `publish_appx_web.sh` 的 `--host` / `--user` / `--dir` / `--ssh-port` 直接指定，已指定的项不再提示
+- 也可用环境变量 `REMOTE_HOST`、`REMOTE_USER`、`REMOTE_DIR`、`SSH_PORT`（默认 `22`）或 `publish_app_web.sh` 的 `--host` / `--user` / `--dir` / `--ssh-port` 直接指定，已指定的项不再提示
 
 图鉴和音频资产不在镜像里，由服务器上的 `config.json`（`assetBase` / `audioRoot`）指向对应静态资源（当前为 COS）。
 

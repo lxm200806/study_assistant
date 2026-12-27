@@ -52,7 +52,9 @@ WECHAT_OAUTH_APP_URL=https://app.muxizhiyu.cn
       POST /api/auth/wechat/exchange { ticket }
         原子消费 ticket → 按 openid/unionid 找回或创建游客账号 → 签发会话
       返回 { accessToken, refreshToken, user }（与 /auth/login 一致）
-  → 按普通登录流程保存 token、加载权益并进入角色页
+  → 按普通登录流程保存 token、加载权益并进入学习者页
+      网页版新微信游客（账号名为「游客」）先设置自己的昵称，再给自动创建的「我」起学习者昵称并进入主页；
+      小程序游客（POST /api/auth/wechat）直接进主页，不经过引导页。
 ```
 
 ### 身份解析
@@ -70,6 +72,11 @@ WECHAT_OAUTH_APP_URL=https://app.muxizhiyu.cn
 2. 没查到且有 `unionid` 时按 `wxUnionId` 查，命中则补写来源 openid / unionid（不合并两个已存在账号）；
 3. 都没有则创建微信游客（`guest_<tail>` 用户名、`isGuest:true`、默认学生角色、创建「我」学习者）。
 4. 并发建号触发唯一约束冲突时会回读已存在账号，不会重复建号。
+
+若微信授权返回了昵称/头像（开放平台网站应用 `snsapi_login`，或公众号使用 `snsapi_userinfo` 授权时），
+会尽力调用 `/sns/userinfo` 并把 `wxNickname` / `wxAvatarUrl` / `wxProfileUpdatedAt` 保存到账号上供管理后台展示；
+静默 `snsapi_base` 或小程序静默登录拿不到昵称时不写入这些字段。账号同时记录 `lastLoginAt` / `lastLoginSource`
+（`mp` / `oa` / `web` / `mobile_web` / `desktop_web`），用于管理后台用户列表排序和来源展示。
 
 ## 微信内补授权（JSAPI 支付）
 
@@ -108,5 +115,7 @@ POST /api/billing/orders/:id/wechat-pay { channel:'jsapi' }
 | POST | `/api/auth/wechat/exchange` | 公开 | 用 ticket 兑换会话 |
 | GET | `/api/auth/wechat/bind-url?redirect=` | Bearer | 获取补授权地址 |
 | POST | `/api/auth/wechat/bind` | Bearer | 用 bind ticket 绑定公众号 openid |
+
+账号昵称修改走 `PUT /api/auth/profile { displayName }`（账号资料接口，与微信登录独立）。
 
 除 callback（302 跳转，登记在 `scripts/check-openapi-coverage.ts` 白名单）外，其余接口均登记在 OpenAPI 文档中。

@@ -29,6 +29,7 @@ import {
   type WechatPaymentResult
 } from './wechat-pay.service'
 import { getWechatOAuthConfig } from './wechat-oauth.service'
+import { notifyAdminQuiet } from './admin-alert.service'
 import {
   activationForOrder,
   billingOrderAmountCents,
@@ -540,6 +541,8 @@ async function handleWechatRefundNotification(
  */
 async function applyRefundSuccess(refundId: string, providerRefundId?: string): Promise<void> {
   let revokedUserId: string | null = null
+  let changed = false
+  let changedAmountCents = 0
   await prisma.$transaction(async tx => {
     const refund = await tx.paymentRefund.findUnique({ where: { id: refundId } })
     if (!refund) throw new Error('REFUND_NOT_FOUND')
@@ -557,6 +560,8 @@ async function applyRefundSuccess(refundId: string, providerRefundId?: string): 
       }
     })
     if (updated.count === 0) return
+    changed = true
+    changedAmountCents = refund.amountCents
     if (refund.status === 'failed') {
       await tx.paymentOrder.updateMany({
         where: { id: refund.orderId },
@@ -574,10 +579,51 @@ async function applyRefundSuccess(refundId: string, providerRefundId?: string): 
   if (revokedUserId != null) {
     await invalidatePermissionCache(revokedUserId)
   }
+  if (changed) {
+    notifyAdminQuiet(
+      '退款成功',
+      [
+        `退款单：${refundId}`,
+        `金额：¥${(changedAmountCents / 100).toFixed(2)}`,
+        `微信退款单号：${providerRefundId || '—'}`,
+        `关联用户：${revokedUserId || '—'}`
+      ],
+      'info'
+    )
+  }
 }
 
-/** 退款失败/关闭：释放发起时预占的退款金额。 */
+/**
+ * 人工同步退款状态：向微信查询退款单并推进本地状态，用于处理长时间 processing 的异常退款。
+ * 已成功的退款直接返回；mock / 非微信渠道没有可查询状态。
+ */
+export async function syncPaymentRefund(refundId: string): Promise<RefundWithOrder> {
+  const refund = await prisma.paymentRefund.findUnique({
+    where: { id: refundId },
+    include: { order: true }
+  })
+  if (!refund) throw new Error('REFUND_NOT_FOUND')
+  if (refund.status !== 'processing') return loadRefund(refundId)
+  if (refund.provider !== 'wechat') return loadRefund(refundId)
+
+  const client = getWechatPayClient()
+  const result = await client.queryRefund(refund.outRefundNo)
+  if (result.status === 'SUCCESS') {
+    await applyRefundSuccess(refund.id, result.refundId || refund.providerRefundId || undefined)
+  } else if (result.status === 'CLOSED' || result.status === 'ABNORMAL') {
+    await markRefundFailed(refund.id, `WECHAT_REFUND_${result.status}`)
+  } else if (result.refundId && result.refundId !== refund.providerRefundId) {
+    await prisma.paymentRefund.update({
+      where: { id: refund.id },
+      data: { providerRefundId: result.refundId }
+    })
+  }
+  return loadRefund(refundId)
+}
+
 async function markRefundFailed(refundId: string, reason: string): Promise<void> {
+  let changed = false
+  let failedAmountCents = 0
   await prisma.$transaction(async tx => {
     const refund = await tx.paymentRefund.findUnique({ where: { id: refundId } })
     if (!refund || refund.status !== 'processing') return
@@ -587,12 +633,21 @@ async function markRefundFailed(refundId: string, reason: string): Promise<void>
       data: { status: 'failed', failureReason: reason.slice(0, 200) }
     })
     if (updated.count === 0) return
+    changed = true
+    failedAmountCents = refund.amountCents
 
     await tx.paymentOrder.updateMany({
       where: { id: refund.orderId, refundedCents: { gte: refund.amountCents } },
       data: { refundedCents: { decrement: refund.amountCents } }
     })
   })
+  if (changed) {
+    notifyAdminQuiet(
+      '退款失败',
+      [`退款单：${refundId}`, `金额：¥${(failedAmountCents / 100).toFixed(2)}`, `原因：${reason}`],
+      'error'
+    )
+  }
 }
 
 /**
@@ -766,6 +821,11 @@ export async function fulfillPaymentOrder(
       })
     }
 
+    await tx.user.update({
+      where: { id: order.userId },
+      data: { lastPaidAt: now }
+    })
+
     const activation = activationForOrder(order)
     const vipCodeType = classVipCodeTypeFromPlan(activation.code)
     if (activation.kind === CLASS_CAPACITY_KIND) {
@@ -822,6 +882,19 @@ export async function fulfillPaymentOrder(
   })
   // 支付成功后权限立即生效（避免权限短缓存让用户看到 403）
   await invalidatePermissionCache(order.userId)
+  if (order.status !== 'paid' && fulfilled.status === 'paid') {
+    notifyAdminQuiet(
+      '新订单支付成功',
+      [
+        `订单：${order.id}`,
+        `套餐：${order.plan?.name || order.planCode}（${order.planCode}）`,
+        `金额：¥${(order.amountCents / 100).toFixed(2)}`,
+        `用户ID：${order.userId}`,
+        `渠道：${options.provider}`
+      ],
+      'info'
+    )
+  }
   return fulfilled
 }
 

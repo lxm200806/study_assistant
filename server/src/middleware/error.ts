@@ -2,6 +2,27 @@ import { Request, Response, NextFunction } from 'express'
 import { log } from '../utils/logger'
 import { apiErrorBody } from '../utils/api-response'
 import { Sentry, sentryEnabled } from '../instrument'
+import { notifyAdminQuiet } from '../services/admin-alert.service'
+
+const serverErrorAlertThrottle = new Map<string, number>()
+
+function alertServerError(method: string, path: string, requestId: string | undefined, error: Error) {
+  const key = `${method} ${path}`
+  const now = Date.now()
+  const last = serverErrorAlertThrottle.get(key) || 0
+  if (now - last < 60_000) return
+  serverErrorAlertThrottle.set(key, now)
+  if (serverErrorAlertThrottle.size > 200) serverErrorAlertThrottle.clear()
+  notifyAdminQuiet(
+    '服务端 5xx 异常',
+    [
+      `请求：${method} ${path}`,
+      `请求ID：${requestId || '—'}`,
+      `错误：${error.message}`
+    ],
+    'error'
+  )
+}
 
 export function errorMiddleware(err: Error & { type?: string; status?: number }, req: Request, res: Response, _next: NextFunction) {
   const path = req.originalUrl.split('?')[0]
@@ -30,6 +51,7 @@ export function errorMiddleware(err: Error & { type?: string; status?: number },
       error: err.message,
       stack: err.stack
     })
+    alertServerError(req.method, path, requestId, err)
     return res.status(status).json(apiErrorBody('INTERNAL_ERROR', 'INTERNAL_ERROR'))
   }
 

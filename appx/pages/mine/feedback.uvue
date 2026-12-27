@@ -1,0 +1,281 @@
+<template>
+  <view class="page">
+    <view class="head">
+      <text class="title">意见反馈</text>
+      <text class="desc">遇到问题或有建议都可以告诉我们，管理员会在后台处理。</text>
+    </view>
+
+    <view class="card">
+      <view class="cats">
+        <text
+          v-for="item in categories"
+          :key="item.code"
+          :class="['cat', category === item.code ? 'cat-on' : '']"
+          @tap="category = item.code"
+        >{{ item.label }}</text>
+      </view>
+      <textarea
+        class="field area"
+        v-model="content"
+        maxlength="1000"
+        placeholder="请描述你遇到的问题或建议（最多 1000 字）"
+      />
+      <input
+        class="field"
+        v-model="contact"
+        maxlength="100"
+        placeholder="联系方式（选填，手机号 / 微信号 / 邮箱）"
+      />
+      <button class="primary" :disabled="submitting" @tap="submit">{{ submitting ? '提交中…' : '提交反馈' }}</button>
+    </view>
+
+    <view class="section-title">
+      <text>我的反馈</text>
+    </view>
+    <text v-if="loading" class="empty">加载中…</text>
+    <text v-else-if="items.length === 0" class="empty">还没有提交过反馈</text>
+    <view v-for="item in items" :key="item.id" class="card">
+      <view class="item-head">
+        <text class="item-cat">{{ categoryLabel(item.category) }}</text>
+        <text class="item-status">{{ statusLabel(item.status) }}</text>
+      </view>
+      <text class="item-content">{{ item.content }}</text>
+      <text v-if="item.adminNote" class="item-note">处理回复：{{ item.adminNote }}</text>
+      <text class="item-time">{{ when(item.createdAt) }}</text>
+    </view>
+  </view>
+</template>
+
+<script setup lang="ts">
+import { ref } from 'vue'
+import { feedbackAPI, type FeedbackCategory, type FeedbackItem } from '@/services/feedback'
+import { useUserStore } from '@/stores/user'
+
+const userStore = useUserStore()
+const categories: Array<{ code: FeedbackCategory; label: string }> = [
+  { code: 'bug', label: '故障 / Bug' },
+  { code: 'suggestion', label: '功能建议' },
+  { code: 'content', label: '内容问题' },
+  { code: 'payment', label: '支付问题' },
+  { code: 'other', label: '其他' }
+]
+const category = ref<FeedbackCategory>('bug')
+const content = ref('')
+const contact = ref('')
+const submitting = ref(false)
+const loading = ref(false)
+const items = ref<FeedbackItem[]>([])
+
+function categoryLabel(code: string): string {
+  for (let i = 0; i < categories.length; i++) {
+    if (categories[i].code === code) return categories[i].label
+  }
+  return code
+}
+
+function statusLabel(code: string): string {
+  if (code === 'open') return '待处理'
+  if (code === 'processing') return '处理中'
+  if (code === 'resolved') return '已解决'
+  if (code === 'closed') return '已关闭'
+  return code
+}
+
+function when(value: string): string {
+  const date = new Date(value)
+  if (Number.isNaN(date.getTime())) return ''
+  const month = date.getMonth() + 1
+  const day = date.getDate()
+  const hour = String(date.getHours()).padStart(2, '0')
+  const minute = String(date.getMinutes()).padStart(2, '0')
+  return `${month}/${day} ${hour}:${minute}`
+}
+
+async function loadMine(): Promise<void> {
+  loading.value = true
+  try {
+    const result = await feedbackAPI.mine()
+    items.value = result.data ?? []
+  } catch (_) {
+    items.value = []
+  } finally {
+    loading.value = false
+  }
+}
+
+function submit(): void {
+  const text = content.value.trim()
+  if (text.length === 0) {
+    uni.showToast({ title: '请填写反馈内容', icon: 'none' })
+    return
+  }
+  if (submitting.value) return
+  submitting.value = true
+  void feedbackAPI.create(category.value, text, contact.value.trim()).then(() => {
+    content.value = ''
+    contact.value = ''
+    uni.showToast({ title: '反馈已提交', icon: 'none' })
+    void loadMine()
+  }).catch((error: unknown) => {
+    const message = error != null && typeof error === 'object' && 'message' in error
+      ? String((error as { message: unknown }).message)
+      : '提交失败'
+    uni.showToast({ title: message, icon: 'none' })
+  }).finally(() => {
+    submitting.value = false
+  })
+}
+
+onShow(async () => {
+  const loggedIn = await userStore.checkLogin()
+  if (!loggedIn) {
+    uni.reLaunch({ url: '/pages/login/login' })
+    return
+  }
+  await loadMine()
+})
+</script>
+
+<style>
+.page {
+  min-height: 100vh;
+  background-color: var(--appx-main-bg, #f4f1ea);
+  color: var(--appx-ink, #1f1a14);
+  padding: 22px 18px 60px;
+  box-sizing: border-box;
+}
+
+.head {
+  margin-bottom: 14px;
+}
+
+.title {
+  display: block;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.desc {
+  display: block;
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--appx-text-2, #6d645b);
+}
+
+.card {
+  background-color: var(--appx-surface, #fffdf8);
+  border-radius: 14px;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+}
+
+.cats {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.cat {
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  color: var(--appx-text-2, #6d645b);
+  background-color: var(--appx-surface-2, #f4f0e8);
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+}
+
+.cat-on {
+  background-color: var(--appx-accent, #0f6e6a);
+  color: #ffffff;
+  border-color: var(--appx-accent, #0f6e6a);
+}
+
+.field {
+  width: 100%;
+  height: 42px;
+  margin-top: 10px;
+  box-sizing: border-box;
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+  background-color: var(--appx-surface-2, #ffffff);
+  border-radius: 12px;
+  padding-left: 12px;
+  padding-right: 12px;
+  font-size: 15px;
+}
+
+.area {
+  height: 120px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.primary {
+  width: 100%;
+  margin-top: 12px;
+  line-height: 44px;
+  border-radius: 999px;
+  font-size: 15px;
+  background-color: var(--appx-accent, #0f6e6a);
+  color: #ffffff;
+}
+
+.section-title {
+  margin: 8px 0 8px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.empty {
+  display: block;
+  margin-top: 12px;
+  font-size: 13px;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.item-head {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.item-cat {
+  font-size: 13px;
+  color: var(--appx-text-2, #6d645b);
+}
+
+.item-status {
+  font-size: 13px;
+  color: var(--appx-accent, #0f6e6a);
+}
+
+.item-content {
+  display: block;
+  margin-top: 6px;
+  font-size: 15px;
+  line-height: 22px;
+}
+
+.item-note {
+  display: block;
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--appx-text-2, #6d645b);
+}
+
+.item-time {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  color: var(--appx-text-3, #8a8175);
+}
+</style>

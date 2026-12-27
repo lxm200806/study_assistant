@@ -87,9 +87,12 @@ services:
     networks:
       - internal
 
-  # 同一镜像、另一个进程：只提供管理接口，不跑词书初始化。
+  # 与 api 使用同一 server/Dockerfile，但使用独立的镜像名/标签，便于与容器名对应并单独发布。
   admin-api:
-    image: ${API_IMAGE:-zhiyu-api:${IMAGE_TAG:-latest}}
+    build:
+      context: .
+      dockerfile: server/Dockerfile
+    image: ${ADMIN_API_IMAGE:-zhiyu-admin-api:${IMAGE_TAG:-latest}}
     container_name: ${CONTAINER_PREFIX:-prod-}zhiyu-admin-api
     restart: unless-stopped
     env_file:

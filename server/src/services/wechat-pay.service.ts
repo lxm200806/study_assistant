@@ -391,6 +391,18 @@ export class WechatPayClient {
     }
   }
 
+  /** 查询单笔退款状态（处理中/成功/关闭/异常），用于后台人工同步卡住的退款。 */
+  async queryRefund(outRefundNo: string): Promise<{ refundId?: string; status: string }> {
+    const data = await this.request<{ refund_id?: string; status?: string }>(
+      'GET',
+      `/v3/refund/domestic/refunds/${encodeURIComponent(outRefundNo)}`
+    )
+    return {
+      refundId: data.refund_id,
+      status: String(data.status || 'PROCESSING')
+    }
+  }
+
   async queryOrder(orderId: string): Promise<WechatQueryResult> {
     const data = await this.request<{
       trade_state: string

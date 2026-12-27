@@ -1,19 +1,19 @@
 #!/usr/bin/env bash
-# 发布 APPX Web 版：
+# 构建并发布学员端 Web（APPX Web 版）：
 #   1. HBuilderX 生成生产 Web 包（appx/unpackage/dist/build/web）
-#   2. publish_app.sh 只发布学员网页和学员接口
+#   2. 调用 publish_app_web_nobuild.sh 发布学员网页和学员接口
 #
 # 用法：
-#   ./scripts/release/publish_appx_web.sh                 # 构建 + 发布
-#   ./scripts/release/publish_appx_web.sh --build-only    # 只构建，不发布
-#   ./scripts/release/publish_appx_web.sh --deploy-only   # 跳过构建，发布已有产物
-#   REMOTE_HOST=tx.muxizhiyu.cn ./scripts/release/publish_appx_web.sh
+#   ./scripts/release/publish_app_web.sh                 # 构建 + 发布
+#   ./scripts/release/publish_app_web.sh --build-only    # 只构建，不发布
+#   ./scripts/release/publish_app_web.sh --deploy-only   # 跳过构建，发布已有产物
+#   REMOTE_HOST=tx.muxizhiyu.cn ./scripts/release/publish_app_web.sh
 #
 # 注意：
 # - HBuilderX 需要先启动，否则 CLI publish 会失败。
 # - 图鉴/音频根地址：生产读服务器 config.json 的 assetBase（可发布后修改）；
 #   内置默认仍在 appx/config/env.ts，仅作 config.json 缺失时的兜底。
-# - 发布阶段调用 publish_app.sh，只换学员网页和学员接口。
+# - 发布阶段调用 publish_app_web_nobuild.sh，只换学员网页和学员接口；不换管理接口、官网和入口。
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -33,7 +33,7 @@ STAGE_ARG=""
 
 usage() {
   cat <<'EOF'
-用法：./scripts/release/publish_appx_web.sh [选项]
+用法：./scripts/release/publish_app_web.sh [选项]
 
 选项：
   --build-only        只生成 Web 包，不发布
@@ -43,20 +43,20 @@ usage() {
   --user USER         覆盖 REMOTE_USER（默认 zhiyu）
   --dir DIR           覆盖 REMOTE_DIR（默认 /opt/zhiyuguanji）
   --ssh-port PORT     覆盖 SSH_PORT（默认 22）
-  --stage STAGE       传给 publish_app.sh：build（只打包镜像）/ upload（只上传）/ deploy（只运行）；
+  --stage STAGE       传给 publish_app_web_nobuild.sh：build（只打包镜像）/ upload（只上传）/ deploy（只运行）；
                       upload / deploy 阶段会跳过 HBuilderX 构建
   -h, --help          显示帮助
 
 环境变量：
   HBUILDERX_CLI       HBuilderX CLI 路径（默认 scripts/dev/appx-hx.mjs 内置路径）
   APPX_WEB_DIR        Web 产物目录（默认 appx/unpackage/dist/build/web）
-  REMOTE_HOST / REMOTE_USER / REMOTE_DIR / SSH_PORT   传给 publish_app.sh
+  REMOTE_HOST / REMOTE_USER / REMOTE_DIR / SSH_PORT   传给 publish_app_web_nobuild.sh
 
 示例：
-  ./scripts/release/publish_appx_web.sh
-  ./scripts/release/publish_appx_web.sh --build-only
-  ./scripts/release/publish_appx_web.sh --deploy-only
-  REMOTE_HOST=tx.muxizhiyu.cn ./scripts/release/publish_appx_web.sh
+  ./scripts/release/publish_app_web.sh
+  ./scripts/release/publish_app_web.sh --build-only
+  ./scripts/release/publish_app_web.sh --deploy-only
+  REMOTE_HOST=tx.muxizhiyu.cn ./scripts/release/publish_app_web.sh
 EOF
 }
 
@@ -162,7 +162,7 @@ if [ "$DO_DEPLOY" -eq 1 ]; then
     command -v docker >/dev/null 2>&1 || die "未找到 docker"
     docker info >/dev/null 2>&1 || die "Docker 未运行，请先启动 Docker Desktop"
   fi
-  [ -f "$ROOT/publish_app.sh" ] || die "缺少 publish_app.sh"
+  [ -f "$ROOT/publish_app_web_nobuild.sh" ] || die "缺少 publish_app_web_nobuild.sh"
 
   if [ -n "$REMOTE_HOST_ARG" ]; then export REMOTE_HOST="$REMOTE_HOST_ARG"; fi
   if [ -n "$REMOTE_USER_ARG" ]; then export REMOTE_USER="$REMOTE_USER_ARG"; fi
@@ -171,9 +171,9 @@ if [ "$DO_DEPLOY" -eq 1 ]; then
 
   log "发布学员网页和学员接口"
   if [ -n "$STAGE_ARG" ]; then
-    ( cd "$ROOT" && bash ./publish_app.sh --stage "$STAGE_ARG" )
+    ( cd "$ROOT" && bash ./publish_app_web_nobuild.sh --stage "$STAGE_ARG" )
   else
-    ( cd "$ROOT" && bash ./publish_app.sh )
+    ( cd "$ROOT" && bash ./publish_app_web_nobuild.sh )
   fi
 
   HOST="${REMOTE_HOST:-tx.muxizhiyu.cn}"

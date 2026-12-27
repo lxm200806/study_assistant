@@ -1,7 +1,10 @@
 import { describe, expect, it } from 'vitest'
 import {
   adminClassPatchBodySchema,
+  adminOrderListQuerySchema,
+  adminRefundOrderBodySchema,
   adminSettingsPutBodySchema,
+  adminUserListQuerySchema,
   adminUserPatchBodySchema,
   bookPreferencesBodySchema,
   bookSessionQuerySchema,
@@ -129,5 +132,23 @@ describe('validation schemas', () => {
     expect(adminUserPatchBodySchema.safeParse({ classGroupQuota: null }).success).toBe(true)
     expect(adminUserPatchBodySchema.safeParse({ classGroupQuota: -1 }).success).toBe(false)
     expect(adminUserPatchBodySchema.safeParse({}).success).toBe(false)
+    expect(adminUserListQuerySchema.parse({}).sort).toBe('recent_login')
+    expect(adminUserListQuerySchema.parse({ sort: 'recent_payment', limit: '50' })).toMatchObject({
+      sort: 'recent_payment',
+      page: 1,
+      limit: 50
+    })
+    expect(adminUserListQuerySchema.safeParse({ sort: 'nope' }).success).toBe(false)
+    expect(adminOrderListQuerySchema.parse({}).sort).toBe('recent_created')
+    expect(adminOrderListQuerySchema.parse({ sort: 'recent_paid', status: 'paid' })).toMatchObject({
+      sort: 'recent_paid',
+      status: 'paid',
+      page: 1,
+      limit: 20
+    })
+    expect(adminRefundOrderBodySchema.safeParse({ reason: '无密码退款' }).success).toBe(false)
+    expect(
+      adminRefundOrderBodySchema.safeParse({ password: 'secret', reason: '重复购买' }).success
+    ).toBe(true)
   })
 })

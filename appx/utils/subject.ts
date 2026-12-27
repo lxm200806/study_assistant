@@ -1,6 +1,6 @@
 import { useUserStore } from '@/stores/user'
 
-/** APPX 版页面守卫：语言/角色未就绪时回到正确入口。 */
+/** APPX 版页面守卫：学科/学习者未就绪时回到正确入口。 */
 export async function requireEnglishStudent(): Promise<boolean> {
   const userStore = useUserStore()
   if (!(await userStore.checkLogin())) {
@@ -12,7 +12,7 @@ export async function requireEnglishStudent(): Promise<boolean> {
     return false
   }
   if (!userStore.isStudentRole) {
-    uni.showToast({ title: '请先选择一个角色学习', icon: 'none' })
+    uni.showToast({ title: '请先选择学习者', icon: 'none' })
     uni.reLaunch({ url: '/pages/family/students' })
     return false
   }
@@ -35,7 +35,7 @@ export async function requireChineseStudent(): Promise<boolean> {
     return false
   }
   if (!userStore.isStudentRole) {
-    uni.showToast({ title: '请先选择一个角色学习', icon: 'none' })
+    uni.showToast({ title: '请先选择学习者', icon: 'none' })
     uni.reLaunch({ url: '/pages/family/students' })
     return false
   }

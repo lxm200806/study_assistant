@@ -40,15 +40,15 @@ export async function ensureActiveLearner(accountId: string, activeLearnerId?: s
 export async function createChild(accountId: string, name: string) {
   const trimmed = String(name || '').trim()
   if (trimmed.length < 1 || trimmed.length > 20) {
-    throw new Error('请填写 1–20 个字的学生姓名')
+    throw new Error('请填写 1–20 个字的学习者昵称')
   }
   const account = await prisma.user.findUnique({ where: { id: accountId } })
   if (!account) {
-    throw new Error('只有家庭账号可以添加学生')
+    throw new Error('只有家庭账号可以添加学习者')
   }
   const count = await prisma.learner.count({ where: { accountId, archivedAt: null } })
   if (count >= MAX_CHILDREN) {
-    throw new Error(`最多添加 ${MAX_CHILDREN} 个学生`)
+    throw new Error(`最多添加 ${MAX_CHILDREN} 个学习者`)
   }
   const child = await prisma.learner.create({
     data: {
@@ -67,12 +67,12 @@ export async function createChild(accountId: string, name: string) {
 export async function renameChild(accountId: string, studentId: string, name: string) {
   const trimmed = String(name || '').trim()
   if (trimmed.length < 1 || trimmed.length > 20) {
-    throw new Error('请填写 1–20 个字的学生姓名')
+    throw new Error('请填写 1–20 个字的学习者昵称')
   }
   const child = await prisma.learner.findFirst({
     where: { id: studentId, accountId, archivedAt: null }
   })
-  if (!child) throw new Error('学生不存在')
+  if (!child) throw new Error('学习者不存在')
   const updated = await prisma.learner.update({
     where: { id: studentId },
     data: { name: trimmed }
@@ -84,7 +84,7 @@ export async function archiveChild(accountId: string, studentId: string) {
   const child = await prisma.learner.findFirst({
     where: { id: studentId, accountId, archivedAt: null }
   })
-  if (!child) throw new Error('学生不存在')
+  if (!child) throw new Error('学习者不存在')
   await prisma.learner.update({
     where: { id: studentId },
     data: { archivedAt: new Date() }
@@ -107,7 +107,7 @@ export async function setActiveLearner(accountId: string, studentId: string) {
   const child = await prisma.learner.findFirst({
     where: { id: studentId, accountId, archivedAt: null }
   })
-  if (!child) throw new Error('学生不存在')
+  if (!child) throw new Error('学习者不存在')
   await prisma.user.update({
     where: { id: accountId },
     data: { activeLearnerId: child.id }

@@ -1,9 +1,17 @@
 import { z } from 'zod'
 import { classCapacityPriceBodySchema, classVipCodePackagesBodySchema } from './class'
 
+const dateKeySchema = z.string().trim().regex(/^\d{4}-\d{2}-\d{2}$/, '日期格式应为 YYYY-MM-DD')
+
 export const adminAuditQuerySchema = z.object({
   page: z.coerce.number().int().min(1).max(100_000).default(1),
-  limit: z.coerce.number().int().min(1).max(200).default(50)
+  limit: z.coerce.number().int().min(1).max(200).default(50),
+  q: z.string().trim().max(100).optional().default(''),
+  action: z.string().trim().max(80).optional(),
+  actorId: z.string().trim().max(64).optional(),
+  target: z.string().trim().max(120).optional(),
+  from: dateKeySchema.optional(),
+  to: dateKeySchema.optional()
 })
 
 export const adminAccountQuerySchema = z
@@ -61,14 +69,90 @@ export const adminPlanPatchBodySchema = z
     message: 'at least one field is required'
   })
 
-/** 管理员退款；amountCents 留空表示退订单剩余可退金额。 */
+/** 管理员退款：必须再次输入管理员密码（开启 2FA 时还需验证码）；amountCents 留空表示退剩余可退金额。 */
 export const adminRefundOrderBodySchema = z.object({
+  password: z.string().min(1, '请输入管理员密码').max(200, '密码过长'),
+  code: z.string().regex(/^\d{6}$/, '两步验证码应为 6 位数字').optional(),
   amountCents: z.number().int().min(1).max(100_000_000).optional(),
   reason: z.string().trim().max(200).optional()
 })
 
+export const adminFinanceQuerySchema = z.object({
+  from: dateKeySchema.optional(),
+  to: dateKeySchema.optional()
+})
+
+export const adminDashboardQuerySchema = z.object({
+  days: z.coerce.number().int().min(1).max(90).optional().default(7)
+})
+
+export const adminExportRevenueQuerySchema = z.object({
+  days: z.coerce.number().int().min(1).max(366).optional().default(30)
+})
+
+export const adminWechatBillBodySchema = z.object({
+  filename: z.string().trim().max(200).optional().default(''),
+  kind: z.enum(['auto', 'transactions', 'refunds']).optional().default('auto'),
+  content: z.string().min(1, '账单文件不能为空').max(5_000_000, '账单文件过大')
+})
+
+export const adminUserSessionsQuerySchema = z.object({
+  page: z.coerce.number().int().min(1).max(100_000).default(1),
+  limit: z.coerce.number().int().min(1).max(100).default(50)
+})
+
+export const adminSubscriptionQuerySchema = z.object({
+  q: z.string().trim().max(64).optional().default(''),
+  status: z.enum(['active', 'expired', 'canceled', 'all']).optional().default('active'),
+  expiringDays: z.coerce.number().int().min(1).max(365).optional(),
+  page: z.coerce.number().int().min(1).max(100_000).default(1),
+  limit: z.coerce.number().int().min(1).max(100).default(20)
+})
+
+export const adminFeedbackQuerySchema = z.object({
+  q: z.string().trim().max(100).optional().default(''),
+  status: z.enum(['open', 'processing', 'resolved', 'closed', 'all']).optional().default('all'),
+  page: z.coerce.number().int().min(1).max(100_000).default(1),
+  limit: z.coerce.number().int().min(1).max(100).default(20)
+})
+
+export const adminFeedbackPatchBodySchema = z
+  .object({
+    status: z.enum(['open', 'processing', 'resolved', 'closed']).optional(),
+    adminNote: z.string().trim().max(1000, '备注过长').optional()
+  })
+  .refine(value => value.status !== undefined || value.adminNote !== undefined, {
+    message: 'status or adminNote is required',
+    path: ['status']
+  })
+
+export const adminMergeBodySchema = z.object({
+  sourceUserId: z.string().trim().min(1).max(64),
+  targetUserId: z.string().trim().min(1).max(64),
+  password: z.string().min(1, '请输入管理员密码').max(200, '密码过长'),
+  code: z.string().regex(/^\d{6}$/, '两步验证码应为 6 位数字').optional()
+})
+
 export const adminUserQuerySchema = z.object({
   q: z.string().trim().max(64).optional().default('')
+})
+
+export const adminUserListQuerySchema = z.object({
+  q: z.string().trim().max(64).optional().default(''),
+  sort: z.enum(['recent_login', 'recent_register', 'recent_payment']).optional().default('recent_login'),
+  page: z.coerce.number().int().min(1).max(100_000).default(1),
+  limit: z.coerce.number().int().min(1).max(100).default(20)
+})
+
+export const adminOrderListQuerySchema = z.object({
+  q: z.string().trim().max(64).optional().default(''),
+  status: z.enum(['pending', 'paid', 'closed']).optional(),
+  sort: z
+    .enum(['recent_created', 'recent_paid', 'amount_desc'])
+    .optional()
+    .default('recent_created'),
+  page: z.coerce.number().int().min(1).max(100_000).default(1),
+  limit: z.coerce.number().int().min(1).max(100).default(20)
 })
 
 export const adminUserPatchBodySchema = z
@@ -76,15 +160,32 @@ export const adminUserPatchBodySchema = z
     displayName: z.string().trim().min(1, '请填写显示名').max(32, '显示名过长').optional(),
     classOwnerEnabled: z.boolean().optional(),
     /// null 表示恢复使用全局默认可创建班级数
-    classGroupQuota: z.number().int().min(0).max(1000).nullable().optional()
+    classGroupQuota: z.number().int().min(0).max(1000).nullable().optional(),
+    disabled: z.boolean().optional(),
+    disabledReason: z.string().trim().max(200, '禁用原因过长').optional(),
+    phone: z
+      .string()
+      .trim()
+      .regex(/^1[3-9]\d{9}$/, '请输入正确的手机号')
+      .nullable()
+      .optional(),
+    adminNote: z.string().trim().max(1000, '备注过长').optional(),
+    tags: z.string().trim().max(200, '标签过长').optional(),
+    adminRole: z.enum(['super_admin', 'ops', 'support', 'finance']).nullable().optional()
   })
   .refine(
     value =>
       value.displayName !== undefined ||
       value.classOwnerEnabled !== undefined ||
-      value.classGroupQuota !== undefined,
+      value.classGroupQuota !== undefined ||
+      value.disabled !== undefined ||
+      value.disabledReason !== undefined ||
+      value.phone !== undefined ||
+      value.adminNote !== undefined ||
+      value.tags !== undefined ||
+      value.adminRole !== undefined,
     {
-      message: 'displayName, classOwnerEnabled or classGroupQuota is required',
+      message: 'at least one user field is required',
       path: ['displayName']
     }
   )
@@ -100,7 +201,12 @@ export const adminSettingsPutBodySchema = z
     classDefaultCapacity: z.number().int().min(0).max(1_000_000).optional(),
     classDefaultGroupQuota: z.number().int().min(0).max(100).optional(),
     classCapacityPrices: z.array(classCapacityPriceBodySchema).min(1).max(20).optional(),
-    classVipCodePackages: classVipCodePackagesBodySchema.optional()
+    classVipCodePackages: classVipCodePackagesBodySchema.optional(),
+    announcement: z.string().trim().max(500, '公告过长').optional(),
+    featureFlags: z
+      .record(z.boolean())
+      .refine(value => Object.keys(value).length <= 30, { message: '功能开关最多 30 个' })
+      .optional()
   })
   .refine(
     value =>
@@ -108,7 +214,9 @@ export const adminSettingsPutBodySchema = z
       value.classDefaultCapacity !== undefined ||
       value.classDefaultGroupQuota !== undefined ||
       value.classCapacityPrices !== undefined ||
-      value.classVipCodePackages !== undefined,
+      value.classVipCodePackages !== undefined ||
+      value.announcement !== undefined ||
+      value.featureFlags !== undefined,
     { message: 'at least one setting is required', path: ['classDailyZhidou'] }
   )
 
@@ -152,12 +260,23 @@ export const adminMissingWordsQuerySchema = z.object({
 })
 
 export type AdminAuditQuery = z.infer<typeof adminAuditQuerySchema>
+export type AdminFinanceQuery = z.infer<typeof adminFinanceQuerySchema>
+export type AdminDashboardQuery = z.infer<typeof adminDashboardQuerySchema>
+export type AdminExportRevenueQuery = z.infer<typeof adminExportRevenueQuerySchema>
+export type AdminWechatBillBody = z.infer<typeof adminWechatBillBodySchema>
+export type AdminUserSessionsQuery = z.infer<typeof adminUserSessionsQuerySchema>
+export type AdminSubscriptionQuery = z.infer<typeof adminSubscriptionQuerySchema>
+export type AdminFeedbackQuery = z.infer<typeof adminFeedbackQuerySchema>
+export type AdminFeedbackPatchBody = z.infer<typeof adminFeedbackPatchBodySchema>
+export type AdminMergeBody = z.infer<typeof adminMergeBodySchema>
 export type AdminAccountQuery = z.infer<typeof adminAccountQuerySchema>
 export type AdminGrantEntitlementBody = z.infer<typeof adminGrantEntitlementBodySchema>
 export type AdminRevokeEntitlementBody = z.infer<typeof adminRevokeEntitlementBodySchema>
 export type AdminPlanPatchBody = z.infer<typeof adminPlanPatchBodySchema>
 export type AdminRefundOrderBody = z.infer<typeof adminRefundOrderBodySchema>
 export type AdminUserQuery = z.infer<typeof adminUserQuerySchema>
+export type AdminUserListQuery = z.infer<typeof adminUserListQuerySchema>
+export type AdminOrderListQuery = z.infer<typeof adminOrderListQuerySchema>
 export type AdminUserPatchBody = z.infer<typeof adminUserPatchBodySchema>
 export type AdminClassCapacityCodeCreateBody = z.infer<typeof adminClassCapacityCodeCreateBodySchema>
 export type AdminSettingsPutBody = z.infer<typeof adminSettingsPutBodySchema>

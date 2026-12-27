@@ -69,6 +69,10 @@ export const authAPI = {
     return request<AuthUser>('/auth/profile', 'GET')
   },
 
+  updateProfile(displayName: string): Promise<ApiResponse<unknown>> {
+    return request<unknown>('/auth/profile', 'PUT', { displayName })
+  },
+
   logout(): Promise<ApiResponse<unknown>> {
     return request<unknown>('/auth/logout', 'POST')
   },

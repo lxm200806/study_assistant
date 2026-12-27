@@ -171,6 +171,57 @@ describe('wechat identity resolver', () => {
     expect(result).toBe(created)
   })
 
+  it('stores WeChat nickname and avatar when OAuth returns profile info', async () => {
+    prismaMock.user.findUnique
+      .mockResolvedValueOnce(null) // by source openid
+      .mockResolvedValueOnce(null) // username availability
+    const created = user({
+      id: 'new-user',
+      wxWebOpenId: 'web-new',
+      wxNickname: '微信小明',
+      wxAvatarUrl: 'https://img.example/a.png'
+    })
+    prismaMock.user.create.mockResolvedValueOnce(created)
+    prismaMock.user.findUniqueOrThrow.mockResolvedValueOnce(created)
+
+    const result = await findOrCreateWechatUser({
+      source: 'web',
+      openid: 'web-new',
+      nickname: '微信小明',
+      avatarUrl: 'https://img.example/a.png'
+    })
+
+    expect(prismaMock.user.create).toHaveBeenCalledWith({
+      data: expect.objectContaining({
+        wxWebOpenId: 'web-new',
+        wxNickname: '微信小明',
+        wxAvatarUrl: 'https://img.example/a.png',
+        wxProfileUpdatedAt: expect.any(Date)
+      })
+    })
+    expect(result).toBe(created)
+  })
+
+  it('updates WeChat profile on an existing account when provided', async () => {
+    const existing = user({ wxWebOpenId: 'web-openid' })
+    prismaMock.user.findUnique.mockResolvedValueOnce(existing)
+    familyMock.listChildren.mockResolvedValueOnce([{ id: 'child-1', name: '我' }])
+    const updated = user({ wxWebOpenId: 'web-openid', wxNickname: '新昵称' })
+    prismaMock.user.update.mockResolvedValueOnce(updated)
+
+    const result = await findOrCreateWechatUser({
+      source: 'web',
+      openid: 'web-openid',
+      nickname: '新昵称'
+    })
+
+    expect(prismaMock.user.update).toHaveBeenCalledWith({
+      where: { id: 'u1' },
+      data: { wxNickname: '新昵称', wxProfileUpdatedAt: expect.any(Date) }
+    })
+    expect(result).toBe(updated)
+  })
+
   it('re-reads the existing account after a create race (P2002)', async () => {
     const raced = user({ wxOaOpenId: 'oa-race' })
     prismaMock.user.findUnique

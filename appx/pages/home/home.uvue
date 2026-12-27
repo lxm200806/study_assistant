@@ -34,8 +34,8 @@
         <view class="quick-actions">
           <view class="action-card" @tap="switchRole">
             <text class="action-icon">👤</text>
-            <text class="action-title">切换角色</text>
-            <text class="action-desc">回到角色列表</text>
+            <text class="action-title">切换学习者</text>
+            <text class="action-desc">回到学习者列表</text>
           </view>
           <view class="action-card" @tap="refreshChinese">
             <text class="action-icon">🔄</text>
@@ -48,7 +48,7 @@
     </template>
 
     <template v-else>
-      <text class="section-title">孩子角色</text>
+      <text class="section-title">学习者</text>
       <view class="children">
         <view
           v-for="item in userStore.children"
@@ -61,8 +61,8 @@
         <view class="child-chip add" @tap="switchRole">+ 管理</view>
       </view>
       <view v-if="!userStore.children.length" class="card">
-        <text class="action-title">还没有角色</text>
-        <text class="action-desc">先到角色页添加一个孩子，再开始学习。</text>
+        <text class="action-title">还没有学习者</text>
+        <text class="action-desc">先添加一个学习者，再开始学习。</text>
       </view>
     </template>
 
@@ -85,7 +85,7 @@ const chineseCourses = ref<ChineseCourse[]>([])
 const headerName = computed(() =>
   userStore.isStudentRole ? userStore.learnerName : userStore.displayName || userStore.username
 )
-const roleLabel = computed(() => (userStore.isStudentRole ? '学生' : '家长'))
+const roleLabel = computed(() => (userStore.isStudentRole ? '学习者' : '家长'))
 
 function updateDate(): void {
   const now = new Date()

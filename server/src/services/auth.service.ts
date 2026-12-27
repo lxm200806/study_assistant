@@ -22,10 +22,37 @@ function normalizeRole(value?: string | null) {
   return value === 'student' ? 'student' : 'parent'
 }
 
+function normalizeAdminRoleValue(value?: string | null) {
+  if (value === 'super_admin' || value === 'ops' || value === 'support' || value === 'finance') {
+    return value
+  }
+  return 'support'
+}
+
+/** 账号密码登录的来源：按 UA 区分手机网页和电脑网页。 */
+function passwordLoginSource(context?: SessionContext): string {
+  const ua = String(context?.userAgent || '')
+  if (/Android|iPhone|iPad|iPod|Mobile|HarmonyOS/i.test(ua)) return 'mobile_web'
+  return 'desktop_web'
+}
+
+/** 记录最近登录时间与来源；失败不影响登录。 */
+async function recordUserLogin(userId: string, source: string): Promise<void> {
+  try {
+    await prisma.user.update({
+      where: { id: userId },
+      data: { lastLoginAt: new Date(), lastLoginSource: source }
+    })
+  } catch {
+    // 登录来源只用于后台展示，写失败不阻断登录
+  }
+}
+
 function toUserResponse(user: {
   id: string
   username: string
   isAdmin: boolean
+  adminRole?: string | null
   hasOnboarded?: boolean
   plan?: string
   activeSubject?: string
@@ -38,6 +65,7 @@ function toUserResponse(user: {
     id: user.id,
     username: user.username,
     isAdmin: user.isAdmin,
+    adminRole: user.isAdmin ? normalizeAdminRoleValue(user.adminRole) : null,
     isGuest: user.isGuest === true,
     hasOnboarded: user.hasOnboarded ?? false,
     plan: user.plan ?? 'free',
@@ -55,6 +83,7 @@ async function withFamily(user: {
   id: string
   username: string
   isAdmin: boolean
+  adminRole?: string | null
   hasOnboarded?: boolean
   plan?: string
   activeSubject?: string
@@ -103,7 +132,9 @@ export async function register(
       phone,
       isAdmin: false,
       activeRole: 'parent',
-      displayName: dto.username
+      displayName: dto.username,
+      lastLoginAt: new Date(),
+      lastLoginSource: passwordLoginSource(context)
     }
   })
 
@@ -129,6 +160,10 @@ export async function login(dto: LoginDto, context?: SessionContext): Promise<To
     throw new Error('Invalid credentials')
   }
 
+  if (user.disabledAt) {
+    throw new Error('账号已被禁用，请联系管理员')
+  }
+
   if (user.twoFactorEnabled) {
     if (!dto.code) throw new Error('请输入两步验证码')
     if (!verifyTotp(user.twoFactorSecret || '', dto.code)) {
@@ -136,6 +171,7 @@ export async function login(dto: LoginDto, context?: SessionContext): Promise<To
     }
   }
 
+  await recordUserLogin(user.id, passwordLoginSource(context))
   const tokens = await issueSessionTokens(user, context)
   return {
     ...tokens,
@@ -159,6 +195,18 @@ export async function getProfile(userId: string) {
     throw new Error('User not found')
   }
 
+  return withFamily(user)
+}
+
+export async function updateDisplayName(userId: string, displayName: string) {
+  const trimmed = String(displayName || '').trim()
+  if (trimmed.length < 1 || trimmed.length > 20) {
+    throw new Error('请填写 1–20 个字的昵称')
+  }
+  const user = await prisma.user.update({
+    where: { id: userId },
+    data: { displayName: trimmed }
+  })
   return withFamily(user)
 }
 
@@ -192,7 +240,7 @@ export async function setActiveSubject(userId: string, subject: string) {
 export async function setActiveRole(userId: string, role?: string, studentId?: string) {
   const user = await prisma.user.findUnique({ where: { id: userId } })
   if (!user) {
-    throw new Error('无法切换角色')
+    throw new Error('无法切换身份')
   }
 
   if (role === 'parent') {
@@ -207,7 +255,7 @@ export async function setActiveRole(userId: string, role?: string, studentId?: s
     const family = await ensureActiveLearner(userId, studentId || user.activeLearnerId)
     const targetId = studentId || family.learner?.id
     if (!targetId) {
-      throw new Error('请先添加学生')
+      throw new Error('请先添加学习者')
     }
     await setActiveLearner(userId, targetId)
     const updated = await prisma.user.update({
@@ -217,7 +265,7 @@ export async function setActiveRole(userId: string, role?: string, studentId?: s
     return withFamily(updated)
   }
 
-  throw new Error('请选择家长或学生角色')
+  throw new Error('请选择家长或学习者身份')
 }
 
 interface WechatCodeIdentity {
@@ -263,6 +311,9 @@ export interface WechatIdentityInput {
   source: WechatLoginSource
   openid: string
   unionid?: string | null
+  /** 微信授权返回的昵称/头像（snsapi_userinfo 或网站应用登录时可用） */
+  nickname?: string | null
+  avatarUrl?: string | null
 }
 
 function findUserByWechatOpenId(source: WechatLoginSource, openid: string) {
@@ -280,6 +331,10 @@ export async function findOrCreateWechatUser(input: WechatIdentityInput) {
   if (openid.length === 0) throw new Error('Invalid wechat code')
   const unionid =
     input.unionid != null && input.unionid.trim().length > 0 ? input.unionid.trim() : null
+  const nickname =
+    input.nickname != null && input.nickname.trim().length > 0 ? input.nickname.trim().slice(0, 64) : null
+  const avatarUrl =
+    input.avatarUrl != null && input.avatarUrl.trim().length > 0 ? input.avatarUrl.trim().slice(0, 500) : null
 
   let user = await findUserByWechatOpenId(input.source, openid)
   if (!user && unionid) {
@@ -287,6 +342,7 @@ export async function findOrCreateWechatUser(input: WechatIdentityInput) {
   }
 
   if (user) {
+    if (user.disabledAt) throw new Error('账号已被禁用，请联系管理员')
     const sourceField =
       input.source === 'oa' ? 'wxOaOpenId' : input.source === 'web' ? 'wxWebOpenId' : 'wxOpenId'
     const patch: {
@@ -294,6 +350,9 @@ export async function findOrCreateWechatUser(input: WechatIdentityInput) {
       wxOaOpenId?: string
       wxWebOpenId?: string
       wxUnionId?: string
+      wxNickname?: string
+      wxAvatarUrl?: string
+      wxProfileUpdatedAt?: Date
     } = {}
     if (!user[sourceField]) patch[sourceField] = openid
     if (unionid && !user.wxUnionId) {
@@ -302,6 +361,11 @@ export async function findOrCreateWechatUser(input: WechatIdentityInput) {
         select: { id: true }
       })
       if (!unionOwner || unionOwner.id === user.id) patch.wxUnionId = unionid
+    }
+    if (nickname || avatarUrl) {
+      if (nickname) patch.wxNickname = nickname
+      if (avatarUrl) patch.wxAvatarUrl = avatarUrl
+      patch.wxProfileUpdatedAt = new Date()
     }
     if (Object.keys(patch).length > 0) {
       user = await prisma.user.update({ where: { id: user.id }, data: patch })
@@ -326,6 +390,9 @@ export async function findOrCreateWechatUser(input: WechatIdentityInput) {
         wxOaOpenId: input.source === 'oa' ? openid : null,
         wxWebOpenId: input.source === 'web' ? openid : null,
         wxUnionId: unionid,
+        wxNickname: nickname,
+        wxAvatarUrl: avatarUrl,
+        wxProfileUpdatedAt: nickname || avatarUrl ? new Date() : null,
         isGuest: true,
         hasOnboarded: true,
         activeRole: 'student',
@@ -351,6 +418,7 @@ export async function loginWithWechatIdentity(
   context?: SessionContext
 ) {
   const user = await findOrCreateWechatUser(identity)
+  await recordUserLogin(user.id, identity.source)
   const tokens = await issueSessionTokens(user, context)
   return { ...tokens, user: await withFamily(user) }
 }

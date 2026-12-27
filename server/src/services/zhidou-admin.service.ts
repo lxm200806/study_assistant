@@ -14,26 +14,196 @@ const userSelect = {
   classGroupQuota: true
 } as const
 
-export async function searchAdminUsers(q: string) {
-  const query = q.trim()
-  if (!query) return []
-  return prisma.user.findMany({
-    where: {
-      OR: [
-        { username: { contains: query, mode: 'insensitive' } },
-        { displayName: { contains: query, mode: 'insensitive' } }
-      ]
-    },
-    take: 20,
-    orderBy: { username: 'asc' },
-    select: userSelect
-  })
+const adminUserListSelect = {
+  id: true,
+  username: true,
+  displayName: true,
+  wxNickname: true,
+  wxAvatarUrl: true,
+  phone: true,
+  isGuest: true,
+  zhidou: true,
+  plan: true,
+  isAdmin: true,
+  adminRole: true,
+  disabledAt: true,
+  disabledReason: true,
+  mergedIntoId: true,
+  tags: true,
+  classOwnerEnabled: true,
+  classGroupQuota: true,
+  wxOpenId: true,
+  wxOaOpenId: true,
+  wxWebOpenId: true,
+  createdAt: true,
+  lastLoginAt: true,
+  lastLoginSource: true,
+  lastPaidAt: true,
+  _count: {
+    select: {
+      learners: { where: { archivedAt: null } }
+    }
+  }
+} as const
+
+function mapAdminUserRow(
+  row: {
+    id: string
+    username: string
+    displayName: string | null
+    wxNickname: string | null
+    wxAvatarUrl: string | null
+    phone: string | null
+    isGuest: boolean
+    zhidou: number
+    plan: string
+    isAdmin: boolean
+    adminRole: string
+    disabledAt: Date | null
+    disabledReason: string
+    mergedIntoId: string | null
+    tags: string
+    classOwnerEnabled: boolean
+    classGroupQuota: number | null
+    wxOpenId: string | null
+    wxOaOpenId: string | null
+    wxWebOpenId: string | null
+    createdAt: Date
+    lastLoginAt: Date | null
+    lastLoginSource: string | null
+    lastPaidAt: Date | null
+    _count: { learners: number }
+  }
+) {
+  return {
+    id: row.id,
+    username: row.username,
+    displayName: row.displayName,
+    nickname: row.displayName || row.wxNickname || row.username,
+    wxNickname: row.wxNickname,
+    wxAvatarUrl: row.wxAvatarUrl,
+    phone: row.phone,
+    isGuest: row.isGuest,
+    zhidou: row.zhidou,
+    plan: row.plan,
+    isAdmin: row.isAdmin,
+    adminRole: row.adminRole,
+    disabledAt: row.disabledAt,
+    disabledReason: row.disabledReason,
+    mergedIntoId: row.mergedIntoId,
+    tags: row.tags,
+    classOwnerEnabled: row.classOwnerEnabled,
+    classGroupQuota: row.classGroupQuota,
+    createdAt: row.createdAt,
+    lastLoginAt: row.lastLoginAt,
+    lastLoginSource: row.lastLoginSource,
+    lastPaidAt: row.lastPaidAt,
+    learnerCount: row._count.learners,
+    wechat: {
+      miniProgram: Boolean(row.wxOpenId),
+      officialAccount: Boolean(row.wxOaOpenId),
+      websiteApp: Boolean(row.wxWebOpenId)
+    }
+  }
+}
+
+/** 管理后台用户列表：支持搜索、分页和按最近登录 / 注册 / 支付排序。 */
+export async function listAdminUsers(input: {
+  q?: string
+  sort?: string
+  page?: number
+  limit?: number
+}) {
+  const query = String(input.q || '').trim()
+  const page = Math.max(1, Math.trunc(Number(input.page) || 1))
+  const limit = Math.min(100, Math.max(1, Math.trunc(Number(input.limit) || 20)))
+  const where = query
+    ? {
+        OR: [
+          { username: { contains: query, mode: 'insensitive' as const } },
+          { displayName: { contains: query, mode: 'insensitive' as const } },
+          { phone: { contains: query, mode: 'insensitive' as const } },
+          { wxNickname: { contains: query, mode: 'insensitive' as const } }
+        ]
+      }
+    : {}
+  const orderBy =
+    input.sort === 'recent_register'
+      ? [{ createdAt: 'desc' as const }]
+      : input.sort === 'recent_payment'
+        ? [
+            { lastPaidAt: { sort: 'desc' as const, nulls: 'last' as const } },
+            { createdAt: 'desc' as const }
+          ]
+        : [
+            { lastLoginAt: { sort: 'desc' as const, nulls: 'last' as const } },
+            { createdAt: 'desc' as const }
+          ]
+
+  const [total, rows] = await Promise.all([
+    prisma.user.count({ where }),
+    prisma.user.findMany({
+      where,
+      orderBy,
+      skip: (page - 1) * limit,
+      take: limit,
+      select: adminUserListSelect
+    })
+  ])
+  return {
+    total,
+    page,
+    limit,
+    items: rows.map(mapAdminUserRow)
+  }
 }
 
 export async function getAdminUser(id: string) {
-  const user = await prisma.user.findUnique({ where: { id }, select: userSelect })
+  const user = await prisma.user.findUnique({
+    where: { id },
+    select: {
+      ...userSelect,
+      wxOpenId: true,
+      wxOaOpenId: true,
+      wxWebOpenId: true,
+      wxUnionId: true,
+      wxNickname: true,
+      wxAvatarUrl: true,
+      wxProfileUpdatedAt: true,
+      phone: true,
+      isGuest: true,
+      adminRole: true,
+      disabledAt: true,
+      disabledReason: true,
+      adminNote: true,
+      tags: true,
+      mergedIntoId: true,
+      hasOnboarded: true,
+      activeRole: true,
+      activeSubject: true,
+      planExpiresAt: true,
+      twoFactorEnabled: true,
+      createdAt: true,
+      lastLoginAt: true,
+      lastLoginSource: true,
+      lastPaidAt: true
+    }
+  })
   if (!user) return null
-  const [entries, classGroupCount, classGroupDefaultQuota] = await Promise.all([
+  const [
+    learners,
+    entries,
+    classGroupCount,
+    classGroupDefaultQuota,
+    sessions,
+    recentOrders,
+    ordersAggregate
+  ] = await Promise.all([
+    prisma.learner.findMany({
+      where: { accountId: id, archivedAt: null },
+      orderBy: { createdAt: 'asc' },
+      select: { id: true, name: true, activeSubject: true, createdAt: true }
+    }),
     prisma.zhiDouLedger.findMany({
       where: { accountId: id },
       orderBy: { createdAt: 'desc' },
@@ -50,13 +220,97 @@ export async function getAdminUser(id: string) {
       }
     }),
     prisma.classGroup.count({ where: { ownerId: id } }),
-    getClassDefaultGroupQuota()
+    getClassDefaultGroupQuota(),
+    prisma.authSession.findMany({
+      where: { userId: id },
+      orderBy: { lastUsedAt: 'desc' },
+      take: 10,
+      select: {
+        id: true,
+        userAgent: true,
+        ip: true,
+        createdAt: true,
+        lastUsedAt: true,
+        revokedAt: true
+      }
+    }),
+    prisma.paymentOrder.findMany({
+      where: { userId: id },
+      orderBy: { createdAt: 'desc' },
+      take: 10,
+      select: {
+        id: true,
+        planCode: true,
+        amountCents: true,
+        refundedCents: true,
+        status: true,
+        provider: true,
+        channel: true,
+        createdAt: true,
+        paidAt: true,
+        plan: { select: { name: true } }
+      }
+    }),
+    prisma.paymentOrder.aggregate({
+      where: { userId: id, status: 'paid' },
+      _count: { _all: true },
+      _sum: { amountCents: true, refundedCents: true }
+    })
   ])
+  const paidTotalCents = ordersAggregate._sum.amountCents || 0
+  const refundedTotalCents = ordersAggregate._sum.refundedCents || 0
   return {
     ...user,
+    nickname: user.displayName || user.wxNickname || user.username,
+    wechat: {
+      bound: {
+        miniProgram: Boolean(user.wxOpenId),
+        officialAccount: Boolean(user.wxOaOpenId),
+        websiteApp: Boolean(user.wxWebOpenId)
+      },
+      miniProgramOpenId: user.wxOpenId || null,
+      officialAccountOpenId: user.wxOaOpenId || null,
+      websiteAppOpenId: user.wxWebOpenId || null,
+      unionId: user.wxUnionId || null,
+      nickname: user.wxNickname || null,
+      avatarUrl: user.wxAvatarUrl || null,
+      profileUpdatedAt: user.wxProfileUpdatedAt || null
+    },
     classGroupQuotaEffective: user.classGroupQuota ?? classGroupDefaultQuota,
     classGroupDefaultQuota,
     classGroupCount,
+    learners: learners.map(learner => ({
+      id: learner.id,
+      name: learner.name,
+      activeSubject: learner.activeSubject,
+      createdAt: learner.createdAt
+    })),
+    recentSessions: sessions.map(session => ({
+      id: session.id,
+      ip: session.ip,
+      userAgent: session.userAgent,
+      createdAt: session.createdAt,
+      lastUsedAt: session.lastUsedAt,
+      revoked: session.revokedAt != null
+    })),
+    recentOrders: recentOrders.map(order => ({
+      id: order.id,
+      planCode: order.planCode,
+      planName: order.plan?.name || order.planCode,
+      amountCents: order.amountCents,
+      refundedCents: order.refundedCents,
+      status: order.status,
+      provider: order.provider,
+      channel: order.channel,
+      createdAt: order.createdAt,
+      paidAt: order.paidAt
+    })),
+    ordersSummary: {
+      paidCount: ordersAggregate._count._all,
+      paidTotalCents,
+      refundedTotalCents,
+      netPaidCents: paidTotalCents - refundedTotalCents
+    },
     entries: entries.map(row => ({
       id: row.id,
       delta: row.delta,

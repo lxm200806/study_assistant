@@ -14,7 +14,7 @@
 
 # 2. 开发机打网页包并发布镜像
 cli publish web --project appx
-./scripts/release/publish_remote.sh
+./scripts/release/publish_all.sh
 ```
 
 浏览器访问：`https://app.muxizhiyu.cn`（学员端）、`https://www.muxizhiyu.cn`（官网）；入口容器 `gateway`（Caddy）监听宿主机 `80/443` 并自动申请 HTTPS 证书。直连端口仍可用：学员端 `:8088`、官网 `:8089`、客户端后台 `:5081`、运维后台 `:5082`（仅内网），端口由服务器 `.env.prod` 的 `WEB_HTTP_PORT` / `WWW_HTTP_PORT` / `ADMIN_HTTP_PORT` / `OPS_HTTP_PORT` 控制。
@@ -36,27 +36,27 @@ cli publish web --project appx
 在开发机执行，服务器不拉代码、不编译、不访问外网拉镜像。分组发布只换这一组容器。
 
 ```bash
-./scripts/release/publish_appx_web.sh      # HBuilderX 打学员网页包，并发布学员网页 + 学员接口
-./scripts/release/publish_app.sh           # 网页包已有时，只发学员网页 + 学员接口
+./scripts/release/publish_app_web.sh      # HBuilderX 打学员网页包，并发布学员网页 + 学员接口
+./scripts/release/publish_app_web_nobuild.sh           # 网页包已有时，只发学员网页 + 学员接口
 ./scripts/release/publish_admin.sh         # 客户端后台 + 管理接口
 ./scripts/release/publish_ops.sh           # 运维后台
 ./scripts/release/publish_www.sh           # 官网
 ./scripts/release/publish_gateway.sh       # 入口
 ./scripts/release/publish_data.sh          # 数据库 + Redis（很少需要）
-./scripts/release/publish_remote.sh        # 以上全部（首次 / 全量用这个）
+./scripts/release/publish_all.sh        # 以上全部（首次 / 全量用这个）
 ```
 
 每个脚本默认依次执行三个阶段：**打包 → 上传 → 运行**。可以用 `--stage` 只执行其中一个（例如服务器 Docker 权限修好后，只需重新运行）：
 
 ```bash
-./scripts/release/publish_app.sh --stage build     # 只打包：构建镜像 → logs/zhiyu-publish.tar
-./scripts/release/publish_app.sh --stage upload    # 只上传：镜像 tar + docker-compose.prod.yml + config.json
-./scripts/release/publish_app.sh --stage deploy    # 只运行：服务器上 docker load + compose up + 健康检查
+./scripts/release/publish_app_web_nobuild.sh --stage build     # 只打包：构建镜像 → logs/zhiyu-publish.tar
+./scripts/release/publish_app_web_nobuild.sh --stage upload    # 只上传：镜像 tar + docker-compose.prod.yml + config.json
+./scripts/release/publish_app_web_nobuild.sh --stage deploy    # 只运行：服务器上 docker load + compose up + 健康检查
 ```
 
-同一组服务请用同一个脚本依次执行各阶段（`upload` / `deploy` 会校验 `logs/zhiyu-publish.meta` 与当前脚本的服务列表是否一致）。本地打包产物固定为 `logs/zhiyu-publish.tar`，上传后保留以便重复上传；服务器端镜像包在 `/tmp/zhiyu-publish.tar`，部署成功后才删除。`publish_appx_web.sh` 也支持 `--stage`（`upload` / `deploy` 会跳过 HBuilderX 构建）；`<脚本> --help` 可查看阶段说明。
+同一组服务请用同一个脚本依次执行各阶段（`upload` / `deploy` 会校验 `logs/zhiyu-publish.meta` 与当前脚本的服务列表是否一致）。本地打包产物固定为 `logs/zhiyu-publish.tar`，上传后保留以便重复上传；服务器端镜像包在 `/tmp/zhiyu-publish.tar`，部署成功后才删除。`publish_app_web.sh` 也支持 `--stage`（`upload` / `deploy` 会跳过 HBuilderX 构建）；`<脚本> --help` 可查看阶段说明。
 
-第一次部署、或服务器容器全部处于停止状态时用 `./scripts/release/publish_remote.sh`（全量会按依赖拉起 db/redis 等）。分组脚本带 `--no-deps`，只重启点名的容器，不会启动没运行的 db/redis；如果只用分组脚本发布过，可能 API 因连不上数据库反复重启。学员接口或管理接口发布前，若库里已有用户表，会先做一份 `pg_dump`。网页包不存在时学员组会停住。首次启动学员接口仍要等词书初始化，可能 10–30 分钟。
+第一次部署、或服务器容器全部处于停止状态时用 `./scripts/release/publish_all.sh`（全量会按依赖拉起 db/redis 等）。分组脚本带 `--no-deps`，只重启点名的容器，不会启动没运行的 db/redis；如果只用分组脚本发布过，可能 API 因连不上数据库反复重启。学员接口或管理接口发布前，若库里已有用户表，会先做一份 `pg_dump`。网页包不存在时学员组会停住。首次启动学员接口仍要等词书初始化，可能 10–30 分钟。
 
 运行发布脚本时会依次提示输入「远程主机 / SSH 用户名 / 远程目录」，直接回车使用默认值：
 
@@ -66,7 +66,7 @@ SSH 用户名 [zhiyu]:
 远程目录 [/opt/zhiyuguanji]:
 ```
 
-也可以提前用环境变量（或 `publish_appx_web.sh` 的 `--host` / `--user` / `--dir` / `--ssh-port`）指定，指定后该项不再提示：
+也可以提前用环境变量（或 `publish_app_web.sh` 的 `--host` / `--user` / `--dir` / `--ssh-port`）指定，指定后该项不再提示：
 
 ```bash
 REMOTE_HOST=tx.muxizhiyu.cn
@@ -74,11 +74,11 @@ REMOTE_USER=zhiyu
 REMOTE_DIR=/opt/zhiyuguanji
 SSH_PORT=22
 # 例：发布学员端到另一台服务器
-REMOTE_HOST=192.168.31.99 ./scripts/release/publish_app.sh
+REMOTE_HOST=192.168.31.99 ./scripts/release/publish_app_web_nobuild.sh
 ```
 
 - 每次发布只建立一次 SSH 连接（上传和运行在同一条连接里完成，文件通过 tar 流传输），密码只需输入一次；脚本不保存密码，配置 SSH key 后可完全免密（或先 `eval "$(ssh-agent -s)"; ssh-add ~/.ssh/<key>`）
-- 分组脚本只上传这一组的镜像，并只重启对应容器。`./scripts/release/publish_remote.sh` 才上传全部镜像。不上传源码、`.env.prod`、图鉴和音频。
+- 分组脚本只上传这一组的镜像，并只重启对应容器。`./scripts/release/publish_all.sh` 才上传全部镜像。不上传源码、`.env.prod`、图鉴和音频。
 - 图鉴/音频根地址在服务器 `$REMOTE_DIR/config.json` 的 `assetBase`。首次发布会放默认文件；之后只改这个文件并刷新页面，不必重打网页镜像。
 - 服务器上的 `.env.prod` 和数据库 volume 不会被覆盖。没有 `.env.prod` 时脚本会停下来。
 
@@ -89,7 +89,7 @@ REMOTE_HOST=192.168.31.99 ./scripts/release/publish_app.sh
 | `prod-zhiyu-gateway` | 入口（Caddy）：宿主机 `80/443`，自动申请 HTTPS 证书；`app.muxizhiyu.cn` → 学员端，`www.muxizhiyu.cn` / `muxizhiyu.cn` → 官网，`admin.muxizhiyu.cn` → 客户端后台；`/MP_verify_*.txt` 从 `/opt/zhiyuguanji/wechat-verify/` 返回 |
 | `prod-zhiyu-web` | 学员端静态页，反代 `/api` 到学员接口。宿主机 `8088`（直连备用） |
 | `prod-zhiyu-api` | 学员接口。启动时迁移数据库并同步词书 |
-| `prod-zhiyu-admin-api` | 管理接口（同一镜像的另一个进程）。登录、用户、知豆、机器状态。不跑词书同步 |
+| `prod-zhiyu-admin-api` | 管理接口（与学员接口同一份 `server/Dockerfile`，独立镜像名 `zhiyu-admin-api` / 独立进程）。登录、用户、知豆、机器状态。不跑词书同步 |
 | `prod-zhiyu-admin-web` | 客户端后台。宿主机 `5081`（仅内网） |
 | `prod-zhiyu-ops-web` | 运维后台。宿主机 `5082`（仅内网） |
 | `prod-zhiyu-www` | 公司官网：首页、知语观己、定制开发。宿主机 `8089`（直连备用） |
@@ -108,7 +108,7 @@ REMOTE_HOST=192.168.31.99 ./scripts/release/publish_app.sh
 | 数据库容器端口 | `5433:5432`（`TEST_POSTGRES_PORT`） | 仅内网 `5432`，不映射宿主机 |
 | 其他端口 | API `3005`、APPX Web `8088`、管理后台 `5081`、运维后台 `5082`（宿主机进程） | 入口 `80`/`443`（域名 HTTPS）；直连备用 `8088`、`8089`；后台 `5081`/`5082`（仅内网）；API `3004`、Redis `6379` 仅内网 |
 | 数据库 volume | 自动前缀 `zhiyu_test_postgres_data` | 显式固定为 `zhiyu_postgres_data`、`zhiyu_caddy_data` 等 |
-| 启动入口 | `node scripts/dev/dev.mjs start all` / `scripts/db/start-db.sh` | 开发机 `./scripts/release/publish_remote.sh` |
+| 启动入口 | `node scripts/dev/dev.mjs start all` / `scripts/db/start-db.sh` | 开发机 `./scripts/release/publish_all.sh` |
 
 - `CONTAINER_PREFIX` 可覆盖容器前缀；`COMPOSE_PROJECT_NAME` 可覆盖 project name
 - 线上 volume 用 `name:` 固定为 zhiyu_*；测试环境 volume 自动带 `zhiyu_test_` 前缀
@@ -162,13 +162,13 @@ docker compose -f docker-compose.prod.yml down -v
 
 ```bash
 cli publish web --project appx
-./scripts/release/publish_remote.sh
+./scripts/release/publish_all.sh
 ```
 
 ## GitHub Actions 自动构建镜像（可选）
 
 推送 `main` 分支后，`.github/workflows/docker.yml` 只构建并推送 API 镜像。
-开发机先 `cli publish web --project appx`。只更新学员端用 `./scripts/release/publish_app.sh`；全部容器用 `./scripts/release/publish_remote.sh`。
+开发机先 `cli publish web --project appx`。只更新学员端用 `./scripts/release/publish_app_web_nobuild.sh`；全部容器用 `./scripts/release/publish_all.sh`。
 
 服务器拉取预构建镜像（无需本地 build）：
 
@@ -180,8 +180,9 @@ docker compose -f docker-compose.prod.yml --env-file .env.prod up -d
 ```
 
 compose 里同时保留了 `build:` 与 `image:`：`up -d --build` 走本地构建，
-`pull` 则只拉取 CI 产物、不会重新构建。镜像地址可用 `API_IMAGE` / `WEB_IMAGE` 覆盖；
-本地发布默认是 `zhiyu-api:publish` / `zhiyu-web:publish`，CI 仍按 GitHub 仓库路径推 GHCR。
+`pull` 则只拉取 CI 产物、不会重新构建。镜像地址可用 `API_IMAGE` / `ADMIN_API_IMAGE` / `WEB_IMAGE` 覆盖；
+本地发布默认是 `zhiyu-api:<版本>`（学员接口）、`zhiyu-admin-api:<版本>`（管理接口）、`zhiyu-web:publish`，其中 API 版本格式为 `YYYYMMDD-HHMMSS-<git短SHA>`（提交时间 + 提交号），若 `server/` 有未提交改动则追加 `-dirty`；也可用环境变量 `BUILD_VERSION`、`API_TAG`、`ADMIN_API_TAG` 覆盖。学员接口与管理接口用同一份源码/同一提交发布时标签后缀完全相同（例如 `zhiyu-api:20261227-012512-c963a7c4` 与 `zhiyu-admin-api:20261227-012512-c963a7c4`）；哪个容器时间前缀更小，就是旧版本。`publish_admin.sh` 只更新 `zhiyu-admin-api:<版本>`，不会覆盖学员接口的镜像标签。CI 仍按 GitHub 仓库路径推 GHCR。
+用 CI 镜像部署时，请把 `ADMIN_API_IMAGE` 也设为对应的 GHCR 地址（或单独推送 `zhiyu-admin-api` 镜像）。
 若服务器只允许使用预构建镜像，可把 compose 里的 `build:` 段删掉，避免误触发本地构建。
 
 ## 备份与恢复

@@ -3,7 +3,7 @@
     <view class="head">
       <text class="eyebrow">账号</text>
       <text class="title">会员</text>
-      <text class="desc">按学科购买会员；开通后，这个账号下的角色都可以用。</text>
+      <text class="desc">按学科购买会员；开通后，这个账号下的学习者都可以用。</text>
     </view>
 
     <view v-if="entitlements.subscriptions.length > 0" class="card">

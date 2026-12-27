@@ -24,6 +24,7 @@ import {
 const OAUTH_STATE_TTL_MS = 10 * 60 * 1000
 const OAUTH_TICKET_TTL_MS = 2 * 60 * 1000
 const WECHAT_OAUTH_TOKEN_URL = 'https://api.weixin.qq.com/sns/oauth2/access_token'
+const WECHAT_USERINFO_URL = 'https://api.weixin.qq.com/sns/userinfo'
 
 function envValue(...keys: string[]): string {
   for (const key of keys) {
@@ -115,7 +116,7 @@ export async function createWechatBindUrl(args: {
 async function exchangeCodeForIdentity(
   mode: WechatOAuthMode,
   code: string
-): Promise<{ openid: string; unionid: string | null }> {
+): Promise<{ openid: string; unionid: string | null; accessToken: string; scope: string }> {
   const config = getWechatOAuthConfig(mode)
   if (!config) throw new Error(missingConfigMessage(mode))
   const url =
@@ -128,13 +129,56 @@ async function exchangeCodeForIdentity(
   const body = (await response.json()) as {
     openid?: string
     unionid?: string
+    access_token?: string
+    scope?: string
     errcode?: number
     errmsg?: string
   }
   if (body.errcode || !body.openid) throw new Error(body.errmsg || '微信授权失败')
   return {
     openid: body.openid,
-    unionid: typeof body.unionid === 'string' && body.unionid.length > 0 ? body.unionid : null
+    unionid: typeof body.unionid === 'string' && body.unionid.length > 0 ? body.unionid : null,
+    accessToken: typeof body.access_token === 'string' ? body.access_token : '',
+    scope: typeof body.scope === 'string' ? body.scope : ''
+  }
+}
+
+/**
+ * 拉取微信昵称/头像（尽力而为，失败不影响登录）：
+ * 网站应用 snsapi_login 可直接读取；公众号只有 snsapi_userinfo 授权才有权限。
+ */
+async function fetchWechatProfile(
+  mode: WechatOAuthMode,
+  identity: { openid: string; accessToken: string; scope: string }
+): Promise<{ nickname: string | null; avatarUrl: string | null }> {
+  const allowed =
+    mode === 'web' || /(^|,)\s*snsapi_userinfo(\s*,|$)/.test(identity.scope)
+  if (!allowed || identity.accessToken.length === 0) {
+    return { nickname: null, avatarUrl: null }
+  }
+  try {
+    const url =
+      `${WECHAT_USERINFO_URL}?access_token=${encodeURIComponent(identity.accessToken)}` +
+      `&openid=${encodeURIComponent(identity.openid)}&lang=zh_CN`
+    const response = await fetch(url)
+    if (!response.ok) return { nickname: null, avatarUrl: null }
+    const body = (await response.json()) as {
+      nickname?: string
+      headimgurl?: string
+      errcode?: number
+    }
+    if (body.errcode || typeof body.nickname !== 'string' || body.nickname.trim().length === 0) {
+      return { nickname: null, avatarUrl: null }
+    }
+    return {
+      nickname: body.nickname.trim(),
+      avatarUrl:
+        typeof body.headimgurl === 'string' && body.headimgurl.trim().length > 0
+          ? body.headimgurl.trim()
+          : null
+    }
+  } catch {
+    return { nickname: null, avatarUrl: null }
   }
 }
 
@@ -181,10 +225,13 @@ export async function handleWechatOAuthCallback(args: {
       }
     }
 
+    const profile = await fetchWechatProfile(payload.mode, identity)
     const ticketPayload: WechatLoginTicketPayload = {
       source: payload.mode,
       openid: identity.openid,
-      unionid: identity.unionid
+      unionid: identity.unionid,
+      ...(profile.nickname ? { nickname: profile.nickname } : {}),
+      ...(profile.avatarUrl ? { avatarUrl: profile.avatarUrl } : {})
     }
     await kvSet(oauthTicketKey(ticket), ticketPayload, OAUTH_TICKET_TTL_MS)
     return { redirectUrl: wechatLoginRedirect(appBase, { ticket }) }
@@ -199,10 +246,20 @@ export async function exchangeWechatTicket(ticket: string, context?: SessionCont
   if (value.length === 0) throw new Error('登录凭证无效或已过期')
   const payload = await kvTake<WechatLoginTicketPayload>(oauthTicketKey(value))
   if (!payload?.openid) throw new Error('登录凭证无效或已过期')
-  return loginWithWechatIdentity(
-    { source: payload.source === 'oa' ? 'oa' : 'web', openid: payload.openid, unionid: payload.unionid },
-    context
-  )
+  const identity: {
+    source: 'oa' | 'web'
+    openid: string
+    unionid: string | null
+    nickname?: string
+    avatarUrl?: string
+  } = {
+    source: payload.source === 'oa' ? 'oa' : 'web',
+    openid: payload.openid,
+    unionid: payload.unionid
+  }
+  if (payload.nickname) identity.nickname = payload.nickname
+  if (payload.avatarUrl) identity.avatarUrl = payload.avatarUrl
+  return loginWithWechatIdentity(identity, context)
 }
 
 async function bindWechatIdentityToUser(args: {

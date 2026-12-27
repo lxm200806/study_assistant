@@ -11,6 +11,7 @@ import {
   payPaymentOrder
 } from '../services/billing.service'
 import { validatedParams } from '../validation/validate'
+import { notifyAdminQuiet } from '../services/admin-alert.service'
 import type { PaymentOrderParams, WechatPayBody } from '../validation/schemas'
 
 function errorStatus(message: string): number {
@@ -98,9 +99,9 @@ export async function closeOrderHandler(req: Request, res: Response) {
 }
 
 export async function wechatPayHandler(req: Request, res: Response) {
+  const { id } = validatedParams<PaymentOrderParams>(res)
+  const { channel } = req.body as WechatPayBody
   try {
-    const { id } = validatedParams<PaymentOrderParams>(res)
-    const { channel } = req.body as WechatPayBody
     const result = await createWechatPayment(req.userId!, id, channel, req.ip)
 
     if (result.channel === 'native') {
@@ -121,6 +122,21 @@ export async function wechatPayHandler(req: Request, res: Response) {
         .json({ success: false, error: '请先完成微信授权', code: 'WECHAT_OPENID_REQUIRED' })
       return
     }
+    if (message === 'WECHAT_MP_OPENID_REQUIRED') {
+      res
+        .status(400)
+        .json({ success: false, error: '请重新进入小程序登录', code: 'WECHAT_MP_OPENID_REQUIRED' })
+      return
+    }
+    notifyAdminQuiet(
+      '微信支付下单失败',
+      [
+        `订单：${id}`,
+        `渠道：${channel || '未知'}`,
+        `错误：${message}`
+      ],
+      'error'
+    )
     if (message === 'WECHAT_JSAPI_NOT_CONFIGURED') {
       res
         .status(503)
@@ -131,12 +147,6 @@ export async function wechatPayHandler(req: Request, res: Response) {
       res
         .status(503)
         .json({ success: false, error: '小程序支付暂不可用', code: 'WECHAT_MP_PAY_NOT_CONFIGURED' })
-      return
-    }
-    if (message === 'WECHAT_MP_OPENID_REQUIRED') {
-      res
-        .status(400)
-        .json({ success: false, error: '请重新进入小程序登录', code: 'WECHAT_MP_OPENID_REQUIRED' })
       return
     }
     res.status(errorStatus(message)).json({ success: false, error: message })
@@ -159,6 +169,11 @@ export async function wechatNotifyHandler(req: Request, res: Response) {
     res.status(200).json({ code: 'SUCCESS', message: '成功' })
   } catch (error) {
     console.error('[billing] wechat notify failed:', (error as Error).message)
+    notifyAdminQuiet(
+      '微信支付回调处理失败',
+      [`错误：${(error as Error).message}`],
+      'error'
+    )
     const status = (error as { status?: number }).status || 401
     res.status(status).json({ code: 'FAIL', message: '验签或处理失败' })
   }

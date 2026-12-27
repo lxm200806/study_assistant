@@ -41,14 +41,19 @@ function timezoneOffsetMs(date: Date): number {
   return asUtc - Math.floor(date.getTime() / 1000) * 1000
 }
 
-/** 应用时区当天 00:00 对应的绝对时间。 */
-export function startOfToday(now: Date = new Date()): Date {
-  const [year, month, day] = todayKey(now).split('-').map(Number)
+/** 指定 YYYY-MM-DD（应用时区）当天 00:00 对应的绝对时间。 */
+export function startOfDayKey(key: string): Date {
+  const [year, month, day] = key.split('-').map(Number)
   const wallClock = Date.UTC(year, month - 1, day)
   let start = wallClock - timezoneOffsetMs(new Date(wallClock))
   const corrected = wallClock - timezoneOffsetMs(new Date(start))
   if (corrected !== start) start = corrected
   return new Date(start)
+}
+
+/** 应用时区当天 00:00 对应的绝对时间。 */
+export function startOfToday(now: Date = new Date()): Date {
+  return startOfDayKey(todayKey(now))
 }
 
 /** 在 YYYY-MM-DD 上加减天数，跨月/跨年安全。 */

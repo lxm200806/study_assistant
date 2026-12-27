@@ -2,7 +2,7 @@
   <view class="desk">
     <text class="eyebrow">知语</text>
     <text class="title">切换</text>
-    <text class="lede">选账号看全部角色，选角色开始学习。</text>
+    <text class="lede">选账号看全部学习者，选学习者开始学习。</text>
 
     <view :class="['card', userStore.isParent ? 'on' : '']" @tap="pickAccount">
       <view class="copy">
@@ -20,12 +20,12 @@
     >
       <view class="copy">
         <text class="name">{{ item.name }}</text>
-        <text class="muted">只看这个角色自己的学习</text>
+        <text class="muted">只看这个学习者自己的学习</text>
       </view>
       <text class="arrow">›</text>
     </view>
 
-    <text v-if="userStore.children.length === 0" class="muted">还没有角色。进账号后可以添加。</text>
+    <text v-if="userStore.children.length === 0" class="muted">还没有学习者。进账号后可以添加。</text>
   </view>
 </template>
 
@@ -37,7 +37,7 @@ const userStore = useUserStore()
 const accountHint = computed(() => {
   const name = userStore.displayName || userStore.username || '当前账号'
   return userStore.children.length > 0
-    ? `${name} · ${userStore.children.length} 个角色`
+    ? `${name} · ${userStore.children.length} 个学习者`
     : name
 })
 

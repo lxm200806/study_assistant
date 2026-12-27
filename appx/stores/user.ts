@@ -144,6 +144,11 @@ export const useUserStore = defineStore('user', () => {
     }
   }
 
+  async function setDisplayName(name: string): Promise<void> {
+    const result = await authAPI.updateProfile(name.trim())
+    if (result.user != null) persistUser(result.user)
+  }
+
   async function createStudent(name: string): Promise<LearnerInfo | undefined> {
     const result = await authAPI.createStudent(name)
     if (result.user != null) persistUser(result.user)
@@ -393,6 +398,7 @@ export const useUserStore = defineStore('user', () => {
     renameStudent,
     removeStudent,
     refreshProfile,
+    setDisplayName,
     applyProfile,
     goRoles,
     goHome,

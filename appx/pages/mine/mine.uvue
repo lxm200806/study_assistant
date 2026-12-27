@@ -3,7 +3,12 @@
     <view class="head">
       <text class="eyebrow">我的</text>
       <text class="title">{{ userStore.displayName || userStore.username }}</text>
-      <text class="desc">{{ userStore.isGuest ? '游客，学习记录记在这个账号上' : (userStore.isStudentRole ? '当前学习角色：' + userStore.learnerName : '家长账号') }}</text>
+      <text class="desc">{{ userStore.isStudentRole ? '当前学习者：' + userStore.learnerName : (userStore.isGuest ? '游客账号，学习记录保存在这个账号' : '家长账号') }}</text>
+    </view>
+
+    <view v-if="announcement.length > 0" class="card">
+      <text class="row-label">站点公告</text>
+      <text class="announce-text">{{ announcement }}</text>
     </view>
 
     <view class="card">
@@ -12,7 +17,7 @@
         <text class="row-value">{{ userStore.username }}</text>
       </view>
       <view class="row">
-        <text class="row-label">当前角色</text>
+        <text class="row-label">当前学习者</text>
         <text class="row-value">{{ userStore.learnerName }}</text>
       </view>
       <view class="row">
@@ -39,8 +44,9 @@
 
     <button class="primary" @tap="goMembership">会员与套餐</button>
     <button class="ghost" @tap="goTheme">主题</button>
+    <button class="ghost" @tap="goFeedback">意见反馈</button>
     <button v-if="userStore.isAdmin" class="ghost" @tap="goAdmin">词库管理</button>
-    <button class="ghost" @tap="switchRole">切换角色</button>
+    <button class="ghost" @tap="switchRole">切换学习者</button>
     <button class="danger" @tap="logout">退出登录</button>
     <StudentNav active="mine" />
   </view>
@@ -51,6 +57,7 @@ import { computed, ref } from 'vue'
 import StudentNav from '@/components/StudentNav.uvue'
 import { useUserStore } from '@/stores/user'
 import { authAPI } from '@/services/auth'
+import { feedbackAPI } from '@/services/feedback'
 import { zhidouAPI, type ZhiDouStatus } from '@/services/zhidou'
 import { useEntitlementsStore } from '@/stores/entitlements'
 import { PERMISSIONS } from '@/utils/permissions'
@@ -58,6 +65,7 @@ import { PERMISSIONS } from '@/utils/permissions'
 const userStore = useUserStore()
 const entitlements = useEntitlementsStore()
 const zhidou = ref<ZhiDouStatus | null>(null)
+const announcement = ref('')
 const phone = ref('')
 const smsCode = ref('')
 const zhidouText = computed(() => {
@@ -100,6 +108,22 @@ function goTheme(): void {
   uni.navigateTo({ url: '/pages/theme/theme' })
 }
 
+function goFeedback(): void {
+  uni.navigateTo({ url: '/pages/mine/feedback' })
+}
+
+async function loadSiteInfo(): Promise<void> {
+  try {
+    const result = await feedbackAPI.site()
+    const text = result.data != null && typeof result.data.announcement === 'string'
+      ? result.data.announcement.trim()
+      : ''
+    announcement.value = text
+  } catch (_) {
+    announcement.value = ''
+  }
+}
+
 function goLedger(): void {
   uni.navigateTo({ url: '/pages/mine/zhidou' })
 }
@@ -137,6 +161,7 @@ onShow(async () => {
     return
   }
   await entitlements.load()
+  void loadSiteInfo()
   try {
     const status = await zhidouAPI.status()
     zhidou.value = status.data ?? null
@@ -204,6 +229,14 @@ onShow(async () => {
 .row-label {
   font-size: 13px;
   color: var(--appx-text-3, #8a8175);
+}
+
+.announce-text {
+  display: block;
+  margin-top: 6px;
+  font-size: 14px;
+  line-height: 21px;
+  color: var(--appx-ink, #1f1a14);
 }
 
 .row-value {

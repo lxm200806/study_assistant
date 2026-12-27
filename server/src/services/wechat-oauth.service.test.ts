@@ -161,6 +161,67 @@ describe('wechat oauth callback', () => {
     )
   })
 
+  it('fetches and stores WeChat nickname/avatar for website app login', async () => {
+    stubOAuthEnv()
+    kvMock.kvTake.mockResolvedValue({ mode: 'web', purpose: 'login' })
+    const fetchMock = vi.fn(async (url: string) => {
+      if (String(url).includes('/sns/oauth2/access_token')) {
+        return jsonResponse({
+          openid: 'web-openid',
+          unionid: 'union-1',
+          access_token: 'user-token',
+          scope: 'snsapi_login'
+        })
+      }
+      return jsonResponse({
+        openid: 'web-openid',
+        nickname: '微信小明',
+        headimgurl: 'https://img.example/a.png'
+      })
+    })
+    vi.stubGlobal('fetch', fetchMock)
+
+    const result = await handleWechatOAuthCallback({
+      code: 'code-1',
+      state: 'state-1',
+      requestOrigin: 'http://localhost:3005'
+    })
+
+    expect(fetchMock).toHaveBeenCalledTimes(2)
+    const userInfoUrl = String((fetchMock.mock.calls[1] as unknown[])[0])
+    expect(userInfoUrl).toContain('/sns/userinfo')
+    expect(userInfoUrl).toContain('access_token=user-token')
+    expect(userInfoUrl).toContain('openid=web-openid')
+    const [, ticketPayload] = kvMock.kvSet.mock.calls[0]
+    expect(ticketPayload).toMatchObject({
+      source: 'web',
+      openid: 'web-openid',
+      unionid: 'union-1',
+      nickname: '微信小明',
+      avatarUrl: 'https://img.example/a.png'
+    })
+    expect(result.redirectUrl).toContain('wechatTicket=')
+  })
+
+  it('does not read userinfo for OA silent authorization', async () => {
+    stubOAuthEnv()
+    kvMock.kvTake.mockResolvedValue({ mode: 'oa', purpose: 'login' })
+    const fetchMock = vi.fn(async () =>
+      jsonResponse({ openid: 'oa-openid', unionid: null, access_token: 'token', scope: 'snsapi_base' })
+    )
+    vi.stubGlobal('fetch', fetchMock)
+
+    await handleWechatOAuthCallback({
+      code: 'code-1',
+      state: 'state-1',
+      requestOrigin: 'http://localhost:3005'
+    })
+
+    expect(fetchMock).toHaveBeenCalledTimes(1)
+    const [, ticketPayload] = kvMock.kvSet.mock.calls[0]
+    expect(ticketPayload).toEqual({ source: 'oa', openid: 'oa-openid', unionid: null })
+  })
+
   it('redirects with an error when state is missing or expired', async () => {
     stubOAuthEnv()
     kvMock.kvTake.mockResolvedValue(null)
@@ -250,6 +311,34 @@ describe('wechat ticket exchange', () => {
       context
     )
     expect(result).toMatchObject({ accessToken: 'a', refreshToken: 'r' })
+  })
+
+  it('passes stored WeChat profile to the identity resolver', async () => {
+    kvMock.kvTake.mockResolvedValue({
+      source: 'web',
+      openid: 'openid-1',
+      unionid: 'union-1',
+      nickname: '小明',
+      avatarUrl: 'https://img.example/a.png'
+    })
+    authMock.loginWithWechatIdentity.mockResolvedValue({
+      accessToken: 'a',
+      refreshToken: 'r',
+      user: { id: 'u1' }
+    })
+    const context = { userAgent: 'ua', ip: '1.2.3.4' }
+    await exchangeWechatTicket('ticket-1', context)
+
+    expect(authMock.loginWithWechatIdentity).toHaveBeenCalledWith(
+      {
+        source: 'web',
+        openid: 'openid-1',
+        unionid: 'union-1',
+        nickname: '小明',
+        avatarUrl: 'https://img.example/a.png'
+      },
+      context
+    )
   })
 
   it('rejects an invalid or already consumed login ticket', async () => {

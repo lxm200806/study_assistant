@@ -1,5 +1,6 @@
 import { Router } from 'express'
 import { authMiddleware } from '../middleware/auth'
+import { requireFeatureFlag } from '../middleware/feature-flag'
 import { validateBody, validateParams } from '../validation/validate'
 import { asyncHandler } from '../utils/async-handler'
 import {
@@ -35,6 +36,7 @@ router.get(
 )
 router.post(
   '/orders/:id/wechat-pay',
+  requireFeatureFlag('wechat_pay'),
   validateParams(paymentOrderParamsSchema),
   validateBody(wechatPayBodySchema),
   asyncHandler(wechatPayHandler)

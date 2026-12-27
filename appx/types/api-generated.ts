@@ -153,7 +153,7 @@ export interface paths {
             cookie?: never;
         };
         get?: never;
-        /** 切换当前学生 */
+        /** 切换当前学习者 */
         put: {
             parameters: {
                 query?: never;
@@ -220,7 +220,38 @@ export interface paths {
                 };
             };
         };
-        put?: never;
+        /** 修改账号昵称 */
+        put: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody?: {
+                content: {
+                    "application/json": components["schemas"]["UpdateProfileBody"];
+                };
+            };
+            responses: {
+                /** @description 成功 */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["UserMutationResponse"];
+                    };
+                };
+                /** @description 请求参数不正确 */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+            };
+        };
         post?: never;
         delete?: never;
         options?: never;
@@ -733,7 +764,7 @@ export interface paths {
             path?: never;
             cookie?: never;
         };
-        /** 学生列表 */
+        /** 学习者列表 */
         get: {
             parameters: {
                 query?: never;
@@ -755,7 +786,7 @@ export interface paths {
             };
         };
         put?: never;
-        /** 创建学生 */
+        /** 创建学习者 */
         post: {
             parameters: {
                 query?: never;
@@ -848,7 +879,7 @@ export interface paths {
             cookie?: never;
         };
         get?: never;
-        /** 修改学生姓名 */
+        /** 修改学习者昵称 */
         put: {
             parameters: {
                 query?: never;
@@ -883,7 +914,7 @@ export interface paths {
             };
         };
         post?: never;
-        /** 归档学生 */
+        /** 归档学习者 */
         delete: {
             parameters: {
                 query?: never;
@@ -4188,6 +4219,12 @@ export interface paths {
                 query?: {
                     page?: number;
                     limit?: number;
+                    q?: string;
+                    action?: string;
+                    actorId?: string;
+                    target?: string;
+                    from?: string;
+                    to?: string;
                 };
                 header?: never;
                 path?: never;
@@ -5846,6 +5883,9 @@ export interface components {
         StudentNameBody: {
             name: string;
         };
+        UpdateProfileBody: {
+            displayName: string;
+        };
         RoleBody: {
             /** @enum {string} */
             role: "parent" | "student";
@@ -5945,6 +5985,10 @@ export interface components {
                     quantity: number;
                     priceCents: number;
                 }[];
+            };
+            announcement?: string;
+            featureFlags?: {
+                [key: string]: boolean;
             };
         };
         AdminClassPatchBody: {
@@ -6160,6 +6204,13 @@ export interface components {
             page: number;
             /** @default 50 */
             limit: number;
+            /** @default  */
+            q: string;
+            action?: string;
+            actorId?: string;
+            target?: string;
+            from?: string;
+            to?: string;
         };
         DeleteAccountBody: {
             password: string;
@@ -6368,6 +6419,7 @@ export interface components {
                 id: string;
                 username: string;
                 isAdmin?: boolean;
+                adminRole?: string | null;
                 hasOnboarded?: boolean;
                 plan?: string;
                 activeSubject?: string;
@@ -6631,6 +6683,7 @@ export interface components {
                 id: string;
                 username: string;
                 isAdmin?: boolean;
+                adminRole?: string | null;
                 hasOnboarded?: boolean;
                 plan?: string;
                 activeSubject?: string;
@@ -6657,6 +6710,7 @@ export interface components {
                 id: string;
                 username: string;
                 isAdmin?: boolean;
+                adminRole?: string | null;
                 hasOnboarded?: boolean;
                 plan?: string;
                 activeSubject?: string;
@@ -6697,6 +6751,7 @@ export interface components {
                 id: string;
                 username: string;
                 isAdmin?: boolean;
+                adminRole?: string | null;
                 hasOnboarded?: boolean;
                 plan?: string;
                 activeSubject?: string;
@@ -6723,6 +6778,7 @@ export interface components {
                 id: string;
                 username: string;
                 isAdmin?: boolean;
+                adminRole?: string | null;
                 hasOnboarded?: boolean;
                 plan?: string;
                 activeSubject?: string;

@@ -25,6 +25,24 @@ model User {
   wxWebOpenId      String?         @unique @map("wx_web_open_id")
   /// 开放平台 UnionID（用于跨网站应用/公众号/小程序打通账号）
   wxUnionId        String?         @unique @map("wx_union_id")
+  /// 微信昵称/头像（微信授权 snsapi_userinfo 或开放平台网站应用登录时保存）
+  wxNickname        String?         @map("wx_nickname")
+  wxAvatarUrl       String?         @map("wx_avatar_url")
+  wxProfileUpdatedAt DateTime?      @map("wx_profile_updated_at")
+  /// 最近登录时间与来源（mp / oa / web / mobile_web / desktop_web）
+  lastLoginAt       DateTime?       @map("last_login_at")
+  lastLoginSource   String?         @map("last_login_source")
+  /// 最近一次支付成功时间（后台排序用，支付成功时同步）
+  lastPaidAt        DateTime?       @map("last_paid_at")
+  /// 管理员角色：super_admin / ops / support / finance（仅 isAdmin 账号生效）
+  adminRole         String            @default("super_admin") @map("admin_role")
+  /// 账号风控：禁用时间/原因、后台备注、标签、合并去向
+  disabledAt        DateTime?         @map("disabled_at")
+  disabledReason    String            @default("") @map("disabled_reason")
+  adminNote         String            @default("") @map("admin_note")
+  tags              String            @default("")
+  mergedIntoId      String?           @map("merged_into_id")
+  feedbacks         Feedback[]
   phone            String?         @unique
   isGuest          Boolean         @default(false) @map("is_guest")
   hasOnboarded     Boolean         @default(false) @map("has_onboarded")
@@ -64,6 +82,9 @@ model User {
   /// 可创建班级数量上限；为空时使用全局默认（后台可配置，默认 1）
   classGroupQuota   Int?             @map("class_group_quota")
 
+  @@index([createdAt])
+  @@index([lastLoginAt])
+  @@index([lastPaidAt])
   @@map("zy_usr_user")
 }
 
@@ -991,6 +1012,28 @@ model PushToken {
 
   @@index([userId])
   @@map("zy_usr_push_token")
+}
+
+/// 用户反馈 / 投诉工单。
+model Feedback {
+  id         String    @id @default(uuid())
+  userId     String?   @map("user_id")
+  /// bug / suggestion / content / payment / other
+  category   String    @default("other")
+  content    String
+  contact    String    @default("")
+  /// open / processing / resolved / closed
+  status     String    @default("open")
+  adminNote  String    @default("") @map("admin_note")
+  createdAt  DateTime  @default(now()) @map("created_at")
+  updatedAt  DateTime  @updatedAt @map("updated_at")
+  resolvedAt DateTime? @map("resolved_at")
+
+  user User? @relation(fields: [userId], references: [id], onDelete: SetNull)
+
+  @@index([status, createdAt])
+  @@index([userId, createdAt])
+  @@map("zy_sys_feedback")
 }
 
 /// 系统运行期配置键值。目前存班级每日额外知豆等运维可在后台调整的参数。

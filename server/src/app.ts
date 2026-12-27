@@ -22,6 +22,9 @@ import entitlementRoutes from './routes/entitlement.routes'
 import zhidouRoutes from './routes/zhidou.routes'
 import classRoutes from './routes/class.routes'
 import vstRoutes from './routes/vst.routes'
+import feedbackRoutes from './routes/feedback.routes'
+import { getSiteAnnouncement, getSiteFeatureFlags } from './services/settings.service'
+import { requireFeatureFlag } from './middleware/feature-flag'
 import { errorMiddleware } from './middleware/error'
 import { requestContext } from './middleware/request-context'
 import { accessLog } from './middleware/access-log'
@@ -80,13 +83,13 @@ export function createApp() {
     app.use(`${base}/auth`, authRoutes)
     app.use(`${base}/vocab`, vocabRoutes)
     app.use(`${base}/training`, trainingRoutes)
-    app.use(`${base}/chat`, chatRoutes)
+    app.use(`${base}/chat`, requireFeatureFlag('chat'), chatRoutes)
     app.use(`${base}/books`, bookRoutes)
     app.use(`${base}/stats`, statsRoutes)
     app.use(`${base}/admin`, adminRoutes)
     app.use(`${base}/ops`, opsRoutes)
     app.use(`${base}/tts`, ttsRoutes)
-    app.use(`${base}/speech`, speechRoutes)
+    app.use(`${base}/speech`, requireFeatureFlag('speech'), speechRoutes)
     app.use(`${base}/typing`, typingRoutes)
     app.use(`${base}/screening`, screeningRoutes)
     app.use(`${base}/chinese`, chineseRoutes)
@@ -96,6 +99,18 @@ export function createApp() {
     app.use(`${base}/zhidou`, zhidouRoutes)
     app.use(`${base}/class`, classRoutes)
     app.use(`${base}/vst`, vstRoutes)
+    app.use(`${base}/feedback`, feedbackRoutes)
+    app.get(`${base}/public/site`, async (_req, res, next) => {
+      try {
+        const [announcement, featureFlags] = await Promise.all([
+          getSiteAnnouncement(),
+          getSiteFeatureFlags()
+        ])
+        res.json({ success: true, data: { announcement, featureFlags } })
+      } catch (error) {
+        next(error)
+      }
+    })
   }
   mountApi('/api')
   mountApi('/api/v1')

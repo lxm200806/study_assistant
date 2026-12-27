@@ -12,6 +12,9 @@ export interface WechatLoginTicketPayload {
   source: WechatOAuthMode
   openid: string
   unionid: string | null
+  /** 微信授权返回的昵称/头像（snsapi_userinfo 或网站应用登录时可用） */
+  nickname?: string | null
+  avatarUrl?: string | null
 }
 
 export interface WechatBindTicketPayload {

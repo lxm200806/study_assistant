@@ -1,4 +1,4 @@
-import { registry, credentials, refresh, activeStudent, onboardBody, subjectBody, studentNameBody, roleBody, idParams, deleteAccountBody, disableTwoFactorBody, changePasswordBody, twoFactorCodeBody, registerPushTokenBody, tokenResponse, refreshResponse, simpleSuccessResponse, reloginRequiredResponse, pushTokenRegistrationResponse, pushTokenRemovalResponse, sessionsResponse, anyDataResponse, twoFactorStatusResponse, twoFactorSetupResponse, twoFactorToggleResponse, activeStudentResponse, profileResponse, studentsResponse, studentMutationResponse, userMutationResponse, wechatLoginUrlQuery, wechatTicketBody, wechatBindQuery, wechatOAuthUrlResponse, wechatBindResponse, badRequest, success } from './registry'
+import { registry, credentials, refresh, activeStudent, onboardBody, subjectBody, studentNameBody, updateProfileBody, roleBody, idParams, deleteAccountBody, disableTwoFactorBody, changePasswordBody, twoFactorCodeBody, registerPushTokenBody, tokenResponse, refreshResponse, simpleSuccessResponse, reloginRequiredResponse, pushTokenRegistrationResponse, pushTokenRemovalResponse, sessionsResponse, anyDataResponse, twoFactorStatusResponse, twoFactorSetupResponse, twoFactorToggleResponse, activeStudentResponse, profileResponse, studentsResponse, studentMutationResponse, userMutationResponse, wechatLoginUrlQuery, wechatTicketBody, wechatBindQuery, wechatOAuthUrlResponse, wechatBindResponse, badRequest, success } from './registry'
 
 export function registerAuthPaths(): void {
   registry.registerPath({
@@ -29,7 +29,7 @@ export function registerAuthPaths(): void {
     method: 'put',
     path: '/api/auth/students/active',
     tags: ['auth'],
-    summary: '切换当前学生',
+    summary: '切换当前学习者',
     security: [{ bearerAuth: [] }],
     request: { body: { content: { 'application/json': { schema: activeStudent } } } },
     responses: { 200: success(activeStudentResponse), 400: badRequest }
@@ -41,6 +41,15 @@ export function registerAuthPaths(): void {
     summary: '当前账号资料',
     security: [{ bearerAuth: [] }],
     responses: { 200: success(profileResponse) }
+  })
+  registry.registerPath({
+    method: 'put',
+    path: '/api/auth/profile',
+    tags: ['auth'],
+    summary: '修改账号昵称',
+    security: [{ bearerAuth: [] }],
+    request: { body: { content: { 'application/json': { schema: updateProfileBody } } } },
+    responses: { 200: success(userMutationResponse), 400: badRequest }
   })
   registry.registerPath({
     method: 'post',
@@ -148,7 +157,7 @@ export function registerAuthPaths(): void {
     method: 'get',
     path: '/api/auth/students',
     tags: ['auth'],
-    summary: '学生列表',
+    summary: '学习者列表',
     security: [{ bearerAuth: [] }],
     responses: { 200: success(studentsResponse) }
   })
@@ -156,7 +165,7 @@ export function registerAuthPaths(): void {
     method: 'post',
     path: '/api/auth/students',
     tags: ['auth'],
-    summary: '创建学生',
+    summary: '创建学习者',
     security: [{ bearerAuth: [] }],
     request: { body: { content: { 'application/json': { schema: studentNameBody } } } },
     responses: { 201: success(studentMutationResponse), 400: badRequest }
@@ -174,7 +183,7 @@ export function registerAuthPaths(): void {
     method: 'put',
     path: '/api/auth/students/{id}',
     tags: ['auth'],
-    summary: '修改学生姓名',
+    summary: '修改学习者昵称',
     security: [{ bearerAuth: [] }],
     request: {
       params: idParams,
@@ -186,7 +195,7 @@ export function registerAuthPaths(): void {
     method: 'delete',
     path: '/api/auth/students/{id}',
     tags: ['auth'],
-    summary: '归档学生',
+    summary: '归档学习者',
     security: [{ bearerAuth: [] }],
     request: { params: idParams },
     responses: { 200: success(userMutationResponse), 400: badRequest }

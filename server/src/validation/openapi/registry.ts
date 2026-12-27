@@ -72,6 +72,7 @@ import {
   wordScoresQuerySchema,
   ttsQuerySchema,
   twoFactorCodeBodySchema,
+  updateProfileBodySchema,
   typingActivityBodySchema,
   typingAnswerBodySchema,
   typingArticleAnswerBodySchema,
@@ -166,6 +167,7 @@ export const activeStudent = registry.register('SetActiveStudentBody', setActive
 export const onboardBody = registry.register('OnboardBody', onboardBodySchema)
 export const subjectBody = registry.register('SubjectBody', subjectBodySchema)
 export const studentNameBody = registry.register('StudentNameBody', studentNameBodySchema)
+export const updateProfileBody = registry.register('UpdateProfileBody', updateProfileBodySchema)
 export const roleBody = registry.register('RoleBody', roleBodySchema)
 export const vocabListQuery = registry.register('VocabListQuery', vocabListQuerySchema)
 export const wordScoresQuery = registry.register('WordScoresQuery', wordScoresQuerySchema)

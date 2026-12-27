@@ -6,6 +6,7 @@ import {
   loginHandler,
   refreshHandler,
   profileHandler,
+  updateProfileHandler,
   onboardHandler,
   wechatLoginHandler,
   wechatLoginUrlHandler,
@@ -33,6 +34,7 @@ import {
   changePasswordHandler
 } from '../controllers/auth.controller'
 import { authMiddleware } from '../middleware/auth'
+import { requireFeatureFlag } from '../middleware/feature-flag'
 import { rateLimit } from '../middleware/rate-limit'
 import { validateBody, validateParams, validateQuery } from '../validation/validate'
 import {
@@ -53,6 +55,7 @@ import {
   studentNameBodySchema,
   subjectBodySchema,
   twoFactorCodeBodySchema,
+  updateProfileBodySchema,
   wechatBindQuerySchema,
   wechatLoginUrlQuerySchema,
   wechatTicketBodySchema
@@ -72,6 +75,7 @@ const passwordLimit = rateLimit({ ...RATE_LIMITS.authPassword, keyPrefix: 'auth-
 
 const smsLimit = rateLimit({ ...RATE_LIMITS.authRegister, keyPrefix: 'auth-sms' })
 const wechatWebLimit = rateLimit({ ...RATE_LIMITS.authWechatWeb, keyPrefix: 'auth-wechat-web' })
+const wechatLoginGate = requireFeatureFlag('wechat_login')
 
 router.post('/username/check', validateBody(usernameCheckBodySchema), checkUsernameHandler)
 router.post('/sms/send', smsLimit, validateBody(smsSendBodySchema), sendSmsHandler)
@@ -79,6 +83,7 @@ router.post('/register', registerLimit, validateBody(registerBodySchema), regist
 router.post('/login', loginLimit, validateBody(credentialsBodySchema), loginHandler)
 router.post('/refresh', refreshLimit, validateBody(refreshBodySchema), refreshHandler)
 router.get('/profile', authMiddleware, profileHandler)
+router.put('/profile', authMiddleware, validateBody(updateProfileBodySchema), updateProfileHandler)
 router.post('/logout', authMiddleware, logoutHandler)
 router.post('/logout-all', authMiddleware, logoutAllHandler)
 router.post('/password', authMiddleware, passwordLimit, validateBody(changePasswordBodySchema), changePasswordHandler)
@@ -99,12 +104,14 @@ router.put('/students/:id', authMiddleware, validateParams(idParamsSchema), vali
 router.delete('/students/:id', authMiddleware, validateParams(idParamsSchema), archiveStudentHandler)
 router.post(
   '/wechat',
+  wechatLoginGate,
   rateLimit({ ...RATE_LIMITS.authWechat, keyPrefix: 'auth-wechat' }),
   validateBody(wechatCodeBodySchema),
   wechatLoginHandler
 )
 router.get(
   '/wechat/url',
+  wechatLoginGate,
   wechatWebLimit,
   validateQuery(wechatLoginUrlQuerySchema),
   wechatLoginUrlHandler
@@ -112,12 +119,14 @@ router.get(
 router.get('/wechat/callback', wechatCallbackHandler)
 router.post(
   '/wechat/exchange',
+  wechatLoginGate,
   wechatWebLimit,
   validateBody(wechatTicketBodySchema),
   wechatExchangeHandler
 )
 router.get(
   '/wechat/bind-url',
+  wechatLoginGate,
   authMiddleware,
   wechatWebLimit,
   validateQuery(wechatBindQuerySchema),
@@ -125,6 +134,7 @@ router.get(
 )
 router.post(
   '/wechat/bind',
+  wechatLoginGate,
   authMiddleware,
   wechatWebLimit,
   validateBody(wechatTicketBodySchema),

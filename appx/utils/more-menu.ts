@@ -52,7 +52,7 @@ export function openMoreMenu(includeAccount: boolean): void {
   if (includeAccount) {
     items.push({ label: '账号', run: () => uni.reLaunch({ url: '/pages/mine/mine' }) })
   }
-  items.push({ label: '切换角色', run: () => uni.reLaunch({ url: '/pages/family/students' }) })
+  items.push({ label: '切换学习者', run: () => uni.reLaunch({ url: '/pages/family/students' }) })
   uni.showActionSheet({
     itemList: items.map(item => item.label),
     success: (res: { tapIndex?: number }) => {

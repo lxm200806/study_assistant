@@ -76,7 +76,11 @@ export const setActiveStudentBodySchema = z
   })
 
 export const studentNameBodySchema = z.object({
-  name: z.string().trim().min(1, '请填写学生姓名').max(20, '姓名过长')
+  name: z.string().trim().min(1, '请填写学习者昵称').max(20, '昵称过长')
+})
+
+export const updateProfileBodySchema = z.object({
+  displayName: z.string().trim().min(1, '请填写昵称').max(20, '昵称过长')
 })
 
 export const onboardBodySchema = z.object({
@@ -103,6 +107,7 @@ export type DeleteAccountBody = z.infer<typeof deleteAccountBodySchema>
 export type RefreshBody = z.infer<typeof refreshBodySchema>
 export type SetActiveStudentBody = z.infer<typeof setActiveStudentBodySchema>
 export type StudentNameBody = z.infer<typeof studentNameBodySchema>
+export type UpdateProfileBody = z.infer<typeof updateProfileBodySchema>
 export type OnboardBody = z.infer<typeof onboardBodySchema>
 export type SubjectBody = z.infer<typeof subjectBodySchema>
 export type RoleBody = z.infer<typeof roleBodySchema>

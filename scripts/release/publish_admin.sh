@@ -13,5 +13,5 @@ publish_prepare_admin_web
 publish_ship
 if [ "$STAGE_DEPLOY" = 1 ]; then
   printf '  客户端后台（仅内网）: http://%s:5081/  （默认端口，以服务器 .env.prod 的 ADMIN_HTTP_PORT 为准）\n' "$REMOTE_HOST"
-  printf '  管理接口与学员接口共用镜像，这次只换管理接口容器。\n'
+  printf '  管理接口镜像 %s，这次只换管理接口容器（学员接口镜像不变）。\n' "$ADMIN_API_TAG"
 fi
