@@ -50,6 +50,7 @@ const twoFactorError = ref('')
 const twoFactorNotice = ref('')
 const setupSecret = ref('')
 const setupOtpauth = ref('')
+const setupQr = ref('')
 const enableCode = ref('')
 const disablePassword = ref('')
 
@@ -125,9 +126,13 @@ async function setupTwoFactor() {
   twoFactorError.value = ''
   twoFactorNotice.value = ''
   try {
-    const data = await api<{ secret: string; otpauth: string }>('/api/auth/2fa/setup', { method: 'POST' })
+    const data = await api<{ secret: string; otpauth: string; qrCodeDataUrl?: string }>(
+      '/api/auth/2fa/setup',
+      { method: 'POST' }
+    )
     setupSecret.value = data.secret
     setupOtpauth.value = data.otpauth
+    setupQr.value = data.qrCodeDataUrl || ''
   } catch (err) {
     if (err instanceof AdminAuthError) {
       emit('logout')
@@ -137,6 +142,13 @@ async function setupTwoFactor() {
   } finally {
     twoFactorBusy.value = false
   }
+}
+
+function cancelTwoFactorSetup() {
+  setupSecret.value = ''
+  setupOtpauth.value = ''
+  setupQr.value = ''
+  enableCode.value = ''
 }
 
 async function enableTwoFactor() {
@@ -153,6 +165,7 @@ async function enableTwoFactor() {
     twoFactorEnabled.value = true
     setupSecret.value = ''
     setupOtpauth.value = ''
+    setupQr.value = ''
     enableCode.value = ''
     twoFactorNotice.value = '两步验证已开启，之后登录与财务/高危操作需要输入验证码'
   } catch (err) {
@@ -407,10 +420,17 @@ onMounted(() => {
         </div>
       </template>
       <template v-else>
-        <div class="summary-box">
-          <p>密钥：<code>{{ setupSecret }}</code></p>
-          <p class="muted small">在验证器 App（如 Microsoft Authenticator / Google Authenticator）中手动输入密钥，或使用以下 otpauth 链接：</p>
-          <p class="muted small" style="word-break: break-all"><code>{{ setupOtpauth }}</code></p>
+        <div class="summary-box twofa-setup">
+          <template v-if="setupQr">
+            <img :src="setupQr" alt="两步验证二维码" class="twofa-qr" />
+            <p class="muted small">用手机验证器 App（如 Microsoft Authenticator、Google Authenticator）扫描二维码添加账号。</p>
+          </template>
+          <p v-else class="muted small">二维码生成失败，请手动输入下面的密钥。</p>
+          <details class="detail-raw">
+            <summary>手动输入密钥 / otpauth 链接</summary>
+            <p>密钥：<code>{{ setupSecret }}</code></p>
+            <p class="muted small" style="word-break: break-all"><code>{{ setupOtpauth }}</code></p>
+          </details>
         </div>
         <div class="split-2">
           <label>验证器 6 位验证码
@@ -421,7 +441,7 @@ onMounted(() => {
           <button type="button" :disabled="twoFactorBusy || enableCode.trim().length !== 6" @click="enableTwoFactor">
             {{ twoFactorBusy ? '启用中…' : '启用两步验证' }}
           </button>
-          <button type="button" class="ghost" :disabled="twoFactorBusy" @click="setupSecret = ''; setupOtpauth = ''">取消</button>
+          <button type="button" class="ghost" :disabled="twoFactorBusy" @click="cancelTwoFactorSetup">取消</button>
         </div>
       </template>
     </template>
@@ -471,5 +491,26 @@ h3 {
   grid-template-columns: 1fr 1fr auto;
   gap: 0.5rem;
   margin-bottom: 0.45rem;
+}
+.twofa-setup {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.twofa-qr {
+  width: 240px;
+  height: 240px;
+  max-width: 100%;
+  display: block;
+  margin: 0.3rem auto 0.4rem;
+  padding: 0.35rem;
+  background: #fff;
+  border: 1px solid #e6edf3;
+  border-radius: 10px;
+}
+.twofa-setup .detail-raw {
+  width: 100%;
+  text-align: left;
 }
 </style>

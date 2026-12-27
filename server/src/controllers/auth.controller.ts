@@ -1,4 +1,5 @@
 import { Request, Response } from 'express'
+import QRCode from 'qrcode'
 import { register, login, loginWithPhone, refreshToken, getProfile, updateDisplayName, completeOnboarding, wechatGuestLogin, bindGuestPhone, setActiveSubject, setActiveRole, getTwoFactorStatus, setupTwoFactor, enableTwoFactor, disableTwoFactor, changePassword } from '../services/auth.service'
 import {
   bindWithWechatTicket,
@@ -152,7 +153,12 @@ export async function twoFactorStatusHandler(req: Request, res: Response) {
 export async function twoFactorSetupHandler(req: Request, res: Response) {
   try {
     const data = await setupTwoFactor(req.userId!)
-    res.status(200).json({ success: true, data })
+    const qrCodeDataUrl = await QRCode.toDataURL(data.otpauth, {
+      width: 260,
+      margin: 1,
+      errorCorrectionLevel: 'M'
+    })
+    res.status(200).json({ success: true, data: { ...data, qrCodeDataUrl } })
   } catch (error) {
     res.status(400).json({ error: (error as Error).message })
   }
