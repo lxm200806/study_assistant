@@ -44,7 +44,7 @@
     </view>
 
     <view class="bottom-space"></view>
-    <StudentNav active="article" />
+    <StudentNav active="vocab" />
   </view>
 </template>
 
@@ -164,7 +164,7 @@ function openBook(code: string): void {
   padding: 6px 12px;
   border-radius: 999px;
   background-color: var(--appx-surface-2, #ffffff);
-  color: #555555;
+  color: var(--appx-text-2, #555555);
   margin-right: 8px;
   margin-bottom: 8px;
   border-width: 1px;

@@ -363,7 +363,7 @@ function errorMessage(error: unknown, fallback: string): string {
 
 .primary {
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
 }
 
 .pay-mask {
@@ -377,11 +377,16 @@ function errorMessage(error: unknown, fallback: string): string {
   align-items: center;
   justify-content: center;
   z-index: 1000;
+  padding: 16px;
+  box-sizing: border-box;
 }
 
 .pay-panel {
   width: 300px;
   max-width: 86%;
+  max-height: calc(100vh - 32px);
+  overflow-y: auto;
+  box-sizing: border-box;
   background-color: var(--appx-surface-2, #ffffff);
   border-radius: 16px;
   padding: 18px;

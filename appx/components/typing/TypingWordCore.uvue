@@ -211,7 +211,7 @@ onUnmounted(() => {
   width: 100%;
   text-align: center;
   line-height: 1.25;
-  color: #1f1a14;
+  color: var(--appx-ink, #1f1a14);
 }
 
 .typing-core.is-wrong {
@@ -233,25 +233,25 @@ onUnmounted(() => {
 }
 
 .typed {
-  color: #16a34a;
+  color: var(--appx-success, #16a34a);
 }
 
 .syllable-current {
-  background-color: #fff1c9;
+  background-color: var(--appx-highlight, #fff1c9);
   border-radius: 4px;
 }
 
 .wrong-char {
-  color: #dc2626;
-  background-color: rgba(220, 38, 38, 0.12);
+  color: var(--appx-danger, #dc2626);
+  background-color: var(--appx-danger-soft, rgba(220, 38, 38, 0.12));
 }
 
 .rest {
-  color: #1f1a14;
+  color: var(--appx-ink, #1f1a14);
 }
 
 .mask {
-  color: #94a3b8;
+  color: var(--appx-text-3, #94a3b8);
 }
 
 .tip {
@@ -259,7 +259,7 @@ onUnmounted(() => {
   margin-top: 8px;
   min-height: 18px;
   font-size: 13px;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
 }
 
 @keyframes tw-shake {

@@ -1,10 +1,11 @@
+// 音节配色随主题切换，日间用高饱和色，夜间用提亮色，避免深色底上字看不清。
 export const SYLLABLE_COLORS = [
-  '#1d4ed8',
-  '#c2410c',
-  '#0f6e6a',
-  '#7c3aed',
-  '#be185d',
-  '#0e7490'
+  'var(--appx-syllable-0, #1d4ed8)',
+  'var(--appx-syllable-1, #c2410c)',
+  'var(--appx-syllable-2, #0f6e6a)',
+  'var(--appx-syllable-3, #7c3aed)',
+  'var(--appx-syllable-4, #be185d)',
+  'var(--appx-syllable-5, #0e7490)'
 ]
 
 export function syllableColor(index: number): string {

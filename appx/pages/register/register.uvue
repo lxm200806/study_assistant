@@ -238,7 +238,7 @@ function goLogin(): void {
   border-radius: 12px;
   font-size: 14px;
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
 }
 
 .field {
@@ -271,7 +271,7 @@ function goLogin(): void {
 .start {
   margin-top: 8px;
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
 }
 
 .ghost {

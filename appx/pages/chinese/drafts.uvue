@@ -221,6 +221,7 @@ function errorMessage(error: unknown, fallback: string): string {
   border-radius: 10px;
   padding: 8px 10px;
   font-size: 13px;
+  color: var(--appx-ink, #1f1a14);
 }
 
 .area {
@@ -238,7 +239,7 @@ function errorMessage(error: unknown, fallback: string): string {
 
 .primary {
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
 }
 
 .ghost {

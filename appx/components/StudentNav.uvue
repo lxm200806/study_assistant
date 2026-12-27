@@ -10,7 +10,7 @@
       >
         <text class="nav-label">{{ item.label }}</text>
       </view>
-      <view :class="['nav-item', !isWide && active === 'mine' ? 'is-on' : '']" @tap="openTail">
+      <view :class="['nav-item', active === 'mine' ? 'is-on' : '']" @tap="openTail">
         <text class="nav-label">{{ isWide ? '更多' : '我的' }}</text>
       </view>
     </view>
@@ -127,7 +127,8 @@ function openTail(): void {
   align-items: stretch;
   padding-top: 20px;
   padding-bottom: 20px;
-  background-color: var(--appx-ink, #1f1a14);
+  /* 侧栏固定深色，不随夜间主题反色，避免出现浅底浅字。 */
+  background-color: #1f1a14;
   border-top-width: 0;
   border-right-width: 1px;
   border-right-style: solid;

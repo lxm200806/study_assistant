@@ -60,6 +60,7 @@ function openIcp(): void {
 .site-footer-row {
   display: flex;
   flex-direction: row;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: center;
 }
@@ -73,6 +74,7 @@ function openIcp(): void {
 .site-footer-link {
   font-size: 11px;
   line-height: 18px;
+  padding: 4px 2px;
   color: var(--appx-text-2, #6d645b);
 }
 </style>

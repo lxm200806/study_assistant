@@ -155,11 +155,13 @@ test('login → role selection → home → practice hub → books → nav', asy
     getComputedStyle(document.documentElement).getPropertyValue('--appx-main-bg').trim()
   )
   expect(nightBg).toBe('#2c323a')
+  expect(await page.locator('.page').evaluate(el => getComputedStyle(el).backgroundColor)).toBe('rgb(44, 50, 58)')
   await page.getByText('日间 · 米色', { exact: true }).click()
   const dayBg = await page.evaluate(() =>
     getComputedStyle(document.documentElement).getPropertyValue('--appx-main-bg').trim()
   )
   expect(dayBg).toBe('#f4f1ea')
+  expect(await page.locator('.page').evaluate(el => getComputedStyle(el).backgroundColor)).toBe('rgb(244, 241, 234)')
   await page.goBack()
   await page.waitForURL(/pages\/vocabulary-practice\/index/, { timeout: 20_000 })
 

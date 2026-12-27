@@ -162,7 +162,7 @@ onLoad((query: any) => {
 .row {
   margin-top: 6px;
   font-size: 13px;
-  color: #434b65;
+  color: var(--appx-text-2, #434b65);
 }
 
 .ghost {

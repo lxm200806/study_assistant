@@ -157,7 +157,7 @@ onShow(async () => {
   margin-top: 8px;
   font-size: 13px;
   line-height: 1.5;
-  color: #434b65;
+  color: var(--appx-text-2, #434b65);
 }
 
 .ghost {

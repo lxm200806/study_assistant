@@ -71,7 +71,7 @@
       <button class="ghost" @tap="goHome">返回首页</button>
     </template>
 
-    <StudentNav :active="userStore.isChinese ? 'mastery' : 'home'" />
+    <StudentNav :active="userStore.isChinese ? 'mastery' : 'progress'" />
   </view>
 </template>
 
@@ -297,7 +297,7 @@ function goHome(): void {
 
 .star {
   font-size: 13px;
-  color: #ddd8cf;
+  color: var(--appx-track, #ddd8cf);
   margin-right: 2px;
 }
 
@@ -324,7 +324,7 @@ function goHome(): void {
 
 .primary {
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
 }
 
 .ghost {

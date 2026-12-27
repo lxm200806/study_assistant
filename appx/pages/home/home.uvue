@@ -184,7 +184,7 @@ function errorMessage(error: unknown, fallback: string): string {
 .avatar {
   width: 44px;
   height: 44px;
-  background-color: var(--appx-ink, #1f1a14);
+  background-color: var(--appx-solid, #1f1a14);
   border-radius: 22px;
   display: flex;
   align-items: center;
@@ -194,7 +194,7 @@ function errorMessage(error: unknown, fallback: string): string {
 
 .avatar-text {
   font-size: 18px;
-  color: #f4f1ea;
+  color: var(--appx-on-solid, #f4f1ea);
   font-weight: bold;
 }
 
@@ -376,16 +376,16 @@ function errorMessage(error: unknown, fallback: string): string {
   margin-right: 10px;
   margin-bottom: 10px;
   font-size: 14px;
-  color: #555555;
+  color: var(--appx-text-2, #555555);
   border-width: 1px;
   border-style: solid;
   border-color: var(--appx-border, #e0d7cb);
 }
 
 .child-chip.active {
-  color: #ffffff;
-  background-color: var(--appx-ink, #1f1a14);
-  border-color: var(--appx-ink, #1f1a14);
+  color: var(--appx-on-solid, #ffffff);
+  background-color: var(--appx-solid, #1f1a14);
+  border-color: var(--appx-solid, #1f1a14);
 }
 
 .child-chip.add {

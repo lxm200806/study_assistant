@@ -232,7 +232,7 @@ function errorMessage(error: unknown, fallback: string): string {
 .chip.on,
 .book-chip.on {
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
   border-color: var(--appx-accent, #0f6e6a);
 }
 
@@ -250,8 +250,8 @@ function errorMessage(error: unknown, fallback: string): string {
 
 .tag {
   font-size: 11px;
-  color: #b45309;
-  background-color: #fff3e0;
+  color: var(--appx-warning, #b45309);
+  background-color: var(--appx-warning-soft, #fff3e0);
   border-radius: 999px;
   padding: 2px 8px;
 }
@@ -275,7 +275,7 @@ function errorMessage(error: unknown, fallback: string): string {
 }
 
 .pager-btn.disabled {
-  color: #b8b2a8;
+  color: var(--appx-text-3, #b8b2a8);
 }
 
 .pager-info {

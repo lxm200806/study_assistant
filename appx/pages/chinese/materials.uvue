@@ -239,7 +239,7 @@ function errorMessage(error: unknown, fallback: string): string {
 
 .primary {
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
 }
 
 .ghost {
@@ -274,7 +274,7 @@ function errorMessage(error: unknown, fallback: string): string {
   display: block;
   font-size: 12px;
   line-height: 1.6;
-  color: #434b65;
+  color: var(--appx-text-2, #434b65);
 }
 
 .page > .ghost {

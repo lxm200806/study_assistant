@@ -222,7 +222,7 @@ function errorMessage(error: unknown, fallback: string): string {
 
 .mode-tab.on {
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
   border-color: var(--appx-accent, #0f6e6a);
 }
 
@@ -262,7 +262,7 @@ function errorMessage(error: unknown, fallback: string): string {
   border-radius: 12px;
   font-size: 14px;
   line-height: 1.5;
-  background-color: #f1ece3;
+  background-color: var(--appx-main-bg, #f1ece3);
   color: var(--appx-ink, #1f1a14);
 }
 
@@ -281,7 +281,7 @@ function errorMessage(error: unknown, fallback: string): string {
 
 .message.user .bubble {
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
 }
 
 .composer {
@@ -302,6 +302,7 @@ function errorMessage(error: unknown, fallback: string): string {
   padding-left: 14px;
   padding-right: 14px;
   font-size: 14px;
+  color: var(--appx-ink, #1f1a14);
 }
 
 .send {
@@ -311,7 +312,7 @@ function errorMessage(error: unknown, fallback: string): string {
   margin-left: 8px;
   border-radius: 999px;
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
   font-size: 14px;
 }
 </style>

@@ -260,7 +260,7 @@ function start(mode: PracticeMode): void {
   background-color: var(--appx-surface-2, #ffffff);
   border-width: 1px;
   border-style: solid;
-  border-color: rgba(31, 26, 20, 0.1);
+  border-color: var(--appx-border, #e0d7cb);
   border-radius: 14px;
 }
 
@@ -349,13 +349,13 @@ function start(mode: PracticeMode): void {
 
 .group-divider {
   height: 1px;
-  background-color: rgba(31, 26, 20, 0.08);
+  background-color: var(--appx-line, #f0eee9);
   margin: 12px 0 2px;
 }
 
 .row-divider {
   height: 1px;
-  background-color: rgba(31, 26, 20, 0.08);
+  background-color: var(--appx-line, #f0eee9);
 }
 
 .practice-row {
@@ -414,7 +414,7 @@ function start(mode: PracticeMode): void {
 }
 
 .btn.primary {
-  background-color: var(--appx-ink, #1f1a14);
-  color: #f4f1ea;
+  background-color: var(--appx-solid, #1f1a14);
+  color: var(--appx-on-solid, #f4f1ea);
 }
 </style>

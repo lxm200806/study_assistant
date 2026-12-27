@@ -661,7 +661,7 @@ function unknownMessage(error: unknown): string | undefined {
   line-height: 46px;
   border-radius: 999px;
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
   font-size: 16px;
 }
 
@@ -684,7 +684,7 @@ function unknownMessage(error: unknown): string | undefined {
 
 .progress-track {
   height: 6px;
-  background-color: #e7dfd2;
+  background-color: var(--appx-track, #e7dfd2);
 }
 
 .progress-fill {

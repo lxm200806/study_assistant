@@ -249,7 +249,7 @@ function errorMessage(error: unknown, fallback: string): string {
 
 .chip.on {
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
 }
 
 .point-title {
@@ -273,7 +273,7 @@ function errorMessage(error: unknown, fallback: string): string {
 }
 
 .pager-btn.disabled {
-  color: #b8b2a8;
+  color: var(--appx-text-3, #b8b2a8);
 }
 
 .pager-info {

@@ -193,7 +193,7 @@ onShow(async () => {
 
 .cat-on {
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
   border-color: var(--appx-accent, #0f6e6a);
 }
 
@@ -210,6 +210,7 @@ onShow(async () => {
   padding-left: 12px;
   padding-right: 12px;
   font-size: 15px;
+  color: var(--appx-ink, #1f1a14);
 }
 
 .area {
@@ -225,7 +226,7 @@ onShow(async () => {
   border-radius: 999px;
   font-size: 15px;
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
 }
 
 .section-title {

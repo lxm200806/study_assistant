@@ -399,7 +399,7 @@ function errorMessage(error: unknown, fallback: string): string {
   padding: 7px 16px;
   border-radius: 999px;
   background-color: var(--appx-surface-2, #ffffff);
-  color: #555555;
+  color: var(--appx-text-2, #555555);
   font-size: 14px;
   margin-right: 8px;
   margin-bottom: 8px;
@@ -426,7 +426,7 @@ function errorMessage(error: unknown, fallback: string): string {
 
 .start {
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
 }
 
 .ghost {
@@ -443,7 +443,7 @@ function errorMessage(error: unknown, fallback: string): string {
 
 .progress-track {
   height: 6px;
-  background-color: #e7dfd2;
+  background-color: var(--appx-track, #e7dfd2);
 }
 
 .progress-fill {
@@ -490,9 +490,9 @@ function errorMessage(error: unknown, fallback: string): string {
 }
 
 .mode-btn.on {
-  background-color: var(--appx-ink, #1f1a14);
-  color: #f4f1ea;
-  border-color: var(--appx-ink, #1f1a14);
+  background-color: var(--appx-solid, #1f1a14);
+  color: var(--appx-on-solid, #f4f1ea);
+  border-color: var(--appx-solid, #1f1a14);
 }
 
 .word-card {
@@ -561,7 +561,7 @@ function errorMessage(error: unknown, fallback: string): string {
 }
 
 .assess-card {
-  background-color: #eef2ff;
+  background-color: var(--appx-accent-soft, #eef2ff);
   border-radius: 12px;
   padding: 12px;
   margin-top: 10px;
@@ -612,8 +612,8 @@ function errorMessage(error: unknown, fallback: string): string {
 }
 
 .weak {
-  background-color: #fff3e0;
-  color: #b45309;
+  background-color: var(--appx-warning-soft, #fff3e0);
+  color: var(--appx-warning, #b45309);
 }
 
 .done {

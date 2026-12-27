@@ -38,6 +38,7 @@ const announcement = ref('')
 const featureFlags = ref<Record<string, boolean>>({})
 const newFlagKey = ref('')
 const error = ref('')
+const loadError = ref('')
 const notice = ref('')
 const busy = ref(false)
 const alertBusy = ref(false)
@@ -110,7 +111,11 @@ async function loadTwoFactorStatus() {
     const data = await api<{ isAdmin: boolean; enabled: boolean }>('/api/auth/2fa/status')
     twoFactorEnabled.value = Boolean(data.enabled)
   } catch (err) {
-    fail(err)
+    if (err instanceof AdminAuthError) {
+      emit('logout')
+      return
+    }
+    twoFactorError.value = err instanceof Error ? err.message : '加载两步验证状态失败'
   }
 }
 
@@ -191,11 +196,16 @@ async function disableTwoFactor() {
 
 async function loadSettings() {
   error.value = ''
+  loadError.value = ''
   try {
     const data = await api<SettingsResponse>('/api/admin/settings')
     applySettings(data)
   } catch (err) {
-    fail(err)
+    if (err instanceof AdminAuthError) {
+      emit('logout')
+      return
+    }
+    loadError.value = err instanceof Error ? err.message : '加载配置失败'
   }
 }
 
@@ -303,6 +313,7 @@ onMounted(() => {
 </script>
 
 <template>
+  <p v-if="loadError" class="error">配置加载失败：{{ loadError }}。为避免覆盖现有配置，请刷新页面重试。</p>
   <section>
     <h2>班级基础设置</h2>
     <label>额外知豆（非会员班级成员每天在 50 基础上额外获得）
@@ -443,7 +454,7 @@ onMounted(() => {
   </section>
 
   <div v-if="canEdit" class="actions">
-    <button type="button" :disabled="busy" @click="saveSettings">保存配置</button>
+    <button type="button" :disabled="busy || Boolean(loadError)" @click="saveSettings">保存配置</button>
   </div>
   <p v-else class="muted">当前角色只读，保存配置需要超级管理员或运营角色。</p>
   <p v-if="notice" class="muted">{{ notice }}</p>

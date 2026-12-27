@@ -1061,7 +1061,7 @@ function errorMessage(error: unknown, fallback: string): string {
   padding: 7px 16px;
   border-radius: 999px;
   background-color: var(--appx-surface-2, #ffffff);
-  color: #555555;
+  color: var(--appx-text-2, #555555);
   font-size: 14px;
   margin-right: 8px;
   margin-bottom: 8px;
@@ -1096,7 +1096,7 @@ function errorMessage(error: unknown, fallback: string): string {
 
 .start {
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
 }
 
 .ghost {
@@ -1113,7 +1113,7 @@ function errorMessage(error: unknown, fallback: string): string {
 
 .progress-track {
   height: 6px;
-  background-color: #e7dfd2;
+  background-color: var(--appx-track, #e7dfd2);
 }
 
 .progress-fill {
@@ -1287,8 +1287,8 @@ function errorMessage(error: unknown, fallback: string): string {
   margin-top: 12px;
   line-height: 42px;
   border-radius: 999px;
-  background-color: var(--appx-ink, #1f1a14);
-  color: #f4f1ea;
+  background-color: var(--appx-solid, #1f1a14);
+  color: var(--appx-on-solid, #f4f1ea);
   font-size: 15px;
 }
 
@@ -1423,25 +1423,25 @@ function errorMessage(error: unknown, fallback: string): string {
 .rail-tab {
   padding: 6px 12px;
   font-size: 14px;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .rail-tab.is-on {
-  color: #1f1a14;
+  color: var(--appx-ink, #1f1a14);
 }
 
 .rail-tab.is-current {
-  color: #0f6e6a;
+  color: var(--appx-accent, #0f6e6a);
   font-weight: bold;
 }
 
 .rail-tab.is-disabled {
-  color: #c8c0b6;
+  color: var(--appx-text-3, #c8c0b6);
 }
 
 .rail-gap {
   padding: 0 4px;
-  color: #d0c8bc;
+  color: var(--appx-text-3, #d0c8bc);
 }
 
 .word-prompt {
@@ -1478,28 +1478,28 @@ function errorMessage(error: unknown, fallback: string): string {
 }
 
 .prompt-meaning {
-  height: 46px;
+  min-height: 46px;
 }
 
 .meaning-line {
   font-size: 16px;
   line-height: 1.35;
-  color: #0f6e6a;
+  color: var(--appx-accent, #0f6e6a);
   text-align: center;
 }
 
 .prompt-english {
-  height: 34px;
+  min-height: 34px;
 }
 
 .prompt-english-text {
   font-size: 13px;
-  color: #6d645b;
+  color: var(--appx-text-2, #6d645b);
   text-align: center;
 }
 
 .prompt-phonetic {
-  height: 30px;
+  min-height: 30px;
 }
 
 .prompt-word {
@@ -1513,14 +1513,14 @@ function errorMessage(error: unknown, fallback: string): string {
 
 .listen-copy {
   font-size: 14px;
-  color: #0f6e6a;
+  color: var(--appx-accent, #0f6e6a);
 }
 
 .esc-hint {
   display: block;
   margin-top: 10px;
   font-size: 13px;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
   text-align: center;
 }
 
@@ -1538,6 +1538,9 @@ function errorMessage(error: unknown, fallback: string): string {
 }
 
 .settings-panel {
+  max-height: calc(100vh - 24px);
+  overflow-y: auto;
+  box-sizing: border-box;
   background-color: var(--appx-surface, #fffdf8);
   border-radius: 20px 20px 0 0;
   padding: 20px 20px 28px;
@@ -1554,13 +1557,13 @@ function errorMessage(error: unknown, fallback: string): string {
 .settings-title {
   font-size: 18px;
   font-weight: bold;
-  color: #1f1a14;
+  color: var(--appx-ink, #1f1a14);
 }
 
 .settings-close {
   font-size: 24px;
   line-height: 24px;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
   padding: 0 6px;
 }
 
@@ -1584,7 +1587,7 @@ function errorMessage(error: unknown, fallback: string): string {
   display: block;
   font-size: 15px;
   font-weight: bold;
-  color: #1f1a14;
+  color: var(--appx-ink, #1f1a14);
 }
 
 .settings-desc {
@@ -1592,7 +1595,7 @@ function errorMessage(error: unknown, fallback: string): string {
   margin-top: 4px;
   font-size: 12px;
   line-height: 1.4;
-  color: #8a8175;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .toggle {
@@ -1600,7 +1603,7 @@ function errorMessage(error: unknown, fallback: string): string {
   height: 26px;
   padding: 2px;
   border-radius: 13px;
-  background-color: #d8d0c4;
+  background-color: var(--appx-border-strong, #d8d0c4);
 }
 
 .toggle.on {
@@ -1611,7 +1614,7 @@ function errorMessage(error: unknown, fallback: string): string {
   width: 22px;
   height: 22px;
   border-radius: 11px;
-  background-color: #ffffff;
+  background-color: var(--appx-surface-2, #ffffff);
 }
 
 .toggle-thumb.on {

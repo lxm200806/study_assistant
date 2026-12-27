@@ -15,7 +15,21 @@ export interface AppxTheme {
   text3: string
   accent: string
   accentSoft: string
+  onAccent: string
+  onAccentSoft: string
+  line: string
+  track: string
   border: string
+  borderStrong: string
+  solid: string
+  onSolid: string
+  danger: string
+  dangerSoft: string
+  warning: string
+  warningSoft: string
+  success: string
+  highlight: string
+  syllableColors: string[]
   navBg: string
   navFront: '#000000' | '#ffffff'
 }
@@ -36,7 +50,21 @@ export const APPX_THEMES: AppxTheme[] = [
     text3: '#8a8175',
     accent: '#0f6e6a',
     accentSoft: '#e7f3ef',
+    onAccent: '#ffffff',
+    onAccentSoft: '#d9ece8',
+    line: '#f0eee9',
+    track: '#efe7da',
     border: '#e0d7cb',
+    borderStrong: 'rgba(31, 26, 20, 0.14)',
+    solid: '#1f1a14',
+    onSolid: '#f4f1ea',
+    danger: '#b91c1c',
+    dangerSoft: '#fdecec',
+    warning: '#b45309',
+    warningSoft: '#fff3e0',
+    success: '#16a34a',
+    highlight: '#fff1c9',
+    syllableColors: ['#1d4ed8', '#c2410c', '#0f6e6a', '#7c3aed', '#be185d', '#0e7490'],
     navBg: '#f4f1ea',
     navFront: '#000000'
   },
@@ -53,7 +81,21 @@ export const APPX_THEMES: AppxTheme[] = [
     text3: '#6b7280',
     accent: '#0f6e6a',
     accentSoft: '#e7f3ef',
+    onAccent: '#ffffff',
+    onAccentSoft: '#d9ece8',
+    line: '#e5e7eb',
+    track: '#e5e7eb',
     border: '#d1d5db',
+    borderStrong: 'rgba(31, 41, 55, 0.14)',
+    solid: '#1f2937',
+    onSolid: '#f9fafb',
+    danger: '#b91c1c',
+    dangerSoft: '#fee2e2',
+    warning: '#b45309',
+    warningSoft: '#fef3c7',
+    success: '#16a34a',
+    highlight: '#fef3c7',
+    syllableColors: ['#1d4ed8', '#c2410c', '#0f6e6a', '#7c3aed', '#be185d', '#0e7490'],
     navBg: '#f3f4f6',
     navFront: '#000000'
   },
@@ -68,9 +110,23 @@ export const APPX_THEMES: AppxTheme[] = [
     ink: '#e2e5ea',
     text2: '#a8b0ba',
     text3: '#7d8692',
-    accent: '#6b9f97',
+    accent: '#7cc2b8',
     accentSoft: '#334842',
+    onAccent: '#12201c',
+    onAccentSoft: '#1b2a26',
+    line: 'rgba(255, 255, 255, 0.08)',
+    track: '#2f3640',
     border: 'rgba(255, 255, 255, 0.14)',
+    borderStrong: 'rgba(255, 255, 255, 0.22)',
+    solid: '#c5cbd3',
+    onSolid: '#2c323a',
+    danger: '#f08a8a',
+    dangerSoft: '#4a3532',
+    warning: '#e5ab67',
+    warningSoft: '#473b2c',
+    success: '#7dd3a8',
+    highlight: '#4a4128',
+    syllableColors: ['#8ab4ff', '#fdba74', '#6fd3c7', '#c4b5fd', '#f9a8d4', '#67e8f9'],
     navBg: '#2c323a',
     navFront: '#ffffff'
   },
@@ -85,9 +141,23 @@ export const APPX_THEMES: AppxTheme[] = [
     ink: '#e4eeea',
     text2: '#a8b8b2',
     text3: '#7d9088',
-    accent: '#6b9f97',
+    accent: '#7cc2b8',
     accentSoft: '#2a403c',
+    onAccent: '#12201c',
+    onAccentSoft: '#1b2a26',
+    line: 'rgba(255, 255, 255, 0.08)',
+    track: '#253430',
     border: 'rgba(255, 255, 255, 0.14)',
+    borderStrong: 'rgba(255, 255, 255, 0.22)',
+    solid: '#c9d8d3',
+    onSolid: '#1e2a27',
+    danger: '#f09a96',
+    dangerSoft: '#47312e',
+    warning: '#e2b071',
+    warningSoft: '#443a2b',
+    success: '#82d2ab',
+    highlight: '#454225',
+    syllableColors: ['#8ab4ff', '#fdba74', '#6fd3c7', '#c4b5fd', '#f9a8d4', '#67e8f9'],
     navBg: '#1e2a27',
     navFront: '#ffffff'
   }
@@ -107,7 +177,7 @@ export function storedThemeId(): string {
 
 export function applyTheme(theme: AppxTheme): void {
   uni.setStorageSync(STORAGE_KEY, theme.id)
-  setRootCssVariables({
+  const vars: Record<string, string> = {
     '--appx-main-bg': theme.mainBg,
     '--appx-surface': theme.surface,
     '--appx-surface-2': theme.surface2,
@@ -116,8 +186,25 @@ export function applyTheme(theme: AppxTheme): void {
     '--appx-text-3': theme.text3,
     '--appx-accent': theme.accent,
     '--appx-accent-soft': theme.accentSoft,
-    '--appx-border': theme.border
-  })
+    '--appx-on-accent': theme.onAccent,
+    '--appx-on-accent-soft': theme.onAccentSoft,
+    '--appx-line': theme.line,
+    '--appx-track': theme.track,
+    '--appx-border': theme.border,
+    '--appx-border-strong': theme.borderStrong,
+    '--appx-solid': theme.solid,
+    '--appx-on-solid': theme.onSolid,
+    '--appx-danger': theme.danger,
+    '--appx-danger-soft': theme.dangerSoft,
+    '--appx-warning': theme.warning,
+    '--appx-warning-soft': theme.warningSoft,
+    '--appx-success': theme.success,
+    '--appx-highlight': theme.highlight
+  }
+  for (let i = 0; i < theme.syllableColors.length; i++) {
+    vars['--appx-syllable-' + i] = theme.syllableColors[i]
+  }
+  setRootCssVariables(vars)
   try {
     uni.setNavigationBarColor({
       frontColor: theme.navFront,

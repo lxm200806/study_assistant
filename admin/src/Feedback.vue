@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, onMounted, ref } from 'vue'
+import { computed, nextTick, onMounted, ref } from 'vue'
 import { AdminAuthError, api } from './api'
 import { canManageFeedback, normalizeRole, type AdminRole } from './roles'
 
@@ -61,6 +61,7 @@ const loading = ref(false)
 const error = ref('')
 const notice = ref('')
 const selected = ref<FeedbackRow | null>(null)
+const detailRef = ref<HTMLElement | null>(null)
 const editStatus = ref('open')
 const editNote = ref('')
 const saving = ref(false)
@@ -128,7 +129,14 @@ function selectRow(row: FeedbackRow) {
   selected.value = row
   editStatus.value = row.status
   editNote.value = row.adminNote || ''
+}
+
+function pickRow(row: FeedbackRow) {
   notice.value = ''
+  selectRow(row)
+  void nextTick(() => {
+    detailRef.value?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  })
 }
 
 async function saveSelected() {
@@ -209,7 +217,7 @@ onMounted(() => {
             :key="row.id"
             class="clickable-row"
             :class="{ selected: selected?.id === row.id }"
-            @click="selectRow(row)"
+            @click="pickRow(row)"
           >
             <td>{{ when(row.createdAt) }}</td>
             <td>
@@ -236,7 +244,7 @@ onMounted(() => {
     </div>
   </section>
 
-  <section v-if="selected">
+  <section v-if="selected" ref="detailRef">
     <div class="detail-head">
       <div>
         <h2>反馈详情</h2>

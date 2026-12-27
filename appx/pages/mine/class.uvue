@@ -303,6 +303,7 @@ onShow(async () => {
   border-radius: 12px;
   padding-left: 12px;
   font-size: 16px;
+  color: var(--appx-ink, #1f1a14);
 }
 
 .primary {
@@ -312,7 +313,7 @@ onShow(async () => {
   border-radius: 999px;
   font-size: 15px;
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
 }
 
 .item {

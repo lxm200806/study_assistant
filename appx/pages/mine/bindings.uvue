@@ -605,7 +605,7 @@ onUnmounted(() => {
   border-radius: 12px;
   font-size: 14px;
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
 }
 
 .primary,
@@ -619,7 +619,7 @@ onUnmounted(() => {
 
 .primary {
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
 }
 
 .ghost {
@@ -661,9 +661,13 @@ onUnmounted(() => {
   flex-direction: column;
   justify-content: center;
   padding: 20px;
+  box-sizing: border-box;
 }
 
 .modal {
+  max-height: calc(100vh - 40px);
+  overflow-y: auto;
+  box-sizing: border-box;
   background-color: var(--appx-surface, #fffdf8);
   border-radius: 16px;
   padding: 18px 16px;

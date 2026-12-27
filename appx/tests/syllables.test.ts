@@ -32,7 +32,7 @@ describe('syllable display helpers', () => {
   })
 
   it('cycles through the syllable color palette', () => {
-    expect(syllableColor(0)).toBe('#1d4ed8')
+    expect(syllableColor(0)).toBe('var(--appx-syllable-0, #1d4ed8)')
     expect(syllableColor(1)).not.toBe(syllableColor(0))
     expect(syllableColor(6)).toBe(syllableColor(0))
   })

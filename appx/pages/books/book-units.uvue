@@ -591,7 +591,7 @@ onUnload(() => {
 
 .primary {
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
 }
 
 .ghost {
@@ -733,7 +733,7 @@ onUnload(() => {
 }
 
 .word-syllable.is-letter-on {
-  background-color: #ffe9a8;
+  background-color: var(--appx-highlight, #ffe9a8);
   text-decoration-line: underline;
 }
 

@@ -340,7 +340,7 @@ onShow(async () => {
 }
 
 .bar.score {
-  background-color: var(--appx-ink, #1f1a14);
+  background-color: var(--appx-solid, #1f1a14);
 }
 
 .bar.time {

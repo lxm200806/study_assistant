@@ -1030,7 +1030,7 @@ function errorMessage(error: unknown, fallback: string): string {
   padding: 7px 16px;
   border-radius: 999px;
   background-color: var(--appx-surface-2, #ffffff);
-  color: #555555;
+  color: var(--appx-text-2, #555555);
   font-size: 14px;
   margin-right: 8px;
   margin-bottom: 8px;
@@ -1060,7 +1060,7 @@ function errorMessage(error: unknown, fallback: string): string {
   line-height: 46px;
   border-radius: 999px;
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
   font-size: 16px;
 }
 
@@ -1083,7 +1083,7 @@ function errorMessage(error: unknown, fallback: string): string {
 
 .progress-track {
   height: 6px;
-  background-color: #e7dfd2;
+  background-color: var(--appx-track, #e7dfd2);
 }
 
 .progress-fill {
@@ -1130,6 +1130,9 @@ function errorMessage(error: unknown, fallback: string): string {
 }
 
 .settings-panel {
+  max-height: calc(100vh - 24px);
+  overflow-y: auto;
+  box-sizing: border-box;
   background-color: var(--appx-surface, #fffdf8);
   border-radius: 20px 20px 0 0;
   padding: 20px 20px 28px;
@@ -1192,7 +1195,7 @@ function errorMessage(error: unknown, fallback: string): string {
   height: 26px;
   padding: 2px;
   border-radius: 13px;
-  background-color: #d8d0c4;
+  background-color: var(--appx-border-strong, #d8d0c4);
   box-sizing: border-box;
 }
 
@@ -1204,7 +1207,7 @@ function errorMessage(error: unknown, fallback: string): string {
   width: 22px;
   height: 22px;
   border-radius: 11px;
-  background-color: #ffffff;
+  background-color: var(--appx-surface-2, #ffffff);
 }
 
 .toggle-thumb.on {
@@ -1480,12 +1483,12 @@ function errorMessage(error: unknown, fallback: string): string {
   margin: 0 4px;
   padding: 4px 10px;
   border-radius: 8px;
-  background-color: #f6f1e8;
+  background-color: var(--appx-main-bg, #f6f1e8);
   font-size: 18px;
 }
 
 .ipa-box.is-on {
-  background-color: #fff4cc;
+  background-color: var(--appx-highlight, #fff4cc);
 }
 
 .ipa-box.is-dim {
@@ -1524,7 +1527,7 @@ function errorMessage(error: unknown, fallback: string): string {
 .study-btn.solid {
   margin-left: 10px;
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
 }
 
 .study-btn.plain {
@@ -1678,8 +1681,8 @@ function errorMessage(error: unknown, fallback: string): string {
   width: 100%;
   line-height: 42px;
   border-radius: 999px;
-  background-color: var(--appx-ink, #1f1a14);
-  color: #f4f1ea;
+  background-color: var(--appx-solid, #1f1a14);
+  color: var(--appx-on-solid, #f4f1ea);
 }
 
 .done {

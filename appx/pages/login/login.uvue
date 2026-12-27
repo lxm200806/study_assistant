@@ -321,7 +321,7 @@ function showRegister(): void {
 .start {
   margin-top: 12px;
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
 }
 
 .hint {
@@ -394,7 +394,7 @@ function showRegister(): void {
   border-radius: 12px;
   font-size: 14px;
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
 }
 
 .login-hint {

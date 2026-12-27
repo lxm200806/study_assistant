@@ -325,6 +325,8 @@ function errorMessage(error: unknown, fallback: string): string {
 }
 
 .title {
+  flex: 1;
+  min-width: 0;
   display: block;
   margin-top: 8px;
   font-size: 40px;
@@ -339,7 +341,10 @@ function errorMessage(error: unknown, fallback: string): string {
 }
 
 .title-link {
+  flex-shrink: 0;
+  white-space: nowrap;
   margin-top: 8px;
+  margin-left: 12px;
   color: var(--appx-accent, #0f6e6a);
   font-size: 14px;
 }
@@ -429,7 +434,7 @@ function errorMessage(error: unknown, fallback: string): string {
 
 .btn-primary {
   background-color: var(--appx-accent, #0f6e6a);
-  color: #ffffff;
+  color: var(--appx-on-accent, #ffffff);
   border-radius: 999px;
   line-height: 42px;
   font-size: 15px;

@@ -108,6 +108,7 @@ const capacity = ref(0)
 const vipMonthQuota = ref(0)
 const vipYearQuota = ref(0)
 const error = ref('')
+const capacityError = ref('')
 const notice = ref('')
 const busy = ref(false)
 
@@ -148,6 +149,14 @@ function fail(err: unknown) {
   error.value = err instanceof Error ? err.message : '请求失败'
 }
 
+function failCapacity(err: unknown) {
+  if (err instanceof AdminAuthError) {
+    emit('logout')
+    return
+  }
+  capacityError.value = err instanceof Error ? err.message : '请求失败'
+}
+
 async function loadCapacityTiers() {
   try {
     const data = await api<{ classCapacityPrices: CapacityTier[] }>('/api/admin/settings')
@@ -159,7 +168,7 @@ async function loadCapacityTiers() {
       newMembers.value = capacityTiers.value[0].members
     }
   } catch (err) {
-    fail(err)
+    failCapacity(err)
   }
 }
 
@@ -168,21 +177,21 @@ async function loadCapacityCodes() {
     const data = await api<{ items: AdminCapacityCodeRow[] }>('/api/admin/class-capacity-codes')
     capacityCodes.value = data.items || []
   } catch (err) {
-    fail(err)
+    failCapacity(err)
   }
 }
 
 async function generateCapacityCode() {
-  error.value = ''
+  capacityError.value = ''
   notice.value = ''
   generatedCode.value = ''
   if (!newGroupId.value) {
-    error.value = '请选择班级'
+    capacityError.value = '请选择班级'
     return
   }
   const members = Number(newMembers.value)
   if (!Number.isInteger(members) || members <= 0) {
-    error.value = '请选择扩容档位'
+    capacityError.value = '请选择扩容档位'
     return
   }
   busy.value = true
@@ -195,12 +204,11 @@ async function generateCapacityCode() {
       }
     )
     generatedCode.value = data.code
-    notice.value = `已生成班级扩容码（+${data.members} 人），已绑定所选班级`
     await loadCapacityCodes()
     if (detail.value?.group.id === newGroupId.value) await openGroup(newGroupId.value)
     await searchGroups()
   } catch (err) {
-    fail(err)
+    failCapacity(err)
   } finally {
     busy.value = false
   }
@@ -236,6 +244,7 @@ async function saveQuota() {
   busy.value = true
   error.value = ''
   notice.value = ''
+  generatedCode.value = ''
   try {
     await api(`/api/admin/classes/${detail.value.group.id}`, {
       method: 'PATCH',
@@ -290,14 +299,15 @@ onMounted(() => {
         <button type="submit" :disabled="busy">生成扩容码</button>
       </div>
     </form>
+    <p v-if="capacityError" class="error">{{ capacityError }}</p>
     <p v-if="generatedCode" class="muted">
       已生成扩容码：<strong>{{ generatedCode }}</strong>（发给所选班级的群主兑换）
     </p>
-    <p v-if="notice && !generatedCode" class="muted">{{ notice }}</p>
+    <p v-if="notice" class="notice">{{ notice }}</p>
 
     <h2 style="margin-top: 1.2rem">扩容码记录</h2>
     <p v-if="!capacityCodes.length" class="muted">还没有生成扩容码</p>
-    <div v-for="row in capacityCodes" :key="row.id" class="entry">
+    <div v-for="row in capacityCodes" :key="row.id" class="entry entry-4">
       <span>{{ row.code }} · +{{ row.members }} 人</span>
       <span>{{ codeStatus(row.status) }}</span>
       <span>{{ row.groupName }} · {{ row.ownerUsername }}</span>
@@ -344,7 +354,7 @@ onMounted(() => {
 
     <h2 style="margin-top: 1.2rem">成员</h2>
     <p v-if="!detail.members.length" class="muted">还没有成员</p>
-    <div v-for="member in detail.members" :key="member.id" class="entry">
+    <div v-for="member in detail.members" :key="member.id" class="entry entry-3">
       <span>{{ member.username }} · {{ member.displayName }}</span>
       <span>{{ member.vipActive ? 'VIP 至 ' + when(member.vipExpiresAt) : '未开通 VIP' }}</span>
       <span>加入 {{ when(member.joinedAt) }}</span>
@@ -352,7 +362,7 @@ onMounted(() => {
 
     <h2 style="margin-top: 1.2rem">激活码</h2>
     <p v-if="!detail.codes.length" class="muted">还没有激活码</p>
-    <div v-for="code in detail.codes" :key="code.id" class="entry">
+    <div v-for="code in detail.codes" :key="code.id" class="entry entry-3">
       <span>{{ code.code }} · {{ code.memberUsername }} · {{ code.days === 365 ? '年卡' : code.days === 30 ? '月卡' : code.days + ' 天' }}</span>
       <span>{{ codeStatus(code.status) }}</span>
       <span>{{ when(code.createdAt) }}</span>
@@ -360,7 +370,7 @@ onMounted(() => {
 
     <h2 style="margin-top: 1.2rem">班级VIP团购包购买记录</h2>
     <p v-if="!(detail.vipCodeOrders || []).length" class="muted">还没有团购包订单</p>
-    <div v-for="order in detail.vipCodeOrders || []" :key="order.id" class="entry">
+    <div v-for="order in detail.vipCodeOrders || []" :key="order.id" class="entry entry-3">
       <span>{{ order.type === 'year' ? '年卡' : '月卡' }} · {{ order.quantity }}人团购包 · {{ yuanText(order.amountCents) }} 元</span>
       <span>{{ orderStatusText(order.status) }}</span>
       <span>{{ when(order.paidAt || order.createdAt) }}</span>
@@ -368,7 +378,7 @@ onMounted(() => {
 
     <h2 style="margin-top: 1.2rem">扩容记录</h2>
     <p v-if="!(detail.capacityOrders || []).length" class="muted">还没有扩容订单</p>
-    <div v-for="order in detail.capacityOrders || []" :key="order.id" class="entry">
+    <div v-for="order in detail.capacityOrders || []" :key="order.id" class="entry entry-3">
       <span>+{{ order.members }} 人 · 购买 · {{ yuanText(order.amountCents) }} 元</span>
       <span>{{ orderStatusText(order.status) }}</span>
       <span>{{ when(order.paidAt || order.createdAt) }}</span>
@@ -376,7 +386,7 @@ onMounted(() => {
 
     <h2 style="margin-top: 1.2rem">扩容码记录</h2>
     <p v-if="!(detail.capacityCodes || []).length" class="muted">这个班级还没有扩容码</p>
-    <div v-for="row in detail.capacityCodes || []" :key="row.id" class="entry">
+    <div v-for="row in detail.capacityCodes || []" :key="row.id" class="entry entry-3">
       <span>{{ row.code }} · +{{ row.members }} 人</span>
       <span>{{ codeStatus(row.status) }}</span>
       <span>{{ when(row.redeemedAt || row.createdAt) }}</span>

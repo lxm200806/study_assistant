@@ -158,6 +158,19 @@ const snapshotPermissions = computed(() => {
 
 const subTotalPages = computed(() => Math.max(1, Math.ceil(subTotal.value / 20)))
 
+function subStatusLabel(status: string) {
+  if (status === 'active') return '生效中'
+  if (status === 'expired') return '已过期'
+  if (status === 'canceled') return '已取消'
+  return status
+}
+
+function subStatusClass(status: string) {
+  if (status === 'active') return 'ok'
+  if (status === 'expired') return 'warn'
+  return ''
+}
+
 function when(value?: string | null) {
   if (!value) return '—'
   const date = new Date(value)
@@ -450,8 +463,7 @@ onMounted(() => {
         <button type="button" :class="{ ghost: activeTab !== 'plans' }" @click="switchTab('plans')">套餐管理</button>
       </div>
     </div>
-    <p class="error">{{ error }}</p>
-    <p v-if="notice" class="notice">{{ notice }}</p>
+    <div v-if="error || notice" class="ops-toast" :class="{ isError: Boolean(error) }">{{ error || notice }}</div>
     <p v-if="!canManage" class="muted small">当前角色仅可查看；权益发放 / 撤销 / 套餐修改需要超级管理员或运营角色。</p>
 
     <template v-if="activeTab === 'subs'">
@@ -500,7 +512,7 @@ onMounted(() => {
                 <span>{{ row.planName }}</span>
                 <span class="muted small"><code>{{ row.planCode }}</code> · {{ row.subject }} / {{ row.kind }}</span>
               </td>
-              <td><span class="tag" :class="row.status === 'active' ? 'ok' : ''">{{ row.status }}</span></td>
+              <td><span class="tag" :class="subStatusClass(row.status)">{{ subStatusLabel(row.status) }}</span></td>
               <td>{{ row.source }}</td>
               <td>{{ when(row.startsAt) }}</td>
               <td>{{ when(row.endsAt) }}</td>
@@ -725,3 +737,20 @@ onMounted(() => {
     </template>
   </section>
 </template>
+
+<style scoped>
+.ops-toast {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 60;
+  max-width: min(28rem, calc(100vw - 2rem));
+  padding: 0.55rem 0.8rem;
+  border-radius: 10px;
+  background: #e4f5ec;
+  color: #0d7a45;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.18);
+  font-size: 0.92rem;
+}
+.ops-toast.isError { background: #fde8e8; color: #b42318; }
+</style>
