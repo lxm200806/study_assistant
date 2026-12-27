@@ -6,9 +6,9 @@
 
     <!-- 开始页：模式 + 出题方式 -->
     <view v-else-if="phase === 'setup'" class="setup">
-      <text class="eyebrow">词汇量测试 · VST</text>
+      <text class="eyebrow">词汇量测试</text>
       <text class="setup-title">你认识多少英语单词？</text>
-      <text class="lede">从 1.2 万词库按 5 个难度带抽题，四选一选中文义，测完给出词汇量估分和分带报告。</text>
+      <text class="lede">从 1.2 万词库中按 5 个难度抽题，四选一选出中文意思，测完给出词汇量估分和难度分析。</text>
 
       <text class="field-label">测试模式</text>
       <view class="choice-row">
@@ -18,7 +18,7 @@
         </view>
         <view :class="['choice', mode === 'reading' ? 'on' : '']" @tap="pickMode('reading')">
           <text class="choice-name">阅读词汇</text>
-          <text class="choice-desc">看单词选意思，无声模式</text>
+          <text class="choice-desc">看单词选意思，不播放发音</text>
         </view>
       </view>
 
@@ -26,11 +26,11 @@
       <view class="choice-row">
         <view :class="['choice', flow === 'classic' ? 'on' : '']" @tap="pickFlow('classic')">
           <text class="choice-name">经典 40 题</text>
-          <text class="choice-desc">每带 8 题，固定题量测得稳</text>
+          <text class="choice-desc">每个难度 8 题，固定题量更稳定</text>
         </view>
         <view :class="['choice', flow === 'cat' ? 'on' : '']" @tap="pickFlow('cat')">
-          <text class="choice-name">自适应 CAT</text>
-          <text class="choice-desc">答对升带答错降带，连错 2 题或满 30 题结束</text>
+          <text class="choice-name">自适应测试</text>
+          <text class="choice-desc">答对提高难度、答错降低难度，连错 2 题或答满 30 题结束</text>
         </view>
       </view>
 
@@ -54,7 +54,7 @@
           </view>
           <text class="history-time">{{ historyTime(item) }}</text>
         </view>
-        <text class="history-hint">点一条记录可回看分带报告</text>
+        <text class="history-hint">点击记录可回看各难度表现</text>
       </view>
     </view>
 
@@ -67,7 +67,7 @@
         <view class="topbar">
           <text class="top-meta">{{ modeLabel }} · 第 {{ position }}/{{ totalLabel }} 题</text>
           <view class="topbar-right">
-            <text v-if="activeFlow === 'cat'" class="band-chip">难度带 {{ currentBand }}</text>
+            <text v-if="activeFlow === 'cat'" class="band-chip">难度档 {{ currentBand }}</text>
             <text class="top-link" @tap="confirmRestart">重选</text>
             <text class="top-link" @tap="exitQuiz">退出</text>
           </view>
@@ -120,9 +120,9 @@
       </text>
 
       <view class="band-card">
-        <text class="band-title">分带表现</text>
+        <text class="band-title">各难度表现</text>
         <view v-for="row in bandRows" :key="row.band" class="band-row">
-          <text class="band-name">带 {{ row.band }}</text>
+          <text class="band-name">难度 {{ row.band }}</text>
           <view class="band-bar-track">
             <view class="band-bar-fill" :style="{ width: row.pct + '%' }" />
           </view>
@@ -137,7 +137,7 @@
             <text class="wrong-word">{{ row.word }}</text>
             <text class="wrong-meaning">{{ row.meaning }}</text>
           </view>
-          <text class="wrong-band">带 {{ row.band }}</text>
+          <text class="wrong-band">难度 {{ row.band }}</text>
         </view>
       </view>
       <text v-else class="all-right">全部答对，没有错题。</text>
@@ -387,9 +387,9 @@ async function viewHistory(id: string): Promise<void> {
       applySession(res.data)
       return
     }
-    uni.showToast({ title: errorMessage(res.error, '读取记录失败'), icon: 'none' })
+    uni.showToast({ title: errorMessage(res.error, '加载记录失败'), icon: 'none' })
   } catch (error) {
-    uni.showToast({ title: errorMessage(unknownMessage(error), '读取记录失败'), icon: 'none' })
+    uni.showToast({ title: errorMessage(unknownMessage(error), '加载记录失败'), icon: 'none' })
   }
 }
 
@@ -442,7 +442,7 @@ async function selectOption(index: number): Promise<void> {
     const res = await vstAPI.answer(s.id, { index: q.index, optionIndex: index })
     if (res.success !== true || res.data == null) {
       // 409（进度不一致/会话已结束）→ 提示重进，onShow resume 会拉回权威状态
-      uni.showToast({ title: errorMessage(res.error, '提交失败，请重进页面'), icon: 'none' })
+      uni.showToast({ title: errorMessage(res.error, '提交失败，请退出后重新进入'), icon: 'none' })
       return
     }
     const r = res.data
@@ -473,7 +473,7 @@ async function selectOption(index: number): Promise<void> {
       void loadHistory()
     }
   } catch (error) {
-    uni.showToast({ title: errorMessage(unknownMessage(error), '提交失败，请重进页面'), icon: 'none' })
+    uni.showToast({ title: errorMessage(unknownMessage(error), '提交失败，请退出后重新进入'), icon: 'none' })
   } finally {
     submitting.value = false
   }
@@ -545,7 +545,7 @@ function confirmRestart(): void {
   if (submitting.value) return
   uni.showModal({
     title: '重新选择测试',
-    content: '当前测试进度将作废，确定重新开始吗？',
+    content: '当前测试进度不会保留，确定重新开始吗？',
     success: (res) => {
       if (res.confirm) void restart()
     }

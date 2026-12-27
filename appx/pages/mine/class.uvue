@@ -39,7 +39,7 @@
 
     <view class="card">
       <text class="card-title">我创建的班级</text>
-      <text v-if="!ownerEnabled" class="muted">班级群主资格由官方商务合作开通，请联系官方开启。</text>
+      <text v-if="!ownerEnabled" class="muted">如需创建班级，请联系我们开通班级群主资格。</text>
       <template v-else>
         <text class="item-meta">已创建 {{ groupUsed }} / {{ groupLimit }} 个班级</text>
         <text v-if="ownedGroups.length === 0" class="muted">还没有创建班级</text>
@@ -55,7 +55,7 @@
           <input class="field" v-model="groupName" placeholder="新班级名称" maxlength="30" />
           <button class="primary" :disabled="busy" @tap="createGroup">创建班级</button>
         </view>
-        <text v-else class="muted">班级数量已达上限，如需创建更多班级请联系官方增加额度。</text>
+        <text v-else class="muted">班级数量已达上限，如需创建更多班级请联系我们。</text>
       </template>
     </view>
   </view>

@@ -162,7 +162,7 @@ describe('wechat auth query parsing', () => {
   it('maps known oauth error codes to friendly messages', () => {
     expect(wechatAuthErrorMessage('WECHAT_OPENID_TAKEN')).toBe('该微信已绑定其他账号')
     expect(wechatAuthErrorMessage('state_invalid')).toBe('微信授权已过期，请重试')
-    expect(wechatAuthErrorMessage('not_configured')).toBe('微信授权暂未配置')
+    expect(wechatAuthErrorMessage('not_configured')).toBe('微信授权暂不可用，请稍后重试')
     expect(wechatAuthErrorMessage('')).toBe('微信授权失败，请重试')
     expect(wechatAuthErrorMessage('已取消微信授权')).toBe('已取消微信授权')
   })

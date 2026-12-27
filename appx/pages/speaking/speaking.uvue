@@ -2,7 +2,7 @@
   <view class="page">
     <view v-if="stage === 'setup'" class="setup">
       <text class="eyebrow">口语训练</text>
-      <text class="lede">听标准音，跟读并录音。有语音评估时会给出得分，否则可自评。</text>
+      <text class="lede">听标准音，跟读并录音，练完可以查看发音评分，也可以自己判断掌握情况。</text>
 
       <BookSwitcher training-type="speaking" />
 
@@ -58,12 +58,12 @@
         <text class="assess-line">正在评估发音…</text>
       </view>
       <view v-else-if="assessResult" class="assess-card">
-        <text class="assess-line">识别：{{ assessResult.transcript || '—' }}</text>
-        <text class="assess-line">得分：{{ assessResult.score }} · {{ assessResult.feedback }}</text>
+        <text class="assess-line">识别结果：{{ assessResult.transcript || '—' }}</text>
+        <text class="assess-line">发音得分：{{ assessResult.score }} · {{ assessResult.feedback }}</text>
       </view>
 
       <view v-if="hasRecording && !assessing" class="self-check">
-        <text class="check-hint">确认结果或手动调整</text>
+        <text class="check-hint">确认这次练习结果</text>
         <view class="check-btns">
           <button class="good" @tap="submitPractice(true)">练好了</button>
           <button class="weak" @tap="submitPractice(false)">还需练习</button>
@@ -77,7 +77,7 @@
       <text class="lede">{{ correctCount }}/{{ answeredCount }} 通过</text>
       <view class="summary">
         <text class="summary-item">本组 {{ words.length }} 词</text>
-        <text class="summary-item">新覆盖 {{ newlyCovered }}</text>
+        <text class="summary-item">新学 {{ newlyCovered }} 词</text>
       </view>
       <button class="start" @tap="restart">再练一组</button>
       <button class="ghost" @tap="exitToHub">返回词汇练习</button>
@@ -196,7 +196,7 @@ function playReference(): void {
   const text = referenceText.value
   if (text.length === 0) return
   if (!isTtsSupported()) {
-    uni.showToast({ title: '当前环境暂不支持发音', icon: 'none' })
+    uni.showToast({ title: '当前版本暂不支持发音', icon: 'none' })
     return
   }
   void speakTts(text).catch(() => {
@@ -225,7 +225,7 @@ function toggleRecord(): void {
       await startRecording()
       recording.value = true
     } catch (error) {
-      const message = errorMessage(error, '无法开始录音')
+      const message = errorMessage(error, '开始录音失败，请重试')
       uni.showToast({ title: message, icon: 'none' })
     }
   })()
@@ -241,7 +241,7 @@ async function runAssess(path: string): Promise<void> {
     assessResult.value = result.data ?? null
   } catch (_) {
     // Speech assessment is optional; self-rating still records progress.
-    uni.showToast({ title: '语音评估不可用，请自评', icon: 'none' })
+    uni.showToast({ title: '暂时无法评分，请自己判断是否读准', icon: 'none' })
   } finally {
     assessing.value = false
   }
@@ -262,7 +262,7 @@ function submitPractice(manualCorrect: boolean): void {
   if (correct) correctCount.value += 1
   pendingPractice.push(
     vocabStore.practiceWord(word.id, 'speaking', correct).catch(() => {
-      uni.showToast({ title: '这题记录暂未同步', icon: 'none' })
+      uni.showToast({ title: '这题记录暂未保存，请重试', icon: 'none' })
       return null
     })
   )

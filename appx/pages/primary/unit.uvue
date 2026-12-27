@@ -1,6 +1,6 @@
 <template>
   <view :class="['desk', userStore.isStudentRole ? 'appx-student-page' : '']">
-    <view v-if="book == null || unit == null" class="empty">未找到该单元</view>
+    <view v-if="book == null || unit == null" class="empty">未找到这个单元</view>
     <template v-else>
       <view class="hero">
         <view class="hero-top">
@@ -25,15 +25,15 @@
         <text class="section-title">{{ mode === 'textbook' ? '教材原文' : '自编课文' }}</text>
         <text class="section-note">
           {{ mode === 'textbook'
-            ? '教材原文暂未开放；有正文的槽位会显示在这里。'
-            : '自编口语短文，非教材原文' }}
+            ? '教材原文正在准备中，上线后会显示在这里。'
+            : '自编口语短文，不是教材原文' }}
         </text>
 
         <view v-if="activePassages.length === 0" class="empty-block">本单元暂无课文</view>
         <view v-for="passage in activePassages" :key="passage.key" class="passage">
           <view class="passage-head">
             <text class="passage-title">{{ passage.title }}</text>
-            <text v-if="!isReady(passage)" class="badge">未填入</text>
+            <text v-if="!isReady(passage)" class="badge">待上线</text>
           </view>
           <text class="passage-source">{{ passage.source }}</text>
           <view v-if="isReady(passage)" class="lines">
@@ -42,7 +42,7 @@
               <text v-if="line.zh" class="zh">{{ line.zh }}</text>
             </view>
           </view>
-          <text v-else class="empty-block">尚无正文。取得授权后填入本地原文文件即可在此显示并练习。</text>
+          <text v-else class="empty-block">本课原文正在准备中，上线后即可查看和练习。</text>
         </view>
       </view>
 
@@ -151,7 +151,7 @@ function startPassage(): void {
     }
   }
   if (target == null) {
-    uni.showToast({ title: mode.value === 'textbook' ? '原文尚未填入' : '暂无课文', icon: 'none' })
+    uni.showToast({ title: mode.value === 'textbook' ? '教材原文暂未上线' : '暂无课文', icon: 'none' })
     return
   }
   rememberPrimaryUnit(code.value, unitId.value)

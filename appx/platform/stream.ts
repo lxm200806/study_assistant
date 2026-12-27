@@ -4,6 +4,17 @@ import { isBrowserH5, isMiniProgram } from './runtime'
 
 export type ChatStreamMode = 'free' | 'challenge' | 'roleplay'
 
+/** 把接口返回的错误码和英文提示转换成用户能看懂的文案。 */
+function chatErrorMessage(raw: unknown, fallback: string): string {
+  const message = typeof raw === 'string' ? raw.trim() : ''
+  if (!message) return fallback
+  if (message === 'BOOK_LOCKED') return '当前词书需开通会员后使用'
+  if (message === 'PERMISSION_DENIED') return '需要开通相应会员'
+  if (message === 'QUOTA_EXCEEDED' || message === 'CHAT_LIMIT') return '今日对话次数已用完'
+  if (/^[A-Za-z0-9 _().:-]+$/.test(message)) return fallback
+  return message
+}
+
 export interface ChatStreamDonePayload {
   fullText: string
   matchedWords: Array<{ wordId: string; word: string; type: string }>
@@ -42,7 +53,7 @@ export async function streamChatMessage(options: ChatStreamOptions): Promise<voi
 async function streamViaFetch(options: ChatStreamOptions): Promise<void> {
   const baseUrl = getApiBaseUrl()
   if (!baseUrl) {
-    options.onError('未配置 API 地址：请设置 VITE_API_BASE 环境变量')
+    options.onError('AI 暂时无法连接，请稍后重试')
     return
   }
 
@@ -94,7 +105,7 @@ async function streamViaFetch(options: ChatStreamOptions): Promise<void> {
 
     if (!response.ok) {
       const body = await response.json().catch(() => ({})) as { error?: string }
-      fail(body.error || `Stream request failed (${response.status})`)
+      fail(chatErrorMessage(body.error, '消息发送失败，请稍后重试'))
       return
     }
 
@@ -139,7 +150,7 @@ async function streamViaFetch(options: ChatStreamOptions): Promise<void> {
               matchedWords: donePayload.matchedWords || []
             })
           } else if (currentEvent === 'error') {
-            fail(data.message || 'Stream error')
+            fail(chatErrorMessage(data.message, 'AI 暂时无法连接，请稍后重试'))
           }
         } catch {
           // ignore malformed SSE payloads
@@ -188,7 +199,7 @@ async function streamViaChunkedUni(
 ): Promise<void> {
   const baseUrl = getApiBaseUrl()
   if (!baseUrl) {
-    options.onError('未配置 API 地址：请设置 VITE_API_BASE 环境变量')
+    options.onError('AI 暂时无法连接，请稍后重试')
     return
   }
 
@@ -232,7 +243,7 @@ async function streamViaChunkedUni(
             matchedWords: donePayload.matchedWords || []
           })
         } else if (currentEvent === 'error') {
-          fail(data.message || 'Stream error')
+          fail(chatErrorMessage(data.message, 'AI 暂时无法连接，请稍后重试'))
         }
       } catch {
         // ignore malformed SSE payloads
@@ -266,7 +277,7 @@ async function streamViaChunkedUni(
       }
       if (res.statusCode >= 400) {
         const body = parseBody(res.data)
-        fail(String(body.error || `Request failed (${res.statusCode})`))
+        fail(chatErrorMessage(body.error, '消息发送失败，请稍后重试'))
         return
       }
       if (!settled) {
@@ -274,7 +285,7 @@ async function streamViaChunkedUni(
         else fail('回复中断，请稍后重试')
       }
     },
-    fail: (err: { errMsg?: string }) => fail(err.errMsg || '网络异常，请稍后重试')
+    fail: () => fail('网络异常，请稍后重试')
   } as any) as unknown as {
     onChunkReceived?: (callback: (res: { data: ArrayBuffer }) => void) => void
     abort?: () => void
@@ -305,7 +316,7 @@ function parseBody(data: unknown): Record<string, unknown> {
 async function streamViaUniRequest(options: ChatStreamOptions): Promise<void> {
   const baseUrl = getApiBaseUrl()
   if (!baseUrl) {
-    options.onError('未配置 API 地址：请设置 VITE_API_BASE 环境变量')
+    options.onError('AI 暂时无法连接，请稍后重试')
     return
   }
 
@@ -326,7 +337,7 @@ async function streamViaUniRequest(options: ChatStreamOptions): Promise<void> {
           scenario: options.scenario
         },
         success: res => resolve({ statusCode: res.statusCode, data: res.data }),
-        fail: err => reject(new Error(err.errMsg || '网络异常，请稍后重试'))
+        fail: () => reject(new Error('网络异常，请稍后重试'))
       })
     })
 
@@ -363,7 +374,7 @@ async function streamViaUniRequest(options: ChatStreamOptions): Promise<void> {
       return
     }
 
-    options.onError(String(payload.error || `Request failed (${response.statusCode})`))
+    options.onError(chatErrorMessage(payload.error, '消息发送失败，请稍后重试'))
   } catch (error) {
     options.onError((error as Error)?.message || '网络异常，请稍后重试')
   }

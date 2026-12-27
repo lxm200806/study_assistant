@@ -227,8 +227,10 @@ async function handleWechatLogin(): Promise<void> {
   try {
     const result = await authAPI.wechatLoginUrl(mode)
     const url = result.data?.url || ''
-    if (url.length === 0) throw new Error(result.error || '微信登录未配置')
-    if (!openExternalUrl(url)) throw new Error('当前环境无法打开微信授权页')
+    if (url.length === 0) {
+      throw new Error(wechatAuthErrorMessage(result.error || '', '微信登录暂不可用，请先使用账号密码登录'))
+    }
+    if (!openExternalUrl(url)) throw new Error('无法打开微信授权页，请更换浏览器或关闭弹窗拦截后重试')
   } catch (error) {
     wechatLoading.value = false
     const message =

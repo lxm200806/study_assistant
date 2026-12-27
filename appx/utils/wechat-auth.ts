@@ -64,9 +64,10 @@ export function wechatAuthErrorMessage(raw: string, fallback = '微信授权失�
     return '微信授权已过期，请重试'
   }
   if (message === 'denied') return '已取消微信授权'
-  if (message === 'not_configured') return '微信授权暂未配置'
+  if (message === 'not_configured') return '微信授权暂不可用，请稍后重试'
   if (message === 'WECHAT_OPENID_TAKEN' || message === 'WECHAT_UNIONID_TAKEN') return '该微信已绑定其他账号'
   if (message === 'WECHAT_OA_ALREADY_BOUND' || message === 'WECHAT_ALREADY_BOUND') return '当前账号已绑定其他微信'
   if (message === 'oauth_failed') return fallback
+  if (/^[A-Za-z0-9 _:.-]+$/.test(message)) return fallback
   return message
 }

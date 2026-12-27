@@ -449,7 +449,19 @@ export const useUserStore = defineStore('user', () => {
 function errorMessage(error: unknown, fallback: string): string {
   if (error != null && typeof error === 'object') {
     const message = (error as { message?: unknown }).message
-    if (typeof message === 'string' && message.length > 0) return message
+    if (typeof message === 'string' && message.length > 0) {
+      if (message === 'Username already exists') return '这个用户名已被占用'
+      if (message === 'Invalid credentials') return '用户名或密码错误'
+      if (message === 'User not found') return '账号不存在，请检查后重试'
+      if (message === 'Invalid wechat code') return '微信授权已失效，请重试'
+      if (message === 'Username and password are required') return '请输入用户名和密码'
+      if (message === 'Invalid refresh token') return '登录已失效，请重新登录'
+      if (message === 'WECHAT_BIND_TICKET_INVALID' || message === 'state_invalid') {
+        return '微信授权已过期，请重试'
+      }
+      if (/^[A-Za-z0-9 _:.-]+$/.test(message)) return fallback
+      return message
+    }
   }
   return fallback
 }

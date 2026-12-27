@@ -28,7 +28,7 @@
         <text class="item-title">{{ item.lemma || item.prompt }}</text>
         <text class="muted">{{ item.grade || '未分年级' }} · {{ item.kind }} · {{ item.masteryLabel || '未学' }} · {{ item.masteryScore || 0 }}/100</text>
         <view class="bar"><view class="fill" :style="{ width: masteryWidth(item) }" /></view>
-        <text class="muted">学 {{ item.study_count || 0 }} / 复习 {{ item.review_count || 0 }} / 错 {{ item.error_count || 0 }} · 题卡 {{ item.cardCount || 1 }}</text>
+        <text class="muted">练习 {{ item.study_count || 0 }} 次 · 复习 {{ item.review_count || 0 }} 次 · 答错 {{ item.error_count || 0 }} 次 · 题卡 {{ item.cardCount || 1 }} 张</text>
       </view>
     </template>
 
@@ -77,7 +77,7 @@ onLoad((query: any) => {
       return
     }
     if (!userStore.isChinese || !userStore.isParent) {
-      uni.showToast({ title: '请到账号里查看课程掌握', icon: 'none' })
+      uni.showToast({ title: '请切换到家长账号查看课程掌握', icon: 'none' })
       uni.reLaunch({ url: '/pages/home/home' })
       return
     }

@@ -16,7 +16,7 @@
         <text class="summary-item">总计 {{ bookWordCount }}</text>
         <text class="summary-item">已学 {{ readingStats.total }}</text>
         <text class="summary-item">掌握 {{ readingStats.mastered }}</text>
-        <text class="summary-item">到期 {{ vocabStore.dueCount.dueCount }}</text>
+        <text class="summary-item">待复习 {{ vocabStore.dueCount.dueCount }}</text>
       </view>
 
       <template v-if="unitCode.length > 0">
@@ -29,8 +29,8 @@
           <view :class="['chip', sourceMode === 'screen' ? 'on' : '']" @tap="sourceMode = 'screen'">快速筛选</view>
         </view>
         <text class="hint">{{ sourceMode === 'screen'
-          ? '快速筛选只测不学：看英文选中文，一次选择直接写筛选结果，不再学习一遍。'
-          : '智能推荐：优先到期、薄弱词；新词先学后测，复习词直接考。检测为看英文选中文。' }}</text>
+          ? '快速筛选只测不学：看英文选中文，选完立即记录结果，不再重复学习。'
+          : '智能推荐：优先安排需要复习和薄弱的词；新词先学后测，复习词直接检测（看英文选中文）。' }}</text>
 
         <text class="label">本组词数</text>
         <view class="chips">
@@ -585,7 +585,7 @@ function playSentence(text: string): void {
   void (async () => {
     if (text.trim().length === 0) return
     if (!isTtsSupported()) {
-      uni.showToast({ title: '当前环境暂不支持发音', icon: 'none' })
+      uni.showToast({ title: '当前版本暂不支持发音', icon: 'none' })
       return
     }
     try {
@@ -601,7 +601,7 @@ function playCurrent(): void {
     const word = currentWord.value
     if (word == null) return
     if (!isTtsSupported()) {
-      uni.showToast({ title: '当前环境暂不支持发音', icon: 'none' })
+      uni.showToast({ title: '当前版本暂不支持发音', icon: 'none' })
       return
     }
     speaking.value = true
@@ -774,7 +774,7 @@ function selectOption(index: number): void {
       .then(() => {
         if (!isCorrect.value) return markZhidouAfterWrong()
       })
-      .catch(() => uni.showToast({ title: '这题的筛选结果没保存', icon: 'none' }))
+      .catch(() => uni.showToast({ title: '这题结果没有保存成功，请重试', icon: 'none' }))
     return
   }
 
@@ -789,7 +789,7 @@ function selectOption(index: number): void {
       if (!isCorrect.value) return markZhidouAfterWrong()
       return null
     }).catch(() => {
-      uni.showToast({ title: '这题记录暂未同步', icon: 'none' })
+      uni.showToast({ title: '这题记录暂未保存，请重试', icon: 'none' })
       return null
     })
   )

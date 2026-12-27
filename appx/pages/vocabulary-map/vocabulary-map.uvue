@@ -3,7 +3,7 @@
     <view v-if="userStore.isChinese" class="shell">
       <text class="eyebrow">覆盖</text>
       <text class="title">全库覆盖</text>
-      <text class="desc">语文覆盖请到课程侧的「全库覆盖」查看。</text>
+      <text class="desc">语文覆盖请到「语文课程」里的「全库覆盖」查看。</text>
       <StudentNav active="vocab-map" />
     </view>
 
@@ -407,11 +407,11 @@ async function loadBookSlice(reset: boolean): Promise<void> {
       q: query.value.trim()
     })
     if (seq !== bookSeq) return
-    if (vocabStore.bookMapData == null) loadError.value = '词汇数据加载失败，请确认已选择学习者'
+    if (vocabStore.bookMapData == null) loadError.value = '词汇加载失败，请确认已选择学习者后重试'
     else loadError.value = ''
   } catch (error) {
     if (seq !== bookSeq) return
-    loadError.value = errorMessage(error, '词汇数据加载失败')
+    loadError.value = errorMessage(error, '词汇加载失败，请稍后重试')
   } finally {
     if (seq === bookSeq) loading.value = false
   }
@@ -430,9 +430,9 @@ async function loadMap(): Promise<void> {
     if (themeId.value !== 'all' && !themeOptions.value.some(item => item.id === themeId.value)) {
       themeId.value = 'all'
     }
-    if (mapData.value == null) loadError.value = '词汇数据加载失败，请确认已选择学习者'
+    if (mapData.value == null) loadError.value = '词汇加载失败，请确认已选择学习者后重试'
   } catch (error) {
-    loadError.value = errorMessage(error, '词汇数据加载失败')
+    loadError.value = errorMessage(error, '词汇加载失败，请稍后重试')
   } finally {
     loading.value = false
   }

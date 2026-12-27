@@ -8,7 +8,7 @@
 
     <view v-else-if="stage === 'setup' && lane === 'article'" class="setup">
       <text class="eyebrow">文章练习</text>
-      <text class="lede">{{ articleLoading ? '正在读取短文…' : (articleError || '暂无短文') }}</text>
+      <text class="lede">{{ articleLoading ? '正在加载短文…' : (articleError || '暂无短文') }}</text>
       <button v-if="!articleLoading" class="ghost" @tap="exitPractice">返回词汇练习</button>
     </view>
 
@@ -23,7 +23,7 @@
         <text class="summary-item">总计 {{ bookWordCount }}</text>
         <text class="summary-item">已学 {{ writingStats.total }}</text>
         <text class="summary-item">掌握 {{ writingStats.mastered }}</text>
-        <text class="summary-item">到期 {{ vocabStore.dueCount.dueCount }}</text>
+        <text class="summary-item">待复习 {{ vocabStore.dueCount.dueCount }}</text>
       </view>
 
       <template v-if="unitCode.length > 0">
@@ -37,7 +37,7 @@
         </view>
         <text class="hint">{{ sourceMode === 'screen'
           ? '快速筛选只测不学：看中文，用键盘写出英文。'
-          : '智能推荐：优先到期、薄弱词。按拼写分安排跟写、闪记、默写、听写。' }}</text>
+          : '智能推荐：优先安排需要复习和薄弱的词。按掌握情况安排跟写、闪记、默写、听写。' }}</text>
 
         <text class="label">本组词数</text>
         <view class="chips">
@@ -523,7 +523,7 @@ async function startWords(): Promise<void> {
       cards.value = buildSpellCards(words.value.map(word => ({ score: word.writeScore ?? 0 })))
       if (!soundEnabled.value) cards.value = cards.value.filter(card => card.mode !== 'dictation')
       if (cards.value.length === 0) {
-        uni.showToast({ title: '听写已关闭，这组词没有可练的步骤', icon: 'none' })
+        uni.showToast({ title: '听写已关闭，本组没有可练习的内容', icon: 'none' })
         return
       }
       cardIndex.value = 0
@@ -556,7 +556,7 @@ async function startWords(): Promise<void> {
       cards.value = buildSpellCards(words.value.map(word => ({ score: word.writeScore ?? 0 })))
       if (!soundEnabled.value) cards.value = cards.value.filter(card => card.mode !== 'dictation')
       if (cards.value.length === 0) {
-        uni.showToast({ title: '听写已关闭，这组词没有可练的步骤', icon: 'none' })
+        uni.showToast({ title: '听写已关闭，本组没有可练习的内容', icon: 'none' })
         return
       }
       cardIndex.value = 0
@@ -593,7 +593,7 @@ function playArticle(): void {
 
 async function playTtsText(text: string): Promise<void> {
   if (!isTtsSupported()) {
-    uni.showToast({ title: '当前环境暂不支持发音', icon: 'none' })
+    uni.showToast({ title: '当前版本暂不支持发音', icon: 'none' })
     return
   }
   try {
@@ -636,7 +636,7 @@ function submit(): void {
         await typingAPI.answer(wordId, correct, mode)
       }
     } catch (_) {
-      uni.showToast({ title: '这题记录暂未同步', icon: 'none' })
+      uni.showToast({ title: '这题记录暂未保存，请重试', icon: 'none' })
     }
   })()
 }
@@ -676,7 +676,7 @@ function onTypingComplete(payload: { typed: string; correct: boolean; typos: num
         }
       }
     } catch (_) {
-      uni.showToast({ title: '这题记录暂未同步', icon: 'none' })
+      uni.showToast({ title: '这题记录暂未保存，请重试', icon: 'none' })
     }
     committing.value = false
     if (hasNextStep.value) nextStep()
@@ -803,7 +803,7 @@ function submitArticle(): void {
     try {
       await typingAPI.articleAnswer(article.value.id, sentence.index, correct, true)
     } catch (_) {
-      uni.showToast({ title: '这句记录暂未同步', icon: 'none' })
+      uni.showToast({ title: '这句记录暂未保存，请重试', icon: 'none' })
     }
   })()
 }

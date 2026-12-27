@@ -88,7 +88,7 @@ import { requireChineseStudent } from '@/utils/subject'
 
 const modeOptions = [
   { id: 'learn', label: '学一学', hint: '新题＋提示' },
-  { id: 'test', label: '复习测验', hint: '只测到期' },
+  { id: 'test', label: '复习测验', hint: '只测待复习' },
   { id: 'filter', label: '快速筛选', hint: '标出会的词' },
   { id: 'recite', label: '朗读背诵', hint: '不计成绩' }
 ]

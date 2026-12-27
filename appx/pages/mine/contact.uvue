@@ -1,0 +1,168 @@
+<template>
+  <view class="page">
+    <view class="head">
+      <text class="eyebrow">帮助与支持</text>
+      <text class="title">联系我们</text>
+      <text class="desc">账号、支付或使用中遇到问题，可以通过微信联系我们。</text>
+    </view>
+
+    <view class="card contact-card">
+      <view class="qr-frame">
+        <image class="qr" :src="qrImage" mode="aspectFit" @tap="previewQr" />
+      </view>
+      <text class="qr-title">微信扫码联系我们</text>
+      <text class="qr-hint">点击图片可放大</text>
+      <view class="reply-box">
+        <text class="reply-text">一般 1 个工作日内回复，最晚不超过 1 个工作日。</text>
+      </view>
+    </view>
+
+    <view class="card">
+      <text class="card-title">也可以先提交意见反馈</text>
+      <text class="card-desc">故障、建议、内容或支付问题都可以在线留言，处理进度会保存在「我的反馈」里。</text>
+      <button class="ghost" @tap="goFeedback">意见反馈</button>
+    </view>
+
+    <SiteFooter :hide-contact="true" />
+  </view>
+</template>
+
+<script setup lang="ts">
+import SiteFooter from '@/components/SiteFooter.uvue'
+
+const qrImage = '/static/contact/wechat.png'
+
+function previewQr(): void {
+  uni.previewImage({
+    urls: [qrImage],
+    current: qrImage
+  })
+}
+
+function goFeedback(): void {
+  uni.navigateTo({ url: '/pages/mine/feedback' })
+}
+</script>
+
+<style>
+.page {
+  min-height: 100vh;
+  background-color: var(--appx-main-bg, #f4f1ea);
+  color: var(--appx-ink, #1f1a14);
+  padding: 22px 18px 60px;
+  box-sizing: border-box;
+}
+
+.head {
+  margin-bottom: 14px;
+}
+
+.eyebrow {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.title {
+  display: block;
+  margin-top: 4px;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.desc {
+  display: block;
+  margin-top: 6px;
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--appx-text-2, #6d645b);
+}
+
+.card {
+  background-color: var(--appx-surface, #fffdf8);
+  border-radius: 14px;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+}
+
+.contact-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 20px;
+  padding-bottom: 18px;
+}
+
+.qr-frame {
+  padding: 10px;
+  background-color: var(--appx-surface-2, #ffffff);
+  border-radius: 14px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+}
+
+.qr {
+  width: 220px;
+  height: 327px;
+  border-radius: 8px;
+}
+
+.qr-title {
+  margin-top: 14px;
+  font-size: 16px;
+  font-weight: bold;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.qr-hint {
+  margin-top: 4px;
+  font-size: 12px;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.reply-box {
+  margin-top: 12px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  background-color: var(--appx-accent-soft, #e7f3ef);
+}
+
+.reply-text {
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--appx-accent, #0f6e6a);
+  text-align: center;
+}
+
+.card-title {
+  display: block;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.card-desc {
+  display: block;
+  margin-top: 6px;
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--appx-text-2, #6d645b);
+}
+
+.ghost {
+  width: 100%;
+  margin-top: 12px;
+  line-height: 44px;
+  border-radius: 999px;
+  font-size: 15px;
+  background-color: transparent;
+  color: var(--appx-ink, #1f1a14);
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+}
+</style>

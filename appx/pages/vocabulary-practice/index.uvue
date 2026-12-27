@@ -31,7 +31,7 @@
               <text class="practice-name">认读练习</text>
               <text v-if="lastMode === 'recognition'" class="last-tag">上次</text>
             </view>
-            <text class="practice-desc">先学后测，认词义、听音辨词，按记忆曲线复习到期词。</text>
+            <text class="practice-desc">先学后测，认词义、听音辨词，按记忆曲线安排复习。</text>
           </view>
           <text class="practice-go">进入 ›</text>
         </view>
@@ -44,7 +44,7 @@
               <text class="practice-name">拼写练习</text>
               <text v-if="lastMode === 'typing'" class="last-tag">上次</text>
             </view>
-            <text class="practice-desc">键盘拼写，按拼写分走跟写、闪记、默写或听写。</text>
+            <text class="practice-desc">键盘拼写，按掌握情况安排跟写、闪记、默写或听写。</text>
           </view>
           <text class="practice-go">进入 ›</text>
         </view>
@@ -83,7 +83,7 @@
         </view>
         <view class="group-side group-side-right"></view>
       </view>
-      <text class="book-meta">听力/阅读两模式，经典 40 题或 CAT 自适应，测完出分带报告并保存记录，可回看。不需要先选词书。</text>
+      <text class="book-meta">听力、阅读两种模式，可选经典 40 题或自适应测试，测完生成词汇量报告并保存记录，方便回看。不需要先选词书。</text>
 
       <view class="group-divider"></view>
 
@@ -150,7 +150,7 @@ const progressText = computed(() => {
   const pct = wordTotal > 0 ? Math.round((wordPracticed / wordTotal) * 100) : 0
   const phraseText = phraseTotal > 0 ? ` · 短语 ${phrasePracticed}/${phraseTotal}` : ''
   const due = vocabStore.dueCount.dueCount
-  const dueText = due > 0 ? ` · 到期 ${due}` : ''
+  const dueText = due > 0 ? ` · 待复习 ${due}` : ''
   return `已学 ${wordPracticed}/${wordTotal} 词（${pct}%）${phraseText}${dueText}`
 })
 

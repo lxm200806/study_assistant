@@ -88,7 +88,7 @@ function playTtsUrl(url: string, token: number): Promise<void> {
 export async function speakTts(text: string, accent: 'us' | 'uk' = 'us'): Promise<void> {
   stopTts()
   if (text.trim().length === 0) return
-  if (!isTtsSupported()) throw new Error('当前环境不支持发音')
+  if (!isTtsSupported()) throw new Error('当前版本不支持发音')
 
   const token = ++generation
 

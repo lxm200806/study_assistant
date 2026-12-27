@@ -7,7 +7,7 @@
     </view>
 
     <view v-if="announcement.length > 0" class="card">
-      <text class="row-label">站点公告</text>
+      <text class="row-label">公告</text>
       <text class="announce-text">{{ announcement }}</text>
     </view>
 
@@ -41,6 +41,7 @@
     <button class="primary" @tap="goMembership">会员与套餐</button>
     <button class="ghost" @tap="goTheme">主题</button>
     <button class="ghost" @tap="goFeedback">意见反馈</button>
+    <button class="ghost" @tap="goContact">联系我们</button>
     <button v-if="userStore.isAdmin" class="ghost" @tap="goAdmin">词库管理</button>
     <button class="ghost" @tap="switchRole">切换学习者</button>
     <button class="danger" @tap="logout">退出登录</button>
@@ -101,6 +102,10 @@ function goTheme(): void {
 
 function goFeedback(): void {
   uni.navigateTo({ url: '/pages/mine/feedback' })
+}
+
+function goContact(): void {
+  uni.navigateTo({ url: '/pages/mine/contact' })
 }
 
 async function loadSiteInfo(): Promise<void> {

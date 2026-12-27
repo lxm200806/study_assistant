@@ -4,7 +4,7 @@
       <text class="eyebrow">{{ userStore.isChinese ? '语文' : '统计' }}</text>
       <text class="title">{{ userStore.isChinese ? '语文掌握' : '词汇掌握' }}</text>
       <text class="desc">{{ userStore.isChinese
-        ? '词条、卡片、学过与已掌握。详细内容在课程的「掌握」页。'
+        ? '语文词条、题卡、学习进度和掌握情况，详细内容可到课程的「掌握」页查看。'
         : '四类练习的累计掌握情况。' }}</text>
     </view>
 
@@ -63,7 +63,7 @@
         <text class="card-title">{{ vocabStore.getCurrentBook ? vocabStore.getCurrentBook.name : '当前词书' }}</text>
         <text class="card-desc">
           {{ bookProgressText }}
-          <text v-if="vocabStore.dueCount.dueCount > 0"> · 到期 {{ vocabStore.dueCount.dueCount }}</text>
+          <text v-if="vocabStore.dueCount.dueCount > 0"> · 待复习 {{ vocabStore.dueCount.dueCount }}</text>
         </text>
       </view>
 

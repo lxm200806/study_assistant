@@ -65,7 +65,7 @@ const smsButton = computed(() => {
 const nameButton = computed(() => {
   if (nameTomorrow.value) return '明天再试'
   if (nameCooldown.value > 0) return nameCooldown.value >= 60 ? Math.ceil(nameCooldown.value / 60) + '分钟' : nameCooldown.value + '秒'
-  return '检查'
+  return '检查可用'
 })
 
 function phoneOk(): boolean {
@@ -106,7 +106,7 @@ async function checkName(): Promise<void> {
     else if (data && data.cooldownMs > 0) tick(nameCooldown, 'name', Math.ceil(data.cooldownMs / 1000))
   } catch (error) {
     usernameHint.value = ''
-    uni.showToast({ title: error instanceof Error ? error.message : '检查失败', icon: 'none' })
+    uni.showToast({ title: error instanceof Error ? error.message : '检查失败，请重试', icon: 'none' })
   } finally {
     checking.value = false
   }

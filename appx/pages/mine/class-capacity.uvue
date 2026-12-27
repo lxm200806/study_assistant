@@ -12,14 +12,14 @@
           <text class="row-label">当前成员 / 容量</text>
           <text class="row-value">{{ group.memberCount }} / {{ group.capacity }}</text>
         </view>
-        <text class="muted">免费默认 10 人；可购买扩容套餐，或输入官方后台发放的班级扩容码（兑换后立即增加名额）。</text>
+        <text class="muted">免费默认 10 人；可购买扩容套餐，或输入官方发放的班级扩容码（兑换后立即增加名额）。</text>
       </view>
 
       <view class="card">
         <text class="card-title">班级扩容码</text>
-        <input class="field" v-model="capacityCodeInput" placeholder="输入后台发放的班级扩容码" maxlength="32" />
+        <input class="field" v-model="capacityCodeInput" placeholder="输入官方发放的班级扩容码" maxlength="32" />
         <button class="primary" :disabled="busyCode" @tap="redeemCode">{{ busyCode ? '兑换中…' : '使用扩容码扩容' }}</button>
-        <text class="muted">扩容码由官方后台生成并绑定到本班级，只能在本班级兑换一次。</text>
+        <text class="muted">扩容码由官方生成并绑定到本班级，只能在本班级兑换一次。</text>
       </view>
 
       <view class="card">
@@ -135,7 +135,7 @@ function errorMessage(err: unknown, fallback: string): string {
       if (message === 'PLAN_NOT_FOUND' || message === 'PLAN_NOT_PURCHASABLE') {
         return '该扩容套餐暂不可购买'
       }
-      if (message === 'PAYMENT_PROVIDER_NOT_CONFIGURED') return '支付暂未配置'
+      if (message === 'PAYMENT_PROVIDER_NOT_CONFIGURED') return '支付暂不可用，请稍后重试'
       if (message === 'CLASS_CAPACITY_ALREADY_PURCHASED') return '该档位已购买过，每个档位只能买一次'
       if (message === 'CAPACITY_CODE_INVALID') return '扩容码无效'
       if (message === 'CAPACITY_CODE_USED') return '扩容码已使用'
@@ -173,7 +173,7 @@ function orderStatus(status: string): string {
 
 async function load(): Promise<void> {
   if (groupId.value.length === 0) {
-    error.value = '缺少班级 ID'
+    error.value = '未找到班级信息，请返回重试'
     return
   }
   error.value = ''
@@ -213,7 +213,7 @@ function startPolling(orderId: string): void {
     void (async () => {
       if (Date.now() - startedAt > 5 * 60 * 1000) {
         stopPolling()
-        uni.showToast({ title: '支付确认超时，请稍后查看订单', icon: 'none' })
+        uni.showToast({ title: '支付确认超时，请稍后重新进入查看', icon: 'none' })
         return
       }
       try {
@@ -233,7 +233,7 @@ function startPolling(orderId: string): void {
 
 async function startWechatPay(order: PaymentOrder, plan: ClassCapacityPackage): Promise<void> {
   if (!isBrowserH5() && !isMiniProgram()) {
-    uni.showToast({ title: '当前环境暂不支持微信支付', icon: 'none' })
+    uni.showToast({ title: '当前页面暂不支持微信支付', icon: 'none' })
     return
   }
   const channel = pickWechatPayChannel({
@@ -258,9 +258,9 @@ async function startWechatPay(order: PaymentOrder, plan: ClassCapacityPackage): 
     throw error
   }
   const data = result.data
-  if (data == null) throw new Error('微信支付下单失败')
+  if (data == null) throw new Error('创建支付订单失败，请重试')
   if (data.channel === 'jsapi' || data.channel === 'miniprogram') {
-    if (data.jsapi == null) throw new Error('微信支付参数缺失')
+    if (data.jsapi == null) throw new Error('支付信息获取失败，请重试')
     const outcome = data.channel === 'miniprogram'
       ? await payWithWechatMiniProgram(data.jsapi)
       : await payWithWechatJsapi(data.jsapi)
@@ -278,10 +278,10 @@ async function startWechatPay(order: PaymentOrder, plan: ClassCapacityPackage): 
       uni.showToast({ title: '正在跳转微信支付', icon: 'none' })
       if (openExternalUrl(data.h5Url)) return
     }
-    throw new Error('微信支付链接缺失')
+    throw new Error('支付信息获取失败，请重试')
   }
   if (data.qrCodeDataUrl == null || data.qrCodeDataUrl.length === 0) {
-    throw new Error('二维码生成失败')
+    throw new Error('支付二维码生成失败，请重试')
   }
   qrCodeDataUrl.value = data.qrCodeDataUrl
   qrPlanName.value = plan.name
@@ -337,7 +337,7 @@ function buyCapacity(plan: ClassCapacityPackage): void {
           } else if (data.provider === 'wechat') {
             await startWechatPay(data, plan)
           } else {
-            uni.showToast({ title: '暂不支持该支付渠道', icon: 'none' })
+            uni.showToast({ title: '当前支付方式暂不可用，请重试', icon: 'none' })
           }
         } catch (err) {
           showErrorDialog(errorMessage(err, '支付失败'), '支付失败')

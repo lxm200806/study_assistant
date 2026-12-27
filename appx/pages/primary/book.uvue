@@ -1,6 +1,6 @@
 <template>
   <view :class="['desk', userStore.isStudentRole ? 'appx-student-page' : '']">
-    <view v-if="book == null" class="empty">未找到该册</view>
+    <view v-if="book == null" class="empty">未找到这本课本</view>
     <template v-else>
       <view class="hero">
         <view class="hero-top">
@@ -18,7 +18,7 @@
           <view :class="['seg-item', mode === 'textbook' ? 'on' : '']" @tap="setMode('textbook')">原文</view>
         </view>
       </view>
-      <text v-if="mode === 'textbook'" class="mode-hint">教材原文暂未开放，请先用自编课文。</text>
+      <text v-if="mode === 'textbook'" class="mode-hint">教材原文正在准备中，可以先使用自编课文。</text>
 
       <view v-for="unit in book.units" :key="unit.id" class="unit" @tap="openUnit(unit.id)">
         <view class="unit-head">
@@ -112,7 +112,7 @@ function startPassage(unit: PepUnit): void {
     }
   }
   if (target == null) {
-    uni.showToast({ title: mode.value === 'textbook' ? '原文尚未填入' : '暂无课文', icon: 'none' })
+    uni.showToast({ title: mode.value === 'textbook' ? '教材原文暂未上线' : '暂无课文', icon: 'none' })
     return
   }
   rememberPrimaryUnit(code.value, unit.id)

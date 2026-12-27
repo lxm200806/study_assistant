@@ -46,7 +46,7 @@ export function stopNewAudio(): void {
 export function playNewAudio(relativePath: string, clip?: AudioClipRange): Promise<void> {
   return new Promise<void>((resolve, reject) => {
     if (!isNewAudioSupported()) {
-      reject(new Error('当前环境不支持发音'))
+      reject(new Error('当前版本不支持发音'))
       return
     }
     const url = resolveNewAudioUrl(relativePath)

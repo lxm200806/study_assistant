@@ -2,7 +2,7 @@
   <view class="page">
     <view class="head">
       <text class="title">意见反馈</text>
-      <text class="desc">遇到问题或有建议都可以告诉我们，管理员会在后台处理。</text>
+      <text class="desc">遇到问题或有建议都可以告诉我们，我们会尽快处理。</text>
     </view>
 
     <view class="card">
@@ -53,7 +53,7 @@ import { useUserStore } from '@/stores/user'
 
 const userStore = useUserStore()
 const categories: Array<{ code: FeedbackCategory; label: string }> = [
-  { code: 'bug', label: '故障 / Bug' },
+  { code: 'bug', label: '使用故障' },
   { code: 'suggestion', label: '功能建议' },
   { code: 'content', label: '内容问题' },
   { code: 'payment', label: '支付问题' },

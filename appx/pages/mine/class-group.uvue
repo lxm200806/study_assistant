@@ -156,7 +156,7 @@ function copyCode(code: string): void {
 
 async function load(): Promise<void> {
   if (groupId.value.length === 0) {
-    error.value = '缺少班级 ID'
+    error.value = '未找到班级信息，请返回重试'
     return
   }
   error.value = ''

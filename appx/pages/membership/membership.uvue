@@ -15,7 +15,7 @@
 
     <view class="card">
       <text class="card-title">免费版</text>
-      <text class="muted">所有功能可用。答错消耗知豆。</text>
+      <text class="muted">可免费使用全部功能，答错会消耗知豆。</text>
     </view>
 
     <text v-if="loading" class="state">正在加载套餐…</text>
@@ -128,7 +128,7 @@ function startPolling(orderId: string): void {
     void (async () => {
       if (Date.now() - startedAt > 5 * 60 * 1000) {
         stopPolling()
-        uni.showToast({ title: '支付确认超时，请稍后查看订单', icon: 'none' })
+        uni.showToast({ title: '支付确认超时，请稍后重新进入查看', icon: 'none' })
         return
       }
       try {
@@ -148,7 +148,7 @@ function startPolling(orderId: string): void {
 
 async function startWechatPay(order: PaymentOrder, plan: BillingPlan): Promise<void> {
   if (!isBrowserH5() && !isMiniProgram()) {
-    uni.showToast({ title: '当前环境暂不支持微信支付', icon: 'none' })
+    uni.showToast({ title: '当前页面暂不支持微信支付', icon: 'none' })
     return
   }
   const channel = pickWechatPayChannel({
@@ -171,9 +171,9 @@ async function startWechatPay(order: PaymentOrder, plan: BillingPlan): Promise<v
     throw error
   }
   const data = result.data
-  if (data == null) throw new Error('微信支付下单失败')
+  if (data == null) throw new Error('创建支付订单失败，请重试')
   if (data.channel === 'jsapi' || data.channel === 'miniprogram') {
-    if (data.jsapi == null) throw new Error('微信支付参数缺失')
+    if (data.jsapi == null) throw new Error('支付信息获取失败，请重试')
     const outcome = data.channel === 'miniprogram'
       ? await payWithWechatMiniProgram(data.jsapi)
       : await payWithWechatJsapi(data.jsapi)
@@ -191,10 +191,10 @@ async function startWechatPay(order: PaymentOrder, plan: BillingPlan): Promise<v
       uni.showToast({ title: '正在跳转微信支付', icon: 'none' })
       if (openExternalUrl(data.h5Url)) return
     }
-    throw new Error('微信支付链接缺失')
+    throw new Error('支付信息获取失败，请重试')
   }
   if (data.qrCodeDataUrl == null || data.qrCodeDataUrl.length === 0) {
-    throw new Error('二维码生成失败')
+    throw new Error('支付二维码生成失败，请重试')
   }
   qrCodeDataUrl.value = data.qrCodeDataUrl
   qrPlanName.value = plan.name
@@ -234,7 +234,7 @@ function subscribe(plan: BillingPlan): void {
           } else if (data.provider === 'wechat') {
             await startWechatPay(data, plan)
           } else {
-            uni.showToast({ title: '暂不支持该支付渠道', icon: 'none' })
+            uni.showToast({ title: '当前支付方式暂不可用，请重试', icon: 'none' })
           }
         } catch (error) {
           uni.showToast({ title: errorMessage(error, '支付失败'), icon: 'none' })
@@ -263,7 +263,26 @@ onShow(async () => {
 function errorMessage(error: unknown, fallback: string): string {
   if (error != null && typeof error === 'object') {
     const message = (error as { message?: unknown }).message
-    if (typeof message === 'string' && message.length > 0) return message
+    if (typeof message === 'string' && message.length > 0) {
+      if (message === 'PLAN_NOT_FOUND' || message === 'PLAN_NOT_PURCHASABLE') {
+        return '该套餐暂不可购买，请稍后重试'
+      }
+      if (message === 'ORDER_NOT_FOUND') return '订单不存在，请重新下单'
+      if (message === 'ORDER_ALREADY_PAID') return '订单已支付，请刷新查看'
+      if (message === 'ORDER_EXPIRED') return '订单已过期，请重新下单'
+      if (message === 'ORDER_NOT_PAYABLE') return '订单当前无法支付，请重新下单'
+      if (
+        message === 'PAYMENT_PROVIDER_NOT_CONFIGURED' ||
+        message === 'WECHAT_PAY_NOT_CONFIGURED' ||
+        message === 'WECHAT_JSAPI_NOT_CONFIGURED' ||
+        message === 'WECHAT_MP_PAY_NOT_CONFIGURED' ||
+        message === 'WECHAT_PAY_NOT_ENABLED' ||
+        message === 'MOCK_PAYMENT_DISABLED'
+      ) {
+        return '支付暂不可用，请稍后重试'
+      }
+      return message
+    }
   }
   return fallback
 }

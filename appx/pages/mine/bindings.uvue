@@ -19,9 +19,9 @@
         <text class="section-desc">绑定后，微信小程序、微信内网页和电脑扫码登录将进入同一个账号。</text>
 
         <view v-if="bindings != null && bindings.wechat.bound" class="status-box">
-          <text class="status-line">已绑定渠道：{{ wechatSourcesText }}</text>
+          <text class="status-line">已绑定入口：{{ wechatSourcesText }}</text>
           <text class="status-line">
-            UnionID：{{ bindings.wechat.unionIdBound ? '已获取，多平台账号可统一' : '未获取（需将公众号、小程序、网站应用绑定到同一个微信开放平台账号）' }}
+            多端账号关联：{{ bindings.wechat.unionIdBound ? '已完成，多个微信入口会进入同一账号' : '暂未完成（可重新授权微信完善关联）' }}
           </text>
           <text v-if="bindings.wechat.nickname != null && bindings.wechat.nickname.length > 0" class="status-line">
             微信昵称：{{ bindings.wechat.nickname }}
@@ -31,8 +31,8 @@
         <button class="primary" :disabled="wechatBusy" @tap="bindWechat">{{ wechatButtonText }}</button>
         <text class="hint">
           {{ bindings != null && bindings.wechat.bound
-            ? '重新授权可刷新微信资料并尝试获取 UnionID。'
-            : '绑定后可用于身份识别；公众号需要授权一次用户信息才能获取 UnionID。' }}
+            ? '重新授权可刷新微信资料并完善多端账号关联。'
+            : '绑定后，微信小程序、微信内网页和电脑扫码登录可识别为同一账号。' }}
         </text>
       </view>
 
@@ -100,7 +100,7 @@
     <view v-if="conflict != null" class="modal-mask">
       <view class="modal">
         <text class="modal-title">{{ conflictTitle }}</text>
-        <text class="modal-desc">请选择要保留的账号。另一个账号会合并到保留的账号中并停用，学习记录、订单、会员和知豆都会保留。</text>
+        <text class="modal-desc">请选择要保留的账号。另一个账号会合并到保留的账号中，合并后原账号停用；学习记录、订单、会员和知豆都会保留。</text>
 
         <view class="account-box">
           <text class="account-label">当前登录账号</text>
@@ -170,7 +170,7 @@ let cooldownTimer = 0
 const wechatButtonText = computed(() => {
   if (wechatBusy.value) return '处理中…'
   if (bindings.value == null || !bindings.value.wechat.bound) return '绑定微信'
-  return bindings.value.wechat.unionIdBound ? '重新授权微信' : '重新授权微信（获取 UnionID）'
+  return bindings.value.wechat.unionIdBound ? '重新授权微信' : '重新授权微信（完善账号关联）'
 })
 
 const wechatSourcesText = computed(() => {
@@ -192,7 +192,7 @@ const unifiedTitle = computed(() => {
   const b = bindings.value
   if (b == null) return ''
   if (b.phone != null && (b.wechat.unionIdBound || hasOfficialAndWebsite())) return '账号已统一'
-  if (b.phone != null && b.wechat.bound) return '手机号与当前微信渠道已绑定'
+  if (b.phone != null && b.wechat.bound) return '手机号与当前微信登录方式已绑定'
   if (b.phone != null || b.wechat.bound) return '继续绑定即可统一多端账号'
   return '绑定微信和手机号，跨平台登录更省心'
 })
@@ -201,19 +201,19 @@ const unifiedDesc = computed(() => {
   const b = bindings.value
   if (b == null) return ''
   if (b.phone != null && b.wechat.unionIdBound) {
-    return '手机号已绑定，微信 UnionID 已获取：小程序、微信内网页、电脑扫码和手机号登录都会进入本账号。'
+    return '手机号已绑定，微信多端账号已关联：小程序、微信内网页、电脑扫码和手机号登录都会进入本账号。'
   }
   if (b.phone != null && hasOfficialAndWebsite()) {
     return '手机号已绑定，公众号网页和电脑扫码微信都已绑定到本账号：这些入口和手机号登录都会进入本账号。'
   }
   if (b.phone != null && b.wechat.bound) {
-    return '手机号与当前微信渠道已绑定。再绑定另一个微信渠道，或在开放平台绑定后重新授权获取 UnionID，其他入口也会进入本账号。'
+    return '手机号与当前微信登录方式已绑定。再绑定另一个微信入口，或完成多端关联后重新授权，其他入口也会进入本账号。'
   }
   const missing: string[] = []
   if (b.phone == null) missing.push('手机号')
   if (!b.wechat.bound) missing.push('微信')
   else if (!b.wechat.unionIdBound && !hasOfficialAndWebsite()) {
-    missing.push('另一个微信渠道（公众号网页 / 电脑扫码，或获取 UnionID）')
+    missing.push('另一个微信入口（公众号网页 / 电脑扫码）')
   }
   if (missing.length === 0) return '当前绑定已满足账号统一条件。'
   return `还需要绑定：${missing.join('、')}。`
@@ -318,8 +318,10 @@ async function bindWechat(): Promise<void> {
   try {
     const result = await authAPI.wechatBindUrl('/pages/mine/bindings')
     const url = result.data?.url || ''
-    if (url.length === 0) throw new Error(result.error || '微信授权未配置')
-    if (!openExternalUrl(url)) throw new Error('当前环境无法打开微信授权页')
+    if (url.length === 0) {
+      throw new Error(wechatAuthErrorMessage(result.error || '', '微信授权暂不可用，请稍后重试'))
+    }
+    if (!openExternalUrl(url)) throw new Error('无法打开微信授权页，请更换浏览器或关闭弹窗拦截后重试')
   } catch (error) {
     wechatBusy.value = false
     showErrorDialog(errorMessage(error, '微信绑定失败'), '微信绑定失败')

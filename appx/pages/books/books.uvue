@@ -487,7 +487,7 @@ onShow(async () => {
     return
   }
   if (userStore.isChinese) {
-    uni.showToast({ title: '词书页暂只支持英语', icon: 'none' })
+    uni.showToast({ title: '这里暂只支持英语词书', icon: 'none' })
   }
   vocabStore.loadSettings()
   await vocabStore.loadBooks()
@@ -496,14 +496,14 @@ onShow(async () => {
   const current = vocabStore.getCurrentBook
   if (current != null && !isBookAccessible(code, current.isFree)) {
     vocabStore.setCurrentBook('mse-ket')
-    uni.showToast({ title: '当前词书未解锁，已切回 KET', icon: 'none' })
+    uni.showToast({ title: '当前词书需要会员，已切换到免费 KET 词书', icon: 'none' })
   }
   const unitCode = vocabStore.unitBookCode
   if (unitCode.length > 0) {
     const unitBook = vocabStore.getUnitBook
     if (unitBook != null && !isBookAccessible(unitCode, unitBook.isFree)) {
       vocabStore.setUnitBook('')
-      uni.showToast({ title: '课本词书未解锁，已恢复跟刷词词书一致', icon: 'none' })
+      uni.showToast({ title: '课本词书需要会员，已恢复为当前词汇书', icon: 'none' })
     }
   }
 })
