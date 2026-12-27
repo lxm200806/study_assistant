@@ -810,6 +810,44 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     ])
   })
 
+  it('settles an unfinished review session with the time it was answered', async () => {
+    const stamp = Date.now()
+    const word = await prisma.vocabulary.create({
+      data: { id: vocabularyContentId(`late-${stamp}`), word: `late-${stamp}`, meaning: 'late' }
+    })
+    const daysAgo = (days: number) => new Date(Date.now() - days * 24 * 60 * 60 * 1000)
+    const stat = {
+      practiceCount: 3,
+      correctCount: 3,
+      stability: 3,
+      difficulty: 5,
+      reps: 3,
+      fsrsState: 'Review',
+      lastReview: daysAgo(36),
+      lastPractice: daysAgo(36),
+      due: daysAgo(33)
+    }
+    await prisma.vocabularyStat.create({ data: { learnerId, wordId: word.id, type: 'reading', ...stat } })
+    await prisma.typingModeStat.create({ data: { learnerId, wordId: word.id, mode: 'follow', ...stat } })
+    const answeredAt = daysAgo(30)
+    const { recordDailyReviewAttemptInTx, settleDailyReviews } = await import('../services/daily-review.service')
+    const attempt = { learnerId, wordId: word.id, isCorrect: true, hadPriorPractice: true, now: answeredAt }
+    await prisma.$transaction(async tx => {
+      await recordDailyReviewAttemptInTx(tx, { ...attempt, skill: 'reading' })
+      await recordDailyReviewAttemptInTx(tx, { ...attempt, skill: 'typing', mode: 'follow' })
+    })
+    expect(await settleDailyReviews(learnerId, { wordIds: [word.id] })).toBe(2)
+
+    const settled = [
+      await prisma.vocabularyStat.findFirstOrThrow({ where: { learnerId, wordId: word.id, type: 'reading' } }),
+      await prisma.typingModeStat.findFirstOrThrow({ where: { learnerId, wordId: word.id, mode: 'follow' } })
+    ]
+    for (const after of settled) {
+      expect(after.lastReview).toEqual(answeredAt)
+      expect(todayKey(after.due!)).toBe(todayKey(new Date(answeredAt.getTime() + after.scheduledDays * 86_400_000)))
+    }
+  })
+
   it('runs the typing queue, answer, mark and list flow', async () => {
     const queue = await authed(api.get('/api/typing/queue')).query({
       bookCode,

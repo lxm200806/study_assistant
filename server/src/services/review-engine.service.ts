@@ -6,6 +6,7 @@ import {
   type Card,
   type Grade
 } from 'ts-fsrs'
+import { startOfDayKey, todayKey } from '../utils/date-key'
 
 export type MasteryStatus = 'mastered' | 'learning' | 'unfamiliar' | 'unpracticed'
 export type WeakReason = 'overdue' | 'low_retention' | 'recent_lapse'
@@ -122,7 +123,8 @@ export function cardToStatFields(card: Card, now: Date = new Date()): Pick<
 > {
   const retrievability = computeRetrievability(card, now)
   return {
-    due: card.due,
+    // 下次复习落在以后的日子时记为那天零点：按天到期，不卡到具体时刻。
+    due: todayKey(card.due) > todayKey(now) ? startOfDayKey(todayKey(card.due)) : card.due,
     stability: card.stability,
     difficulty: card.difficulty,
     reps: card.reps,

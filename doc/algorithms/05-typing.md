@@ -25,7 +25,7 @@
 
 1. 取词书全部词 `book.vocabulary`（按 `sortOrder` 升序）；
 2. 先 `settleDailyReviews(learnerId, { skill:'typing', wordIds, includeToday:true, settleOnlyFinished:true })` 把已完成日聚合落成 FSRS；
-3. 读该模式 `TypingModeStat`、`LearnerWordMark`；用 `typingCandidateFrom` 建 `QueueCandidate`：
+3. 读该词**所有模式**的 `TypingModeStat` 和 `LearnerWordMark`。`mergeModeStats` 合成一份：任一模式练过即算练过；`due`/`recentLapse` 取最近复习的模式，同一时刻取更难的（`follow < self < recall < dictation`）。请求里的 `mode` 不影响哪些词到期；错词本、收藏和到期统计同此规则。再用 `typingCandidateFrom` 建 `QueueCandidate`：
    - `practiced = practiceCount > 0`；
    - `dueMs = due && due <= now ? due.getTime() : null`（未到期 due 不算 due）；
    - `recentLapse` 取 stat 字段；
@@ -40,7 +40,7 @@
      - `typingCandidateFrom` 后映射为 `SmartQueueCandidate`：
        - `score`：`recentLapse ? 100 : inWrongBook ? 80 : dueMs != null ? 60 : practiced ? 10 : 0`；
        - `isNew = !practiced`；
-       - `due = dueMs != null`；
+       - `due = dueMs != null`，并带上 `dueMs`，同分时逾期最久的先出；
        - `weak = recentLapse || dayFlags.get(wordId)?.weak`；
        - `recentWrong = inWrongBook`；
        - `lapses = 0`；

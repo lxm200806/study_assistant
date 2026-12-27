@@ -167,7 +167,7 @@ weakTarget  = max(0, count - newQuota)
 
 ### 3.2 选择流程
 
-候选先按 `score` 降序、`order` 升序排序。`take(candidate)` 统一保证：
+候选先按 `score` 降序排序；同分时，给了 `dueMs` 的按逾期最久优先（拼读传入，认读不传），再按 `order` 升序。`take(candidate)` 统一保证：
 
 1. 不重复；已选过返回 false；
 2. **新词硬上限**：`candidate.isNew && newTaken >= dailyNewRemaining` 时拒绝；
@@ -205,6 +205,7 @@ weakTarget  = max(0, count - newQuota)
     - `lapses = typeStat?.lapses ?? 0`；
     - `score = computeSmartCoverageScore(...)`。
   - `pickSmartQueue(candidates, { count: remaining, dailyNewRemaining: remaining })`，其中 `remaining = count - remedialWords.length`；结果 = `remedialWords + picked` 再截断到 `count`。
+  - 返回的每个词带 `practiced`（该技能练过没有）。认读页面只让没练过的词进学习页，练过的直接检测；`unit` 模式不带此字段，全部先学。
 - **拼读 smart**（`typing.service.ts`）：候选 `buildTypingSmartCandidates`，`recentWrong = inWrongBook`、`lapses: 0`、`score` 简化分（recentLapse 100 > wrongbook 80 > due 60 > practiced 10 > new 0）；`dailyNewRemaining` 同样传 `remaining`。详见 `05-typing.md`。
 
 ---

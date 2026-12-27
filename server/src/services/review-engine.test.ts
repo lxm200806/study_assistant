@@ -7,6 +7,7 @@ import {
   replayPracticeHistory,
   MIN_REPS_FOR_MASTERED
 } from './review-engine.service'
+import { startOfDayKey, todayKey } from '../utils/date-key'
 
 describe('review-engine', () => {
   it('first correct answer stays low mastery and enters learning', () => {
@@ -49,6 +50,22 @@ describe('review-engine', () => {
 
     expect(getMasteryStatus(overdue, new Date('2026-01-01'))).toBe('unfamiliar')
     expect(getWeakReason(overdue, new Date('2026-01-01'))).toBe('overdue')
+  })
+
+  it('makes a review on a later day due from the start of that day', () => {
+    const evening = new Date('2027-01-01T20:00:00+08:00')
+    const learned = processPractice({ practiceCount: 0, correctCount: 0 }, true, evening)
+    expect(learned.due).toEqual(new Date('2027-01-02T00:00:00+08:00'))
+
+    const reviewed = processPractice(learned, true, new Date('2027-01-02T19:00:00+08:00'))
+    expect(todayKey(reviewed.due!) > '2027-01-02').toBe(true)
+    expect(reviewed.due).toEqual(startOfDayKey(todayKey(reviewed.due!)))
+  })
+
+  it('keeps a same-day short step at its exact time', () => {
+    const now = new Date('2027-01-01T20:00:00+08:00')
+    const missed = processPractice({ practiceCount: 0, correctCount: 0 }, false, now)
+    expect(missed.due).toEqual(new Date('2027-01-01T20:10:00+08:00'))
   })
 
   it('replay history produces stable fields', () => {

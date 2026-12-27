@@ -57,6 +57,7 @@ fsrs({
 
 - `retrievability = computeRetrievability(card, now)`；
 - `lastReview = card.last_review ?? now`；
+- `due`：FSRS 算出的时间落在 `now` 之后的日期时，记为那天 00:00（应用时区），按天到期；同一天内的短步骤保留精确时间。此前写入的精确时间在下次复习时自动改为按天；
 - `recentLapse` 不在 `cardToStatFields` 中，由 `processPracticeWithRating` 按 `rating === Again` 单独赋值。
 
 ### 2.3 可提取性与展示掌握度
@@ -172,6 +173,8 @@ return overdueDays * 100
   - `wasReview = params.hadPriorPractice`；
   - `modeStats = 合并初始`。
 
+两种情况都把 `updatedAt` 显式写成本次作答时间 `params.now`，延迟结算以它为复习时间（见 §3.5）。
+
 ### 3.3 当天重复出现角色
 
 `sameDayRepeatRole(lastCorrect, allowRepeat)`（认读与拼读共用语义）：
@@ -209,11 +212,13 @@ return overdueDays * 100
 
 ### 3.5 认读类 Review 词结算
 
-`settleVocabularyRowInTx(tx, row, now)`：
+结算用的复习时间不是结算发生的时间，而是 `settlementTime(row, stat.lastReview)`：当天最后一次作答时间（`row.updatedAt`），不晚于 `row.date` 当天结束，也不早于上一次复习。所以中途退出、隔很多天才结算，结果与当场完成一致。`settledAt` 仍记实际结算时间。
+
+`settleVocabularyRowInTx(tx, row)`：
 
 1. 取 `VocabularyStat(learnerId, wordId, type=row.skill)`；若不存在返回 `false`（行不标记 `settledAt`，留待后续）。
 2. `grade = gradeDailyReview(row.firstTryCorrect, row.lastCorrect).grade`；
-3. `fields = processPracticeWithRating(stat, grade, row.lastCorrect, now)`；
+3. `fields = processPracticeWithRating(stat, grade, row.lastCorrect, settlementTime(row, stat.lastReview))`；
 4. 更新 stat：
    - FSRS 字段来自 `fields`（`mastery` 不入库）；
    - `practiceCount = stat.practiceCount + row.attempts`；
@@ -224,14 +229,14 @@ return overdueDays * 100
 
 ### 3.6 拼读 Review 词结算
 
-`settleTypingRowInTx(tx, row, now)`：
+`settleTypingRowInTx(tx, row)`：
 
 1. 读取 `modeStats`，按 `TYPING_MODE_ORDER = ['follow','self','recall','dictation']` 遍历有 attempts 的模式；
 2. 每个模式取 `typingStatInputForMode`：
    - 已有该模式 `TypingModeStat` → 直接用；
    - 否则取同词其它模式中 `reps` 最高的记录作为初始：保留 `stability/difficulty/lapses/lastReview/lastPractice/retrievability`，但 `reps = min(1, prior.reps)`，`fsrsState='Learning'`，`practiceCount/correctCount=0`，`recentLapse=false`，`learningSteps=0`，`scheduledDays=0`（避免新模式继承过高熟练度）；
    - 都没有 → 空 stat。
-3. 对每个模式套用**同一个**当天评级 `gradeDailyReview(row.firstTryCorrect, row.lastCorrect)` 调用 `processPracticeWithRating(input, grade, row.lastCorrect, now)`；
+3. 对每个模式套用**同一个**当天评级 `gradeDailyReview(row.firstTryCorrect, row.lastCorrect)` 调用 `processPracticeWithRating(input, grade, row.lastCorrect, settlementTime(row, input.lastReview))`；
 4. upsert 该模式 `TypingModeStat`：调度字段 + `practiceCount = input.practiceCount + attempt.attempts`、`correctCount = input.correctCount + attempt.correct`；
 5. 若模式是 `recall` 或 `dictation`，同步到 `VocabularyStat(type='writing')`：写入同一份 FSRS 调度字段（去掉 `practiceCount/correctCount`），`practiceCount` 增量 `attempt.attempts`，正确计数增量 `attempt.correct`。若同一天同时有 recall 和 dictation，两者都会向 writing 累加计数，FSRS 调度以遍历顺序靠后的 `dictation` 写入结果为准。
 
@@ -296,6 +301,8 @@ lastCorrect  = eventuallyCorrect
 
 **筛选一次选对不永久跳过**（不设置 `skipMastered`），只是按 Good 排到未来；最终没对进入错词本。
 
+认读页面的筛选只认第一次选择：选错即提交 `eventuallyCorrect=false`。错词本认读与拼读共用，这个词也会出现在拼读推荐里。
+
 ---
 
 ## 4. 与练习入口的衔接
@@ -334,7 +341,7 @@ lastCorrect  = eventuallyCorrect
 
 - `review-engine.test.ts`：首次正确/错误、连续正确可达 mastered、逾期 unfamiliar/overdue、历史回放稳定。
 - `screening-logic.test.ts`：Good/Hard/Again 边界、placement 的 allowRepeat/lastCorrect。
-- `daily-review-repeat.test.ts`：`sameDayRepeatRole`、`__allowRepeat` 读写。
+- `daily-review-repeat.test.ts`：`sameDayRepeatRole`、`__allowRepeat` 读写、`settlementTime` 边界。
 - `typing-schedule.test.ts`：拼读卡调度复用 `processPractice`。
 - `integration/critical-flows.test.ts`：注册 → 会话 → practice → 完成、筛选与每日复习结算、拼读答题/标记/历史等真实数据库链路。
 

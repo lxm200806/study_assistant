@@ -1,7 +1,7 @@
 import { Prisma, type DailyWordReview } from '@prisma/client'
 import prisma from '../prisma/client'
 import { runSerializable } from '../prisma/tx'
-import { todayKey } from '../utils/date-key'
+import { addDaysToKey, startOfDayKey, todayKey } from '../utils/date-key'
 import {
   buildFsrsFieldsFromStat,
   fsrsWriteFields,
@@ -139,6 +139,8 @@ export async function recordDailyReviewAttemptInTx(
         ...(params.isCorrect ? { correctCount: { increment: 1 } } : {}),
         lastCorrect: params.isCorrect,
         dailyScore: nextDailyScore(existing.dailyScore, params.isCorrect, existing.correctCount),
+        // 结算按这个时间算，跟作答时间走，不用数据库自动生成的时间。
+        updatedAt: now,
         ...(modeStats ? { modeStats } : {})
       }
     })
@@ -158,6 +160,7 @@ export async function recordDailyReviewAttemptInTx(
       lastCorrect: params.isCorrect,
       dailyScore: nextDailyScore(0, params.isCorrect, 0),
       wasReview: params.hadPriorPractice,
+      updatedAt: now,
       modeStats: modeStats ?? {}
     }
   })
@@ -195,10 +198,22 @@ export function settledPracticeFields(
   }
 }
 
+/**
+ * 结算按当天最后一次作答的时间算，不按后来打开应用的时间。
+ * 不晚于作答那天结束，也不早于上一次复习。
+ */
+export function settlementTime(
+  row: Pick<DailyWordReview, 'date' | 'updatedAt'>,
+  lastReview: Date | null | undefined
+): Date {
+  const dayEnd = startOfDayKey(addDaysToKey(row.date, 1)).getTime() - 1
+  const answered = Math.min(row.updatedAt.getTime(), dayEnd)
+  return new Date(Math.max(answered, lastReview?.getTime() ?? 0))
+}
+
 async function settleVocabularyRowInTx(
   tx: Prisma.TransactionClient,
-  row: DailyWordReview,
-  now: Date
+  row: DailyWordReview
 ): Promise<boolean> {
   const stat = await tx.vocabularyStat.findUnique({
     where: {
@@ -212,7 +227,7 @@ async function settleVocabularyRowInTx(
   if (!stat) return false
 
   const { grade } = gradeDailyReview(row.firstTryCorrect, row.lastCorrect)
-  const fields = processPracticeWithRating(stat, grade, row.lastCorrect, now)
+  const fields = processPracticeWithRating(stat, grade, row.lastCorrect, settlementTime(row, stat.lastReview))
   await tx.vocabularyStat.update({
     where: {
       learnerId_wordId_type: {
@@ -267,8 +282,7 @@ async function typingStatInputForMode(
 
 async function settleTypingRowInTx(
   tx: Prisma.TransactionClient,
-  row: DailyWordReview,
-  now: Date
+  row: DailyWordReview
 ): Promise<boolean> {
   const modes = normalizeModeStats(row.modeStats)
   const { grade } = gradeDailyReview(row.firstTryCorrect, row.lastCorrect)
@@ -279,7 +293,7 @@ async function settleTypingRowInTx(
     if (!attempt || attempt.attempts <= 0) continue
 
     const input = await typingStatInputForMode(tx, row.learnerId, row.wordId, mode)
-    const fields = processPracticeWithRating(input, grade, row.lastCorrect, now)
+    const fields = processPracticeWithRating(input, grade, row.lastCorrect, settlementTime(row, input.lastReview))
     const schedule = fsrsWriteFields(fields)
     const practiceCount = (input.practiceCount ?? 0) + attempt.attempts
     const correctCount = (input.correctCount ?? 0) + attempt.correct
@@ -365,8 +379,8 @@ export async function settleDailyReviewsInTx(
     if (row.date === today && settleOnlyFinished && !row.lastCorrect) continue
     const applied =
       row.skill === 'typing'
-        ? await settleTypingRowInTx(tx, row, now)
-        : await settleVocabularyRowInTx(tx, row, now)
+        ? await settleTypingRowInTx(tx, row)
+        : await settleVocabularyRowInTx(tx, row)
     if (!applied) continue
     await tx.dailyWordReview.update({
       where: {
