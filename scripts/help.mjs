@@ -55,7 +55,8 @@ const CATALOG = [
       ['content:normalize-senses', '把旧 senseKey 残留收编回默认义项（默认 dry-run，-- --apply 执行）', ACTIVE],
       ['lint:server', '后端 ESLint（零警告）', ACTIVE],
       ['gen:api', '导出 OpenAPI 并生成 appx/types/api-generated.ts', ACTIVE],
-      ['openapi:check', '检查 Express 已挂载路由与 OpenAPI 注册是否同步（白名单之外的新路由会失败）', ACTIVE]
+      ['openapi:check', '检查 Express 已挂载路由与 OpenAPI 注册是否同步（白名单之外的新路由会失败）', ACTIVE],
+      ['wechat:oa-menu', '发布服务号自定义菜单（-- --dry-run 预览；-- --with-miniprogram 增加小程序入口）', ACTIVE]
     ]
   },
   {

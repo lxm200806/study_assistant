@@ -1130,3 +1130,42 @@ model ClassCapacityCode {
   @@index([groupId])
   @@map("zy_grp_capacity_code")
 }
+
+/// 服务号（公众号）粉丝。openid 与 User.wxOaOpenId 相同，可关联站内账号。
+model WechatOaFollower {
+  id             String    @id @default(uuid())
+  openid         String    @unique
+  subscribed     Boolean   @default(true)
+  /// 关注来源场景值（带参数二维码 qrscene_ 去掉前缀；普通关注为空）
+  scene          String    @default("")
+  subscribedAt   DateTime? @map("subscribed_at")
+  unsubscribedAt DateTime? @map("unsubscribed_at")
+  createdAt      DateTime  @default(now()) @map("created_at")
+  updatedAt      DateTime  @updatedAt @map("updated_at")
+
+  @@index([subscribed, updatedAt])
+  @@map("zy_usr_wechat_oa_follower")
+}
+
+/// 服务号消息流水：用户发来的消息/事件与后台客服回复。
+model WechatOaMessage {
+  id         String    @id @default(uuid())
+  openid     String
+  /// in：用户发来；out：后台回复
+  direction  String    @default("in")
+  /// text / image / voice / video / location / link / event / unknown
+  msgType    String    @default("text") @map("msg_type")
+  /// 去重键：普通消息用微信 MsgId，事件用 openid+时间+事件
+  dedupeKey  String?   @unique @map("dedupe_key")
+  event      String    @default("")
+  eventKey   String    @default("") @map("event_key")
+  content    String    @default("")
+  /// 后台人工回复的管理员账号 id
+  repliedBy  String?   @map("replied_by")
+  readAt     DateTime? @map("read_at")
+  createdAt  DateTime  @default(now()) @map("created_at")
+
+  @@index([openid, createdAt])
+  @@index([direction, readAt])
+  @@map("zy_log_wechat_oa_message")
+}

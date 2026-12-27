@@ -28,7 +28,8 @@
         "appx:assets": "node scripts/dev/appx-assets.mjs",
         "atlas:index": "node scripts/content/build-atlas-index.mjs",
         "test:vocabulary": "npm --prefix server run test:vocabulary",
-        "content:normalize-senses": "npm --prefix server run content:normalize-senses"
+        "content:normalize-senses": "npm --prefix server run content:normalize-senses",
+        "wechat:oa-menu": "npm --prefix server run wechat:oa-menu --"
     },
     "dependencies": {
         "pinia": "^2.1.7",

@@ -11,7 +11,7 @@ import {
   pickWechatPayChannel,
   wechatAuthErrorMessage
 } from '@/utils/wechat-pay'
-import { parseWechatLoginQuery } from '@/utils/wechat-auth'
+import { parseWechatLoginQuery, shouldAutoWechatLogin } from '@/utils/wechat-auth'
 
 const payParams: WechatJsapiPayParams = {
   appId: 'wx-app',
@@ -157,6 +157,16 @@ describe('wechat auth query parsing', () => {
       ticket: '',
       error: '已取消'
     })
+  })
+
+  it('auto triggers WeChat login only for oa=1 inside WeChat browser', () => {
+    expect(shouldAutoWechatLogin({ oa: '1' }, { isWechatBrowser: true })).toBe(true)
+    expect(shouldAutoWechatLogin({ oa: ' true ' }, { isWechatBrowser: true })).toBe(true)
+    expect(shouldAutoWechatLogin({ oa: '1' }, { isWechatBrowser: false })).toBe(false)
+    expect(shouldAutoWechatLogin({ oa: '0' }, { isWechatBrowser: true })).toBe(false)
+    expect(shouldAutoWechatLogin({ oa: 1 }, { isWechatBrowser: true })).toBe(false)
+    expect(shouldAutoWechatLogin(null, { isWechatBrowser: true })).toBe(false)
+    expect(shouldAutoWechatLogin({}, { isWechatBrowser: true })).toBe(false)
   })
 
   it('maps known oauth error codes to friendly messages', () => {

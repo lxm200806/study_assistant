@@ -57,6 +57,21 @@ export function parseWechatLoginQuery(
   return { ticket, error: rawError.length > 0 ? safeDecode(rawError) : '' }
 }
 
+/**
+ * 公众号菜单进入网页版时带有 ?oa=1：微信内置浏览器打开登录页时自动发起一次
+ * 微信授权登录，省去用户再点一次「微信登录」。每次页面加载只消费一次。
+ */
+export function shouldAutoWechatLogin(
+  query: Record<string, unknown> | null | undefined,
+  options: { isWechatBrowser: boolean }
+): boolean {
+  if (!options.isWechatBrowser || query == null) return false
+  const raw = query.oa
+  if (typeof raw !== 'string') return false
+  const value = raw.trim().toLowerCase()
+  return value === '1' || value === 'true'
+}
+
 export function wechatAuthErrorMessage(raw: string, fallback = '微信授权失败，请重试'): string {
   const message = raw.trim()
   if (!message) return fallback

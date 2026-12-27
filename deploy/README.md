@@ -148,7 +148,7 @@ docker compose -f docker-compose.prod.yml down -v
 
 要点：
 - 服务器 `.env.prod` 的 `WECHAT_OAUTH_APP_URL`、`WECHAT_PAY_H5_APP_URL`、`WECHAT_PAY_H5_REDIRECT_URL`、`WECHAT_PAY_NOTIFY_URL` 用 `https://<域名>`。
-- 回调路径 `/api/auth/wechat/callback` 与 `/api/billing/wechat/notify` 已走现有 `/api/` 反代，无需额外规则。
+- 回调路径 `/api/auth/wechat/callback`、`/api/billing/wechat/notify` 与服务号消息回调 `/api/wechat/oa/webhook` 已走现有 `/api/` 反代，无需额外规则。
 - 微信平台要求的域名校验文件（如公众号网页授权域名的 `MP_verify_xxxx.txt`）有两种放置方式：
   1. **gateway 直接返回（推荐，新增校验文件无需重打镜像）**：把文件放到服务器 `/opt/zhiyuguanji/wechat-verify/`（compose 挂载为容器内 `/var/www/wechat-verify/`），`https://app.muxizhiyu.cn/MP_verify_xxxx.txt` 可直接访问；
   2. **随学员网页镜像发布**：把文件放入 `deploy/web/verify/` 后重新发布 web 镜像（Dockerfile 会复制到网页根目录，容器内 Nginx 以 `text/plain` 直接返回，不会落到 SPA）。

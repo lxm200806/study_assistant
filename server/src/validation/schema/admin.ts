@@ -259,6 +259,29 @@ export const adminMissingWordsQuerySchema = z.object({
   issueType: z.enum(['missing_cn', 'parse_error']).optional()
 })
 
+export const adminWechatOaConversationQuerySchema = z.object({
+  q: z.string().trim().max(100).optional().default(''),
+  page: z.coerce.number().int().min(1).max(100_000).default(1),
+  limit: z.coerce.number().int().min(1).max(50).default(20)
+})
+
+const wechatOaOpenIdSchema = z
+  .string()
+  .trim()
+  .min(8, 'openid 不正确')
+  .max(64, 'openid 不正确')
+  .regex(/^[A-Za-z0-9_-]+$/, 'openid 不正确')
+
+export const adminWechatOaMessagesQuerySchema = z.object({
+  openid: wechatOaOpenIdSchema,
+  limit: z.coerce.number().int().min(1).max(200).default(100)
+})
+
+export const adminWechatOaReplyBodySchema = z.object({
+  openid: wechatOaOpenIdSchema,
+  content: z.string().trim().min(1, '请输入回复内容').max(1000, '回复内容不能超过 1000 字')
+})
+
 export type AdminAuditQuery = z.infer<typeof adminAuditQuerySchema>
 export type AdminFinanceQuery = z.infer<typeof adminFinanceQuerySchema>
 export type AdminDashboardQuery = z.infer<typeof adminDashboardQuerySchema>
@@ -284,3 +307,6 @@ export type AdminClassPatchBody = z.infer<typeof adminClassPatchBodySchema>
 export type AdminZhidouAdjustBody = z.infer<typeof adminZhidouAdjustBodySchema>
 export type AdminGrantCreditsBody = z.infer<typeof adminGrantCreditsBodySchema>
 export type AdminMissingWordsQuery = z.infer<typeof adminMissingWordsQuerySchema>
+export type AdminWechatOaConversationQuery = z.infer<typeof adminWechatOaConversationQuerySchema>
+export type AdminWechatOaMessagesQuery = z.infer<typeof adminWechatOaMessagesQuerySchema>
+export type AdminWechatOaReplyBody = z.infer<typeof adminWechatOaReplyBodySchema>

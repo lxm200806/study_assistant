@@ -37,3 +37,7 @@ export function canManageOperations(role: AdminRole): boolean {
 export function canManageFeedback(role: AdminRole): boolean {
   return role === 'super_admin' || role === 'ops' || role === 'support'
 }
+
+export function canReplyWechatService(role: AdminRole): boolean {
+  return role === 'super_admin' || role === 'ops' || role === 'support'
+}
