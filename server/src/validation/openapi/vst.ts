@@ -1,4 +1,16 @@
-import { registry, idParams, startVstSessionBody, vstAnswerBody, vstSessionResponse, vstAnswerResponse, badRequest, success } from './registry'
+import {
+  registry,
+  idParams,
+  startVstSessionBody,
+  vstAnswerBody,
+  vstSessionResponse,
+  vstActiveSessionResponse,
+  vstSessionListQuery,
+  vstSessionListResponse,
+  vstAnswerResponse,
+  badRequest,
+  success
+} from './registry'
 
 export function registerVstPaths(): void {
   registry.registerPath({
@@ -12,12 +24,38 @@ export function registerVstPaths(): void {
   })
   registry.registerPath({
     method: 'get',
+    path: '/api/vst/sessions/active',
+    tags: ['vst'],
+    summary: '查进行中的词汇量测试会话（续测）',
+    security: [{ bearerAuth: [] }],
+    responses: { 200: success(vstActiveSessionResponse), 400: badRequest, 409: badRequest }
+  })
+  registry.registerPath({
+    method: 'get',
+    path: '/api/vst/sessions',
+    tags: ['vst'],
+    summary: '词汇量测试历史记录（摘要）',
+    security: [{ bearerAuth: [] }],
+    request: { query: vstSessionListQuery },
+    responses: { 200: success(vstSessionListResponse), 400: badRequest }
+  })
+  registry.registerPath({
+    method: 'get',
     path: '/api/vst/sessions/{id}',
     tags: ['vst'],
     summary: '查词汇量测试会话',
     security: [{ bearerAuth: [] }],
     request: { params: idParams },
     responses: { 200: success(vstSessionResponse), 400: badRequest, 404: badRequest }
+  })
+  registry.registerPath({
+    method: 'post',
+    path: '/api/vst/sessions/{id}/abandon',
+    tags: ['vst'],
+    summary: '放弃进行中的词汇量测试会话',
+    security: [{ bearerAuth: [] }],
+    request: { params: idParams },
+    responses: { 200: success(vstSessionResponse), 400: badRequest, 404: badRequest, 409: badRequest }
   })
   registry.registerPath({
     method: 'post',

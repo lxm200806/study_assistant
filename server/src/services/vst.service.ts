@@ -49,12 +49,14 @@ export interface VstAnswerDto {
   optionIndex: number
 }
 
+export type VstSessionStatus = 'active' | 'completed' | 'abandoned'
+
 export interface VstSessionRecord {
   id: string
   learnerId: string
   mode: VstMode
   flow: VstFlow
-  status: 'active' | 'completed'
+  status: VstSessionStatus
   total: number
   currentBand: number
   wrongStreak: number
@@ -66,6 +68,24 @@ export interface VstSessionRecord {
   finishedAt: Date | null
   createdAt: Date
   updatedAt: Date
+}
+
+export interface VstSessionSummary {
+  id: string
+  mode: VstMode
+  flow: VstFlow
+  status: VstSessionStatus
+  total: number
+  answeredCount: number
+  correctCount: number
+  score: number
+  createdAt: Date
+  finishedAt: Date | null
+}
+
+export interface ListVstSessionsOptions {
+  status?: VstSessionStatus
+  limit?: number
 }
 
 export interface VstAnswerResult {
@@ -219,13 +239,18 @@ function normalizeRadar(raw: unknown): VstRadar {
   return { score: 0, bands: [] }
 }
 
+function parseStatus(raw: string): VstSessionStatus {
+  if (raw === 'completed' || raw === 'abandoned') return raw
+  return 'active'
+}
+
 function parseSession(row: VstSessionRow): VstSessionRecord {
   return {
     id: row.id,
     learnerId: row.learnerId,
     mode: row.mode as VstMode,
     flow: row.flow as VstFlow,
-    status: row.status === 'completed' ? 'completed' : 'active',
+    status: parseStatus(row.status),
     total: row.total,
     currentBand: row.currentBand,
     wrongStreak: row.wrongStreak,
@@ -264,6 +289,11 @@ export async function startVstSession(
   } else {
     questions.push(await drawQuestion(pool, VST_CAT_START_BAND, 0, usedWords, rnd))
   }
+  // 同一学习者每次只保留一个进行中的会话；新开测试时把旧的未完成会话标记为已放弃。
+  await prisma.vstSession.updateMany({
+    where: { learnerId, status: 'active' },
+    data: { status: 'abandoned' }
+  })
   const row = await prisma.vstSession.create({
     data: {
       learnerId,
@@ -291,6 +321,79 @@ export async function getVstSession(
   const row = await prisma.vstSession.findFirst({ where: { id: sessionId, learnerId } })
   if (!row) throw new VstSessionNotFoundError()
   return parseSession(row)
+}
+
+/** 查当前学习者进行中的会话（服务端兜底续测，不依赖本地缓存）。 */
+export async function getActiveVstSession(learnerId: string): Promise<VstSessionRecord | null> {
+  const row = await prisma.vstSession.findFirst({
+    where: { learnerId, status: 'active' },
+    orderBy: { updatedAt: 'desc' }
+  })
+  return row ? parseSession(row) : null
+}
+
+/** 测试历史列表（不返回题目/答案大字段，只给摘要）。 */
+export async function listVstSessions(
+  learnerId: string,
+  options: ListVstSessionsOptions = {}
+): Promise<{ total: number; items: VstSessionSummary[] }> {
+  const limit = Math.min(Math.max(Math.trunc(options.limit ?? 20), 1), 50)
+  const where: Prisma.VstSessionWhereInput = {
+    learnerId,
+    ...(options.status ? { status: options.status } : {})
+  }
+  const [total, rows] = await Promise.all([
+    prisma.vstSession.count({ where }),
+    prisma.vstSession.findMany({
+      where,
+      orderBy: { createdAt: 'desc' },
+      take: limit,
+      select: {
+        id: true,
+        mode: true,
+        flow: true,
+        status: true,
+        total: true,
+        answeredCount: true,
+        score: true,
+        answers: true,
+        createdAt: true,
+        finishedAt: true
+      }
+    })
+  ])
+  const items: VstSessionSummary[] = rows.map(row => {
+    const answers = Array.isArray(row.answers) ? (row.answers as unknown as VstAnswerRecord[]) : []
+    return {
+      id: row.id,
+      mode: row.mode as VstMode,
+      flow: row.flow as VstFlow,
+      status: parseStatus(row.status),
+      total: row.total,
+      answeredCount: row.answeredCount,
+      correctCount: answers.filter(a => a.isCorrect === true).length,
+      score: row.score,
+      createdAt: row.createdAt,
+      finishedAt: row.finishedAt
+    }
+  })
+  return { total, items }
+}
+
+/** 放弃进行中的会话（重新选择模式/出题方式时调用）。 */
+export async function abandonVstSession(
+  learnerId: string,
+  sessionId: string
+): Promise<VstSessionRecord> {
+  const session = await getVstSession(learnerId, sessionId)
+  if (session.status === 'completed') throw new VstAnswerConflictError('会话已结束')
+  if (session.status === 'active') {
+    await prisma.vstSession.updateMany({
+      where: { id: sessionId, learnerId, status: 'active' },
+      data: { status: 'abandoned' }
+    })
+  }
+  return getVstSession(learnerId, sessionId)
 }
 
 /** 提交一题作答：判分落库 + CAT 升降带/连错停 + 估分雷达。 */

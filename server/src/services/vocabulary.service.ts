@@ -1,5 +1,5 @@
 import prisma from '../prisma/client'
-import { WordType } from '../types'
+import { WORD_TYPES, WordType } from '../types'
 import { computeDisplayMastery } from './review-engine.service'
 import { isPhraseWord } from '../utils/word-kind'
 
@@ -26,11 +26,8 @@ export async function getRandomVocabulary(count: number = 10) {
 }
 
 export async function getVocabularyStats(userId: string, type?: WordType) {
-  const where: any = { learnerId: userId }
-  if (type) {
-    where.type = type
-  }
-  
+  const where: any = { learnerId: userId, type: type ?? { in: WORD_TYPES } }
+
   return prisma.vocabularyStat.findMany({
     where,
     include: { word: true }
@@ -39,7 +36,7 @@ export async function getVocabularyStats(userId: string, type?: WordType) {
 
 export async function getTrainingStats(userId: string) {
   const stats = await prisma.vocabularyStat.findMany({
-    where: { learnerId: userId },
+    where: { learnerId: userId, type: { in: WORD_TYPES } },
     select: {
       type: true,
       practiceCount: true,

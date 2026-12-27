@@ -1,4 +1,5 @@
 import prisma from '../prisma/client'
+import { WORD_TYPES } from '../types'
 import { todayKey } from '../utils/date-key'
 import { formatBookWord } from '../utils/wordFormat'
 import { isPhraseWord } from '../utils/word-kind'
@@ -96,7 +97,7 @@ export async function getBookProgress(userId: string, bookCode: string): Promise
 
 async function loadUserWordStats(userId: string, wordIds: string[]): Promise<Map<string, WordStatEntry[]>> {
   const stats = await prisma.vocabularyStat.findMany({
-    where: { learnerId: userId, wordId: { in: wordIds } }
+    where: { learnerId: userId, wordId: { in: wordIds }, type: { in: WORD_TYPES } }
   })
 
   const map = new Map<string, WordStatEntry[]>()

@@ -1,4 +1,5 @@
 import prisma from '../prisma/client'
+import { WORD_TYPES } from '../types'
 import { addDaysToKey, todayKey } from '../utils/date-key'
 import { runSerializable } from '../prisma/tx'
 import type { Prisma } from '@prisma/client'
@@ -198,7 +199,11 @@ export async function getWeeklyReport(userId: string) {
   const streak = logs.length ? logs[logs.length - 1].streak : 0
 
   const records = await prisma.trainingRecord.findMany({
-    where: { learnerId: userId, createdAt: { gte: new Date(Date.now() - 7 * 86400000) } }
+    where: {
+      learnerId: userId,
+      type: { in: WORD_TYPES },
+      createdAt: { gte: new Date(Date.now() - 7 * 86400000) }
+    }
   })
   const correct = records.filter(r => r.isCorrect).length
   const accuracy = records.length ? Math.round((correct / records.length) * 100) : 0

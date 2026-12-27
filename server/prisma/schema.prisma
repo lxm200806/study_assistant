@@ -718,7 +718,7 @@ model VstSession {
   mode          String
   /// classic＝固定 40 题 / cat＝band3 起步升降带
   flow          String
-  /// active / completed
+  /// active / completed / abandoned
   status        String    @default("active")
   /// 题数上限：classic 40 / cat 30
   total         Int       @default(0)

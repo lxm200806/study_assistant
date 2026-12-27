@@ -81,3 +81,12 @@ export function progressPct(answeredCount: number, total: number): number {
   if (total <= 0) return 0
   return Math.min(100, Math.round((answeredCount / total) * 100))
 }
+
+/** 历史记录时间：MM-DD HH:mm（本地时区）；解析失败返回空串。 */
+export function formatVstTime(iso: string | null): string {
+  if (iso == null || iso.length === 0) return ''
+  const d = new Date(iso)
+  if (Number.isNaN(d.getTime())) return ''
+  const pad = (n: number) => (n < 10 ? `0${n}` : `${n}`)
+  return `${pad(d.getMonth() + 1)}-${pad(d.getDate())} ${pad(d.getHours())}:${pad(d.getMinutes())}`
+}

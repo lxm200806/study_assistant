@@ -7,7 +7,13 @@ const prismaMock = vi.hoisted(() => {
     vocabularyStat: { upsert: vi.fn() }
   }
   return {
-    vstSession: { create: vi.fn(), findFirst: vi.fn() },
+    vstSession: {
+      create: vi.fn(),
+      findFirst: vi.fn(),
+      findMany: vi.fn(),
+      count: vi.fn(),
+      updateMany: vi.fn()
+    },
     vocabulary: { findMany: vi.fn() },
     $transaction: vi.fn(),
     tx
@@ -19,7 +25,10 @@ vi.mock('../prisma/client', () => ({ default: prismaMock }))
 import {
   VstAnswerConflictError,
   VstSessionNotFoundError,
+  abandonVstSession,
+  getActiveVstSession,
   getVstSession,
+  listVstSessions,
   recordVstAnswer,
   startVstSession
 } from './vst.service'
@@ -86,8 +95,27 @@ beforeEach(() => {
   })
 
   prismaMock.vstSession.findFirst.mockImplementation(async ({ where }) =>
-    where.id === 'sess-1' && where.learnerId === 'learner-1' ? store : null
+    store &&
+    store.learnerId === where.learnerId &&
+    (where.id == null || store.id === where.id) &&
+    (where.status == null || store.status === where.status)
+      ? store
+      : null
   )
+  prismaMock.vstSession.updateMany.mockImplementation(async ({ where, data }) => {
+    if (
+      store &&
+      store.learnerId === where.learnerId &&
+      (where.id == null || store.id === where.id) &&
+      (where.status == null || store.status === where.status)
+    ) {
+      Object.assign(store, data)
+      return { count: 1 }
+    }
+    return { count: 0 }
+  })
+  prismaMock.vstSession.count.mockResolvedValue(0)
+  prismaMock.vstSession.findMany.mockResolvedValue([])
 
   // 池 100% 在库：word 原文 → id-<word>（senseKey ''）
   prismaMock.vocabulary.findMany.mockImplementation(async ({ where }) =>
@@ -334,5 +362,76 @@ describe('recordVstAnswer', () => {
       recordVstAnswer('learner-1', 'sess-1', { index: 0, optionIndex: 0 }, rnd)
     ).rejects.toThrow('答题进度已变化，请刷新重试')
     expect(prismaMock.tx.trainingRecord.create).not.toHaveBeenCalled()
+  })
+})
+
+describe('session resume / history', () => {
+  it('getActiveVstSession: 只返回当前 learner 的 active 会话', async () => {
+    expect(await getActiveVstSession('learner-1')).toBeNull()
+    await startVstSession('learner-1', { mode: 'reading', flow: 'cat' }, rnd)
+
+    const active = await getActiveVstSession('learner-1')
+    expect(active?.id).toBe('sess-1')
+    expect(active?.status).toBe('active')
+    expect(await getActiveVstSession('learner-2')).toBeNull()
+  })
+
+  it('开新会话会把旧的 active 会话标记为 abandoned', async () => {
+    await startVstSession('learner-1', { mode: 'reading', flow: 'cat' }, rnd)
+    await startVstSession('learner-1', { mode: 'listening', flow: 'classic' }, rnd)
+
+    expect(prismaMock.vstSession.updateMany).toHaveBeenCalledWith({
+      where: { learnerId: 'learner-1', status: 'active' },
+      data: { status: 'abandoned' }
+    })
+    expect(store!.status).toBe('active')
+  })
+
+  it('listVstSessions: 返回摘要与正确题数，支持 status/limit', async () => {
+    prismaMock.vstSession.count.mockResolvedValueOnce(2)
+    prismaMock.vstSession.findMany.mockResolvedValueOnce([
+      {
+        id: 'sess-2',
+        mode: 'reading',
+        flow: 'classic',
+        status: 'completed',
+        total: 40,
+        answeredCount: 40,
+        score: 3200,
+        answers: [{ isCorrect: true }, { isCorrect: false }, { isCorrect: true }],
+        createdAt: new Date('2026-12-24T00:00:00Z'),
+        finishedAt: new Date('2026-12-24T00:10:00Z')
+      }
+    ])
+
+    const result = await listVstSessions('learner-1', { status: 'completed', limit: 5 })
+    expect(prismaMock.vstSession.count).toHaveBeenCalledWith({
+      where: { learnerId: 'learner-1', status: 'completed' }
+    })
+    expect(prismaMock.vstSession.findMany).toHaveBeenCalledWith(
+      expect.objectContaining({ take: 5, orderBy: { createdAt: 'desc' } })
+    )
+    expect(result.total).toBe(2)
+    expect(result.items[0]).toMatchObject({
+      id: 'sess-2',
+      correctCount: 2,
+      answeredCount: 40,
+      score: 3200,
+      status: 'completed'
+    })
+  })
+
+  it('abandonVstSession: active → abandoned；completed → 409；不存在 → 404', async () => {
+    await startVstSession('learner-1', { mode: 'reading', flow: 'cat' }, rnd)
+    const abandoned = await abandonVstSession('learner-1', 'sess-1')
+    expect(abandoned.status).toBe('abandoned')
+
+    store!.status = 'completed'
+    await expect(abandonVstSession('learner-1', 'sess-1')).rejects.toThrow(
+      VstAnswerConflictError
+    )
+    await expect(abandonVstSession('learner-1', 'sess-x')).rejects.toThrow(
+      VstSessionNotFoundError
+    )
   })
 })

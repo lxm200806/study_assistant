@@ -37,8 +37,11 @@ export interface VstQuestion {
   audio: string | null
 }
 
-/** 客户端题目视图：剥掉 correctOption（防提前看答案；作答响应里才揭示）。 */
-export type VstQuestionView = Omit<VstQuestion, 'correctOption'>
+/** 客户端题目视图：剥掉 correctOption 与 meaningZh（防提前看答案；作答响应才揭示正确释义）。 */
+export type VstQuestionView = Omit<VstQuestion, 'correctOption' | 'meaningZh'> & {
+  /** 只有已完成的报告会话才下发；作答中不下发，避免直接对照选项选出答案。 */
+  meaningZh?: string
+}
 
 export function toQuestionView(question: VstQuestion): VstQuestionView {
   return {
@@ -46,9 +49,16 @@ export function toQuestionView(question: VstQuestion): VstQuestionView {
     band: question.band,
     word: question.word,
     wordId: question.wordId,
-    meaningZh: question.meaningZh,
     options: question.options,
     audio: question.audio
+  }
+}
+
+/** 已完成会话的报告视图：带回正确中文释义，供错题列表显示。 */
+export function toRevealedQuestionView(question: VstQuestion): VstQuestionView {
+  return {
+    ...toQuestionView(question),
+    meaningZh: question.meaningZh
   }
 }
 

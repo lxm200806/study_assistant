@@ -1,7 +1,11 @@
 <template>
   <view class="desk">
+    <view v-if="booting" class="setup">
+      <text class="lede">正在加载测试记录…</text>
+    </view>
+
     <!-- 开始页：模式 + 出题方式 -->
-    <view v-if="phase === 'setup'" class="setup">
+    <view v-else-if="phase === 'setup'" class="setup">
       <text class="eyebrow">词汇量测试 · VST</text>
       <text class="setup-title">你认识多少英语单词？</text>
       <text class="lede">从 1.2 万词库按 5 个难度带抽题，四选一选中文义，测完给出词汇量估分和分带报告。</text>
@@ -33,7 +37,25 @@
       <button class="start" :disabled="starting" @tap="startTest">
         {{ starting ? '抽题中…' : '开始测试' }}
       </button>
-      <button v-if="session != null" class="ghost" @tap="restart">重新选择</button>
+
+      <view v-if="history.length > 0" class="band-card history-card">
+        <text class="band-title">最近测试记录</text>
+        <view
+          v-for="item in history"
+          :key="item.id"
+          class="history-row"
+          @tap="viewHistory(item.id)"
+        >
+          <view class="history-main">
+            <text class="history-score">{{ item.score }} 词</text>
+            <text class="history-meta">
+              {{ modeText(item.mode) }} · {{ flowText(item.flow) }} · 答对 {{ item.correctCount }}/{{ item.answeredCount }}
+            </text>
+          </view>
+          <text class="history-time">{{ historyTime(item) }}</text>
+        </view>
+        <text class="history-hint">点一条记录可回看分带报告</text>
+      </view>
     </view>
 
     <!-- 答题页 -->
@@ -44,7 +66,11 @@
         </view>
         <view class="topbar">
           <text class="top-meta">{{ modeLabel }} · 第 {{ position }}/{{ totalLabel }} 题</text>
-          <text v-if="activeFlow === 'cat'" class="band-chip">难度带 {{ currentBand }}</text>
+          <view class="topbar-right">
+            <text v-if="activeFlow === 'cat'" class="band-chip">难度带 {{ currentBand }}</text>
+            <text class="top-link" @tap="confirmRestart">重选</text>
+            <text class="top-link" @tap="exitQuiz">退出</text>
+          </view>
         </view>
 
         <view class="stage quiz-stage">
@@ -135,19 +161,21 @@ import {
   type VstMode,
   type VstQuestionView,
   type VstRadar,
+  type VstSessionSummary,
   type VstSessionView
 } from '@/services/vst'
 import {
   buildBandRows,
   buildWrongRows,
+  formatVstTime,
   optionClassFor,
   progressPct
 } from '@/utils/vst-report'
 
 /**
  * VST 词汇量测试（方案 §4.3 / §五 step 4）：
- * setup 选模式/出题方式 → quiz 四选一答题（听力自动播音频、阅读无声）→ done 分带报告。
- * 会话 id 存 storage，onShow 时 resume（刷新/返回重进都能续上）；
+ * setup 选模式/出题方式 + 最近测试记录 → quiz 四选一答题（听力自动播音频、阅读无声）→ done 分带报告。
+ * 进行中的会话由服务端 /vst/sessions/active 兜底续测（本地 storage 只做离线兜底）；
  * 每答一题立即 POST，服务端乐观锁防双记，409 冲突时 toast 提示重进。
  */
 
@@ -155,6 +183,7 @@ type Phase = 'setup' | 'quiz' | 'done'
 
 const SESSION_KEY = 'vstSessionId'
 
+const booting = ref(true)
 const phase = ref<Phase>('setup')
 const mode = ref<VstMode>('listening')
 const flow = ref<VstFlow>('classic')
@@ -165,8 +194,10 @@ const selectedIndex = ref(-1)
 const answered = ref(false)
 const submitting = ref(false)
 const lastResult = ref<VstAnswerResult | null>(null)
+const history = ref<VstSessionSummary[]>([])
 const windowWidth = ref(0)
 const isWide = computed(() => windowWidth.value >= 768)
+let entered = false
 
 /** 展示以会话为准（resume 后 picker 可能还没动过） */
 const activeMode = computed<VstMode>(() => session.value?.mode ?? mode.value)
@@ -203,7 +234,9 @@ const wrongRows = computed(() => {
 
 onShow(async () => {
   if (!(await requireEnglishStudent())) return
-  await resumeSession()
+  if (entered) return
+  entered = true
+  await syncOnEntry()
 })
 
 onMounted(() => {
@@ -223,8 +256,16 @@ function pickFlow(value: VstFlow): void {
   flow.value = value
 }
 
-function clearSession(): void {
+function clearStoredPointer(): void {
   uni.removeStorageSync(SESSION_KEY)
+}
+
+function hasStoredPointer(): boolean {
+  const raw = uni.getStorageSync(SESSION_KEY)
+  return typeof raw === 'string' && raw.trim().length > 0
+}
+
+function resetSessionState(): void {
   session.value = null
   currentQ.value = null
   lastResult.value = null
@@ -232,42 +273,136 @@ function clearSession(): void {
   selectedIndex.value = -1
 }
 
-/** 刷新/重进时从服务端恢复会话（服务端 answeredCount 是权威）。 */
-async function resumeSession(): Promise<void> {
+function clearSession(): void {
+  clearStoredPointer()
+  resetSessionState()
+}
+
+/** 进入页面：优先从服务端找进行中的测试（换设备/清缓存后也能续上）。 */
+async function syncOnEntry(): Promise<void> {
+  booting.value = true
+  try {
+    let active: VstSessionView | null = null
+    let checked = false
+    try {
+      const res = await vstAPI.active()
+      if (res.success === true) {
+        active = res.data ?? null
+        checked = true
+      }
+    } catch (_) {
+      checked = false
+    }
+    if (active != null) {
+      applySession(active)
+      void loadHistory()
+      return
+    }
+    if (!checked) {
+      const resumed = await tryResumeStored()
+      if (resumed) {
+        void loadHistory()
+        return
+      }
+    }
+    // 服务端没有进行中会话时才清理本地指针；离线且 fetch 失败时保留指针，下次再续
+    if (checked || !hasStoredPointer()) clearStoredPointer()
+    resetSessionState()
+    phase.value = 'setup'
+    await loadHistory()
+  } finally {
+    booting.value = false
+  }
+}
+
+/** 网络异常时退回本地会话指针；仅 404 才清理指针。 */
+async function tryResumeStored(): Promise<boolean> {
   const raw = uni.getStorageSync(SESSION_KEY)
   const id = typeof raw === 'string' ? raw.trim() : ''
-  if (id.length === 0) {
-    phase.value = 'setup'
-    return
-  }
+  if (id.length === 0) return false
   try {
     const res = await vstAPI.get(id)
     const s = res.data
-    if (res.success !== true || s == null) {
-      clearSession()
-      phase.value = 'setup'
+    if (res.success === true && s != null) {
+      if (s.status === 'active' && s.currentQuestionIndex != null) {
+        applySession(s)
+        return phase.value === 'quiz'
+      }
+      clearStoredPointer()
+      return false
+    }
+    clearStoredPointer()
+    return false
+  } catch (error) {
+    const status = (error as { status?: number }).status
+    if (status === 404) clearStoredPointer()
+    return false
+  }
+}
+
+/** 把服务端会话落到页面：active → 答题页；completed → 报告页。 */
+function applySession(s: VstSessionView): void {
+  session.value = s
+  if (s.status === 'active' && s.currentQuestionIndex != null) {
+    const q = s.questions[s.currentQuestionIndex] ?? null
+    if (q != null) {
+      uni.setStorageSync(SESSION_KEY, s.id)
+      currentQ.value = q
+      answered.value = false
+      selectedIndex.value = -1
+      lastResult.value = null
+      phase.value = 'quiz'
+      playQuestionAudio(q)
       return
     }
-    session.value = s
-    if (s.status === 'completed' || s.currentQuestionIndex == null) {
-      phase.value = 'done'
-      return
-    }
-    const q = s.questions[s.currentQuestionIndex]
-    if (q == null) {
-      phase.value = 'done'
-      return
-    }
-    currentQ.value = q
+  }
+  if (s.status === 'completed') {
+    clearStoredPointer()
+    currentQ.value = null
+    lastResult.value = null
     answered.value = false
     selectedIndex.value = -1
-    lastResult.value = null
-    phase.value = 'quiz'
-    playQuestionAudio(q)
-  } catch (_) {
-    clearSession()
-    phase.value = 'setup'
+    phase.value = 'done'
+    return
   }
+  clearSession()
+  phase.value = 'setup'
+}
+
+async function loadHistory(): Promise<void> {
+  try {
+    const res = await vstAPI.list({ status: 'completed', limit: 10 })
+    if (res.success === true && res.data != null) {
+      history.value = res.data.items
+    }
+  } catch (_) {
+    // 保留已有历史，网络恢复后重进会刷新
+  }
+}
+
+async function viewHistory(id: string): Promise<void> {
+  try {
+    const res = await vstAPI.get(id)
+    if (res.success === true && res.data != null) {
+      applySession(res.data)
+      return
+    }
+    uni.showToast({ title: errorMessage(res.error, '读取记录失败'), icon: 'none' })
+  } catch (error) {
+    uni.showToast({ title: errorMessage(unknownMessage(error), '读取记录失败'), icon: 'none' })
+  }
+}
+
+function modeText(value: string): string {
+  return value === 'listening' ? '听力' : '阅读'
+}
+
+function flowText(value: string): string {
+  return value === 'cat' ? '自适应' : '经典'
+}
+
+function historyTime(item: VstSessionSummary): string {
+  return formatVstTime(item.finishedAt ?? item.createdAt)
 }
 
 async function startTest(): Promise<void> {
@@ -317,6 +452,9 @@ async function selectOption(index: number): Promise<void> {
     // 本地会话同步（answers/questions/status 以服务端返回为准补记）
     s.answeredCount = r.answeredCount
     s.currentBand = r.currentBand
+    const answeredQ = s.questions.find((item: VstQuestionView) => item.index === q.index)
+    if (answeredQ != null) answeredQ.meaningZh = r.correctMeaning
+    q.meaningZh = r.correctMeaning
     s.answers.push({
       index: q.index,
       word: q.word,
@@ -331,6 +469,8 @@ async function selectOption(index: number): Promise<void> {
       s.status = 'completed'
       s.score = r.score ?? s.score
       if (r.radar != null) s.radar = r.radar
+      clearStoredPointer()
+      void loadHistory()
     }
   } catch (error) {
     uni.showToast({ title: errorMessage(unknownMessage(error), '提交失败，请重进页面'), icon: 'none' })
@@ -387,9 +527,33 @@ function replayAudio(): void {
   playQuestionAudio(currentQ.value)
 }
 
-function restart(): void {
+async function restart(): Promise<void> {
+  const s = session.value
+  if (s != null && s.status === 'active') {
+    try {
+      await vstAPI.abandon(s.id)
+    } catch (_) {
+      // 放弃失败也先清本地；开新测试时服务端会自动放弃旧会话
+    }
+  }
   clearSession()
   phase.value = 'setup'
+  await loadHistory()
+}
+
+function confirmRestart(): void {
+  if (submitting.value) return
+  uni.showModal({
+    title: '重新选择测试',
+    content: '当前测试进度将作废，确定重新开始吗？',
+    success: (res) => {
+      if (res.confirm) void restart()
+    }
+  })
+}
+
+function exitQuiz(): void {
+  exitToHub()
 }
 
 function exitToHub(): void {
@@ -539,6 +703,18 @@ function unknownMessage(error: unknown): string | undefined {
 .top-meta {
   font-size: 13px;
   color: var(--appx-text-2, #6d645b);
+}
+
+.topbar-right {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.top-link {
+  margin-left: 10px;
+  font-size: 12px;
+  color: var(--appx-accent, #0f6e6a);
 }
 
 .band-chip {
@@ -733,6 +909,51 @@ function unknownMessage(error: unknown): string | undefined {
   border-width: 1px;
   border-style: solid;
   border-color: var(--appx-border, #e0d7cb);
+}
+
+.history-card {
+  margin-top: 20px;
+}
+
+.history-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 9px 0;
+}
+
+.history-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.history-score {
+  display: block;
+  font-size: 15px;
+  font-weight: bold;
+  color: var(--appx-accent, #0f6e6a);
+}
+
+.history-meta {
+  display: block;
+  margin-top: 2px;
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--appx-text-2, #5c5348);
+}
+
+.history-time {
+  flex-shrink: 0;
+  margin-left: 10px;
+  font-size: 12px;
+  color: var(--appx-text-3, #8a8175);
+}
+
+.history-hint {
+  display: block;
+  margin-top: 4px;
+  font-size: 11px;
+  color: var(--appx-text-3, #8a8175);
 }
 
 .band-title {

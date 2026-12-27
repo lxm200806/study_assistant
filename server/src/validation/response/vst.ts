@@ -1,14 +1,14 @@
 import { z } from 'zod'
 import { anyObject } from './common'
 
-/** VST 题目客户端视图（剥 correctOption，作答响应里才揭示）。 */
+/** VST 题目客户端视图（作答中剥 correctOption/meaningZh，完成后报告才带 meaningZh）。 */
 export const vstQuestionViewSchema = z
   .object({
     index: z.number(),
     band: z.number(),
     word: z.string(),
     wordId: z.string(),
-    meaningZh: z.string(),
+    meaningZh: z.string().optional(),
     options: z.array(z.string()),
     audio: z.string().nullable()
   })
@@ -57,6 +57,34 @@ export const vstSessionDataSchema = z
 export const vstSessionResponseSchema = z.object({
   success: z.literal(true),
   data: vstSessionDataSchema
+})
+
+export const vstActiveSessionResponseSchema = z.object({
+  success: z.literal(true),
+  data: vstSessionDataSchema.nullable()
+})
+
+export const vstSessionSummarySchema = z
+  .object({
+    id: z.string(),
+    mode: z.string(),
+    flow: z.string(),
+    status: z.string(),
+    total: z.number(),
+    answeredCount: z.number(),
+    correctCount: z.number(),
+    score: z.number(),
+    createdAt: z.string(),
+    finishedAt: z.string().nullable()
+  })
+  .passthrough()
+
+export const vstSessionListResponseSchema = z.object({
+  success: z.literal(true),
+  data: z.object({
+    total: z.number(),
+    items: z.array(vstSessionSummarySchema)
+  })
 })
 
 export const vstAnswerDataSchema = z

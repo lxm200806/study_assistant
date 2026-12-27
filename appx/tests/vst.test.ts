@@ -2,6 +2,7 @@ import { beforeEach, describe, expect, it, vi } from 'vitest'
 import {
   buildBandRows,
   buildWrongRows,
+  formatVstTime,
   optionClassFor,
   progressPct
 } from '@/utils/vst-report'
@@ -109,6 +110,14 @@ describe('vst report helpers', () => {
     expect(progressPct(40, 40)).toBe(100)
     expect(progressPct(45, 40)).toBe(100)
   })
+
+  it('formatVstTime: 本地 MM-DD HH:mm；空值/非法返回空串', () => {
+    expect(formatVstTime(null)).toBe('')
+    expect(formatVstTime('')).toBe('')
+    expect(formatVstTime('not-a-date')).toBe('')
+    const d = new Date(2026, 11, 27, 9, 5)
+    expect(formatVstTime(d.toISOString())).toBe('12-27 09:05')
+  })
 })
 
 describe('vstAPI wrapper', () => {
@@ -138,5 +147,28 @@ describe('vstAPI wrapper', () => {
       index: 3,
       optionIndex: 2
     })
+  })
+
+  it('active: GET /vst/sessions/active', async () => {
+    client.request.mockResolvedValue({ success: true, data: null })
+    await vstAPI.active()
+    expect(client.request).toHaveBeenCalledWith('/vst/sessions/active', 'GET')
+  })
+
+  it('list: GET /vst/sessions 拼接 status/limit 查询串', async () => {
+    client.request.mockResolvedValue({ success: true, data: { total: 0, items: [] } })
+    await vstAPI.list({ status: 'completed', limit: 5 })
+    expect(client.request).toHaveBeenCalledWith(
+      '/vst/sessions?status=completed&limit=5',
+      'GET'
+    )
+    await vstAPI.list()
+    expect(client.request).toHaveBeenLastCalledWith('/vst/sessions', 'GET')
+  })
+
+  it('abandon: POST /vst/sessions/:id/abandon', async () => {
+    client.request.mockResolvedValue({ success: true, data: {} })
+    await vstAPI.abandon('sess-1')
+    expect(client.request).toHaveBeenCalledWith('/vst/sessions/sess-1/abandon', 'POST')
   })
 })

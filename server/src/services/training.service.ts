@@ -293,7 +293,7 @@ export async function getTrainingHistory(userId: string, page: number = 1, limit
   const skip = (page - 1) * limit
 
   return prisma.trainingRecord.findMany({
-    where: { learnerId: userId },
+    where: { learnerId: userId, type: { in: TRAINING_TYPES } },
     include: { word: true },
     orderBy: { createdAt: 'desc' },
     skip,

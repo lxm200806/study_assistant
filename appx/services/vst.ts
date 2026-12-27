@@ -9,14 +9,16 @@ import type { ApiResponse } from '@/types/auth'
 
 export type VstMode = 'listening' | 'reading'
 export type VstFlow = 'classic' | 'cat'
+export type VstSessionStatus = 'active' | 'completed' | 'abandoned'
 
-/** 题目视图（无 correctOption；audio 为音频包相对路径，null → 客户端 TTS）。 */
+/** 题目视图（作答中无 correctOption / meaningZh；audio 为音频包相对路径，null → 客户端 TTS）。 */
 export interface VstQuestionView {
   index: number
   band: number
   word: string
   wordId: string
-  meaningZh: string
+  /** 仅已完成报告会话返回；答题时用作答结果的 correctMeaning。 */
+  meaningZh?: string
   options: string[]
   audio: string | null
 }
@@ -51,7 +53,7 @@ export interface VstSessionView {
   learnerId: string
   mode: VstMode
   flow: VstFlow
-  status: 'active' | 'completed'
+  status: VstSessionStatus
   total: number
   currentBand: number
   wrongStreak: number
@@ -60,11 +62,30 @@ export interface VstSessionView {
   answers: VstAnswerRecord[]
   score: number
   radar: VstRadar
-  /** active → 下一待答题下标；completed → null */
+  /** active → 下一待答题下标；completed / abandoned → null */
   currentQuestionIndex: number | null
   finishedAt: string | null
   createdAt: string
   updatedAt: string
+}
+
+/** 测试历史摘要（列表页用，不含题目/答案大字段）。 */
+export interface VstSessionSummary {
+  id: string
+  mode: VstMode
+  flow: VstFlow
+  status: VstSessionStatus
+  total: number
+  answeredCount: number
+  correctCount: number
+  score: number
+  createdAt: string
+  finishedAt: string | null
+}
+
+export interface VstSessionList {
+  total: number
+  items: VstSessionSummary[]
 }
 
 export interface VstAnswerResult {
@@ -103,6 +124,25 @@ export const vstAPI = {
 
   get(sessionId: string): Promise<ApiResponse<VstSessionView>> {
     return request<VstSessionView>(`/vst/sessions/${encodeURIComponent(sessionId)}`, 'GET')
+  },
+
+  active(): Promise<ApiResponse<VstSessionView | null>> {
+    return request<VstSessionView | null>('/vst/sessions/active', 'GET')
+  },
+
+  list(params?: { status?: VstSessionStatus; limit?: number }): Promise<ApiResponse<VstSessionList>> {
+    const parts: string[] = []
+    if (params?.status != null) parts.push(`status=${encodeURIComponent(params.status)}`)
+    if (params?.limit != null) parts.push(`limit=${encodeURIComponent(String(params.limit))}`)
+    const query = parts.length > 0 ? `?${parts.join('&')}` : ''
+    return request<VstSessionList>(`/vst/sessions${query}`, 'GET')
+  },
+
+  abandon(sessionId: string): Promise<ApiResponse<VstSessionView>> {
+    return request<VstSessionView>(
+      `/vst/sessions/${encodeURIComponent(sessionId)}/abandon`,
+      'POST'
+    )
   },
 
   answer(sessionId: string, body: VstAnswerBody): Promise<ApiResponse<VstAnswerResult>> {

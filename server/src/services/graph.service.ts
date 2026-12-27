@@ -1,4 +1,5 @@
 ﻿import prisma from '../prisma/client'
+import { WORD_TYPES } from '../types'
 import { getBookByCode } from './book.service'
 import {
   aggregateBookWordStats,
@@ -34,7 +35,7 @@ async function loadStatsMap(userId: string, wordIds: string[]): Promise<Map<stri
   const map = new Map<string, WordStatEntry[]>()
   if (!wordIds.length) return map
   const stats = await prisma.vocabularyStat.findMany({
-    where: { learnerId: userId, wordId: { in: wordIds } }
+    where: { learnerId: userId, wordId: { in: wordIds }, type: { in: WORD_TYPES } }
   })
   for (const stat of stats) {
     const list = map.get(stat.wordId) || []

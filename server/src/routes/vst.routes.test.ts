@@ -29,6 +29,9 @@ const svc = vi.hoisted(() => {
   return {
     startVstSession: vi.fn(),
     getVstSession: vi.fn(),
+    getActiveVstSession: vi.fn(),
+    listVstSessions: vi.fn(),
+    abandonVstSession: vi.fn(),
     recordVstAnswer: vi.fn(),
     noteStudying: vi.fn(),
     VstSessionNotFoundError,
@@ -40,6 +43,9 @@ const svc = vi.hoisted(() => {
 vi.mock('../services/vst.service', () => ({
   startVstSession: svc.startVstSession,
   getVstSession: svc.getVstSession,
+  getActiveVstSession: svc.getActiveVstSession,
+  listVstSessions: svc.listVstSessions,
+  abandonVstSession: svc.abandonVstSession,
   recordVstAnswer: svc.recordVstAnswer,
   VstSessionNotFoundError: svc.VstSessionNotFoundError,
   VstAnswerConflictError: svc.VstAnswerConflictError,
@@ -120,7 +126,7 @@ beforeEach(() => {
 })
 
 describe('POST /api/vst/sessions', () => {
-  it('开会话成功：题目视图剥 correctOption，附 currentQuestionIndex 与 ISO 日期', async () => {
+  it('开会话成功：题目视图剥 correctOption 与 meaningZh，附 currentQuestionIndex 与 ISO 日期', async () => {
     svc.startVstSession.mockResolvedValue(makeSession())
 
     const res = await request(buildApp())
@@ -134,6 +140,7 @@ describe('POST /api/vst/sessions', () => {
     expect(res.body.data.currentQuestionIndex).toBe(0)
     expect(res.body.data.questions).toHaveLength(1)
     expect(res.body.data.questions[0]).not.toHaveProperty('correctOption')
+    expect(res.body.data.questions[0]).not.toHaveProperty('meaningZh')
     expect(res.body.data.questions[0].word).toBe('abandon')
     expect(res.body.data.createdAt).toBe('2026-12-23T00:00:00.000Z')
     expect(svc.startVstSession).toHaveBeenCalledWith('learner-1', {
@@ -184,7 +191,7 @@ describe('GET /api/vst/sessions/:id', () => {
     expect(svc.getVstSession).toHaveBeenCalledWith('learner-1', 'sess-1')
   })
 
-  it('completed 会话 currentQuestionIndex 为 null', async () => {
+  it('completed 会话 currentQuestionIndex 为 null，报告视图带 meaningZh', async () => {
     svc.getVstSession.mockResolvedValue(
       makeSession({
         status: 'completed',
@@ -199,6 +206,23 @@ describe('GET /api/vst/sessions/:id', () => {
     expect(res.status).toBe(200)
     expect(res.body.data.currentQuestionIndex).toBeNull()
     expect(res.body.data.finishedAt).toBe('2026-12-23T00:05:00.000Z')
+    expect(res.body.data.questions[0].meaningZh).toBe('放弃；抛弃')
+    expect(res.body.data.questions[0]).not.toHaveProperty('correctOption')
+  })
+
+  it('active 会话只对已答题揭示 meaningZh，待答题不泄露', async () => {
+    svc.getVstSession.mockResolvedValue(
+      makeSession({
+        answeredCount: 1,
+        questions: [makeQuestion(), makeQuestion({ index: 1 })]
+      })
+    )
+
+    const res = await request(buildApp()).get('/api/vst/sessions/sess-1')
+
+    expect(res.status).toBe(200)
+    expect(res.body.data.questions[0].meaningZh).toBe('放弃；抛弃')
+    expect(res.body.data.questions[1]).not.toHaveProperty('meaningZh')
   })
 
   it('会话不存在 → 404', async () => {
@@ -315,5 +339,101 @@ describe('POST /api/vst/sessions/:id/answers', () => {
 
     expect(res.status).toBe(400)
     expect(svc.recordVstAnswer).not.toHaveBeenCalled()
+  })
+})
+
+describe('GET /api/vst/sessions/active', () => {
+  it('返回进行中会话，待答题不带 meaningZh', async () => {
+    svc.getActiveVstSession.mockResolvedValue(
+      makeSession({
+        answeredCount: 2,
+        questions: [0, 1, 2, 3].map(i => makeQuestion({ index: i }))
+      })
+    )
+
+    const res = await request(buildApp()).get('/api/vst/sessions/active')
+
+    expect(res.status).toBe(200)
+    expect(res.body.data.id).toBe('sess-1')
+    expect(res.body.data.currentQuestionIndex).toBe(2)
+    expect(res.body.data.questions[2]).not.toHaveProperty('meaningZh')
+    expect(svc.getActiveVstSession).toHaveBeenCalledWith('learner-1')
+  })
+
+  it('没有进行中会话 → data: null', async () => {
+    svc.getActiveVstSession.mockResolvedValue(null)
+
+    const res = await request(buildApp()).get('/api/vst/sessions/active')
+
+    expect(res.status).toBe(200)
+    expect(res.body.success).toBe(true)
+    expect(res.body.data).toBeNull()
+  })
+})
+
+describe('GET /api/vst/sessions', () => {
+  it('返回历史摘要列表并透传 status/limit', async () => {
+    svc.listVstSessions.mockResolvedValue({
+      total: 3,
+      items: [
+        {
+          id: 'sess-2',
+          mode: 'reading',
+          flow: 'classic',
+          status: 'completed',
+          total: 40,
+          answeredCount: 40,
+          correctCount: 30,
+          score: 3200,
+          createdAt: new Date('2026-12-24T00:00:00Z'),
+          finishedAt: new Date('2026-12-24T00:05:00Z')
+        }
+      ]
+    })
+
+    const res = await request(buildApp()).get('/api/vst/sessions?status=completed&limit=5')
+
+    expect(res.status).toBe(200)
+    expect(svc.listVstSessions).toHaveBeenCalledWith('learner-1', {
+      status: 'completed',
+      limit: 5
+    })
+    expect(res.body.data.total).toBe(3)
+    expect(res.body.data.items[0]).toMatchObject({
+      id: 'sess-2',
+      correctCount: 30,
+      createdAt: '2026-12-24T00:00:00.000Z',
+      finishedAt: '2026-12-24T00:05:00.000Z'
+    })
+  })
+
+  it('status/limit 非法 → 400', async () => {
+    const res = await request(buildApp()).get('/api/vst/sessions?limit=100')
+
+    expect(res.status).toBe(400)
+    expect(res.body.code).toBe('INVALID_REQUEST')
+    expect(svc.listVstSessions).not.toHaveBeenCalled()
+  })
+})
+
+describe('POST /api/vst/sessions/:id/abandon', () => {
+  it('放弃成功返回会话视图', async () => {
+    svc.abandonVstSession.mockResolvedValue(makeSession({ status: 'abandoned' }))
+
+    const res = await request(buildApp()).post('/api/vst/sessions/sess-1/abandon')
+
+    expect(res.status).toBe(200)
+    expect(res.body.data.status).toBe('abandoned')
+    expect(svc.abandonVstSession).toHaveBeenCalledWith('learner-1', 'sess-1')
+  })
+
+  it('已完成会话 → 409；不存在 → 404', async () => {
+    svc.abandonVstSession.mockRejectedValueOnce(new svc.VstAnswerConflictError('会话已结束'))
+    let res = await request(buildApp()).post('/api/vst/sessions/sess-1/abandon')
+    expect(res.status).toBe(409)
+
+    svc.abandonVstSession.mockRejectedValueOnce(new svc.VstSessionNotFoundError())
+    res = await request(buildApp()).post('/api/vst/sessions/sess-1/abandon')
+    expect(res.status).toBe(404)
   })
 })

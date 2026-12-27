@@ -7,7 +7,8 @@ import {
   nextCatBand,
   pickDistractors,
   shuffled,
-  toQuestionView
+  toQuestionView,
+  toRevealedQuestionView
 } from './vst-logic'
 
 /** seeded RNG（测试确定性）。 */
@@ -115,16 +116,26 @@ describe('assembleQuestion / toQuestionView', () => {
     expect(new Set(q.options).size).toBe(VST_OPTION_COUNT)
   })
 
-  it('view drops correctOption, keeps the rest', () => {
+  it('view drops correctOption and meaningZh, keeps the rest', () => {
     const target = pool.words[5][0]
     const distractors = pickDistractors(pool, 5, target, 3, rnd)
     const q = assembleQuestion({ index: 0, band: 5, target, wordId: 'wid-5' }, distractors, rnd)
     const view = toQuestionView(q)
     expect(view).not.toHaveProperty('correctOption')
+    expect(view).not.toHaveProperty('meaningZh')
     expect(view.word).toBe(q.word)
     expect(view.options).toEqual(q.options)
     expect(view.wordId).toBe('wid-5')
     expect(view.audio).toBeNull()
+  })
+
+  it('revealed view adds meaningZh for completed reports only', () => {
+    const target = pool.words[5][0]
+    const distractors = pickDistractors(pool, 5, target, 3, rnd)
+    const q = assembleQuestion({ index: 0, band: 5, target, wordId: 'wid-5' }, distractors, rnd)
+    const view = toRevealedQuestionView(q)
+    expect(view).not.toHaveProperty('correctOption')
+    expect(view.meaningZh).toBe(q.meaningZh)
   })
 })
 

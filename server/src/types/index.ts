@@ -2,6 +2,9 @@ import type { WordPronunciation, WordSyllables } from '../data/vocabulary/enrich
 
 export type WordType = 'listening' | 'speaking' | 'reading' | 'writing'
 
+/** 四类学习技能；VST 等辅助测试的 VocabularyStat 行不应混入学习统计/覆盖度。 */
+export const WORD_TYPES: WordType[] = ['listening', 'speaking', 'reading', 'writing']
+
 export interface LoginDto {
   username: string
   password: string

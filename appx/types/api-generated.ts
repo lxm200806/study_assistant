@@ -2170,7 +2170,37 @@ export interface paths {
             path?: never;
             cookie?: never;
         };
-        get?: never;
+        /** 词汇量测试历史记录（摘要） */
+        get: {
+            parameters: {
+                query?: {
+                    status?: "active" | "completed" | "abandoned";
+                    limit?: number;
+                };
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody?: never;
+            responses: {
+                /** @description 成功 */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["VstSessionListResponse"];
+                    };
+                };
+                /** @description 请求参数不正确 */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+            };
+        };
         put?: never;
         /** 开词汇量测试会话（classic 40 题 / cat ≤30 题） */
         post: {
@@ -2211,6 +2241,56 @@ export interface paths {
                 };
             };
         };
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/vst/sessions/active": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** 查进行中的词汇量测试会话（续测） */
+        get: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody?: never;
+            responses: {
+                /** @description 成功 */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["VstActiveSessionResponse"];
+                    };
+                };
+                /** @description 请求参数不正确 */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+                /** @description 请求参数不正确 */
+                409: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+            };
+        };
+        put?: never;
+        post?: never;
         delete?: never;
         options?: never;
         head?: never;
@@ -2263,6 +2343,65 @@ export interface paths {
         };
         put?: never;
         post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/vst/sessions/{id}/abandon": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** 放弃进行中的词汇量测试会话 */
+        post: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path: {
+                    id: string;
+                };
+                cookie?: never;
+            };
+            requestBody?: never;
+            responses: {
+                /** @description 成功 */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["VstSessionResponse"];
+                    };
+                };
+                /** @description 请求参数不正确 */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+                /** @description 请求参数不正确 */
+                404: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+                /** @description 请求参数不正确 */
+                409: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+            };
+        };
         delete?: never;
         options?: never;
         head?: never;
@@ -6283,6 +6422,11 @@ export interface components {
             index: number | null;
             optionIndex: number | null;
         };
+        VstSessionListQuery: {
+            /** @enum {string} */
+            status?: "active" | "completed" | "abandoned";
+            limit?: number;
+        };
         VstSessionResponse: {
             /** @enum {boolean} */
             success: true;
@@ -6301,7 +6445,7 @@ export interface components {
                     band: number;
                     word: string;
                     wordId: string;
-                    meaningZh: string;
+                    meaningZh?: string;
                     options: string[];
                     audio: string | null;
                 }[];
@@ -6326,6 +6470,68 @@ export interface components {
                 updatedAt: string;
             };
         };
+        VstActiveSessionResponse: {
+            /** @enum {boolean} */
+            success: true;
+            data: {
+                id: string;
+                learnerId: string;
+                mode: string;
+                flow: string;
+                status: string;
+                total: number;
+                currentBand: number;
+                wrongStreak: number;
+                answeredCount: number;
+                questions: {
+                    index: number;
+                    band: number;
+                    word: string;
+                    wordId: string;
+                    meaningZh?: string;
+                    options: string[];
+                    audio: string | null;
+                }[];
+                answers: {
+                    [key: string]: unknown;
+                }[];
+                score: number;
+                radar: {
+                    score: number;
+                    bands: {
+                        band: number;
+                        size: number;
+                        asked: number;
+                        correct: number;
+                        acc: number;
+                        contribution: number;
+                    }[];
+                };
+                currentQuestionIndex: number | null;
+                finishedAt: string | null;
+                createdAt: string;
+                updatedAt: string;
+            } | null;
+        };
+        VstSessionListResponse: {
+            /** @enum {boolean} */
+            success: true;
+            data: {
+                total: number;
+                items: {
+                    id: string;
+                    mode: string;
+                    flow: string;
+                    status: string;
+                    total: number;
+                    answeredCount: number;
+                    correctCount: number;
+                    score: number;
+                    createdAt: string;
+                    finishedAt: string | null;
+                }[];
+            };
+        };
         VstAnswerResponse: {
             /** @enum {boolean} */
             success: true;
@@ -6347,7 +6553,7 @@ export interface components {
                     band: number;
                     word: string;
                     wordId: string;
-                    meaningZh: string;
+                    meaningZh?: string;
                     options: string[];
                     audio: string | null;
                 } | null;

@@ -14,5 +14,11 @@ export const vstAnswerBodySchema = z.object({
   optionIndex: z.coerce.number().int().min(0).max(3)
 })
 
+export const vstSessionListQuerySchema = z.object({
+  status: z.enum(['active', 'completed', 'abandoned']).optional(),
+  limit: z.coerce.number().int().min(1).max(50).optional()
+})
+
 export type StartVstSessionBody = z.infer<typeof startVstSessionBodySchema>
 export type VstAnswerBody = z.infer<typeof vstAnswerBodySchema>
+export type VstSessionListQuery = z.infer<typeof vstSessionListQuerySchema>

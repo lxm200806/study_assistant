@@ -83,7 +83,8 @@ import {
   typingSessionBodySchema,
   typingSummaryQuerySchema,
   vocabListQuerySchema,
-  vstAnswerBodySchema
+  vstAnswerBodySchema,
+  vstSessionListQuerySchema
 } from '../schemas'
 import {
   adminResponseSchema,
@@ -153,7 +154,9 @@ import {
   typingSessionResponseSchema,
   typingSummaryResponseSchema,
   weeklyReportResponseSchema,
+  vstActiveSessionResponseSchema,
   vstAnswerResponseSchema,
+  vstSessionListResponseSchema,
   vstSessionResponseSchema
 } from '../responses'
 
@@ -284,7 +287,19 @@ export const startVstSessionBody = registry.register(
   startVstSessionBodySchema
 )
 export const vstAnswerBody = registry.register('VstAnswerBody', vstAnswerBodySchema)
+export const vstSessionListQuery = registry.register(
+  'VstSessionListQuery',
+  vstSessionListQuerySchema
+)
 export const vstSessionResponse = registry.register('VstSessionResponse', vstSessionResponseSchema)
+export const vstActiveSessionResponse = registry.register(
+  'VstActiveSessionResponse',
+  vstActiveSessionResponseSchema
+)
+export const vstSessionListResponse = registry.register(
+  'VstSessionListResponse',
+  vstSessionListResponseSchema
+)
 export const vstAnswerResponse = registry.register('VstAnswerResponse', vstAnswerResponseSchema)
 export const completeSessionBody = registry.register('CompleteSessionBody', completeSessionBodySchema)
 export const createPaymentOrderBody = registry.register(
