@@ -10,7 +10,7 @@ export const startVstSessionBodySchema = z.object({
   fromSessionId: z.string().trim().min(1).max(64).optional()
 })
 
-/** index 上限 239＝估词汇量最多 120 题＋主题加测 120 题；optionIndex -1 表示「不认识」。 */
+/** index 上限 239：估词汇量最多 80 题＋主题加测 120 题；留到 239 是为了升级前开始的会话（估词汇量最多 120 题）能做完。optionIndex -1 表示「不认识」。 */
 export const vstAnswerBodySchema = z.object({
   index: z.coerce.number().int().min(0).max(239),
   optionIndex: z.coerce.number().int().min(-1).max(3)

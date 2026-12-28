@@ -66,6 +66,11 @@ describe('深度测试', () => {
     expect(nearBoundary.length).toBeGreaterThan(VST_DEEP_QUESTIONS * 0.7)
   })
 
+  it('超出水平的层不再出主题题', () => {
+    // 学生认识约 4000 词，科普偏强 2000
+    expect(result.themed.filter(q => q.position >= 7000)).toHaveLength(0)
+  })
+
   it('认得出科普偏强、情感思维偏弱', () => {
     const trend = Object.fromEntries(result.report.themes.map(t => [t.id, t.trend]))
     expect(trend.science).toBe('strong')

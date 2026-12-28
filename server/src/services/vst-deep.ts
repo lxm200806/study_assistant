@@ -2,6 +2,8 @@ import { VST_EXAM_LISTS, VST_THEMES, type VstPool, type VstPoolWord, type VstThe
 import {
   answerProbability,
   fitVocabulary,
+  levelAt,
+  openLevels,
   vstLevels,
   type VstAnswerInput,
   type VstDeepReport,
@@ -35,21 +37,27 @@ export function nextThemeSlot(
 ): { theme: VstThemeId; level: VstLevel } | null {
   const fit = fitVocabulary(pool.words.length, answers)
   const themeCount = (id: string) => asked.filter(q => q.theme === id).length
+  const levels = vstLevels(pool.words.length)
+  const share = levels.map(level => fit.known((level.from + level.to) / 2 - 1))
+  const answered = levels.map(() => 0)
+  for (const answer of answers) answered[levelAt(pool.words.length, answer.position).band - 1] += 1
+  const open = openLevels(levels, answered, share)
   const themes = VST_THEMES.filter(theme => themeCount(theme.id) < VST_THEME_QUESTIONS).sort(
     (a, b) => themeCount(a.id) - themeCount(b.id)
   )
   for (const theme of themes) {
     let best: VstLevel | null = null
     let bestGain = 0
-    for (const level of vstLevels(pool.words.length)) {
+    for (const [h, level] of levels.entries()) {
       const words = pool.words.slice(level.from - 1, level.to)
       const available = words.filter(w => w.theme === theme.id && !usedWords.has(w.word)).length
       if (!available) continue
-      const p = fit.known((level.from + level.to) / 2 - 1)
+      const p = share[h]
       const already = asked.filter(
         q => q.theme === theme.id && q.position >= level.from - 1 && q.position < level.to
       ).length
-      const gain = (Math.sqrt(available) * p * (1 - p)) / (1 + already)
+      // 超出水平的层只在别处没有这个主题的词时才用
+      const gain = ((Math.sqrt(available) * p * (1 - p)) / (1 + already)) * (open[h] ? 1 : 1e-6)
       if (gain > bestGain) {
         best = level
         bestGain = gain

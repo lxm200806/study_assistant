@@ -26,7 +26,7 @@
       <view class="choice-row">
         <view :class="['choice', flow === 'normal' ? 'on' : '']" @tap="pickFlow('normal')">
           <text class="choice-name">普通测试</text>
-          <text class="choice-desc">测总词汇量，30～120 题</text>
+          <text class="choice-desc">测总词汇量，30～80 题</text>
         </view>
         <view :class="['choice', flow === 'deep' ? 'on' : '']" @tap="pickFlow('deep')">
           <text class="choice-name">深度测试 · 会员</text>

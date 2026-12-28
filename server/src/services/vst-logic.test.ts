@@ -10,6 +10,7 @@ import {
   assessVocabulary,
   isEstimateDone,
   levelAt,
+  openLevels,
   outcomeOf,
   pickDistractors,
   shuffled,
@@ -130,15 +131,26 @@ describe('下一题出在哪层', () => {
     return bands
   }
 
-  it('开头连续三层全不会就停止往难处出题', () => {
+  it('开头连续两层全不会就停止往难处出题', () => {
     const bands = probe(20, () => 'unknown')
-    expect(bands.slice(0, 3)).toEqual([1, 2, 3])
-    expect(Math.max(...bands)).toBe(3)
+    expect(bands.slice(0, 2)).toEqual([1, 2])
+    expect(Math.max(...bands)).toBe(2)
   })
 
   it('还答得对就继续往难处试探', () => {
     const bands = probe(14, () => 'correct')
     expect(bands).toEqual(vstLevels(total).map(level => level.band))
+  })
+})
+
+describe('openLevels', () => {
+  const levels = vstLevels(12000)
+
+  it('不出比当前估计高 1800 词以上的层', () => {
+    const share = levels.map(level => (level.from - 1 < 5000 ? 0.9 : 0.25))
+    // 估计 = 5000×0.9 + 7000×0.25 = 6250，可出到起点低于 8050 的层
+    const open = openLevels(levels, levels.map(() => 0), share)
+    expect(open).toEqual(levels.map(level => level.from - 1 < 8050))
   })
 })
 
@@ -170,7 +182,7 @@ function midpointFor(total: number, vocabulary: number): number {
  * 模拟学生走完整场测试：认识第 p 个词的概率随难度平滑下降，期望认识词数＝vocabulary。
  * guessRate：不会时去猜的概率（否则点「不认识」）。
  */
-async function simulate(vocabulary: number, guessRate: number, seed: number): Promise<number> {
+async function simulate(vocabulary: number, guessRate: number, seed: number) {
   // 计算是同步的，场与场之间让出事件循环，避免测试进程通信超时。
   await new Promise(resolve => setImmediate(resolve))
   const total = loadVstPool().words.length
@@ -192,7 +204,7 @@ async function simulate(vocabulary: number, guessRate: number, seed: number): Pr
     answers.push({ position, outcome })
     state = assessVocabulary(total, answers)
   }
-  return state.radar.score
+  return { score: state.radar.score, positions: answers.map(a => a.position) }
 }
 
 describe('估词汇量', () => {
@@ -220,10 +232,28 @@ describe('估词汇量', () => {
     '实际 %i 词：普通测试的中位数误差 500 以内，单次误差基本在 1000 内',
     async vocabulary => {
       const scores: number[] = []
-      for (let i = 0; i < 10; i++) scores.push(await simulate(vocabulary, i % 2 ? 0.9 : 0.1, vocabulary + i))
+      for (let i = 0; i < 10; i++) scores.push((await simulate(vocabulary, i % 2 ? 0.9 : 0.1, vocabulary + i)).score)
       scores.sort((a, b) => a - b)
       expect(Math.abs(scores[5] - vocabulary)).toBeLessThanOrEqual(500)
       expect(scores.filter(s => Math.abs(s - vocabulary) <= 1000).length).toBeGreaterThanOrEqual(9)
+    },
+    60_000
+  )
+
+  it.each([4000, 5600])(
+    '实际 %i 词：题目集中在分界处，超出水平 2400 名以上的题很少',
+    async vocabulary => {
+      const beyond: number[] = []
+      // 不会就点「不认识」的学生，单场也不能出很多超出水平的题；爱蒙的可能蒙对几道，只看平均
+      const honest: number[] = []
+      for (let i = 0; i < 10; i++) {
+        const { positions } = await simulate(vocabulary, i % 2 ? 0.6 : 0.1, 900 + vocabulary + i)
+        expect(positions.length).toBeLessThanOrEqual(80)
+        beyond.push(positions.filter(p => p >= vocabulary + 2400).length)
+        if (i % 2 === 0) honest.push(beyond[i])
+      }
+      expect(beyond.reduce((sum, n) => sum + n, 0) / beyond.length).toBeLessThanOrEqual(10)
+      expect(Math.max(...honest)).toBeLessThanOrEqual(8)
     },
     60_000
   )
@@ -242,7 +272,7 @@ describe('估词汇量', () => {
   // 从不点「不认识」是最难估的情况：100 次模拟里仍有约一成会到 2000 以上。
   it('只认识 1000 词又一直瞎猜的学生，大多测不到 2000', async () => {
     const scores: number[] = []
-    for (let i = 0; i < 10; i++) scores.push(await simulate(1000, 1, 500 + i))
+    for (let i = 0; i < 10; i++) scores.push((await simulate(1000, 1, 500 + i)).score)
     scores.sort((a, b) => a - b)
     expect(scores[5]).toBeLessThan(2000)
     expect(scores.filter(s => s >= 2000).length).toBeLessThanOrEqual(2)

@@ -32,6 +32,8 @@ import {
   recordVstAnswer,
   startVstSession
 } from './vst.service'
+import { VST_DEEP_QUESTIONS } from './vst-deep'
+import { VST_MAX_QUESTIONS } from './vst-logic'
 
 /** seeded RNG（测试确定性）。 */
 function mulberry32(seed: number): () => number {
@@ -160,7 +162,7 @@ describe('startVstSession', () => {
     const session = await startVstSession('learner-1', { mode: 'reading', flow }, rnd)
 
     expect(session.status).toBe('active')
-    expect(session.total).toBe(flow === 'normal' ? 120 : 240)
+    expect(session.total).toBe(flow === 'normal' ? VST_MAX_QUESTIONS : VST_MAX_QUESTIONS + VST_DEEP_QUESTIONS)
     expect(session.currentBand).toBe(1)
     expect(session.questions).toHaveLength(1)
     expect(session.radar.score).toBe(0)
@@ -249,7 +251,7 @@ describe('recordVstAnswer', () => {
     const result = await answerUntilDone()
 
     expect(result.answeredCount).toBeGreaterThanOrEqual(30)
-    expect(result.answeredCount).toBeLessThanOrEqual(120)
+    expect(result.answeredCount).toBeLessThanOrEqual(VST_MAX_QUESTIONS)
     expect(result.nextQuestion).toBeNull()
     expect(store!.status).toBe('completed')
     expect(store!.finishedAt).toBeInstanceOf(Date)
@@ -265,7 +267,7 @@ describe('recordVstAnswer', () => {
     const result = await answerUntilDone()
 
     const themes = store!.questions.map(q => q.theme).filter(Boolean)
-    expect(themes).toHaveLength(120)
+    expect(themes).toHaveLength(VST_DEEP_QUESTIONS)
     for (const id of new Set(themes)) expect(themes.filter(t => t === id)).toHaveLength(20)
     expect(new Set(store!.questions.map(q => q.word)).size).toBe(store!.questions.length)
     expect(result.total).toBe(result.answeredCount)
@@ -293,7 +295,7 @@ describe('recordVstAnswer', () => {
     expect(deep.flow).toBe('deep')
     expect(deep.mode).toBe('listening')
     expect(deep.answeredCount).toBe(normal.answeredCount)
-    expect(deep.total).toBe(normal.answeredCount + 120)
+    expect(deep.total).toBe(normal.answeredCount + VST_DEEP_QUESTIONS)
     expect(deep.questions.slice(0, -1).map(q => q.word)).toEqual(normalQuestions)
     expect(deep.questions.at(-1)!.theme).toBeDefined()
     expect(prismaMock.tx.trainingRecord.create).not.toHaveBeenCalled()
