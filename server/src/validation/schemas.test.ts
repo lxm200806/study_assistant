@@ -25,8 +25,8 @@ describe('validation schemas', () => {
     expect(credentialsBodySchema.safeParse({ username: 'a', password: 'b' }).success).toBe(true)
   })
 
-  it('treats phone verification as optional on register, but requires code when phone is present', () => {
-    expect(registerBodySchema.safeParse({ username: 'a', password: '12345678' }).success).toBe(true)
+  it('requires phone and verification code on register', () => {
+    expect(registerBodySchema.safeParse({ username: 'a', password: '12345678' }).success).toBe(false)
     expect(
       registerBodySchema.safeParse({ username: 'a', password: '12345678', phone: '13800138000', code: '123456' })
         .success

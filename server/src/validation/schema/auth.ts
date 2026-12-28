@@ -51,18 +51,12 @@ export const bindingConflictResolveBodySchema = z.object({
   action: z.enum(['keep_current', 'keep_other'])
 })
 
-export const registerBodySchema = z
-  .object({
-    username: z.string().trim().min(1, '用户名不能为空').max(64, '用户名过长'),
-    password: z.string().min(8, '密码至少 8 位').max(200, '密码过长'),
-    // 短信验证码暂未申请通过：phone/code 可不传；传了 phone 才需要校验验证码。
-    phone: mainlandPhoneSchema.optional(),
-    code: z.string().regex(/^\d{6}$/, '请输入 6 位验证码').optional()
-  })
-  .refine(value => value.phone == null || value.code != null, {
-    message: '请输入 6 位验证码',
-    path: ['code']
-  })
+export const registerBodySchema = z.object({
+  username: z.string().trim().min(1, '用户名不能为空').max(64, '用户名过长'),
+  password: z.string().min(8, '密码至少 8 位').max(200, '密码过长'),
+  phone: mainlandPhoneSchema,
+  code: z.string().regex(/^\d{6}$/, '请输入 6 位验证码')
+})
 
 export const changePasswordBodySchema = z.object({
   currentPassword: z.string().min(1, '请输入当前密码').max(200, '密码过长'),

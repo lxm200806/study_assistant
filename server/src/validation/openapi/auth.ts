@@ -1,12 +1,12 @@
-import { registry, credentials, refresh, activeStudent, onboardBody, subjectBody, studentNameBody, updateProfileBody, roleBody, idParams, deleteAccountBody, disableTwoFactorBody, changePasswordBody, twoFactorCodeBody, registerPushTokenBody, tokenResponse, refreshResponse, simpleSuccessResponse, reloginRequiredResponse, pushTokenRegistrationResponse, pushTokenRemovalResponse, sessionsResponse, anyDataResponse, twoFactorStatusResponse, twoFactorSetupResponse, twoFactorToggleResponse, activeStudentResponse, profileResponse, studentsResponse, studentMutationResponse, userMutationResponse, wechatLoginUrlQuery, wechatTicketBody, wechatBindQuery, wechatCodeBody, phoneCodeBody, phoneLoginBody, wechatPhoneBindBody, bindingConflictResolveBody, wechatOAuthUrlResponse, wechatBindResponse, accountBindingsResponse, bindingResultResponse, bindingConflictResolveResponse, badRequest, success } from './registry'
+import { registry, credentials, registerBody, refresh, activeStudent, onboardBody, subjectBody, studentNameBody, updateProfileBody, roleBody, idParams, deleteAccountBody, disableTwoFactorBody, changePasswordBody, twoFactorCodeBody, registerPushTokenBody, tokenResponse, refreshResponse, simpleSuccessResponse, reloginRequiredResponse, pushTokenRegistrationResponse, pushTokenRemovalResponse, sessionsResponse, anyDataResponse, twoFactorStatusResponse, twoFactorSetupResponse, twoFactorToggleResponse, activeStudentResponse, profileResponse, studentsResponse, studentMutationResponse, userMutationResponse, wechatLoginUrlQuery, wechatTicketBody, wechatBindQuery, wechatCodeBody, phoneCodeBody, phoneLoginBody, wechatPhoneBindBody, bindingConflictResolveBody, wechatOAuthUrlResponse, wechatBindResponse, accountBindingsResponse, bindingResultResponse, bindingConflictResolveResponse, badRequest, success } from './registry'
 
 export function registerAuthPaths(): void {
   registry.registerPath({
     method: 'post',
     path: '/api/auth/register',
     tags: ['auth'],
-    summary: '注册账号',
-    request: { body: { content: { 'application/json': { schema: credentials } } } },
+    summary: '注册账号（需手机号 + 短信验证码）',
+    request: { body: { content: { 'application/json': { schema: registerBody } } } },
     responses: { 201: success(tokenResponse), 400: badRequest }
   })
   registry.registerPath({

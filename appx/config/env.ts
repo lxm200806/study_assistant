@@ -28,13 +28,6 @@ const RUNTIME_CONFIG_URL = '/config.json'
  */
 export const AUDIO_ROOT = 'us-female'
 
-/**
- * 注册是否要求手机号 + 短信验证码。
- * 腾讯云短信暂未申请通过，先关闭（注册页不显示/不校验手机号和验证码）。
- * 审核通过后改成 true，并同时在服务端环境变量设置 REGISTER_REQUIRE_SMS=true。
- */
-export const REGISTER_REQUIRE_SMS = false
-
 export const REQUEST_TIMEOUT = 30000
 
 export interface RuntimeConfig {

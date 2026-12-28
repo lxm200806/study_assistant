@@ -194,14 +194,14 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     expect(refreshed.body.accessToken).toBeTruthy()
   })
 
-  it('registers without phone verification while SMS is pending', async () => {
+  it('requires phone verification on registration', async () => {
     const username = `it_nophone_${Date.now()}`
     const registered = await api.post('/api/auth/register').send({
       username,
       password: 'TestPass123!'
     })
-    expect(registered.status).toBe(201)
-    expect(registered.body.accessToken).toBeTruthy()
+    expect(registered.status).toBe(400)
+    expect(registered.body.code).toBe('INVALID_REQUEST')
   })
 
   it('returns the free baseline entitlements', async () => {

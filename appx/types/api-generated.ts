@@ -13,7 +13,7 @@ export interface paths {
         };
         get?: never;
         put?: never;
-        /** 注册账号 */
+        /** 注册账号（需手机号 + 短信验证码） */
         post: {
             parameters: {
                 query?: never;
@@ -23,7 +23,7 @@ export interface paths {
             };
             requestBody?: {
                 content: {
-                    "application/json": components["schemas"]["CredentialsBody"];
+                    "application/json": components["schemas"]["RegisterBody"];
                 };
             };
             responses: {
@@ -6492,6 +6492,12 @@ export interface components {
             username: string;
             password: string;
             code?: string;
+        };
+        RegisterBody: {
+            username: string;
+            password: string;
+            phone: string;
+            code: string;
         };
         RefreshBody: {
             refreshToken: string;

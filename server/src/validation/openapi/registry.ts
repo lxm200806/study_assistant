@@ -65,6 +65,7 @@ import {
   practiceBodySchema,
   randomCountQuerySchema,
   refreshBodySchema,
+  registerBodySchema,
   registerPushTokenBodySchema,
   resourceIdParamsSchema,
   reviewQuerySchema,
@@ -177,6 +178,7 @@ extendZodWithOpenApi(z)
 export const registry = new OpenAPIRegistry()
 
 export const credentials = registry.register('CredentialsBody', credentialsBodySchema)
+export const registerBody = registry.register('RegisterBody', registerBodySchema)
 export const refresh = registry.register('RefreshBody', refreshBodySchema)
 export const activeStudent = registry.register('SetActiveStudentBody', setActiveStudentBodySchema)
 export const onboardBody = registry.register('OnboardBody', onboardBodySchema)
