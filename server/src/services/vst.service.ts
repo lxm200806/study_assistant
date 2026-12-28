@@ -17,10 +17,11 @@ import {
   type VstFlow,
   type VstLevel,
   type VstMode,
+  type VstModelOptions,
   type VstQuestion,
   type VstRadar
 } from './vst-logic'
-import { VST_DEEP_QUESTIONS, buildDeepReport, nextThemeSlot } from './vst-deep'
+import { VST_DEEP_QUESTIONS, buildDeepReport, deepRemainingUpperBound, nextThemeSlot, themeAskedOf } from './vst-deep'
 
 /**
  * 词汇量测试服务：
@@ -166,8 +167,8 @@ async function drawQuestion(
   throw new VstDrawError(`第 ${level.band} 层抽不到可用词`)
 }
 
-function assess(pool: VstPool, answers: readonly VstAnswerRecord[]) {
-  return assessVocabulary(pool.words.length, answerInputs(pool.positions, answers))
+function assess(pool: VstPool, answers: readonly VstAnswerRecord[], options?: VstModelOptions) {
+  return assessVocabulary(pool.words.length, answerInputs(pool.positions, answers), options)
 }
 
 /** 抽下一道主题加测题；各主题都问够了返回 null。 */
@@ -201,10 +202,15 @@ async function startFromNormal(
   const pool = loadVstPool()
   const next = await drawThemeQuestion(pool, source.questions, source.answers, rnd)
   if (!next) throw new VstDrawError('没有可用的主题词')
+  const remaining = deepRemainingUpperBound(
+    pool,
+    answerInputs(pool.positions, source.answers),
+    themeAskedOf(pool, source.questions)
+  )
   return createSession(learnerId, {
     mode: source.mode,
     flow: 'deep',
-    total: source.answeredCount + VST_DEEP_QUESTIONS,
+    total: source.answeredCount + remaining,
     currentBand: next.band,
     answeredCount: source.answeredCount,
     questions: [...source.questions, next],
@@ -300,7 +306,7 @@ export async function startVstSession(
 ): Promise<VstSessionRecord> {
   if (dto.fromSessionId) return startFromNormal(learnerId, dto.fromSessionId, rnd)
   const pool = loadVstPool()
-  const { radar, nextLevel: level } = assess(pool, [])
+  const { radar, nextLevel: level } = assess(pool, [], await warmStartOptions(learnerId, pool))
   return createSession(learnerId, {
     mode: dto.mode,
     flow: dto.flow,
@@ -311,6 +317,29 @@ export async function startVstSession(
     answers: [],
     radar
   })
+}
+
+const WARM_START_DAYS = 90
+/** 上次成绩的弱先验：90 天内做完过普通测试的学生，从上次分数所在层开始试探。 */
+async function warmStartOptions(
+  learnerId: string,
+  pool: VstPool
+): Promise<VstModelOptions | undefined> {
+  const last = await prisma.vstSession.findFirst({
+    where: {
+      learnerId,
+      flow: 'normal',
+      status: 'completed',
+      createdAt: { gte: new Date(Date.now() - WARM_START_DAYS * 86400_000) }
+    },
+    orderBy: { createdAt: 'desc' },
+    select: { score: true }
+  })
+  if (!last || last.score < 200) return undefined
+  return {
+    midPrior: { mean: last.score, sd: 800 },
+    startBand: levelAt(pool.words.length, Math.min(Math.round(last.score) - 1, pool.words.length - 1)).band
+  }
 }
 /** 查会话（learner 归属校验）。 */
 export async function getVstSession(
@@ -433,6 +462,7 @@ export async function recordVstAnswer(
   let total = session.total
   let nextQuestion: VstQuestion | null = null
   let finished = false
+  const inputs = answerInputs(pool.positions, answers)
   if (question.theme) {
     nextQuestion = await drawThemeQuestion(pool, questions, answers, rnd)
     finished = !nextQuestion
@@ -440,13 +470,16 @@ export async function recordVstAnswer(
     const usedWords = new Set(questions.map(q => q.word))
     nextQuestion = await drawQuestion(pool, nextLevel, questions.length, usedWords, rnd)
   } else if (session.flow === 'deep' && radar.score >= VST_DEEP_MIN_SCORE) {
-    total = answeredCount + VST_DEEP_QUESTIONS
     nextQuestion = await drawThemeQuestion(pool, questions, answers, rnd)
     finished = !nextQuestion
   } else {
     finished = true
   }
   if (nextQuestion) questions.push(nextQuestion)
+  if (session.flow === 'deep') {
+    // 主题加测提前收尾时总题数随之下降，进度条保持真实
+    total = finished ? answeredCount : answeredCount + deepRemainingUpperBound(pool, inputs, themeAskedOf(pool, questions))
+  }
   const currentBand =
     nextQuestion?.band ?? levelAt(pool.words.length, pool.positions.get(question.word) ?? 0).band
   if (finished && session.flow === 'deep') {

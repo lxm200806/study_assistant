@@ -57,7 +57,8 @@ const CATALOG = [
       ['gen:api', '导出 OpenAPI 并生成 appx/types/api-generated.ts', ACTIVE],
       ['openapi:check', '检查 Express 已挂载路由与 OpenAPI 注册是否同步（白名单之外的新路由会失败）', ACTIVE],
       ['wechat:oa-menu', '发布服务号自定义菜单（-- --dry-run 预览；-- --with-miniprogram 增加小程序入口）', ACTIVE],
-      ['vst:bot', 'VST 学生种子测试机器人（K12 + 剑桥路线；-- --runs 3 -- --order textbook 对比排序）', ACTIVE]
+      ['vst:bot', 'VST 学生种子测试机器人（K12 + 剑桥路线；-- --runs 3 -- --order textbook 对比排序）', ACTIVE],
+      ['vst:calibrate', '用库内真实 VST 会话校验排序单调性、模型校准与重测稳定性（-- --json 导出明细）', ACTIVE]
     ]
   },
   {

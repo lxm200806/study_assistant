@@ -31,7 +31,7 @@ const PROBE_STOP_LEVELS = 2
 const BEYOND_SHARE = 0.2
 const BEYOND_QUESTIONS = 5
 /** 起点比当前估计词汇量高这么多的层不出题（高分学生保留更深的探测空间）。 */
-const BEYOND_ESTIMATE = 4000
+const BEYOND_ESTIMATE = 5000
 
 /** 难度层分界（词数）。出题和报告按层走，低段分得更细。 */
 const LEVEL_EDGES = [0, 500, 1000, 1500, 2000, 3000, 4000, 5000, 6000, 7000, 8000, 9000, 10000, 11000]
@@ -137,6 +137,12 @@ export interface VstModelOptions {
   floorsByBaseSize?: readonly VstFloorTier[]
   /** 起点比当前估计词汇量高这么多词以内的层才出题（默认 BEYOND_ESTIMATE） */
   beyondEstimate?: number
+  /** 层选择策略：gain＝方差近似公式（默认，实测比贪心方差最小化更稳）；variance＝答一题后期望后验标准差最小 */
+  select?: 'variance' | 'gain'
+  /** 热启动：从这一层开始试探（之前测过、分数在这个层的学生不用再从头问） */
+  startBand?: number
+  /** 热启动：上一次成绩的弱先验（曲线权重乘 N(mean, sd²)） */
+  midPrior?: { mean: number; sd: number }
 }
 /** 低词汇量更容易被非零 floor 先验抬高；按无 floor 基准词汇量分档压低额外认识率先验。 */
 const DEFAULT_FLOOR_TIERS: readonly VstFloorTier[] = [
@@ -184,11 +190,12 @@ function floorsKey(floors: readonly VstFloorOption[] | undefined): string {
 }
 
 function modelKey(options?: VstModelOptions): string {
+  const prior = options?.midPrior ? `|prior:${options.midPrior.mean}:${options.midPrior.sd}` : ''
   if (options?.floorsByBaseSize?.length) {
-    return 'tiers:' + options.floorsByBaseSize.map(tier => `${tier.maxBaseSize}[${floorsKey(tier.floors)}]`).join(';')
+    return 'tiers:' + options.floorsByBaseSize.map(tier => `${tier.maxBaseSize}[${floorsKey(tier.floors)}]`).join(';') + prior
   }
-  if (options?.floors?.length) return 'floors:' + floorsKey(options.floors)
-  return 'tiers:default'
+  if (options?.floors?.length) return 'floors:' + floorsKey(options.floors) + prior
+  return 'tiers:default' + prior
 }
 
 function floorsForBaseSize(baseSize: number, options?: VstModelOptions): readonly VstFloorOption[] {
@@ -224,7 +231,10 @@ function curvesFor(total: number, options?: VstModelOptions): Curve[] {
       for (const { floor, prior } of floorsForBaseSize(baseSize, options)) {
         const means = levelMeans.map(mean => floor + (1 - floor) * mean)
         const size = levels.reduce((sum, level, i) => sum + level.size * means[i], 0)
-        curves.push({ mid, spread, floor, prior, levelMeans: means, size })
+        // 热启动弱先验：上一次成绩 N(mean, sd²) 乘到曲线先验上（sd 大，只做温和引导）
+        const midPrior = options?.midPrior
+        const scaledPrior = midPrior ? prior * Math.exp(-((size - midPrior.mean) ** 2) / (2 * midPrior.sd ** 2)) : prior
+        curves.push({ mid, spread, floor, prior: scaledPrior, levelMeans: means, size })
       }
     }
   }
@@ -326,24 +336,89 @@ export function openLevels(
 }
 
 /**
- * 下一题出在哪一层：先每层各问一题（从易到难，连续几层全没答对就停止试探），
- * 之后在问过且还值得出题的层里挑「再问一题能让总词数误差降得最多」的层，题目集中在会与不会的分界附近。
+ * 在 band 再答一题的期望后验标准差：对三种作答结果（对/错/不认识）按当前概率加权，
+ * 各自用加权曲线矩算条件标准差。比 gain 近似公式更贴近真实误差。
  */
-function pickLevel(levels: VstLevel[], asked: number[], correct: number[], means: number[], beyondEstimate?: number): VstLevel {
+function expectedSdAfterBand(
+  curves: readonly Curve[],
+  weights: Float64Array,
+  band: number,
+  guess: number,
+  hit: number
+): number {
+  const sums: Array<[number, number, number]> = [[0, 0, 0], [0, 0, 0], [0, 0, 0]]
+  let total = 0
+  curves.forEach((curve, c) => {
+    const w = weights[c]
+    if (w < 1e-6) return
+    const p = curve.levelMeans[band]
+    const outcomes = [
+      p * (1 - SLIP) + (1 - p) * guess * hit,
+      p * SLIP + (1 - p) * guess * (1 - hit),
+      (1 - p) * (1 - guess)
+    ]
+    total += w
+    outcomes.forEach((po, o) => {
+      sums[o][0] += w * po
+      sums[o][1] += w * po * curve.size
+      sums[o][2] += w * po * curve.size * curve.size
+    })
+  })
+  let expected = 0
+  for (const [wSum, wMean, wSquare] of sums) {
+    if (wSum < 1e-9) continue
+    const mean = wMean / wSum
+    const sd = Math.sqrt(Math.max(0, wSquare / wSum - mean * mean))
+    expected += (wSum / total) * sd
+  }
+  return expected
+}
+
+/**
+ * 下一题出在哪一层：先每层各问一题（从易到难，连续几层全没答对就停止试探），
+ * 之后在问过且还值得出题的层里挑信息量最大的层。
+ * variance＝期望后验标准差最小（题目集中在会与不会的分界附近）；gain＝旧方差近似公式。
+ */
+function pickLevel(
+  curves: readonly Curve[],
+  weights: Float64Array,
+  guess: number,
+  hit: number,
+  levels: VstLevel[],
+  asked: number[],
+  correct: number[],
+  means: number[],
+  beyondEstimate?: number,
+  select: 'variance' | 'gain' = 'gain',
+  startBand = 1
+): VstLevel {
   const open = openLevels(levels, asked, means, beyondEstimate)
-  const untouched = asked.indexOf(0)
+  // 热启动：startBand 之前的层视为已试探过，从 startBand 开始找没问过的层
+  let untouched = -1
+  for (let h = startBand - 1; h < levels.length; h++) {
+    if (asked[h] === 0) {
+      untouched = h
+      break
+    }
+  }
   const tooHard =
-    untouched >= PROBE_STOP_LEVELS && correct.slice(untouched - PROBE_STOP_LEVELS, untouched).every(n => n === 0)
-  if (untouched >= 0 && !tooHard && open[untouched]) return levels[untouched]
+    untouched >= startBand - 1 + PROBE_STOP_LEVELS &&
+    correct.slice(untouched - PROBE_STOP_LEVELS, untouched).every(n => n === 0)
+  // 一题未答时估计为 0，openLevels 的探测上限会把热启动层关掉：此阶段不受上限约束
+  const freshStart = asked.every(n => n === 0)
+  if (untouched >= 0 && !tooHard && (open[untouched] || freshStart)) return levels[untouched]
   let best = 0
-  let bestGain = -1
+  let bestValue = select === 'variance' ? Infinity : -1
   levels.forEach((level, h) => {
     if (!asked[h] || !open[h]) return
-    const p = Math.min(0.98, Math.max(0.02, means[h]))
-    const gain = (level.size ** 2 * p * (1 - p)) / (asked[h] * (asked[h] + 1))
-    if (gain > bestGain) {
+    const value =
+      select === 'variance'
+        ? expectedSdAfterBand(curves, weights, h, guess, hit)
+        : (level.size ** 2 * Math.min(0.98, Math.max(0.02, means[h])) * (1 - Math.min(0.98, Math.max(0.02, means[h])))) /
+          (asked[h] * (asked[h] + 1))
+    if ((select === 'variance' && value < bestValue) || (select === 'gain' && value > bestValue)) {
       best = h
-      bestGain = gain
+      bestValue = value
     }
   })
   return levels[best]
@@ -364,7 +439,8 @@ export function assessVocabulary(
 ): VstAssessment {
   const levels = vstLevels(total)
   const curves = curvesFor(total, options)
-  const weights = answers.length ? posteriorOf(curves, answers).weights : null
+  const posterior = answers.length ? posteriorOf(curves, answers) : null
+  const weights = posterior?.weights ?? null
 
   const means = levels.map(() => 0)
   let mean = 0
@@ -414,7 +490,19 @@ export function assessVocabulary(
       bands
     },
     sd: weights ? Math.sqrt(Math.max(0, square - mean * mean)) : total,
-    nextLevel: pickLevel(levels, asked, correct, means, options?.beyondEstimate)
+    nextLevel: pickLevel(
+      curves,
+      weights ?? new Float64Array(curves.length),
+      posterior?.guess ?? 0,
+      posterior?.hit ?? 0,
+      levels,
+      asked,
+      correct,
+      means,
+      options?.beyondEstimate,
+      options?.select,
+      options?.startBand
+    )
   }
 }
 /** 估词汇量部分是否够了。 */

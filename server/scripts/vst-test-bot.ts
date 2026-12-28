@@ -3,24 +3,28 @@
  * VST 词汇量测试机器人：用两组「学生种子」模拟完整普通测试，比较不同难度排序的估分误差。
  *
  *   K12 路线：小学一年级～高三（12 个年级）× 60/70/80/90/100 分，共 60 个种子；
- *             只掌握国内教材已学到的词，越早学过的词随年级升高遗忘越少。
+ *             只掌握国内教材已学到的词，越早学过的词随年级升高遗忘越少，
+ *             高分学生少量提前学下一年词，非教材词只有高频词底子。
  *   Cambridge 路线：剑 1/2/3 + KET/PET/FCE 的合格/优秀/卓越，共 12 个种子；
  *             剑少用 Cambridge Power Up 0–4 累计词表代理，KET/PET 用官方词表，
- *             FCE 用 PET + 知语 B2 词表累计代理。
+ *             FCE 用 PET + 知语 B2 + 高考词表累计代理；词表外的高频词有指数衰减底子。
+ *   exam 路线：中考 / 高考 / 四级 / 六级备考画像，共 4 个种子。
+ *   guess 路线：1000/3000/6000 词画像的诚实学生与爱猜学生对照，共 6 个种子。
  *
  * 用法（在 server/ 下）：
  *   node ./node_modules/ts-node/dist/bin.js --transpile-only scripts/vst-test-bot.ts
- *   ... --order current|curriculum|textbook|both|all   --runs 1   --route all|k12|cambridge
+ *   ... --order current|blend|curriculum|textbook|freq50k|both|all   --runs 1   --route all|k12|cambridge|exam|guess
  *   ... --select coarse|fine|both   （fine：前两层 0–1000 内部再按 100 词细分抽题）
  *   ... --stop current|relative|moderate   --floors current|legacy|adaptive-1500|...
- *   ... --beyond N（覆盖 openLevels 的探测深度上限）  --trace <seedId>（打印单次逐题轨迹）
+ *   ... --beyond N（覆盖 openLevels 的探测深度上限）  --pick gain|variance（层选择策略）
+ *   ... --trace <seedId>（打印单次逐题轨迹）
  *   ... --summary  （只看汇总，不打印每个种子的明细）
  */
 import fs from 'node:fs'
 import path from 'node:path'
 import { ENGLISH_RUNTIME } from '../src/data/paths'
 import type { WordEnrichment } from '../src/data/vocabulary/enrichment'
-import { loadVstPool, type VstPoolWord } from '../src/data/vocabulary/vst-pool'
+import { curriculumStage, earliestTextbookOrdinal, loadVstPool, type VstPoolWord } from '../src/data/vocabulary/vst-pool'
 import {
   assessVocabulary,
   fitVocabulary,
@@ -34,7 +38,7 @@ import {
 
 // ── 参数 ─────────────────────────────────────────────────────────────
 
-type OrderId = 'current' | 'curriculum' | 'textbook'
+type OrderId = 'current' | 'blend' | 'curriculum' | 'textbook' | 'freq50k'
 type SelectId = 'coarse' | 'fine'
 type StopMode = 'current' | 'relative' | 'moderate'
 type FloorPreset = 'current' | 'legacy' | 'mild' | 'weak' | 'low' | 'zero' | 'adaptive' | 'adaptive-low' | 'adaptive-1000' | 'adaptive-1500' | 'adaptive-2000' | 'adaptive-2500' | 'adaptive-extra'
@@ -137,10 +141,11 @@ interface Options {
   stop: StopMode
   floors: FloorPreset
   runs: number
-  route: 'all' | 'k12' | 'cambridge'
+  route: 'all' | 'k12' | 'cambridge' | 'exam' | 'guess'
   detail: boolean
   trace?: string
   beyondEstimate?: number
+  pick?: 'variance' | 'gain'
 }
 
 function parseOptions(): Options {
@@ -150,16 +155,16 @@ function parseOptions(): Options {
     return i >= 0 ? args[i + 1] : undefined
   }
   const orderArg = valueOf('--order') ?? 'all'
-  const valid: OrderId[] = ['current', 'curriculum', 'textbook']
+  const valid: OrderId[] = ['current', 'blend', 'curriculum', 'textbook', 'freq50k']
   const orders: OrderId[] =
     orderArg === 'all'
       ? valid
       : orderArg === 'both'
-        ? ['current', 'curriculum']
+        ? ['current', 'blend']
         : valid.includes(orderArg as OrderId)
           ? [orderArg as OrderId]
           : (() => {
-              throw new Error(`未知排序：${orderArg}（可选 current / curriculum / textbook / both / all）`)
+              throw new Error(`未知排序：${orderArg}（可选 current / blend / curriculum / textbook / freq50k / both / all）`)
             })()
   const selectArg = valueOf('--select') ?? 'coarse'
   const selections: SelectId[] =
@@ -174,7 +179,9 @@ function parseOptions(): Options {
     : 'current'
   const beyondRaw = Number(valueOf('--beyond'))
   const beyondEstimate = Number.isFinite(beyondRaw) && beyondRaw > 0 ? beyondRaw : undefined
-  return { orders, selections, stop, floors, runs, route, detail: !args.includes('--summary'), trace: valueOf('--trace'), beyondEstimate }
+  const pickArg = valueOf('--pick')
+  const pick: Options['pick'] = pickArg === 'gain' ? 'gain' : pickArg === 'variance' ? 'variance' : undefined
+  return { orders, selections, stop, floors, runs, route, detail: !args.includes('--summary'), trace: valueOf('--trace'), beyondEstimate, pick }
 }
 
 // ── 随机数 ────────────────────────────────────────────────────────────
@@ -200,31 +207,7 @@ function mulberry32(seed: number): () => number {
 }
 
 // ── 词条元数据 ────────────────────────────────────────────────────────
-
-const CN_DIGIT: Record<string, number> = {
-  一: 1,
-  二: 2,
-  三: 3,
-  四: 4,
-  五: 5,
-  六: 6,
-  七: 7,
-  八: 8,
-  九: 9
-}
-
-/** 教材年级学期标签 → 连续序号：小学一上=1 … 小学六下=12，初中七上=13 … 九下=18，高中必修一=19 … 选必四=25。 */
-function textbookOrdinalOf(label: string): number | null {
-  let m = label.match(/^小学([一二三四五六])([上下])$/)
-  if (m) return (CN_DIGIT[m[1]] - 1) * 2 + (m[2] === '上' ? 1 : 2)
-  m = label.match(/^初中([七八九])([上下])$/)
-  if (m) return 12 + (CN_DIGIT[m[1]] - 7) * 2 + (m[2] === '上' ? 1 : 2)
-  m = label.match(/^高中必修([一二三])$/)
-  if (m) return 18 + CN_DIGIT[m[1]]
-  m = label.match(/^高中选择性必修([一二三四])$/)
-  if (m) return 21 + CN_DIGIT[m[1]]
-  return null
-}
+// 教材学期序号与课内阶段直接复用 vst-pool 的生产实现，保证机器人与生产排序一致。
 
 /** 教材序号 → K12 年级（1～12）：小学 1–6、初中 7–9、高中 10–12。 */
 function ordinalToGrade(ordinal: number): number {
@@ -269,6 +252,8 @@ interface WordMeta {
   textbookGrade: number | null
   cefr: string | null
   curriculumKey: number
+  /** 生产排序用的课内阶段（curriculumStage：小学 1 … 其他 6） */
+  stage: number
 }
 
 function earliestCefr(entry: WordEnrichment | undefined): string | null {
@@ -302,16 +287,14 @@ function loadEnrichment(): Map<string, WordEnrichment> {
   return map
 }
 
+const EXAM_LIST_CODES = ['zhongkao', 'mse-ket', 'gaokao', 'mse-pet', 'cet4', 'cet6']
+
 function buildWordMeta(poolWords: readonly VstPoolWord[], enrichment: Map<string, WordEnrichment>) {
   const map = new Map<string, WordMeta>()
   for (const word of poolWords) {
     const entry = enrichment.get(word.word)
     const levels = entry?.bookLevels ?? []
-    let textbookOrdinal: number | null = null
-    for (const label of levels) {
-      const ordinal = textbookOrdinalOf(label)
-      if (ordinal != null && (textbookOrdinal == null || ordinal < textbookOrdinal)) textbookOrdinal = ordinal
-    }
+    const textbookOrdinal = earliestTextbookOrdinal(levels)
     let textbookGrade: number | null = textbookOrdinal != null ? ordinalToGrade(textbookOrdinal) : null
     if (textbookGrade == null) {
       // 只有「小学 / 初中 / 高中」这种不细分年级的标签：按学段起点算
@@ -331,13 +314,15 @@ function buildWordMeta(poolWords: readonly VstPoolWord[], enrichment: Map<string
     }
     const curriculumKey = candidates.length ? Math.min(...candidates) : 29
     const freqRank = Number(entry?.freq?.rank)
+    const lists = EXAM_LIST_CODES.filter(code => entry?.bookCodes?.includes(code))
     map.set(word.word, {
       word: word.word,
       freqRank: freqRank > 0 ? freqRank : Number.MAX_SAFE_INTEGER,
       textbookOrdinal,
       textbookGrade,
       cefr,
-      curriculumKey
+      curriculumKey,
+      stage: curriculumStage(entry?.bookLevels, lists)
     })
   }
   return map
@@ -363,8 +348,27 @@ function makeOrdering(id: Ordering['id'], label: string, words: VstPoolWord[]): 
   }
 }
 
+/** 生产排序＝loadVstPool 直接给出的顺序（教材词按年级学期在前，非教材词按阶段+词频）。 */
 function buildCurrentOrdering(poolWords: readonly VstPoolWord[]): Ordering {
-  return makeOrdering('current', '当前排序（词频名次 + 课内进度名次平均）', [...poolWords])
+  return makeOrdering('current', '生产排序（教材词按年级学期在前，非教材词按阶段+词频）', [...poolWords])
+}
+
+/** 旧生产排序：词频名次与课内阶段名次平均（对比基线）。 */
+function buildBlendOrdering(poolWords: readonly VstPoolWord[], meta: Map<string, WordMeta>): Ordering {
+  const byFrequency = [...poolWords].sort(
+    (a, b) => meta.get(a.word)!.freqRank - meta.get(b.word)!.freqRank || (a.word < b.word ? -1 : 1)
+  )
+  const byStage = [...poolWords].sort(
+    (a, b) => meta.get(a.word)!.stage - meta.get(b.word)!.stage || meta.get(a.word)!.freqRank - meta.get(b.word)!.freqRank || (a.word < b.word ? -1 : 1)
+  )
+  const score = new Map<string, number>()
+  for (const order of [byFrequency, byStage]) {
+    order.forEach((word, index) => score.set(word.word, (score.get(word.word) ?? 0) + index))
+  }
+  const blended = [...poolWords].sort(
+    (a, b) => score.get(a.word)! - score.get(b.word)! || meta.get(a.word)!.freqRank - meta.get(b.word)!.freqRank || (a.word < b.word ? -1 : 1)
+  )
+  return makeOrdering('blend', '旧生产排序（词频名次 + 课内阶段名次平均）', blended)
 }
 
 /**
@@ -380,12 +384,33 @@ function buildCurriculumOrdering(poolWords: readonly VstPoolWord[], meta: Map<st
   return makeOrdering('curriculum', '教材序为主（年级学期/CEFR 为主，词频仅同档兜底）', sorted)
 }
 
-/** 教材词（含小学/初中/高中标签）按年级学期严格排前面；非教材词放后面按 CEFR/考试词表 + 词频排。 */
-function buildTextbookOrdering(poolWords: readonly VstPoolWord[], meta: Map<string, WordMeta>): Ordering {
+/**
+ * 知语 50k 阅读词频（build/english/freq/zhiyu_freq_read_50k.txt，本地生成文件）：
+ * 词 → 名次。文件不存在时返回空表（该排序退化为教材序 + 现有词频）。
+ */
+function loadFreq50kRanks(): Map<string, number> {
+  const ranks = new Map<string, number>()
+  const file = path.resolve(ENGLISH_RUNTIME, '../../build/english/freq/zhiyu_freq_read_50k.txt')
+  if (!fs.existsSync(file)) return ranks
+  const lines = fs.readFileSync(file, 'utf8').split('\n')
+  let rank = 0
+  for (const line of lines) {
+    if (!line || line.startsWith('#')) continue
+    const word = line.split('\t')[0].trim().toLowerCase()
+    if (word) ranks.set(word, rank++)
+  }
+  return ranks
+}
+
+/**
+ * 混合排序：教材词按年级学期严格排前面（同 textbook），
+ * 非教材词按知语 50k 阅读词频排（缺失的词按现有词频名次垫后）。
+ * 用中国人自己的阅读词频替代通用网络词频，只影响非教材尾巴。
+ */
+function buildFreq50kOrdering(poolWords: readonly VstPoolWord[], meta: Map<string, WordMeta>, ranks50k: Map<string, number>): Ordering {
   const keyOf = (m: WordMeta): number => {
     if (m.textbookOrdinal != null) return m.textbookOrdinal
     if (m.textbookGrade != null) {
-      // 只有「初中 / 高中」等学段标签：按学段起点放到教材词里
       if (m.textbookGrade <= 6) return (m.textbookGrade - 1) * 2 + 1
       if (m.textbookGrade <= 9) return 12 + (m.textbookGrade - 7) * 2 + 1
       if (m.textbookGrade === 10) return 19
@@ -401,22 +426,43 @@ function buildTextbookOrdering(poolWords: readonly VstPoolWord[], meta: Map<stri
     const mb = meta.get(b.word)!
     return keyOf(ma) - keyOf(mb) || ma.freqRank - mb.freqRank || (a.word < b.word ? -1 : 1)
   })
+  const missing = ranks50k.size
   other.sort((a, b) => {
     const ma = meta.get(a.word)!
     const mb = meta.get(b.word)!
-    return keyOf(ma) - keyOf(mb) || ma.freqRank - mb.freqRank || (a.word < b.word ? -1 : 1)
+    const ra = ranks50k.get(a.word) ?? missing + ma.freqRank
+    const rb = ranks50k.get(b.word) ?? missing + mb.freqRank
+    return ra - rb || ma.freqRank - mb.freqRank || (a.word < b.word ? -1 : 1)
   })
-  return makeOrdering('textbook', '教材词按年级学期在前，非教材词按 CEFR/考试词表在后', [...textbook, ...other])
+  return makeOrdering('freq50k', '教材词在前，非教材词按知语 50k 阅读词频（缺失按现有词频垫后）', [...textbook, ...other])
+}
+
+/** 教材词（含小学/初中/高中标签）按年级学期严格排前面；非教材词放后面按课内阶段 + 词频排（与 vst-pool 生产排序一致）。 */
+function buildTextbookOrdering(poolWords: readonly VstPoolWord[], meta: Map<string, WordMeta>): Ordering {
+  const keyOf = (m: WordMeta): number =>
+    m.textbookOrdinal ?? (m.textbookGrade != null ? m.stage : Number.MAX_SAFE_INTEGER)
+  const textbook = poolWords.filter(w => meta.get(w.word)!.textbookGrade != null)
+  const other = poolWords.filter(w => meta.get(w.word)!.textbookGrade == null)
+  const byKey = (a: VstPoolWord, b: VstPoolWord) => {
+    const ma = meta.get(a.word)!
+    const mb = meta.get(b.word)!
+    return keyOf(ma) - keyOf(mb) || ma.stage - mb.stage || ma.freqRank - mb.freqRank || (a.word < b.word ? -1 : 1)
+  }
+  textbook.sort(byKey)
+  other.sort(byKey)
+  return makeOrdering('textbook', '教材词按年级学期在前，非教材词按课内阶段+词频在后（生产排序）', [...textbook, ...other])
 }
 
 // ── 学生种子 ──────────────────────────────────────────────────────────
 
 interface Seed {
   id: string
-  route: 'k12' | 'cambridge'
+  route: 'k12' | 'cambridge' | 'exam' | 'guess'
   group: string
   label: string
-  prob: (word: string, meta: WordMeta) => number
+  prob: (word: string, meta: WordMeta, pos: number) => number
+  /** 不认识时去猜 4 选 1 的概率（诚实学生为 0） */
+  guess: number
   /** 知识模型说明（输出报告用） */
   model: string
 }
@@ -426,11 +472,24 @@ const K12_SCORES = [60, 70, 80, 90, 100]
 
 /** 同一教材词：当前年级词按得分率掌握，越早学过的词每年多恢复 6 个百分点（封顶 1）。 */
 const RECOVERY_PER_YEAR = 0.06
+/** 提前学：满分学生每提前一个学期多掌握 12 个百分点，最多提前 6 个学期，随学期数线性衰减。 */
+const AHEAD_PER_SEMESTER = 0.12
+
+/** 通用高频词底子：词表外的词仍有一点认识概率（生活/媒体接触），随难度指数衰减。 */
+const BASELINE_TAU = 2500
+function baselineProb(rank: number, g: number): number {
+  return rank > 0 ? g * Math.exp(-rank / BASELINE_TAU) : 0
+}
 
 function k12Probability(meta: WordMeta, grade: number, score: number): number {
-  if (meta.textbookGrade == null || meta.textbookGrade > grade) return 0
   const base = score / 100
-  return Math.min(1, base + RECOVERY_PER_YEAR * (grade - meta.textbookGrade))
+  // 非教材词只有高频词底子（学生生活里也会碰到一些）
+  if (meta.textbookGrade == null) return baselineProb(meta.freqRank, 0.04 * base)
+  if (meta.textbookGrade <= grade) return Math.min(1, base + RECOVERY_PER_YEAR * (grade - meta.textbookGrade))
+  // 提前学：只有 >60 分的学生，随提前学期数线性衰减，最多提前 6 个学期
+  const semestersAhead = (meta.textbookGrade - grade) * 2 - 1
+  if (semestersAhead > 6) return 0
+  return Math.max(0, AHEAD_PER_SEMESTER * Math.max(0, (score - 60) / 40) * (1 - (semestersAhead - 1) / 6))
 }
 
 function k12Seeds(): Seed[] {
@@ -443,6 +502,7 @@ function k12Seeds(): Seed[] {
         group: GRADE_NAMES[grade - 1],
         label: `${GRADE_NAMES[grade - 1]} ${score}分`,
         prob: (_word, meta) => k12Probability(meta, grade, score),
+        guess: 0,
         model: `国内教材年级 ${grade}，得分 ${score}`
       })
     }
@@ -487,6 +547,16 @@ const CW_MASTERY: Record<string, { own: number; lower: number }> = {
   卓越: { own: 0.96, lower: 0.99 }
 }
 
+/** 剑桥各水平词表外的高频词底子强度：越高水平接触的一般词汇越多。 */
+const CAM_BASELINE: Record<string, number> = {
+  j1: 0.05,
+  j2: 0.07,
+  j3: 0.09,
+  ket: 0.12,
+  pet: 0.16,
+  fce: 0.2
+}
+
 function cambridgeSeeds(poolWords: readonly VstPoolWord[]): Seed[] {
   const books = bookWordSets()
   // 只保留在 VST 题库里的词，避免词表之间口径不一致
@@ -501,19 +571,23 @@ function cambridgeSeeds(poolWords: readonly VstPoolWord[]): Seed[] {
   const j3 = unionSets(j2, b('pu-3'), b('pu-4'))
   const ket = unionSets(j3, b('mse-ket'))
   const pet = unionSets(ket, b('mse-pet'))
-  const fce = unionSets(pet, b('zhiyu-b2'))
+  // FCE 代理＝PET + 知语 B2 + 高考词表（国内 FCE 考生普遍学过高中英语）
+  const fce = unionSets(pet, b('zhiyu-b2'), b('gaokao'))
 
   const seeds: Seed[] = []
   const addLevel = (levelId: string, levelLabel: string, lower: Set<string>, all: Set<string>, own: number, lowerP: number) => {
     const ownSet = new Set<string>()
     for (const w of all) if (!lower.has(w)) ownSet.add(w)
+    const g = CAM_BASELINE[levelId]
     seeds.push({
       id: `cam-${levelId}`,
       route: 'cambridge',
       group: levelLabel,
       label: levelLabel,
-      prob: (word: string) => (lower.has(word) ? lowerP : ownSet.has(word) ? own : 0),
-      model: `${levelLabel}（当前级 ${Math.round(own * 100)}%，低级别 ${Math.round(lowerP * 100)}%）`
+      prob: (word: string, meta: WordMeta) =>
+        Math.max(lower.has(word) ? lowerP : ownSet.has(word) ? own : 0, baselineProb(meta.freqRank, g)),
+      guess: 0,
+      model: `${levelLabel}（当前级 ${Math.round(own * 100)}%，低级别 ${Math.round(lowerP * 100)}%，高频底子 g=${g}）`
     })
   }
 
@@ -535,21 +609,73 @@ function cambridgeSeeds(poolWords: readonly VstPoolWord[]): Seed[] {
   for (const [levelId, levelLabel, lower, all] of examLevels) {
     for (const [gradeId, gradeLabel] of grades) {
       const mastery = CW_MASTERY[gradeLabel]
+      const g = CAM_BASELINE[levelId]
       seeds.push({
         id: `cam-${levelId}-${gradeId}`,
         route: 'cambridge',
         group: levelLabel,
         label: `${levelLabel} ${gradeLabel}`,
-        prob: (word: string) => {
-          if (lower.has(word)) return mastery.lower
-          if (all.has(word) && !lower.has(word)) return mastery.own
-          return 0
-        },
-        model: `${levelLabel} ${gradeLabel}（当前级 ${Math.round(mastery.own * 100)}%，低级别 ${Math.round(mastery.lower * 100)}%）`
+        prob: (word: string, meta: WordMeta) =>
+          Math.max(
+            lower.has(word) ? mastery.lower : all.has(word) && !lower.has(word) ? mastery.own : 0,
+            baselineProb(meta.freqRank, g)
+          ),
+        guess: 0,
+        model: `${levelLabel} ${gradeLabel}（当前级 ${Math.round(mastery.own * 100)}%，低级别 ${Math.round(mastery.lower * 100)}%，高频底子 g=${g}）`
       })
     }
   }
   return seeds
+}
+
+/** 国内考试路线：教材基础（按年级+得分）+ 备考词表掌握率 + 高频底子。 */
+function examSeeds(poolWords: readonly VstPoolWord[]): Seed[] {
+  const books = bookWordSets()
+  const keep = (set: Set<string>) => {
+    const out = new Set<string>()
+    for (const w of poolWords) if (set.has(w.word)) out.add(w.word)
+    return out
+  }
+  const b = (code: string) => keep(books.get(code) ?? new Set())
+  const zk = b('zhongkao')
+  const gk = b('gaokao')
+  const c4 = b('cet4')
+  const c6 = b('cet6')
+
+  const profiles: Array<{ id: string; label: string; grade: number; score: number; ownSet: Set<string>; own: number; g: number }> = [
+    { id: 'exam-zk', label: '中考备考', grade: 9, score: 90, ownSet: zk, own: 0.9, g: 0.12 },
+    { id: 'exam-gk', label: '高考备考', grade: 12, score: 85, ownSet: gk, own: 0.85, g: 0.16 },
+    { id: 'exam-cet4', label: '四级备考', grade: 12, score: 85, ownSet: c4, own: 0.8, g: 0.18 },
+    { id: 'exam-cet6', label: '六级备考', grade: 12, score: 85, ownSet: c6, own: 0.7, g: 0.2 }
+  ]
+  return profiles.map(profile => ({
+    id: profile.id,
+    route: 'exam' as const,
+    group: profile.label.replace('备考', ''),
+    label: profile.label,
+    prob: (word: string, meta: WordMeta) =>
+      Math.max(
+        k12Probability(meta, profile.grade, profile.score),
+        profile.ownSet.has(word) ? profile.own : 0,
+        baselineProb(meta.freqRank, profile.g)
+      ),
+    guess: 0,
+    model: `${profile.label}（教材 ${profile.grade} 年级 ${profile.score} 分，词表 ${Math.round(profile.own * 100)}%，高频底子 g=${profile.g}）`
+  }))
+}
+
+/** 会猜的学生画像：认识率沿难度位置平滑下降（与估分模型同假设），不认识时按 guess 概率蒙 4 选 1。 */
+function guessSeeds(): Seed[] {
+  const make = (id: string, size: number, guess: number, honest: boolean): Seed => ({
+    id,
+    route: 'guess',
+    group: honest ? '诚实画像' : '猜题画像',
+    label: id,
+    prob: (_word: string, _meta: WordMeta, pos: number) => 1 / (1 + Math.exp((pos + 0.5 - size) / 800)),
+    guess,
+    model: `认识 ${size} 词，${honest ? '不认识就选不认识' : `不认识也蒙（${Math.round(guess * 100)}%）`}`
+  })
+  return [make('guess-1000', 1000, 0.8, false), make('honest-1000', 1000, 0, true), make('guess-3000', 3000, 0.8, false), make('honest-3000', 3000, 0, true), make('guess-6000', 6000, 0.8, false), make('honest-6000', 6000, 0, true)]
 }
 
 // ── 模拟测试 ──────────────────────────────────────────────────────────
@@ -589,6 +715,7 @@ function estimateDone(asked: number, state: ReturnType<typeof assessVocabulary>,
 function simulateOneTest(
   ordering: Ordering,
   probs: Float64Array,
+  guess: number,
   rnd: () => number,
   selection: SelectId,
   stop: StopMode,
@@ -636,6 +763,9 @@ function simulateOneTest(
     let outcome: VstOutcome
     if (rnd() < probs[chosen]) {
       outcome = rnd() < 0.95 ? 'correct' : 'wrong'
+    } else if (guess > 0 && rnd() < guess) {
+      // 不认识也去蒙：4 选 1
+      outcome = rnd() < 0.25 ? 'correct' : 'wrong'
     } else {
       outcome = 'unknown'
     }
@@ -652,7 +782,7 @@ function probsForOrdering(ordering: Ordering, seed: Seed, meta: Map<string, Word
   const probs = new Float64Array(ordering.words.length)
   for (let i = 0; i < ordering.words.length; i++) {
     const word = ordering.words[i].word
-    probs[i] = seed.prob(word, meta.get(word)!)
+    probs[i] = seed.prob(word, meta.get(word)!, i)
   }
   return probs
 }
@@ -679,13 +809,17 @@ function main() {
   const pool = loadVstPool()
   const enrichment = loadEnrichment()
   const meta = buildWordMeta(pool.words, enrichment)
-  const allSeeds = [...k12Seeds(), ...cambridgeSeeds(pool.words)]
+  const allSeeds = [...k12Seeds(), ...cambridgeSeeds(pool.words), ...examSeeds(pool.words), ...guessSeeds()]
   const seeds = allSeeds.filter(seed => options.route === 'all' || seed.route === options.route)
 
   const orderings: Ordering[] = []
   if (options.orders.includes('current')) orderings.push(buildCurrentOrdering(pool.words))
+  if (options.orders.includes('blend')) orderings.push(buildBlendOrdering(pool.words, meta))
   if (options.orders.includes('curriculum')) orderings.push(buildCurriculumOrdering(pool.words, meta))
   if (options.orders.includes('textbook')) orderings.push(buildTextbookOrdering(pool.words, meta))
+  if (options.orders.includes('freq50k')) {
+    orderings.push(buildFreq50kOrdering(pool.words, meta, loadFreq50kRanks()))
+  }
 
   console.log(`VST 测试机器人：题库 ${pool.words.length} 词，学生种子 ${seeds.length} 个，每个种子测 ${options.runs} 次\n`)
 
@@ -701,15 +835,19 @@ function main() {
   const trueVocab = new Map<Seed, number>()
   for (const seed of seeds) {
     let sum = 0
-    for (const word of pool.words) sum += seed.prob(word.word, meta.get(word.word)!)
+    for (let i = 0; i < pool.words.length; i++) sum += seed.prob(pool.words[i].word, meta.get(pool.words[i].word)!, i)
     trueVocab.set(seed, sum)
   }
 
-  const summaries: Record<string, { bias: number; mae: number; medianAbs: number; questions: number }> = {}
+  const summaries: Record<string, { bias: number; mae: number; medianAbs: number; questions: number; qMedian: number; qP90: number }> = {}
   const model: VstModelOptions = {
     ...(MODEL_PRESETS[options.floors] ?? {}),
-    ...(options.beyondEstimate != null ? { beyondEstimate: options.beyondEstimate } : {})
+    ...(options.beyondEstimate != null ? { beyondEstimate: options.beyondEstimate } : {}),
+    ...(options.pick ? { select: options.pick } : {})
   }
+  const beyondLabel = options.beyondEstimate == null ? '默认' : `固定 ${options.beyondEstimate}`
+  const ROUTES = ['k12', 'cambridge', 'exam', 'guess'] as const
+  const ROUTE_LABEL: Record<string, string> = { k12: 'K12', cambridge: 'Cambridge', exam: '国内考试', guess: '猜题画像' }
 
   for (const ordering of orderings) {
     for (const selection of options.selections) {
@@ -720,7 +858,7 @@ function main() {
           : options.stop === 'moderate'
             ? '适度停止（低分 sd≤250～400，最多 80 题）'
             : '现行停止（sd≤400，最多 80 题）'
-      console.log(`\n════════ 排序：${ordering.id} · ${selectLabel} · ${stopLabel} · floor=${options.floors} ════════`)
+      console.log(`\n════════ 排序：${ordering.id} · ${selectLabel} · ${stopLabel} · floor=${options.floors} · beyond=${beyondLabel} ════════`)
       const reports: SeedReport[] = []
       for (const seed of seeds) {
         const probs = probsForOrdering(ordering, seed, meta)
@@ -731,12 +869,12 @@ function main() {
             options.trace === seed.id && run === 0
               ? (line: string) => console.log(`  [trace ${seed.id}] ${line}`)
               : undefined
-          runs.push(simulateOneTest(ordering, probs, rnd, selection, options.stop, model, trace))
+          runs.push(simulateOneTest(ordering, probs, seed.guess, rnd, selection, options.stop, model, trace))
         }
         reports.push({ seed, trueVocab: trueVocab.get(seed)!, runs })
       }
 
-      for (const route of ['k12', 'cambridge'] as const) {
+      for (const route of ROUTES) {
         const subset = reports.filter(r => r.seed.route === route)
         if (!subset.length) continue
         const errors = subset.flatMap(r => r.runs.map(x => x.score - r.trueVocab))
@@ -746,24 +884,28 @@ function main() {
         const mae = absErrors.reduce((a, b) => a + b, 0) / absErrors.length
         const med = median(absErrors)
         const avgQ = questions.reduce((a, b) => a + b, 0) / questions.length
-        summaries[`${ordering.id}:${selection}:${route}`] = { bias, mae, medianAbs: med, questions: avgQ }
+        const qSorted = [...questions].sort((a, b) => a - b)
+        const qMedian = qSorted[Math.floor(qSorted.length / 2)]
+        const qP90 = qSorted[Math.floor(qSorted.length * 0.9)]
+        summaries[`${ordering.id}:${selection}:${route}`] = { bias, mae, medianAbs: med, questions: avgQ, qMedian, qP90 }
         console.log(
-          `  ${route === 'k12' ? 'K12' : 'Cambridge'}：偏置 ${fmt(bias, 0)}，MAE ${fmt(mae, 0)}，中位绝对误差 ${fmt(med, 0)}，平均题数 ${fmt(avgQ, 1)}（${subset.length} 个种子 × ${options.runs} 次）`
+          `  ${ROUTE_LABEL[route]}：偏置 ${fmt(bias, 0)}，MAE ${fmt(mae, 0)}，中位绝对误差 ${fmt(med, 0)}，题数均 ${fmt(avgQ, 1)} / 中位 ${qMedian} / P90 ${qP90}（${subset.length} 个种子 × ${options.runs} 次）`
         )
       }
 
       if (options.detail) {
-        for (const route of ['k12', 'cambridge'] as const) {
+        for (const route of ROUTES) {
           const subset = reports.filter(r => r.seed.route === route)
           if (!subset.length) continue
-          console.log(`\n  ── ${route === 'k12' ? 'K12' : 'Cambridge'} 明细 ──`)
+          console.log(`\n  ── ${ROUTE_LABEL[route]} 明细 ──`)
           for (const r of subset) {
             const scores = r.runs.map(x => x.score)
             const meanScore = scores.reduce((a, b) => a + b, 0) / scores.length
             const err = meanScore - r.trueVocab
+            const sd = Math.sqrt(scores.reduce((a, b) => a + (b - meanScore) ** 2, 0) / Math.max(1, scores.length))
             const avgQ = r.runs.reduce((a, b) => a + b.questions, 0) / r.runs.length
             console.log(
-              `    ${r.seed.label.padEnd(14)} 真实 ${String(Math.round(r.trueVocab)).padStart(5)}  估计 ${String(Math.round(meanScore)).padStart(5)}  误差 ${String(Math.round(err)).padStart(6)}  题数 ${avgQ.toFixed(1)}`
+              `    ${r.seed.label.padEnd(14)} 真实 ${String(Math.round(r.trueVocab)).padStart(5)}  估计 ${String(Math.round(meanScore)).padStart(5)}  误差 ${String(Math.round(err)).padStart(6)} ± ${String(Math.round(sd)).padStart(4)}  题数 ${avgQ.toFixed(1)}`
             )
           }
         }
@@ -774,8 +916,8 @@ function main() {
 
   if (orderings.length * options.selections.length > 1) {
     console.log('════════ 汇总对比 ════════')
-    for (const route of ['k12', 'cambridge'] as const) {
-      console.log(route === 'k12' ? 'K12：' : 'Cambridge：')
+    for (const route of ROUTES) {
+      console.log(`${ROUTE_LABEL[route]}：`)
       for (const ordering of orderings) {
         for (const selection of options.selections) {
           const s = summaries[`${ordering.id}:${selection}:${route}`]

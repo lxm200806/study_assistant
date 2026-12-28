@@ -245,6 +245,15 @@ describe('recordVstAnswer', () => {
     return result
   }
 
+  it('90 天内测过普通测试的学生热启动：从上次分数所在层开始', async () => {
+    // 上一次完成成绩 6000 词（第一次 findFirst 调用即热启动查询）
+    prismaMock.vstSession.findFirst.mockImplementationOnce(async () => ({ score: 6000 }))
+
+    await startVstSession('learner-1', { mode: 'reading', flow: 'normal' }, rnd)
+
+    expect(store!.questions[0].band).toBeGreaterThan(1)
+  })
+
   it('normal 估得够准就结束，不出深度报告', async () => {
     await startVstSession('learner-1', { mode: 'reading', flow: 'normal' }, rnd)
 
@@ -261,14 +270,18 @@ describe('recordVstAnswer', () => {
     expect(result.radar!.deep).toBeUndefined()
   }, 60_000)
 
-  it('deep 先估词汇量，再每个主题问 20 题，出分类报告', async () => {
+  it('deep 先估词汇量，再每个主题问 8–20 题（区间紧的提前收尾），出分类报告', async () => {
     await startVstSession('learner-1', { mode: 'reading', flow: 'deep' }, rnd)
 
     const result = await answerUntilDone()
 
     const themes = store!.questions.map(q => q.theme).filter(Boolean)
-    expect(themes).toHaveLength(VST_DEEP_QUESTIONS)
-    for (const id of new Set(themes)) expect(themes.filter(t => t === id)).toHaveLength(20)
+    expect(themes.length).toBeLessThan(VST_DEEP_QUESTIONS)
+    for (const id of new Set(themes)) {
+      const count = themes.filter(t => t === id).length
+      expect(count).toBeGreaterThanOrEqual(8)
+      expect(count).toBeLessThanOrEqual(20)
+    }
     expect(new Set(store!.questions.map(q => q.word)).size).toBe(store!.questions.length)
     expect(result.total).toBe(result.answeredCount)
     const deep = result.radar!.deep!

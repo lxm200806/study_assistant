@@ -9,7 +9,9 @@ import type { WordEnrichment } from './enrichment'
  *
  * 数据源＝enrichment 分片（runtime/english/enrichment/*.json）里带 freq 的单词（短语和无词频的不测）。
  * words 按难度从易到难排好序，下标就是难度位置：词汇量 N 约等于认识前 N 个词。
- * 难度＝词频名次与课本进度名次的平均。只按词频会把 pencil、kite 这类小学词排到几千名以后。
+ * 教材词按年级学期（小学一上…高中选必四）严格排前面，非教材词按课内阶段（中高考/四六级词表）+ 词频排。
+ * 学生按课本顺序认识词，教材序在前比「词频+课本进度平均」估分更准（测试机器人结论）；
+ * 只按词频会把 pencil、kite 这类小学词排到几千名以后。
  * 课本进度只认课本和中高考、四六级词表；国际分级标签里混着 plumbing 这类偏难词，不用。
  *
  * 剔除三类：人名；中文释义里直接出现英文原词（等于泄题）；was、cars 这类纯变形（避免重复计数）。
@@ -108,6 +110,45 @@ export function textbookOf(levels: string[] | undefined): 1 | 2 | 3 | null {
   return null
 }
 
+const CN_DIGIT: Record<string, number> = {
+  一: 1,
+  二: 2,
+  三: 3,
+  四: 4,
+  五: 5,
+  六: 6,
+  七: 7,
+  八: 8,
+  九: 9
+}
+
+/** 教材年级学期标签 → 连续序号：小学一上=1 … 小学六下=12，初中七上=13 … 九下=18，高中必修一=19 … 选必四=25。 */
+export function textbookOrdinalOf(label: string): number | null {
+  let m = label.match(/^小学([一二三四五六])([上下])$/)
+  if (m) return (CN_DIGIT[m[1]] - 1) * 2 + (m[2] === '上' ? 1 : 2)
+  m = label.match(/^初中([七八九])([上下])$/)
+  if (m) return 12 + (CN_DIGIT[m[1]] - 7) * 2 + (m[2] === '上' ? 1 : 2)
+  m = label.match(/^高中必修([一二三])$/)
+  if (m) return 18 + CN_DIGIT[m[1]]
+  m = label.match(/^高中选择性必修([一二三四])$/)
+  if (m) return 21 + CN_DIGIT[m[1]]
+  return null
+}
+
+/** 词条最早的教材学期序号（难度排序用）；没有细分标签时按学段起点（小学 1、初中 13、高中 19）。 */
+export function earliestTextbookOrdinal(levels: string[] | undefined): number | null {
+  let best: number | null = null
+  for (const label of levels ?? []) {
+    const ordinal = textbookOrdinalOf(label)
+    if (ordinal != null && (best == null || ordinal < best)) best = ordinal
+  }
+  if (best != null) return best
+  if (levels?.some(level => level.startsWith('小学'))) return 1
+  if (levels?.some(level => level.startsWith('初中'))) return 13
+  if (levels?.some(level => level.startsWith('高中'))) return 19
+  return null
+}
+
 /** 难度排序用的课本进度：小学 1、初中/中考 2、高中/高考 3、四级 4、六级 5、其他 6。 */
 export function curriculumStage(levels: string[] | undefined, lists: string[]): number {
   const textbook = textbookOf(levels)
@@ -128,6 +169,8 @@ function themeOf(topic: string | undefined): VstThemeId | null {
 interface Candidate extends VstPoolWord {
   rank: number
   stage: number
+  /** 教材学期序号（难度排序：教材词按年级学期严格在前） */
+  textbookOrdinal: number | null
   lemma: string
 }
 
@@ -163,6 +206,7 @@ function candidateOf(word: string, entry: WordEnrichment | undefined): Candidate
     rank: rank > 0 ? rank : Number.MAX_SAFE_INTEGER,
     textbook: textbookOf(entry.bookLevels),
     stage: curriculumStage(entry.bookLevels, lists),
+    textbookOrdinal: earliestTextbookOrdinal(entry.bookLevels),
     lemma: String(entry.lemma || ''),
     theme: themeOf(entry.topic),
     lists
@@ -202,15 +246,15 @@ export function buildVstPool(dir: string): VstPool {
 
   const byWord = (a: Candidate, b: Candidate) => (a.word < b.word ? -1 : 1)
   const byFrequency = (a: Candidate, b: Candidate) => a.rank - b.rank || byWord(a, b)
-  const frequencyOrder = [...counted].sort(byFrequency)
-  const bookOrder = [...counted].sort((a, b) => a.stage - b.stage || byFrequency(a, b))
-  const score = new Map<string, number>()
-  for (const order of [frequencyOrder, bookOrder]) {
-    order.forEach((item, index) => score.set(item.word, (score.get(item.word) ?? 0) + index))
-  }
-  const words: VstPoolWord[] = frequencyOrder
-    .sort((a, b) => score.get(a.word)! - score.get(b.word)! || byFrequency(a, b))
-    .map(({ rank: _rank, stage: _stage, lemma: _lemma, ...word }) => word)
+  // 教材词按年级学期严格排前面（K12 学生按课本顺序认识词），非教材词按课内阶段 + 词频排。
+  const words: VstPoolWord[] = [...counted]
+    .sort(
+      (a, b) =>
+        (a.textbookOrdinal ?? Number.MAX_SAFE_INTEGER) - (b.textbookOrdinal ?? Number.MAX_SAFE_INTEGER) ||
+        a.stage - b.stage ||
+        byFrequency(a, b)
+    )
+    .map(({ rank: _rank, stage: _stage, textbookOrdinal: _ordinal, lemma: _lemma, ...word }) => word)
 
   return { words, positions: new Map(words.map((item, index) => [item.word, index])), forms, names }
 }

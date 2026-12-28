@@ -82,10 +82,11 @@ describe('buildVstPool（真实分片）', () => {
 
   it('orders textbook basics early even when corpus frequency ranks them low', () => {
     const at = (word: string) => pool.positions.get(word) as number
-    for (const word of ['the', 'teacher', 'apple']) expect(at(word), word).toBeLessThan(2000)
-    for (const word of ['pencil', 'banana']) expect(at(word), word).toBeLessThan(3000)
+    // 教材词按年级学期严格在前：apple 小学、pencil 小学、banana 小学
+    for (const word of ['the', 'teacher', 'apple', 'pencil', 'banana']) expect(at(word), word).toBeLessThan(3000)
+    // 非教材词在后面按阶段+词频：sustainable / eradicate 都在非教材尾巴里
     expect(at('sustainable')).toBeGreaterThan(at('apple'))
-    expect(at('eradicate')).toBeGreaterThan(8000)
+    expect(at('eradicate')).toBeGreaterThan(at('sustainable'))
   })
 
   it('tags each word with textbook stage, theme and exam lists', () => {

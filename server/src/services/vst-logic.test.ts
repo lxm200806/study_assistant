@@ -146,17 +146,17 @@ describe('下一题出在哪层', () => {
 describe('openLevels', () => {
   const levels = vstLevels(12000)
 
-  it('不出比当前估计高 4000 词以上的层', () => {
-    const share = levels.map(level => (level.from - 1 < 5000 ? 0.9 : 0.25))
-    // 估计 = 5000×0.9 + 7000×0.25 = 6250，可出到起点低于 10250 的层
+  it('不出比当前估计高 5000 词以上的层', () => {
+    const share = levels.map(level => (level.from - 1 < 4000 ? 0.9 : 0.1))
+    // 估计 = 4000×0.9 + 8000×0.1 = 4400，可出到起点低于 9400 的层
     const open = openLevels(levels, levels.map(() => 0), share)
-    expect(open).toEqual(levels.map(level => level.from - 1 < 10250))
+    expect(open).toEqual(levels.map(level => level.from - 1 < 9400))
   })
 
   it('探测深度可以通过选项覆盖', () => {
-    const share = levels.map(level => (level.from - 1 < 5000 ? 0.9 : 0.25))
+    const share = levels.map(level => (level.from - 1 < 4000 ? 0.9 : 0.1))
     const open = openLevels(levels, levels.map(() => 0), share, 1800)
-    expect(open).toEqual(levels.map(level => level.from - 1 < 8050))
+    expect(open).toEqual(levels.map(level => level.from - 1 < 6200))
   })
 })
 
@@ -166,6 +166,28 @@ describe('isEstimateDone', () => {
     expect(isEstimateDone(VST_MIN_QUESTIONS, VST_STOP_SD)).toBe(true)
     expect(isEstimateDone(VST_MIN_QUESTIONS, VST_STOP_SD + 1)).toBe(false)
     expect(isEstimateDone(VST_MAX_QUESTIONS, 9999)).toBe(true)
+  })
+})
+
+describe('热启动', () => {
+  const total = 12000
+
+  it('startBand：从指定层开始试探，不再从第一层问起', () => {
+    const state = assessVocabulary(total, [], { startBand: 4 })
+    expect(state.nextLevel.band).toBe(4)
+  })
+
+  it('midPrior：上次成绩的弱先验会温和地引导估计', () => {
+    // 作答集中在 0–900 全对、3000–3900 全不认识 → 估计约 1500–2000
+    const answers: VstAnswerInput[] = [
+      ...[0, 300, 600, 900].map(position => ({ position, outcome: 'correct' as const })),
+      ...[3000, 3300, 3600, 3900].map(position => ({ position, outcome: 'unknown' as const }))
+    ]
+    const plain = assessVocabulary(total, answers).radar.score
+    const warm = assessVocabulary(total, answers, { midPrior: { mean: 6000, sd: 800 } }).radar.score
+    // 弱先验把估计往上拉，但远不至于拉到 6000（作答证据仍占主导）
+    expect(warm).toBeGreaterThan(plain)
+    expect(warm).toBeLessThan(6000)
   })
 })
 const knows = (position: number, mid: number) => 1 / (1 + Math.exp((position - mid) / 800))

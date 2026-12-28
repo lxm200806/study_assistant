@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { loadVstPool, VST_THEMES } from '../data/vocabulary/vst-pool'
-import { VST_DEEP_QUESTIONS, VST_THEME_QUESTIONS, buildDeepReport, nextThemeSlot } from './vst-deep'
+import { VST_THEME_MIN_QUESTIONS, VST_THEME_QUESTIONS, buildDeepReport, nextThemeSlot } from './vst-deep'
 import { assessVocabulary, isEstimateDone, type VstAnswerInput } from './vst-logic'
 
 function mulberry32(seed: number): () => number {
@@ -57,13 +57,15 @@ function takeDeepTest(vocabulary: number, shift: Record<string, number>, seed: n
 describe('深度测试', () => {
   const result = takeDeepTest(4000, { science: 2000, mind: -2000 }, 11)
 
-  it('每个主题问同样多的题，层数集中在会与不会之间', () => {
-    expect(result.themed).toHaveLength(VST_DEEP_QUESTIONS)
+  it('每个主题问 8–20 题，区间已够紧的主题提前收尾，题目集中在会与不会之间', () => {
+    expect(result.themed.length).toBeLessThan(VST_THEME_QUESTIONS * VST_THEMES.length)
     for (const theme of VST_THEMES) {
-      expect(result.themed.filter(q => q.theme === theme.id)).toHaveLength(VST_THEME_QUESTIONS)
+      const count = result.themed.filter(q => q.theme === theme.id).length
+      expect(count).toBeGreaterThanOrEqual(VST_THEME_MIN_QUESTIONS)
+      expect(count).toBeLessThanOrEqual(VST_THEME_QUESTIONS)
     }
     const nearBoundary = result.themed.filter(q => q.position > 1000 && q.position < 9000)
-    expect(nearBoundary.length).toBeGreaterThan(VST_DEEP_QUESTIONS * 0.7)
+    expect(nearBoundary.length).toBeGreaterThan(result.themed.length * 0.7)
   })
 
   it('超出水平的层不再出主题题', () => {

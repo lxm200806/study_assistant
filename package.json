@@ -30,7 +30,8 @@
         "test:vocabulary": "npm --prefix server run test:vocabulary",
         "content:normalize-senses": "npm --prefix server run content:normalize-senses",
         "wechat:oa-menu": "npm --prefix server run wechat:oa-menu --",
-        "vst:bot": "npm --prefix server run vst:bot --"
+        "vst:bot": "npm --prefix server run vst:bot --",
+        "vst:calibrate": "npm --prefix server run vst:calibrate --"
     },
     "dependencies": {
         "pinia": "^2.1.7",
