@@ -34,7 +34,7 @@
         "vst:calibrate": "npm --prefix server run vst:calibrate --"
     },
     "dependencies": {
-        "pinia": "^2.1.7",
+        "pinia": "^4.1.1",
         "vue": "^3.4.21"
     },
     "devDependencies": {
