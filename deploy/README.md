@@ -203,6 +203,8 @@ docker compose -f docker-compose.prod.yml start api
 
 `api` 容器启动时会执行 `prisma migrate deploy`。涉及破坏性迁移时，先备份并在预发环境演练；多实例部署应把迁移拆成独立 job，避免并发迁移。
 
+单词打分规则改动后，`api` 容器就绪后会自动在后台回填一次历史分数，不需要手工执行命令；进度看 `docker logs` 里的 `[word-score]`。
+
 ## 监控与告警
 
 - `GET /health`：进程存活；`GET /ready`：数据库可用且启动同步完成。

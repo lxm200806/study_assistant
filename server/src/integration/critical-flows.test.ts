@@ -907,6 +907,65 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     await prisma.learnerWordMark.deleteMany({ where: { learnerId, wordId: { in: [word.id, other.id] } } })
   })
 
+  it('backfills historical scores once per rule version without overwriting live practice', async () => {
+    const { backfillWord, runWordScoreBackfillOnce, BACKFILL_VERSION_KEY, WORD_SCORE_RULE_VERSION } =
+      await import('../services/word-score-backfill')
+    const stamp = Date.now()
+    const word = await prisma.vocabulary.create({
+      data: { id: vocabularyContentId(`backfill-${stamp}`), word: `backfill-${stamp}`, meaning: 'backfill' }
+    })
+    const key = { learnerId_wordId: { learnerId, wordId: word.id } }
+    const score = async () => (await prisma.wordScore.findUnique({ where: key }))?.score
+    const breakScore = () => prisma.wordScore.update({ where: key, data: { score: 5 } })
+    await authed(api.post('/api/typing/answer')).send({ wordId: word.id, mode: 'dictation', isCorrect: true }).expect(200)
+    await authed(api.post('/api/typing/reviews/flush')).send({}).expect(200)
+    expect(await score()).toBe(66)
+
+    // 启动时跑一次：旧分数被重算，版本记下来；下次启动不再重跑。
+    await prisma.systemSetting.deleteMany({ where: { key: BACKFILL_VERSION_KEY } })
+    await breakScore()
+    expect(await runWordScoreBackfillOnce()).toMatchObject({ failed: 0 })
+    expect(await score()).toBe(66)
+    const marker = await prisma.systemSetting.findUnique({ where: { key: BACKFILL_VERSION_KEY } })
+    expect(marker?.value).toBe(WORD_SCORE_RULE_VERSION)
+    await breakScore()
+    expect(await runWordScoreBackfillOnce()).toBeNull()
+    expect(await score()).toBe(5)
+
+    // 回填途中学生又认错了这个词：回填要重读重算，不能按旧数据写回去。
+    await authed(api.post('/api/training/practice')).send({ wordId: word.id, type: 'reading', isCorrect: true }).expect(200)
+    const { todayKey: today } = await import('../utils/date-key')
+    const readingId = { learnerId, wordId: word.id, type: 'reading' }
+    let commit: () => void = () => {}
+    let answered: () => void = () => {}
+    const hold = new Promise<void>(resolve => { commit = resolve })
+    const written = new Promise<void>(resolve => { answered = resolve })
+    const live = prisma.$transaction(async tx => {
+      await tx.dailyWordReview.update({
+        where: { learnerId_wordId_skill_date: { learnerId, wordId: word.id, skill: 'reading', date: today() } },
+        data: { firstTryCorrect: false, lastCorrect: false, scoreSettledAt: new Date() }
+      })
+      await tx.vocabularyStat.update({ where: { learnerId_wordId_type: readingId }, data: { practiceCount: { increment: 1 } } })
+      answered()
+      await hold
+    }, { isolationLevel: 'Serializable' })
+    await written
+    const running = backfillWord(learnerId, word.id)
+    await new Promise(resolve => setTimeout(resolve, 500))
+    commit()
+    await live
+    await running
+    const reading = await prisma.vocabularyStat.findUnique({ where: { learnerId_wordId_type: readingId } })
+    expect(reading?.score).toBe(0)
+
+    await prisma.dailyWordReview.deleteMany({ where: { learnerId, wordId: word.id } })
+    await prisma.wordScore.deleteMany({ where: { learnerId, wordId: word.id } })
+    await prisma.vocabularyStat.deleteMany({ where: { learnerId, wordId: word.id } })
+    await prisma.typingModeStat.deleteMany({ where: { learnerId, wordId: word.id } })
+    await prisma.trainingRecord.deleteMany({ where: { learnerId, wordId: word.id } })
+    await prisma.learnerWordMark.deleteMany({ where: { learnerId, wordId: word.id } })
+  })
+
   it('stops new words at the daily limit until one more group is requested', async () => {
     const stamp = Date.now()
     const code = `it-limit-${stamp}`

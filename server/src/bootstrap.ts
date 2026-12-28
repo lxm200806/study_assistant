@@ -4,6 +4,7 @@ import { initBooks } from './services/book.service'
 import { initVocabulary } from './utils/seed'
 import { ensureBillingPlansOnce } from './services/billing.service'
 import { backfillLegacyPremiumGrants } from './entitlements/seed'
+import { runWordScoreBackfillOnce } from './services/word-score-backfill'
 
 export interface BootState {
   ready: boolean
@@ -44,6 +45,12 @@ export async function bootstrapAdmin(): Promise<void> {
   state.finishedAt = new Date().toISOString()
 }
 
+/** 打分规则改动后的历史分数回填，每个规则版本只跑一次。 */
+async function backfillScores(): Promise<void> {
+  const result = await runWordScoreBackfillOnce()
+  if (result?.failed) throw new Error(`${result.failed} 个词回填失败，下次启动重试`)
+}
+
 export async function bootstrap(): Promise<void> {
   await runStep('admin', () => ensureAdminUser())
   await runStep('vocabulary', () => initVocabulary())
@@ -58,4 +65,6 @@ export async function bootstrap(): Promise<void> {
   await runStep('entitlements', () => backfillLegacyPremiumGrants())
   state.ready = true
   state.finishedAt = new Date().toISOString()
+  // 回填可能要跑一阵，放到就绪之后在后台进行，不挡接口。
+  void runStep('word-score-backfill', backfillScores)
 }

@@ -144,6 +144,15 @@
 
 ## 历史数据回填
 
+线上不需要执行任何命令：学员接口启动、就绪之后会在后台回填一次（`word-score-backfill.ts`）。
+
+- 打分规则改动时换 `WORD_SCORE_RULE_VERSION` 的值，下次启动就会重新回填；跑过的版本记在 `zy_sys_setting` 的 `word_score.backfill_version`，重启不重跑。
+- 按单词开 `Serializable` 事务，学生可以照常练习；撞上时回填重读重算，不会盖掉新的作答。
+- 进度看容器日志的 `[word-score]`；有失败的词时不记版本，下次启动重试，`/ready` 的 `errors` 里也会列出。
+- 管理接口容器不执行。
+
+本地排查时可以手工重跑：
+
 ```bash
 cd server
 npm run backfill:word-scores            # 所有学习者
@@ -157,7 +166,7 @@ npm run backfill:word-scores -- --learner <learnerId>
 3. 写回 stat 的 `score / score_successes / wrong_streak`；只靠拼写认得的词补建认读记录；
 4. 标记已回放行的 `score_settled_at`，重建 `zy_usr_word_score`。
 
-脚本可重复执行。
+可重复执行。
 
 ## 代码位置
 
@@ -166,6 +175,6 @@ npm run backfill:word-scores -- --learner <learnerId>
 - 日聚合接入：`server/src/services/daily-review.service.ts`
 - 快速筛选接入：`server/src/services/screen.service.ts`
 - 图鉴/词表读取：`server/src/services/graph.service.ts`
-- 回填脚本：`server/scripts/backfill-word-scores.ts`
+- 历史回填：`server/src/services/word-score-backfill.ts`（手工入口 `server/scripts/backfill-word-scores.ts`）
 - 快照/列表映射：`server/src/services/word-score-logic.ts`
 - 前端：`appx/pages/vocabulary-map/vocabulary-map.uvue`、`appx/pages/progress/progress.uvue`

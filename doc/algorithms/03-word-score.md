@@ -14,7 +14,7 @@
 - 结算、缓存、汇总：`server/src/services/word-score.service.ts`
 - 日聚合接入：`server/src/services/daily-review.service.ts`
 - 练习入口：`server/src/services/training.service.ts`、`typing.service.ts`、`screen.service.ts`
-- 回填脚本：`server/scripts/backfill-word-scores.ts`
+- 历史回填：`server/src/services/word-score-backfill.ts`（手工入口 `server/scripts/backfill-word-scores.ts`）
 - 前端：`appx/utils/round-report.ts`、`appx/pages/vocabulary-map/vocabulary-map.uvue`、`appx/pages/progress/progress.uvue`
 
 ---
@@ -227,9 +227,25 @@ applyScoreForDailyRowInTx(tx, daily, now, name)
 
 ---
 
-## 7. 回填脚本 `backfill-word-scores`
+## 7. 历史回填 `word-score-backfill`
 
-命令：
+实现在 `server/src/services/word-score-backfill.ts`，编译进镜像，线上不需要手工命令。
+
+**何时跑**：`bootstrap()` 在学员接口就绪（`/ready` 200）之后后台调用 `runWordScoreBackfillOnce()`；`zy_sys_setting.word_score.backfill_version` 等于 `WORD_SCORE_RULE_VERSION` 时跳过。全部单词成功才写版本号，否则下次启动重试。管理接口（`bootstrapAdmin`）不跑。
+
+**和练习并发**：每个 `(learnerId, wordId)` 一个 `Serializable` 事务（和练习、拼读、筛选、结算的事务同级别），冲突时 `runSerializable` 重试，回填重读重算。运行时代码不需要加锁。
+
+**单词内的计算**（纯函数 `replayWordScores`）：
+
+1. 按日期回放 `DailyWordReview`，同一天先认读后拼读，拼写带认读的规则同 §4.2；
+   - 跳过「今天、最后一次没对、且还没记过分」的行，留给运行时结算；
+   - 今天已经记过分的答错行（例如快速筛选）照常回放，扣分不会丢；
+2. 没有日聚合覆盖的旧统计，用 `seedState(practiceCount, correctCount)` 按对错交替构造保守基线；
+3. 只靠拼写认得、原来没有认读记录的词，补建 `VocabularyStat(reading)`。
+
+**写回**：stat 分数列、每日行 `scoreSettledAt`、当天由拼写带出认读的 `__recognized` 标记，再用 `refreshWordScoreInTx` 重建该词缓存。
+
+可重复执行。本地手工重跑：
 
 ```bash
 cd server
@@ -237,27 +253,7 @@ npm run backfill:word-scores                 # 所有学习者
 npm run backfill:word-scores -- --learner <learnerId>
 ```
 
-逻辑（`server/scripts/backfill-word-scores.ts`）：
-
-1. 清空该学习者所有 `VocabularyStat`、`TypingModeStat` 的 `score/scoreSuccesses/wrongStreak`；
-2. 按日期回放 `DailyWordReview`，同一天先认读后拼读，拼写带认读的规则同 §4.2：
-   - 跳过 `row.date === today && !row.lastCorrect` 的行（留给运行时按当天补救规则结算）；
-   - 评级 `gradeDailyReview(row.firstTryCorrect, row.lastCorrect).name`；
-   - `skill === 'typing'`：按 `mode_stats` 每个模式分别 apply；无任何模式 key 时打警告并 `continue`（该行不进 `settledRowIds`）；
-   - 其它技能：按 `skill` key apply；
-   - 记录已回放的 `settledRowIds`；
-3. 对没有日聚合覆盖的旧 stat（该 `(wordId, skill)` 或 `(wordId, mode)` 未在回放中出现）：
-   - `practiceCount <= 0` 跳过；
-   - `seedState(practiceCount, correctCount)` 按「先对后错、对错交替，一方耗尽后补另一方」的确定性顺序调用 `applyScoreOutcome` 构造基线；
-   - 写入 `vocabStates/typingStates`；
-4. 把状态列写回 `VocabularyStat`/`TypingModeStat`；
-5. 把 `settledRowIds` 标记 `scoreSettledAt = now`；
-6. 只靠拼写认得、原来没有认读记录的词补建 `VocabularyStat(reading)`；删除所有 `WordScore` 后逐词调 `refreshWordScoreInTx` 重建。
-
-脚本可重复执行，连跑两次结果一致。建议在没人练习时运行。
-
 ---
-
 ## 8. 旧文档同步修正
 
 `doc/word-score.md` 保留为快速规则说明，但已修正以下过期/不符点：
