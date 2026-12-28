@@ -11,6 +11,23 @@
       <text class="announce-text">{{ announcement }}</text>
     </view>
 
+    <view v-if="missingBinding" class="bind-card">
+      <view v-if="wechatMissing" class="bind-row">
+        <view class="bind-text">
+          <text class="bind-title">还没有绑定微信</text>
+          <text class="bind-desc">绑定后可用微信登录，小程序、网页和电脑端进同一个账号</text>
+        </view>
+        <button class="bind-btn" :disabled="wechatBusy" @tap="bindWechat">{{ wechatBusy ? '处理中…' : '绑定微信' }}</button>
+      </view>
+      <view v-if="phoneMissing" class="bind-row">
+        <view class="bind-text">
+          <text class="bind-title">还没有绑定手机号</text>
+          <text class="bind-desc">绑定后可用手机号验证码登录，也方便找回账号</text>
+        </view>
+        <button class="bind-btn" @tap="goBindings">去绑定手机号</button>
+      </view>
+    </view>
+
     <view class="card">
       <view class="row">
         <text class="row-label">用户名</text>
@@ -63,17 +80,26 @@ import { computed, ref } from 'vue'
 import SiteFooter from '@/components/SiteFooter.uvue'
 import StudentNav from '@/components/StudentNav.uvue'
 import { useUserStore } from '@/stores/user'
-import { authAPI } from '@/services/auth'
+import { authAPI, type AccountBindings } from '@/services/auth'
 import { feedbackAPI } from '@/services/feedback'
 import { zhidouAPI, type ZhiDouStatus } from '@/services/zhidou'
 import { useEntitlementsStore } from '@/stores/entitlements'
 import { PERMISSIONS } from '@/utils/permissions'
+import { openExternalUrl } from '@/platform/window'
+import { readWechatLoginCode } from '@/utils/guest'
+import { showErrorDialog } from '@/utils/feedback'
+import { wechatAuthErrorMessage } from '@/utils/wechat-auth'
 
 const userStore = useUserStore()
 const entitlements = useEntitlementsStore()
 const zhidou = ref<ZhiDouStatus | null>(null)
 const announcement = ref('')
 const bindingSummary = ref('绑定微信 / 手机号')
+const bindings = ref<AccountBindings | null>(null)
+const wechatBusy = ref(false)
+const wechatMissing = computed(() => bindings.value != null && !bindings.value.wechat.bound)
+const phoneMissing = computed(() => bindings.value != null && bindings.value.phone == null)
+const missingBinding = computed(() => wechatMissing.value || phoneMissing.value)
 const zhidouText = computed(() => {
   const data = zhidou.value
   if (data == null) return '…'
@@ -92,12 +118,55 @@ async function loadBindingSummary(): Promise<void> {
     const result = await authAPI.bindings()
     const data = result.data
     if (data == null) return
+    bindings.value = data
     const wx = data.wechat.bound ? '微信已绑定' : '微信未绑定'
     const phoneText = data.phoneMasked != null ? `手机 ${data.phoneMasked}` : '手机号未绑定'
     bindingSummary.value = `${wx} · ${phoneText}`
   } catch (_) {
     bindingSummary.value = '绑定微信 / 手机号'
   }
+}
+
+function errorMessage(error: unknown, fallback: string): string {
+  if (error != null && typeof error === 'object' && 'message' in error) {
+    const message = String((error as { message: unknown }).message || '').trim()
+    if (message.length > 0) return message
+  }
+  return fallback
+}
+
+/** 「我的」页直接发起微信绑定：网页/电脑端跳微信授权，授权后回到账号与绑定页处理结果。 */
+async function bindWechat(): Promise<void> {
+  if (wechatBusy.value) return
+  // #ifdef MP-WEIXIN
+  wechatBusy.value = true
+  try {
+    const code = await readWechatLoginCode()
+    const result = await authAPI.bindWechatByMiniProgram(code)
+    if (result.data?.user != null) userStore.applyProfile(result.data.user)
+    uni.showToast({ title: '微信绑定成功', icon: 'success' })
+    await loadBindingSummary()
+  } catch (error) {
+    showErrorDialog(errorMessage(error, '微信绑定失败，请到「账号与绑定」重试'), '微信绑定失败')
+  } finally {
+    wechatBusy.value = false
+  }
+  return
+  // #endif
+  // #ifndef MP-WEIXIN
+  wechatBusy.value = true
+  try {
+    const result = await authAPI.wechatBindUrl('/pages/mine/bindings')
+    const url = result.data?.url || ''
+    if (url.length === 0) {
+      throw new Error(wechatAuthErrorMessage(result.error || '', '微信授权暂不可用，请稍后重试'))
+    }
+    if (!openExternalUrl(url)) throw new Error('无法打开微信授权页，请更换浏览器或关闭弹窗拦截后重试')
+  } catch (error) {
+    wechatBusy.value = false
+    showErrorDialog(errorMessage(error, '微信绑定失败'), '微信绑定失败')
+  }
+  // #endif
 }
 
 function goBindings(): void {
@@ -233,6 +302,55 @@ onShow(async () => {
   border-bottom-width: 1px;
   border-bottom-style: solid;
   border-bottom-color: var(--appx-line, #f0eee9);
+}
+
+.bind-card {
+  background-color: var(--appx-accent-soft, #e7f3ef);
+  border-radius: 14px;
+  padding: 4px 16px;
+  margin-bottom: 14px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--appx-border, #e0d7cb);
+}
+
+.bind-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+}
+
+.bind-text {
+  flex: 1;
+  min-width: 0;
+  margin-right: 10px;
+}
+
+.bind-title {
+  display: block;
+  font-size: 14px;
+  font-weight: bold;
+  color: var(--appx-ink, #1f1a14);
+}
+
+.bind-desc {
+  display: block;
+  margin-top: 3px;
+  font-size: 12px;
+  line-height: 17px;
+  color: var(--appx-text-2, #6d645b);
+}
+
+.bind-btn {
+  width: 104px;
+  margin: 0;
+  line-height: 34px;
+  border-radius: 999px;
+  font-size: 13px;
+  background-color: var(--appx-accent, #0f6e6a);
+  color: var(--appx-on-accent, #ffffff);
 }
 
 .row-label {
