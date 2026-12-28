@@ -146,10 +146,16 @@ describe('下一题出在哪层', () => {
 describe('openLevels', () => {
   const levels = vstLevels(12000)
 
-  it('不出比当前估计高 1800 词以上的层', () => {
+  it('不出比当前估计高 4000 词以上的层', () => {
     const share = levels.map(level => (level.from - 1 < 5000 ? 0.9 : 0.25))
-    // 估计 = 5000×0.9 + 7000×0.25 = 6250，可出到起点低于 8050 的层
+    // 估计 = 5000×0.9 + 7000×0.25 = 6250，可出到起点低于 10250 的层
     const open = openLevels(levels, levels.map(() => 0), share)
+    expect(open).toEqual(levels.map(level => level.from - 1 < 10250))
+  })
+
+  it('探测深度可以通过选项覆盖', () => {
+    const share = levels.map(level => (level.from - 1 < 5000 ? 0.9 : 0.25))
+    const open = openLevels(levels, levels.map(() => 0), share, 1800)
     expect(open).toEqual(levels.map(level => level.from - 1 < 8050))
   })
 })

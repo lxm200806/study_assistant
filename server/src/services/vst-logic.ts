@@ -30,8 +30,8 @@ const PROBE_STOP_LEVELS = 2
 /** 估计认识不到这个比例的层超出了学生水平：不出比它更难的层，它自己最多问 BEYOND_QUESTIONS 题。 */
 const BEYOND_SHARE = 0.2
 const BEYOND_QUESTIONS = 5
-/** 起点比当前估计词汇量高这么多的层不出题。 */
-const BEYOND_ESTIMATE = 1800
+/** 起点比当前估计词汇量高这么多的层不出题（高分学生保留更深的探测空间）。 */
+const BEYOND_ESTIMATE = 4000
 
 /** 难度层分界（词数）。出题和报告按层走，低段分得更细。 */
 const LEVEL_EDGES = [0, 500, 1000, 1500, 2000, 3000, 4000, 5000, 6000, 7000, 8000, 9000, 10000, 11000]
@@ -115,11 +115,48 @@ const SLIP = 0.06
 const SPREADS = [300, 700, 1200, 2000, 3000]
 const GUESS_RATES = [0.05, 0.3, 0.6, 0.95]
 const HIT_RATES = [0.26, 0.35, 0.45]
-/** 额外认识率：和难度无关也认识的比例（兴趣领域的难词），大多数人接近 0。 */
+/** 额外认识率：和难度无关也认识的比例（兴趣领域的难词），多数人接近 0；基准词汇量 >1500 时沿用。 */
 const FLOORS = [
   { floor: 0, prior: 0.7 },
   { floor: 0.04, prior: 0.2 },
   { floor: 0.08, prior: 0.1 }
+]
+/** 模型可调参数（离线实验用；不传时使用 DEFAULT_FLOOR_TIERS）。 */
+export interface VstFloorOption {
+  floor: number
+  prior: number
+}
+export interface VstFloorTier {
+  /** 无 floor 基准词汇量 ≤ maxBaseSize 时使用这组 floor 先验 */
+  maxBaseSize: number
+  floors: readonly VstFloorOption[]
+}
+export interface VstModelOptions {
+  floors?: readonly VstFloorOption[]
+  /** 按能力高低分段设置 floor 先验（低词汇量更不容易出现“额外认识”） */
+  floorsByBaseSize?: readonly VstFloorTier[]
+  /** 起点比当前估计词汇量高这么多词以内的层才出题（默认 BEYOND_ESTIMATE） */
+  beyondEstimate?: number
+}
+/** 低词汇量更容易被非零 floor 先验抬高；按无 floor 基准词汇量分档压低额外认识率先验。 */
+const DEFAULT_FLOOR_TIERS: readonly VstFloorTier[] = [
+  {
+    maxBaseSize: 1000,
+    floors: [
+      { floor: 0, prior: 0.95 },
+      { floor: 0.02, prior: 0.04 },
+      { floor: 0.05, prior: 0.01 }
+    ]
+  },
+  {
+    maxBaseSize: 1500,
+    floors: [
+      { floor: 0, prior: 0.85 },
+      { floor: 0.03, prior: 0.1 },
+      { floor: 0.06, prior: 0.05 }
+    ]
+  },
+  { maxBaseSize: Number.POSITIVE_INFINITY, floors: FLOORS }
 ]
 const MID_STEP = 150
 const LEVEL_SAMPLES = 20
@@ -140,10 +177,37 @@ const STYLES = GUESS_RATES.flatMap(guess => HIT_RATES.map(hit => ({ guess, hit }
 
 const known = (position: number, mid: number, spread: number) => 1 / (1 + Math.exp((position + 0.5 - mid) / spread))
 
-const gridCache = new Map<number, Curve[]>()
+const gridCache = new Map<string, Curve[]>()
 
-function curvesFor(total: number): Curve[] {
-  const cached = gridCache.get(total)
+function floorsKey(floors: readonly VstFloorOption[] | undefined): string {
+  return floors?.length ? floors.map(item => `${item.floor}:${item.prior}`).join(',') : 'default'
+}
+
+function modelKey(options?: VstModelOptions): string {
+  if (options?.floorsByBaseSize?.length) {
+    return 'tiers:' + options.floorsByBaseSize.map(tier => `${tier.maxBaseSize}[${floorsKey(tier.floors)}]`).join(';')
+  }
+  if (options?.floors?.length) return 'floors:' + floorsKey(options.floors)
+  return 'tiers:default'
+}
+
+function floorsForBaseSize(baseSize: number, options?: VstModelOptions): readonly VstFloorOption[] {
+  if (options?.floorsByBaseSize?.length) {
+    for (const tier of options.floorsByBaseSize) {
+      if (baseSize <= tier.maxBaseSize) return tier.floors
+    }
+    return options.floorsByBaseSize[options.floorsByBaseSize.length - 1].floors
+  }
+  if (options?.floors?.length) return options.floors
+  for (const tier of DEFAULT_FLOOR_TIERS) {
+    if (baseSize <= tier.maxBaseSize) return tier.floors
+  }
+  return FLOORS
+}
+
+function curvesFor(total: number, options?: VstModelOptions): Curve[] {
+  const cacheKey = `${total}|${modelKey(options)}`
+  const cached = gridCache.get(cacheKey)
   if (cached) return cached
   const levels = vstLevels(total)
   const curves: Curve[] = []
@@ -156,14 +220,15 @@ function curvesFor(total: number): Curve[] {
         }
         return sum / LEVEL_SAMPLES
       })
-      for (const { floor, prior } of FLOORS) {
+      const baseSize = levels.reduce((sum, level, i) => sum + level.size * levelMeans[i], 0)
+      for (const { floor, prior } of floorsForBaseSize(baseSize, options)) {
         const means = levelMeans.map(mean => floor + (1 - floor) * mean)
         const size = levels.reduce((sum, level, i) => sum + level.size * means[i], 0)
         curves.push({ mid, spread, floor, prior, levelMeans: means, size })
       }
     }
   }
-  gridCache.set(total, curves)
+  gridCache.set(cacheKey, curves)
   return curves
 }
 
@@ -206,8 +271,12 @@ export interface VstFit {
 }
 
 /** 整体掌握曲线，深度报告在它的基础上按分类修正。 */
-export function fitVocabulary(total: number, answers: readonly VstAnswerInput[]): VstFit {
-  const curves = curvesFor(total)
+export function fitVocabulary(
+  total: number,
+  answers: readonly VstAnswerInput[],
+  options?: VstModelOptions
+): VstFit {
+  const curves = curvesFor(total, options)
   const { weights, guess, hit } = posteriorOf(curves, answers)
   const points: number[] = []
   for (let p = -CURVE_MARGIN; p <= total + CURVE_MARGIN; p += CURVE_STEP) {
@@ -243,7 +312,8 @@ export function answerProbability(k: number, outcome: VstOutcome, guess: number,
 export function openLevels(
   levels: readonly VstLevel[],
   asked: readonly number[],
-  share: readonly number[]
+  share: readonly number[],
+  beyondEstimate = BEYOND_ESTIMATE
 ): boolean[] {
   const estimate = levels.reduce((sum, level, h) => sum + level.size * share[h], 0)
   const top = share.findIndex((p, h) => asked[h] >= 2 && p <= BEYOND_SHARE)
@@ -251,7 +321,7 @@ export function openLevels(
     (level, h) =>
       (top < 0 || h <= top) &&
       !(share[h] <= BEYOND_SHARE && asked[h] >= BEYOND_QUESTIONS) &&
-      level.from - 1 < estimate + BEYOND_ESTIMATE
+      level.from - 1 < estimate + beyondEstimate
   )
 }
 
@@ -259,8 +329,8 @@ export function openLevels(
  * 下一题出在哪一层：先每层各问一题（从易到难，连续几层全没答对就停止试探），
  * 之后在问过且还值得出题的层里挑「再问一题能让总词数误差降得最多」的层，题目集中在会与不会的分界附近。
  */
-function pickLevel(levels: VstLevel[], asked: number[], correct: number[], means: number[]): VstLevel {
-  const open = openLevels(levels, asked, means)
+function pickLevel(levels: VstLevel[], asked: number[], correct: number[], means: number[], beyondEstimate?: number): VstLevel {
+  const open = openLevels(levels, asked, means, beyondEstimate)
   const untouched = asked.indexOf(0)
   const tooHard =
     untouched >= PROBE_STOP_LEVELS && correct.slice(untouched - PROBE_STOP_LEVELS, untouched).every(n => n === 0)
@@ -287,9 +357,13 @@ export interface VstAssessment {
 }
 
 /** 按全部作答估词汇量和各层掌握情况，并给出下一题的难度层。没有作答时记 0。 */
-export function assessVocabulary(total: number, answers: readonly VstAnswerInput[]): VstAssessment {
+export function assessVocabulary(
+  total: number,
+  answers: readonly VstAnswerInput[],
+  options?: VstModelOptions
+): VstAssessment {
   const levels = vstLevels(total)
-  const curves = curvesFor(total)
+  const curves = curvesFor(total, options)
   const weights = answers.length ? posteriorOf(curves, answers).weights : null
 
   const means = levels.map(() => 0)
@@ -340,7 +414,7 @@ export function assessVocabulary(total: number, answers: readonly VstAnswerInput
       bands
     },
     sd: weights ? Math.sqrt(Math.max(0, square - mean * mean)) : total,
-    nextLevel: pickLevel(levels, asked, correct, means)
+    nextLevel: pickLevel(levels, asked, correct, means, options?.beyondEstimate)
   }
 }
 /** 估词汇量部分是否够了。 */

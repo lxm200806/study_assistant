@@ -29,7 +29,8 @@
         "atlas:index": "node scripts/content/build-atlas-index.mjs",
         "test:vocabulary": "npm --prefix server run test:vocabulary",
         "content:normalize-senses": "npm --prefix server run content:normalize-senses",
-        "wechat:oa-menu": "npm --prefix server run wechat:oa-menu --"
+        "wechat:oa-menu": "npm --prefix server run wechat:oa-menu --",
+        "vst:bot": "npm --prefix server run vst:bot --"
     },
     "dependencies": {
         "pinia": "^2.1.7",
