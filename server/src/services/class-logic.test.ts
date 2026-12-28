@@ -1,5 +1,11 @@
 import { describe, expect, it } from 'vitest'
-import { generateClassCode, extendVipExpiry, isVipActive, normalizeClassCode } from './class-logic'
+import {
+  generateClassCode,
+  extendVipExpiry,
+  isVipActive,
+  matchClassGroup,
+  normalizeClassCode
+} from './class-logic'
 import {
   CLASS_CAPACITY_TIERS,
   classCapacityPlanCode,
@@ -52,5 +58,24 @@ describe('class logic', () => {
     expect(parseClassVipCodePlan('class_vip_code_month')).toBeNull()
     expect(classVipCodeTypeFromPlan('class_vip_code_month_10')).toBe('month')
     expect(classVipCodeTypeFromPlan('class_vip_code_year_30')).toBe('year')
+  })
+
+  it('按邀请码 / id / 群名（精确再包含）查找班级群', () => {
+    const groups = [
+      { id: 'g1', name: '官方群二群', inviteCode: 'AAAA22' },
+      { id: 'g2', name: '官方群三群', inviteCode: 'BBBB33' },
+      { id: 'g3', name: '官方群三群（备用）', inviteCode: 'CCCC44' }
+    ]
+    expect(matchClassGroup(groups, ' bbbb33 ')).toMatchObject({ kind: 'found', by: 'code', group: groups[1] })
+    expect(matchClassGroup(groups, 'g2')).toMatchObject({ kind: 'found', by: 'id', group: groups[1] })
+    expect(matchClassGroup(groups, '官方群三群')).toMatchObject({ kind: 'found', by: 'name', group: groups[1] })
+    expect(matchClassGroup(groups, '二群')).toMatchObject({ kind: 'found', by: 'contains', group: groups[0] })
+    expect(matchClassGroup(groups, '官方群三群（')).toMatchObject({ kind: 'found', by: 'contains', group: groups[2] })
+    const ambiguous = matchClassGroup(groups, '官方群三')
+    expect(ambiguous.kind).toBe('ambiguous')
+    if (ambiguous.kind === 'ambiguous') expect(ambiguous.groups).toHaveLength(2)
+    expect(matchClassGroup(groups, '官方群')).toMatchObject({ kind: 'ambiguous' })
+    expect(matchClassGroup(groups, '不存在')).toEqual({ kind: 'not_found' })
+    expect(matchClassGroup(groups, '')).toEqual({ kind: 'not_found' })
   })
 })

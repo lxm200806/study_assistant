@@ -1,0 +1,11 @@
+{
+  "name": "zhiyu-study-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "知语学习机器人：200 个测试学生账号按各自书单定时模拟学习",
+  "scripts": {
+    "start": "node index.mjs",
+    "test": "node --test"
+  }
+}

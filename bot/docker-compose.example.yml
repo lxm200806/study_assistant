@@ -1,0 +1,20 @@
+# 机器人部署示例：复制为 docker-compose.yml，按需修改 API_BASE / 密码后 `docker compose up -d`。
+services:
+  bot:
+    image: zhiyu-bot:latest
+    container_name: zhiyu-bot
+    restart: unless-stopped
+    environment:
+      # 学员接口地址（线上：https://tx.muxizhiyu.cn/api；同机 host 网络可用 http://127.0.0.1:8088/api）
+      API_BASE: https://tx.muxizhiyu.cn/api
+      BOT_PASSWORD: ZhiyuBot@2026
+      BOT_TIMEZONE: Asia/Shanghai
+    volumes:
+      - bot-data:/data
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+volumes:
+  bot-data:

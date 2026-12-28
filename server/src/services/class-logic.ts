@@ -23,6 +23,39 @@ export function normalizeClassCode(raw: string): string {
   return raw.trim().toUpperCase()
 }
 
+export interface ClassGroupLookup {
+  id: string
+  name: string
+  inviteCode: string
+}
+
+export type ClassGroupMatch<T extends ClassGroupLookup> =
+  | { kind: 'found'; group: T; by: 'code' | 'id' | 'name' | 'contains' }
+  | { kind: 'ambiguous'; groups: T[] }
+  | { kind: 'not_found' }
+
+/** 按邀请码 / 群 id / 群名（先精确再包含）查找班级群；包含匹配到多个时返回候选。 */
+export function matchClassGroup<T extends ClassGroupLookup>(
+  groups: T[],
+  rawQuery: string
+): ClassGroupMatch<T> {
+  const query = rawQuery.trim()
+  if (query.length === 0) return { kind: 'not_found' }
+  const code = normalizeClassCode(query)
+  const byCode = groups.find(group => normalizeClassCode(group.inviteCode) === code)
+  if (byCode) return { kind: 'found', group: byCode, by: 'code' }
+  const byId = groups.find(group => group.id === query)
+  if (byId) return { kind: 'found', group: byId, by: 'id' }
+  const exact = groups.filter(group => group.name.trim() === query)
+  if (exact.length === 1) return { kind: 'found', group: exact[0], by: 'name' }
+  if (exact.length > 1) return { kind: 'ambiguous', groups: exact }
+  const lower = query.toLowerCase()
+  const fuzzy = groups.filter(group => group.name.toLowerCase().includes(lower))
+  if (fuzzy.length === 1) return { kind: 'found', group: fuzzy[0], by: 'contains' }
+  if (fuzzy.length > 1) return { kind: 'ambiguous', groups: fuzzy }
+  return { kind: 'not_found' }
+}
+
 export function isVipActive(expiresAt: Date | null | undefined, now: Date): boolean {
   return expiresAt != null && expiresAt.getTime() > now.getTime()
 }

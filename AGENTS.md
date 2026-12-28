@@ -15,6 +15,8 @@ Monorepo layout:
 - `admin/` — Vue 3 + Vite admin web (`npm run dev:admin` on 5081, `npm run build:admin` → `admin/dist`).
 - `server/` — Express + TypeScript + Prisma + PostgreSQL API, plus `server/data/` vocabulary and Chinese content.
 - `scripts/` — tooling grouped by purpose: `scripts/dev/` (dev process manager, HBuilderX wrapper, local asset server), `scripts/db/` (Postgres start/migrate), `scripts/content/` (atlas index, vocabulary sync), `scripts/release/` (Docker publish scripts), plus `scripts/help.mjs`.
+- `bot/` — standalone study-bot Docker (`bot/README.md`): 200 seeded test accounts (`bot001`…`bot200`) simulate beginner students on a daily schedule; seeding CLI lives at `server/src/cli/seed-test-accounts.ts` and is compiled into the API image (`node dist/cli/seed-test-accounts.js`).
+
 - `deploy/` — production Nginx / Docker configs; `doc/` — design docs.
 
 ## Commands
