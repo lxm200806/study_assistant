@@ -30,9 +30,9 @@ describe('replayWordScores', () => {
     expect(result.vocabCards.get('reading')?.practiceCount).toBe(1)
   })
 
-  it('caps recognition at 90', () => {
+  it('caps peaks at 100', () => {
     const stats = [vocabStat('reading', { practiceCount: 30, correctCount: 30, stability: 2000 })]
-    expect(replayWordScores([], stats, [], NOW).vocab.get('reading')?.score).toBe(90)
+    expect(replayWordScores([], stats, [], NOW).vocab.get('reading')?.score).toBe(100)
   })
 
   it('leaves an unfinished row of today to the live settlement', () => {
@@ -53,8 +53,8 @@ describe('replayWordScores', () => {
 
   it('seeds recognition for old spelling records that have no daily rows', () => {
     const result = replayWordScores([], [], [typingStat('recall')], NOW)
-    expect(result.typing.get('recall')?.score).toBe(60)
-    expect(result.vocab.get('reading')?.score).toBe(60)
+    expect(result.typing.get('recall')?.score).toBe(70)
+    expect(result.vocab.get('reading')?.score).toBe(70)
     expect(result.vocabCards.get('reading')).toMatchObject({ practiceCount: 2, correctCount: 2 })
   })
 })

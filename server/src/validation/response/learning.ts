@@ -277,7 +277,7 @@ export const wordScoreEntrySchema = z.object({
   dueInDays: z.number().int().nullable(),
   recognizeDueInDays: z.number().int().nullable(),
   writeDueInDays: z.number().int().nullable(),
-  charge: z.number().int().min(0).max(100).nullable()
+  battery: z.number().int().min(0).max(100).nullable()
 })
 
 export const wordScoresResponseSchema = z.object({

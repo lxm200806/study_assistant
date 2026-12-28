@@ -169,7 +169,8 @@ describe('graph logic', () => {
       todayScore: 70,
       practicedWords: 3,
       todayWords: 2,
-      masteredWords: 1
+      // 掌握口径：峰值 ≥ 80（熟练及以上）
+      masteredWords: 2
     })
   })
 

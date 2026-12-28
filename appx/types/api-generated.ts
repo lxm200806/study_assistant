@@ -7802,7 +7802,7 @@ export interface components {
                     dueInDays: number | null;
                     recognizeDueInDays: number | null;
                     writeDueInDays: number | null;
-                    charge: number | null;
+                    battery: number | null;
                 }[];
                 pagination: {
                     total: number;

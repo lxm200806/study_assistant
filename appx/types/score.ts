@@ -25,7 +25,8 @@ export interface WordScoreEntry {
   dueInDays: number | null
   recognizeDueInDays: number | null
   writeDueInDays: number | null
-  charge: number | null
+  /** 当前有效总电量 0–100；没练过为 null */
+  battery: number | null
 }
 
 export interface WordScoreListData {

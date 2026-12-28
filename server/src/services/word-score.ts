@@ -1,46 +1,52 @@
 /**
- * 单词掌握分（满分 100）：表示「记得多牢」，和复习算法用同一份记忆数据。
+ * 单词记忆电量（满分 100）：显示值 = 峰值 × 剩余保持率，随 FSRS 遗忘曲线往下掉，
+ * 到期见底（见 word-score-logic.ts 的 effectiveBattery）。
  *
- * 总分 = 认读分（最高 90）+ 拼写加分（最高 10）。认得熟就算掌握，会写是加分。
- * 认读、拼写各项按 FSRS 的稳定期（能记多久）换算：约 1 周 70、1 个月 80、3 个月 90。
- * 分数按「天」结算一次（与 daily_word_review 对齐），今日分按「次」实时更新。
+ * 这里的 score 是**峰值电量**（长期掌握度，按天结算一次）：
+ * - 第一次练对到 60×w；之后全程对的 +10~16×w（按当天答对遍数），改对的 +5×w；
+ * - 答错 −10；连续错 2 次且仍高于 60 的拉回 60；
+ * - 封顶 100。
  *
- * 规则（产品已确认）：
- * - 第一次答对即到 60。
- * - 之后答对：按稳定期给分，一天最多涨 10；答对不降分。
- * - 答错扣 10；连续错 2 次且仍高于 60 的拉回 60。
- * - 默写、听写、闪记拼对，同时记一次认读答对（认读当天练过的以它自己的为准）。
- *   跟写是照着打，认读最多带到 40。拼错不扣认读分。
+ * 合成：认读峰值占 9 成、拼写峰值占 1 成。默写/听写/闪记拼对每天带动一次认读
+ * （在结算层记进 reading）；跟打是照着打，只以 w=0.3 充拼写，不带动认读。
+ * 详见 doc/algorithms/03-word-score.md。
  */
 export type ScoreOutcome = 'good' | 'hard' | 'again'
 export type TypingModeName = 'follow' | 'self' | 'recall' | 'dictation'
 
-export const SCORE_MAX = 99
+export const SCORE_MAX = 100
 export const SCORE_BASE = 60
 export const DAILY_SCORE_MAX = 100
-/** 一天最多涨这么多：同一天连着答对会把稳定期抬得很快。 */
+/** 全程对的每日基础增益；每多答对一遍 +2，最多计入 3 遍（封顶 +16）。 */
 export const SCORE_DAILY_GAIN = 10
+export const SCORE_VOLUME_STEP = 2
+export const SCORE_VOLUME_CAP = 3
+/** 当天有错但最后改对（Hard）的每日增益。 */
+export const SCORE_HARD_GAIN = 5
 export const SCORE_PENALTY = 10
-/** 稳定期约 2.3 天（第一次学会）记 60 分，每长 10 倍加 19 分。 */
-const BASE_STABILITY_DAYS = 2.3
-const SCORE_PER_DECADE = 19
+/** 词级峰值 = 认读 × 0.9 + 拼写 × 0.1：会认是掌握，会写是加分。 */
+export const RECOGNIZE_SHARE = 0.9
+export const WRITE_SHARE = 0.1
 
-export const RECOGNIZE_MAX = 90
-export const SPELL_BONUS_MAX = 10
-export const FOLLOW_RECOGNIZE = 40
-/** 这些拼读方式要靠记忆拼出来，拼对即说明认得。 */
-const RECALL_MODES: readonly TypingModeName[] = ['self', 'recall', 'dictation']
-
+/** 拼读模式权重：照着打最低，默写/听写最高；也用作每日增益的活动权重。 */
 export const TYPING_MODE_WEIGHTS: Record<TypingModeName, number> = {
   follow: 0.3,
   self: 0.7,
   recall: 1,
   dictation: 1
 }
+/** 这些拼读方式要靠记忆拼出来，拼对即说明认得。 */
+const RECALL_MODES: readonly TypingModeName[] = ['self', 'recall', 'dictation']
+
+/** 活动权重：认读/听力/口语/拼写 = 1，拼读模式按上表。 */
+export function activityWeight(skillOrMode: string): number {
+  return TYPING_MODE_WEIGHTS[skillOrMode as TypingModeName] ?? 1
+}
 
 export interface WordScoreState {
+  /** 峰值电量 0–100。 */
   score: number
-  /** 历史成功次数；第一次成功直接到 60。 */
+  /** 历史成功次数；第一次成功直接到 60×w。 */
   scoreSuccesses: number
   wrongStreak: number
 }
@@ -55,20 +61,11 @@ function clampScore(value: number): number {
   return Math.max(0, Math.min(SCORE_MAX, Math.round(value)))
 }
 
-/** 认读类技能最高 90，拼写类最高 99（换成加分后最高 10）。 */
-export function laneMax(skill: string): number {
-  return skill === 'reading' || skill === 'listening' ? RECOGNIZE_MAX : SCORE_MAX
-}
-
-export function spellingBonus(write: number): number {
-  return Math.round((Math.max(0, Math.min(write, SCORE_MAX)) / SCORE_MAX) * SPELL_BONUS_MAX)
-}
-
 export function recalledInTyping(modes: Record<string, { correct: number }>): boolean {
   return RECALL_MODES.some(mode => (modes[mode]?.correct ?? 0) > 0)
 }
 
-/** 分数对应的展示标签。 */
+/** 峰值对应的展示标签。 */
 export function scoreLabel(score: number): string {
   if (score >= 90) return '掌握'
   if (score >= 80) return '熟练'
@@ -77,23 +74,17 @@ export function scoreLabel(score: number): string {
   return '生疏'
 }
 
-/** 按记忆稳定期（天）换算分数。 */
-export function scoreFromStability(days: number): number {
-  if (!(days > 0)) return 0
-  return clampScore(SCORE_BASE + SCORE_PER_DECADE * Math.log10(days / BASE_STABILITY_DAYS))
-}
-
 /**
- * 应用一次按天结算的分数事件；stability 是结算后的 FSRS 稳定期（天）。
- * 入参不修改原对象，返回新的分数状态。
+ * 应用一次按天结算的峰值事件；correctCount 是当天该技能线答对次数，
+ * weight 是活动权重（activityWeight）。入参不修改原对象，返回新的峰值状态。
  */
 export function applyScoreOutcome(
   state: WordScoreState,
   outcome: ScoreOutcome,
-  stability: number,
-  max: number = SCORE_MAX
+  correctCount: number,
+  weight: number = 1
 ): WordScoreState {
-  const current = Math.min(state.score, max)
+  const current = Math.min(state.score, SCORE_MAX)
   if (outcome === 'again') {
     const wrongStreak = state.wrongStreak + 1
     let score = Math.max(0, current - SCORE_PENALTY)
@@ -101,11 +92,18 @@ export function applyScoreOutcome(
     return { score, scoreSuccesses: state.scoreSuccesses, wrongStreak }
   }
 
+  // 首次成功地板 60×w；之后按当天遍数给增益（Hard 只有基础增益的一半）。
+  const firstFloor = Math.round(SCORE_BASE * weight)
+  const gain =
+    outcome === 'hard'
+      ? Math.round(SCORE_HARD_GAIN * weight)
+      : Math.round(
+          (SCORE_DAILY_GAIN + SCORE_VOLUME_STEP * Math.min(SCORE_VOLUME_CAP, Math.max(0, correctCount - 1))) *
+            weight
+        )
   const score =
-    state.scoreSuccesses === 0
-      ? Math.max(current, SCORE_BASE)
-      : Math.max(current, Math.min(scoreFromStability(stability), current + SCORE_DAILY_GAIN))
-  return { score: Math.min(clampScore(score), max), scoreSuccesses: state.scoreSuccesses + 1, wrongStreak: 0 }
+    state.scoreSuccesses === 0 ? Math.max(current, firstFloor) : Math.min(SCORE_MAX, current + gain)
+  return { score: clampScore(score), scoreSuccesses: state.scoreSuccesses + 1, wrongStreak: 0 }
 }
 
 /**
@@ -125,14 +123,15 @@ export interface TypingScoreInput {
   dictation?: number
 }
 
-/** 拼读综合分：按模式难度加权后取最大。跟写权重最低，默写/听写最高。 */
+/**
+ * 拼读综合峰值：取各模式峰值的最大值。
+ * 各模式峰值在结算时已按活动权重增长（跟打涨得慢），这里不再二次加权。
+ */
 export function typingCompositeScore(input: TypingScoreInput | null | undefined): number {
   if (!input) return 0
-  const weighted = (Object.keys(TYPING_MODE_WEIGHTS) as TypingModeName[]).map(mode => {
-    const raw = input[mode] ?? 0
-    return Math.round(raw * TYPING_MODE_WEIGHTS[mode])
-  })
-  return clampScore(Math.max(0, ...weighted))
+  return clampScore(
+    Math.max(input.follow ?? 0, input.self ?? 0, input.recall ?? 0, input.dictation ?? 0)
+  )
 }
 
 export interface SkillScorePart {
@@ -141,9 +140,13 @@ export interface SkillScorePart {
 }
 
 export interface WordScoreBreakdown {
+  /** 认读峰值 0–100。 */
   recognize: number
+  /** 拼写峰值 0–100。 */
   write: number
+  /** 词级峰值 = round(0.9×认读 + 0.1×拼写)，0–100。 */
   overall: number
+  /** 拼读综合峰值 0–100。 */
   typing: number
   recognizePracticed: boolean
   writePracticed: boolean
@@ -157,22 +160,20 @@ export interface WordScoreParts {
 }
 
 /**
- * 合成一个词的总分：
- * - 认读 = max(reading, listening)，跟写过的至少 40，最高 90；
- *   默写等带来的认读分在结算时记进 reading，不在这里推算。
+ * 合成一个词的峰值：
+ * - 认读 = max(reading, listening)；默写等带来的认读在结算时记进 reading，不在这里推算；
  * - 拼写 = max(writing, 拼读综合)；
- * - 总分 = 认读 + 拼写加分。
+ * - 词级峰值 = 认读 × 0.9 + 拼写 × 0.1。
  */
 export function composeWordScore(parts: WordScoreParts): WordScoreBreakdown {
   const reading = parts.reading?.practiced ? parts.reading.score : null
   const listening = parts.listening?.practiced ? parts.listening.score : null
   const typingPracticed = !!parts.typing?.practiced
   const typing = typingPracticed ? typingCompositeScore(parts.typing) : null
-  const followed = typingPracticed && (parts.typing?.follow ?? 0) > 0
 
-  const recognizeCandidates = [reading, listening, followed ? FOLLOW_RECOGNIZE : null]
+  const recognizeCandidates = [reading, listening]
     .filter((value): value is number => value != null)
-  const recognize = Math.min(RECOGNIZE_MAX, Math.max(0, ...recognizeCandidates))
+  const recognize = clampScore(Math.max(0, ...recognizeCandidates))
   const recognizePracticed = recognizeCandidates.length > 0
 
   const writing = parts.writing?.practiced ? parts.writing.score : null
@@ -183,7 +184,7 @@ export function composeWordScore(parts: WordScoreParts): WordScoreBreakdown {
   return {
     recognize,
     write,
-    overall: recognize + spellingBonus(write),
+    overall: clampScore(Math.round(RECOGNIZE_SHARE * recognize + WRITE_SHARE * write)),
     typing: clampScore(typing ?? 0),
     recognizePracticed,
     writePracticed

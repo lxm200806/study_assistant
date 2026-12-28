@@ -21,7 +21,7 @@ export interface BookMapListWord {
   recognizeScore: number
   writeScore: number
   dueInDays?: number | null
-  charge?: number | null
+  battery?: number | null
 }
 
 export function sliceBookMapPage(
@@ -38,7 +38,7 @@ export function sliceBookMapPage(
   for (let i = 0; i < words.length; i++) {
     const word = words[i]
     const seen = word.scorePracticed || word.score > 0
-    const bucket = !seen ? 'fresh' : word.score >= 90 ? 'mastered' : 'learning'
+    const bucket = !seen ? 'fresh' : word.score >= 80 ? 'mastered' : 'learning'
     if (bucket === 'learning') learning++
     else if (bucket === 'mastered') mastered++
     else fresh++
@@ -183,7 +183,7 @@ export async function getBookMapPage(
   page.words = page.words.map(item => ({
     ...item,
     dueInDays: due.get(item.wordId)?.all ?? null,
-    charge: due.get(item.wordId)?.charge ?? null
+    battery: due.get(item.wordId)?.battery ?? null
   }))
   const meta = loadBook(book.code)
   const counts = meta

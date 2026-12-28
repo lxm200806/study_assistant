@@ -208,6 +208,7 @@ return overdueDays * 100
   - `lastCorrect=false` → `Again`；
   - `firstTryCorrect=true && lastCorrect=true` → `Good`；
   - `firstTryCorrect=false && lastCorrect=true` → `Hard`。
+- 多练升级 Easy：`Good` 且当天答对遍数 ≥ 3 时评级升级为 `Easy`（间隔拉长，多练的收益落在间隔上；见 `03-word-score.md` §7.4）。
 - 默认参数 `includeToday=true`, `settleOnlyFinished=true`：今天尚未改对（`lastCorrect=false`）的行跳过，隔天或补对后再结算；`settleOnlyFinished=false` 可强制结算。
 - 一旦 `settledAt` 非空，当天再次提交只累计展示计数（`settledPracticeFields` / typing 返回 `existingStat`），不再推进 FSRS。
 

@@ -36,7 +36,7 @@ export interface MapWordEntry {
   scorePracticed: boolean
   /** 距下次复习几天，0＝该复习了；足迹返回 */
   dueInDays?: number | null
-  charge?: number | null
+  battery?: number | null
   /** 足迹粗主题；本书词表不填。 */
   theme?: string
   themeLabel?: string
@@ -209,7 +209,7 @@ export function buildScoreSummary(
     todayScore,
     practicedWords: practiced.length,
     todayWords: todayWords.length,
-    masteredWords: practiced.filter(w => w.score >= 90).length
+    masteredWords: practiced.filter(w => w.score >= 80).length
   }
 }
 

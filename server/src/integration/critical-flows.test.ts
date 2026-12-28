@@ -299,24 +299,25 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     const wordScore = await prisma.wordScore.findUnique({
       where: { learnerId_wordId: { learnerId, wordId: sessionWordIds[0] } }
     })
-    // 认对一次，总分和今日分就是 60。
-    expect(wordScore?.score).toBe(60)
+    // 认对一次：认读线峰值 60，词级峰值 = 0.9×60 = 54；今日分同样按 0.9 合成为 54。
+    expect(wordScore?.score).toBe(54)
     expect(wordScore?.practiced).toBe(true)
-    expect(wordScore?.todayScore).toBe(60)
+    expect(wordScore?.todayScore).toBe(54)
 
     const scores = await authed(api.get('/api/vocab/scores'))
     expect(scores.status).toBe(200)
-    expect(scores.body.data.summary.totalScore).toBe(60)
+    expect(scores.body.data.summary.totalScore).toBe(54)
     expect(scores.body.data.summary.practicedWords).toBe(1)
     expect(scores.body.data.summary.todayWords).toBe(1)
     expect(scores.body.data.words[0]).toMatchObject({
       wordId: sessionWordIds[0],
-      score: 60,
-      label: '了解'
+      score: 54,
+      label: '生疏'
     })
     // 学会第二天再复习，词汇地图和成绩单用同一个天数。
     expect(scores.body.data.words[0].dueInDays).toBe(1)
-    expect(scores.body.data.words[0].charge).toBe(100)
+    // 刚复习完电量 = 峰值 60 × 0.9（只认读的词最高 90，认读占 9 成）。
+    expect(scores.body.data.words[0].battery).toBe(54)
     const map = await authed(api.get(`/api/vocab/maps/book/${bookCode}/page`))
     expect(map.body.data.words.find((item: { wordId: string }) => item.wordId === sessionWordIds[0]).dueInDays).toBe(1)
     const mine = await authed(api.get('/api/vocab/maps/mine'))
@@ -875,30 +876,30 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     const score = async (wordId: string) =>
       (await prisma.wordScore.findUnique({ where: { learnerId_wordId: { learnerId, wordId } } }))?.score
 
-    // 跟写是照着打：认读最多带到 40，不安排认读复习。
+    // 跟写是照着打：只充拼写（权重 0.3，首次 18），不安排认读复习。
     await type(word.id, 'follow')
     expect(await reading()).toBeNull()
-    expect(await score(word.id)).toBe(42)
+    expect(await score(word.id)).toBe(2)
 
     // 同一天再默写对：拼写补记分，认读记一次答对并排好下次复习。
     await type(word.id, 'dictation')
     const credited = await reading()
     expect(credited).toMatchObject({ score: 60, scoreSuccesses: 1, practiceCount: 1 })
     expect(credited!.due!.getTime()).toBeGreaterThan(Date.now())
-    expect(await score(word.id)).toBe(66)
+    expect(await score(word.id)).toBe(60)
 
     // 之后当天再认对一次，认读分不再重复涨。
     const { settleDailyReviews } = await import('../services/daily-review.service')
     await authed(api.post('/api/training/practice')).send({ wordId: word.id, type: 'reading', isCorrect: true }).expect(200)
     await settleDailyReviews(learnerId, { wordIds: [word.id] })
     expect((await reading())?.score).toBe(60)
-    expect(await score(word.id)).toBe(66)
+    expect(await score(word.id)).toBe(60)
 
     // 拼对之后认错了，认读照常扣分。
     await type(other.id, 'dictation')
     await authed(api.post('/api/training/practice')).send({ wordId: other.id, type: 'reading', isCorrect: false }).expect(200)
     await settleDailyReviews(learnerId, { wordIds: [other.id], settleOnlyFinished: false })
-    expect(await score(other.id)).toBe(56)
+    expect(await score(other.id)).toBe(51)
 
     await prisma.dailyWordReview.deleteMany({ where: { learnerId, wordId: { in: [word.id, other.id] } } })
     await prisma.wordScore.deleteMany({ where: { learnerId, wordId: { in: [word.id, other.id] } } })
@@ -919,13 +920,13 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     const breakScore = () => prisma.wordScore.update({ where: key, data: { score: 5 } })
     await authed(api.post('/api/typing/answer')).send({ wordId: word.id, mode: 'dictation', isCorrect: true }).expect(200)
     await authed(api.post('/api/typing/reviews/flush')).send({}).expect(200)
-    expect(await score()).toBe(66)
+    expect(await score()).toBe(60)
 
     // 启动时跑一次：旧分数被重算，版本记下来；下次启动不再重跑。
     await prisma.systemSetting.deleteMany({ where: { key: BACKFILL_VERSION_KEY } })
     await breakScore()
     expect(await runWordScoreBackfillOnce()).toMatchObject({ failed: 0 })
-    expect(await score()).toBe(66)
+    expect(await score()).toBe(60)
     const marker = await prisma.systemSetting.findUnique({ where: { key: BACKFILL_VERSION_KEY } })
     expect(marker?.value).toBe(WORD_SCORE_RULE_VERSION)
     await breakScore()

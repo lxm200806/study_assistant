@@ -154,7 +154,7 @@
                 <text class="sheet-score-num">{{ scoreText(activeWord) }}</text>
               </view>
             </view>
-            <text :class="['sheet-score-label', isWordDue(activeWord) ? 'is-due' : '']">掌握分{{ activeWord.dueInDays == null ? '' : ' · ' + nextSeenText(activeWord.dueInDays, '该复习了') }}</text>
+            <text :class="['sheet-score-label', isWordDue(activeWord) ? 'is-due' : '']">记忆电量{{ activeWord.dueInDays == null ? '' : ' · ' + nextSeenText(activeWord.dueInDays, '该复习了') }}</text>
           </view>
           <view class="sheet-score">
             <text class="sheet-score-num today">{{ todayText(activeWord) }}</text>
@@ -195,7 +195,7 @@ import { useVocabularyStore } from '@/stores/vocabulary'
 import { vocabularyAPI } from '@/services/learning'
 import { requireEnglishStudent } from '@/utils/subject'
 import { nextSeenText } from '@/utils/round-report'
-import { isWordDue, ringStyle, scoreFormula } from '@/utils/word-ring'
+import { batteryValue, isWordDue, ringStyle, scoreFormula } from '@/utils/word-ring'
 import { type MapWordEntry, type VocabularyMapData, type WordEnrichmentData } from '@/types/map'
 import { displayHeadword } from '@/utils/headword'
 import { formatPhonetics, hasPhonetics } from '@/utils/phonetic'
@@ -262,7 +262,7 @@ function isPracticed(word: MapWordEntry): boolean {
 }
 
 function isMastered(word: MapWordEntry): boolean {
-  return isPracticed(word) && (word.score ?? 0) >= 90
+  return isPracticed(word) && (word.score ?? 0) >= 80
 }
 
 const bookTotal = computed(() => {
@@ -375,7 +375,8 @@ function playWord(word: string): void {
 }
 
 function scoreText(word: MapWordEntry): string {
-  return word.scorePracticed ? String(word.score ?? 0) : '—'
+  const battery = batteryValue(word)
+  return battery == null ? '—' : String(battery)
 }
 
 async function goPage(next: number): Promise<void> {

@@ -12,9 +12,8 @@ import {
 } from './mode-stats'
 import { fsrsWriteFields, processPracticeWithRating, settlementTime } from './review-engine.service'
 import {
+  activityWeight,
   applyScoreOutcome,
-  laneMax,
-  RECOGNIZE_MAX,
   recalledInTyping,
   type ScoreOutcome,
   type WordScoreBreakdown
@@ -31,18 +30,25 @@ import {
 
 type Tx = Prisma.TransactionClient
 
+const RECOGNIZE_SKILLS = ['reading', 'listening']
+const RECALL_MODES = ['self', 'recall', 'dictation']
+
 /**
  * 默写、听写、闪记拼对了，说明认得：给认读记一次答对，认读的复习时间一起往后排。
  * 认读当天练过的以它自己的结果为准；一个词一天只记一次。
  */
 async function creditRecognitionInTx(tx: Tx, row: DailyWordReview, outcome: ScoreOutcome): Promise<void> {
   if (outcome === 'again' || hasRecognizedCredit(row.modeStats)) return
-  if (!recalledInTyping(normalizeModeStats(row.modeStats))) return
+  const modes = normalizeModeStats(row.modeStats)
+  if (!recalledInTyping(modes)) return
   const { learnerId, wordId, date } = row
   const ownRows = await tx.dailyWordReview.count({
-    where: { learnerId, wordId, date, skill: { in: ['reading', 'listening'] } }
+    where: { learnerId, wordId, date, skill: { in: RECOGNIZE_SKILLS } }
   })
   if (ownRows > 0) return
+
+  // 认读记分的「当天答对遍数」＝默写类模式当天拼对的次数。
+  const recalledCorrect = RECALL_MODES.reduce((sum, mode) => sum + (modes[mode]?.correct ?? 0), 0)
 
   const key = { learnerId, wordId, type: 'reading' }
   const existing = await tx.vocabularyStat.findUnique({ where: { learnerId_wordId_type: key } })
@@ -54,7 +60,7 @@ async function creditRecognitionInTx(tx: Tx, row: DailyWordReview, outcome: Scor
   )
   const data = {
     ...fsrsWriteFields(fields),
-    ...applyScoreOutcome(scoreStateOf(existing), outcome, fields.stability, RECOGNIZE_MAX)
+    ...applyScoreOutcome(scoreStateOf(existing), outcome, recalledCorrect, activityWeight('reading'))
   }
   await tx.vocabularyStat.upsert({
     where: { learnerId_wordId_type: key },
@@ -69,7 +75,7 @@ async function creditRecognitionInTx(tx: Tx, row: DailyWordReview, outcome: Scor
 
 /** 当天拼读已经给认读记过分时，认读再答对不重复涨；答错照常扣。 */
 async function creditedByTypingInTx(tx: Tx, row: DailyWordReview): Promise<boolean> {
-  if (laneMax(row.skill) !== RECOGNIZE_MAX) return false
+  if (!RECOGNIZE_SKILLS.includes(row.skill)) return false
   const typing = await tx.dailyWordReview.findUnique({
     where: {
       learnerId_wordId_skill_date: { learnerId: row.learnerId, wordId: row.wordId, skill: 'typing', date: row.date }
@@ -80,8 +86,9 @@ async function creditedByTypingInTx(tx: Tx, row: DailyWordReview): Promise<boole
 }
 
 /**
- * 把一条日聚合记录结算为「终身掌握分」事件（每个 word×skill×date 只做一次）。
- * 拼读按 mode_stats 逐模式记分；认读四技能直接记到 VocabularyStat。
+ * 把一条日聚合记录结算为「峰值电量」事件（每个 word×skill×date 只做一次）。
+ * 拼读按 mode_stats 逐模式记分（权重按模式）；认读四技能直接记到 VocabularyStat。
+ * 增益按当天答对遍数（1 遍 +10，最多 +16），Hard 只 +5；不再依赖稳定期。
  * 结算后刷新该词的 WordScore 缓存。
  */
 export async function applyScoreForDailyRowInTx(
@@ -110,7 +117,7 @@ export async function applyScoreForDailyRowInTx(
           }
         }
       })
-      const data = nextScoreColumns(scoreStateOf(existing), outcome, existing?.stability ?? 0)
+      const data = nextScoreColumns(scoreStateOf(existing), outcome, attempt.correct, activityWeight(mode))
       if (existing) {
         await tx.typingModeStat.update({
           where: {
@@ -144,7 +151,7 @@ export async function applyScoreForDailyRowInTx(
         }
       }
     })
-    const data = nextScoreColumns(scoreStateOf(existing), outcome, existing?.stability ?? 0, laneMax(row.skill))
+    const data = nextScoreColumns(scoreStateOf(existing), outcome, row.correctCount, activityWeight(row.skill))
     if (existing) {
       await tx.vocabularyStat.update({
         where: {
@@ -184,8 +191,8 @@ export async function applyScoreForDailyRowInTx(
 }
 
 /**
- * 重新计算并缓存一个词的综合分：
- * - 终身分来自各技能 stat 的 score（每天结算一次）；
+ * 重新计算并缓存一个词的峰值：
+ * - 词级峰值来自各技能 stat 的 score（每天结算一次，不随时间衰减）；
  * - 今日分来自当天的 daily_word_review.daily_score（按次更新）。
  */
 export async function refreshWordScoreInTx(
@@ -224,7 +231,7 @@ export interface WordScoreSnapshot {
   practiced: boolean
 }
 
-/** 批量读取词级分数缓存，供词汇图鉴/列表拼接。 */
+/** 批量读取词级峰值缓存，供词汇图鉴/列表拼接。 */
 export async function loadWordScoreMap(
   learnerId: string,
   wordIds: string[]
@@ -248,12 +255,27 @@ export async function loadWordScoreMap(
   ]))
 }
 
-/** 批量算每个词距下次复习几天，和练习页待复习用同一份记忆数据。 */
+/** 批量算每个词距下次复习几天和当前有效电量，和练习页待复习用同一份记忆数据。 */
 export async function loadDueInDays(learnerId: string, wordIds: string[]): Promise<Map<string, DueDays>> {
   if (!wordIds.length) return new Map()
   const today = todayKey()
   const where = { learnerId, wordId: { in: wordIds } }
-  const select = { wordId: true, practiceCount: true, due: true, lastReview: true, recentLapse: true } as const
+  const select = {
+    wordId: true,
+    score: true,
+    practiceCount: true,
+    due: true,
+    lastReview: true,
+    lastPractice: true,
+    recentLapse: true,
+    stability: true,
+    difficulty: true,
+    reps: true,
+    lapses: true,
+    fsrsState: true,
+    learningSteps: true,
+    scheduledDays: true
+  } as const
   const [stats, typing, rows] = await Promise.all([
     prisma.vocabularyStat.findMany({ where, select: { ...select, type: true } }),
     prisma.typingModeStat.findMany({ where, select: { ...select, mode: true } }),
@@ -283,10 +305,10 @@ export interface WordScoreEntry {
   todayScore: number
   practiced: boolean
   updatedAt: Date
+  battery: number | null
   dueInDays: number | null
   recognizeDueInDays: number | null
   writeDueInDays: number | null
-  charge: number | null
 }
 
 export interface WordScoreSummary {
@@ -304,13 +326,13 @@ export interface WordScoreSummary {
   }
 }
 
-/** 知语分 = 已学单词综合分之和；今日分 = 今天各词当日得分之和。 */
+/** 知语分 = 已学单词词级峰值之和（只增不减）；今日分 = 今天各词当日得分之和。 */
 export async function getWordScoreSummary(
   learnerId: string,
   now: Date = new Date()
 ): Promise<WordScoreSummary> {
   const today = todayKey(now)
-  const [total, todayAgg, mastered, proficient, familiar, understanding, weak] = await Promise.all([
+  const [total, todayAgg, mastered, bandMastered, proficient, familiar, understanding, weak] = await Promise.all([
     prisma.wordScore.aggregate({
       where: { learnerId, practiced: true },
       _sum: { score: true },
@@ -321,6 +343,8 @@ export async function getWordScoreSummary(
       _sum: { todayScore: true },
       _count: { _all: true }
     }),
+    // 掌握口径：峰值 ≥ 80（熟练及以上）。
+    prisma.wordScore.count({ where: { learnerId, practiced: true, score: { gte: 80 } } }),
     prisma.wordScore.count({ where: { learnerId, practiced: true, score: { gte: 90 } } }),
     prisma.wordScore.count({ where: { learnerId, practiced: true, score: { gte: 80, lt: 90 } } }),
     prisma.wordScore.count({ where: { learnerId, practiced: true, score: { gte: 70, lt: 80 } } }),
@@ -334,7 +358,7 @@ export async function getWordScoreSummary(
     practicedWords: total._count._all,
     todayWords: todayAgg._count._all,
     masteredWords: mastered,
-    bands: { mastered, proficient, familiar, understanding, weak }
+    bands: { mastered: bandMastered, proficient, familiar, understanding, weak }
   }
 }
 

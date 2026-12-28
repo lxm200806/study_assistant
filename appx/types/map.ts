@@ -35,7 +35,8 @@ export interface MapWordEntry {
   scorePracticed?: boolean
   /** 距下次复习几天，0＝该复习了 */
   dueInDays?: number | null
-  charge?: number | null
+  /** 当前有效总电量 0–100（峰值 × 剩余保持率，随时间往下掉），没练过为 null */
+  battery?: number | null
   /** 足迹粗主题 */
   theme?: string
   themeLabel?: string

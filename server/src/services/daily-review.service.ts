@@ -1,4 +1,5 @@
 import { Prisma, type DailyWordReview } from '@prisma/client'
+import { Rating, type Grade } from 'ts-fsrs'
 import prisma from '../prisma/client'
 import { runSerializable } from '../prisma/tx'
 import { todayKey } from '../utils/date-key'
@@ -46,6 +47,8 @@ export interface RecordDailyReviewParams {
 }
 
 const ALLOW_REPEAT_KEY = '__allowRepeat'
+/** 全天全对且答对遍数达到该值时，结算评级由 Good 升级 Easy（间隔拉长，见 03-word-score.md §7.4）。 */
+const EASY_SETTLE_MIN_CORRECT = 3
 
 export function readAllowRepeat(raw: unknown): boolean {
   if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return false
@@ -205,6 +208,12 @@ export function settledPracticeFields(
   }
 }
 
+/** 结算评级：全天全对且答对遍数 ≥3 时由 Good 升级 Easy——多练的收益落在间隔上。 */
+function settleGrade(row: DailyWordReview): Grade {
+  const { grade } = gradeDailyReview(row.firstTryCorrect, row.lastCorrect)
+  return grade === Rating.Good && row.correctCount >= EASY_SETTLE_MIN_CORRECT ? Rating.Easy : grade
+}
+
 async function settleVocabularyRowInTx(
   tx: Prisma.TransactionClient,
   row: DailyWordReview
@@ -220,7 +229,7 @@ async function settleVocabularyRowInTx(
   })
   if (!stat) return false
 
-  const { grade } = gradeDailyReview(row.firstTryCorrect, row.lastCorrect)
+  const grade = settleGrade(row)
   const fields = processPracticeWithRating(stat, grade, row.lastCorrect, settlementTime(row, stat.lastReview))
   await tx.vocabularyStat.update({
     where: {
@@ -279,7 +288,7 @@ async function settleTypingRowInTx(
   row: DailyWordReview
 ): Promise<boolean> {
   const modes = normalizeModeStats(row.modeStats)
-  const { grade } = gradeDailyReview(row.firstTryCorrect, row.lastCorrect)
+  const grade = settleGrade(row)
   let settled = false
 
   for (const mode of TYPING_MODE_ORDER) {

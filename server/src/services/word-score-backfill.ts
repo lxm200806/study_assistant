@@ -1,9 +1,10 @@
 /**
- * 历史单词分数回填。打分规则改动后，服务启动时在后台自动跑一次（见 bootstrap.ts），
+ * 历史单词峰值电量回填。打分规则改动后，服务启动时在后台自动跑一次（见 bootstrap.ts），
  * 线上不需要手工命令；本地也可以用 npm run backfill:word-scores 重跑。
  *
  * 数据来源优先级：
- * 1. daily_word_review：按天回放真实作答结果，同时重放复习算法得到当时的记忆稳定期；
+ * 1. daily_word_review：按天回放真实作答结果，按「记忆电量」状态机推进峰值（重放 FSRS
+ *    只为补建缺失的认读记录，峰值本身不再依赖稳定期）；
  * 2. 没有每日聚合的旧统计：按 practice_count / correct_count 交替回放一个保守序列，
  *    作为历史基线；之后的练习会按标准规则继续累加。
  *
@@ -23,34 +24,35 @@ import {
 } from './review-engine.service'
 import { gradeDailyReview } from './screening-logic'
 import { TYPING_MODE_ORDER } from './typing-logic'
-import { applyScoreOutcome, EMPTY_WORD_SCORE_STATE, laneMax, recalledInTyping, type WordScoreState } from './word-score'
+import { activityWeight, applyScoreOutcome, EMPTY_WORD_SCORE_STATE, recalledInTyping, type WordScoreState } from './word-score'
 import { refreshWordScoreInTx } from './word-score.service'
 
 /** 打分规则版本。改了打分规则、需要重算历史分数时换一个值。 */
-export const WORD_SCORE_RULE_VERSION = 'recognize90-spell10'
+export const WORD_SCORE_RULE_VERSION = 'battery-v1'
 export const BACKFILL_VERSION_KEY = 'word_score.backfill_version'
 /** 和练习接口撞车时的重试次数。 */
 const WORD_ATTEMPTS = 10
 
-/** 按天重放一行：先推进复习算法，再用当时的稳定期给分。 */
+/** 按天重放一行：峰值按记忆电量状态机推进；FSRS 卡片只为补建缺失的认读记录。 */
 function replayRow(
   states: Map<string, WordScoreState>,
   cards: Map<string, FsrsStatFields>,
   key: string,
   row: DailyWordReview,
-  max?: number
+  correctCount: number,
+  weight: number = 1
 ) {
   const { name, grade } = gradeDailyReview(row.firstTryCorrect, row.lastCorrect)
   const card = processPracticeWithRating(cards.get(key) ?? {}, grade, row.lastCorrect, row.updatedAt)
   cards.set(key, card)
-  states.set(key, applyScoreOutcome(states.get(key) ?? EMPTY_WORD_SCORE_STATE, name, card.stability, max))
+  states.set(key, applyScoreOutcome(states.get(key) ?? EMPTY_WORD_SCORE_STATE, name, correctCount, weight))
 }
 
 /**
  * 旧数据没有每日聚合时，用「对、错交替」构造一条确定性的历史序列：
  * 先对后错、耗尽一方后补另一方。高正确率会以成功收尾，低正确率以失败收尾。
  */
-function seedState(practiceCount: number, correctCount: number, stability: number, max?: number): WordScoreState | null {
+function seedState(practiceCount: number, correctCount: number, weight: number = 1): WordScoreState | null {
   if (practiceCount <= 0) return null
   let correct = Math.max(0, Math.min(practiceCount, correctCount))
   let wrong = practiceCount - correct
@@ -58,7 +60,7 @@ function seedState(practiceCount: number, correctCount: number, stability: numbe
   let takeCorrect = true
   while (correct > 0 || wrong > 0) {
     const good = correct > 0 && (takeCorrect || wrong === 0)
-    state = applyScoreOutcome(state, good ? 'good' : 'again', stability, max)
+    state = applyScoreOutcome(state, good ? 'good' : 'again', good ? 1 : 0, weight)
     if (good) correct--
     else wrong--
     takeCorrect = !takeCorrect
@@ -98,18 +100,24 @@ export function replayWordScores(
     if (row.date === today && !row.lastCorrect && !row.scoreSettledAt) continue
 
     if (row.skill !== 'typing') {
-      replayRow(vocab, vocabCards, row.skill, row, laneMax(row.skill))
+      replayRow(vocab, vocabCards, row.skill, row, row.correctCount, activityWeight(row.skill))
       dailyVocab.add(row.skill)
       continue
     }
     const modes = normalizeModeStats(row.modeStats)
     for (const mode of Object.keys(modes)) {
-      replayRow(typing, typingCards, mode, row)
+      const attempt = modes[mode]
+      if (!attempt || attempt.attempts <= 0) continue
+      replayRow(typing, typingCards, mode, row, attempt.correct, activityWeight(mode))
       dailyTyping.add(mode)
     }
     const correct = gradeDailyReview(row.firstTryCorrect, row.lastCorrect).name !== 'again'
     if (correct && recalledInTyping(modes) && !ownRecognition.has(row.date)) {
-      replayRow(vocab, vocabCards, 'reading', row, laneMax('reading'))
+      const recalledCorrect = ['self', 'recall', 'dictation'].reduce(
+        (sum, mode) => sum + (modes[mode]?.correct ?? 0),
+        0
+      )
+      replayRow(vocab, vocabCards, 'reading', row, recalledCorrect, activityWeight('reading'))
       credits++
       if (row.date === today) creditedToday.push(row)
     }
@@ -118,7 +126,7 @@ export function replayWordScores(
   // 没有每日聚合的旧统计：用累计对错构造历史基线。
   for (const stat of vocabStats) {
     if (dailyVocab.has(stat.type) || stat.practiceCount <= (stat.type === 'reading' ? credits : 0)) continue
-    const state = seedState(stat.practiceCount, stat.correctCount, stat.stability, laneMax(stat.type))
+    const state = seedState(stat.practiceCount, stat.correctCount, activityWeight(stat.type))
     if (!state || state.score <= (vocab.get(stat.type)?.score ?? -1)) continue
     vocab.set(stat.type, state)
   }
@@ -129,13 +137,13 @@ export function replayWordScores(
   )
   for (const stat of byMode) {
     if (dailyTyping.has(stat.mode)) continue
-    const state = seedState(stat.practiceCount, stat.correctCount, stat.stability)
+    const state = seedState(stat.practiceCount, stat.correctCount, activityWeight(stat.mode))
     if (!state) continue
     typing.set(stat.mode, state)
 
     const recalled = recalledInTyping({ [stat.mode]: { correct: stat.correctCount } })
     if (!recalled || hasRecognition || vocab.has('reading')) continue
-    const recognized = seedState(stat.correctCount, stat.correctCount, stat.stability, laneMax('reading'))
+    const recognized = seedState(stat.correctCount, stat.correctCount, activityWeight('reading'))
     if (!recognized) continue
     vocab.set('reading', recognized)
     vocabCards.set('reading', {

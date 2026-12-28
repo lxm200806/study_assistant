@@ -7,6 +7,7 @@ import {
   mapWordScoreListRow,
   nextScoreColumns,
   scoreStateOf,
+  type DueStatRow,
   type WordScoreListSourceRow
 } from './word-score-logic'
 
@@ -20,9 +21,9 @@ describe('word score logic', () => {
     expect(scoreStateOf({ score: 80, scoreSuccesses: 2, wrongStreak: 1 })).toEqual(
       { score: 80, scoreSuccesses: 2, wrongStreak: 1 }
     )
-    expect(nextScoreColumns({ score: 0, scoreSuccesses: 0, wrongStreak: 0 }, 'good', 2.3))
+    expect(nextScoreColumns({ score: 0, scoreSuccesses: 0, wrongStreak: 0 }, 'good', 1))
       .toEqual({ score: 60, scoreSuccesses: 1, wrongStreak: 0 })
-    expect(nextScoreColumns({ score: 90, scoreSuccesses: 3, wrongStreak: 0 }, 'again', 4))
+    expect(nextScoreColumns({ score: 90, scoreSuccesses: 3, wrongStreak: 0 }, 'again', 1))
       .toEqual({ score: 80, scoreSuccesses: 3, wrongStreak: 1 })
   })
 
@@ -79,19 +80,19 @@ describe('word score logic', () => {
       breakdown: {
         recognize: 85,
         write: 80,
-        overall: 93,
+        overall: 85,
         typing: 0,
         recognizePracticed: true,
         writePracticed: true
       },
-      todayScore: 76,
+      todayScore: 69,
       practiced: true,
       data: {
-        score: 93,
+        score: 85,
         recognizeScore: 85,
         writeScore: 80,
         typingScore: 0,
-        todayScore: 76,
+        todayScore: 69,
         todayDate: '2026-12-24',
         practiced: true
       }
@@ -136,13 +137,13 @@ describe('word score logic', () => {
       '2026-12-24'
     )
     expect(snapshot.practiced).toBe(false)
-    expect(snapshot.todayScore).toBe(50)
+    expect(snapshot.todayScore).toBe(45)
     expect(snapshot.data).toEqual({
       score: 0,
       recognizeScore: 0,
       writeScore: 0,
       typingScore: 0,
-      todayScore: 50,
+      todayScore: 45,
       todayDate: '2026-12-24',
       practiced: false
     })
@@ -174,20 +175,40 @@ describe('word score logic', () => {
       todayScore: 88,
       practiced: true,
       updatedAt,
+      battery: null,
       dueInDays: null,
       recognizeDueInDays: null,
-      writeDueInDays: null,
-      charge: null
+      writeDueInDays: null
     })
     expect(mapWordScoreListRow(row, '2026-12-25').todayScore).toBe(0)
   })
 
   it('counts days until the next review, matching the due lists', () => {
     const day = (offset: number) => new Date(Date.parse('2026-12-24T00:00:00+08:00') + offset * 86_400_000)
-    const stat = (skill: string, due: number, reviewed: number, recentLapse = false) =>
-      ({ skill, practiceCount: 1, due: day(due), lastReview: day(reviewed), recentLapse })
+    const stat = (
+      skill: string,
+      due: number,
+      reviewed: number,
+      opts: { score?: number; recentLapse?: boolean } = {}
+    ): DueStatRow => ({
+      skill,
+      score: opts.score ?? 100,
+      practiceCount: 1,
+      due: day(due),
+      lastReview: day(reviewed),
+      lastPractice: day(reviewed),
+      recentLapse: opts.recentLapse ?? false,
+      // 稳定期 8 天、到期保持率 0.9 的复习卡：电量在间隔内从 100 掉到 0。
+      stability: 8,
+      difficulty: 5,
+      reps: 1,
+      lapses: 0,
+      fsrsState: 'Review',
+      learningSteps: 0,
+      scheduledDays: 0
+    })
     const lanes = (stats: Parameters<typeof dueInDays>[0], rows: Parameters<typeof dueInDays>[1] = []) =>
-      dueInDays(stats, rows, '2026-12-24')
+      dueInDays(stats, rows, '2026-12-24', day(0))
     const at = (...args: Parameters<typeof lanes>) => lanes(...args).all
 
     expect(at([])).toBeNull()
@@ -197,28 +218,37 @@ describe('word score logic', () => {
     expect(at([stat('follow', -10, -20), stat('dictation', 30, -5)])).toBe(30)
     // 认读和拼写取较早到期的
     expect(at([stat('reading', 20, -1), stat('recall', 3, -1)])).toBe(3)
-    expect(at([stat('reading', 20, -1, true)])).toBe(0)
+    expect(at([stat('reading', 20, -1, { recentLapse: true })])).toBe(0)
     expect(at([stat('reading', 20, -1)], [{ skill: 'reading', attempts: 2, lastCorrect: false }])).toBe(0)
     // 认读过期不影响拼写自己的下次时间
-    expect(lanes([stat('reading', -3, -9), stat('dictation', 7, 0)])).toEqual({ all: 0, recognize: 0, write: 7, charge: 0 })
-    expect(lanes([stat('reading', 7, -1)], [{ skill: 'typing', attempts: 1, lastCorrect: false }]))
-      .toEqual({ all: 0, recognize: 7, write: 0, charge: 0 })
+    expect(lanes([stat('reading', -3, -9), stat('dictation', 7, 0)])).toMatchObject({ all: 0, recognize: 0, write: 7 })
+    expect(lanes([stat('reading', 7, -1)], [{ skill: 'typing', attempts: 1, lastCorrect: false }])).toMatchObject({
+      all: 0,
+      recognize: 7,
+      write: 0
+    })
 
-    // 电量：刚复习完满格，按本轮间隔往下掉，到期见底
-    const charge = (...args: Parameters<typeof lanes>) => lanes(...args).charge
-    expect(charge([])).toBeNull()
-    expect(charge([stat('reading', 8, 0)])).toBe(100)
-    expect(charge([stat('reading', 2, -6)])).toBe(25)
-    expect(charge([stat('reading', -1, -9)])).toBe(0)
-    // 圆环和“N 天后”看同一项：先到期的那一项
-    expect(lanes([stat('reading', 3, 0), stat('dictation', 10, -20)])).toMatchObject({ all: 3, charge: 100 })
+    // 电量：没练过 null；刚复习完按合成满格（只认读最高 90）；随遗忘曲线往下掉；到期/逾期/当天答错见底
+    const battery = (...args: Parameters<typeof lanes>) => lanes(...args).battery
+    expect(battery([])).toBeNull()
+    expect(battery([stat('reading', 8, 0)])).toBe(90)
+    expect(battery([stat('reading', -1, -9)])).toBe(0)
+    expect(battery([stat('reading', 20, -1, { recentLapse: true })])).toBe(0)
+    expect(battery([stat('reading', 20, -1)], [{ skill: 'reading', attempts: 2, lastCorrect: false }])).toBe(0)
+    // 间隔 8 天、已过 6 天：电量在 0–50 之间（约两成）
+    const mid = battery([stat('reading', 2, -6)])
+    expect(mid).toBeGreaterThan(0)
+    expect(mid).toBeLessThan(50)
+    // 总电量 = 认读 × 0.9 + 拼写 × 0.1：只认读满格 = 90；认读到期只剩拼写 = 10
+    expect(lanes([stat('reading', 3, 0), stat('dictation', 10, -20)])).toMatchObject({ all: 3, battery: 90 })
+    expect(lanes([stat('reading', -3, -9), stat('dictation', 7, 0)])).toMatchObject({ battery: 10 })
   })
 
   it('counts spelling from memory as recognition in today score', () => {
     const today = (modeStats: Record<string, { attempts: number; correct: number }>) =>
       buildWordScoreRefreshSnapshot([], [], [{ skill: 'typing', dailyScore: 60, attempts: 1, modeStats }], '2026-12-24').todayScore
-    expect(today({ dictation: { attempts: 1, correct: 1 } })).toBe(66)
-    expect(today({ self: { attempts: 1, correct: 1 } })).toBe(64)
-    expect(today({ follow: { attempts: 1, correct: 1 } })).toBe(42)
+    expect(today({ dictation: { attempts: 1, correct: 1 } })).toBe(60)
+    expect(today({ self: { attempts: 1, correct: 1 } })).toBe(60)
+    expect(today({ follow: { attempts: 1, correct: 1 } })).toBe(6)
   })
 })

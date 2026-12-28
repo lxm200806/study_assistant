@@ -217,11 +217,11 @@ export async function getMineMap(learnerId: string) {
       todayDate: row.todayDate,
       practiced: true
     })
-    entry.status = entry.score >= 90 ? 'mastered' : 'learning'
+    entry.status = entry.score >= 80 ? 'mastered' : 'learning'
     entry.theme = theme.id
     entry.themeLabel = theme.label
     entry.dueInDays = due.get(row.wordId)?.all ?? null
-    entry.charge = due.get(row.wordId)?.charge ?? null
+    entry.battery = due.get(row.wordId)?.battery ?? null
     return entry
   })
   words.sort((a, b) => b.score - a.score || a.word.localeCompare(b.word))

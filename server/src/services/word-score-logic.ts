@@ -1,12 +1,16 @@
 import type { Prisma } from '@prisma/client'
 import { normalizeModeStats } from './mode-stats'
+import { computeRetrievability, statToCard } from './review-engine.service'
 import {
   applyScoreOutcome,
   composeWordScore,
   EMPTY_WORD_SCORE_STATE,
   recalledInTyping,
   scoreLabel,
+  WRITE_SHARE,
+  RECOGNIZE_SHARE,
   type ScoreOutcome,
+  type TypingModeName,
   type WordScoreBreakdown,
   type WordScoreState
 } from './word-score'
@@ -30,19 +34,32 @@ export function scoreStateOf(row: ScoreColumns | null | undefined): WordScoreSta
 export function nextScoreColumns(
   state: WordScoreState,
   outcome: ScoreOutcome,
-  stability: number,
-  max?: number
+  correctCount: number,
+  weight?: number
 ): ScoreColumns {
-  return applyScoreOutcome(state, outcome, stability, max)
+  return applyScoreOutcome(state, outcome, correctCount, weight)
 }
+
+/** 电量见底锚点：FSRS 到期时保持率 = request_retention = 0.9。 */
+export const BATTERY_RETENTION_FLOOR = 0.9
 
 export interface DueStatRow {
   /** VocabularyStat.type 或拼读 mode */
   skill: string
+  /** 峰值电量 0–100 */
+  score: number
   practiceCount: number
   due: Date | null
   lastReview: Date | null
+  lastPractice: Date | null
   recentLapse: boolean
+  stability: number
+  difficulty: number
+  reps: number
+  lapses: number
+  fsrsState: string
+  learningSteps: number
+  scheduledDays: number
 }
 
 export interface DueDays {
@@ -50,56 +67,99 @@ export interface DueDays {
   all: number | null
   recognize: number | null
   write: number | null
-  /** 电量 0–100，取较早到期那一项：刚复习完满格，到期见底 */
-  charge: number | null
+  /** 有效总电量 0–100（峰值 × 剩余保持率），没练过为 null */
+  battery: number | null
 }
 
 const RECOGNIZE_SKILLS = ['reading', 'listening']
-const TYPING_SKILLS = ['follow', 'self', 'recall', 'dictation']
+const TYPING_SKILLS: readonly TypingModeName[] = ['follow', 'self', 'recall', 'dictation']
 const DAY_MS = 86_400_000
 
 interface DueState {
   days: number
-  charge: number
+  battery: number
 }
 
 /**
- * 距下次复习还有几天（0＝现在该复习）和剩余电量，没练过为 null。
+ * 一条技能线的有效电量 = 峰值 × 剩余保持率：
+ * relR = clamp((R − 0.9) / 0.1, 0, 1)，刚复习完满格、到期见底、逾期为 0。
+ * R 是 FSRS 遗忘曲线当前保持率（Learning 卡 t≈0 → R≈1）。没练过为 null。
+ */
+export function laneBattery(row: DueStatRow | undefined, now: Date): number | null {
+  if (!row || row.practiceCount <= 0) return null
+  const card = statToCard(row, now)
+  const r = computeRetrievability(card, now)
+  const relR = Math.max(0, Math.min(1, (r - BATTERY_RETENTION_FLOOR) / (1 - BATTERY_RETENTION_FLOOR)))
+  return Math.max(0, Math.min(100, Math.round(row.score * relR)))
+}
+
+/**
+ * 距下次复习还有几天（0＝现在该复习）和有效总电量，没练过为 null。
  * 认读和拼写各看最近一次复习的那个技能（和练习页的待复习一致）；当天最后一次答错的直接算到期。
  */
 export function dueInDays(
   stats: readonly DueStatRow[],
   todayRows: ReadonlyArray<{ skill: string; attempts: number; lastCorrect: boolean }>,
-  today: string
+  today: string,
+  now: Date = new Date()
 ): DueDays {
   const latest = (skills: string[]) =>
     stats
       .filter(row => skills.includes(row.skill) && row.practiceCount > 0 && row.due)
       .sort((a, b) => (b.lastReview?.getTime() ?? 0) - (a.lastReview?.getTime() ?? 0))[0]
   const dayOf = (date: Date) => Date.parse(todayKey(date))
-  const state = (row: DueStatRow | undefined, todaySkills: string[]): DueState | null => {
-    const dueNow = { days: 0, charge: 0 }
-    if (todayRows.some(r => todaySkills.includes(r.skill) && r.attempts > 0 && !r.lastCorrect)) return dueNow
+  const wrongToday = (skills: string[]) =>
+    todayRows.some(r => skills.includes(r.skill) && r.attempts > 0 && !r.lastCorrect)
+  const state = (row: DueStatRow | undefined, skills: string[]): DueState | null => {
+    const dueNow = { days: 0, battery: 0 }
+    if (wrongToday(skills)) return dueNow
     if (!row) return null
     if (row.recentLapse) return dueNow
     const days = Math.round((dayOf(row.due!) - Date.parse(today)) / DAY_MS)
     if (days <= 0) return dueNow
-    const interval = row.lastReview ? Math.round((dayOf(row.due!) - dayOf(row.lastReview)) / DAY_MS) : days
-    return { days, charge: Math.min(100, Math.round((days / Math.max(1, interval)) * 100)) }
+    return { days, battery: laneBattery(row, now) ?? 0 }
   }
+
   const recognize = state(latest(RECOGNIZE_SKILLS), RECOGNIZE_SKILLS)
   // 只有写作记录、没有拼读记录时，用 writing。
-  const write = state(latest(TYPING_SKILLS) ?? latest(['writing']), ['typing', 'writing'])
+  const write = state(latest(TYPING_SKILLS as unknown as string[]) ?? latest(['writing']), ['typing', 'writing'])
   const next = [recognize, write]
     .filter((value): value is DueState => value != null)
-    .sort((a, b) => a.days - b.days || a.charge - b.charge)[0]
+    .sort((a, b) => a.days - b.days || a.battery - b.battery)[0]
+
+  // 有效总电量：认读 = 各线有效值取大；拼写 = writing 与各拼读模式（按权重）取大。
+  // 当天答错 / 上次答错（recentLapse）的线按 0 算；practiced 判定只看有没有练过。
+  const practicedRows = stats.filter(row => row.practiceCount > 0)
+  const eff = (row: DueStatRow | undefined): number =>
+    !row || wrongToday([row.skill]) || row.recentLapse ? 0 : laneBattery(row, now) ?? 0
+  const recognizeEff = Math.max(
+    0,
+    ...practicedRows.filter(row => RECOGNIZE_SKILLS.includes(row.skill)).map(eff)
+  )
+  const writingEff = eff(practicedRows.find(row => row.skill === 'writing'))
+  const typingEff = Math.max(
+    0,
+    ...practicedRows
+      .filter(row => (TYPING_SKILLS as readonly string[]).includes(row.skill))
+      .map(eff)
+  )
+  const recognizePracticed = practicedRows.some(row => RECOGNIZE_SKILLS.includes(row.skill))
+  const writePracticed = practicedRows.some(
+    row => row.skill === 'writing' || (TYPING_SKILLS as readonly string[]).includes(row.skill)
+  )
+  const battery =
+    recognizePracticed || writePracticed
+      ? Math.max(0, Math.min(100, Math.round(RECOGNIZE_SHARE * recognizeEff + WRITE_SHARE * Math.max(writingEff, typingEff))))
+      : null
+
   return {
     all: next?.days ?? null,
     recognize: recognize?.days ?? null,
     write: write?.days ?? null,
-    charge: next?.charge ?? null
+    battery
   }
 }
+
 export function attempted(row: { practiceCount: number } | null | undefined): boolean {
   return (row?.practiceCount ?? 0) > 0
 }
@@ -146,7 +206,8 @@ export interface WordScoreRefreshSnapshot {
 
 /**
  * 由技能统计、拼读模式统计与当天日聚合算出要写入 WordScore 缓存的快照：
- * - 终身分来自各技能 stat 的 score；今日分来自当天的 dailyScore（仅当天有效）。
+ * - 词级峰值来自各技能 stat 的 score（每天结算一次，不随时间衰减）；
+ * - 今日分来自当天的 dailyScore（仅当天有效）。
  */
 export function buildWordScoreRefreshSnapshot(
   stats: WordScoreStatRow[],
@@ -246,9 +307,9 @@ export function mapWordScoreListRow(row: WordScoreListSourceRow, today: string, 
     todayScore: row.todayDate === today ? row.todayScore : 0,
     practiced: row.practiced,
     updatedAt: row.updatedAt,
+    battery: due?.battery ?? null,
     dueInDays: due?.all ?? null,
     recognizeDueInDays: due?.recognize ?? null,
-    writeDueInDays: due?.write ?? null,
-    charge: due?.charge ?? null
+    writeDueInDays: due?.write ?? null
   }
 }
