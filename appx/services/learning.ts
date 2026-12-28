@@ -30,6 +30,15 @@ export const vocabularyAPI = {
     return request<WordScoreListData>(`/vocab/scores${query.length > 0 ? `?${query}` : ''}`, 'GET')
   },
 
+  /** 开局时记下分数，结束时算变化；读不到返回 null。 */
+  scoreMap(ids: string[]): Promise<Map<string, number> | null> {
+    if (ids.length === 0) return Promise.resolve(null)
+    return vocabularyAPI
+      .scores(ids.length, 0, undefined, ids.join(','))
+      .then(result => new Map((result.data?.words ?? []).map(row => [row.wordId, row.score])))
+      .catch(() => null)
+  },
+
   enrichment(word: string): Promise<ApiResponse<WordEnrichmentData | null>> {
     return request<WordEnrichmentData | null>(
       `/vocab/enrichment/${encodeURIComponent(word)}`,

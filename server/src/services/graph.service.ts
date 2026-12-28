@@ -1,4 +1,4 @@
-﻿import prisma from '../prisma/client'
+import prisma from '../prisma/client'
 import { WORD_TYPES } from '../types'
 import { getBookByCode } from './book.service'
 import {
@@ -7,7 +7,7 @@ import {
   buildTypeStatsFromEntry,
   type WordStatEntry
 } from './mastery-aggregate.service'
-import { loadWordScoreMap } from './word-score.service'
+import { loadDueInDays, loadWordScoreMap } from './word-score.service'
 import { buildFsrsFieldsFromStat } from './review-engine.service'
 import { countWordKinds } from '../utils/word-kind'
 import { coarseTheme, normalizeTopic, presentCoarseThemes } from '../data/taxonomy'
@@ -204,6 +204,7 @@ export async function getMineMap(learnerId: string) {
     }
   })
 
+  const due = await loadDueInDays(learnerId, rows.map(row => row.wordId))
   const words: MapWordEntry[] = rows.map(row => {
     const theme = coarseTheme(row.word.topic)
     const entry = toMapWord(toWordRow(row.word), emptyAggregated(row.word.id), {
@@ -219,6 +220,8 @@ export async function getMineMap(learnerId: string) {
     entry.status = entry.score >= 90 ? 'mastered' : 'learning'
     entry.theme = theme.id
     entry.themeLabel = theme.label
+    entry.dueInDays = due.get(row.wordId)?.all ?? null
+    entry.charge = due.get(row.wordId)?.charge ?? null
     return entry
   })
   words.sort((a, b) => b.score - a.score || a.word.localeCompare(b.word))

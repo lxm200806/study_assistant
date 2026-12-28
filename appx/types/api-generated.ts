@@ -7799,6 +7799,10 @@ export interface components {
                     todayScore: number;
                     practiced: boolean;
                     updatedAt: string;
+                    dueInDays: number | null;
+                    recognizeDueInDays: number | null;
+                    writeDueInDays: number | null;
+                    charge: number | null;
                 }[];
                 pagination: {
                     total: number;

@@ -166,7 +166,8 @@
           </view>
           <view class="round-side">
             <text :class="['round-result', item.correct ? 'ok' : 'bad']">{{ item.correct ? '答对' : '答错' }}</text>
-            <text class="round-score">综合 {{ item.score }} · 今日 {{ item.todayScore }}</text>
+            <text class="round-score">综合 {{ item.score }}{{ gainText(item.gain) ? '（' + gainText(item.gain) + '）' : '' }} · 今日 {{ item.todayScore }}</text>
+            <text v-if="item.dueInDays != null" :class="['round-next', item.dueInDays <= 0 ? 'due' : '']">{{ nextSeenText(item.dueInDays) }}</text>
           </view>
         </view>
       </view>
@@ -233,7 +234,7 @@ import { atlasThumbUrl, displayAtlasUrl, pickAtlasSize, preloadWordAtlasIndex, r
 import { vocabularyAPI } from '@/services/learning'
 import { buildListCards, buildSpellCards, noteSpellWordResult, spellAnswerCorrect, type SpellCard, type SpellMode, type SpellWordResult } from '@/utils/typing-session'
 import { loadSpellingEnglishEnabled, loadSpellingSoundEnabled, saveSpellingEnglishEnabled, saveSpellingSoundEnabled } from '@/utils/spelling-settings'
-import { averageScore, scoreSnapshotsById, type RoundReportRow, type WordScoreSnapshot } from '@/utils/round-report'
+import { averageScore, gainText, nextSeenText, scoreSnapshotsById, type RoundReportRow, type WordScoreSnapshot } from '@/utils/round-report'
 import {
   buildTypingRoundReportRows,
   findNextCardForWord,
@@ -590,6 +591,7 @@ async function startWords(): Promise<void> {
     typedChars.value = 0
     correctChars.value = 0
     startedAt = Date.now()
+    scoresBefore = vocabularyAPI.scoreMap(words.value.map(word => word.id))
     stage.value = 'practice'
     armSelf()
   } catch (error) {
@@ -898,13 +900,15 @@ function finish(): void {
   })()
 }
 
+let scoresBefore: Promise<Map<string, number> | null> = Promise.resolve(null)
+
 async function buildRoundReport(): Promise<RoundReportRow[]> {
   const ids = words.value.map(word => word.id)
   let scoreById = new Map<string, WordScoreSnapshot>()
   if (ids.length > 0) {
     try {
       const result = await vocabularyAPI.scores(ids.length, 0, undefined, ids.join(','))
-      scoreById = scoreSnapshotsById(result.data?.words ?? [])
+      scoreById = scoreSnapshotsById(result.data?.words ?? [], await scoresBefore, 'write')
     } catch (_) {
       // 分数暂时读不到时，列表仍显示这一局对错。
     }
@@ -1424,6 +1428,17 @@ function errorMessage(error: unknown, fallback: string): string {
 }
 
 .round-result.bad {
+  color: var(--appx-danger, #b91c1c);
+}
+
+.round-next {
+  display: block;
+  margin-top: 2px;
+  font-size: 12px;
+  color: var(--appx-accent, #0f6e6a);
+}
+
+.round-next.due {
   color: var(--appx-danger, #b91c1c);
 }
 

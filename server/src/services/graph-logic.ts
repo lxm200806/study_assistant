@@ -25,7 +25,7 @@ export interface MapWordEntry {
   skillLabel: string
   lastPractice: string | null
   byType: Record<string, number>
-  /** 用户可理解的综合掌握分（0–99）。 */
+  /** 用户可理解的掌握总分（0–100）。 */
   score: number
   scoreLabel: string
   /** 今天练过才有值；0 表示今天练了但表现很差。 */
@@ -34,6 +34,9 @@ export interface MapWordEntry {
   writeScore: number
   typingScore: number
   scorePracticed: boolean
+  /** 距下次复习几天，0＝该复习了；足迹返回 */
+  dueInDays?: number | null
+  charge?: number | null
   /** 足迹粗主题；本书词表不填。 */
   theme?: string
   themeLabel?: string

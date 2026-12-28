@@ -237,8 +237,8 @@ describe('typing flow helpers', () => {
       w2: { correct: false, graded: true }
     }
     expect(buildTypingRoundReportRows(words, scores, results)).toEqual([
-      { id: 'w1', word: 'May', meaning: '五月', correct: true, isNew: true, score: 70, todayScore: 50 },
-      { id: 'w2', word: 'bank', meaning: '银行', correct: false, isNew: false, score: 0, todayScore: 0 }
+      { id: 'w1', word: 'May', meaning: '五月', correct: true, isNew: true, score: 70, todayScore: 50, gain: 0, dueInDays: null },
+      { id: 'w2', word: 'bank', meaning: '银行', correct: false, isNew: false, score: 0, todayScore: 0, gain: 0, dueInDays: null }
     ])
   })
 })

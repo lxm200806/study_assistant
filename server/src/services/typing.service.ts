@@ -3,7 +3,6 @@ import { Prisma } from '@prisma/client'
 import { runSerializable } from '../prisma/tx'
 import { assertBookAccess } from './book-access.service'
 import { getBookByCode } from './book.service'
-import { dropSpellingScoreInTx } from './word-score.service'
 import { recordDailyStudy } from './daily-study.service'
 import { formatBookWord, formatWordForClient } from '../utils/wordFormat'
 import type { WordExample } from '../data/vocabulary/types'
@@ -466,10 +465,6 @@ export async function submitTypingAnswer(
         : '',
       wrongStreak: wrongState.wrongStreak
     })
-
-    if (mode === 'self' && !isCorrect) {
-      await dropSpellingScoreInTx(tx, learnerId, wordId)
-    }
 
     // Review 词当天不逐次推进 FSRS，等每日结算按当天表现落一次；
     // 当天已经结算过（例如快速筛选）也不再改 FSRS。

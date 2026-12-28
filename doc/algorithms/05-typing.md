@@ -105,13 +105,12 @@ return { inWrongBook: true, wrongStreak, graduated: false }
 - `typing.service.submitTypingAnswer`：
   1. `recordDailyReviewAttemptInTx`（skill='typing'，mode，`hadPriorPractice` 取当前模式/其它模式/writing 任一 `practiceCount>0`）；
   2. 错词本状态；
-  3. `mode==='self' && !isCorrect` → `dropSpellingScoreInTx`（拼写相关分压到 ≤50，下次回跟写）；
-  4. 若 `daily.wasReview || daily.settledAt` → 不推进 FSRS，只返回（当天 Review 词等每日结算；当天已结算如筛选不再改 FSRS）；
-  5. 否则 `scheduleCard`（= `processPractice`）：新词每次推进；新模式从其它模式最高 reps 继承（reps 上限 1、Learning 起步、同 §3.6 of FSRS doc）；
-  6. `recall`/`dictation` 镜像 FSRS 调度到 `VocabularyStat(type='writing')`（累加 practice/correct）；
-  7. 写当天 `DailyWordReview`；Review 词不逐次推进 FSRS，由 `POST /api/typing/reviews/flush` 或轮次结束/智能队列加载调用 `settleDailyReviews` 按当天最终表现结算（规则见 `01-english-fsrs-and-daily-review.md`）。
+  3. 若 `daily.wasReview || daily.settledAt` → 不推进 FSRS，只返回（当天 Review 词等每日结算；当天已结算如筛选不再改 FSRS）；
+  4. 否则 `scheduleCard`（= `processPractice`）：新词每次推进；新模式从其它模式最高 reps 继承（reps 上限 1、Learning 起步、同 §3.6 of FSRS doc）；
+  5. `recall`/`dictation` 镜像 FSRS 调度到 `VocabularyStat(type='writing')`（累加 practice/correct）；
+  6. 写当天 `DailyWordReview`；Review 词不逐次推进 FSRS，由 `POST /api/typing/reviews/flush` 或轮次结束/智能队列加载调用 `settleDailyReviews` 按当天最终表现结算（规则见 `01-english-fsrs-and-daily-review.md`）。
 
-`self` 自测答错压分只改分数字段，不改变 FSRS；`follow`/`self` 是学习步，`recall`/`dictation` 才计入拼读分（见 `03-word-score.md`）。
+分数在结算时记：默写、听写、闪记拼对同时给认读记一次，跟写只让认读到 40（见 `03-word-score.md` §4）。
 
 ### 1.5 文章句子
 
@@ -171,7 +170,7 @@ spellModesForScore(score):
   else        -> ['follow', 'self', 'recall', 'dictation']
 ```
 
-- `score` 为 `WordScore.writeScore`（缺省 0），所以 `self` 答错压分到 ≤50 会让下次回到 `follow` 起步；90+ 只需听写一次。
+- `score` 为 `WordScore.writeScore`（缺省 0），它是拼写单项分（0–99），不是总分；90+ 只需听写一次。
 - `buildSpellCards(words, random)`：学习关卡 `follow`/`self` 按词序逐个生成；检测关卡 `recall` 和 `dictation` 分别收集后各自独立洗牌，顺序 = 学习卡（按词序）+ 洗牌 recall + 洗牌 dictation。
 - `spellAnswerCorrect(finishedCorrect, typos)`：最终输入正确且中途改错次数 `typos <= 1` 才算对（容错一次，错两次及以上算错）。
 - `noteSpellWordResult(prev, mode, correct)`：

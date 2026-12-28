@@ -119,8 +119,8 @@ describe('recognition session helpers', () => {
     const scores = new Map<string, WordScoreSnapshot>([['w1', { score: 80, todayScore: 90 }]])
     const rows = buildRecognitionRoundRows(words, scores, { w1: true, w2: false }, ['w1'])
     expect(rows).toEqual([
-      { id: 'w1', word: 'May', meaning: '五月', correct: true, isNew: true, score: 80, todayScore: 90 },
-      { id: 'w2', word: 'bank', meaning: '银行', correct: false, isNew: false, score: 0, todayScore: 0 }
+      { id: 'w1', word: 'May', meaning: '五月', correct: true, isNew: true, score: 80, todayScore: 90, gain: 0, dueInDays: null },
+      { id: 'w2', word: 'bank', meaning: '银行', correct: false, isNew: false, score: 0, todayScore: 0, gain: 0, dueInDays: null }
     ])
   })
 

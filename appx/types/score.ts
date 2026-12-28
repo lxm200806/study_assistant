@@ -21,6 +21,11 @@ export interface WordScoreEntry {
   todayScore: number
   practiced: boolean
   updatedAt: string
+  /** 距下次复习几天，0＝该复习了；没练过为 null */
+  dueInDays: number | null
+  recognizeDueInDays: number | null
+  writeDueInDays: number | null
+  charge: number | null
 }
 
 export interface WordScoreListData {

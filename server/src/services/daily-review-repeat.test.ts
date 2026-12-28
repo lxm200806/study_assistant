@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { readAllowRepeat, sameDayRepeatRole, settlementTime, withAllowRepeat } from './daily-review.service'
+import { readAllowRepeat, sameDayRepeatRole, withAllowRepeat } from './daily-review.service'
+import { settlementTime } from './review-engine.service'
 
 describe('settlement time', () => {
   const row = { date: '2027-01-05', updatedAt: new Date('2027-01-05T21:00:00+08:00') }

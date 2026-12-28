@@ -2,6 +2,7 @@ import prisma from '../prisma/client'
 import { todayKey } from '../utils/date-key'
 import { countWordKinds } from '../utils/word-kind'
 import { loadBook } from '../data/vocabulary'
+import { loadDueInDays } from './word-score.service'
 
 export const BOOK_MAP_PAGE_SIZE = 50
 
@@ -19,6 +20,8 @@ export interface BookMapListWord {
   todayScore: number | null
   recognizeScore: number
   writeScore: number
+  dueInDays?: number | null
+  charge?: number | null
 }
 
 export function sliceBookMapPage(
@@ -176,6 +179,12 @@ export async function getBookMapPage(
       }
     })
   }
+  const due = await loadDueInDays(learnerId, page.words.map(item => item.wordId))
+  page.words = page.words.map(item => ({
+    ...item,
+    dueInDays: due.get(item.wordId)?.all ?? null,
+    charge: due.get(item.wordId)?.charge ?? null
+  }))
   const meta = loadBook(book.code)
   const counts = meta
     ? countWordKinds(meta.words.map(item => item.word))

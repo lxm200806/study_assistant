@@ -73,7 +73,7 @@ displayMastery(reps, retrievability) =
 ```
 
 - `MIN_REPS_FOR_MASTERED = 3`：复现次数达到 3 才可能拿到满 5 的深度系数；
-- 这是 0–5 的展示掌握度，**不是**用户侧的 0–99「单词掌握分」；不要混用。
+- 这是 0–5 的展示掌握度，**不是**用户侧的满分 100「单词掌握分」；不要混用。
 
 ### 2.4 掌握状态与薄弱原因
 
@@ -249,7 +249,7 @@ return overdueDays * 100
 
 - `date <= today`（`includeToday=false` 时 `< today`）；
 - 今天 `lastCorrect=false` 且 `settleOnlyFinished=true` 时跳过；
-- 调用 `applyScoreForDailyRowInTx(tx, row, now)`：按日聚合 grade（或快速筛选的 override）更新技能/模式的 0–99 分，标记 `scoreSettledAt=now`，刷新 `WordScore` 缓存。
+- 调用 `applyScoreForDailyRowInTx(tx, row, now)`：按日聚合 grade（或快速筛选的 override）更新技能/模式的单项分（拼对时给认读记分），标记 `scoreSettledAt=now`，刷新 `WordScore` 缓存。
 - 详见 `03-word-score.md`。
 
 ### 3.8 快速筛选（Screening）
@@ -325,10 +325,9 @@ lastCorrect  = eventuallyCorrect
 1. 查当前模式 stat、其它模式最高 reps stat、writing stat；
 2. `recordDailyReviewAttemptInTx`（skill='typing'，mode，`hadPriorPractice` 为三者任一 `practiceCount > 0`）；
 3. 错词本状态更新 `nextWrongBookState`（见 `05-typing.md`）；
-4. 自测（`self`）答错 → `dropSpellingScoreInTx` 把拼写相关分压到 ≤50；
-5. 若 `daily.wasReview || daily.settledAt`：不再推进 FSRS，直接返回；
-6. 否则 `scheduleCard` → `processPractice`：新词每次立即推进；新模式从最高 reps 的旧模式继承基础字段（reps 上限 1，Learning 起步，同 §3.6）；
-7. `recall`/`dictation` 镜像调度到 `VocabularyStat(type='writing')`。
+4. 若 `daily.wasReview || daily.settledAt`：不再推进 FSRS，直接返回；
+5. 否则 `scheduleCard` → `processPractice`：新词每次立即推进；新模式从最高 reps 的旧模式继承基础字段（reps 上限 1，Learning 起步，同 §3.6）；
+6. `recall`/`dictation` 镜像调度到 `VocabularyStat(type='writing')`。
 
 ### 4.3 句子卡片
 
@@ -350,5 +349,5 @@ lastCorrect  = eventuallyCorrect
 
 - 新词每次作答推进、Review 词一天只结算一次的两条路径与 `settledAt` 幂等保护一致；
 - 今天未改对的 Review 行在 `settleOnlyFinished` 下不会提前结算，隔天或再次进入队列时按 Again/Hard/Good 结算；
-- 快速筛选 `allowRepeat` 与 `placement` 正确写入日聚合与 0–99 分结算 override；
+- 快速筛选 `allowRepeat` 与 `placement` 正确写入日聚合与 单项分结算 override；
 - 无代码错误需要在本次修改 FSRS 引擎核心。

@@ -24,7 +24,7 @@ Prisma 模型名与真实表名不一致时，以表名为准。
 | 英语 | `zy_cf_book_vocabulary` | 词书与单词的多对多关系 |
 | 英语 | `zy_usr_book_study_progress` | 某本词书本轮已练过的词 |
 | 英语 | `zy_usr_vocabulary_stat` | 单词掌握度与 FSRS 复习状态 |
-| 英语 | `zy_usr_word_score` | 词级综合掌握分缓存（0–99 + 今日分） |
+| 英语 | `zy_usr_word_score` | 词级掌握分缓存（总分 0–100 + 今日分） |
 | 英语 | `zy_log_training_record` | 单次练习对错流水 |
 | 英语 | `zy_usr_user_book_unlock` | 账号已解锁的词书 |
 | 英语 | `zy_log_daily_study_log` | 每日英语学习量和连续天数 |
@@ -231,7 +231,7 @@ Prisma 模型名与真实表名不一致时，以表名为准。
 | --- | --- | --- | --- |
 | `learner_id` | TEXT | 联合主键，外键 → `zy_usr_learner.id`，级联删除 | 学习者 |
 | `word_id` | TEXT | 联合主键，外键 → `zy_cf_vocabulary.id`，级联删除 | 单词 |
-| `score` | INTEGER | 默认 0 | 综合掌握分（0–99） |
+| `score` | INTEGER | 默认 0 | 总分（0–100）= 认读分 + 拼写加分 |
 | `recognize_score` | INTEGER | 默认 0 | 认读分（可由拼读推算，封顶 85） |
 | `write_score` | INTEGER | 默认 0 | 拼写分（拼读综合或 writing） |
 | `typing_score` | INTEGER | 默认 0 | 拼读综合分 |

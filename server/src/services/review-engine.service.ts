@@ -6,7 +6,7 @@ import {
   type Card,
   type Grade
 } from 'ts-fsrs'
-import { fromAppWallClock, startOfDayKey, toAppWallClock, todayKey } from '../utils/date-key'
+import { addDaysToKey, fromAppWallClock, startOfDayKey, toAppWallClock, todayKey } from '../utils/date-key'
 
 export type MasteryStatus = 'mastered' | 'learning' | 'unfamiliar' | 'unpracticed'
 export type WeakReason = 'overdue' | 'low_retention' | 'recent_lapse'
@@ -357,3 +357,16 @@ export function initializeFromAggregates(
 }
 
 export { scheduler }
+
+/**
+ * 结算按当天最后一次作答的时间算，不按后来打开应用的时间。
+ * 不晚于作答那天结束，也不早于上一次复习。
+ */
+export function settlementTime(
+  row: { date: string; updatedAt: Date },
+  lastReview: Date | null | undefined
+): Date {
+  const dayEnd = startOfDayKey(addDaysToKey(row.date, 1)).getTime() - 1
+  const answered = Math.min(row.updatedAt.getTime(), dayEnd)
+  return new Date(Math.max(answered, lastReview?.getTime() ?? 0))
+}

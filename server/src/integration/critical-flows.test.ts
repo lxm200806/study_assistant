@@ -299,21 +299,28 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     const wordScore = await prisma.wordScore.findUnique({
       where: { learnerId_wordId: { learnerId, wordId: sessionWordIds[0] } }
     })
-    // 只练了认读：综合分和今日分都是 60 × 40%。
-    expect(wordScore?.score).toBe(24)
+    // 认对一次，总分和今日分就是 60。
+    expect(wordScore?.score).toBe(60)
     expect(wordScore?.practiced).toBe(true)
-    expect(wordScore?.todayScore).toBe(24)
+    expect(wordScore?.todayScore).toBe(60)
 
     const scores = await authed(api.get('/api/vocab/scores'))
     expect(scores.status).toBe(200)
-    expect(scores.body.data.summary.totalScore).toBe(24)
+    expect(scores.body.data.summary.totalScore).toBe(60)
     expect(scores.body.data.summary.practicedWords).toBe(1)
     expect(scores.body.data.summary.todayWords).toBe(1)
     expect(scores.body.data.words[0]).toMatchObject({
       wordId: sessionWordIds[0],
-      score: 24,
-      label: '生疏'
+      score: 60,
+      label: '了解'
     })
+    // 学会第二天再复习，词汇地图和成绩单用同一个天数。
+    expect(scores.body.data.words[0].dueInDays).toBe(1)
+    expect(scores.body.data.words[0].charge).toBe(100)
+    const map = await authed(api.get(`/api/vocab/maps/book/${bookCode}/page`))
+    expect(map.body.data.words.find((item: { wordId: string }) => item.wordId === sessionWordIds[0]).dueInDays).toBe(1)
+    const mine = await authed(api.get('/api/vocab/maps/mine'))
+    expect(mine.body.data.words[0].dueInDays).toBe(1)
   })
 
   it('runs the fast screening queue and answer flow', async () => {
@@ -849,6 +856,55 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
       expect(after.lastReview).toEqual(answeredAt)
       expect(todayKey(after.due!)).toBe(todayKey(new Date(answeredAt.getTime() + after.scheduledDays * 86_400_000)))
     }
+  })
+
+  it('counts spelling from memory as recognition, once per day', async () => {
+    const stamp = Date.now()
+    const [word, other] = await Promise.all(
+      ['spelled', 'misread'].map(name =>
+        prisma.vocabulary.create({
+          data: { id: vocabularyContentId(`${name}-${stamp}`), word: `${name}-${stamp}`, meaning: name }
+        })
+      )
+    )
+    const type = async (wordId: string, mode: string) => {
+      await authed(api.post('/api/typing/answer')).send({ wordId, mode, isCorrect: true }).expect(200)
+      await authed(api.post('/api/typing/reviews/flush')).send({}).expect(200)
+    }
+    const reading = () => prisma.vocabularyStat.findFirst({ where: { learnerId, wordId: word.id, type: 'reading' } })
+    const score = async (wordId: string) =>
+      (await prisma.wordScore.findUnique({ where: { learnerId_wordId: { learnerId, wordId } } }))?.score
+
+    // 跟写是照着打：认读最多带到 40，不安排认读复习。
+    await type(word.id, 'follow')
+    expect(await reading()).toBeNull()
+    expect(await score(word.id)).toBe(42)
+
+    // 同一天再默写对：拼写补记分，认读记一次答对并排好下次复习。
+    await type(word.id, 'dictation')
+    const credited = await reading()
+    expect(credited).toMatchObject({ score: 60, scoreSuccesses: 1, practiceCount: 1 })
+    expect(credited!.due!.getTime()).toBeGreaterThan(Date.now())
+    expect(await score(word.id)).toBe(66)
+
+    // 之后当天再认对一次，认读分不再重复涨。
+    const { settleDailyReviews } = await import('../services/daily-review.service')
+    await authed(api.post('/api/training/practice')).send({ wordId: word.id, type: 'reading', isCorrect: true }).expect(200)
+    await settleDailyReviews(learnerId, { wordIds: [word.id] })
+    expect((await reading())?.score).toBe(60)
+    expect(await score(word.id)).toBe(66)
+
+    // 拼对之后认错了，认读照常扣分。
+    await type(other.id, 'dictation')
+    await authed(api.post('/api/training/practice')).send({ wordId: other.id, type: 'reading', isCorrect: false }).expect(200)
+    await settleDailyReviews(learnerId, { wordIds: [other.id], settleOnlyFinished: false })
+    expect(await score(other.id)).toBe(56)
+
+    await prisma.dailyWordReview.deleteMany({ where: { learnerId, wordId: { in: [word.id, other.id] } } })
+    await prisma.wordScore.deleteMany({ where: { learnerId, wordId: { in: [word.id, other.id] } } })
+    await prisma.vocabularyStat.deleteMany({ where: { learnerId, wordId: { in: [word.id, other.id] } } })
+    await prisma.typingModeStat.deleteMany({ where: { learnerId, wordId: { in: [word.id, other.id] } } })
+    await prisma.learnerWordMark.deleteMany({ where: { learnerId, wordId: { in: [word.id, other.id] } } })
   })
 
   it('stops new words at the daily limit until one more group is requested', async () => {

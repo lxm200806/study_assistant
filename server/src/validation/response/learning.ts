@@ -273,7 +273,11 @@ export const wordScoreEntrySchema = z.object({
   typingScore: z.number(),
   todayScore: z.number(),
   practiced: z.boolean(),
-  updatedAt: z.string()
+  updatedAt: z.string(),
+  dueInDays: z.number().int().nullable(),
+  recognizeDueInDays: z.number().int().nullable(),
+  writeDueInDays: z.number().int().nullable(),
+  charge: z.number().int().min(0).max(100).nullable()
 })
 
 export const wordScoresResponseSchema = z.object({

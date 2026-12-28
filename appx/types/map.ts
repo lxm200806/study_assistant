@@ -33,6 +33,9 @@ export interface MapWordEntry {
   writeScore?: number
   typingScore?: number
   scorePracticed?: boolean
+  /** 距下次复习几天，0＝该复习了 */
+  dueInDays?: number | null
+  charge?: number | null
   /** 足迹粗主题 */
   theme?: string
   themeLabel?: string

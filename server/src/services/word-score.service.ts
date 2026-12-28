@@ -1,17 +1,83 @@
 import { Prisma, type DailyWordReview } from '@prisma/client'
+import { Rating } from 'ts-fsrs'
 import prisma from '../prisma/client'
 import { todayKey } from '../utils/date-key'
 import { gradeDailyReview } from './screening-logic'
-import { normalizeModeStats, type ModeStats } from './mode-stats'
-import type { ScoreOutcome, WordScoreBreakdown } from './word-score'
+import {
+  hasRecognizedCredit,
+  normalizeModeStats,
+  scoredModes,
+  withRecognizedCredit,
+  type ModeStats
+} from './mode-stats'
+import { fsrsWriteFields, processPracticeWithRating, settlementTime } from './review-engine.service'
+import {
+  applyScoreOutcome,
+  laneMax,
+  RECOGNIZE_MAX,
+  recalledInTyping,
+  type ScoreOutcome,
+  type WordScoreBreakdown
+} from './word-score'
 import {
   buildWordScoreRefreshSnapshot,
+  dueInDays,
+  type DueDays,
+  type DueStatRow,
   mapWordScoreListRow,
   nextScoreColumns,
   scoreStateOf
 } from './word-score-logic'
 
 type Tx = Prisma.TransactionClient
+
+/**
+ * 默写、听写、闪记拼对了，说明认得：给认读记一次答对，认读的复习时间一起往后排。
+ * 认读当天练过的以它自己的结果为准；一个词一天只记一次。
+ */
+async function creditRecognitionInTx(tx: Tx, row: DailyWordReview, outcome: ScoreOutcome): Promise<void> {
+  if (outcome === 'again' || hasRecognizedCredit(row.modeStats)) return
+  if (!recalledInTyping(normalizeModeStats(row.modeStats))) return
+  const { learnerId, wordId, date } = row
+  const ownRows = await tx.dailyWordReview.count({
+    where: { learnerId, wordId, date, skill: { in: ['reading', 'listening'] } }
+  })
+  if (ownRows > 0) return
+
+  const key = { learnerId, wordId, type: 'reading' }
+  const existing = await tx.vocabularyStat.findUnique({ where: { learnerId_wordId_type: key } })
+  const fields = processPracticeWithRating(
+    existing ?? {},
+    outcome === 'hard' ? Rating.Hard : Rating.Good,
+    true,
+    settlementTime(row, existing?.lastReview)
+  )
+  const data = {
+    ...fsrsWriteFields(fields),
+    ...applyScoreOutcome(scoreStateOf(existing), outcome, fields.stability, RECOGNIZE_MAX)
+  }
+  await tx.vocabularyStat.upsert({
+    where: { learnerId_wordId_type: key },
+    create: { ...key, ...data },
+    update: data
+  })
+  await tx.dailyWordReview.update({
+    where: { learnerId_wordId_skill_date: { learnerId, wordId, skill: row.skill, date } },
+    data: { modeStats: withRecognizedCredit(row.modeStats) }
+  })
+}
+
+/** 当天拼读已经给认读记过分时，认读再答对不重复涨；答错照常扣。 */
+async function creditedByTypingInTx(tx: Tx, row: DailyWordReview): Promise<boolean> {
+  if (laneMax(row.skill) !== RECOGNIZE_MAX) return false
+  const typing = await tx.dailyWordReview.findUnique({
+    where: {
+      learnerId_wordId_skill_date: { learnerId: row.learnerId, wordId: row.wordId, skill: 'typing', date: row.date }
+    },
+    select: { modeStats: true }
+  })
+  return hasRecognizedCredit(typing?.modeStats)
+}
 
 /**
  * 把一条日聚合记录结算为「终身掌握分」事件（每个 word×skill×date 只做一次）。
@@ -30,7 +96,8 @@ export async function applyScoreForDailyRowInTx(
 
   if (row.skill === 'typing') {
     const modes = normalizeModeStats(row.modeStats)
-    for (const mode of Object.keys(modes) as Array<keyof ModeStats>) {
+    const scored = scoredModes(row.modeStats)
+    for (const mode of Object.keys(modes).filter(name => !scored.includes(name)) as Array<keyof ModeStats>) {
       const attempt = modes[mode]
       if (!attempt || attempt.attempts <= 0) continue
 
@@ -43,7 +110,7 @@ export async function applyScoreForDailyRowInTx(
           }
         }
       })
-      const data = nextScoreColumns(scoreStateOf(existing), outcome)
+      const data = nextScoreColumns(scoreStateOf(existing), outcome, existing?.stability ?? 0)
       if (existing) {
         await tx.typingModeStat.update({
           where: {
@@ -66,7 +133,8 @@ export async function applyScoreForDailyRowInTx(
         })
       }
     }
-  } else {
+    await creditRecognitionInTx(tx, row, outcome)
+  } else if (outcome === 'again' || !(await creditedByTypingInTx(tx, row))) {
     const existing = await tx.vocabularyStat.findUnique({
       where: {
         learnerId_wordId_type: {
@@ -76,7 +144,7 @@ export async function applyScoreForDailyRowInTx(
         }
       }
     })
-    const data = nextScoreColumns(scoreStateOf(existing), outcome)
+    const data = nextScoreColumns(scoreStateOf(existing), outcome, existing?.stability ?? 0, laneMax(row.skill))
     if (existing) {
       await tx.vocabularyStat.update({
         where: {
@@ -145,35 +213,6 @@ export async function refreshWordScoreInTx(
   return { breakdown: snapshot.breakdown, todayScore: snapshot.todayScore }
 }
 
-/** 闪记没过：把拼写相关分数压到 60 分以下，下次从跟写开始。 */
-const SPELL_FAIL_SCORE = 50
-
-export async function dropSpellingScoreInTx(
-  tx: Tx,
-  learnerId: string,
-  wordId: string
-): Promise<void> {
-  const modes = await tx.typingModeStat.findMany({ where: { learnerId, wordId } })
-  for (let i = 0; i < modes.length; i++) {
-    const row = modes[i]
-    if (row.score <= SPELL_FAIL_SCORE) continue
-    await tx.typingModeStat.update({
-      where: { learnerId_wordId_mode: { learnerId, wordId, mode: row.mode } },
-      data: { score: SPELL_FAIL_SCORE }
-    })
-  }
-  const writing = await tx.vocabularyStat.findUnique({
-    where: { learnerId_wordId_type: { learnerId, wordId, type: 'writing' } }
-  })
-  if (writing != null && writing.score > SPELL_FAIL_SCORE) {
-    await tx.vocabularyStat.update({
-      where: { learnerId_wordId_type: { learnerId, wordId, type: 'writing' } },
-      data: { score: SPELL_FAIL_SCORE }
-    })
-  }
-  await refreshWordScoreInTx(tx, learnerId, wordId)
-}
-
 export interface WordScoreSnapshot {
   wordId: string
   score: number
@@ -209,6 +248,29 @@ export async function loadWordScoreMap(
   ]))
 }
 
+/** 批量算每个词距下次复习几天，和练习页待复习用同一份记忆数据。 */
+export async function loadDueInDays(learnerId: string, wordIds: string[]): Promise<Map<string, DueDays>> {
+  if (!wordIds.length) return new Map()
+  const today = todayKey()
+  const where = { learnerId, wordId: { in: wordIds } }
+  const select = { wordId: true, practiceCount: true, due: true, lastReview: true, recentLapse: true } as const
+  const [stats, typing, rows] = await Promise.all([
+    prisma.vocabularyStat.findMany({ where, select: { ...select, type: true } }),
+    prisma.typingModeStat.findMany({ where, select: { ...select, mode: true } }),
+    prisma.dailyWordReview.findMany({
+      where: { ...where, date: today },
+      select: { wordId: true, skill: true, attempts: true, lastCorrect: true }
+    })
+  ])
+  const byWord = new Map<string, DueStatRow[]>()
+  const add = (wordId: string, row: DueStatRow) => byWord.set(wordId, [...(byWord.get(wordId) ?? []), row])
+  for (const stat of stats) add(stat.wordId, { ...stat, skill: stat.type })
+  for (const stat of typing) add(stat.wordId, { ...stat, skill: stat.mode })
+  return new Map(
+    wordIds.map(id => [id, dueInDays(byWord.get(id) ?? [], rows.filter(row => row.wordId === id), today)])
+  )
+}
+
 export interface WordScoreEntry {
   wordId: string
   word: string
@@ -221,6 +283,10 @@ export interface WordScoreEntry {
   todayScore: number
   practiced: boolean
   updatedAt: Date
+  dueInDays: number | null
+  recognizeDueInDays: number | null
+  writeDueInDays: number | null
+  charge: number | null
 }
 
 export interface WordScoreSummary {
@@ -315,9 +381,10 @@ export async function getWordScoreList(
   ])
 
   const today = todayKey()
+  const due = await loadDueInDays(learnerId, rows.map(row => row.wordId))
 
   return {
     total,
-    words: rows.map(row => mapWordScoreListRow(row, today))
+    words: rows.map(row => mapWordScoreListRow(row, today, due.get(row.wordId)))
   }
 }

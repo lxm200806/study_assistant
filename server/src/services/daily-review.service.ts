@@ -1,17 +1,18 @@
 import { Prisma, type DailyWordReview } from '@prisma/client'
 import prisma from '../prisma/client'
 import { runSerializable } from '../prisma/tx'
-import { addDaysToKey, startOfDayKey, todayKey } from '../utils/date-key'
+import { todayKey } from '../utils/date-key'
 import {
   buildFsrsFieldsFromStat,
   fsrsWriteFields,
   processPracticeWithRating,
+  settlementTime,
   type FsrsStatFields,
   type VocabularyStatInput
 } from './review-engine.service'
 import { gradeDailyReview } from './screening-logic'
 import { TYPING_MODE_ORDER } from './typing-logic'
-import { normalizeModeStats, type ModeAttempt, type ModeStats } from './mode-stats'
+import { normalizeModeStats, withScoredModes, type ModeAttempt, type ModeStats } from './mode-stats'
 import { nextDailyScore } from './word-score'
 import { applyScoreForDailyRowInTx, refreshWordScoreInTx } from './word-score.service'
 
@@ -91,7 +92,9 @@ function mergeModeStats(
     attempts: current.attempts + 1,
     correct: current.correct + (isCorrect ? 1 : 0)
   }
-  return stats as unknown as Prisma.InputJsonValue
+  // 保留同一字段里的标记（认读已记分、已记分的方式）。
+  const flags = raw && typeof raw === 'object' && !Array.isArray(raw) ? raw : {}
+  return { ...flags, ...stats } as unknown as Prisma.InputJsonValue
 }
 
 /**
@@ -125,6 +128,9 @@ export async function recordDailyReviewAttemptInTx(
       : undefined
 
   if (existing) {
+    // 当天记过分后又换了一种拼读方式：重新打开记分，只给新方式记。
+    const earlierModes = Object.keys(normalizeModeStats(existing.modeStats))
+    const reopen = params.mode != null && existing.scoreSettledAt != null && !earlierModes.includes(params.mode)
     const updated = await tx.dailyWordReview.update({
       where: {
         learnerId_wordId_skill_date: {
@@ -141,7 +147,8 @@ export async function recordDailyReviewAttemptInTx(
         dailyScore: nextDailyScore(existing.dailyScore, params.isCorrect, existing.correctCount),
         // 结算按这个时间算，跟作答时间走，不用数据库自动生成的时间。
         updatedAt: now,
-        ...(modeStats ? { modeStats } : {})
+        ...(modeStats ? { modeStats: reopen ? withScoredModes(modeStats, earlierModes) : modeStats } : {}),
+        ...(reopen ? { scoreSettledAt: null } : {})
       }
     })
     await refreshWordScoreInTx(tx, params.learnerId, params.wordId, now)
@@ -196,19 +203,6 @@ export function settledPracticeFields(
     correctCount: base.correctCount + (isCorrect ? 1 : 0),
     lastPractice: now
   }
-}
-
-/**
- * 结算按当天最后一次作答的时间算，不按后来打开应用的时间。
- * 不晚于作答那天结束，也不早于上一次复习。
- */
-export function settlementTime(
-  row: Pick<DailyWordReview, 'date' | 'updatedAt'>,
-  lastReview: Date | null | undefined
-): Date {
-  const dayEnd = startOfDayKey(addDaysToKey(row.date, 1)).getTime() - 1
-  const answered = Math.min(row.updatedAt.getTime(), dayEnd)
-  return new Date(Math.max(answered, lastReview?.getTime() ?? 0))
 }
 
 async function settleVocabularyRowInTx(

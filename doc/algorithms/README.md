@@ -14,7 +14,7 @@
 | --- | --- | --- | --- |
 | [01-english-fsrs-and-daily-review.md](./01-english-fsrs-and-daily-review.md) | 英语 FSRS 调度、掌握度派生、每日聚合与延迟结算、快速筛选评级 | `server/src/services/review-engine.service.ts`、`daily-review.service.ts`、`screening-logic.ts`、`screen.service.ts`、`training.service.ts`、`typing-schedule.ts` | `review-engine.test.ts`、`screening-logic.test.ts`、`daily-review-repeat.test.ts`、`typing-schedule.test.ts`、`integration/critical-flows.test.ts` |
 | [02-english-session-selection.md](./02-english-session-selection.md) | 掌握度聚合、覆盖/薄弱/复习/智能/单元选词、智能组卷配额、词书循环 | `server/src/services/mastery-aggregate.service.ts`、`coverage-logic.ts`、`coverage.service.ts`、`smart-queue.ts` | `coverage-logic.test.ts`、`coverage-crossbook.test.ts`、`smart-queue.test.ts`、`mastery-aggregate.test.ts` |
-| [03-word-score.md](./03-word-score.md) | 0–99 终身掌握分、今日分、技能传导与综合分、结算/缓存/汇总、回填 | `server/src/services/word-score.ts`、`word-score-logic.ts`、`word-score.service.ts`、`server/scripts/backfill-word-scores.ts` | `word-score.test.ts`、`word-score-logic.test.ts`、`integration/critical-flows.test.ts` |
+| [03-word-score.md](./03-word-score.md) | 终身掌握分、今日分、总分与拼写带认读、电量、结算/缓存/汇总、回填 | `server/src/services/word-score.ts`、`word-score-logic.ts`、`word-score.service.ts`、`server/scripts/backfill-word-scores.ts` | `word-score.test.ts`、`word-score-logic.test.ts`、`integration/critical-flows.test.ts` |
 | [04-vst.md](./04-vst.md) | 词汇量测试（VST）：难度排序题库、贝叶斯估分、自适应出题、准确率与旧记录 | `server/src/services/vst-logic.ts`、`vst.service.ts`、`server/src/data/vocabulary/vst-pool.ts`、`appx/utils/vst-report.ts` | `vst-logic.test.ts`、`vst.service.test.ts`、`appx/tests/vst.test.ts` |
 | [05-typing.md](./05-typing.md) | 拼读/键盘练习：服务端队列与调度、错词本毕业、每日去重、前后端文本归一化、拼写阶梯、逐字反馈 | `server/src/services/typing-logic.ts`、`typing.service.ts`、`typing-schedule.ts`、`typing-article.service.ts`、`appx/utils/typing*.ts`、`appx/typing-engine/*` | `typing-logic.test.ts`、`typing-schedule.test.ts`、`appx/tests/typing*.test.ts` |
 | [06-chinese.md](./06-chinese.md) | 语文 SM-2、判分、0–100 掌握度与衰减、题卡能量、课程/今日计划、学习/测试/背诵/筛选模式、快速筛选 placement | `server/src/chinese/sm2.ts`、`grade.ts`、`mastery.ts`、`cards.ts`、`schedule.ts`、`study-modes.ts`、`review.service.ts`、`course-logic.ts`、`course.service.ts`、`progress.ts` | `chinese/chinese.test.ts`、`course-logic.test.ts`、`review.service.test.ts` |
@@ -33,7 +33,7 @@
 | 掌握度聚合与优先级 | `server/src/services/mastery-aggregate.service.ts` | 四技能聚合、`min(recognize, write)`、`getPriorityScore` |
 | 会话选词 | `server/src/services/coverage-logic.ts`、`coverage.service.ts` | coverage/smart/weak/review/unit 五种模式、跨书覆盖、循环重置 |
 | 智能组卷配额 | `server/src/services/smart-queue.ts` | 新词 30%、最近错词 20%、leech 上限 3、当天稳定抖动 |
-| 单词掌握分 | `server/src/services/word-score.ts`、`word-score-logic.ts`、`word-score.service.ts` | 0–99 终身分状态机、今日分、综合分、结算与缓存 |
+| 单词掌握分 | `server/src/services/word-score.ts`、`word-score-logic.ts`、`word-score.service.ts` | 终身分状态机、今日分、总分、结算与缓存 |
 | 拼读/键盘练习 | `server/src/services/typing-logic.ts`、`typing.service.ts`、`typing-schedule.ts`、`typing-article.service.ts` | 队列来源、错词本毕业、当天角色、句子拆句、短文卡片、历史聚合 |
 | 口语/聊天词汇 | `server/src/services/speech.service.ts`、`vocab-match.service.ts` | 口语得分、通过阈值、ASR 路由与额度；书内词整词匹配并记听说练习 |
 | 认读/拼读前端 | `appx/utils/typing-session.ts`、`typing-flow.ts`、`typing.ts`、`typing-char-state.ts`、`quiz-options.ts`、`recognition-session.ts`、`round-report.ts`、`appx/typing-engine/*` | 拼写关卡、进度、选项去重、逐字标记、成绩单、键盘输入归一化 |

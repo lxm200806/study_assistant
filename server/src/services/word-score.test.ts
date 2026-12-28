@@ -4,9 +4,13 @@ import {
   composeWordScore,
   EMPTY_WORD_SCORE_STATE,
   nextDailyScore,
-  recognizeFromTypingScore,
+  scoreFromStability,
   scoreLabel,
   typingCompositeScore,
+  laneMax,
+  recalledInTyping,
+  RECOGNIZE_MAX,
+  spellingBonus,
   type WordScoreState
 } from './word-score'
 
@@ -15,109 +19,71 @@ function state(overrides: Partial<WordScoreState>): WordScoreState {
 }
 
 function applyAll(start: WordScoreState, outcomes: Array<'good' | 'hard' | 'again'>): WordScoreState {
-  return outcomes.reduce((current, outcome) => applyScoreOutcome(current, outcome), start)
+  return outcomes.reduce((current, outcome) => applyScoreOutcome(current, outcome, 2), start)
 }
 
-describe('applyScoreOutcome - 上升轨迹', () => {
-  it('第一次答对直接到 60', () => {
-    expect(applyScoreOutcome(EMPTY_WORD_SCORE_STATE, 'good')).toMatchObject({
-      score: 60,
-      scoreSuccesses: 1,
-      wrongStreak: 0
-    })
-  })
-
-  it('按 60 → 70 → 80 → 85 → 86 的节奏增长', () => {
-    const first = applyScoreOutcome(EMPTY_WORD_SCORE_STATE, 'good')
-    const second = applyScoreOutcome(first, 'good')
-    const third = applyScoreOutcome(second, 'good')
-    const fourth = applyScoreOutcome(third, 'good')
-    const fifth = applyScoreOutcome(fourth, 'good')
-
-    expect([first.score, second.score, third.score, fourth.score, fifth.score])
-      .toEqual([60, 70, 80, 85, 86])
-  })
-
-  it('无限接近 100，但上限是 99', () => {
-    let current = state({ score: 90, scoreSuccesses: 10 })
-    for (let i = 0; i < 30; i++) current = applyScoreOutcome(current, 'good')
-    expect(current.score).toBe(99)
-  })
-
-  it('第一次答对即使是改对（Hard）也建立 60 基础分', () => {
-    expect(applyScoreOutcome(EMPTY_WORD_SCORE_STATE, 'hard').score).toBe(60)
-    const afterWrong = applyScoreOutcome(EMPTY_WORD_SCORE_STATE, 'again')
-    expect(applyScoreOutcome(afterWrong, 'hard').score).toBe(60)
-  })
-
-  it('改对（Hard）增益减半，90 分以上不再加分', () => {
-    expect(applyScoreOutcome(state({ score: 60, scoreSuccesses: 1 }), 'hard').score).toBe(65)
-    expect(applyScoreOutcome(state({ score: 80, scoreSuccesses: 5 }), 'hard').score).toBe(83)
-    expect(applyScoreOutcome(state({ score: 85, scoreSuccesses: 8 }), 'hard').score).toBe(86)
-    expect(applyScoreOutcome(state({ score: 90, scoreSuccesses: 10 }), 'hard').score).toBe(90)
+describe('scoreFromStability - 分数代表能记多久', () => {
+  it('稳定期越长分数越高：约一周 70、一个月 80、三个月 90', () => {
+    expect([2.3, 7.3, 26, 90].map(scoreFromStability)).toEqual([60, 70, 80, 90])
+    expect(scoreFromStability(3650)).toBe(99)
+    expect(scoreFromStability(0)).toBe(0)
   })
 })
 
-describe('applyScoreOutcome - 错误与遗忘判定', () => {
-  it('90 分以上单次答错只扣 5 分（误触宽容）', () => {
-    expect(applyScoreOutcome(state({ score: 92, scoreSuccesses: 10 }), 'again').score).toBe(87)
-    expect(applyScoreOutcome(state({ score: 90, scoreSuccesses: 10 }), 'again').score).toBe(85)
-  })
-
-  it('90 分以下单次答错扣 10 分', () => {
-    expect(applyScoreOutcome(state({ score: 75, scoreSuccesses: 5 }), 'again').score).toBe(65)
-  })
-
-  it('低分段连错 2 次判定忘记，高于 60 的拉到 60', () => {
-    const once = applyScoreOutcome(state({ score: 89, scoreSuccesses: 8 }), 'again')
-    expect(once.score).toBe(79)
-
-    const twice = applyScoreOutcome(once, 'again')
-    expect(twice.score).toBe(60)
-
-    const third = applyScoreOutcome(twice, 'again')
-    expect(third.score).toBe(50)
-  })
-
-  it('高分段连错 3 次才判定忘记', () => {
-    let current = state({ score: 92, scoreSuccesses: 12 })
-    current = applyScoreOutcome(current, 'again')
-    expect(current).toMatchObject({ score: 87, wrongStreak: 1, wrongStreakHigh: true })
-
-    current = applyScoreOutcome(current, 'again')
-    expect(current).toMatchObject({ score: 77, wrongStreak: 2 })
-
-    current = applyScoreOutcome(current, 'again')
-    expect(current).toMatchObject({ score: 60, wrongStreak: 3 })
-
-    current = applyScoreOutcome(current, 'again')
-    expect(current.score).toBe(50)
-  })
-
-  it('已经低于 60 时，连错继续下降而不是回到 60', () => {
-    const current = applyAll(state({ score: 55, scoreSuccesses: 4 }), ['again', 'again'])
-    expect(current.score).toBe(35)
-  })
-
-  it('答对后连错计数清零，下一次连错按当前分数重新判定', () => {
-    let current = state({ score: 92, scoreSuccesses: 12 })
-    current = applyScoreOutcome(current, 'again')
-    current = applyScoreOutcome(current, 'good')
-    // 87 分已在高分段，答对恢复 +1。
-    expect(current).toMatchObject({ score: 88, wrongStreak: 0, wrongStreakHigh: false })
-
-    current = applyScoreOutcome(current, 'again')
-    // 88 < 90，新一轮连错按低分段规则（连错 2 次判定忘记）。
-    expect(current).toMatchObject({ wrongStreak: 1, wrongStreakHigh: false })
-  })
-
-  it('先错后第一次答对仍建立 60 基础分', () => {
-    const afterWrong = applyScoreOutcome(EMPTY_WORD_SCORE_STATE, 'again')
+describe('applyScoreOutcome - 答对', () => {
+  it('第一次答对直接到 60，先错后对也是 60', () => {
+    expect(applyScoreOutcome(EMPTY_WORD_SCORE_STATE, 'good', 0.2)).toEqual({ score: 60, scoreSuccesses: 1, wrongStreak: 0 })
+    const afterWrong = applyScoreOutcome(EMPTY_WORD_SCORE_STATE, 'again', 0.2)
     expect(afterWrong.score).toBe(0)
-    expect(applyScoreOutcome(afterWrong, 'good').score).toBe(60)
+    expect(applyScoreOutcome(afterWrong, 'hard', 2).score).toBe(60)
+  })
+
+  it('之后按记忆稳定期给分，一天最多涨 10', () => {
+    let current = applyScoreOutcome(EMPTY_WORD_SCORE_STATE, 'good', 2.3)
+    const scores = [current.score]
+    for (const stability of [7.3, 31.7, 111.8, 361]) {
+      current = applyScoreOutcome(current, 'good', stability)
+      scores.push(current.score)
+    }
+    expect(scores).toEqual([60, 70, 80, 90, 99])
+  })
+
+  it('稳定期一下子变很长时，仍然一天最多涨 10', () => {
+    expect(applyScoreOutcome(state({ score: 60, scoreSuccesses: 1 }), 'good', 300).score).toBe(70)
+  })
+
+  it('答对不会让分数下降', () => {
+    expect(applyScoreOutcome(state({ score: 89, scoreSuccesses: 6 }), 'good', 6).score).toBe(89)
+  })
+
+  it('同样的记忆状态，起点高的结果不会更低', () => {
+    const after = (score: number) => applyScoreOutcome(state({ score, scoreSuccesses: 3 }), 'good', 40).score
+    const results = Array.from({ length: 40 }, (_, i) => after(60 + i))
+    results.forEach((value, i) => expect(value).toBeGreaterThanOrEqual(results[i - 1] ?? 0))
   })
 })
 
+describe('applyScoreOutcome - 答错', () => {
+  it('错一次扣 10 分', () => {
+    expect(applyScoreOutcome(state({ score: 92, scoreSuccesses: 10 }), 'again', 4)).toMatchObject({ score: 82, wrongStreak: 1 })
+    expect(applyScoreOutcome(state({ score: 75, scoreSuccesses: 5 }), 'again', 4).score).toBe(65)
+  })
+
+  it('连续错两次拉回 60，之后继续往下扣', () => {
+    let current = state({ score: 92, scoreSuccesses: 12 })
+    const scores = [1, 2, 3].map(() => (current = applyScoreOutcome(current, 'again', 2)).score)
+    expect(scores).toEqual([82, 60, 50])
+  })
+
+  it('已经低于 60 时连错继续下降', () => {
+    expect(applyAll(state({ score: 55, scoreSuccesses: 4 }), ['again', 'again']).score).toBe(35)
+  })
+
+  it('错一次再对一次不会立刻回到原分', () => {
+    const wrong = applyScoreOutcome(state({ score: 92, scoreSuccesses: 10 }), 'again', 4)
+    expect(applyScoreOutcome(wrong, 'good', 6)).toMatchObject({ score: 82, wrongStreak: 0 })
+  })
+})
 describe('nextDailyScore - 今日分', () => {
   it('当天第一次答对 60，之后每次 +10，上限 100', () => {
     let score = nextDailyScore(0, true, 0)
@@ -151,7 +117,23 @@ describe('分数标签', () => {
   })
 })
 
-describe('拼读分与综合分', () => {
+describe('认读封顶 90', () => {
+  it('认读和拼写用各自的上限', () => {
+    expect([laneMax('reading'), laneMax('listening'), laneMax('writing'), laneMax('dictation')]).toEqual([90, 90, 99, 99])
+  })
+
+  it('认读练得再久也停在 90，答错从 90 往下扣', () => {
+    const top = applyScoreOutcome(state({ score: 85, scoreSuccesses: 4 }), 'good', 3650, RECOGNIZE_MAX)
+    expect(top.score).toBe(90)
+    expect(applyScoreOutcome(top, 'again', 4, RECOGNIZE_MAX).score).toBe(80)
+    expect(applyScoreOutcome(state({ score: 99, scoreSuccesses: 9 }), 'again', 4, RECOGNIZE_MAX).score).toBe(80)
+  })
+})
+
+describe('拼读分与总分', () => {
+  const total = (parts: Parameters<typeof composeWordScore>[0]) => composeWordScore(parts).overall
+  const seen = (score: number) => ({ score, practiced: true })
+
   it('跟写权重 0.3、自测 0.7、默写/听写 1.0', () => {
     expect(typingCompositeScore({ follow: 90 })).toBe(27)
     expect(typingCompositeScore({ self: 90 })).toBe(63)
@@ -160,75 +142,37 @@ describe('拼读分与综合分', () => {
     expect(typingCompositeScore({ follow: 90, recall: 95 })).toBe(95)
   })
 
-  it('拼读推算认读的封顶是 85', () => {
-    expect(recognizeFromTypingScore(0)).toBe(0)
-    expect(recognizeFromTypingScore(60)).toBe(52)
-    expect(recognizeFromTypingScore(99)).toBe(85)
-    expect(recognizeFromTypingScore(120)).toBe(85)
+  it('总分 = 认读分（最高 90）+ 拼写加分（最高 10）', () => {
+    expect([0, 60, 80, 99].map(spellingBonus)).toEqual([0, 6, 8, 10])
+    expect(total({ reading: seen(60) })).toBe(60)
+    expect(total({ reading: seen(90) })).toBe(90)
+    expect(total({ reading: seen(60), typing: { dictation: 60, practiced: true } })).toBe(66)
+    expect(total({ reading: seen(90), typing: { recall: 99, practiced: true } })).toBe(100)
+    expect(total({ listening: seen(80), writing: seen(80) })).toBe(88)
+    expect(total({})).toBe(0)
   })
 
-  it('认读不能被认读或拼读以外的东西带动拼读', () => {
-    const breakdown = composeWordScore({
-      reading: { score: 99, practiced: true },
-      listening: { score: 90, practiced: true },
-      typing: { recall: 0, follow: 0, self: 0, dictation: 0, practiced: false }
-    })
-    expect(breakdown.typing).toBe(0)
-    expect(breakdown.writePracticed).toBe(false)
-    expect(breakdown.overall).toBe(Math.round(99 * 0.4))
+  it('跟写是照着打，认读最多带到 40', () => {
+    expect(composeWordScore({ typing: { follow: 60, practiced: true } })).toMatchObject({ recognize: 40, overall: 42 })
+    expect(composeWordScore({ reading: seen(70), typing: { follow: 99, practiced: true } })).toMatchObject({ recognize: 70, overall: 73 })
   })
 
-  it('拼读可以带动认读，综合分按 60% 拼写 + 40% 认读', () => {
-    const breakdown = composeWordScore({
-      typing: { recall: 99, practiced: true }
-    })
-    expect(breakdown.typing).toBe(99)
-    expect(breakdown.recognize).toBe(85)
-    expect(breakdown.overall).toBe(Math.round(99 * 0.6 + 85 * 0.4))
+  it('拼错过、还没拼对的词不带出认读分', () => {
+    expect(composeWordScore({ typing: { follow: 0, dictation: 0, practiced: true } })).toMatchObject({ recognize: 0, overall: 0, recognizePracticed: false })
   })
 
-  it('固定按拼写 60% + 认读 40% 合成，没练的一项按 0', () => {
-    expect(composeWordScore({
-      reading: { score: 90, practiced: true },
-      typing: { dictation: 80, practiced: true }
-    }).overall).toBe(Math.round(80 * 0.6 + 90 * 0.4))
-
-    expect(composeWordScore({
-      reading: { score: 70, practiced: true }
-    }).overall).toBe(28)
-
-    expect(composeWordScore({
-      writing: { score: 90, practiced: true }
-    }).overall).toBe(54)
-
-    expect(composeWordScore({
-      typing: { recall: 85, practiced: true }
-    }).overall).toBe(Math.round(85 * 0.6 + recognizeFromTypingScore(85) * 0.4))
-
-    expect(composeWordScore({}).overall).toBe(0)
+  it('只有默写、听写、闪记拼对才说明认得', () => {
+    expect(recalledInTyping({ follow: { correct: 3 } })).toBe(false)
+    expect(recalledInTyping({ dictation: { correct: 0 } })).toBe(false)
+    for (const mode of ['self', 'recall', 'dictation']) expect(recalledInTyping({ [mode]: { correct: 1 } })).toBe(true)
   })
 
-  it('认读 90 的词再练任何拼读模式，综合分只升不降', () => {
-    const reading = { score: 90, practiced: true }
-    const before = composeWordScore({ reading }).overall
-    expect(before).toBe(36)
-
+  it('认读 90 的词再练任何拼读模式，总分只升不降', () => {
+    const reading = seen(90)
     for (const mode of ['follow', 'self', 'recall', 'dictation'] as const) {
       for (const score of [0, 60, 99]) {
-        const after = composeWordScore({ reading, typing: { [mode]: score, practiced: true } }).overall
-        expect(after).toBeGreaterThanOrEqual(before)
+        expect(total({ reading, typing: { [mode]: score, practiced: true } })).toBeGreaterThanOrEqual(90)
       }
     }
-    expect(composeWordScore({ reading, typing: { follow: 60, practiced: true } }).overall).toBe(47)
-    expect(composeWordScore({ reading, typing: { dictation: 60, practiced: true } }).overall).toBe(72)
-  })
-
-  it('拼读满分也不能把认读推到 90', () => {
-    const breakdown = composeWordScore({
-      listening: { score: 90, practiced: true },
-      typing: { recall: 99, practiced: true }
-    })
-    expect(breakdown.recognize).toBe(90)
-    expect(breakdown.overall).toBe(Math.round(99 * 0.6 + 90 * 0.4))
   })
 })

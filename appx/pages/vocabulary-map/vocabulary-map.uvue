@@ -112,7 +112,14 @@
               <text v-if="hasPhonetics(word)" class="word-phonetic">{{ formatPhonetics(word) }}</text>
               <text class="word-meaning">{{ word.meaning }}</text>
             </view>
-            <text :class="['word-score', scoreClass(word)]">{{ scoreText(word) }}</text>
+            <view class="word-side">
+              <text v-if="word.scorePracticed && word.dueInDays != null" :class="['word-next', isWordDue(word) ? 'is-due' : '']">{{ nextSeenText(word.dueInDays, '该复习了') }}</text>
+              <view :class="['ring', word.scorePracticed ? '' : 'is-empty']" :style="ringStyle(word)">
+                <view class="ring-hole">
+                  <text class="ring-num">{{ scoreText(word) }}</text>
+                </view>
+              </view>
+            </view>
           </view>
         </view>
 
@@ -142,24 +149,19 @@
         </view>
         <view class="sheet-scores">
           <view class="sheet-score">
-            <text :class="['sheet-score-num', scoreClass(activeWord)]">{{ scoreText(activeWord) }}</text>
-            <text class="sheet-score-label">分数</text>
+            <view :class="['ring', 'ring-lg', activeWord.scorePracticed ? '' : 'is-empty']" :style="ringStyle(activeWord)">
+              <view class="ring-hole ring-hole-lg">
+                <text class="sheet-score-num">{{ scoreText(activeWord) }}</text>
+              </view>
+            </view>
+            <text :class="['sheet-score-label', isWordDue(activeWord) ? 'is-due' : '']">掌握分{{ activeWord.dueInDays == null ? '' : ' · ' + nextSeenText(activeWord.dueInDays, '该复习了') }}</text>
           </view>
           <view class="sheet-score">
-            <text class="sheet-score-num">{{ todayText(activeWord) }}</text>
+            <text class="sheet-score-num today">{{ todayText(activeWord) }}</text>
             <text class="sheet-score-label">今日</text>
           </view>
         </view>
-        <view class="sheet-skills">
-          <view class="sheet-skill">
-            <text class="sheet-skill-num">{{ skillText(activeWord, activeWord.recognizeScore) }}</text>
-            <text class="sheet-skill-label">认读</text>
-          </view>
-          <view class="sheet-skill">
-            <text class="sheet-skill-num">{{ skillText(activeWord, activeWord.writeScore) }}</text>
-            <text class="sheet-skill-label">拼写</text>
-          </view>
-        </view>
+        <text class="sheet-formula">{{ scoreFormula(activeWord) }}</text>
         <view v-if="hasEnrichment" class="sheet-extra">
           <view v-if="formGroups.length > 0" class="extra-block">
             <text class="extra-title">词形变化</text>
@@ -192,6 +194,8 @@ import { useUserStore } from '@/stores/user'
 import { useVocabularyStore } from '@/stores/vocabulary'
 import { vocabularyAPI } from '@/services/learning'
 import { requireEnglishStudent } from '@/utils/subject'
+import { nextSeenText } from '@/utils/round-report'
+import { isWordDue, ringStyle, scoreFormula } from '@/utils/word-ring'
 import { type MapWordEntry, type VocabularyMapData, type WordEnrichmentData } from '@/types/map'
 import { displayHeadword } from '@/utils/headword'
 import { formatPhonetics, hasPhonetics } from '@/utils/phonetic'
@@ -374,16 +378,6 @@ function scoreText(word: MapWordEntry): string {
   return word.scorePracticed ? String(word.score ?? 0) : '—'
 }
 
-function scoreClass(word: MapWordEntry): string {
-  if (!word.scorePracticed) return 'is-empty'
-  const score = word.score ?? 0
-  if (score >= 90) return 'is-mastered'
-  if (score >= 80) return 'is-proficient'
-  if (score >= 70) return 'is-familiar'
-  if (score >= 60) return 'is-understanding'
-  return 'is-weak'
-}
-
 async function goPage(next: number): Promise<void> {
   if (next < 1 || next > pageCount.value) return
   page.value = next
@@ -471,11 +465,6 @@ function closeWord(): void {
   enrichmentSeq += 1
   activeWord.value = null
   activeEnrichment.value = null
-}
-
-function skillText(word: MapWordEntry, value: number | null | undefined): string {
-  if (!word.scorePracticed) return '—'
-  return String(value ?? 0)
 }
 
 function todayText(word: MapWordEntry): string {
@@ -752,11 +741,6 @@ function errorMessage(error: unknown, fallback: string): string {
   color: var(--appx-text-2, #434b65);
 }
 
-.word-side {
-  align-items: flex-end;
-  margin-left: 8px;
-}
-
 .status-tag {
   font-size: 11px;
   padding: 2px 8px;
@@ -782,47 +766,67 @@ function errorMessage(error: unknown, fallback: string): string {
   color: var(--appx-text-3, #7a7d8a);
 }
 
-.word-score-row {
+.word-side {
   display: flex;
   flex-direction: row;
-  align-items: baseline;
-  justify-content: flex-end;
-  margin-bottom: 4px;
-}
-
-.word-score {
-  font-size: 16px;
-  font-weight: bold;
-  color: var(--appx-text-3, #7a7d8a);
+  align-items: center;
+  flex-shrink: 0;
   margin-left: 8px;
 }
 
-.word-score-label {
-  margin-left: 3px;
-  font-size: 10px;
+.word-next {
+  margin-right: 8px;
+  font-size: 11px;
   color: var(--appx-text-3, #7a7d8a);
 }
 
-.word-score.is-mastered {
-  color: var(--appx-success, #4f7a4a);
-}
-
-.word-score.is-proficient {
-  color: var(--appx-accent, #0f6e6a);
-}
-
-.word-score.is-familiar {
-  color: var(--appx-warning, #8a6a1f);
-}
-
-.word-score.is-understanding {
-  color: var(--appx-warning, #8a5a3a);
-}
-
-.word-score.is-weak {
+.word-next.is-due,
+.sheet-score-label.is-due {
   color: var(--appx-danger, #a34a3a);
+  font-weight: bold;
 }
 
+.ring {
+  width: 44px;
+  height: 44px;
+  border-radius: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.ring.is-empty {
+  background-color: var(--appx-line, #f0eee9);
+}
+
+.ring-hole {
+  width: 36px;
+  height: 36px;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--appx-surface, #fffdf8);
+}
+
+.ring-num {
+  font-size: 14px;
+  font-weight: bold;
+  color: var(--appx-ink, #1a2035);
+}
+
+.ring-lg {
+  width: 72px;
+  height: 72px;
+  border-radius: 36px;
+}
+
+.ring-hole-lg {
+  width: 60px;
+  height: 60px;
+  border-radius: 30px;
+}
 .pager {
   display: flex;
   flex-direction: row;
@@ -932,66 +936,35 @@ function errorMessage(error: unknown, fallback: string): string {
 }
 
 .sheet-score-num {
-  font-size: 28px;
+  font-size: 24px;
   font-weight: bold;
   line-height: 1.1;
-  color: var(--appx-text-3, #7a7d8a);
-}
-
-.sheet-score-num.is-mastered {
-  color: var(--appx-success, #4f7a4a);
-}
-
-.sheet-score-num.is-proficient {
-  color: var(--appx-accent, #0f6e6a);
-}
-
-.sheet-score-num.is-familiar {
-  color: var(--appx-warning, #8a6a1f);
-}
-
-.sheet-score-num.is-understanding {
-  color: var(--appx-warning, #8a5a3a);
-}
-
-.sheet-score-num.is-weak {
-  color: var(--appx-danger, #a34a3a);
-}
-
-.sheet-score-label {
-  margin-top: 2px;
-  font-size: 12px;
-  color: var(--appx-text-3, #7a7d8a);
-}
-
-.sheet-skills {
-  display: flex;
-  flex-direction: row;
-  margin-top: 12px;
-  background-color: var(--appx-main-bg, #f6f3ec);
-  border-radius: 12px;
-  padding: 10px 0;
-}
-
-.sheet-skill {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-
-.sheet-skill-num {
-  font-size: 18px;
-  font-weight: bold;
   color: var(--appx-ink, #1a2035);
 }
 
-.sheet-skill-label {
-  margin-top: 2px;
+.sheet-score-num.today {
+  height: 72px;
+  line-height: 72px;
+  font-size: 28px;
+  color: var(--appx-text-3, #7a7d8a);
+}
+
+.sheet-score-label {
+  margin-top: 4px;
   font-size: 12px;
   color: var(--appx-text-3, #7a7d8a);
 }
 
+.sheet-formula {
+  display: block;
+  margin-top: 12px;
+  padding: 10px;
+  text-align: center;
+  font-size: 14px;
+  color: var(--appx-ink, #1a2035);
+  background-color: var(--appx-main-bg, #f6f3ec);
+  border-radius: 12px;
+}
 .sheet-extra {
   margin-top: 12px;
   padding-top: 10px;
