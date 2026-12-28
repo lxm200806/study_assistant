@@ -1,11 +1,13 @@
 import { createHash, createHmac } from 'crypto'
-import { normalizeMainlandPhone } from './sms-code'
+import { normalizeMainlandPhone, SMS_TTL_MS } from './sms-code'
 
 const HOST = 'sms.tencentcloudapi.com'
 const SERVICE = 'sms'
 const ACTION = 'SendSms'
 const VERSION = '2021-01-11'
 const REGION = 'ap-guangzhou'
+/** 模板 {2} 的有效期（分钟），与验证码 TTL 一致。 */
+const TEMPLATE_VALID_MINUTES = Math.max(1, Math.round(SMS_TTL_MS / 60_000))
 
 export type TencentSmsConfig = {
   secretId: string
@@ -55,7 +57,8 @@ export async function sendTencentSms(phone: string, code: string): Promise<void>
     SmsSdkAppId: config.sdkAppId,
     SignName: config.signName,
     TemplateId: config.templateId,
-    TemplateParamSet: [code]
+    // 模板变量：{1} 验证码，{2} 有效期（分钟）。
+    TemplateParamSet: [code, String(TEMPLATE_VALID_MINUTES)]
   })
   const timestamp = Math.floor(Date.now() / 1000)
   const response = await fetch(`https://${HOST}`, {
