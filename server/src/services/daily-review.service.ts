@@ -15,7 +15,8 @@ import { gradeDailyReview } from './screening-logic'
 import { TYPING_MODE_ORDER } from './typing-logic'
 import { normalizeModeStats, withScoredModes, type ModeAttempt, type ModeStats } from './mode-stats'
 import { nextDailyScore } from './word-score'
-import { applyScoreForDailyRowInTx, refreshWordScoreInTx } from './word-score.service'
+import { applyScoreForDailyRowInTx, applyScoreForDailyRowsInTx, refreshWordScoreInTx } from './word-score.service'
+import { buildWordScoreRefreshSnapshot } from './word-score-logic'
 
 export type { ModeAttempt, ModeStats }
 
@@ -100,6 +101,67 @@ function mergeModeStats(
   return { ...flags, ...stats } as unknown as Prisma.InputJsonValue
 }
 
+async function writeDailyReviewAttemptInTx(
+  tx: Prisma.TransactionClient,
+  params: RecordDailyReviewParams,
+  existing: DailyWordReview | null
+): Promise<DailyWordReview> {
+  const now = params.now ?? new Date()
+  const date = todayKey(now)
+  const modeStats =
+    params.mode || params.allowRepeat !== undefined
+      ? withAllowRepeat(
+          params.mode
+            ? mergeModeStats(existing?.modeStats, params.mode, params.isCorrect)
+            : existing?.modeStats,
+          params.allowRepeat === true
+        )
+      : undefined
+
+  if (existing) {
+    // 当天记过分后又换了一种拼读方式：重新打开记分，只给新方式记。
+    const earlierModes = Object.keys(normalizeModeStats(existing.modeStats))
+    const reopen = params.mode != null && existing.scoreSettledAt != null && !earlierModes.includes(params.mode)
+    return tx.dailyWordReview.update({
+      where: {
+        learnerId_wordId_skill_date: {
+          learnerId: existing.learnerId,
+          wordId: existing.wordId,
+          skill: existing.skill,
+          date: existing.date
+        }
+      },
+      data: {
+        attempts: { increment: 1 },
+        ...(params.isCorrect ? { correctCount: { increment: 1 } } : {}),
+        lastCorrect: params.isCorrect,
+        dailyScore: nextDailyScore(existing.dailyScore, params.isCorrect, existing.correctCount),
+        // 结算按这个时间算，跟作答时间走，不用数据库自动生成的时间。
+        updatedAt: now,
+        ...(modeStats ? { modeStats: reopen ? withScoredModes(modeStats, earlierModes) : modeStats } : {}),
+        ...(reopen ? { scoreSettledAt: null } : {})
+      }
+    })
+  }
+
+  return tx.dailyWordReview.create({
+    data: {
+      learnerId: params.learnerId,
+      wordId: params.wordId,
+      skill: params.skill,
+      date,
+      attempts: 1,
+      correctCount: params.isCorrect ? 1 : 0,
+      firstTryCorrect: params.firstTryCorrect ?? params.isCorrect,
+      lastCorrect: params.isCorrect,
+      dailyScore: nextDailyScore(0, params.isCorrect, 0),
+      wasReview: params.hadPriorPractice,
+      updatedAt: now,
+      modeStats: modeStats ?? {}
+    }
+  })
+}
+
 /**
  * 记录一次作答。必须在调用方的 Serializable 事务内执行：
  * 同一词的每日行是「是否延迟 FSRS」和当天队列去重的唯一依据。
@@ -120,62 +182,40 @@ export async function recordDailyReviewAttemptInTx(
       }
     }
   })
-  const modeStats =
-    params.mode || params.allowRepeat !== undefined
-      ? withAllowRepeat(
-          params.mode
-            ? mergeModeStats(existing?.modeStats, params.mode, params.isCorrect)
-            : existing?.modeStats,
-          params.allowRepeat === true
-        )
-      : undefined
-
-  if (existing) {
-    // 当天记过分后又换了一种拼读方式：重新打开记分，只给新方式记。
-    const earlierModes = Object.keys(normalizeModeStats(existing.modeStats))
-    const reopen = params.mode != null && existing.scoreSettledAt != null && !earlierModes.includes(params.mode)
-    const updated = await tx.dailyWordReview.update({
-      where: {
-        learnerId_wordId_skill_date: {
-          learnerId: existing.learnerId,
-          wordId: existing.wordId,
-          skill: existing.skill,
-          date: existing.date
-        }
-      },
-      data: {
-        attempts: { increment: 1 },
-        ...(params.isCorrect ? { correctCount: { increment: 1 } } : {}),
-        lastCorrect: params.isCorrect,
-        dailyScore: nextDailyScore(existing.dailyScore, params.isCorrect, existing.correctCount),
-        // 结算按这个时间算，跟作答时间走，不用数据库自动生成的时间。
-        updatedAt: now,
-        ...(modeStats ? { modeStats: reopen ? withScoredModes(modeStats, earlierModes) : modeStats } : {}),
-        ...(reopen ? { scoreSettledAt: null } : {})
-      }
-    })
-    await refreshWordScoreInTx(tx, params.learnerId, params.wordId, now)
-    return updated
-  }
-
-  const created = await tx.dailyWordReview.create({
-    data: {
-      learnerId: params.learnerId,
-      wordId: params.wordId,
-      skill: params.skill,
-      date,
-      attempts: 1,
-      correctCount: params.isCorrect ? 1 : 0,
-      firstTryCorrect: params.firstTryCorrect ?? params.isCorrect,
-      lastCorrect: params.isCorrect,
-      dailyScore: nextDailyScore(0, params.isCorrect, 0),
-      wasReview: params.hadPriorPractice,
-      updatedAt: now,
-      modeStats: modeStats ?? {}
-    }
-  })
+  const daily = await writeDailyReviewAttemptInTx(tx, params, existing)
   await refreshWordScoreInTx(tx, params.learnerId, params.wordId, now)
-  return created
+  return daily
+}
+
+export interface DailyReviewAttemptPreload {
+  existing: DailyWordReview | null
+  /** 本次作答之前该词的技能统计（WordScore 刷新用）。 */
+  stats: Array<{ type: string; score: number; practiceCount: number }>
+  typingStats: Array<{ mode: string; score: number; practiceCount: number }>
+  /** 今天该词已有的日聚合行。 */
+  todayRows: DailyWordReview[]
+}
+
+/**
+ * 与 recordDailyReviewAttemptInTx 结果一致，但用调用方预先读好的词级数据刷新 WordScore，
+ * 避免在事务里为同一词重复查询技能/拼读/当日行（答题热路径用）。
+ */
+export async function recordDailyReviewAttemptWithSnapshotInTx(
+  tx: Prisma.TransactionClient,
+  params: RecordDailyReviewParams,
+  preload: DailyReviewAttemptPreload
+): Promise<DailyWordReview> {
+  const now = params.now ?? new Date()
+  const today = todayKey(now)
+  const daily = await writeDailyReviewAttemptInTx(tx, params, preload.existing)
+  const todayRows = [...preload.todayRows.filter(row => row.skill !== daily.skill), daily]
+  const snapshot = buildWordScoreRefreshSnapshot(preload.stats, preload.typingStats, todayRows, today)
+  await tx.wordScore.upsert({
+    where: { learnerId_wordId: { learnerId: params.learnerId, wordId: params.wordId } },
+    create: { learnerId: params.learnerId, wordId: params.wordId, ...snapshot.data },
+    update: snapshot.data
+  })
+  return daily
 }
 
 /** 延迟结算期间返回给客户端的展示值：当前 FSRS 状态 + 当天未落库的计数。 */
@@ -410,12 +450,45 @@ export async function settleDailyReviewsInTx(
     },
     orderBy: [{ date: 'asc' }, { createdAt: 'asc' }]
   })
-  for (const row of scoreRows) {
-    if (row.date === today && settleOnlyFinished && !row.lastCorrect) continue
+  const pendingScoreRows = scoreRows.filter(
+    row => !(row.date === today && settleOnlyFinished && !row.lastCorrect)
+  )
+  // 认读类行批量算分（一次查询 + 批量刷新）；拼读行涉及认读记分等，放在后面逐行处理，保证最终词分含两边结果。
+  await applyScoreForDailyRowsInTx(
+    tx,
+    pendingScoreRows.filter(row => row.skill !== 'typing'),
+    now
+  )
+  for (const row of pendingScoreRows.filter(row => row.skill === 'typing')) {
     await applyScoreForDailyRowInTx(tx, row, now)
   }
 
   return settled
+}
+
+/**
+ * 与 settleDailyReviewsInTx 的筛选条件保持一致：会真正被结算的行
+ * （待落 FSRS 的 Review 行，或待落分的行，且满足今日/已完成过滤）。
+ */
+function pendingSettlementWhere(
+  learnerId: string,
+  options: SettleDailyReviewsOptions,
+  today: string
+): Prisma.DailyWordReviewWhereInput {
+  const includeToday = options.includeToday !== false
+  const settleOnlyFinished = options.settleOnlyFinished !== false
+  const and: Prisma.DailyWordReviewWhereInput[] = [
+    { OR: [{ wasReview: true, settledAt: null }, { scoreSettledAt: null }] }
+  ]
+  if (options.skill) and.push({ skill: options.skill })
+  if (options.wordIds?.length) and.push({ wordId: { in: options.wordIds } })
+  if (settleOnlyFinished && includeToday) {
+    // 今天还没改对的行留到当天补救，不算待结算。
+    and.push({ OR: [{ date: { lt: today } }, { date: today, lastCorrect: true }] })
+  } else {
+    and.push({ date: includeToday ? { lte: today } : { lt: today } })
+  }
+  return { learnerId, AND: and }
 }
 
 export async function settleDailyReviews(
@@ -423,6 +496,14 @@ export async function settleDailyReviews(
   options: SettleDailyReviewsOptions = {}
 ): Promise<number> {
   if (options.wordIds && options.wordIds.length === 0) return 0
+  // 取词/队列加载时每次都开 Serializable 事务很贵；先用一次只读查询确认没有待结算行，
+  // 没有就直接跳过事务（绝大多数取词都走这条路径）。
+  const now = options.now ?? new Date()
+  const pending = await prisma.dailyWordReview.findFirst({
+    where: pendingSettlementWhere(learnerId, options, todayKey(now)),
+    select: { learnerId: true }
+  })
+  if (!pending) return 0
   return runSerializable(tx => settleDailyReviewsInTx(tx, learnerId, options))
 }
 
@@ -472,4 +553,40 @@ export async function getTodayDailyReviews(
       updatedAt: true
     }
   })
+}
+
+/**
+ * 一次查询同时得到：当天该技能的日聚合行（按词过滤）和当天新词数（新词上限用）。
+ * 取词/队列加载两条用途都共享这份数据，比 count + findMany 两次查询少一次库往返。
+ */
+export async function loadTodayDailyOverview(
+  learnerId: string,
+  skill: DailyReviewSkill | undefined,
+  wordIds: string[],
+  now: Date = new Date()
+) {
+  const rows = await prisma.dailyWordReview.findMany({
+    where: {
+      learnerId,
+      date: todayKey(now),
+      ...(skill ? { skill } : {})
+    },
+    select: {
+      wordId: true,
+      skill: true,
+      firstTryCorrect: true,
+      lastCorrect: true,
+      modeStats: true,
+      settledAt: true,
+      attempts: true,
+      correctCount: true,
+      updatedAt: true,
+      wasReview: true
+    }
+  })
+  const wanted = new Set(wordIds)
+  return {
+    rows: wanted.size ? rows.filter(row => wanted.has(row.wordId)) : [],
+    newWordsToday: rows.filter(row => !row.wasReview && row.settledAt == null).length
+  }
 }

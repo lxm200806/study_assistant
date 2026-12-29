@@ -191,6 +191,158 @@ export async function applyScoreForDailyRowInTx(
 }
 
 /**
+ * 批量结算认读类日聚合的分数（settleDailyReviewsInTx 用）：
+ * 一次查出涉及词的技能/拼读/日聚合，逐行算分后统一更新 scoreSettledAt，每个词只刷新一次 WordScore。
+ * 逐行串行时每个词要 3 次查询 + 1 次 upsert；拼读行涉及认读记分与逐模式记分，仍走 applyScoreForDailyRowInTx。
+ */
+export async function applyScoreForDailyRowsInTx(
+  tx: Tx,
+  rows: DailyWordReview[],
+  now: Date = new Date()
+): Promise<void> {
+  const pending = rows.filter(row => !row.scoreSettledAt && row.skill !== 'typing')
+  if (pending.length === 0) return
+  const learnerId = pending[0].learnerId
+  const wordIds = [...new Set(pending.map(row => row.wordId))]
+  const today = todayKey(now)
+  const dates = [...new Set([...pending.map(row => row.date), today])]
+
+  const [stats, typingStats, dailyRows] = await Promise.all([
+    tx.vocabularyStat.findMany({
+      where: { learnerId, wordId: { in: wordIds } },
+      select: {
+        wordId: true,
+        type: true,
+        practiceCount: true,
+        score: true,
+        scoreSuccesses: true,
+        wrongStreak: true
+      }
+    }),
+    tx.typingModeStat.findMany({
+      where: { learnerId, wordId: { in: wordIds } },
+      select: { wordId: true, mode: true, score: true, practiceCount: true }
+    }),
+    tx.dailyWordReview.findMany({
+      where: { learnerId, wordId: { in: wordIds }, date: { in: dates } }
+    })
+  ])
+
+  type StatRow = {
+    wordId: string
+    type: string
+    practiceCount: number
+    score: number
+    scoreSuccesses: number
+    wrongStreak: number
+  }
+  const statsByWord = new Map<string, StatRow[]>()
+  const statByKey = new Map<string, StatRow>()
+  for (const stat of stats) {
+    const row: StatRow = { ...stat }
+    statsByWord.set(stat.wordId, [...(statsByWord.get(stat.wordId) ?? []), row])
+    statByKey.set(`${stat.wordId}:${stat.type}`, row)
+  }
+  const typingByWord = new Map<string, Array<{ mode: string; score: number; practiceCount: number }>>()
+  for (const stat of typingStats) {
+    typingByWord.set(stat.wordId, [
+      ...(typingByWord.get(stat.wordId) ?? []),
+      { mode: stat.mode, score: stat.score, practiceCount: stat.practiceCount }
+    ])
+  }
+  const dailyByWord = new Map<string, DailyWordReview[]>()
+  for (const row of dailyRows) {
+    dailyByWord.set(row.wordId, [...(dailyByWord.get(row.wordId) ?? []), row])
+  }
+
+  const opsByKey = new Map<
+    string,
+    { wordId: string; type: string; data: ReturnType<typeof nextScoreColumns> }
+  >()
+
+  for (const row of pending) {
+    const outcome = gradeDailyReview(row.firstTryCorrect, row.lastCorrect).name
+    const typingRow = RECOGNIZE_SKILLS.includes(row.skill)
+      ? (dailyByWord.get(row.wordId) ?? []).find(r => r.skill === 'typing' && r.date === row.date)
+      : undefined
+    // 与 creditedByTypingInTx 一致：拼读当天已经给认读记过分时，认读不再重复涨。
+    if (outcome !== 'again' && hasRecognizedCredit(typingRow?.modeStats)) continue
+    const key = `${row.wordId}:${row.skill}`
+    const existing = statByKey.get(key)
+    const data = nextScoreColumns(scoreStateOf(existing), outcome, row.correctCount, activityWeight(row.skill))
+    if (existing) {
+      existing.score = data.score
+      existing.scoreSuccesses = data.scoreSuccesses
+      existing.wrongStreak = data.wrongStreak
+    } else {
+      const created: StatRow = { wordId: row.wordId, type: row.skill, practiceCount: 0, ...data }
+      statsByWord.set(row.wordId, [...(statsByWord.get(row.wordId) ?? []), created])
+      statByKey.set(key, created)
+    }
+    // 同一 word×skill 若有多天待结算行，后面的 data 已包含前面累加后的状态，只保留最后一条。
+    opsByKey.set(key, { wordId: row.wordId, type: row.skill, data })
+  }
+
+  const ops = [...opsByKey.values()]
+  if (ops.length > 0) {
+    const statValues = ops.map(
+      op =>
+        Prisma.sql`(${learnerId}, ${op.wordId}, ${op.type}, ${op.data.score}, ${op.data.scoreSuccesses}, ${op.data.wrongStreak})`
+    )
+    // 一条语句批量 upsert 分数列：更新只改分数字段；新建时其它列走表默认值，与逐条 create 等价。
+    await tx.$executeRaw(Prisma.sql`
+      INSERT INTO "zy_usr_vocabulary_stat" ("learner_id", "word_id", "type", "score", "score_successes", "wrong_streak")
+      VALUES ${Prisma.join(statValues)}
+      ON CONFLICT ("learner_id", "word_id", "type") DO UPDATE SET
+        "score" = EXCLUDED."score",
+        "score_successes" = EXCLUDED."score_successes",
+        "wrong_streak" = EXCLUDED."wrong_streak"
+    `)
+  }
+
+  await tx.dailyWordReview.updateMany({
+    where: {
+      learnerId,
+      scoreSettledAt: null,
+      OR: pending.map(row => ({ wordId: row.wordId, skill: row.skill, date: row.date }))
+    },
+    data: { scoreSettledAt: now }
+  })
+
+  const scoreSnapshots = wordIds.map(wordId => {
+    const todayRows = (dailyByWord.get(wordId) ?? []).filter(row => row.date === today)
+    return {
+      wordId,
+      data: buildWordScoreRefreshSnapshot(
+        statsByWord.get(wordId) ?? [],
+        typingByWord.get(wordId) ?? [],
+        todayRows,
+        today
+      ).data
+    }
+  })
+  if (scoreSnapshots.length > 0) {
+    const scoreValues = scoreSnapshots.map(
+      snap =>
+        Prisma.sql`(${learnerId}, ${snap.wordId}, ${snap.data.score}, ${snap.data.recognizeScore}, ${snap.data.writeScore}, ${snap.data.typingScore}, ${snap.data.todayScore}, ${snap.data.todayDate}, ${snap.data.practiced}, NOW())`
+    )
+    await tx.$executeRaw(Prisma.sql`
+      INSERT INTO "zy_usr_word_score" ("learner_id", "word_id", "score", "recognize_score", "write_score", "typing_score", "today_score", "today_date", "practiced", "updated_at")
+      VALUES ${Prisma.join(scoreValues)}
+      ON CONFLICT ("learner_id", "word_id") DO UPDATE SET
+        "score" = EXCLUDED."score",
+        "recognize_score" = EXCLUDED."recognize_score",
+        "write_score" = EXCLUDED."write_score",
+        "typing_score" = EXCLUDED."typing_score",
+        "today_score" = EXCLUDED."today_score",
+        "today_date" = EXCLUDED."today_date",
+        "practiced" = EXCLUDED."practiced",
+        "updated_at" = EXCLUDED."updated_at"
+    `)
+  }
+}
+
+/**
  * 重新计算并缓存一个词的峰值：
  * - 词级峰值来自各技能 stat 的 score（每天结算一次，不随时间衰减）；
  * - 今日分来自当天的 daily_word_review.daily_score（按次更新）。

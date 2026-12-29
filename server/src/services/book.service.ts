@@ -287,10 +287,16 @@ function bookKindCounts(code: string, fallbackTotal: number): { singleWordCount:
 }
 
 type BooksResult = BookListRow[]
+type BookWithVocabulary = Prisma.BookGetPayload<{
+  include: { vocabulary: { include: { word: true } } }
+}>
 const booksCache = new TtlCache<string, BooksResult>(60_000)
+// 整本书的词表读一次要拼 1000+ 行，取词/取进度/拼读每次都读同一份，缓存后避免重复查库。
+const bookByCodeCache = new TtlCache<string, BookWithVocabulary>(60_000, 20)
 
 export function clearBooksCache(): void {
   booksCache.clear()
+  bookByCodeCache.clear()
 }
 
 export async function initBooks(onlyCodes?: string[], opts?: { force?: boolean }) {
@@ -378,8 +384,11 @@ export async function getBookMetaByCode(code: string) {
   }
 }
 
-export async function getBookByCode(code: string) {
-  return prisma.book.findUnique({
+export async function getBookByCode(code: string): Promise<BookWithVocabulary | null> {
+  const cached = bookByCodeCache.get(code)
+  if (cached) return cached
+
+  const book = await prisma.book.findUnique({
     where: { code },
     include: {
       vocabulary: {
@@ -390,6 +399,9 @@ export async function getBookByCode(code: string) {
       }
     }
   })
+  // 只缓存命中，避免书还没同步时的空结果被缓存。
+  if (book) bookByCodeCache.set(code, book)
+  return book
 }
 
 export async function getRandomWordsFromBook(bookCode: string, count: number = 10) {

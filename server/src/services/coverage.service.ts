@@ -16,8 +16,7 @@ import { loadCurriculumUnits } from '../data/vocabulary/curriculum-units'
 import { runSerializable } from '../prisma/tx'
 import { recordDailyStudyInTx } from './daily-study.service'
 import {
-  countNewWordsToday,
-  getTodayDailyReviews,
+  loadTodayDailyOverview,
   readAllowRepeat,
   sameDayRepeatRole,
   settleDailyReviews,
@@ -55,26 +54,20 @@ export interface BookProgressInfo {
   cyclePracticedCount: number
 }
 
-export async function getBookProgress(userId: string, bookCode: string): Promise<BookProgressInfo> {
-  const book = await getBookByCode(bookCode)
-  if (!book) {
-    throw new Error('Book not found')
-  }
-
-  const wordIds = book.vocabulary.map(bv => bv.wordId)
-  const stats = await loadUserWordStats(userId, wordIds)
-  const aggregated = aggregateBookWordStats(wordIds, stats)
-
+function buildProgressInfo(
+  bookCode: string,
+  vocabulary: Array<{ wordId: string; word: { word: string } }>,
+  aggregated: ReturnType<typeof aggregateBookWordStats>,
+  progress: { practicedWordIds: string[] } | null
+): BookProgressInfo {
+  const wordIds = vocabulary.map(bv => bv.wordId)
   const {
     singleWordCount,
     phraseCount,
     practicedCount,
     practicedSingleWordCount,
     practicedPhraseCount
-  } = summarizeBookProgress(book.vocabulary, aggregated)
-  const progress = await prisma.bookStudyProgress.findUnique({
-    where: { learnerId_bookId: { learnerId: userId, bookId: book.id } }
-  })
+  } = summarizeBookProgress(vocabulary, aggregated)
   const cycleSet = new Set(progress?.practicedWordIds || [])
   // 全局已练过的词视为本书也已覆盖，避免 KET→PET 重复「新学」
   for (const [wordId, mastery] of aggregated) {
@@ -94,6 +87,21 @@ export async function getBookProgress(userId: string, bookCode: string): Promise
     cycleRemaining: Math.max(0, wordIds.length - cyclePracticed),
     cyclePracticedCount: cyclePracticed
   }
+}
+
+export async function getBookProgress(userId: string, bookCode: string): Promise<BookProgressInfo> {
+  const book = await getBookByCode(bookCode)
+  if (!book) {
+    throw new Error('Book not found')
+  }
+
+  const wordIds = book.vocabulary.map(bv => bv.wordId)
+  const stats = await loadUserWordStats(userId, wordIds)
+  const aggregated = aggregateBookWordStats(wordIds, stats)
+  const progress = await prisma.bookStudyProgress.findUnique({
+    where: { learnerId_bookId: { learnerId: userId, bookId: book.id } }
+  })
+  return buildProgressInfo(bookCode, book.vocabulary, aggregated, progress)
 }
 
 async function loadUserWordStats(userId: string, wordIds: string[]): Promise<Map<string, WordStatEntry[]>> {
@@ -145,7 +153,7 @@ export async function getSessionWords(
     throw new Error('Book not found')
   }
 
-  const bookWordsAll = book.vocabulary.sort((a, b) => a.sortOrder - b.sortOrder)
+  const bookWordsAll = [...book.vocabulary].sort((a, b) => a.sortOrder - b.sortOrder)
   const unitId = (opts?.unitId || '').trim()
   const excludeSet = new Set((opts?.excludeIds || []).filter(Boolean))
 
@@ -223,20 +231,26 @@ export async function getSessionWords(
     practicedForType(statsMap.get(wordId) ?? [], trainingType)
   // 全局已练（同一技能）= 跨书已学过，覆盖/新学时视同本轮已勾选
   const coveredSet = buildCoveredSet(progress.practicedWordIds, aggregated, practicedByType)
+  // 没有主题过滤、也没有筛选跳过的词时，整本词表已在内存里，进度直接用上面的
+  // stats/aggregated 算，不再整本重查一遍统计。
+  const cachedProgressInfo =
+    !topic && skippedWordIds.size === 0
+      ? buildProgressInfo(bookCode, bookWordsAll, aggregated, progress)
+      : null
+  const loadProgressInfo = () => cachedProgressInfo ?? getBookProgress(userId, bookCode)
 
   if (mode === 'smart') {
     const dayKey = todayKey(now)
     const byId = new Map(bookWords.map(bv => [bv.wordId, bv]))
     // 答错：下一组必须再出现。熟悉且答对：当天不再出现。
     // 不熟悉但答对：可以再出现，不占必须名额。
-    const dailyRows = trainingType
-      ? await getTodayDailyReviews(
-          userId,
-          wordIds,
-          trainingType as DailyReviewSkill,
-          now
-        )
-      : []
+    const todayOverview = await loadTodayDailyOverview(
+      userId,
+      trainingType as DailyReviewSkill | undefined,
+      trainingType ? wordIds : [],
+      now
+    )
+    const dailyRows = todayOverview.rows
     const repeatRole = (row: (typeof dailyRows)[number]) =>
       sameDayRepeatRole(row.lastCorrect, readAllowRepeat(row.modeStats))
     const remedialWords = dailyRows
@@ -271,7 +285,7 @@ export async function getSessionWords(
     const remaining = Math.max(0, count - remedialWords.length)
     const { dailyNewRemaining, newLimitReached } = planDailyNew(candidates, {
       count: remaining,
-      learnedToday: await countNewWordsToday(userId, trainingType as DailyReviewSkill | undefined, now),
+      learnedToday: todayOverview.newWordsToday,
       extraNew: opts?.extraNew
     })
     const selectedIds = remaining
@@ -284,7 +298,7 @@ export async function getSessionWords(
         .filter((bv): bv is (typeof bookWords)[number] => !!bv)
     ].slice(0, count)
 
-    const progressInfo = await getBookProgress(userId, bookCode)
+    const progressInfo = await loadProgressInfo()
     return {
       words: selected.map(bv => ({
         ...formatBookWord(bv, { seed: `${userId}:${bv.wordId}:${todayKey(now)}`, rotate: true }),
@@ -320,7 +334,7 @@ export async function getSessionWords(
       scoreOf
     })
 
-    const progressInfo = await getBookProgress(userId, bookCode)
+    const progressInfo = await loadProgressInfo()
     return {
       words: selectedBookWords.map(bv => formatBookWord(bv, { seed: `${userId}:${bv.wordId}:${todayKey(now)}`, rotate: true })),
       progress: progressInfo,
@@ -338,7 +352,7 @@ export async function getSessionWords(
       scoreOf
     })
 
-    const progressInfo = await getBookProgress(userId, bookCode)
+    const progressInfo = await loadProgressInfo()
     return {
       words: selectedBookWords.map(bv => formatBookWord(bv, { seed: `${userId}:${bv.wordId}:${todayKey(now)}`, rotate: true })),
       progress: progressInfo,
@@ -356,7 +370,7 @@ export async function getSessionWords(
     scoreOf
   })
 
-  const progressInfo = await getBookProgress(userId, bookCode)
+  const progressInfo = await loadProgressInfo()
 
   return {
     words: selectedBookWords.map(bv => formatBookWord(bv, { seed: `${userId}:${bv.wordId}:${todayKey(now)}`, rotate: true })),
@@ -376,7 +390,8 @@ async function applyPracticedWords(
   tx: Prisma.TransactionClient,
   userId: string,
   bookId: string,
-  wordIds: string[]
+  wordIds: string[],
+  bookWordCount: number
 ): Promise<AppliedPractice> {
   const uniqueWordIds = [...new Set(wordIds)]
   const progress = await tx.bookStudyProgress.findUnique({
@@ -393,7 +408,6 @@ async function applyPracticedWords(
     return { newlyCovered, newWordIds, cycleReset: false }
   }
 
-  const bookWordCount = await tx.bookVocabulary.count({ where: { bookId } })
   const merged = [...new Set([...progress.practicedWordIds, ...uniqueWordIds])]
 
   if (merged.length >= bookWordCount) {
@@ -424,10 +438,14 @@ async function applyPracticedWords(
  * - 当日学习量只累加本次真正新增的词，重复提交同一批词不再重复计数。
  */
 export async function completeBookSession(userId: string, bookCode: string, wordIds: string[]) {
-  return runSerializable(async tx => {
-    const book = await tx.book.findUnique({ where: { code: bookCode }, select: { id: true } })
-    if (!book) throw new Error('Book not found')
+  // 书的 id 与词表长度（判断是否完成一轮）都从进程内缓存的词书拿，不在事务里再查。
+  const book = await getBookByCode(bookCode)
+  if (!book) throw new Error('Book not found')
+  const phraseByWordId = new Map(
+    book.vocabulary.map(bv => [bv.wordId, isPhraseWord(bv.word.word)] as const)
+  )
 
+  return runSerializable(async tx => {
     // 会话结束是 Review 词当天最后一次结算机会：把已改对/已完成的词各落一次 FSRS。
     await settleDailyReviewsInTx(tx, userId, {
       wordIds,
@@ -439,7 +457,8 @@ export async function completeBookSession(userId: string, bookCode: string, word
       tx,
       userId,
       book.id,
-      wordIds
+      wordIds,
+      book.vocabulary.length
     )
 
     if (newlyCovered === 0) {
@@ -455,14 +474,20 @@ export async function completeBookSession(userId: string, bookCode: string, word
       }
     }
 
-    const newRows = newWordIds.length
-      ? await tx.vocabulary.findMany({
-          where: { id: { in: newWordIds } },
-          select: { id: true, word: true }
-        })
-      : []
-    const phraseIds = new Set(newRows.filter(row => isPhraseWord(row.word)).map(row => row.id))
-    const newlyCoveredPhrases = newWordIds.filter(id => phraseIds.has(id)).length
+    let newlyCoveredPhrases: number
+    if (newWordIds.length && newWordIds.every(id => phraseByWordId.has(id))) {
+      // 全部词都在缓存的词表里：直接判断单词/短语，不再回库查 vocabulary。
+      newlyCoveredPhrases = newWordIds.filter(id => phraseByWordId.get(id)).length
+    } else {
+      const newRows = newWordIds.length
+        ? await tx.vocabulary.findMany({
+            where: { id: { in: newWordIds } },
+            select: { id: true, word: true }
+          })
+        : []
+      const phraseIds = new Set(newRows.filter(row => isPhraseWord(row.word)).map(row => row.id))
+      newlyCoveredPhrases = newWordIds.filter(id => phraseIds.has(id)).length
+    }
     const newlyCoveredWords = newlyCovered - newlyCoveredPhrases
 
     const log = await recordDailyStudyInTx(tx, userId, newlyCoveredWords, newlyCoveredPhrases)

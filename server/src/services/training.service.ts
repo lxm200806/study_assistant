@@ -11,9 +11,10 @@ import {
 } from './review-engine.service'
 import {
   deferredPracticeFields,
-  recordDailyReviewAttemptInTx,
+  recordDailyReviewAttemptWithSnapshotInTx,
   settledPracticeFields
 } from './daily-review.service'
+import { todayKey } from '../utils/date-key'
 
 export interface PracticeResult extends FsrsStatFields {
   wordId: string
@@ -54,26 +55,46 @@ export async function practice(userId: string, dto: PracticeDto): Promise<Practi
       return await prisma.$transaction(
         async tx => {
           const now = new Date()
-          const existingStat = await tx.vocabularyStat.findUnique({
-            where: {
-              learnerId_wordId_type: {
-                learnerId: userId,
-                wordId: dto.wordId,
-                type: dto.type
-              }
-            }
-          })
+          const today = todayKey(now)
+          // 一次读出该词的技能/拼读/当天日聚合：既判断是否已练过，也供作答后刷新词分缓存，
+          // 避免事务里同一份数据反复查库。
+          const [statRows, typingRows, todayRows] = await Promise.all([
+            tx.vocabularyStat.findMany({
+              where: { learnerId: userId, wordId: dto.wordId }
+            }),
+            tx.typingModeStat.findMany({
+              where: { learnerId: userId, wordId: dto.wordId },
+              select: { mode: true, score: true, practiceCount: true }
+            }),
+            tx.dailyWordReview.findMany({
+              where: { learnerId: userId, wordId: dto.wordId, date: today }
+            })
+          ])
+          const existingStat = statRows.find(row => row.type === dto.type) ?? null
 
-          const daily = await recordDailyReviewAttemptInTx(tx, {
-            learnerId: userId,
-            wordId: dto.wordId,
-            skill: dto.type,
-            isCorrect: dto.isCorrect,
-            hadPriorPractice: (existingStat?.practiceCount ?? 0) > 0,
-            allowRepeat:
-              typeof dto.familiar === 'boolean' ? dto.familiar === false && dto.isCorrect : undefined,
-            now
-          })
+          const daily = await recordDailyReviewAttemptWithSnapshotInTx(
+            tx,
+            {
+              learnerId: userId,
+              wordId: dto.wordId,
+              skill: dto.type,
+              isCorrect: dto.isCorrect,
+              hadPriorPractice: (existingStat?.practiceCount ?? 0) > 0,
+              allowRepeat:
+                typeof dto.familiar === 'boolean' ? dto.familiar === false && dto.isCorrect : undefined,
+              now
+            },
+            {
+              existing: todayRows.find(row => row.skill === dto.type) ?? null,
+              stats: statRows.map(row => ({
+                type: row.type,
+                score: row.score,
+                practiceCount: row.practiceCount
+              })),
+              typingStats: typingRows,
+              todayRows
+            }
+          )
 
           await tx.trainingRecord.create({
             data: {

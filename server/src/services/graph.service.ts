@@ -78,7 +78,7 @@ export async function getBookMap(userId: string, bookCode: string) {
     throw new Error('Book not found')
   }
 
-  const bookWords = book.vocabulary.sort((a, b) => a.sortOrder - b.sortOrder)
+  const bookWords = [...book.vocabulary].sort((a, b) => a.sortOrder - b.sortOrder)
   const wordIds = bookWords.map(bv => bv.wordId)
   const [statsMap, scoreMap] = await Promise.all([
     loadStatsMap(userId, wordIds),

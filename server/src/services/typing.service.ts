@@ -35,12 +35,12 @@ import { cardInputFrom, scheduleCard } from './typing-schedule'
 import { fsrsWriteFields } from './review-engine.service'
 import { pickSmartQueue, planDailyNew } from './smart-queue'
 import {
-  countNewWordsToday,
-  getTodayDailyReviews,
+  loadTodayDailyOverview,
   readAllowRepeat,
-  recordDailyReviewAttemptInTx,
+  recordDailyReviewAttemptWithSnapshotInTx,
   settleDailyReviews
 } from './daily-review.service'
+import { todayKey } from '../utils/date-key'
 
 
 export interface TypingWord {
@@ -278,7 +278,8 @@ export async function getTypingQueue(
     let ids: string[]
     let newLimitReached = false
     if (source === 'smart') {
-      const dailyRows = await getTodayDailyReviews(learnerId, wordIds, 'typing', new Date(now))
+      const todayOverview = await loadTodayDailyOverview(learnerId, 'typing', wordIds, new Date(now))
+      const dailyRows = todayOverview.rows
       const dayFlags = new Map(
         dailyRows.map(row => [row.wordId, typingDayFlags(row.lastCorrect, readAllowRepeat(row.modeStats))])
       )
@@ -300,7 +301,7 @@ export async function getTypingQueue(
       })
       const plan = planDailyNew(smartCandidates, {
         count: remaining,
-        learnedToday: await countNewWordsToday(learnerId, 'typing', new Date(now)),
+        learnedToday: todayOverview.newWordsToday,
         extraNew: options.extraNew
       })
       newLimitReached = plan.newLimitReached
@@ -424,30 +425,49 @@ export async function submitTypingAnswer(
   await requireWord(wordId)
   return runSerializable(async tx => {
     const now = new Date()
-    const existingStat = await tx.typingModeStat.findUnique({
-      where: { learnerId_wordId_mode: { learnerId, wordId, mode } }
-    })
+    const today = todayKey(now)
+    // 一次读出该词的拼读/技能/当天日聚合：既用于判断是否已练过，也供作答后刷新词分缓存。
+    const [typingRows, statRows, todayRows] = await Promise.all([
+      tx.typingModeStat.findMany({ where: { learnerId, wordId } }),
+      tx.vocabularyStat.findMany({ where: { learnerId, wordId } }),
+      tx.dailyWordReview.findMany({ where: { learnerId, wordId, date: today } })
+    ])
+    const existingStat = typingRows.find(row => row.mode === mode) ?? null
     const priorStat = existingStat
       ? null
-      : await tx.typingModeStat.findFirst({
-          where: { learnerId, wordId, mode: { not: mode }, practiceCount: { gt: 0 } },
-          orderBy: { reps: 'desc' }
-        })
-    const writingStat = await tx.vocabularyStat.findUnique({
-      where: { learnerId_wordId_type: { learnerId, wordId, type: 'writing' } }
-    })
-    const daily = await recordDailyReviewAttemptInTx(tx, {
-      learnerId,
-      wordId,
-      skill: 'typing',
-      isCorrect,
-      mode,
-      hadPriorPractice:
-        (existingStat?.practiceCount ?? 0) > 0 ||
-        (priorStat?.practiceCount ?? 0) > 0 ||
-        (writingStat?.practiceCount ?? 0) > 0,
-      now
-    })
+      : (typingRows
+          .filter(row => row.mode !== mode && row.practiceCount > 0)
+          .sort((a, b) => b.reps - a.reps)[0] ?? null)
+    const writingStat = statRows.find(row => row.type === 'writing') ?? null
+    const daily = await recordDailyReviewAttemptWithSnapshotInTx(
+      tx,
+      {
+        learnerId,
+        wordId,
+        skill: 'typing',
+        isCorrect,
+        mode,
+        hadPriorPractice:
+          (existingStat?.practiceCount ?? 0) > 0 ||
+          (priorStat?.practiceCount ?? 0) > 0 ||
+          (writingStat?.practiceCount ?? 0) > 0,
+        now
+      },
+      {
+        existing: todayRows.find(row => row.skill === 'typing') ?? null,
+        stats: statRows.map(row => ({
+          type: row.type,
+          score: row.score,
+          practiceCount: row.practiceCount
+        })),
+        typingStats: typingRows.map(row => ({
+          mode: row.mode,
+          score: row.score,
+          practiceCount: row.practiceCount
+        })),
+        todayRows
+      }
+    )
 
     const existing = await tx.learnerWordMark.findUnique({
       where: { learnerId_wordId: { learnerId, wordId } }
