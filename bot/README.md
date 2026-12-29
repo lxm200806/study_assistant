@@ -57,7 +57,20 @@ docker compose -f docker-compose.prod.yml --env-file .env.prod exec api \
 
 本地调试同理：`cd server && npm run seed:test-accounts -- --count 200 --password 'ZhiyuBot@2026' --class-group '官方群三群'`。
 
-## 2. 构建并运行机器人 Docker
+## 2. 发布机器人（线上，一条命令）
+
+机器人已作为 compose 服务 `bot` 放进 `docker-compose.prod.yml`，与其他镜像一样用发布脚本（开发机执行）：
+
+```bash
+./scripts/release/publish_bot.sh
+```
+
+- 打包 → 上传 → 运行三阶段与其它 `publish_*.sh` 一致，可加 `--stage build|upload|deploy`；只换机器人容器 `prod-zhiyu-bot`，不重启学员端、接口等其他容器。
+- 机器人走 compose 内网访问 `http://api:3004/api`，不对外暴露端口；进度和令牌在 `zhiyu_bot_data` 卷的 `/data/bot-state.json`（删卷等于所有账号重新从一年级开始）。
+- 需要覆盖时在服务器 `.env.prod` 加 `BOT_PASSWORD`（默认 `ZhiyuBot@2026`）、`BOT_API_BASE`（默认 `http://api:3004/api`）。
+- 日志：`docker logs -f prod-zhiyu-bot`（容器名前缀以服务器 `CONTAINER_PREFIX` 为准）。
+
+### 单独部署到其它服务器（不经 compose）
 
 ```bash
 docker build -t zhiyu-bot bot/
@@ -132,7 +145,7 @@ cd bot && npm test
 
 ## 注意
 
-- **登录限流**：服务端 `/api/auth/login` 默认 10 次 / 15 分钟 / IP，所有账号在同一出口 IP 下共享。机器人第一次启动会按 95 秒间隔排队登录 200 个账号（约 5 小时），登录后令牌持久化在状态文件里，之后靠 refresh 续期，不再重复登录。想加快首次登录可在服务端 `.env.prod` 调大 `RATE_LIMIT_AUTH_LOGIN_MAX`（例如 `200`）后重启 api。
+- **登录与刷新限流**：`/api/auth/login` 按 `IP+用户名` 分桶（每个账号 10 次 / 15 分钟），200 个账号互不影响；首次启动慢是因为机器人自己的排队间隔 `BOT_LOGIN_INTERVAL_MS`（默认 95 秒/个，200 个约 5.3 小时，登录后令牌持久化在状态文件，之后靠 refresh 续期）。想立刻登完：服务器 `.env.prod` 加 `BOT_LOGIN_INTERVAL_MS=1000` 并重新发布机器人。`/api/auth/refresh` 按 IP 计数（默认 60 次 / 15 分钟，200 个账号共享机器人容器 IP；access token 2 小时过期，集中刷新会大面积 429），建议同时加 `RATE_LIMIT_AUTH_REFRESH_MAX=300` 并重建 api 容器。
 - **测试账号是会员**：种子脚本把账号设为 `plan=premium`。免费账号每天 50 知豆、认读答错/默写听写答错会扣 10 知豆，用完就不能继续练；机器人是小白、答错多，会被知豆拦住，所以测试账号不扣知豆。
 - **全部词书免费**：免费版账号可用全部词书及认读/拼读权限，不需要额外开通词书。
 - 状态文件在 `/data/bot-state.json`（记得挂卷）；删掉它相当于所有账号重新从一年级开始。

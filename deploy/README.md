@@ -42,6 +42,7 @@ cli publish web --project appx
 ./scripts/release/publish_ops.sh           # 运维后台
 ./scripts/release/publish_www.sh           # 官网
 ./scripts/release/publish_gateway.sh       # 入口
+./scripts/release/publish_bot.sh           # 学习机器人（200 个测试账号定时学习）
 ./scripts/release/publish_data.sh          # 数据库 + Redis（很少需要）
 ./scripts/release/publish_all.sh        # 以上全部（首次 / 全量用这个）
 ```
@@ -95,6 +96,7 @@ REMOTE_HOST=192.168.31.99 ./scripts/release/publish_app_web_nobuild.sh
 | `prod-zhiyu-www` | 公司官网：首页、知语观己、定制开发。宿主机 `8089`（直连备用） |
 | `prod-zhiyu-db` | PostgreSQL 16 |
 | `prod-zhiyu-redis` | Redis |
+| `prod-zhiyu-bot` | 学习机器人（`bot/`）：200 个测试学生账号按天定时学习，只走内网访问 `api:3004`，状态存在 `zhiyu_bot_data` 卷 |
 
 域名访问通过 `gateway` 容器：它监听 `80/443`（`.env.prod` 可用 `HTTP_PORT`/`HTTPS_PORT` 覆盖），自动申请证书并按 Host 转发到内网 `web:80` / `www:80`。使用域名访问时，安全组/防火墙对外需放开 `80`、`443`；直连端口 `8088`、`8089` 可按需保留或关闭，`5081`/`5082` 只对内网放开。首次启动或 DNS/80/443 未通时 Caddy 申请证书会失败并重试，日志见 `docker logs prod-zhiyu-gateway`。`cdn` 图鉴在另一台机器。
 
@@ -104,7 +106,7 @@ REMOTE_HOST=192.168.31.99 ./scripts/release/publish_app_web_nobuild.sh
 |---|---|---|
 | Compose | `docker-compose.test.yml` | `docker-compose.prod.yml` |
 | Compose project | `zhiyu_test` | `zhiyu_prod` |
-| 容器名 | `test-zhiyu-db` | `prod-zhiyu-{gateway,www,web,api,admin-api,admin-web,ops-web,db,redis}` |
+| 容器名 | `test-zhiyu-db` | `prod-zhiyu-{gateway,www,web,api,admin-api,admin-web,ops-web,bot,db,redis}` |
 | 数据库容器端口 | `5433:5432`（`TEST_POSTGRES_PORT`） | 仅内网 `5432`，不映射宿主机 |
 | 其他端口 | API `3005`、APPX Web `8088`、管理后台 `5081`、运维后台 `5082`（宿主机进程） | 入口 `80`/`443`（域名 HTTPS）；直连备用 `8088`、`8089`；后台 `5081`/`5082`（仅内网）；API `3004`、Redis `6379` 仅内网 |
 | 数据库 volume | 自动前缀 `zhiyu_test_postgres_data` | 显式固定为 `zhiyu_postgres_data`、`zhiyu_caddy_data` 等 |

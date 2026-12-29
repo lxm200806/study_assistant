@@ -58,7 +58,7 @@ async function httpJson({ apiBase, method, path, token, body, timeoutMs = 30_000
   return payload
 }
 
-/** 登录节流门：服务端 authLogin 限 10 次 / 15 分钟 / IP，所有账号共享排队。 */
+/** 登录节流门：所有账号共享排队登录（服务端 authLogin 按 IP+用户名 分桶，10 次 / 15 分钟 / 账号）。 */
 export class LoginGate {
   constructor({ intervalMs = 95_000, state, onStateChange } = {}) {
     this.intervalMs = intervalMs

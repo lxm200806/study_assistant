@@ -41,7 +41,7 @@ export function loadConfig(env = process.env) {
     concurrency: Math.floor(num(env.BOT_CONCURRENCY, 16)),
     /** 节奏倍率：1 = 真实学生节奏；测试时可调小加快 */
     paceScale: num(env.BOT_PACE_SCALE, 1),
-    /** 登录节流：服务端 authLogin 限流 10 次 / 15 分钟 / IP */
+    /** 登录节流：所有账号排队登录的间隔（95 秒/个 ≈ 5.3 小时登完 200 个；可调小加速） */
     loginIntervalMs: num(env.BOT_LOGIN_INTERVAL_MS, 95_000, { allowZero: true }),
     tickMs: num(env.BOT_TICK_MS, 5_000),
     groups: groups.length > 0 ? groups : DEFAULT_GROUP_ORDER,

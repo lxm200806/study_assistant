@@ -110,6 +110,7 @@ publish_init() {
   OPS_WEB_TAG="${OPS_WEB_TAG:-zhiyu-ops-web:publish}"
   GATEWAY_TAG="${GATEWAY_TAG:-zhiyu-gateway:publish}"
   WWW_TAG="${WWW_TAG:-zhiyu-www:publish}"
+  BOT_TAG="${BOT_TAG:-zhiyu-bot:publish}"
   POSTGRES_IMAGE="${POSTGRES_IMAGE:-postgres:16-alpine}"
   REDIS_IMAGE="${REDIS_IMAGE:-redis:7-alpine}"
   WEB_DIR="appx/unpackage/dist/build/web"
@@ -225,6 +226,12 @@ publish_build_gateway() {
   docker build -f deploy/gateway/Dockerfile -t "$GATEWAY_TAG" .
 }
 
+publish_build_bot() {
+  [ "$STAGE_BUILD" = 1 ] || return 0
+  log "构建学习机器人镜像 $BOT_TAG"
+  docker build -f bot/Dockerfile -t "$BOT_TAG" bot
+}
+
 publish_prepare_api() { publish_build_api; publish_add api "$API_TAG"; }
 publish_prepare_admin_api() { publish_build_admin_api; publish_add admin-api "$ADMIN_API_TAG"; }
 publish_prepare_web() { publish_build_web; publish_add web "$WEB_TAG"; }
@@ -232,6 +239,7 @@ publish_prepare_admin_web() { publish_build_admin_web; publish_add admin-web "$A
 publish_prepare_ops() { publish_build_ops; publish_add ops-web "$OPS_WEB_TAG"; }
 publish_prepare_www() { publish_build_www; publish_add www "$WWW_TAG"; }
 publish_prepare_gateway() { publish_build_gateway; publish_add gateway "$GATEWAY_TAG"; }
+publish_prepare_bot() { publish_build_bot; publish_add bot "$BOT_TAG"; }
 publish_prepare_postgres() { publish_ensure_image "$POSTGRES_IMAGE"; publish_add postgres "$POSTGRES_IMAGE"; }
 publish_prepare_redis() { publish_ensure_image "$REDIS_IMAGE"; publish_add redis "$REDIS_IMAGE"; }
 
@@ -331,7 +339,7 @@ if [ "$DO_DEPLOY" = "1" ]; then
     deps="--no-deps"
   fi
   # shellcheck disable=SC2086
-  API_IMAGE="$API_TAG" ADMIN_API_IMAGE="$ADMIN_API_TAG" WEB_IMAGE="$WEB_TAG" ADMIN_WEB_IMAGE="$ADMIN_WEB_TAG" OPS_WEB_IMAGE="$OPS_WEB_TAG" GATEWAY_IMAGE="$GATEWAY_TAG" WWW_IMAGE="$WWW_TAG" \
+  API_IMAGE="$API_TAG" ADMIN_API_IMAGE="$ADMIN_API_TAG" WEB_IMAGE="$WEB_TAG" ADMIN_WEB_IMAGE="$ADMIN_WEB_TAG" OPS_WEB_IMAGE="$OPS_WEB_TAG" GATEWAY_IMAGE="$GATEWAY_TAG" WWW_IMAGE="$WWW_TAG" BOT_IMAGE="$BOT_TAG" \
     docker compose -f docker-compose.prod.yml --env-file .env.prod up -d --no-build --pull never $deps $SERVICES
 
   container_for() {
@@ -343,6 +351,7 @@ if [ "$DO_DEPLOY" = "1" ]; then
       ops-web) echo "${prefix}zhiyu-ops-web" ;;
       www) echo "${prefix}zhiyu-www" ;;
       gateway) echo "${prefix}zhiyu-gateway" ;;
+      bot) echo "${prefix}zhiyu-bot" ;;
       postgres) echo "${prefix}zhiyu-db" ;;
       redis) echo "${prefix}zhiyu-redis" ;;
       *) echo "" ;;
@@ -405,7 +414,7 @@ publish_remote_apply() {
 
   local script_b64 remote_cmd
   script_b64="$(publish_remote_script | base64 | tr -d '\r\n')"
-  remote_cmd="export SCRIPT_B64='$script_b64' DO_UPLOAD='$upload' DO_DEPLOY='$deploy' DIR='$REMOTE_DIR' ARCHIVE='$REMOTE_ARCHIVE' SERVICES='$PUBLISH_SERVICES' BACKUP='$PUBLISH_BACKUP' NO_DEPS='$PUBLISH_NO_DEPS' STAMP='$STAMP' API_TAG='$API_TAG' ADMIN_API_TAG='$ADMIN_API_TAG' WEB_TAG='$WEB_TAG' ADMIN_WEB_TAG='$ADMIN_WEB_TAG' OPS_WEB_TAG='$OPS_WEB_TAG' GATEWAY_TAG='$GATEWAY_TAG' WWW_TAG='$WWW_TAG' LEGACY_DB_CONTAINER='$LEGACY_DB_CONTAINER'; bash -c \"\$(printf %s \"\$SCRIPT_B64\" | base64 -d)\""
+  remote_cmd="export SCRIPT_B64='$script_b64' DO_UPLOAD='$upload' DO_DEPLOY='$deploy' DIR='$REMOTE_DIR' ARCHIVE='$REMOTE_ARCHIVE' SERVICES='$PUBLISH_SERVICES' BACKUP='$PUBLISH_BACKUP' NO_DEPS='$PUBLISH_NO_DEPS' STAMP='$STAMP' API_TAG='$API_TAG' ADMIN_API_TAG='$ADMIN_API_TAG' WEB_TAG='$WEB_TAG' ADMIN_WEB_TAG='$ADMIN_WEB_TAG' OPS_WEB_TAG='$OPS_WEB_TAG' GATEWAY_TAG='$GATEWAY_TAG' WWW_TAG='$WWW_TAG' BOT_TAG='$BOT_TAG' LEGACY_DB_CONTAINER='$LEGACY_DB_CONTAINER'; bash -c \"\$(printf %s \"\$SCRIPT_B64\" | base64 -d)\""
 
   if [ "$upload" = "1" ]; then
     local files=(logs/zhiyu-publish.tar docker-compose.prod.yml)

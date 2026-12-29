@@ -260,9 +260,39 @@ services:
     networks:
       - internal
 
+  # 学习机器人：200 个测试学生账号按天定时练习（见 bot/README.md）。
+  # 只走内网访问 api:3004，不对外暴露端口；进度/令牌存在 bot_data 卷。
+  bot:
+    build:
+      context: bot
+      dockerfile: Dockerfile
+    image: ${BOT_IMAGE:-zhiyu-bot:publish}
+    container_name: ${CONTAINER_PREFIX:-prod-}zhiyu-bot
+    restart: unless-stopped
+    environment:
+      API_BASE: ${BOT_API_BASE:-http://api:3004/api}
+      BOT_PASSWORD: ${BOT_PASSWORD:-ZhiyuBot@2026}
+      BOT_TIMEZONE: Asia/Shanghai
+      # 排队登录间隔：默认 95 秒/个（200 个约 5.3 小时）；调小（如 1000）可快速登完
+      BOT_LOGIN_INTERVAL_MS: ${BOT_LOGIN_INTERVAL_MS:-95000}
+    volumes:
+      - bot_data:/data
+    depends_on:
+      api:
+        condition: service_started
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    networks:
+      - internal
+
 volumes:
   postgres_data:
     name: ${PROD_POSTGRES_VOLUME:-zhiyu_postgres_data}
+  bot_data:
+    name: ${PROD_BOT_DATA_VOLUME:-zhiyu_bot_data}
   # 预渲染词典/例句资产；本地生成后用 docker cp 灌入这个卷
   audio_assets:
     name: ${PROD_AUDIO_ASSETS_VOLUME:-zhiyu_audio_assets}

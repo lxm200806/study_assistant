@@ -6,6 +6,7 @@
 #   ./scripts/release/publish_ops.sh               运维后台
 #   ./scripts/release/publish_www.sh               官网
 #   ./scripts/release/publish_gateway.sh           入口
+#   ./scripts/release/publish_bot.sh               学习机器人（测试账号定时学习）
 #   ./scripts/release/publish_data.sh              数据库 + Redis
 #
 # 全量发布前如需更新学员端网页，先执行 cli publish web --project appx
@@ -29,6 +30,7 @@ publish_prepare_admin_web
 publish_prepare_ops
 publish_prepare_www
 publish_prepare_gateway
+publish_prepare_bot
 publish_prepare_postgres
 publish_prepare_redis
 publish_ship
