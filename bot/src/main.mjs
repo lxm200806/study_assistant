@@ -133,7 +133,9 @@ async function recognitionRound(client, bookCode, config, rnd) {
   let correct = 0
   for (const word of words) {
     await sleep(Math.round(answerDelayMs(rnd) * config.paceScale))
-    const result = answerRecognition(client.account.words, word.id, client.profile, rnd)
+    const result = answerRecognition(client.account.words, word.id, client.profile, rnd, {
+      practiced: word.practiced === true
+    })
     if (result.isCorrect) correct++
     await client.api.practice(word.id, result.isCorrect, result.familiar)
     ids.push(word.id)
@@ -163,7 +165,7 @@ async function typingRound(client, bookCode, config, rnd) {
   let correct = 0
   for (const word of words) {
     await sleep(Math.round((3000 + rnd() * 6000) * config.paceScale))
-    const result = answerTyping(client.account.words, word.id, client.profile, rnd)
+    const result = answerTyping(client.account.words, word.id, client.profile, rnd, mode)
     if (result.isCorrect) correct++
     await client.api.typingAnswer(word.id, mode, result.isCorrect)
   }
