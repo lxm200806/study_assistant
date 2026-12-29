@@ -20,6 +20,7 @@
 import { execFile } from 'node:child_process'
 import { mkdir, writeFile } from 'node:fs/promises'
 import { dirname } from 'node:path'
+import { studyThroughput } from './throughput.mjs'
 
 const sleep = ms => new Promise(resolve => setTimeout(resolve, Math.max(0, ms)))
 
@@ -295,8 +296,13 @@ async function sleepInterruptible(ms, ctx, vu) {
 }
 
 async function vuRequestSafe(vu, ctx, method, path, body) {
-  const res = await vuRequest(vu, ctx, method, path, body)
-  return res
+  const request = vuRequest(vu, ctx, method, path, body)
+  ctx.inFlight.add(request)
+  try {
+    return await request
+  } finally {
+    ctx.inFlight.delete(request)
+  }
 }
 
 async function recognitionRound(vu, ctx) {
@@ -311,6 +317,7 @@ async function recognitionRound(vu, ctx) {
   let session = res.ok ? res.payload?.data : null
   if (!session || !Array.isArray(session.words) || session.words.length === 0) {
     // 当日新词额度用完：像页面「继续学新词」一样带 extraNew=1 再要一组
+    if (!(await waitActive(vu, ctx))) return
     res = await vuRequestSafe(
       vu,
       ctx,
@@ -329,15 +336,15 @@ async function recognitionRound(vu, ctx) {
     if (!(await waitActive(vu, ctx))) return
     await sleepInterruptible(randInt(2500, 5000) * ctx.config.thinkScale, ctx, vu)
     if (vu.index > ctx.activeCount || ctx.stopping) return
-    await vuRequestSafe(vu, ctx, 'POST', '/training/practice', {
+    const answer = await vuRequestSafe(vu, ctx, 'POST', '/training/practice', {
       wordId: word.id,
       type: 'reading',
       isCorrect: Math.random() < 0.85,
       familiar: Math.random() < 0.6
     })
-    ids.push(word.id)
+    if (answer.ok) ids.push(word.id)
   }
-  if (session.sessionToken && (await waitActive(vu, ctx))) {
+  if (ids.length && session.sessionToken && (await waitActive(vu, ctx))) {
     await vuRequestSafe(vu, ctx, 'POST', '/training/session/complete', {
       bookCode: vu.bookCode,
       wordIds: ids,
@@ -400,7 +407,7 @@ async function vuLoop(vu, ctx) {
 function createSampler(ctx) {
   const { ssh, sshKey, sampleMs } = ctx.config
   const samples = []
-  if (!ssh) return { samples, stop() {} }
+  if (!ssh) return { samples, sampleOnce() {}, stop() {} }
   const remote =
     "cat /proc/loadavg; echo ---; docker stats --no-stream --format '{{.Name}}|{{.CPUPerc}}|{{.MemUsage}}|{{.MemPerc}}'"
   const args = ['-o', 'BatchMode=yes', '-o', 'ConnectTimeout=6', '-o', 'StrictHostKeyChecking=accept-new']
@@ -409,7 +416,8 @@ function createSampler(ctx) {
   let busy = false
   let stopped = false
   const sampleOnce = () => {
-    if (busy || stopped) return
+    if (busy || stopped || ctx.stageIndex < 0) return
+    const stage = ctx.stageIndex
     busy = true
     execFile('ssh', args, { timeout: 10_000, windowsHide: true }, (error, stdout) => {
       busy = false
@@ -426,13 +434,13 @@ function createSampler(ctx) {
           memPct: Number(parts[3].replace('%', '')) || 0
         }
       }
-      samples.push({ at: Date.now(), stage: ctx.stageIndex, load1, containers })
+      samples.push({ at: Date.now(), stage, load1, containers })
     })
   }
-  sampleOnce()
   const timer = setInterval(sampleOnce, sampleMs)
   return {
     samples,
+    sampleOnce,
     stop() {
       stopped = true
       clearInterval(timer)
@@ -485,6 +493,9 @@ function printStageSummary(label, summary, server) {
   console.log(
     `请求 ${summary.requests}，吞吐 ${summary.rps.toFixed(1)} req/s，错误 ${summary.errors}（${(summary.errorRate * 100).toFixed(2)}%），持续 ${summary.seconds.toFixed(0)}s`
   )
+  const cost = summary.apiDbCpuMsPerAnswer
+  console.log(`成功答题 ${summary.answers}，${summary.answersPerSecond.toFixed(2)} 题/秒` +
+    (cost == null ? '' : `，API + DB 约 ${cost.toFixed(2)} CPU ms/题`))
   const keys = Object.keys(summary.endpoints)
   const width = Math.max(30, ...keys.map(key => key.length))
   console.log(
@@ -537,6 +548,7 @@ async function main() {
     activeCount: 0,
     stopping: false,
     stageIndex: -1,
+    inFlight: new Set(),
     stats: new Stats(),
     authStats: new Stats(),
     samples: []
@@ -570,16 +582,21 @@ async function main() {
       ctx.stageIndex = i
       ctx.activeCount = config.stages[i]
       ctx.stats.reset()
+      sampler.sampleOnce()
       console.log(`\n▶ 档位 ${i + 1}/${config.stages.length}：${config.stages[i]} 个学员同时在学，${config.stageSeconds}s…`)
       await sleep(config.stageSeconds * 1000)
+      // 截止时停止派发，已发出的请求仍归本档；耗时包括排空，避免尾部慢请求被漏报。
+      ctx.activeCount = 0
+      await Promise.allSettled(ctx.inFlight)
       const summary = ctx.stats.summary()
+      ctx.stageIndex = -1
       // 等最后一次采样落入本档
-      await sleep(Math.min(1200, config.sampleMs))
+      if (config.ssh) await sleep(Math.min(1200, config.sampleMs))
       const server = summarizeServer(sampler.samples, i)
+      Object.assign(summary, studyThroughput(summary, server))
       printStageSummary(`${config.stages[i]} 个学员同时在学`, summary, server)
       report.stages.push({ vus: config.stages[i], seconds: config.stageSeconds, ...summary, server })
       if (i < config.stages.length - 1 && config.stageGap > 0) {
-        ctx.activeCount = 0
         console.log(`（停 ${config.stageGap}s 后再升档）`)
         await sleep(config.stageGap * 1000)
       }
@@ -587,7 +604,7 @@ async function main() {
   } finally {
     ctx.stopping = true
     sampler.stop()
-    await Promise.race([Promise.allSettled(loops), sleep(15_000)])
+    await Promise.allSettled(loops)
   }
 
   if (config.report) {

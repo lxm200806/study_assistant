@@ -863,6 +863,63 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     }
   })
 
+  it('settles ten follow words in a bounded SQL batch, preserving scores across days and replays', async () => {
+    const db = new PrismaClient({
+      datasourceUrl: testUrl(TEST_BASE_URL, schema),
+      log: [{ level: 'query', emit: 'event' }]
+    })
+    let statements = 0
+    db.$on('query', event => {
+      if (/^(SELECT|INSERT|UPDATE|DELETE|WITH)\b/i.test(event.query.trim())) statements++
+    })
+    const { settleDailyReviewsInTx } = await import('../services/daily-review.service')
+    const owner = await db.user.create({ data: { username: 'batch-score-test', passwordHash: 'unused' } })
+    try {
+      const student = await db.learner.create({ data: { accountId: owner.id, name: 'batch' } })
+      const words = Array.from({ length: 10 }, (_, i) => `batch-follow-${i}`)
+      const wordIds = words.map(word => vocabularyContentId(word))
+      await db.vocabulary.createMany({ data: words.map((word, i) => ({ id: wordIds[i], word, meaning: word })) })
+      const now = new Date('2026-12-30T04:00:00Z')
+      const today = todayKey(now)
+      const keys = wordIds.map(wordId => ({ learnerId: student.id, wordId }))
+      await db.typingModeStat.createMany({
+        data: keys.map(key => ({ ...key, mode: 'follow', practiceCount: 1 }))
+      })
+      const rows = keys.map(key => ({
+        ...key, date: today, skill: 'typing', attempts: 1, correctCount: 1, lastCorrect: true,
+        firstTryCorrect: true, wasReview: false, dailyScore: 60, modeStats: { follow: { attempts: 1, correct: 1 } }
+      }))
+      await db.dailyWordReview.createMany({ data: rows })
+      const flush = () => db.$transaction(
+        tx => settleDailyReviewsInTx(tx, student.id, { wordIds, now }),
+        { isolationLevel: 'Serializable' }
+      )
+      statements = 0
+      await flush()
+      const batchStatements = statements
+      console.info(`follow × 10: ${batchStatements} SQL statements (excluding transaction control)`)
+      const where = { learnerId: student.id }
+      expect(await db.wordScore.count({ where: { ...where, score: 2, todayScore: 6 } })).toBe(10)
+      expect(await db.dailyWordReview.count({ where: { ...where, scoreSettledAt: now } })).toBe(10)
+      await flush()
+      expect(await db.typingModeStat.count({ where: { ...where, score: 18, scoreSuccesses: 1 } })).toBe(10)
+      await db.dailyWordReview.createMany({
+        data: [1, 2].map(days => ({ ...rows[0], date: addDaysToKey(today, days) }))
+      })
+      await db.$transaction(tx => settleDailyReviewsInTx(tx, student.id, {
+        wordIds, now: new Date(now.getTime() + 2 * 86400000)
+      }), { isolationLevel: 'Serializable' })
+      expect(await db.typingModeStat.findFirst({ where: keys[0] })).toMatchObject({
+        score: 24, scoreSuccesses: 3, practiceCount: 1
+      })
+      expect(batchStatements).toBeGreaterThan(0)
+      expect(batchStatements).toBeLessThanOrEqual(8)
+    } finally {
+      await db.user.delete({ where: { id: owner.id } })
+      await db.$disconnect()
+    }
+  })
+
   it('counts spelling from memory as recognition, once per day', async () => {
     const stamp = Date.now()
     const [word, other] = await Promise.all(

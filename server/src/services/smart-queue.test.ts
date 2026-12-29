@@ -21,6 +21,21 @@ function candidate(partial: Partial<SmartQueueCandidate> & Pick<SmartQueueCandid
 }
 
 describe('smart queue quotas', () => {
+  it('does not rank ineligible words; preserves due ties, recent errors and new-word fallback', () => {
+    const ignored = candidate({ id: 'familiar' })
+    Object.defineProperty(ignored, 'score', { get: () => { throw new Error('unnecessary ranking') } })
+    const pool = [
+      ignored,
+      candidate({ id: 'new-wrong', isNew: true, recentWrong: true, score: 99 }),
+      candidate({ id: 'wrong', recentWrong: true, score: 90 }),
+      candidate({ id: 'b', due: true, dueMs: 2 }),
+      candidate({ id: 'a', due: true, dueMs: 1 }),
+      candidate({ id: 'later', weak: true })
+    ]
+    expect(pickSmartQueue(pool, { count: 5, dailyNewRemaining: 0 })).toEqual(['wrong', 'a', 'b', 'later'])
+    expect(pickSmartQueue(pool, { count: 3, dailyNewRemaining: 1 })).toEqual(['a', 'b', 'new-wrong'])
+  })
+
   it('caps new words at 30% and keeps due/weak words at half or more', () => {
     const candidates = [
       ...Array.from({ length: 20 }, (_, i) => candidate({ id: `new-${i}`, order: i, isNew: true, score: 1000 - i })),

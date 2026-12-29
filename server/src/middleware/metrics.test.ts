@@ -10,6 +10,8 @@ describe('metrics', () => {
     expect(text).toContain('http_requests_total')
     expect(text).toContain('http_request_duration_ms_bucket')
     expect(text).toContain('process_uptime_seconds')
+    expect(text).toMatch(/node_event_loop_delay_p95_ms \d/)
+    expect(text).toMatch(/process_cpu_seconds_total \d/)
   })
 
   it('records request count and status', () => {

@@ -1,5 +1,6 @@
 import { Prisma } from '@prisma/client'
 import prisma from './client'
+import { timedStudyTx, type StudyOperation } from './tx-metrics'
 
 export function isRetryableTxError(error: unknown): boolean {
   const err = error as { code?: unknown; meta?: { code?: unknown } } | null
@@ -15,18 +16,28 @@ function sleep(ms: number): Promise<void> {
   return new Promise(resolve => setTimeout(resolve, ms))
 }
 
+/** 前台答题和交卷必须可靠提交。最多 6 次（退避合计 465–585ms），惰性结算不增加尝试。 */
+export function runStudyWrite<T>(
+  operation: Exclude<StudyOperation, 'settle'>,
+  fn: (tx: Prisma.TransactionClient) => Promise<T>
+): Promise<T> {
+  return runSerializable(fn, 6, operation)
+}
+
 /**
  * 以 Serializable 隔离级别运行事务，冲突时带退避与抖动重试（避免高并发下同时重试再次撞车）。
  * 用于「读-改-写」型统计，避免并发请求互相覆盖或重复累加。
  */
 export async function runSerializable<T>(
   fn: (tx: Prisma.TransactionClient) => Promise<T>,
-  attempts = 4
+  attempts = 4,
+  operation?: StudyOperation
 ): Promise<T> {
   let lastError: unknown
   for (let attempt = 0; attempt < attempts; attempt++) {
     try {
-      return await prisma.$transaction(fn, {
+      const work = operation ? timedStudyTx(operation, attempt > 0, fn) : fn
+      return await prisma.$transaction(work, {
         isolationLevel: Prisma.TransactionIsolationLevel.Serializable
       })
     } catch (error) {

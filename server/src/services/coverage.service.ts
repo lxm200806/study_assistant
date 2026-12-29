@@ -11,9 +11,9 @@ import {
 } from './mastery-aggregate.service'
 import { buildFsrsFieldsFromStat } from './review-engine.service'
 import { pickSmartQueue, planDailyNew } from './smart-queue'
-import { getBookByCode } from './book.service'
+import { getBookByCode, getBookWordIndex } from './book.service'
 import { loadCurriculumUnits } from '../data/vocabulary/curriculum-units'
-import { runSerializable } from '../prisma/tx'
+import { runStudyWrite } from '../prisma/tx'
 import { recordDailyStudyInTx } from './daily-study.service'
 import {
   hasPendingDailySettlement,
@@ -61,7 +61,7 @@ function buildProgressInfo(
   aggregated: ReturnType<typeof aggregateBookWordStats>,
   progress: { practicedWordIds: string[] } | null
 ): BookProgressInfo {
-  const wordIds = vocabulary.map(bv => bv.wordId)
+  const wordCount = vocabulary.length
   const {
     singleWordCount,
     phraseCount,
@@ -78,14 +78,14 @@ function buildProgressInfo(
 
   return {
     bookCode,
-    wordCount: wordIds.length,
+    wordCount,
     singleWordCount,
     phraseCount,
     practicedCount,
     practicedSingleWordCount,
     practicedPhraseCount,
-    coverageRate: wordIds.length > 0 ? Math.round((practicedCount / wordIds.length) * 100) : 0,
-    cycleRemaining: Math.max(0, wordIds.length - cyclePracticed),
+    coverageRate: wordCount > 0 ? Math.round((practicedCount / wordCount) * 100) : 0,
+    cycleRemaining: Math.max(0, wordCount - cyclePracticed),
     cyclePracticedCount: cyclePracticed
   }
 }
@@ -96,7 +96,7 @@ export async function getBookProgress(userId: string, bookCode: string): Promise
     throw new Error('Book not found')
   }
 
-  const wordIds = book.vocabulary.map(bv => bv.wordId)
+  const { wordIds } = getBookWordIndex(book)
   const stats = await loadUserWordStats(userId, wordIds)
   const aggregated = aggregateBookWordStats(wordIds, stats)
   const progress = await prisma.bookStudyProgress.findUnique({
@@ -190,13 +190,14 @@ export async function getSessionWords(
     }
   }
 
+  const { wordIds, byId } = getBookWordIndex(book)
   const topicWords = topic
     ? bookWordsAll.filter(bv => bv.word.topic === topic)
     : bookWordsAll
   const now = new Date()
   const settleOptions = {
     // 包含已跳过的词，避免它们的待结算行一直悬着。
-    wordIds: topicWords.map(bv => bv.wordId),
+    wordIds: topic ? topicWords.map(bv => bv.wordId) : wordIds,
     includeToday: true,
     settleOnlyFinished: true,
     now
@@ -218,8 +219,7 @@ export async function getSessionWords(
   // Screening marks known words as skipMastered; never schedule them again in
   // smart/coverage/weak/review queues.
   const skippedWordIds = new Set(skipMarks.map(mark => mark.wordId))
-  const bookWords = topicWords.filter(bv => !skippedWordIds.has(bv.wordId))
-  const wordIds = bookWords.map(bv => bv.wordId)
+  const bookWords = skipMarks.length ? topicWords.filter(bv => !skippedWordIds.has(bv.wordId)) : topicWords
   // 有待结算行时先把已完成/之前未结算的每日聚合落成 FSRS，再用最新状态选词。
   if (pendingSettle) {
     await settlePendingDailyReviews(userId, { ...settleOptions, maxTxAttempts: 2 })
@@ -234,7 +234,7 @@ export async function getSessionWords(
       ? loadTodayDailyOverview(
           userId,
           trainingType as DailyReviewSkill | undefined,
-          trainingType ? wordIds : [],
+          trainingType ? (topic || skipMarks.length ? new Set(bookWords.map(bv => bv.wordId)) : byId) : null,
           now
         )
       : Promise.resolve(null)
@@ -252,17 +252,11 @@ export async function getSessionWords(
     practicedForType(statsMap.get(wordId) ?? [], trainingType)
   // 全局已练（同一技能）= 跨书已学过，覆盖/新学时视同本轮已勾选
   const coveredSet = buildCoveredSet(progress.practicedWordIds, aggregated, practicedByType)
-  // 没有主题过滤、也没有筛选跳过的词时，整本词表已在内存里，进度直接用上面的
-  // stats/aggregated 算，不再整本重查一遍统计。
-  const cachedProgressInfo =
-    !topic && skippedWordIds.size === 0
-      ? buildProgressInfo(bookCode, bookWordsAll, aggregated, progress)
-      : null
-  const loadProgressInfo = () => cachedProgressInfo ?? getBookProgress(userId, bookCode)
+  // 进度按整书计算；主题和跳过标记只影响候选，不再为进度重查一次整书统计。
+  const progressInfo = buildProgressInfo(bookCode, bookWordsAll, aggregated, progress)
 
   if (mode === 'smart') {
     const dayKey = todayKey(now)
-    const byId = new Map(bookWords.map(bv => [bv.wordId, bv]))
     // 答错：下一组必须再出现。熟悉且答对：当天不再出现。
     // 不熟悉但答对：可以再出现，不占必须名额。
     const dailyRows = todayOverview?.rows ?? []
@@ -313,10 +307,9 @@ export async function getSessionWords(
         .filter((bv): bv is (typeof bookWords)[number] => !!bv)
     ].slice(0, count)
 
-    const progressInfo = await loadProgressInfo()
     return {
       words: selected.map(bv => ({
-        ...formatBookWord(bv, { seed: `${userId}:${bv.wordId}:${todayKey(now)}`, rotate: true }),
+        ...formatBookWord(bv, { seed: `${userId}:${bv.wordId}:${dayKey}`, rotate: true }),
         practiced: practicedByType(bv.wordId)
       })),
       progress: progressInfo,
@@ -349,7 +342,6 @@ export async function getSessionWords(
       scoreOf
     })
 
-    const progressInfo = await loadProgressInfo()
     return {
       words: selectedBookWords.map(bv => formatBookWord(bv, { seed: `${userId}:${bv.wordId}:${todayKey(now)}`, rotate: true })),
       progress: progressInfo,
@@ -367,7 +359,6 @@ export async function getSessionWords(
       scoreOf
     })
 
-    const progressInfo = await loadProgressInfo()
     return {
       words: selectedBookWords.map(bv => formatBookWord(bv, { seed: `${userId}:${bv.wordId}:${todayKey(now)}`, rotate: true })),
       progress: progressInfo,
@@ -384,8 +375,6 @@ export async function getSessionWords(
     isCovered: bv => coveredSet.has(bv.wordId),
     scoreOf
   })
-
-  const progressInfo = await loadProgressInfo()
 
   return {
     words: selectedBookWords.map(bv => formatBookWord(bv, { seed: `${userId}:${bv.wordId}:${todayKey(now)}`, rotate: true })),
@@ -456,11 +445,9 @@ export async function completeBookSession(userId: string, bookCode: string, word
   // 书的 id 与词表长度（判断是否完成一轮）都从进程内缓存的词书拿，不在事务里再查。
   const book = await getBookByCode(bookCode)
   if (!book) throw new Error('Book not found')
-  const phraseByWordId = new Map(
-    book.vocabulary.map(bv => [bv.wordId, isPhraseWord(bv.word.word)] as const)
-  )
+  const { byId } = getBookWordIndex(book)
 
-  return runSerializable(async tx => {
+  return runStudyWrite('complete', async tx => {
     // 会话结束是 Review 词当天最后一次结算机会：把已改对/已完成的词各落一次 FSRS。
     await settleDailyReviewsInTx(tx, userId, {
       wordIds,
@@ -490,9 +477,9 @@ export async function completeBookSession(userId: string, bookCode: string, word
     }
 
     let newlyCoveredPhrases: number
-    if (newWordIds.length && newWordIds.every(id => phraseByWordId.has(id))) {
+    if (newWordIds.length && newWordIds.every(id => byId.has(id))) {
       // 全部词都在缓存的词表里：直接判断单词/短语，不再回库查 vocabulary。
-      newlyCoveredPhrases = newWordIds.filter(id => phraseByWordId.get(id)).length
+      newlyCoveredPhrases = newWordIds.filter(id => isPhraseWord(byId.get(id)!.word.word)).length
     } else {
       const newRows = newWordIds.length
         ? await tx.vocabulary.findMany({

@@ -1,8 +1,8 @@
 import prisma from '../prisma/client'
 import { Prisma } from '@prisma/client'
-import { runSerializable } from '../prisma/tx'
+import { runSerializable, runStudyWrite } from '../prisma/tx'
 import { assertBookAccess } from './book-access.service'
-import { getBookByCode } from './book.service'
+import { getBookByCode, getBookWordIndex } from './book.service'
 import { recordDailyStudy } from './daily-study.service'
 import { formatBookWord, formatWordForClient } from '../utils/wordFormat'
 import type { WordExample } from '../data/vocabulary/types'
@@ -105,11 +105,10 @@ async function saveFlags(
 }
 
 async function requireWord(wordId: string) {
-  const word = await prisma.vocabulary.findUnique({ where: { id: wordId } })
+  const word = await prisma.vocabulary.findUnique({ where: { id: wordId }, select: { id: true } })
   if (!word) {
     throw new Error('WORD_NOT_FOUND')
   }
-  return word
 }
 
 interface LexicalSource {
@@ -244,7 +243,7 @@ export async function getTypingQueue(
   if (source === 'smart' || source === 'random') {
     const book = await getBookByCode(bookCode!)
     if (!book) throw new Error('Book not found')
-    const wordIds = book.vocabulary.map(link => link.wordId)
+    const { wordIds, byId: linkById } = getBookWordIndex(book)
     const settleNow = new Date()
     const settleOptions = {
       skill: 'typing' as const,
@@ -269,25 +268,16 @@ export async function getTypingQueue(
     // 第 2 轮并行：拼读统计 + 今日复习汇总。
     const [stats, todayOverview] = await Promise.all([
       prisma.typingModeStat.findMany({
-        where: { learnerId, wordId: { in: wordIds } }
+        where: { learnerId, wordId: { in: wordIds } },
+        select: { wordId: true, mode: true, lastReview: true, practiceCount: true, due: true, recentLapse: true }
       }),
       source === 'smart'
-        ? loadTodayDailyOverview(learnerId, 'typing', wordIds, settleNow)
+        ? loadTodayDailyOverview(learnerId, 'typing', linkById, settleNow)
         : Promise.resolve(null)
     ])
     const statById = mergeModeStats(stats)
     const markById = new Map(marks.map(mark => [mark.wordId, typingFlagsFrom(mark)]))
-    const linkById = new Map(book.vocabulary.map(link => [link.wordId, link]))
     const now = Date.now()
-    const candidates = book.vocabulary.map(link =>
-      typingCandidateFrom(
-        link.wordId,
-        link.sortOrder,
-        statById.get(link.wordId),
-        markById.get(link.wordId) || emptyTypingFlags(),
-        now
-      )
-    )
 
     let ids: string[]
     let newLimitReached = false
@@ -296,12 +286,10 @@ export async function getTypingQueue(
       const dayFlags = new Map(
         dailyRows.map(row => [row.wordId, typingDayFlags(row.lastCorrect, readAllowRepeat(row.modeStats))])
       )
-      const eligible = book.vocabulary.filter(link => !markById.get(link.wordId)?.skipMastered)
+      const eligible = marks.length ? book.vocabulary.filter(link => !markById.get(link.wordId)?.skipMastered) : book.vocabulary
       const { mustIds, excludedIds } = classifyTypingDayRows(dailyRows, dayFlags)
-      const remedialLinks = eligible
-        .filter(link => mustIds.has(link.wordId))
-        .sort((a, b) => a.sortOrder - b.sortOrder)
-        .slice(0, count)
+      // 缓存词表已按 sortOrder 升序。
+      const remedialLinks = mustIds.size ? eligible.filter(link => mustIds.has(link.wordId)).slice(0, count) : []
       const remaining = Math.max(0, count - remedialLinks.length)
       const smartCandidates = buildTypingSmartCandidates({
         eligible,
@@ -323,6 +311,11 @@ export async function getTypingQueue(
         : []
       ids = [...remedialLinks.map(link => link.wordId), ...picked].slice(0, count)
     } else {
+      const candidates = book.vocabulary.map(link =>
+        typingCandidateFrom(
+          link.wordId, link.sortOrder, statById.get(link.wordId), markById.get(link.wordId) || emptyTypingFlags(), now
+        )
+      )
       ids = pickQueueIds(candidates, source, count)
     }
 
@@ -436,13 +429,16 @@ export async function submitTypingAnswer(
   mode: TypingMode
 ) {
   await requireWord(wordId)
-  return runSerializable(async tx => {
+  return runStudyWrite('typing', async tx => {
     const now = new Date()
     const today = todayKey(now)
     // 一次读出该词的拼读/技能/当天日聚合：既用于判断是否已练过，也供作答后刷新词分缓存。
     const [typingRows, statRows, todayRows] = await Promise.all([
       tx.typingModeStat.findMany({ where: { learnerId, wordId } }),
-      tx.vocabularyStat.findMany({ where: { learnerId, wordId } }),
+      tx.vocabularyStat.findMany({
+        where: { learnerId, wordId },
+        select: { type: true, score: true, practiceCount: true }
+      }),
       tx.dailyWordReview.findMany({ where: { learnerId, wordId, date: today } })
     ])
     const existingStat = typingRows.find(row => row.mode === mode) ?? null
@@ -468,16 +464,8 @@ export async function submitTypingAnswer(
       },
       {
         existing: todayRows.find(row => row.skill === 'typing') ?? null,
-        stats: statRows.map(row => ({
-          type: row.type,
-          score: row.score,
-          practiceCount: row.practiceCount
-        })),
-        typingStats: typingRows.map(row => ({
-          mode: row.mode,
-          score: row.score,
-          practiceCount: row.practiceCount
-        })),
+        stats: statRows,
+        typingStats: typingRows,
         todayRows
       }
     )
@@ -489,7 +477,7 @@ export async function submitTypingAnswer(
       { inWrongBook: existing?.inWrongBook ?? false, wrongStreak: existing?.wrongStreak ?? 0 },
       isCorrect
     )
-    const flags = await saveFlags(tx, learnerId, wordId, {
+    const flags = {
       favorite: existing?.favorite ?? false,
       skipMastered: existing?.skipMastered ?? false,
       inWrongBook: wrongState.inWrongBook,
@@ -497,7 +485,9 @@ export async function submitTypingAnswer(
         ? (!isCorrect ? 'word' : (existing?.wrongSource || 'word'))
         : '',
       wrongStreak: wrongState.wrongStreak
-    })
+    }
+    // 查过且没有标记，答对不会产生标记；已有收藏仍按原规则更新排序时间。
+    if (existing || !isCorrect) await saveFlags(tx, learnerId, wordId, flags)
 
     // Review 词当天不逐次推进 FSRS，等每日结算按当天表现落一次；
     // 当天已经结算过（例如快速筛选）也不再改 FSRS。
@@ -530,11 +520,13 @@ export async function submitTypingAnswer(
     const schedule = fsrsWriteFields(review)
     if (existingStat) {
       await tx.typingModeStat.update({
+        select: { wordId: true },
         where: { learnerId_wordId_mode: { learnerId, wordId, mode } },
         data: schedule
       })
     } else {
       await tx.typingModeStat.create({
+        select: { wordId: true },
         data: { learnerId, wordId, mode, ...schedule }
       })
     }

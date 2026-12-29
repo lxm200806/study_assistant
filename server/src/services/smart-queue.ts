@@ -78,7 +78,10 @@ export function pickSmartQueue(candidates: SmartQueueCandidate[], options: Smart
   const weakTarget = Math.max(0, count - newQuota)
 
   const dueAt = (candidate: SmartQueueCandidate) => candidate.dueMs ?? Number.MAX_SAFE_INTEGER
-  const sorted = [...candidates].sort((a, b) => b.score - a.score || dueAt(a) - dueAt(b) || a.order - b.order)
+  // 先排除所有轮次都不会取的词。新词兼有 recentWrong 时仍受新词上限约束。
+  const sorted = candidates
+    .filter(c => c.isNew ? dailyNewRemaining > 0 : c.recentWrong ? wrongQuota > 0 : c.due || c.weak)
+    .sort((a, b) => b.score - a.score || dueAt(a) - dueAt(b) || a.order - b.order)
   const selected: SmartQueueCandidate[] = []
   const used = new Set<string>()
   let leeches = 0

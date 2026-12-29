@@ -298,6 +298,20 @@ const bookByCodeCache = new TtlCache<string, BookWithVocabulary>(60_000, 20)
 const bookAccessMetaCache = new TtlCache<string, BookAccessMeta>(60_000, 300)
 const bookLoadPromises = new Map<string, Promise<BookWithVocabulary | null>>()
 
+// 只索引静态词表。书被淘汰或重新同步后，对应索引随旧对象一起回收。
+type WordLink = BookWithVocabulary['vocabulary'][number]
+const bookIndexes = new WeakMap<BookWithVocabulary, { wordIds: string[]; byId: ReadonlyMap<string, WordLink> }>()
+
+export function getBookWordIndex(book: BookWithVocabulary) {
+  const cached = bookIndexes.get(book)
+  if (cached) return cached
+  const byId = new Map<string, WordLink>()
+  for (const link of book.vocabulary) byId.set(link.wordId, link)
+  const index = { wordIds: [...byId.keys()], byId }
+  bookIndexes.set(book, index)
+  return index
+}
+
 export function clearBooksCache(): void {
   booksCache.clear()
   bookByCodeCache.clear()

@@ -29,6 +29,7 @@ const prismaMock = vi.hoisted(() => {
 vi.mock('../prisma/client', () => ({ default: prismaMock }))
 
 import { getDueCount, isRetryableTransactionError, practice } from './training.service'
+import { renderMetrics, resetMetrics } from '../middleware/metrics'
 
 function runTransaction(
   implementation: (fn: (tx: typeof prismaMock.tx) => Promise<unknown>) => Promise<unknown>
@@ -73,6 +74,7 @@ describe('practice', () => {
   })
 
   it('并发冲突时重试事务', async () => {
+    resetMetrics()
     prismaMock.$transaction
       .mockRejectedValueOnce({ code: 'P2034' })
       .mockImplementationOnce(async fn => fn(prismaMock.tx))
@@ -81,6 +83,30 @@ describe('practice', () => {
 
     expect(prismaMock.$transaction).toHaveBeenCalledTimes(2)
     expect(prismaMock.tx.trainingRecord.create).toHaveBeenCalledTimes(1)
+    const metrics = renderMetrics()
+    expect(metrics).toContain('study_tx_retries_total{operation="practice"} 1')
+    expect(metrics).toContain('study_tx_enter_ms_count{operation="practice"} 1')
+    expect(metrics).toContain('study_tx_work_ms_count{operation="practice"} 1')
+  })
+
+  it('前台答题连续冲突后能恢复，且持续失败时有限退出', async () => {
+    vi.useFakeTimers()
+    try {
+      const conflict = { code: 'P2034' }
+      for (let i = 0; i < 4; i++) prismaMock.$transaction.mockRejectedValueOnce(conflict)
+      const answer = () => practice('l', { wordId: 'w1', type: 'reading', isCorrect: true })
+      const recovered = expect(answer()).resolves.toMatchObject({ wordId: 'w1' })
+      await vi.runAllTimersAsync()
+      await recovered
+      expect(prismaMock.tx.trainingRecord.create).toHaveBeenCalledOnce()
+      prismaMock.$transaction.mockClear().mockRejectedValue(conflict)
+      const failed = expect(answer()).rejects.toBe(conflict)
+      await vi.runAllTimersAsync()
+      await failed
+      expect(prismaMock.$transaction).toHaveBeenCalledTimes(6)
+    } finally {
+      vi.useRealTimers()
+    }
   })
 
   it('不可重试的错误直接抛出', async () => {

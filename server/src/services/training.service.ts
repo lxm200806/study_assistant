@@ -4,6 +4,7 @@ import { PracticeDto, WordType } from '../types'
 const TRAINING_TYPES: WordType[] = ['listening', 'speaking', 'reading', 'writing']
 import {
   processPractice,
+  fsrsWriteFields,
   buildFsrsFieldsFromStat,
   getMasteryStatus,
   getWeakReason,
@@ -15,19 +16,14 @@ import {
   settledPracticeFields
 } from './daily-review.service'
 import { todayKey } from '../utils/date-key'
-import { isRetryableTxError } from '../prisma/tx'
+import { runStudyWrite } from '../prisma/tx'
+export { isRetryableTxError as isRetryableTransactionError } from '../prisma/tx'
 
 export interface PracticeResult extends FsrsStatFields {
   wordId: string
   type: WordType
   status: ReturnType<typeof getMasteryStatus>
   weakReason?: ReturnType<typeof getWeakReason>
-}
-
-const TX_MAX_ATTEMPTS = 3
-
-export function isRetryableTransactionError(error: unknown): boolean {
-  return isRetryableTxError(error)
 }
 
 function toPracticeResult(
@@ -47,152 +43,47 @@ function toPracticeResult(
 }
 
 export async function practice(userId: string, dto: PracticeDto): Promise<PracticeResult> {
-  let lastError: unknown
+  const { wordId, type, isCorrect, familiar } = dto
+  const word = { learnerId: userId, wordId }
+  const key = { ...word, type }
+  return runStudyWrite('practice', async tx => {
+    const now = new Date()
+    // 词级预读同时用于调度、当天去重和词分快照。
+    const [stats, typingStats, todayRows] = await Promise.all([
+      tx.vocabularyStat.findMany({ where: word }),
+      tx.typingModeStat.findMany({ where: word, select: { mode: true, score: true, practiceCount: true } }),
+      tx.dailyWordReview.findMany({ where: { ...word, date: todayKey(now) } })
+    ])
+    const existing = stats.find(row => row.type === type)
+    const daily = await recordDailyReviewAttemptWithSnapshotInTx(
+      tx,
+      {
+        ...word, skill: type, isCorrect, now,
+        hadPriorPractice: (existing?.practiceCount ?? 0) > 0,
+        allowRepeat: typeof familiar === 'boolean' ? !familiar && isCorrect : undefined
+      },
+      { existing: todayRows.find(row => row.skill === type) ?? null, stats, typingStats, todayRows }
+    )
+    await tx.trainingRecord.create({ data: { ...key, isCorrect } })
 
-  for (let attempt = 1; attempt <= TX_MAX_ATTEMPTS; attempt++) {
-    try {
-      return await prisma.$transaction(
-        async tx => {
-          const now = new Date()
-          const today = todayKey(now)
-          // 一次读出该词的技能/拼读/当天日聚合：既判断是否已练过，也供作答后刷新词分缓存，
-          // 避免事务里同一份数据反复查库。
-          const [statRows, typingRows, todayRows] = await Promise.all([
-            tx.vocabularyStat.findMany({
-              where: { learnerId: userId, wordId: dto.wordId }
-            }),
-            tx.typingModeStat.findMany({
-              where: { learnerId: userId, wordId: dto.wordId },
-              select: { mode: true, score: true, practiceCount: true }
-            }),
-            tx.dailyWordReview.findMany({
-              where: { learnerId: userId, wordId: dto.wordId, date: today }
-            })
-          ])
-          const existingStat = statRows.find(row => row.type === dto.type) ?? null
-
-          const daily = await recordDailyReviewAttemptWithSnapshotInTx(
-            tx,
-            {
-              learnerId: userId,
-              wordId: dto.wordId,
-              skill: dto.type,
-              isCorrect: dto.isCorrect,
-              hadPriorPractice: (existingStat?.practiceCount ?? 0) > 0,
-              allowRepeat:
-                typeof dto.familiar === 'boolean' ? dto.familiar === false && dto.isCorrect : undefined,
-              now
-            },
-            {
-              existing: todayRows.find(row => row.skill === dto.type) ?? null,
-              stats: statRows.map(row => ({
-                type: row.type,
-                score: row.score,
-                practiceCount: row.practiceCount
-              })),
-              typingStats: typingRows,
-              todayRows
-            }
-          )
-
-          await tx.trainingRecord.create({
-            data: {
-              learnerId: userId,
-              wordId: dto.wordId,
-              type: dto.type,
-              isCorrect: dto.isCorrect
-            }
-          })
-
-          // 当天已经结算过（例如快速筛选已落过一次 FSRS）：只累计展示计数。
-          if (daily.settledAt && existingStat) {
-            const fields = settledPracticeFields(existingStat, dto.isCorrect, now)
-            await tx.vocabularyStat.update({
-              where: {
-                learnerId_wordId_type: {
-                  learnerId: userId,
-                  wordId: dto.wordId,
-                  type: dto.type
-                }
-              },
-              data: {
-                practiceCount: fields.practiceCount,
-                correctCount: fields.correctCount,
-                lastPractice: fields.lastPractice
-              }
-            })
-            return toPracticeResult(dto.wordId, dto.type, fields)
-          }
-
-          // Review 词：当天不逐次推进 FSRS，等会话/队列结算时按当天表现落一次。
-          if (daily.wasReview && existingStat) {
-            const fields = deferredPracticeFields(existingStat, daily, now)
-            return toPracticeResult(dto.wordId, dto.type, fields)
-          }
-
-          const input = existingStat ?? {
-            practiceCount: 0,
-            correctCount: 0,
-            reps: 0,
-            lapses: 0,
-            fsrsState: 'New',
-            recentLapse: false
-          }
-
-          const fields = processPractice(input, dto.isCorrect, now)
-          const statData = {
-            practiceCount: fields.practiceCount,
-            correctCount: fields.correctCount,
-            lastPractice: fields.lastPractice,
-            due: fields.due,
-            stability: fields.stability,
-            difficulty: fields.difficulty,
-            reps: fields.reps,
-            lapses: fields.lapses,
-            fsrsState: fields.fsrsState,
-            lastReview: fields.lastReview,
-            retrievability: fields.retrievability,
-            recentLapse: fields.recentLapse,
-            learningSteps: fields.learningSteps,
-            scheduledDays: fields.scheduledDays
-          }
-
-          if (existingStat) {
-            await tx.vocabularyStat.update({
-              where: {
-                learnerId_wordId_type: {
-                  learnerId: userId,
-                  wordId: dto.wordId,
-                  type: dto.type
-                }
-              },
-              data: statData
-            })
-          } else {
-            await tx.vocabularyStat.create({
-              data: {
-                learnerId: userId,
-                wordId: dto.wordId,
-                type: dto.type,
-                ...statData
-              }
-            })
-          }
-
-          return toPracticeResult(dto.wordId, dto.type, fields)
-        },
-        { isolationLevel: 'Serializable' }
-      )
-    } catch (error) {
-      if (!isRetryableTransactionError(error) || attempt === TX_MAX_ATTEMPTS) {
-        throw error
-      }
-      lastError = error
-      await new Promise(resolve => setTimeout(resolve, attempt * 10 + Math.floor(Math.random() * 20)))
+    const where = { learnerId_wordId_type: key }
+    const select = { wordId: true }
+    // 当天已结算的词只累计计数；未结算的复习词等交卷再推进 FSRS。
+    if (existing && daily.settledAt) {
+      const fields = settledPracticeFields(existing, isCorrect, now)
+      const { practiceCount, correctCount, lastPractice } = fields
+      await tx.vocabularyStat.update({ where, select, data: { practiceCount, correctCount, lastPractice } })
+      return toPracticeResult(wordId, type, fields)
     }
-  }
-
-  throw lastError ?? new Error('practice transaction failed')
+    if (existing && daily.wasReview) {
+      return toPracticeResult(wordId, type, deferredPracticeFields(existing, daily, now))
+    }
+    const fields = processPractice(existing ?? {}, isCorrect, now)
+    const data = fsrsWriteFields(fields)
+    if (existing) await tx.vocabularyStat.update({ where, select, data })
+    else await tx.vocabularyStat.create({ select, data: { ...key, ...data } })
+    return toPracticeResult(wordId, type, fields)
+  })
 }
 
 export interface ReviewWordsOptions {

@@ -15,7 +15,7 @@ import { gradeDailyReview } from './screening-logic'
 import { TYPING_MODE_ORDER } from './typing-logic'
 import { normalizeModeStats, withScoredModes, type ModeAttempt, type ModeStats } from './mode-stats'
 import { nextDailyScore } from './word-score'
-import { applyScoreForDailyRowInTx, applyScoreForDailyRowsInTx, refreshWordScoreInTx } from './word-score.service'
+import { applyScoreForDailyRowsInTx, refreshWordScoreInTx } from './word-score.service'
 import { buildWordScoreRefreshSnapshot } from './word-score-logic'
 
 export type { ModeAttempt, ModeStats }
@@ -213,6 +213,7 @@ export async function recordDailyReviewAttemptWithSnapshotInTx(
   const todayRows = [...preload.todayRows.filter(row => row.skill !== daily.skill), daily]
   const snapshot = buildWordScoreRefreshSnapshot(preload.stats, preload.typingStats, todayRows, today)
   await tx.wordScore.upsert({
+    select: { wordId: true },
     where: { learnerId_wordId: { learnerId: params.learnerId, wordId: params.wordId } },
     create: { learnerId: params.learnerId, wordId: params.wordId, ...snapshot.data },
     update: snapshot.data
@@ -555,32 +556,11 @@ export async function settleDailyReviewsInTx(
   const pendingScoreRows = scoreRows.filter(
     row => !(row.date === today && settleOnlyFinished && !row.lastCorrect)
   )
-  // 认读类行批量算分（复用预读数据，不再查询）；拼读行涉及认读记分等，放在后面逐行处理，保证最终词分含两边结果。
-  await applyScoreForDailyRowsInTx(
-    tx,
-    pendingScoreRows.filter(row => row.skill !== 'typing'),
-    now,
-    {
-      stats: [...vocabByKey.values()].map(stat => ({
-        wordId: stat.wordId,
-        type: stat.type,
-        practiceCount: stat.practiceCount,
-        score: stat.score,
-        scoreSuccesses: stat.scoreSuccesses,
-        wrongStreak: stat.wrongStreak
-      })),
-      typingStats: [...typingByKey.values()].map(stat => ({
-        wordId: stat.wordId,
-        mode: stat.mode,
-        score: stat.score,
-        practiceCount: stat.practiceCount
-      })),
-      dailyRows
-    }
-  )
-  for (const row of pendingScoreRows.filter(row => row.skill === 'typing')) {
-    await applyScoreForDailyRowInTx(tx, row, now)
-  }
+  await applyScoreForDailyRowsInTx(tx, pendingScoreRows, now, {
+    stats: [...vocabByKey.values()],
+    typingStats: [...typingByKey.values()],
+    dailyRows
+  })
 
   return settled
 }
@@ -632,7 +612,8 @@ export async function settlePendingDailyReviews(
   try {
     return await runSerializable(
       tx => settleDailyReviewsInTx(tx, learnerId, options),
-      options.maxTxAttempts ?? 2
+      options.maxTxAttempts ?? 2,
+      'settle'
     )
   } catch (error) {
     if (isRetryableTxError(error)) return 0
@@ -645,7 +626,7 @@ export async function settleDailyReviews(
   options: SettleDailyReviewsOptions = {}
 ): Promise<number> {
   if (!(await hasPendingDailySettlement(learnerId, options))) return 0
-  return runSerializable(tx => settleDailyReviewsInTx(tx, learnerId, options), options.maxTxAttempts)
+  return runSerializable(tx => settleDailyReviewsInTx(tx, learnerId, options), options.maxTxAttempts, 'settle')
 }
 
 /**
@@ -715,7 +696,7 @@ export async function getTodayDailyReviews(
 export async function loadTodayDailyOverview(
   learnerId: string,
   skill: DailyReviewSkill | undefined,
-  wordIds: string[],
+  wanted: { has(wordId: string): boolean } | null,
   now: Date = new Date()
 ) {
   const rows = await prisma.dailyWordReview.findMany({
@@ -726,20 +707,14 @@ export async function loadTodayDailyOverview(
     },
     select: {
       wordId: true,
-      skill: true,
-      firstTryCorrect: true,
       lastCorrect: true,
       modeStats: true,
       settledAt: true,
-      attempts: true,
-      correctCount: true,
-      updatedAt: true,
       wasReview: true
     }
   })
-  const wanted = new Set(wordIds)
   return {
-    rows: wanted.size ? rows.filter(row => wanted.has(row.wordId)) : [],
+    rows: wanted ? rows.filter(row => wanted.has(row.wordId)) : [],
     newWordsToday: rows.filter(row => !row.wasReview && row.settledAt == null).length
   }
 }

@@ -2,7 +2,7 @@ import { flushPendingZhidouForUser } from '../services/account-runtime.service'
 import { Request, Response } from 'express'
 import { practice, getReviewWords, getTrainingHistory } from '../services/training.service'
 import { completeBookSession } from '../services/coverage.service'
-import { getBookByCode } from '../services/book.service'
+import { getBookByCode, getBookWordIndex } from '../services/book.service'
 import { assertBookAccess } from '../services/book-access.service'
 import { verifySessionToken } from '../services/session-token'
 import { studyUserId } from '../middleware/auth'
@@ -157,8 +157,8 @@ export async function completeSessionHandler(req: Request, res: Response) {
     if (!book) {
       return res.status(404).json({ success: false, error: 'Book not found' })
     }
-    const bookWordIds = new Set(book.vocabulary.map(bv => bv.wordId))
-    if (uniqueWordIds.some(id => !bookWordIds.has(id))) {
+    const { byId } = getBookWordIndex(book)
+    if (uniqueWordIds.some(id => !byId.has(id))) {
       return res.status(400).json({
         success: false,
         error: 'wordIds contain words outside this book'

@@ -62,6 +62,11 @@ const SMART_LAPSE_WEIGHT = 30
 const SMART_LAPSE_CAP = 180
 const SMART_JITTER = 10
 
+function smartFields(statsMap: Map<string, WordStatEntry[]>, wordId: string, type: string | undefined, now: Date) {
+  const stat = getTypeStat(statsMap, wordId, type)
+  return stat ? buildFsrsFieldsFromStat(stat, now) : null
+}
+
 /** 智能组卷的候选分数：到期紧迫度 + 新词权重 + 遗忘/薄弱/遗忘曲线惩罚 + 当日稳定抖动。 */
 export function computeSmartCoverageScore(
   userId: string,
@@ -72,10 +77,9 @@ export function computeSmartCoverageScore(
   inCycle: boolean,
   trainingType: string | undefined,
   dayKey: string,
-  now: Date = new Date()
+  now: Date = new Date(),
+  fsrs = smartFields(statsMap, bvWordId, trainingType, now)
 ): number {
-  const typeStat = getTypeStat(statsMap, bvWordId, trainingType)
-  const fsrs = typeStat ? buildFsrsFieldsFromStat(typeStat, now) : null
   const due = fsrs?.due != null && fsrs.due.getTime() <= now.getTime()
   const overdueHours = due ? (now.getTime() - fsrs!.due!.getTime()) / 3_600_000 : 0
   const overdueUrgency = Math.min(SMART_OVERDUE_HOURS_CAP, overdueHours) * SMART_OVERDUE_HOUR_WEIGHT
@@ -83,7 +87,7 @@ export function computeSmartCoverageScore(
   const weakBonus = fsrs && getWeakReason(fsrs, now) ? SMART_WEAK_BONUS : 0
   const lapsePenalty = fsrs ? Math.min(SMART_LAPSE_CAP, fsrs.lapses * SMART_LAPSE_WEIGHT) : 0
 
-  let score = getPriorityScore(aggregated, inCycle, typeStat, now)
+  let score = fsrs ? computeWeakPriorityScore(fsrs, now) : getPriorityScore(aggregated, inCycle, undefined, now)
 
   if (due) {
     score += SMART_DUE_BASE + overdueUrgency
@@ -289,8 +293,7 @@ export function buildSmartCoverageCandidates<T extends { wordId: string; sortOrd
     .map(bv => {
       const mastery = aggregated.get(bv.wordId)!
       const inCycle = coveredSet.has(bv.wordId)
-      const typeStat = getTypeStat(statsMap, bv.wordId, trainingType)
-      const fsrs = typeStat ? buildFsrsFieldsFromStat(typeStat, now) : null
+      const fsrs = smartFields(statsMap, bv.wordId, trainingType, now)
       const due = fsrs?.due != null && fsrs.due.getTime() <= now.getTime()
       const practiced = isPracticed(bv.wordId)
       return {
@@ -305,13 +308,14 @@ export function buildSmartCoverageCandidates<T extends { wordId: string; sortOrd
           inCycle,
           trainingType,
           dayKey,
-          now
+          now,
+          fsrs
         ),
         isNew: !practiced,
         due,
         weak: due || eligibleRepeatIds.has(bv.wordId) || (fsrs ? getWeakReason(fsrs, now) != null : false),
-        recentWrong: typeStat?.recentLapse === true,
-        lapses: typeStat?.lapses ?? 0
+        recentWrong: fsrs?.recentLapse === true,
+        lapses: fsrs?.lapses ?? 0
       }
     })
 }

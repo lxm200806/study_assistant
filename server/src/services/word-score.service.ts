@@ -37,7 +37,7 @@ const RECALL_MODES = ['self', 'recall', 'dictation']
  * 默写、听写、闪记拼对了，说明认得：给认读记一次答对，认读的复习时间一起往后排。
  * 认读当天练过的以它自己的结果为准；一个词一天只记一次。
  */
-async function creditRecognitionInTx(tx: Tx, row: DailyWordReview, outcome: ScoreOutcome): Promise<void> {
+async function creditRecognitionInTx(tx: Tx, row: DailyWordReview, outcome: ScoreOutcome) {
   if (outcome === 'again' || hasRecognizedCredit(row.modeStats)) return
   const modes = normalizeModeStats(row.modeStats)
   if (!recalledInTyping(modes)) return
@@ -62,7 +62,7 @@ async function creditRecognitionInTx(tx: Tx, row: DailyWordReview, outcome: Scor
     ...fsrsWriteFields(fields),
     ...applyScoreOutcome(scoreStateOf(existing), outcome, recalledCorrect, activityWeight('reading'))
   }
-  await tx.vocabularyStat.upsert({
+  const credited = await tx.vocabularyStat.upsert({
     where: { learnerId_wordId_type: key },
     create: { ...key, ...data },
     update: data
@@ -71,6 +71,7 @@ async function creditRecognitionInTx(tx: Tx, row: DailyWordReview, outcome: Scor
     where: { learnerId_wordId_skill_date: { learnerId, wordId, skill: row.skill, date } },
     data: { modeStats: withRecognizedCredit(row.modeStats) }
   })
+  return credited
 }
 
 /** 当天拼读已经给认读记过分时，认读再答对不重复涨；答错照常扣。 */
@@ -190,12 +191,7 @@ export async function applyScoreForDailyRowInTx(
   return true
 }
 
-/**
- * 批量结算认读类日聚合的分数（settleDailyReviewsInTx 用）：
- * 一次查出涉及词的技能/拼读/日聚合，逐行算分后统一更新 scoreSettledAt，每个词只刷新一次 WordScore。
- * 逐行串行时每个词要 3 次查询 + 1 次 upsert；拼读行涉及认读记分与逐模式记分，仍走 applyScoreForDailyRowInTx。
- */
-export interface DailyScoreStatsRow {
+interface DailyScoreStatsRow {
   wordId: string
   type: string
   practiceCount: number
@@ -204,85 +200,41 @@ export interface DailyScoreStatsRow {
   wrongStreak: number
 }
 
-export interface DailyScoreTypingRow {
-  wordId: string
+interface DailyScoreTypingRow extends Omit<DailyScoreStatsRow, 'type'> {
   mode: string
-  score: number
-  practiceCount: number
 }
 
-export interface DailyScorePreload {
+interface DailyScorePreload {
   stats: DailyScoreStatsRow[]
   typingStats: DailyScoreTypingRow[]
   dailyRows: DailyWordReview[]
 }
 
+/** 同一事务内先结算认读，再按日期累计拼读。两者共用预读，每个词只落一次快照。 */
 export async function applyScoreForDailyRowsInTx(
   tx: Tx,
   rows: DailyWordReview[],
-  now: Date = new Date(),
-  preload?: DailyScorePreload
+  now: Date,
+  preload: DailyScorePreload
 ): Promise<void> {
-  const pending = rows.filter(row => !row.scoreSettledAt && row.skill !== 'typing')
+  const pending = rows.filter(row => !row.scoreSettledAt)
   if (pending.length === 0) return
   const learnerId = pending[0].learnerId
   const wordIds = [...new Set(pending.map(row => row.wordId))]
   const today = todayKey(now)
-  const dates = [...new Set([...pending.map(row => row.date), today])]
-
-  const wordIdSet = new Set(wordIds)
-  const [stats, typingStats, dailyRows] = preload
-    ? [
-        preload.stats.filter(stat => wordIdSet.has(stat.wordId)),
-        preload.typingStats.filter(stat => wordIdSet.has(stat.wordId)),
-        preload.dailyRows.filter(row => wordIdSet.has(row.wordId))
-      ]
-    : await Promise.all([
-        tx.vocabularyStat.findMany({
-          where: { learnerId, wordId: { in: wordIds } },
-          select: {
-            wordId: true,
-            type: true,
-            practiceCount: true,
-            score: true,
-            scoreSuccesses: true,
-            wrongStreak: true
-          }
-        }),
-        tx.typingModeStat.findMany({
-          where: { learnerId, wordId: { in: wordIds } },
-          select: { wordId: true, mode: true, score: true, practiceCount: true }
-        }),
-        tx.dailyWordReview.findMany({
-          where: { learnerId, wordId: { in: wordIds }, date: { in: dates } }
-        })
-      ])
-
-  type StatRow = {
-    wordId: string
-    type: string
-    practiceCount: number
-    score: number
-    scoreSuccesses: number
-    wrongStreak: number
+  const statsByWord = new Map<string, DailyScoreStatsRow[]>()
+  for (const stat of preload.stats) {
+    statsByWord.set(stat.wordId, [...(statsByWord.get(stat.wordId) ?? []), stat])
   }
-  const statsByWord = new Map<string, StatRow[]>()
-  const statByKey = new Map<string, StatRow>()
-  for (const stat of stats) {
-    const row: StatRow = { ...stat }
-    statsByWord.set(stat.wordId, [...(statsByWord.get(stat.wordId) ?? []), row])
-    statByKey.set(`${stat.wordId}:${stat.type}`, row)
-  }
-  const typingByWord = new Map<string, Array<{ mode: string; score: number; practiceCount: number }>>()
-  for (const stat of typingStats) {
-    typingByWord.set(stat.wordId, [
-      ...(typingByWord.get(stat.wordId) ?? []),
-      { mode: stat.mode, score: stat.score, practiceCount: stat.practiceCount }
-    ])
+  const typingByWord = new Map<string, DailyScoreTypingRow[]>()
+  for (const stat of preload.typingStats) {
+    typingByWord.set(stat.wordId, [...(typingByWord.get(stat.wordId) ?? []), stat])
   }
   const dailyByWord = new Map<string, DailyWordReview[]>()
-  for (const row of dailyRows) {
-    dailyByWord.set(row.wordId, [...(dailyByWord.get(row.wordId) ?? []), row])
+  for (const row of preload.dailyRows) {
+    const list = dailyByWord.get(row.wordId)
+    if (list) list.push(row)
+    else dailyByWord.set(row.wordId, [row])
   }
 
   const opsByKey = new Map<
@@ -291,6 +243,7 @@ export async function applyScoreForDailyRowsInTx(
   >()
 
   for (const row of pending) {
+    if (row.skill === 'typing') continue
     const outcome = gradeDailyReview(row.firstTryCorrect, row.lastCorrect).name
     const typingRow = RECOGNIZE_SKILLS.includes(row.skill)
       ? (dailyByWord.get(row.wordId) ?? []).find(r => r.skill === 'typing' && r.date === row.date)
@@ -298,16 +251,16 @@ export async function applyScoreForDailyRowsInTx(
     // 与 creditedByTypingInTx 一致：拼读当天已经给认读记过分时，认读不再重复涨。
     if (outcome !== 'again' && hasRecognizedCredit(typingRow?.modeStats)) continue
     const key = `${row.wordId}:${row.skill}`
-    const existing = statByKey.get(key)
+    const stats = statsByWord.get(row.wordId) ?? []
+    const existing = stats.find(stat => stat.type === row.skill)
     const data = nextScoreColumns(scoreStateOf(existing), outcome, row.correctCount, activityWeight(row.skill))
     if (existing) {
       existing.score = data.score
       existing.scoreSuccesses = data.scoreSuccesses
       existing.wrongStreak = data.wrongStreak
     } else {
-      const created: StatRow = { wordId: row.wordId, type: row.skill, practiceCount: 0, ...data }
-      statsByWord.set(row.wordId, [...(statsByWord.get(row.wordId) ?? []), created])
-      statByKey.set(key, created)
+      stats.push({ wordId: row.wordId, type: row.skill, practiceCount: 0, ...data })
+      statsByWord.set(row.wordId, stats)
     }
     // 同一 word×skill 若有多天待结算行，后面的 data 已包含前面累加后的状态，只保留最后一条。
     opsByKey.set(key, { wordId: row.wordId, type: row.skill, data })
@@ -324,6 +277,43 @@ export async function applyScoreForDailyRowsInTx(
       INSERT INTO "zy_usr_vocabulary_stat" ("learner_id", "word_id", "type", "score", "score_successes", "wrong_streak")
       VALUES ${Prisma.join(statValues)}
       ON CONFLICT ("learner_id", "word_id", "type") DO UPDATE SET
+        "score" = EXCLUDED."score",
+        "score_successes" = EXCLUDED."score_successes",
+        "wrong_streak" = EXCLUDED."wrong_streak"
+    `)
+  }
+
+  const dirtyModes = new Set<DailyScoreTypingRow>()
+  for (const row of pending) {
+    if (row.skill !== 'typing') continue
+    const outcome = gradeDailyReview(row.firstTryCorrect, row.lastCorrect).name
+    const scored = scoredModes(row.modeStats)
+    const stats = typingByWord.get(row.wordId) ?? []
+    for (const [mode, attempt] of Object.entries(normalizeModeStats(row.modeStats))) {
+      if (scored.includes(mode) || attempt.attempts <= 0) continue
+      const existing = stats.find(stat => stat.mode === mode)
+      const data = nextScoreColumns(scoreStateOf(existing), outcome, attempt.correct, activityWeight(mode))
+      const next = existing ?? { wordId: row.wordId, mode, practiceCount: 0, ...data }
+      if (existing) Object.assign(existing, data)
+      else stats.push(next)
+      dirtyModes.add(next)
+    }
+    typingByWord.set(row.wordId, stats)
+    // 默写等需要额外推进认读 FSRS。沿用单行逻辑，返回最新认读状态供最终快照使用。
+    const credited = await creditRecognitionInTx(tx, row, outcome)
+    if (credited) {
+      const other = (statsByWord.get(row.wordId) ?? []).filter(stat => stat.type !== 'reading')
+      statsByWord.set(row.wordId, [...other, credited])
+    }
+  }
+  if (dirtyModes.size) {
+    const values = [...dirtyModes].map(stat =>
+      Prisma.sql`(${learnerId}, ${stat.wordId}, ${stat.mode}, ${stat.score}, ${stat.scoreSuccesses}, ${stat.wrongStreak})`
+    )
+    await tx.$executeRaw(Prisma.sql`
+      INSERT INTO "zy_usr_typing_mode_stat" ("learner_id", "word_id", "mode", "score", "score_successes", "wrong_streak")
+      VALUES ${Prisma.join(values)}
+      ON CONFLICT ("learner_id", "word_id", "mode") DO UPDATE SET
         "score" = EXCLUDED."score",
         "score_successes" = EXCLUDED."score_successes",
         "wrong_streak" = EXCLUDED."wrong_streak"

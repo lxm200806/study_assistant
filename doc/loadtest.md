@@ -1,5 +1,7 @@
 # 学员端压力测试工具与当前性能
 
+> 固定配置优化的实施清单、局部对照数据和复测步骤见 [学习接口吞吐优化](study-throughput.md)。下方生产结果是该轮修改之前的基线。
+
 ## 工具位置
 
 - 脚本：`scripts/loadtest/study-loadtest.mjs`
@@ -86,6 +88,8 @@ node scripts/loadtest/study-loadtest.mjs \
 
 控制台每个档位输出：总请求数、吞吐（req/s）、错误数与错误率、各接口 `n/err/avg/p50/p95/p99/max` 与状态码分布；开启 `--ssh` 时额外输出服务器 `load1` 与容器 CPU/内存采样。
 
+每档还会输出 `answers`（认读和拼读答题的 HTTP 2xx 次数）、`answersPerSecond`、`apiDbCpuMsPerAnswer`（同档学生 API + 数据库平均 CPU 百分数之和 × 10 ÷ 题/秒）。最后一项为估算值，若缺少配对采样、存在多套 API 或没有成功答题则为 `null`。业务验收还需核对实际作答记录和待结算积压。
+
 完整结果写入 `--report` JSON，包含：
 
 ```json
@@ -153,7 +157,7 @@ node scripts/loadtest/study-loadtest.mjs \
 - 服务器 load1：avg 3.07、max 4.17（4 核级别机器）
 - `admin-api`、`bot` CPU 接近 0%
 
-结论：瓶颈已经从数据库/单次查询转移到**单进程 Node API 的 CPU 与请求排队**（API 容器 CPU 持续 120%+）；数据库 CPU 仍有余量。
+API CPU 使用高于数据库。仅凭容器 CPU 无法排除连接等待、锁等待或事务中的多次数据库往返。
 
 ### 与优化前基线对比
 
@@ -179,13 +183,9 @@ node scripts/loadtest/study-loadtest.mjs \
 - **多进程一致性**：`api` 与 `admin-api` 之间用 Redis 版本号做账号运行时缓存失效；知豆待落库按数据库当前余额相对扣减，避免旧缓存覆盖后台调整
 - **拼读结算 flush**：`POST /typing/reviews/flush` 在 Serializable 冲突重试 2 次仍失败时返回 `{ settled: 0 }`，未结算行留给下次队列/交卷补结算，避免高并发下返回 500
 
-### 当前剩余瓶颈与下一步
+### 如何解读吞吐
 
-- `prod-zhiyu-api` 单进程 CPU 持续 120%–136%，已达到当前单实例的吞吐上限（约 90–100 req/s）；`session` p95 仍高主要是 CPU 排队时间
-- 可继续优化方向：
-  1. **方向 B**：把交卷里的 FSRS/分数结算从主事务拆出/异步化（日行本身可重放，`settledAt`/`scoreSettledAt` 已幂等），缩短单请求 CPU 与事务占用
-  2. **扩容**：增加 API 副本或提升 CPU（当前代码的限流/幂等/缓存失效已通过 Redis 支持多实例；注意 ASR/SSE 需要粘性会话）
-  3. **数据库**：目前 DB CPU 约 36%–50%，短期不是瓶颈
+脚本按收到响应后再思考和提交下一题的方式模拟学习。单档 94.6 req/s 是该节奏下的观察值，不是单实例容量上限。保持配置、初始学习历史和思考时间一致，分档比较成功题/秒、每题 CPU 成本、P95 和错误率。
 
 ## 压测报告文件
 
