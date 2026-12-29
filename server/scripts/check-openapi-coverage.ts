@@ -60,6 +60,11 @@ const ALLOWLIST: string[] = [
   'GET /api/admin/feedback',
   'PATCH /api/admin/feedback/:id',
   'GET /api/ops/live',
+  // 学习机器人控制通道（共享密钥 X-Bot-Token）与后台控制页
+  'GET /api/admin/bot',
+  'PUT /api/admin/bot/control',
+  'GET /api/bot/control',
+  'POST /api/bot/status',
   // 学员反馈与公开站点公告
   'POST /api/feedback',
   'GET /api/feedback/mine',

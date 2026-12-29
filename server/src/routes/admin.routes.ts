@@ -58,10 +58,12 @@ import {
   patchClassGroupAdminHandler,
   putAdminSettingsHandler
 } from '../controllers/class-admin.controller'
+import { getAdminBotHandler, putAdminBotControlHandler } from '../controllers/admin-bot.controller'
 import { validateBody, validateParams, validateQuery } from '../validation/validate'
 import {
   adminAccountQuerySchema,
   adminAuditQuerySchema,
+  adminBotControlBodySchema,
   adminClassCapacityCodeCreateBodySchema,
   adminClassPatchBodySchema,
   adminDashboardQuerySchema,
@@ -215,6 +217,8 @@ router.get('/content/books', listContentBooksHandler)
 
 router.get('/settings', getAdminSettingsHandler)
 router.put('/settings', opsAdmin, validateBody(adminSettingsPutBodySchema), putAdminSettingsHandler)
+router.get('/bot', getAdminBotHandler)
+router.put('/bot/control', opsAdmin, validateBody(adminBotControlBodySchema), putAdminBotControlHandler)
 router.get('/classes', validateQuery(adminUserQuerySchema), listClassGroupsHandler)
 router.get('/classes/:id', validateParams(idParamsSchema), getClassGroupAdminHandler)
 router.patch(

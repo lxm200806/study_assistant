@@ -2581,6 +2581,179 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     expect(selfDisable.body.code).toBe('CANNOT_DISABLE_SELF')
   })
 
+  it('exposes bot control and status endpoints with token and role gating', async () => {
+    const stamp = Date.now()
+    async function createAdmin(username: string, adminRole: string) {
+      const user = await prisma.user.create({
+        data: {
+          username,
+          passwordHash: await hashPassword('TestPass123!'),
+          isAdmin: true,
+          adminRole
+        }
+      })
+      const login = await api.post('/api/auth/login').send({
+        username,
+        password: 'TestPass123!'
+      })
+      expect(login.status).toBe(200)
+      const token = String(login.body.accessToken)
+      return { user, auth: (req: request.Test) => req.set('Authorization', `Bearer ${token}`) }
+    }
+
+    const previousToken = process.env.BOT_CONTROL_TOKEN
+    try {
+      // 未配置 BOT_CONTROL_TOKEN：控制通道关闭
+      delete process.env.BOT_CONTROL_TOKEN
+      const disabled = await api.get('/api/bot/control')
+      expect(disabled.status).toBe(503)
+      expect(disabled.body.code).toBe('BOT_CONTROL_DISABLED')
+
+      process.env.BOT_CONTROL_TOKEN = `it-bot-token-${stamp}`
+      const botToken = process.env.BOT_CONTROL_TOKEN
+
+      // 机器人通道鉴权：缺/错 token 401
+      const noToken = await api.get('/api/bot/control')
+      expect(noToken.status).toBe(401)
+      expect(noToken.body.code).toBe('BOT_TOKEN_INVALID')
+      const wrongToken = await api.get('/api/bot/control').set('X-Bot-Token', 'wrong-token')
+      expect(wrongToken.status).toBe(401)
+
+      const initial = await api.get('/api/bot/control').set('X-Bot-Token', botToken)
+      expect(initial.status).toBe(200)
+      expect(initial.body.data).toEqual({
+        paused: false,
+        concurrency: null,
+        plan: null,
+        pausedAccounts: []
+      })
+
+      // 机器人上报心跳 → 管理端能看到在线与快照
+      const status = {
+        at: new Date().toISOString(),
+        dateKey: '2026-12-29',
+        tz: 'Asia/Shanghai',
+        paused: false,
+        concurrency: 16,
+        total: 2,
+        running: 1,
+        done: 1,
+        pending: 0,
+        memory: { '9': 1, '8': 1, '6': 0 },
+        config: {
+          concurrency: 16,
+          pollMs: 15000,
+          minMinutes: 30,
+          maxMinutes: 60,
+          capMinutes: 120,
+          longRatio: 0.2,
+          startHour: 6,
+          endHour: 22
+        },
+        accounts: [
+          {
+            u: 'bot001',
+            group: 'pep',
+            memory: 8,
+            book: 'pep-g1a-2024',
+            status: 'done',
+            spentMin: 12,
+            targetMin: 12,
+            startMin: 400
+          }
+        ]
+      }
+      const posted = await api.post('/api/bot/status').set('X-Bot-Token', botToken).send(status)
+      expect(posted.status).toBe(200)
+      const badStatus = await api
+        .post('/api/bot/status')
+        .set('X-Bot-Token', botToken)
+        .send({ ...status, at: 'not-a-time' })
+      expect(badStatus.status).toBe(400)
+      expect(badStatus.body.code).toBe('INVALID_REQUEST')
+
+      const ops = await createAdmin(`bot_ops_${stamp}`, 'ops')
+      const support = await createAdmin(`bot_support_${stamp}`, 'support')
+
+      const read = await ops.auth(api.get('/api/admin/bot'))
+      expect(read.status).toBe(200)
+      expect(read.body.data.online).toBe(true)
+      expect(read.body.data.control).toEqual({
+        paused: false,
+        concurrency: null,
+        plan: null,
+        pausedAccounts: []
+      })
+      expect(read.body.data.status).toMatchObject({ dateKey: '2026-12-29', done: 1, total: 2 })
+      expect(read.body.data.status.accounts[0].u).toBe('bot001')
+
+      const supportRead = await support.auth(api.get('/api/admin/bot'))
+      expect(supportRead.status).toBe(200)
+
+      // 非 ops 角色不能修改
+      const supportPut = await support.auth(api.put('/api/admin/bot/control')).send({ paused: true })
+      expect(supportPut.status).toBe(403)
+      expect(supportPut.body.code).toBe('ADMIN_ROLE_FORBIDDEN')
+
+      // ops 修改：暂停 + 并发 + 时长计划 + 单号名单
+      const put = await ops.auth(api.put('/api/admin/bot/control')).send({
+        paused: true,
+        concurrency: 24,
+        plan: { minMinutes: 20, maxMinutes: 40, capMinutes: 90, longRatio: 0.3 },
+        pausedAccounts: ['bot002']
+      })
+      expect(put.status).toBe(200)
+      expect(put.body.data).toEqual({
+        paused: true,
+        concurrency: 24,
+        plan: { minMinutes: 20, maxMinutes: 40, capMinutes: 90, longRatio: 0.3 },
+        pausedAccounts: ['bot002']
+      })
+
+      // 机器人轮询拿到最新控制
+      const botSees = await api.get('/api/bot/control').set('X-Bot-Token', botToken)
+      expect(botSees.status).toBe(200)
+      expect(botSees.body.data).toEqual(put.body.data)
+
+      // 只改一个字段不影响其他；显式 null 清空并发
+      const clearConcurrency = await ops.auth(api.put('/api/admin/bot/control')).send({
+        concurrency: null
+      })
+      expect(clearConcurrency.status).toBe(200)
+      expect(clearConcurrency.body.data).toMatchObject({
+        paused: true,
+        concurrency: null,
+        pausedAccounts: ['bot002']
+      })
+
+      const badPlan = await ops.auth(api.put('/api/admin/bot/control')).send({
+        plan: { minMinutes: 70, maxMinutes: 60, capMinutes: 120, longRatio: 0.2 }
+      })
+      expect(badPlan.status).toBe(400)
+      expect(badPlan.body.code).toBe('INVALID_REQUEST')
+      const emptyPut = await ops.auth(api.put('/api/admin/bot/control')).send({})
+      expect(emptyPut.status).toBe(400)
+
+      // 恢复默认
+      const reset = await ops.auth(api.put('/api/admin/bot/control')).send({
+        paused: false,
+        concurrency: null,
+        plan: null,
+        pausedAccounts: []
+      })
+      expect(reset.status).toBe(200)
+      expect(reset.body.data).toEqual({
+        paused: false,
+        concurrency: null,
+        plan: null,
+        pausedAccounts: []
+      })
+    } finally {
+      if (previousToken === undefined) delete process.env.BOT_CONTROL_TOKEN
+      else process.env.BOT_CONTROL_TOKEN = previousToken
+    }
+  })
+
   it('supports user risk controls, feedback tickets and account merge', async () => {
     const stamp = Date.now()
     const username = `risk_user_${stamp}`

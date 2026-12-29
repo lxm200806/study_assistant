@@ -26,12 +26,13 @@ function parseRetryAfterMs(headers) {
   return undefined
 }
 
-async function httpJson({ apiBase, method, path, token, body, timeoutMs = 30_000 }) {
+async function httpJson({ apiBase, method, path, token, body, headers: extraHeaders, timeoutMs = 30_000 }) {
   let response
   try {
     response = await fetch(`${apiBase}${path}`, {
       method,
       headers: {
+        ...(extraHeaders || {}),
         ...(body !== undefined ? { 'Content-Type': 'application/json' } : {}),
         ...(token ? { Authorization: `Bearer ${token}` } : {})
       },
@@ -56,6 +57,30 @@ async function httpJson({ apiBase, method, path, token, body, timeoutMs = 30_000
     })
   }
   return payload
+}
+
+/** 后台控制通道：拉取控制项（X-Bot-Token 与 api 的 BOT_CONTROL_TOKEN 匹配）。 */
+export async function fetchBotControl({ apiBase, token, timeoutMs = 10_000 }) {
+  const payload = await httpJson({
+    apiBase,
+    method: 'GET',
+    path: '/bot/control',
+    headers: { 'X-Bot-Token': token },
+    timeoutMs
+  })
+  return payload?.data ?? null
+}
+
+/** 后台控制通道：上报今日状态心跳。 */
+export async function postBotStatus({ apiBase, token, status, timeoutMs = 10_000 }) {
+  await httpJson({
+    apiBase,
+    method: 'POST',
+    path: '/bot/status',
+    headers: { 'X-Bot-Token': token },
+    body: status,
+    timeoutMs
+  })
 }
 
 /** 登录节流门：所有账号共享排队登录（服务端 authLogin 按 IP+用户名 分桶，10 次 / 15 分钟 / 账号）。 */

@@ -25,6 +25,7 @@ import vstRoutes from './routes/vst.routes'
 import readingRoutes from './routes/reading.routes'
 import feedbackRoutes from './routes/feedback.routes'
 import wechatOaRoutes from './routes/wechat-oa.routes'
+import botRoutes from './routes/bot.routes'
 import { getSiteAnnouncement, getSiteFeatureFlags } from './services/settings.service'
 import { requireFeatureFlag } from './middleware/feature-flag'
 import { errorMiddleware } from './middleware/error'
@@ -109,6 +110,7 @@ export function createApp() {
     app.use(`${base}/reading`, readingRoutes)
     app.use(`${base}/feedback`, feedbackRoutes)
     app.use(`${base}/wechat/oa`, wechatOaRoutes)
+    app.use(`${base}/bot`, botRoutes)
     app.get(`${base}/public/site`, async (_req, res, next) => {
       try {
         const [announcement, featureFlags] = await Promise.all([

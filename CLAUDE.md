@@ -15,7 +15,7 @@ Monorepo layout:
 - `admin/` — Vue 3 + Vite admin web (`npm run dev:admin` on 5081, `npm run build:admin` → `admin/dist`).
 - `server/` — Express + TypeScript + Prisma + PostgreSQL API, plus `server/data/` vocabulary and Chinese content.
 - `scripts/` — tooling grouped by purpose: `scripts/dev/` (dev process manager, HBuilderX wrapper, local asset server), `scripts/db/` (Postgres start/migrate), `scripts/content/` (atlas index, vocabulary sync), `scripts/release/` (Docker publish scripts), plus `scripts/help.mjs`.
-- `bot/` — standalone study-bot Docker (`bot/README.md`): 200 seeded test accounts (`bot001`…`bot200`) simulate beginner students on a daily schedule; seeding CLI lives at `server/src/cli/seed-test-accounts.ts` and is compiled into the API image (`node dist/cli/seed-test-accounts.js`).
+- `bot/` — standalone study-bot Docker (`bot/README.md`): 200 seeded test accounts (`bot001`…`bot200`) simulate beginner students on a daily schedule; seeding CLI lives at `server/src/cli/seed-test-accounts.ts` and is compiled into the API image (`node dist/cli/seed-test-accounts.js`). Admin web「学习机器人」page (admin/src/Bot.vue) shows live status and controls it (pause/resume, concurrency, daily plan, per-account pause) via `/api/bot/control|status` (X-Bot-Token) and `/api/admin/bot*`, backed by `zy_sys_setting` keys `bot.control`/`bot.status` and shared secret `BOT_CONTROL_TOKEN`.
 
 - `deploy/` — production Nginx / Docker configs; `doc/` — design docs.
 

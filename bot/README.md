@@ -120,7 +120,9 @@ docker run -d --name zhiyu-bot --restart unless-stopped --network host \
 | `BOT_LONG_RATIO` | `0.2` | 学 60–120 分钟的「加练型」学生比例 |
 | `BOT_CONCURRENCY` | `16` | 同时学习的账号数 |
 | `BOT_PACE_SCALE` | `1` | 节奏倍率（1=真实学生；测试可设 `0.02`） |
-| `BOT_LOGIN_INTERVAL_MS` | `95000` | 登录节流间隔（服务端登录限流 10 次/15 分钟/IP） |
+| `BOT_LOGIN_INTERVAL_MS` | `95000` | 所有账号排队登录的间隔（毫秒/个，见「注意」） |
+| `BOT_CONTROL_TOKEN` | 空 | 后台控制通道共享密钥，与服务器 `.env.prod` 里的一致；留空 = 不启用后台控制 |
+| `BOT_CONTROL_POLL_MS` | `15000` | 拉控制项 + 上报心跳的间隔（毫秒，钳 3 秒–300 秒） |
 | `BOT_ADVANCE_COVERAGE` | `90` | 书籍覆盖率（%）达标即换下一本 |
 | `BOT_STATE_FILE` | `/data/bot-state.json` | 状态文件（卷内） |
 | `BOT_GROUPS` | 6 组全部 | 逗号分隔限定分组，如 `pep,kew` |
@@ -145,6 +147,22 @@ docker run --rm -e API_BASE=http://127.0.0.1:3005/api \
 ```bash
 cd bot && npm test
 ```
+
+## 后台控制（admin 后台「学习机器人」页）
+
+服务器 `.env.prod` 配置 `BOT_CONTROL_TOKEN`（api / admin-api / bot 共用）后，机器人调度循环每 `BOT_CONTROL_POLL_MS`（默认 15 秒）：
+
+- 调 `GET /api/bot/control`（`X-Bot-Token` 头）拉控制项（存 `zy_sys_setting` 的 `bot.control`）；
+- 调 `POST /api/bot/status` 上报今日心跳快照（`bot.status`：每号 done / running / paused / waiting、已学/目标分钟、当前词书、记忆力分布、生效配置）。
+
+admin 后台「学习机器人」页可看在线状态、今日进度与账号明细，并可控制：
+
+- **暂停 / 继续全部**：暂停后不再开始新的学习，正在学的账号跑完当前一轮后停下（已学时长保留、不标记当天完成），恢复后接着学；
+- **并发数**：覆盖 `BOT_CONCURRENCY`，实时生效；
+- **每日时长计划**：覆盖 `BOT_MIN_MINUTES` / `BOT_MAX_MINUTES` / `BOT_CAP_MINUTES` / `BOT_LONG_RATIO`，对今天还没生成学习计划的账号立即生效，其余次日生效；
+- **单号暂停 / 恢复**：名单里的账号不再开始学习，恢复后继续。
+
+没配 `BOT_CONTROL_TOKEN`、服务端没启用（503）或 token 不对（401）时，机器人打印一条日志后不启用后台控制，按本地环境变量照常运行；网络错误或服务端 5xx 只节流告警（每分钟一条），下个周期重试。修改 `.env.prod` 里的 `BOT_CONTROL_TOKEN` 后需要重建 api / admin-api / bot 容器才生效。
 
 ## 注意
 

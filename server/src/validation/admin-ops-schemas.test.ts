@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import {
+  adminBotControlBodySchema,
   adminDashboardQuerySchema,
   adminFeedbackPatchBodySchema,
   adminFinanceQuerySchema,
@@ -12,6 +13,7 @@ import {
   adminWechatOaConversationQuerySchema,
   adminWechatOaMessagesQuerySchema,
   adminWechatOaReplyBodySchema,
+  botStatusBodySchema,
   feedbackCreateBodySchema
 } from './schemas'
 
@@ -111,5 +113,93 @@ describe('管理后台扩展 schema', () => {
       adminWechatOaReplyBodySchema.safeParse({ openid: 'oUser_123456', content: 'x'.repeat(1001) })
         .success
     ).toBe(false)
+  })
+
+  it('学习机器人控制 schema 校验并发、时长计划与单号名单', () => {
+    expect(adminBotControlBodySchema.safeParse({}).success).toBe(false)
+    expect(adminBotControlBodySchema.safeParse({ paused: true }).success).toBe(true)
+    expect(adminBotControlBodySchema.safeParse({ concurrency: null }).success).toBe(true)
+    expect(adminBotControlBodySchema.safeParse({ concurrency: 32 }).success).toBe(true)
+    expect(adminBotControlBodySchema.safeParse({ concurrency: 0 }).success).toBe(false)
+    expect(adminBotControlBodySchema.safeParse({ concurrency: 201 }).success).toBe(false)
+    expect(adminBotControlBodySchema.safeParse({ concurrency: 1.5 }).success).toBe(false)
+    const plan = { minMinutes: 30, maxMinutes: 60, capMinutes: 120, longRatio: 0.2 }
+    expect(adminBotControlBodySchema.safeParse({ plan }).success).toBe(true)
+    expect(adminBotControlBodySchema.safeParse({ plan: null }).success).toBe(true)
+    expect(adminBotControlBodySchema.safeParse({ plan: { ...plan, minMinutes: 70 } }).success).toBe(
+      false
+    )
+    expect(adminBotControlBodySchema.safeParse({ plan: { ...plan, longRatio: 1.5 } }).success).toBe(
+      false
+    )
+    expect(
+      adminBotControlBodySchema.safeParse({ pausedAccounts: ['bot001', 'bot002'] }).success
+    ).toBe(true)
+    expect(
+      adminBotControlBodySchema.safeParse({
+        pausedAccounts: Array.from({ length: 501 }, (_, i) => `bot${i}`)
+      }).success
+    ).toBe(false)
+    expect(
+      adminBotControlBodySchema.parse({ paused: false, extra: 1 })
+    ).toEqual({ paused: false })
+  })
+
+  it('机器人心跳 schema 校验时间、状态枚举与默认值', () => {
+    const body = {
+      at: '2026-12-29T10:00:00.000Z',
+      dateKey: '2026-12-29',
+      paused: false,
+      concurrency: 16,
+      total: 1,
+      running: 0,
+      done: 1,
+      pending: 0,
+      memory: {},
+      config: {
+        concurrency: 16,
+        minMinutes: 30,
+        maxMinutes: 60,
+        capMinutes: 120,
+        longRatio: 0.2,
+        startHour: 6,
+        endHour: 22
+      },
+      accounts: []
+    }
+    const parsed = botStatusBodySchema.parse(body)
+    expect(parsed.tz).toBe('Asia/Shanghai')
+    expect(parsed.config.pollMs).toBe(15000)
+    expect(parsed.memory).toEqual({ '9': 0, '8': 0, '6': 0 })
+    expect(botStatusBodySchema.safeParse({ ...body, at: '2026-12-29 10:00:00' }).success).toBe(false)
+    expect(botStatusBodySchema.safeParse({ ...body, dateKey: '2026/12/29' }).success).toBe(false)
+    expect(
+      botStatusBodySchema.safeParse({
+        ...body,
+        accounts: [
+          {
+            u: 'bot001',
+            group: 'pep',
+            memory: 8,
+            book: 'pep-g1a-2024',
+            status: 'flying',
+            spentMin: 1,
+            targetMin: 2,
+            startMin: 10
+          }
+        ]
+      }).success
+    ).toBe(false)
+    const tooMany = Array.from({ length: 1001 }, (_, i) => ({
+      u: `bot${i}`,
+      group: 'pep',
+      memory: 8,
+      book: 'pep-g1a-2024',
+      status: 'waiting',
+      spentMin: 0,
+      targetMin: 30,
+      startMin: 400
+    }))
+    expect(botStatusBodySchema.safeParse({ ...body, accounts: tooMany }).success).toBe(false)
   })
 })

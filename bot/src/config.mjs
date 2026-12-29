@@ -43,6 +43,10 @@ export function loadConfig(env = process.env) {
     paceScale: num(env.BOT_PACE_SCALE, 1),
     /** 登录节流：所有账号排队登录的间隔（95 秒/个 ≈ 5.3 小时登完 200 个；可调小加速） */
     loginIntervalMs: num(env.BOT_LOGIN_INTERVAL_MS, 95_000, { allowZero: true }),
+    /** 后台控制通道：与 api 的 BOT_CONTROL_TOKEN 一致；留空 = 不启用后台控制 */
+    controlToken: String(env.BOT_CONTROL_TOKEN ?? '').trim(),
+    /** 拉控制 + 上报心跳的间隔（毫秒） */
+    controlPollMs: Math.min(300_000, Math.max(3_000, Math.floor(num(env.BOT_CONTROL_POLL_MS, 15_000)))),
     tickMs: num(env.BOT_TICK_MS, 5_000),
     groups: groups.length > 0 ? groups : DEFAULT_GROUP_ORDER,
     /** 学完一本书的判定：词书覆盖率（%）达到该值即换下一本 */

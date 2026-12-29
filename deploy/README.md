@@ -96,7 +96,7 @@ REMOTE_HOST=192.168.31.99 ./scripts/release/publish_app_web_nobuild.sh
 | `prod-zhiyu-www` | 公司官网：首页、知语观己、定制开发。宿主机 `8089`（直连备用） |
 | `prod-zhiyu-db` | PostgreSQL 16 |
 | `prod-zhiyu-redis` | Redis |
-| `prod-zhiyu-bot` | 学习机器人（`bot/`）：200 个测试学生账号按天定时学习，只走内网访问 `api:3004`，状态存在 `zhiyu_bot_data` 卷 |
+| `prod-zhiyu-bot` | 学习机器人（`bot/`）：200 个测试学生账号按天定时学习，只走内网访问 `api:3004`，状态存在 `zhiyu_bot_data` 卷；admin 后台「学习机器人」页可查看状态并控制（`.env.prod` 配 `BOT_CONTROL_TOKEN` 后重建 api / admin-api / bot 生效） |
 
 域名访问通过 `gateway` 容器：它监听 `80/443`（`.env.prod` 可用 `HTTP_PORT`/`HTTPS_PORT` 覆盖），自动申请证书并按 Host 转发到内网 `web:80` / `www:80`。使用域名访问时，安全组/防火墙对外需放开 `80`、`443`；直连端口 `8088`、`8089` 可按需保留或关闭，`5081`/`5082` 只对内网放开。首次启动或 DNS/80/443 未通时 Caddy 申请证书会失败并重试，日志见 `docker logs prod-zhiyu-gateway`。`cdn` 图鉴在另一台机器。
 

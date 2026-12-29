@@ -14,6 +14,7 @@ import Feedback from './Feedback.vue'
 import WechatService from './WechatService.vue'
 import Classes from './Classes.vue'
 import Config from './Config.vue'
+import Bot from './Bot.vue'
 
 type Page =
   | 'dashboard'
@@ -28,6 +29,7 @@ type Page =
   | 'wechat'
   | 'classes'
   | 'config'
+  | 'bot'
 
 type AdminMe = {
   id: string
@@ -61,6 +63,7 @@ const navItems: Array<{ key: Page; label: string }> = [
   { key: 'wechat', label: '客服消息' },
   { key: 'classes', label: '班级' },
   { key: 'config', label: '配置' },
+  { key: 'bot', label: '学习机器人' },
   { key: 'board', label: '机器状态' }
 ]
 
@@ -186,6 +189,7 @@ onMounted(async () => {
     <WechatService v-else-if="page === 'wechat'" :role="adminRole" @logout="logout" />
     <Classes v-else-if="page === 'classes'" @logout="logout" />
     <Config v-else-if="page === 'config'" :role="adminRole" @logout="logout" />
+    <Bot v-else-if="page === 'bot'" :role="adminRole" @logout="logout" />
 
     <footer class="site-icp">
       <span>天津沐兮科技有限公司 · muxizhiyu.cn · </span>

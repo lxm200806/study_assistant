@@ -275,6 +275,9 @@ services:
       BOT_TIMEZONE: Asia/Shanghai
       # 排队登录间隔：默认 95 秒/个（200 个约 5.3 小时）；调小（如 1000）可快速登完
       BOT_LOGIN_INTERVAL_MS: ${BOT_LOGIN_INTERVAL_MS:-95000}
+      # 后台控制通道共享密钥（与 api / admin-api 的 .env.prod 里 BOT_CONTROL_TOKEN 一致；留空不启用）
+      BOT_CONTROL_TOKEN: ${BOT_CONTROL_TOKEN:-}
+      BOT_CONTROL_POLL_MS: ${BOT_CONTROL_POLL_MS:-15000}
     volumes:
       - bot_data:/data
     depends_on:

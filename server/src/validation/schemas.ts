@@ -6,6 +6,7 @@
 export * from './schema/admin'
 export * from './schema/auth'
 export * from './schema/billing'
+export * from './schema/bot'
 export * from './schema/chat'
 export * from './schema/chinese'
 export * from './schema/class'

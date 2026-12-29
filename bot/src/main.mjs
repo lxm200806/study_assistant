@@ -7,7 +7,14 @@
  * - 学完一本（覆盖率达标）自动换下一本；
  * - 所有进度/记忆状态存本地 JSON（BOT_STATE_FILE，容器里挂卷），重启可续。
  */
-import { ApiError, AccountApi, LoginGate, sleep } from './api.mjs'
+import { ApiError, AccountApi, LoginGate, fetchBotControl, postBotStatus, sleep } from './api.mjs'
+import {
+  buildStatusSnapshot,
+  effectiveConcurrency,
+  isAccountPaused,
+  mergedPlanConfig,
+  normalizeRemoteControl
+} from './control.mjs'
 import { BOOK_PLANS, GROUP_LABELS, bookListOf, dailyPlan, groupForIndex, localParts, usernameOf } from './plans.mjs'
 import {
   MEMORY_PROFILES,
@@ -79,7 +86,17 @@ function buildContext(config, state) {
       round: 0
     })
   }
-  return { config, state, saver, loginGate, clients, running: 0 }
+  return {
+    config,
+    state,
+    saver,
+    loginGate,
+    clients,
+    running: 0,
+    control: normalizeRemoteControl(null),
+    controlDisabled: false,
+    lastControlWarnAt: 0
+  }
 }
 
 function currentBook(client) {
@@ -187,7 +204,12 @@ async function runStudySession(client, daily, dateKey, ctx) {
   } catch (error) {
     log(`${client.username} 学习者检查失败：${error?.message || error}`)
   }
+  let paused = false
   while (true) {
+    if (isAccountPaused(ctx.control, client.username)) {
+      paused = true
+      break
+    }
     const remaining = daily.targetMs - daily.spentMs
     if (remaining <= 20_000) break
     const bookCode = currentBook(client)
@@ -223,10 +245,18 @@ async function runStudySession(client, daily, dateKey, ctx) {
     if (left > 20_000) {
       const rest = Math.min(Math.round(restDelayMs(rnd) * config.paceScale), left)
       await sleep(rest)
+      if (isAccountPaused(ctx.control, client.username)) {
+        paused = true
+        break
+      }
       daily.spentMs += rest
     }
   }
-  if (!daily.retryAfter) {
+  if (paused) {
+    log(
+      `${client.username} 已暂停，待命中（今日已学 ${Math.round(daily.spentMs / 60_000)} 分钟，恢复后继续）`
+    )
+  } else if (!daily.retryAfter) {
     daily.done = true
     log(
       `${client.username} 今日学习结束：${Math.round(daily.spentMs / 60_000)} 分钟（计划 ${Math.round(daily.targetMs / 60_000)} 分钟）`
@@ -257,21 +287,87 @@ function startWorker(client, daily, dateKey, ctx) {
     })
 }
 
+function warnControl(ctx, message, error) {
+  const nowMs = Date.now()
+  if (nowMs - (ctx.lastControlWarnAt || 0) < 60_000) return
+  ctx.lastControlWarnAt = nowMs
+  log(`${message}：${error?.message || error}`)
+}
+
+function disableControl(ctx, reason) {
+  if (ctx.controlDisabled) return
+  ctx.controlDisabled = true
+  log(`后台控制已停用：${reason}（按本地配置继续运行）`)
+}
+
+function handleControlError(ctx, error, action) {
+  if (error instanceof ApiError && error.status === 401) {
+    disableControl(ctx, 'BOT_CONTROL_TOKEN 不正确')
+  } else if (
+    error instanceof ApiError &&
+    error.status === 503 &&
+    error.code === 'BOT_CONTROL_DISABLED'
+  ) {
+    disableControl(ctx, '服务端未配置 BOT_CONTROL_TOKEN')
+  } else {
+    warnControl(ctx, `${action}失败`, error)
+  }
+}
+
+async function pollControl(ctx) {
+  const { config } = ctx
+  try {
+    const remote = await fetchBotControl({ apiBase: config.apiBase, token: config.controlToken })
+    ctx.control = normalizeRemoteControl(remote)
+    return true
+  } catch (error) {
+    handleControlError(ctx, error, '拉取后台控制')
+    return false
+  }
+}
+
+async function sendStatus(ctx, dateKey) {
+  const { config } = ctx
+  try {
+    const status = buildStatusSnapshot({
+      clients: ctx.clients,
+      dateKey,
+      control: ctx.control,
+      config
+    })
+    await postBotStatus({ apiBase: config.apiBase, token: config.controlToken, status })
+  } catch (error) {
+    handleControlError(ctx, error, '上报机器人状态')
+  }
+}
+
 async function runScheduler(ctx) {
   const { config, clients } = ctx
   log(
     `调度开始：${clients.length} 个账号，并发 ${config.concurrency}，时区 ${config.timezone}，` +
-      `学习时间窗 ${config.startHour}:00–${config.endHour}:00，记忆力分布 ${memorySummary(clients)}`
+      `学习时间窗 ${config.startHour}:00–${config.endHour}:00，记忆力分布 ${memorySummary(clients)}` +
+      (config.controlToken ? '（后台控制已启用）' : '（未配置 BOT_CONTROL_TOKEN，按本地配置运行）')
   )
   const windowStart = config.startHour * 60
   const windowEnd = config.endHour * 60
+  let nextControlAt = 0
   for (;;) {
-    const { dateKey, minuteOfDay } = localParts(new Date(), config.timezone)
-    if (minuteOfDay >= windowStart && minuteOfDay < windowEnd) {
+    const nowMs = Date.now()
+    const { dateKey, minuteOfDay } = localParts(new Date(nowMs), config.timezone)
+    if (config.controlToken && !ctx.controlDisabled && nowMs >= nextControlAt) {
+      nextControlAt = nowMs + config.controlPollMs
+      await pollControl(ctx)
+      if (!ctx.controlDisabled) await sendStatus(ctx, dateKey)
+    }
+    const control = ctx.control
+    const concurrency = effectiveConcurrency(control, config.concurrency)
+    const planConfig = mergedPlanConfig(config, control)
+    if (!control.paused && minuteOfDay >= windowStart && minuteOfDay < windowEnd) {
       for (const client of clients) {
         if (client.running) continue
-        if (ctx.running >= config.concurrency) break
-        const daily = ensureDaily(client.account, client.index, dateKey, config)
+        if (isAccountPaused(control, client.username)) continue
+        if (ctx.running >= concurrency) break
+        const daily = ensureDaily(client.account, client.index, dateKey, planConfig)
         if (daily.done) continue
         if (daily.retryAfter && Date.now() < daily.retryAfter) continue
         if (minuteOfDay < daily.startMinute) continue
