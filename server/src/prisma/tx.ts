@@ -21,7 +21,7 @@ function sleep(ms: number): Promise<void> {
  */
 export async function runSerializable<T>(
   fn: (tx: Prisma.TransactionClient) => Promise<T>,
-  attempts = 5
+  attempts = 4
 ): Promise<T> {
   let lastError: unknown
   for (let attempt = 0; attempt < attempts; attempt++) {

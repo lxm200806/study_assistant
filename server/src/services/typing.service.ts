@@ -38,7 +38,7 @@ import {
   loadTodayDailyOverview,
   readAllowRepeat,
   recordDailyReviewAttemptWithSnapshotInTx,
-  settleDailyReviews
+  trySettleDailyReviews
 } from './daily-review.service'
 import { todayKey } from '../utils/date-key'
 
@@ -246,7 +246,7 @@ export async function getTypingQueue(
     const wordIds = book.vocabulary.map(link => link.wordId)
     if (source === 'smart') {
       // 先把这些词已完成的每日聚合落成 FSRS，再按最新状态选词。
-      await settleDailyReviews(learnerId, {
+      await trySettleDailyReviews(learnerId, {
         skill: 'typing',
         wordIds,
         includeToday: true,

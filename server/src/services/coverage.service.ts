@@ -19,8 +19,8 @@ import {
   loadTodayDailyOverview,
   readAllowRepeat,
   sameDayRepeatRole,
-  settleDailyReviews,
   settleDailyReviewsInTx,
+  trySettleDailyReviews,
   type DailyReviewSkill
 } from './daily-review.service'
 import {
@@ -208,7 +208,7 @@ export async function getSessionWords(
   const wordIds = bookWords.map(bv => bv.wordId)
   // 先把这些词已完成的每日聚合落成 FSRS，再用最新状态选词。
   // 包含已跳过的词，避免它们的待结算行一直悬着。
-  await settleDailyReviews(userId, {
+  await trySettleDailyReviews(userId, {
     wordIds: topicWords.map(bv => bv.wordId),
     includeToday: true,
     settleOnlyFinished: true

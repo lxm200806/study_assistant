@@ -1,7 +1,7 @@
 import { Prisma, type DailyWordReview } from '@prisma/client'
 import { Rating, type Grade } from 'ts-fsrs'
 import prisma from '../prisma/client'
-import { runSerializable } from '../prisma/tx'
+import { isRetryableTxError, runSerializable } from '../prisma/tx'
 import { todayKey } from '../utils/date-key'
 import {
   buildFsrsFieldsFromStat,
@@ -81,6 +81,8 @@ export interface SettleDailyReviewsOptions {
   /** true 时今天尚未改对的行留到当天补救，隔天再按 Again 结算。 */
   settleOnlyFinished?: boolean
   now?: Date
+  /** 内部：Serializable 事务冲突重试次数；惰性取词路径少试几次，失败直接跳过。 */
+  maxTxAttempts?: number
 }
 
 export { normalizeModeStats }
@@ -504,7 +506,23 @@ export async function settleDailyReviews(
     select: { learnerId: true }
   })
   if (!pending) return 0
-  return runSerializable(tx => settleDailyReviewsInTx(tx, learnerId, options))
+  return runSerializable(tx => settleDailyReviewsInTx(tx, learnerId, options), options.maxTxAttempts)
+}
+
+/**
+ * 取词/队列加载时的惰性结算：高并发下 Serializable 事务可能连续冲突，失败就跳过，
+ * 不阻塞取词；真正该落的 FSRS/分数会在交卷、拼读 flush 或下一次结算时补上。
+ */
+export async function trySettleDailyReviews(
+  learnerId: string,
+  options: SettleDailyReviewsOptions = {}
+): Promise<number> {
+  try {
+    return await settleDailyReviews(learnerId, { ...options, maxTxAttempts: 2 })
+  } catch (error) {
+    if (isRetryableTxError(error)) return 0
+    throw error
+  }
 }
 
 /**
