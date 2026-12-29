@@ -18,6 +18,7 @@ vi.mock('../prisma/client', () => ({ default: prismaMock }))
 vi.mock('../entitlements/entitlement.service', () => entitlementMock)
 
 import { canAccessBook, getBookAccessScope } from './book-access.service'
+import { resetAccountRuntimeState } from './account-runtime.service'
 
 type AccountOverrides = {
   id: string
@@ -39,6 +40,7 @@ function account(overrides: Partial<AccountOverrides> = {}) {
 
 describe('book access', () => {
   beforeEach(() => {
+    resetAccountRuntimeState()
     vi.clearAllMocks()
     prismaMock.learner.findUnique.mockResolvedValue(null)
     prismaMock.user.findUnique.mockResolvedValue(account())
@@ -105,11 +107,14 @@ describe('book access', () => {
     expect(scope.codes.size).toBe(0)
   })
 
-  it('allows free books without checking unlocks', async () => {
+  it('allows free books without checking unlocks or the account', async () => {
     prismaMock.book.findUnique.mockResolvedValue({ id: 'b1', isFree: true })
 
     await expect(canAccessBook('acc-1', 'free-book')).resolves.toBe(true)
     expect(prismaMock.userBookUnlock.findUnique).not.toHaveBeenCalled()
+    expect(prismaMock.learner.findUnique).not.toHaveBeenCalled()
+    expect(prismaMock.user.findUnique).not.toHaveBeenCalled()
+    expect(entitlementMock.hasPermission).not.toHaveBeenCalled()
   })
 
   it('rejects paid books that are not unlocked', async () => {
@@ -125,10 +130,20 @@ describe('book access', () => {
     await expect(canAccessBook('acc-1', 'paid-book')).resolves.toBe(true)
   })
 
-  it('lets admins access any book without a book lookup', async () => {
+  it('rejects unknown books even for admins', async () => {
+    prismaMock.book.findUnique.mockResolvedValue(null)
     prismaMock.user.findUnique.mockResolvedValue(account({ isAdmin: true }))
 
-    await expect(canAccessBook('acc-1', 'anything')).resolves.toBe(true)
-    expect(prismaMock.book.findUnique).not.toHaveBeenCalled()
+    await expect(canAccessBook('acc-1', 'missing-book')).resolves.toBe(false)
+    expect(prismaMock.user.findUnique).not.toHaveBeenCalled()
+  })
+
+  it('lets admins access any paid book without checking entitlements or unlocks', async () => {
+    prismaMock.book.findUnique.mockResolvedValue({ id: 'b2', isFree: false })
+    prismaMock.user.findUnique.mockResolvedValue(account({ isAdmin: true }))
+
+    await expect(canAccessBook('acc-1', 'paid-book')).resolves.toBe(true)
+    expect(entitlementMock.hasPermission).not.toHaveBeenCalled()
+    expect(prismaMock.userBookUnlock.findUnique).not.toHaveBeenCalled()
   })
 })

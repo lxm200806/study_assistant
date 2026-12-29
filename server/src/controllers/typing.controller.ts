@@ -1,3 +1,4 @@
+import { flushPendingZhidouForUser } from '../services/account-runtime.service'
 import { Request, Response } from 'express'
 import { studyUserId } from '../middleware/auth'
 import { signSessionToken } from '../services/session-token'
@@ -216,6 +217,8 @@ export async function typingFlushReviewsHandler(req: Request, res: Response) {
       includeToday: true,
       settleOnlyFinished: true
     })
+    // 拼读一圈结束的结算点：把缓存在内存里的答错扣豆落库。
+    await flushPendingZhidouForUser(learnerId)
     res.status(200).json({ success: true, data: { settled } })
   } catch (error) {
     sendTypingError(res, error)

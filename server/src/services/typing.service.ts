@@ -35,10 +35,11 @@ import { cardInputFrom, scheduleCard } from './typing-schedule'
 import { fsrsWriteFields } from './review-engine.service'
 import { pickSmartQueue, planDailyNew } from './smart-queue'
 import {
+  hasPendingDailySettlement,
   loadTodayDailyOverview,
   readAllowRepeat,
   recordDailyReviewAttemptWithSnapshotInTx,
-  trySettleDailyReviews
+  settlePendingDailyReviews
 } from './daily-review.service'
 import { todayKey } from '../utils/date-key'
 
@@ -244,22 +245,35 @@ export async function getTypingQueue(
     const book = await getBookByCode(bookCode!)
     if (!book) throw new Error('Book not found')
     const wordIds = book.vocabulary.map(link => link.wordId)
-    if (source === 'smart') {
-      // 先把这些词已完成的每日聚合落成 FSRS，再按最新状态选词。
-      await trySettleDailyReviews(learnerId, {
-        skill: 'typing',
-        wordIds,
-        includeToday: true,
-        settleOnlyFinished: true
-      })
+    const settleNow = new Date()
+    const settleOptions = {
+      skill: 'typing' as const,
+      wordIds,
+      includeToday: true,
+      settleOnlyFinished: true,
+      now: settleNow
     }
-    const [stats, marks] = await Promise.all([
+    // 第 1 轮并行：跳过标记 + 结算只读预检。
+    const [marks, pendingSettle] = await Promise.all([
+      prisma.learnerWordMark.findMany({
+        where: { learnerId, wordId: { in: wordIds } }
+      }),
+      source === 'smart'
+        ? hasPendingDailySettlement(learnerId, settleOptions)
+        : Promise.resolve(false)
+    ])
+    if (pendingSettle) {
+      // 先把这些词已完成的每日聚合落成 FSRS，再按最新状态选词。
+      await settlePendingDailyReviews(learnerId, { ...settleOptions, maxTxAttempts: 2 })
+    }
+    // 第 2 轮并行：拼读统计 + 今日复习汇总。
+    const [stats, todayOverview] = await Promise.all([
       prisma.typingModeStat.findMany({
         where: { learnerId, wordId: { in: wordIds } }
       }),
-      prisma.learnerWordMark.findMany({
-        where: { learnerId, wordId: { in: wordIds } }
-      })
+      source === 'smart'
+        ? loadTodayDailyOverview(learnerId, 'typing', wordIds, settleNow)
+        : Promise.resolve(null)
     ])
     const statById = mergeModeStats(stats)
     const markById = new Map(marks.map(mark => [mark.wordId, typingFlagsFrom(mark)]))
@@ -278,8 +292,7 @@ export async function getTypingQueue(
     let ids: string[]
     let newLimitReached = false
     if (source === 'smart') {
-      const todayOverview = await loadTodayDailyOverview(learnerId, 'typing', wordIds, new Date(now))
-      const dailyRows = todayOverview.rows
+      const dailyRows = todayOverview?.rows ?? []
       const dayFlags = new Map(
         dailyRows.map(row => [row.wordId, typingDayFlags(row.lastCorrect, readAllowRepeat(row.modeStats))])
       )
@@ -301,7 +314,7 @@ export async function getTypingQueue(
       })
       const plan = planDailyNew(smartCandidates, {
         count: remaining,
-        learnedToday: todayOverview.newWordsToday,
+        learnedToday: todayOverview?.newWordsToday ?? 0,
         extraNew: options.extraNew
       })
       newLimitReached = plan.newLimitReached

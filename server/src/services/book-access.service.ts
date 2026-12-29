@@ -2,6 +2,7 @@ import prisma from '../prisma/client'
 import { hasPermission } from '../entitlements/entitlement.service'
 import { PERMISSIONS } from '../entitlements/permissions'
 import { getZhidouStatus } from './zhidou.service'
+import { getBookAccessMeta } from './book.service'
 
 type BillingAccount = {
   id: string
@@ -28,15 +29,17 @@ async function hasFullBookAccess(user: BillingAccount): Promise<boolean> {
 }
 
 export async function canAccessBook(userId: string, bookCode: string): Promise<boolean> {
+  const book = await getBookAccessMeta(bookCode)
+  if (!book) return false
+  // 免费词书所有人都可以直接选（不用单独买书），不查用户/权限/知豆；
+  // 能不能开始学仍由调用方的 assertCanPlay 用内存知豆状态判断。
+  if (book.isFree) return true
+
   const user = await resolveBillingAccount(userId)
   if (!user) return false
   if (await hasFullBookAccess(user)) return true
   const zhidou = await getZhidouStatus(user.id)
   if (zhidou.canPlay) return true
-
-  const book = await prisma.book.findUnique({ where: { code: bookCode } })
-  if (!book) return false
-  if (book.isFree) return true
 
   const unlock = await prisma.userBookUnlock.findUnique({
     where: { userId_bookId: { userId: user.id, bookId: book.id } }
@@ -78,6 +81,9 @@ export async function getBookAccessScope(userId: string): Promise<BookAccessScop
 export async function assertBookAccess(userId: string, bookCode: string) {
   const ok = await canAccessBook(userId, bookCode)
   if (!ok) {
-    throw new Error('BOOK_LOCKED')
+    const error = new Error('BOOK_LOCKED') as Error & { status?: number; code?: string }
+    error.status = 403
+    error.code = 'BOOK_LOCKED'
+    throw error
   }
 }

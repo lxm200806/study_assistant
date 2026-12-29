@@ -35,16 +35,30 @@ type ActiveLearner = {
   archivedAt: Date | null
 }
 
+/** 进程内按「账号+日期」节流：每人每天只发一次 Redis 计数（原来每个请求都 INCR+PTTL）。 */
+const dauTouched = new Map<string, string>()
+
+export function resetAccountActiveThrottle(): void {
+  dauTouched.clear()
+}
+
 /** 每个账号每天最多写一次 DAU，避免鉴权请求每次都 upsert。 */
 async function recordAccountActiveThrottled(userId: string): Promise<void> {
   const date = todayKey()
-  const { count } = await kvIncrWindow(`dau:${userId}:${date}`, 24 * 60 * 60 * 1000)
-  if (count !== 1) return
-  await prisma.accountDailyActive.upsert({
-    where: { userId_date: { userId, date } },
-    create: { userId, date },
-    update: { lastSeenAt: new Date() }
-  })
+  if (dauTouched.get(userId) === date) return
+  dauTouched.set(userId, date)
+  try {
+    const { count } = await kvIncrWindow(`dau:${userId}:${date}`, 24 * 60 * 60 * 1000)
+    if (count !== 1) return
+    await prisma.accountDailyActive.upsert({
+      where: { userId_date: { userId, date } },
+      create: { userId, date },
+      update: { lastSeenAt: new Date() }
+    })
+  } catch (error) {
+    if (dauTouched.get(userId) === date) dauTouched.delete(userId)
+    throw error
+  }
 }
 
 function recordAccountActive(userId: string): void {

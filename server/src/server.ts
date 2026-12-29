@@ -1,3 +1,4 @@
+import { flushAllPendingZhidou } from './services/account-runtime.service'
 import 'dotenv/config'
 import './instrument'
 import { createApp } from './app'
@@ -32,10 +33,19 @@ async function shutdown(signal: string) {
   }, 10_000)
   forceExit.unref()
   server.close(() => {
-    void prisma
-      .$disconnect()
-      .catch(error => console.error('[server] prisma disconnect failed:', error))
-      .finally(() => process.exit(0))
+    void (async () => {
+      try {
+        await flushAllPendingZhidou()
+      } catch (error) {
+        console.error('[server] zhidou flush failed:', error)
+      }
+      try {
+        await prisma.$disconnect()
+      } catch (error) {
+        console.error('[server] prisma disconnect failed:', error)
+      }
+      process.exit(0)
+    })()
   })
 }
 

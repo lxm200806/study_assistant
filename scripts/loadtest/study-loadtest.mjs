@@ -2,8 +2,8 @@
 /**
  * 学员端「同时学习」压测脚本（零依赖，Node 20+，从压测机打 API）。
  *
- * 模拟真实学员流程：登录一次 → 循环【认读：取智能会话 → 逐题提交 practice（2.5–8 秒思考间隔）→ 交卷】，
- * 每 3 轮穿插一次【拼读：smart 队列 → 逐题 answer → flush】，轮间休息 15–40 秒；新词额度用完后自动带
+ * 模拟真实学员流程：登录一次 → 循环【认读：取智能会话 → 逐题提交 practice（2.5–5 秒思考间隔）→ 交卷】，
+ * 每 3 轮穿插一次【拼读：smart 队列 → 逐题 answer → flush】，轮间休息 2–5 秒；新词额度用完后自动带
  * extraNew=1 继续学新词（同页面「继续学新词」）。按档位阶梯增加同时在学的账号数，输出每档吞吐、错误率、
  * 各接口延迟分位，并可选通过 SSH 采样被测服务器的 docker stats 与 loadavg。
  *
@@ -327,7 +327,7 @@ async function recognitionRound(vu, ctx) {
   const ids = []
   for (const word of words) {
     if (!(await waitActive(vu, ctx))) return
-    await sleepInterruptible(randInt(2500, 8000) * ctx.config.thinkScale, ctx, vu)
+    await sleepInterruptible(randInt(2500, 5000) * ctx.config.thinkScale, ctx, vu)
     if (vu.index > ctx.activeCount || ctx.stopping) return
     await vuRequestSafe(vu, ctx, 'POST', '/training/practice', {
       wordId: word.id,
@@ -363,7 +363,7 @@ async function typingRound(vu, ctx) {
   }
   for (const word of words) {
     if (!(await waitActive(vu, ctx))) return
-    await sleepInterruptible(randInt(2500, 8000) * ctx.config.thinkScale, ctx, vu)
+    await sleepInterruptible(randInt(2500, 5000) * ctx.config.thinkScale, ctx, vu)
     if (vu.index > ctx.activeCount || ctx.stopping) return
     await vuRequestSafe(vu, ctx, 'POST', '/typing/answer', {
       wordId: word.id,
@@ -393,7 +393,7 @@ async function vuLoop(vu, ctx) {
     }
     round++
     if (ctx.stopping) break
-    await sleepInterruptible(randInt(15_000, 40_000) * ctx.config.restScale, ctx, vu)
+    await sleepInterruptible(randInt(2000, 5000) * ctx.config.restScale, ctx, vu)
   }
 }
 

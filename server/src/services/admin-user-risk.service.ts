@@ -1,3 +1,4 @@
+import { flushZhidouForAccount, invalidateAccountRuntime } from './account-runtime.service'
 import type { Prisma } from '@prisma/client'
 import prisma from '../prisma/client'
 import { revokeAllSessions } from './auth-session.service'
@@ -31,17 +32,21 @@ export async function setUserPhone(id: string, phone: string | null) {
   if (normalized) {
     const taken = await prisma.user.findUnique({ where: { phone: normalized }, select: { id: true } })
     if (taken && taken.id !== id) throw new Error('PHONE_TAKEN')
-    return prisma.user.update({
+    const updated = await prisma.user.update({
       where: { id },
       data: { phone: normalized, isGuest: false },
       select: { id: true, phone: true, isGuest: true }
     })
+    await invalidateAccountRuntime(id)
+    return updated
   }
-  return prisma.user.update({
+  const updated = await prisma.user.update({
     where: { id },
     data: { phone: null },
     select: { id: true, phone: true, isGuest: true }
   })
+  await invalidateAccountRuntime(id)
+  return updated
 }
 
 export async function setUserAdminMeta(
@@ -64,18 +69,16 @@ export async function setUserAdminRole(
   role: 'super_admin' | 'ops' | 'support' | 'finance' | null
 ) {
   await requireUser(id)
-  if (role == null) {
-    return prisma.user.update({
-      where: { id },
-      data: { isAdmin: false, adminRole: 'super_admin' },
-      select: { id: true, isAdmin: true, adminRole: true }
-    })
-  }
-  return prisma.user.update({
+  const updated = await prisma.user.update({
     where: { id },
-    data: { isAdmin: true, adminRole: normalizeAdminRole(role) },
+    data:
+      role == null
+        ? { isAdmin: false, adminRole: 'super_admin' }
+        : { isAdmin: true, adminRole: normalizeAdminRole(role) },
     select: { id: true, isAdmin: true, adminRole: true }
   })
+  await invalidateAccountRuntime(id)
+  return updated
 }
 
 export async function forceLogoutUser(id: string) {
@@ -139,6 +142,8 @@ export async function mergeUsers(
   targetUserId: string
 ): Promise<MergeUsersResult> {
   if (sourceUserId === targetUserId) throw new Error('MERGE_SAME_USER')
+  // 合并前先把两个账号内存里未落库的扣豆写掉，避免余额合并少算扣豆。
+  await Promise.all([flushZhidouForAccount(sourceUserId), flushZhidouForAccount(targetUserId)])
   const [source, target] = await Promise.all([
     prisma.user.findUnique({ where: { id: sourceUserId } }),
     prisma.user.findUnique({ where: { id: targetUserId } })
@@ -452,5 +457,9 @@ export async function mergeUsers(
   await revokeAllSessions(sourceUserId)
   await ensureActiveLearner(targetUserId)
   await Promise.all([invalidatePermissionCache(targetUserId), dropUserCache(targetUserId)])
+  await Promise.all([
+    invalidateAccountRuntime(targetUserId),
+    invalidateAccountRuntime(sourceUserId, { clearLearnerMappings: true })
+  ])
   return { sourceUserId, targetUserId, moved, skipped }
 }

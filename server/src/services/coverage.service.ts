@@ -16,11 +16,12 @@ import { loadCurriculumUnits } from '../data/vocabulary/curriculum-units'
 import { runSerializable } from '../prisma/tx'
 import { recordDailyStudyInTx } from './daily-study.service'
 import {
+  hasPendingDailySettlement,
   loadTodayDailyOverview,
   readAllowRepeat,
   sameDayRepeatRole,
   settleDailyReviewsInTx,
-  trySettleDailyReviews,
+  settlePendingDailyReviews,
   type DailyReviewSkill
 } from './daily-review.service'
 import {
@@ -153,7 +154,8 @@ export async function getSessionWords(
     throw new Error('Book not found')
   }
 
-  const bookWordsAll = [...book.vocabulary].sort((a, b) => a.sortOrder - b.sortOrder)
+  // 缓存里的词表已按 sortOrder 升序，直接用，不再每次整本复制排序。
+  const bookWordsAll = book.vocabulary
   const unitId = (opts?.unitId || '').trim()
   const excludeSet = new Set((opts?.excludeIds || []).filter(Boolean))
 
@@ -191,36 +193,55 @@ export async function getSessionWords(
   const topicWords = topic
     ? bookWordsAll.filter(bv => bv.word.topic === topic)
     : bookWordsAll
+  const now = new Date()
+  const settleOptions = {
+    // 包含已跳过的词，避免它们的待结算行一直悬着。
+    wordIds: topicWords.map(bv => bv.wordId),
+    includeToday: true,
+    settleOnlyFinished: true,
+    now
+  }
+  // 第 1 轮并行：skipMastered 标记 + 每日结算只读预检（都只读，互不依赖）。
+  const [skipMarks, pendingSettle] = await Promise.all([
+    topicWords.length
+      ? prisma.learnerWordMark.findMany({
+          where: {
+            learnerId: userId,
+            wordId: { in: settleOptions.wordIds },
+            skipMastered: true
+          },
+          select: { wordId: true }
+        })
+      : Promise.resolve([]),
+    hasPendingDailySettlement(userId, settleOptions)
+  ])
   // Screening marks known words as skipMastered; never schedule them again in
   // smart/coverage/weak/review queues.
-  const skipMarks = topicWords.length
-    ? await prisma.learnerWordMark.findMany({
-        where: {
-          learnerId: userId,
-          wordId: { in: topicWords.map(bv => bv.wordId) },
-          skipMastered: true
-        },
-        select: { wordId: true }
-      })
-    : []
   const skippedWordIds = new Set(skipMarks.map(mark => mark.wordId))
   const bookWords = topicWords.filter(bv => !skippedWordIds.has(bv.wordId))
   const wordIds = bookWords.map(bv => bv.wordId)
-  // 先把这些词已完成的每日聚合落成 FSRS，再用最新状态选词。
-  // 包含已跳过的词，避免它们的待结算行一直悬着。
-  await trySettleDailyReviews(userId, {
-    wordIds: topicWords.map(bv => bv.wordId),
-    includeToday: true,
-    settleOnlyFinished: true
-  })
-  const statsMap = await loadUserWordStats(userId, wordIds)
+  // 有待结算行时先把已完成/之前未结算的每日聚合落成 FSRS，再用最新状态选词。
+  if (pendingSettle) {
+    await settlePendingDailyReviews(userId, { ...settleOptions, maxTxAttempts: 2 })
+  }
+  // 第 2 轮并行：本书词统计 + 学习进度 + 今日复习汇总（都依赖结算完成后的最新状态）。
+  const [statsMap, foundProgress, todayOverview] = await Promise.all([
+    loadUserWordStats(userId, wordIds),
+    prisma.bookStudyProgress.findUnique({
+      where: { learnerId_bookId: { learnerId: userId, bookId: book.id } }
+    }),
+    mode === 'smart'
+      ? loadTodayDailyOverview(
+          userId,
+          trainingType as DailyReviewSkill | undefined,
+          trainingType ? wordIds : [],
+          now
+        )
+      : Promise.resolve(null)
+  ])
   const aggregated = aggregateBookWordStats(wordIds, statsMap)
-  const now = new Date()
 
-  let progress = await prisma.bookStudyProgress.findUnique({
-    where: { learnerId_bookId: { learnerId: userId, bookId: book.id } }
-  })
-
+  let progress = foundProgress
   if (!progress) {
     progress = await prisma.bookStudyProgress.create({
       data: { learnerId: userId, bookId: book.id, practicedWordIds: [] }
@@ -244,13 +265,7 @@ export async function getSessionWords(
     const byId = new Map(bookWords.map(bv => [bv.wordId, bv]))
     // 答错：下一组必须再出现。熟悉且答对：当天不再出现。
     // 不熟悉但答对：可以再出现，不占必须名额。
-    const todayOverview = await loadTodayDailyOverview(
-      userId,
-      trainingType as DailyReviewSkill | undefined,
-      trainingType ? wordIds : [],
-      now
-    )
-    const dailyRows = todayOverview.rows
+    const dailyRows = todayOverview?.rows ?? []
     const repeatRole = (row: (typeof dailyRows)[number]) =>
       sameDayRepeatRole(row.lastCorrect, readAllowRepeat(row.modeStats))
     const remedialWords = dailyRows
@@ -285,7 +300,7 @@ export async function getSessionWords(
     const remaining = Math.max(0, count - remedialWords.length)
     const { dailyNewRemaining, newLimitReached } = planDailyNew(candidates, {
       count: remaining,
-      learnedToday: todayOverview.newWordsToday,
+      learnedToday: todayOverview?.newWordsToday ?? 0,
       extraNew: opts?.extraNew
     })
     const selectedIds = remaining

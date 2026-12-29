@@ -1,3 +1,4 @@
+import { invalidateAccountRuntime } from './account-runtime.service'
 import { randomBytes } from 'crypto'
 import prisma from '../prisma/client'
 import { hashPassword, comparePassword } from '../utils/password'
@@ -507,6 +508,7 @@ export async function bindGuestPhone(userId: string, phone: string, code: string
     where: { id: userId },
     data: { phone: normalized, isGuest: false, zhidouGrantedOn: todayKey() }
   })
+  await invalidateAccountRuntime(userId)
   return withFamily(updated)
 }
 

@@ -1,3 +1,4 @@
+import { invalidateAccountRuntime } from './account-runtime.service'
 import { randomUUID } from 'node:crypto'
 import { Prisma } from '@prisma/client'
 import prisma from '../prisma/client'
@@ -578,6 +579,7 @@ async function applyRefundSuccess(refundId: string, providerRefundId?: string): 
   })
   if (revokedUserId != null) {
     await invalidatePermissionCache(revokedUserId)
+    await invalidateAccountRuntime(revokedUserId)
   }
   if (changed) {
     notifyAdminQuiet(
@@ -882,6 +884,7 @@ export async function fulfillPaymentOrder(
   })
   // 支付成功后权限立即生效（避免权限短缓存让用户看到 403）
   await invalidatePermissionCache(order.userId)
+  await invalidateAccountRuntime(order.userId)
   if (order.status !== 'paid' && fulfilled.status === 'paid') {
     notifyAdminQuiet(
       '新订单支付成功',

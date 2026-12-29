@@ -1,3 +1,4 @@
+import { invalidateAccountRuntime } from './account-runtime.service'
 import { randomBytes } from 'crypto'
 import type { Prisma } from '@prisma/client'
 import prisma from '../prisma/client'
@@ -277,7 +278,7 @@ async function bindVerifiedPhone(userId: string, phone: string): Promise<BindPho
     where: { id: userId },
     data: { phone, isGuest: false, zhidouGrantedOn: todayKey() }
   })
-  await Promise.all([dropUserCache(userId), invalidatePermissionCache(userId)])
+  await Promise.all([dropUserCache(userId), invalidatePermissionCache(userId), invalidateAccountRuntime(userId)])
   return { status: 'bound', bound: true, user: await getProfile(userId) }
 }
 
@@ -436,6 +437,7 @@ async function applyPhoneAfterMerge(targetId: string, phone: string): Promise<vo
     where: { id: targetId },
     data: { phone, isGuest: false }
   })
+  await invalidateAccountRuntime(targetId)
 }
 
 /** 用户确认冲突选择：保留当前账号（把原账号合并进来）或保留原账号（切换登录到原账号）。 */
@@ -522,7 +524,7 @@ export async function resolveBindingConflict(
     await applyWechatAfterMerge(targetId, payload.identity)
   }
 
-  await Promise.all([invalidatePermissionCache(targetId), dropUserCache(targetId)])
+  await Promise.all([invalidatePermissionCache(targetId), dropUserCache(targetId), invalidateAccountRuntime(targetId)])
   const profile = await getProfile(targetId)
 
   if (keepCurrent) {

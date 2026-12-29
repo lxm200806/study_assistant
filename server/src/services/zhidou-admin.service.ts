@@ -1,3 +1,4 @@
+import { flushZhidouForAccount, invalidateAccountRuntime } from './account-runtime.service'
 import prisma from '../prisma/client'
 import { planZhidouAdjust } from './zhidou-admin-logic'
 import { zhidouEntryTitle } from './zhidou-ledger'
@@ -159,6 +160,7 @@ export async function listAdminUsers(input: {
 }
 
 export async function getAdminUser(id: string) {
+  await flushZhidouForAccount(id)
   const user = await prisma.user.findUnique({
     where: { id },
     select: {
@@ -327,7 +329,9 @@ export async function getAdminUser(id: string) {
 
 /** 改余额和写流水在同一个事务里。余额不够时两边都不写。 */
 export async function adjustUserZhidou(actorId: string, userId: string, amount: number, reason: string, note: string) {
-  return prisma.$transaction(async tx => {
+  const flushed = await flushZhidouForAccount(userId)
+  if (!flushed) throw new Error('ZHI_DOU_FLUSH_FAILED')
+  const result = await prisma.$transaction(async tx => {
     const user = await tx.user.findUnique({
       where: { id: userId },
       select: { zhidou: true, username: true }
@@ -351,6 +355,8 @@ export async function adjustUserZhidou(actorId: string, userId: string, amount: 
     })
     return { balance: updated.zhidou, entry }
   })
+  await invalidateAccountRuntime(userId)
+  return result
 }
 
 export async function renameAdminUser(id: string, displayName: string) {

@@ -383,7 +383,11 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     expect(screenScoreStat?.score).toBe(60)
     expect(screenScoreStat?.scoreSuccesses).toBe(1)
     expect(screenScoreStat?.due).not.toBeNull()
-    expect((screenScoreStat?.due?.getTime() ?? 0) - Date.now()).toBeGreaterThan(60 * 60 * 1000)
+    // 正常在 1 小时以后；临近午夜时按天到期会规范到次日 0 点，此时按日期判断。
+    const screenDue = screenScoreStat!.due!
+    expect(
+      screenDue.getTime() - Date.now() > 60 * 60 * 1000 || todayKey(screenDue) > todayKey()
+    ).toBe(true)
 
     const clean = await authed(api.post('/api/screening/answer')).send({
       bookCode,

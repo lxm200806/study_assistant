@@ -290,13 +290,18 @@ type BooksResult = BookListRow[]
 type BookWithVocabulary = Prisma.BookGetPayload<{
   include: { vocabulary: { include: { word: true } } }
 }>
+type BookAccessMeta = { id: string; code: string; isFree: boolean }
 const booksCache = new TtlCache<string, BooksResult>(60_000)
 // 整本书的词表读一次要拼 1000+ 行，取词/取进度/拼读每次都读同一份，缓存后避免重复查库。
 const bookByCodeCache = new TtlCache<string, BookWithVocabulary>(60_000, 20)
+// 权限校验只关心「这本书存不存在、是不是免费书」，用小元数据缓存覆盖全部词书。
+const bookAccessMetaCache = new TtlCache<string, BookAccessMeta>(60_000, 300)
+const bookLoadPromises = new Map<string, Promise<BookWithVocabulary | null>>()
 
 export function clearBooksCache(): void {
   booksCache.clear()
   bookByCodeCache.clear()
+  bookAccessMetaCache.clear()
 }
 
 export async function initBooks(onlyCodes?: string[], opts?: { force?: boolean }) {
@@ -384,24 +389,45 @@ export async function getBookMetaByCode(code: string) {
   }
 }
 
+export async function getBookAccessMeta(code: string): Promise<BookAccessMeta | null> {
+  const cached = bookAccessMetaCache.get(code)
+  if (cached) return cached
+  const book = await prisma.book.findUnique({
+    where: { code },
+    select: { id: true, code: true, isFree: true }
+  })
+  if (book) bookAccessMetaCache.set(code, book)
+  return book
+}
+
 export async function getBookByCode(code: string): Promise<BookWithVocabulary | null> {
   const cached = bookByCodeCache.get(code)
   if (cached) return cached
+  const pending = bookLoadPromises.get(code)
+  if (pending) return pending
 
-  const book = await prisma.book.findUnique({
-    where: { code },
-    include: {
-      vocabulary: {
-        include: {
-          word: true
-        },
-        orderBy: { sortOrder: 'asc' }
+  const promise = (async () => {
+    const book = await prisma.book.findUnique({
+      where: { code },
+      include: {
+        vocabulary: {
+          include: {
+            word: true
+          },
+          orderBy: { sortOrder: 'asc' }
+        }
       }
-    }
-  })
-  // 只缓存命中，避免书还没同步时的空结果被缓存。
-  if (book) bookByCodeCache.set(code, book)
-  return book
+    })
+    // 只缓存命中，避免书还没同步时的空结果被缓存。
+    if (book) bookByCodeCache.set(code, book)
+    return book
+  })()
+  bookLoadPromises.set(code, promise)
+  try {
+    return await promise
+  } finally {
+    if (bookLoadPromises.get(code) === promise) bookLoadPromises.delete(code)
+  }
 }
 
 export async function getRandomWordsFromBook(bookCode: string, count: number = 10) {

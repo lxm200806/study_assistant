@@ -1,3 +1,4 @@
+import { invalidateAccountRuntime } from './account-runtime.service'
 import prisma from '../prisma/client'
 import { invalidatePermissionCache } from '../entitlements/entitlement.service'
 import {
@@ -328,6 +329,7 @@ export async function joinClassByInviteCode(
       data: { groupId: group.id, accountId, joinedAt: now }
     })
   })
+  await invalidateAccountRuntime(accountId)
   return {
     id: member.id,
     groupId: group.id,
@@ -357,6 +359,7 @@ export async function leaveClass(accountId: string, groupId: string) {
       data: { status: 'revoked' }
     })
   ])
+  await invalidateAccountRuntime(accountId)
   return {
     groupId,
     leftAt: now,
@@ -608,6 +611,7 @@ export async function redeemClassVipCode(accountId: string, rawCode: string) {
     }
   })
   await invalidatePermissionCache(accountId)
+  await invalidateAccountRuntime(accountId)
   return { ...outcome, vipActive: true }
 }
 
@@ -635,5 +639,6 @@ export async function removeClassMember(
       data: { status: 'revoked' }
     })
   ])
+  await invalidateAccountRuntime(member.accountId)
   return { id: member.id, removedAt: now }
 }

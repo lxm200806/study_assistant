@@ -1,9 +1,10 @@
+import { flushPendingZhidouForUser } from '../services/account-runtime.service'
 import { Request, Response } from 'express'
 import { practice, getReviewWords, getTrainingHistory } from '../services/training.service'
 import { completeBookSession } from '../services/coverage.service'
+import { getBookByCode } from '../services/book.service'
 import { assertBookAccess } from '../services/book-access.service'
 import { verifySessionToken } from '../services/session-token'
-import prisma from '../prisma/client'
 import { studyUserId } from '../middleware/auth'
 import { internalError } from '../utils/http-errors'
 import { chargeZhidou } from '../services/zhidou.service'
@@ -151,16 +152,13 @@ export async function completeSessionHandler(req: Request, res: Response) {
     }
 
     await assertBookAccess(userId, code)
-    const book = await prisma.book.findUnique({ where: { code }, select: { id: true } })
+    // 词书已带词表缓存在进程内，不再每次交卷回库查 Book / BookVocabulary。
+    const book = await getBookByCode(code)
     if (!book) {
       return res.status(404).json({ success: false, error: 'Book not found' })
     }
-
-    const rows = await prisma.bookVocabulary.findMany({
-      where: { bookId: book.id, wordId: { in: uniqueWordIds } },
-      select: { wordId: true }
-    })
-    if (rows.length !== uniqueWordIds.length) {
+    const bookWordIds = new Set(book.vocabulary.map(bv => bv.wordId))
+    if (uniqueWordIds.some(id => !bookWordIds.has(id))) {
       return res.status(400).json({
         success: false,
         error: 'wordIds contain words outside this book'
@@ -168,6 +166,8 @@ export async function completeSessionHandler(req: Request, res: Response) {
     }
 
     const result = await completeBookSession(userId, code, uniqueWordIds)
+    // 交卷即结算点：把本轮缓存在内存里的答错扣豆一次落库（失败留给下次/定时任务重试）。
+    await flushPendingZhidouForUser(userId)
     res.status(200).json({ success: true, data: result, newlyCovered: result.newlyCovered })
   } catch (error) {
     const message = (error as Error).message

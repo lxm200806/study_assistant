@@ -3,7 +3,7 @@ interface Entry<V> {
   expiresAt: number
 }
 
-/** 小型进程内 TTL 缓存；多实例部署时仅作为本实例缓存。 */
+/** 小型进程内 TTL 缓存（容量满时按最近最少使用淘汰）；多实例部署时仅作为本实例缓存。 */
 export class TtlCache<K, V> {
   private readonly entries = new Map<K, Entry<V>>()
 
@@ -19,6 +19,9 @@ export class TtlCache<K, V> {
       this.entries.delete(key)
       return null
     }
+    // 命中后移到队尾，保持 Map 顺序即最近使用顺序（过期时间不变）。
+    this.entries.delete(key)
+    this.entries.set(key, entry)
     return entry.value
   }
 

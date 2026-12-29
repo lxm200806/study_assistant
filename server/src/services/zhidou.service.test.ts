@@ -6,9 +6,9 @@ const prismaMock = vi.hoisted(() => ({
   user: { findUnique: vi.fn(), update: vi.fn() },
   subscription: { findFirst: vi.fn() },
   classMember: { findMany: vi.fn() },
-  vocabulary: { findUnique: vi.fn() },
-  zhiDouCharge: { create: vi.fn() },
-  zhiDouLedger: { create: vi.fn(), findMany: vi.fn() },
+  vocabulary: { findMany: vi.fn() },
+  zhiDouCharge: { findMany: vi.fn(), createMany: vi.fn() },
+  zhiDouLedger: { create: vi.fn(), createMany: vi.fn(), findMany: vi.fn() },
   $transaction: vi.fn()
 }))
 
@@ -20,6 +20,11 @@ vi.mock('../prisma/client', () => ({ default: prismaMock }))
 vi.mock('./settings.service', () => settingsMock)
 
 import { chargeZhidou, getZhidouStatus } from './zhidou.service'
+import {
+  flushZhidouForAccount,
+  getPendingZhidouEvents,
+  resetAccountRuntimeState
+} from './account-runtime.service'
 
 const today = todayKey()
 
@@ -28,14 +33,19 @@ function freeUser(zhidou: number, grantedOn = today) {
 }
 
 beforeEach(() => {
+  resetAccountRuntimeState()
   vi.clearAllMocks()
   prismaMock.learner.findUnique.mockResolvedValue({ id: 'learner-1', accountId: 'acc' })
   prismaMock.subscription.findFirst.mockResolvedValue(null)
   prismaMock.classMember.findMany.mockResolvedValue([])
-  prismaMock.vocabulary.findUnique.mockResolvedValue({ word: 'apple', displayWord: 'apple' })
+  prismaMock.vocabulary.findMany.mockResolvedValue([
+    { id: 'w1', word: 'apple', displayWord: 'apple' }
+  ])
   prismaMock.user.update.mockImplementation(async ({ data }: { data: { zhidou: number } }) => ({ zhidou: data.zhidou }))
   prismaMock.zhiDouLedger.create.mockResolvedValue({ id: 'entry-1' })
-  prismaMock.zhiDouCharge.create.mockResolvedValue({})
+  prismaMock.zhiDouLedger.createMany.mockResolvedValue({ count: 1 })
+  prismaMock.zhiDouCharge.findMany.mockResolvedValue([])
+  prismaMock.zhiDouCharge.createMany.mockResolvedValue({ count: 1 })
   settingsMock.getClassDailyZhidou.mockResolvedValue(200)
   prismaMock.$transaction.mockImplementation(async (work: unknown) => {
     if (typeof work === 'function') return work(prismaMock)
@@ -59,18 +69,31 @@ describe('知豆流水', () => {
     })
   })
 
-  it('认读答错扣 10，并记下单词', async () => {
+  it('认读答错先在内存扣 10，结算 flush 时入库并记下单词', async () => {
     prismaMock.user.findUnique.mockResolvedValue(freeUser(50))
     const status = await chargeZhidou('learner-1', { kind: 'recognition', wordId: 'w1', wrong: true })
     expect(status.balance).toBe(40)
-    expect(prismaMock.zhiDouLedger.create).toHaveBeenCalledWith({
-      data: expect.objectContaining({
-        accountId: 'acc',
-        delta: -10,
-        balanceAfter: 40,
-        reason: 'wrong',
-        wordLabel: 'apple'
-      })
+    // 答题过程中不写库，等结算/flush 才落库。
+    expect(prismaMock.user.update).not.toHaveBeenCalled()
+    expect(prismaMock.zhiDouLedger.createMany).not.toHaveBeenCalled()
+
+    await expect(flushZhidouForAccount('acc')).resolves.toBe(true)
+    expect(getPendingZhidouEvents('acc')).toHaveLength(0)
+    expect(prismaMock.user.update).toHaveBeenCalledWith({
+      where: { id: 'acc' },
+      data: { zhidou: 40 }
+    })
+    expect(prismaMock.zhiDouLedger.createMany).toHaveBeenCalledWith({
+      data: [
+        expect.objectContaining({
+          accountId: 'acc',
+          delta: -10,
+          balanceAfter: 40,
+          reason: 'wrong',
+          wordLabel: 'apple'
+        })
+      ],
+      skipDuplicates: true
     })
   })
 
@@ -78,28 +101,68 @@ describe('知豆流水', () => {
     prismaMock.user.findUnique.mockResolvedValue({ ...freeUser(50), isAdmin: true })
     const status = await chargeZhidou('learner-1', { kind: 'recognition', wordId: 'w1', wrong: true })
     expect(status.balance).toBe(50)
-    expect(prismaMock.zhiDouLedger.create).not.toHaveBeenCalled()
+    await expect(flushZhidouForAccount('acc')).resolves.toBe(true)
+    expect(prismaMock.zhiDouLedger.createMany).not.toHaveBeenCalled()
     expect(prismaMock.user.update).not.toHaveBeenCalled()
   })
 
   it('拼写同一个词同一天第二次答错不再扣、不再记', async () => {
     prismaMock.user.findUnique.mockResolvedValue(freeUser(50))
-    prismaMock.zhiDouCharge.create.mockRejectedValue(Object.assign(new Error('dup'), { code: 'P2002' }))
-    const status = await chargeZhidou('learner-1', {
+    const first = await chargeZhidou('learner-1', {
       kind: 'spelling',
       wordId: 'w1',
       mode: 'dictation',
       wrong: true
     })
-    expect(status.balance).toBe(50)
-    expect(prismaMock.zhiDouLedger.create).not.toHaveBeenCalled()
+    expect(first.balance).toBe(40)
+    const second = await chargeZhidou('learner-1', {
+      kind: 'spelling',
+      wordId: 'w1',
+      mode: 'dictation',
+      wrong: true
+    })
+    expect(second.balance).toBe(40)
+    expect(getPendingZhidouEvents('acc')).toHaveLength(1)
+
+    await flushZhidouForAccount('acc')
+    expect(prismaMock.zhiDouCharge.createMany).toHaveBeenCalledWith({
+      data: [{ learnerId: 'learner-1', wordId: 'w1', day: today }],
+      skipDuplicates: true
+    })
+    expect(prismaMock.zhiDouLedger.createMany).toHaveBeenCalledTimes(1)
+    expect(prismaMock.zhiDouLedger.createMany.mock.calls[0][0].data).toHaveLength(1)
   })
 
   it('跟写答错不记流水', async () => {
     prismaMock.user.findUnique.mockResolvedValue(freeUser(50))
-    await chargeZhidou('learner-1', { kind: 'spelling', wordId: 'w1', mode: 'follow', wrong: true })
-    expect(prismaMock.zhiDouLedger.create).not.toHaveBeenCalled()
-    expect(prismaMock.zhiDouCharge.create).not.toHaveBeenCalled()
+    const status = await chargeZhidou('learner-1', { kind: 'spelling', wordId: 'w1', mode: 'follow', wrong: true })
+    expect(status.balance).toBe(50)
+    expect(getPendingZhidouEvents('acc')).toHaveLength(0)
+    await flushZhidouForAccount('acc')
+    expect(prismaMock.zhiDouLedger.createMany).not.toHaveBeenCalled()
+    expect(prismaMock.zhiDouCharge.createMany).not.toHaveBeenCalled()
+  })
+
+  it('落库失败时放回待落库队列，后续 flush 重试成功', async () => {
+    prismaMock.user.findUnique.mockResolvedValue(freeUser(50))
+    await chargeZhidou('learner-1', { kind: 'recognition', wordId: 'w1', wrong: true })
+    const original = prismaMock.$transaction.getMockImplementation()
+    prismaMock.$transaction.mockImplementationOnce(async (work: unknown) => {
+      if (typeof work === 'function') throw new Error('db down')
+      return Promise.all(work as Promise<unknown>[])
+    })
+
+    await expect(flushZhidouForAccount('acc')).resolves.toBe(false)
+    expect(getPendingZhidouEvents('acc')).toHaveLength(1)
+    expect(prismaMock.user.update).not.toHaveBeenCalled()
+
+    prismaMock.$transaction.mockImplementation(original)
+    await expect(flushZhidouForAccount('acc')).resolves.toBe(true)
+    expect(getPendingZhidouEvents('acc')).toHaveLength(0)
+    expect(prismaMock.user.update).toHaveBeenCalledWith({
+      where: { id: 'acc' },
+      data: { zhidou: 40 }
+    })
   })
 })
 
@@ -151,6 +214,7 @@ describe('班级知豆', () => {
       wrong: true
     })
     expect(charged.balance).toBe(0)
+    expect(getPendingZhidouEvents('acc')).toHaveLength(0)
     expect(prismaMock.user.update).not.toHaveBeenCalled()
     expect(prismaMock.zhiDouLedger.create).not.toHaveBeenCalled()
   })

@@ -195,10 +195,33 @@ export async function applyScoreForDailyRowInTx(
  * 一次查出涉及词的技能/拼读/日聚合，逐行算分后统一更新 scoreSettledAt，每个词只刷新一次 WordScore。
  * 逐行串行时每个词要 3 次查询 + 1 次 upsert；拼读行涉及认读记分与逐模式记分，仍走 applyScoreForDailyRowInTx。
  */
+export interface DailyScoreStatsRow {
+  wordId: string
+  type: string
+  practiceCount: number
+  score: number
+  scoreSuccesses: number
+  wrongStreak: number
+}
+
+export interface DailyScoreTypingRow {
+  wordId: string
+  mode: string
+  score: number
+  practiceCount: number
+}
+
+export interface DailyScorePreload {
+  stats: DailyScoreStatsRow[]
+  typingStats: DailyScoreTypingRow[]
+  dailyRows: DailyWordReview[]
+}
+
 export async function applyScoreForDailyRowsInTx(
   tx: Tx,
   rows: DailyWordReview[],
-  now: Date = new Date()
+  now: Date = new Date(),
+  preload?: DailyScorePreload
 ): Promise<void> {
   const pending = rows.filter(row => !row.scoreSettledAt && row.skill !== 'typing')
   if (pending.length === 0) return
@@ -207,26 +230,33 @@ export async function applyScoreForDailyRowsInTx(
   const today = todayKey(now)
   const dates = [...new Set([...pending.map(row => row.date), today])]
 
-  const [stats, typingStats, dailyRows] = await Promise.all([
-    tx.vocabularyStat.findMany({
-      where: { learnerId, wordId: { in: wordIds } },
-      select: {
-        wordId: true,
-        type: true,
-        practiceCount: true,
-        score: true,
-        scoreSuccesses: true,
-        wrongStreak: true
-      }
-    }),
-    tx.typingModeStat.findMany({
-      where: { learnerId, wordId: { in: wordIds } },
-      select: { wordId: true, mode: true, score: true, practiceCount: true }
-    }),
-    tx.dailyWordReview.findMany({
-      where: { learnerId, wordId: { in: wordIds }, date: { in: dates } }
-    })
-  ])
+  const wordIdSet = new Set(wordIds)
+  const [stats, typingStats, dailyRows] = preload
+    ? [
+        preload.stats.filter(stat => wordIdSet.has(stat.wordId)),
+        preload.typingStats.filter(stat => wordIdSet.has(stat.wordId)),
+        preload.dailyRows.filter(row => wordIdSet.has(row.wordId))
+      ]
+    : await Promise.all([
+        tx.vocabularyStat.findMany({
+          where: { learnerId, wordId: { in: wordIds } },
+          select: {
+            wordId: true,
+            type: true,
+            practiceCount: true,
+            score: true,
+            scoreSuccesses: true,
+            wrongStreak: true
+          }
+        }),
+        tx.typingModeStat.findMany({
+          where: { learnerId, wordId: { in: wordIds } },
+          select: { wordId: true, mode: true, score: true, practiceCount: true }
+        }),
+        tx.dailyWordReview.findMany({
+          where: { learnerId, wordId: { in: wordIds }, date: { in: dates } }
+        })
+      ])
 
   type StatRow = {
     wordId: string

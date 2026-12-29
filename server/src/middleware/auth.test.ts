@@ -22,7 +22,7 @@ vi.mock('../prisma/client', () => ({ default: prismaMock }))
 vi.mock('../services/kv.service', () => kvMock)
 
 import { generateAccessToken } from '../utils/jwt'
-import { authMiddleware } from './auth'
+import { authMiddleware, resetAccountActiveThrottle } from './auth'
 
 function request(token?: string): Request {
   return {
@@ -77,6 +77,7 @@ function userWithLearner(overrides: Record<string, unknown> = {}) {
 
 beforeEach(() => {
   vi.clearAllMocks()
+  resetAccountActiveThrottle()
   kvMock.kvIncrWindow.mockResolvedValue({ count: 2, resetAt: 0 })
   prismaMock.user.update.mockResolvedValue({})
   prismaMock.accountDailyActive.upsert.mockResolvedValue({})
@@ -179,6 +180,23 @@ describe('authMiddleware', () => {
       expect.stringMatching(/^dau:u1:/),
       24 * 60 * 60 * 1000
     )
+  })
+
+  it('skips the daily-active Redis counter after the first request of the day', async () => {
+    prismaMock.authSession.findFirst.mockResolvedValue({
+      id: 's1',
+      user: userWithLearner()
+    })
+    kvMock.kvIncrWindow.mockResolvedValue({ count: 1, resetAt: 0 })
+
+    await invoke(request(generateAccessToken('u1', 'alice', 1, 's1')))
+    await vi.waitFor(() =>
+      expect(prismaMock.accountDailyActive.upsert).toHaveBeenCalledTimes(1)
+    )
+    await invoke(request(generateAccessToken('u1', 'alice', 1, 's1')))
+    await new Promise(resolve => setTimeout(resolve, 0))
+
+    expect(kvMock.kvIncrWindow).toHaveBeenCalledTimes(1)
   })
 
   it('records a presence touch after a valid session', async () => {
