@@ -11,13 +11,17 @@ export function isRetryableTxError(error: unknown): boolean {
   return err.code === 'P2010' && (err.meta?.code === '40001' || err.meta?.code === '40P01')
 }
 
+function sleep(ms: number): Promise<void> {
+  return new Promise(resolve => setTimeout(resolve, ms))
+}
+
 /**
- * 以 Serializable 隔离级别运行事务，冲突时自动重试。
+ * 以 Serializable 隔离级别运行事务，冲突时带退避与抖动重试（避免高并发下同时重试再次撞车）。
  * 用于「读-改-写」型统计，避免并发请求互相覆盖或重复累加。
  */
 export async function runSerializable<T>(
   fn: (tx: Prisma.TransactionClient) => Promise<T>,
-  attempts = 3
+  attempts = 5
 ): Promise<T> {
   let lastError: unknown
   for (let attempt = 0; attempt < attempts; attempt++) {
@@ -28,6 +32,9 @@ export async function runSerializable<T>(
     } catch (error) {
       lastError = error
       if (!isRetryableTxError(error)) throw error
+      if (attempt < attempts - 1) {
+        await sleep(15 * 2 ** attempt + Math.floor(Math.random() * 25))
+      }
     }
   }
   throw lastError

@@ -188,7 +188,7 @@ export async function practice(userId: string, dto: PracticeDto): Promise<Practi
         throw error
       }
       lastError = error
-      await new Promise(resolve => setTimeout(resolve, attempt * 10))
+      await new Promise(resolve => setTimeout(resolve, attempt * 10 + Math.floor(Math.random() * 20)))
     }
   }
 
