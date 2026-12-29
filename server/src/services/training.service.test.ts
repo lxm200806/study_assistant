@@ -98,6 +98,9 @@ describe('isRetryableTransactionError', () => {
   it('只重试写冲突与唯一约束错误', () => {
     expect(isRetryableTransactionError({ code: 'P2034' })).toBe(true)
     expect(isRetryableTransactionError({ code: 'P2002' })).toBe(true)
+    expect(isRetryableTransactionError({ code: 'P2010', meta: { code: '40001' } })).toBe(true)
+    expect(isRetryableTransactionError({ code: 'P2010', meta: { code: '40P01' } })).toBe(true)
+    expect(isRetryableTransactionError({ code: 'P2010', meta: { code: '23505' } })).toBe(false)
     expect(isRetryableTransactionError({ code: 'P2025' })).toBe(false)
     expect(isRetryableTransactionError(new Error('boom'))).toBe(false)
     expect(isRetryableTransactionError(null)).toBe(false)

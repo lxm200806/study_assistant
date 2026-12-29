@@ -15,6 +15,7 @@ import {
   settledPracticeFields
 } from './daily-review.service'
 import { todayKey } from '../utils/date-key'
+import { isRetryableTxError } from '../prisma/tx'
 
 export interface PracticeResult extends FsrsStatFields {
   wordId: string
@@ -24,11 +25,9 @@ export interface PracticeResult extends FsrsStatFields {
 }
 
 const TX_MAX_ATTEMPTS = 3
-const RETRYABLE_PRISMA_CODES = new Set(['P2034', 'P2002'])
 
 export function isRetryableTransactionError(error: unknown): boolean {
-  const code = (error as { code?: unknown } | null)?.code
-  return typeof code === 'string' && RETRYABLE_PRISMA_CODES.has(code)
+  return isRetryableTxError(error)
 }
 
 function toPracticeResult(

@@ -1,12 +1,14 @@
 import { Prisma } from '@prisma/client'
 import prisma from './client'
 
-function isRetryableTxError(error: unknown): boolean {
-  if (error instanceof Prisma.PrismaClientKnownRequestError) {
-    // P2034：串行化事务写冲突/死锁；P2002：并发首次创建同一行
-    return error.code === 'P2034' || error.code === 'P2002'
-  }
-  return false
+export function isRetryableTxError(error: unknown): boolean {
+  const err = error as { code?: unknown; meta?: { code?: unknown } } | null
+  if (!err || typeof err !== 'object') return false
+  // P2034：串行化事务写冲突/死锁；P2002：并发首次创建同一行
+  if (err.code === 'P2034' || err.code === 'P2002') return true
+  // raw SQL 在 Serializable 事务里冲突时 Prisma 报 P2010，底层 Postgres 码在 meta.code：
+  // 40001 串行化失败、40P01 死锁。
+  return err.code === 'P2010' && (err.meta?.code === '40001' || err.meta?.code === '40P01')
 }
 
 /**
