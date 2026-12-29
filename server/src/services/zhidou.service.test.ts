@@ -44,6 +44,7 @@ beforeEach(() => {
   prismaMock.user.update.mockImplementation(async ({ data }: { data: { zhidou: number } }) => ({ zhidou: data.zhidou }))
   prismaMock.zhiDouLedger.create.mockResolvedValue({ id: 'entry-1' })
   prismaMock.zhiDouLedger.createMany.mockResolvedValue({ count: 1 })
+  prismaMock.zhiDouLedger.findMany.mockResolvedValue([])
   prismaMock.zhiDouCharge.findMany.mockResolvedValue([])
   prismaMock.zhiDouCharge.createMany.mockResolvedValue({ count: 1 })
   settingsMock.getClassDailyZhidou.mockResolvedValue(200)

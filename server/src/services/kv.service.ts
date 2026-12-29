@@ -140,6 +140,24 @@ export async function kvSet(key: string, value: unknown, ttlMs: number): Promise
   memory.set(key, { value: payload, expiresAt })
 }
 
+/** 自增计数键并返回自增后的值；Redis 不可用时退回进程内 Map。 */
+export async function kvIncr(key: string): Promise<number> {
+  const redis = await readyClient()
+  if (redis) {
+    try {
+      return await redis.incr(key)
+    } catch {
+      // fall through
+    }
+  }
+  const now = Date.now()
+  const entry = memory.get(key)
+  const current = entry && entry.expiresAt > now ? Number(entry.value) || 0 : 0
+  const next = current + 1
+  memory.set(key, { value: String(next), expiresAt: now + 10 * 365 * 86400 * 1000 })
+  return next
+}
+
 /** 读取并立即删除（一次性消费）；Redis 下用 Lua 脚本保证原子性。 */
 export async function kvTake<T>(key: string): Promise<T | null> {
   const redis = await readyClient()

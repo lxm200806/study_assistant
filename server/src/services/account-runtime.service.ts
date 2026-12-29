@@ -4,6 +4,7 @@ import { todayKey } from '../utils/date-key'
 import { log } from '../utils/logger'
 import { applyPenalty, planDailyGrant } from './zhidou-logic'
 import { getClassDailyZhidou } from './settings.service'
+import { kvGet, kvIncr } from './kv.service'
 
 const MEMBER_PLANS = ['english_core_month', 'english_core_year', 'english_core_5y']
 const ZHIDOU_FLUSH_INTERVAL_MS = Math.max(
@@ -54,8 +55,62 @@ const pendingByAccount = new Map<string, PendingZhidouEvent[]>()
 const flushChains = new Map<string, Promise<boolean>>()
 const spellingByLearner = new Map<string, { day: string; words: Set<string> }>()
 
+// 多进程（api / admin-api）之间用全局版本号通知缓存失效：任何进程改了账号状态就 +1，
+// 其他进程每秒最多读一次 Redis 版本号，发现变化后清空本进程缓存并先落库 pending。
+const RUNTIME_VERSION_KEY = 'account_runtime:invalidate_version'
+const VERSION_CHECK_INTERVAL_MS = 1_000
+let runtimeEpoch = 0
+let lastSeenVersion: number | null = null
+let versionCheckedAt = 0
+let versionCheckPromise: Promise<void> | null = null
+
+function clearLocalRuntimeCaches(): void {
+  runtimeEpoch += 1
+  states.clear()
+  learnerAccounts.clear()
+  loadPromises.clear()
+  generations.clear()
+  spellingByLearner.clear()
+}
+
+async function syncRuntimeVersion(): Promise<void> {
+  if (process.env.NODE_ENV === 'test') return
+  const nowMs = Date.now()
+  if (nowMs - versionCheckedAt < VERSION_CHECK_INTERVAL_MS) return
+  versionCheckedAt = nowMs
+  if (versionCheckPromise) return versionCheckPromise
+  versionCheckPromise = (async () => {
+    try {
+      const raw = await kvGet<number | string | null>(RUNTIME_VERSION_KEY)
+      const version = Number(raw ?? 0)
+      if (lastSeenVersion == null) {
+        lastSeenVersion = version
+        return
+      }
+      if (version === lastSeenVersion) return
+      lastSeenVersion = version
+      // 先把本进程尚未落库的扣豆按数据库当前余额写掉，再丢弃旧缓存。
+      await flushAllPendingZhidou().catch(() => {})
+      clearLocalRuntimeCaches()
+    } finally {
+      versionCheckPromise = null
+    }
+  })()
+  return versionCheckPromise
+}
+
+function broadcastRuntimeInvalidation(): void {
+  if (process.env.NODE_ENV === 'test') return
+  void kvIncr(RUNTIME_VERSION_KEY)
+    .then(version => {
+      lastSeenVersion = version
+    })
+    .catch(() => {})
+}
+
 /** 测试用：清空全部进程内状态。 */
 export function resetAccountRuntimeState(): void {
+  runtimeEpoch += 1
   states.clear()
   learnerAccounts.clear()
   loadPromises.clear()
@@ -63,6 +118,9 @@ export function resetAccountRuntimeState(): void {
   pendingByAccount.clear()
   flushChains.clear()
   spellingByLearner.clear()
+  lastSeenVersion = null
+  versionCheckedAt = 0
+  versionCheckPromise = null
 }
 
 export function isRuntimeMember(state: AccountRuntimeState, now: Date): boolean {
@@ -79,6 +137,7 @@ export function isRuntimeMember(state: AccountRuntimeState, now: Date): boolean 
 export async function resolveAccount(
   userOrLearnerId: string
 ): Promise<{ accountId: string; learnerId: string | null }> {
+  await syncRuntimeVersion()
   const cached = learnerAccounts.get(userOrLearnerId)
   if (cached !== undefined) {
     return cached === null
@@ -164,6 +223,7 @@ async function maybeGrantDailyZhidou(state: AccountRuntimeState, now: Date): Pro
 }
 
 async function loadRuntime(accountId: string): Promise<AccountRuntimeState | null> {
+  const epoch = runtimeEpoch
   const gen = generations.get(accountId) ?? 0
   const [user, memberships] = await Promise.all([
     prisma.user.findUnique({
@@ -203,6 +263,13 @@ async function loadRuntime(accountId: string): Promise<AccountRuntimeState | nul
     zhidou: user.zhidou,
     zhidouGrantedOn: user.zhidouGrantedOn
   }
+  // 缓存被外部失效重建时，若本进程仍有未落库的扣豆，先叠加到内存余额上。
+  const pending = pendingByAccount.get(accountId)
+  if (pending && pending.length > 0) {
+    let zhidou = state.zhidou
+    for (const event of pending) zhidou = Math.max(0, zhidou + event.delta)
+    state.zhidou = zhidou
+  }
   if (!isRuntimeMember(state, now)) {
     const sub = await prisma.subscription.findFirst({
       where: {
@@ -217,7 +284,9 @@ async function loadRuntime(accountId: string): Promise<AccountRuntimeState | nul
     if (sub) state.subscriptionMemberUntil = sub.endsAt
   }
   await maybeGrantDailyZhidou(state, now)
-  if ((generations.get(accountId) ?? 0) === gen) states.set(accountId, state)
+  if (epoch === runtimeEpoch && (generations.get(accountId) ?? 0) === gen) {
+    states.set(accountId, state)
+  }
   return state
 }
 
@@ -323,28 +392,55 @@ async function doFlushBatch(accountId: string, batch: PendingZhidouEvent[]): Pro
     const labelById = new Map(
       vocab.map(row => [row.id, (row.displayWord || row.word || '').slice(0, 64)] as const)
     )
-    const targetBalance = batch[batch.length - 1].balanceAfter
-    const ledgerRows = batch.map(event => ({
-      id: event.id,
-      accountId,
-      delta: event.delta,
-      balanceAfter: event.balanceAfter,
-      reason: 'wrong',
-      note: '',
-      wordLabel: labelById.get(event.wordId) ?? '',
-      createdAt: event.at
-    }))
     const spellingRows = batch
       .filter(event => event.kind === 'spelling' && event.learnerId)
       .map(event => ({ learnerId: event.learnerId as string, wordId: event.wordId, day: event.day }))
 
+    let persistedBalance = 0
     await prisma.$transaction(async tx => {
       if (spellingRows.length > 0) {
         await tx.zhiDouCharge.createMany({ data: spellingRows, skipDuplicates: true })
       }
-      await tx.user.update({ where: { id: accountId }, data: { zhidou: targetBalance } })
-      await tx.zhiDouLedger.createMany({ data: ledgerRows, skipDuplicates: true })
+      // 流水 id 全局唯一：若上次提交结果不明，已存在的流水不再重复扣减。
+      const existingRows = await tx.zhiDouLedger.findMany({
+        where: { id: { in: batch.map(event => event.id) } },
+        select: { id: true }
+      })
+      const existingIds = new Set(existingRows.map(row => row.id))
+      const fresh = batch.filter(event => !existingIds.has(event.id))
+      // 按数据库当前余额相对扣减：其他进程（如 admin-api 调余额/发豆）改过余额时不会把它覆盖掉。
+      const user = await tx.user.findUnique({
+        where: { id: accountId },
+        select: { zhidou: true }
+      })
+      let balance = user?.zhidou ?? 0
+      const ledgerRows = fresh.map(event => {
+        balance = Math.max(0, balance + event.delta)
+        return {
+          id: event.id,
+          accountId,
+          delta: event.delta,
+          balanceAfter: balance,
+          reason: 'wrong',
+          note: '',
+          wordLabel: labelById.get(event.wordId) ?? '',
+          createdAt: event.at
+        }
+      })
+      if (fresh.length > 0) {
+        await tx.user.update({ where: { id: accountId }, data: { zhidou: balance } })
+        await tx.zhiDouLedger.createMany({ data: ledgerRows, skipDuplicates: true })
+      }
+      persistedBalance = balance
     })
+    const state = states.get(accountId)
+    if (state) {
+      let balance = persistedBalance
+      for (const event of pendingByAccount.get(accountId) ?? []) {
+        balance = Math.max(0, balance + event.delta)
+      }
+      state.zhidou = balance
+    }
     return true
   } catch (error) {
     const pending = pendingByAccount.get(accountId) ?? []
@@ -420,6 +516,7 @@ export async function invalidateAccountRuntime(
       if (mappedAccount === accountId) learnerAccounts.delete(learnerId)
     }
   }
+  broadcastRuntimeInvalidation()
 }
 
 // 兜底：定时把仍挂在内存里的扣豆落库（主要覆盖未交卷/中途退出/筛选等没有结算点的场景）。
