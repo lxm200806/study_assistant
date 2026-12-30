@@ -1,6 +1,6 @@
 import { flushPendingZhidouForUser } from '../services/account-runtime.service'
 import { Request, Response } from 'express'
-import { practice, getReviewWords, getTrainingHistory } from '../services/training.service'
+import { practice, practiceBatch, getReviewWords, getTrainingHistory } from '../services/training.service'
 import { completeBookSession } from '../services/coverage.service'
 import { getBookByCode, getBookWordIndex } from '../services/book.service'
 import { assertBookAccess } from '../services/book-access.service'
@@ -10,7 +10,7 @@ import { internalError } from '../utils/http-errors'
 import { chargeZhidou } from '../services/zhidou.service'
 import { noteStudying } from '../services/kv.service'
 import { validatedQuery } from '../validation/validate'
-import type { HistoryQuery, ReviewQuery } from '../validation/schemas'
+import type { HistoryQuery, PracticeBatchBody, ReviewQuery } from '../validation/schemas'
 
 const MAX_SESSION_WORDS = 200
 
@@ -44,6 +44,30 @@ export async function practiceHandler(req: Request, res: Response) {
       ? await chargeZhidou(userId, { kind: 'recognition', wordId, wrong: true })
       : null
     res.status(200).json({ success: true, data: { ...result, zhidou } })
+  } catch (error) {
+    internalError(res, error)
+  }
+}
+
+export async function practiceBatchHandler(req: Request, res: Response) {
+  try {
+    const userId = studyOrReply(req, res)
+    if (!userId) return
+    const items = (req.body as PracticeBatchBody).items
+    const results = await practiceBatch(userId, items)
+    noteStudying(userId, 'english')
+    const wrongReading = items.filter(
+      (item): item is { type: 'reading'; wordId: string; isCorrect: boolean } =>
+        typeof item === 'object' && item !== null &&
+        (item as { type?: unknown }).type === 'reading' &&
+        (item as { isCorrect?: unknown }).isCorrect === false &&
+        typeof (item as { wordId?: unknown }).wordId === 'string'
+    )
+    const zhidou = []
+    for (const item of wrongReading) {
+      zhidou.push(await chargeZhidou(userId, { kind: 'recognition', wordId: item.wordId, wrong: true }))
+    }
+    res.status(200).json({ success: true, data: { results, zhidou } })
   } catch (error) {
     internalError(res, error)
   }

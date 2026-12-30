@@ -163,7 +163,8 @@ export async function getSessionWords(
   // 缓存里的词表已按 sortOrder 升序，直接用，不再每次整本复制排序。
   const bookWordsAll = book.vocabulary
   const unitId = (opts?.unitId || '').trim()
-  const excludeSet = new Set((opts?.excludeIds || []).filter(Boolean))
+  const excludeIds = (opts?.excludeIds || []).filter(Boolean).slice(0, 2_000)
+  const excludeSet = new Set(excludeIds)
 
   // 单元顺序学：与记忆曲线队列分开，按教材单元词序切片
   if (mode === 'unit') {
@@ -214,7 +215,14 @@ export async function getSessionWords(
           select: { wordId: true }
         })
       : Promise.resolve([]),
-    loadQueueDaily(userId, 'session_lazy', scope, trainingType as DailyReviewSkill | undefined, now, mode === 'smart'),
+    loadQueueDaily(
+      userId,
+      'session_lazy',
+      { has: scope.has.bind(scope), ids: topic ? topicWords.map(word => word.wordId) : wordIds },
+      trainingType as DailyReviewSkill | undefined,
+      now,
+      mode === 'smart'
+    ),
     prisma.bookStudyProgress.findUnique({
       where: { learnerId_bookId: { learnerId: userId, bookId: book.id } },
       select: { practicedWordIds: true }

@@ -1,6 +1,7 @@
 import { Router } from 'express'
 import {
   practiceHandler,
+  practiceBatchHandler,
   getReviewHandler,
   getHistoryHandler,
   completeSessionHandler
@@ -13,6 +14,7 @@ import {
   completeSessionBodySchema,
   historyQuerySchema,
   practiceBodySchema,
+  practiceBatchBodySchema,
   reviewQuerySchema
 } from '../validation/schemas'
 
@@ -25,6 +27,14 @@ router.post(
   requireTrainingPermission,
   idempotency(),
   practiceHandler
+)
+router.post(
+  '/practice/batch',
+  authMiddleware,
+  validateBody(practiceBatchBodySchema),
+  requireTrainingPermission,
+  idempotency(),
+  practiceBatchHandler
 )
 router.post('/session/complete', authMiddleware, validateBody(completeSessionBodySchema), idempotency(), completeSessionHandler)
 router.get(

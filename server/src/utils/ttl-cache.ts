@@ -26,11 +26,18 @@ export class TtlCache<K, V> {
   }
 
   set(key: K, value: V): void {
+    const now = Date.now()
+    // Expired entries should not consume the capacity budget. This matters for
+    // low-traffic processes where no get() happens between writes.
+    for (const [entryKey, entry] of this.entries) {
+      if (entry.expiresAt <= now) this.entries.delete(entryKey)
+    }
+    this.entries.delete(key)
     if (this.entries.size >= this.maxEntries) {
       const oldest = this.entries.keys().next().value
       if (oldest !== undefined) this.entries.delete(oldest)
     }
-    this.entries.set(key, { value, expiresAt: Date.now() + this.ttlMs })
+    this.entries.set(key, { value, expiresAt: now + this.ttlMs })
   }
 
   delete(key: K): void {

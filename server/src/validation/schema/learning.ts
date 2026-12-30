@@ -3,13 +3,19 @@ import { z } from 'zod'
 export const wordTypeSchema = z.enum(['listening', 'speaking', 'reading', 'writing'])
 export const sessionModeSchema = z.enum(['coverage', 'smart', 'weak', 'review', 'unit'])
 
+// A session is intentionally bounded: larger sessions create large in-memory candidate
+// sets and hold the study-write gate for too long. The client can request another
+// session when it needs more words.
+export const MAX_BOOK_SESSION_WORDS = 200
+export const MAX_BOOK_SESSION_EXCLUDE_IDS = 2_000
+
 export const bookSessionQuerySchema = z.object({
-  count: z.coerce.number().int().min(1).max(10_000).default(10),
+  count: z.coerce.number().int().min(1).max(MAX_BOOK_SESSION_WORDS).default(10),
   mode: sessionModeSchema.default('coverage'),
   type: wordTypeSchema.optional(),
   topic: z.string().trim().max(80).optional(),
   unit: z.string().trim().max(80).optional(),
-  exclude: z.string().max(200_000).optional(),
+  exclude: z.string().max(MAX_BOOK_SESSION_EXCLUDE_IDS * 80).optional(),
   extraNew: z.enum(['0', '1', 'true', 'false']).optional()
 })
 
@@ -76,6 +82,10 @@ export const practiceBodySchema = z.object({
   familiar: z.boolean().optional()
 })
 
+export const practiceBatchBodySchema = z.object({
+  items: z.array(practiceBodySchema).min(1, 'items 不能为空').max(50)
+})
+
 export const completeSessionBodySchema = z
   .object({
     bookCode: z.string().trim().min(1, '缺少 bookCode').max(64),
@@ -133,6 +143,7 @@ export type BookUnitParams = z.infer<typeof bookUnitParamsSchema>
 export type ReviewQuery = z.infer<typeof reviewQuerySchema>
 export type HistoryQuery = z.infer<typeof historyQuerySchema>
 export type PracticeBody = z.infer<typeof practiceBodySchema>
+export type PracticeBatchBody = z.infer<typeof practiceBatchBodySchema>
 export type CompleteSessionBody = z.infer<typeof completeSessionBodySchema>
 export type VocabListQuery = z.infer<typeof vocabListQuerySchema>
 export type WordScoresQuery = z.infer<typeof wordScoresQuerySchema>

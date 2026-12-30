@@ -1,4 +1,5 @@
 import prisma from '../prisma/client'
+import { Prisma } from '@prisma/client'
 import { PracticeDto, WordType } from '../types'
 
 const TRAINING_TYPES: WordType[] = ['listening', 'speaking', 'reading', 'writing']
@@ -43,43 +44,59 @@ function toPracticeResult(
   }
 }
 
-export async function practice(userId: string, dto: PracticeDto): Promise<PracticeResult> {
+async function practiceInTx(
+  tx: Prisma.TransactionClient,
+  userId: string,
+  dto: PracticeDto
+): Promise<PracticeResult> {
   const { wordId, type, isCorrect, familiar } = dto
   const word = { learnerId: userId, wordId }
   const key = { ...word, type }
-  return runStudyWrite('practice', async tx => {
-    const now = new Date()
-    // 词级预读同时用于调度、当天去重和词分快照。
-    const snapshot = await loadAnswerSnapshot(tx, userId, wordId, todayKey(now), false)
-    const existing = snapshot.stats.find(row => row.type === type)
-    const daily = await recordDailyReviewAttemptWithSnapshotInTx(
-      tx,
-      {
-        ...word, skill: type, isCorrect, now,
-        hadPriorPractice: (existing?.practiceCount ?? 0) > 0,
-        allowRepeat: typeof familiar === 'boolean' ? !familiar && isCorrect : undefined
-      },
-      snapshot,
-      true // 认读练习同时写入 TrainingRecord，筛选和拼读不写。
-    )
+  const now = new Date()
+  // 词级预读同时用于调度、当天去重和词分快照。
+  const snapshot = await loadAnswerSnapshot(tx, userId, wordId, todayKey(now), false)
+  const existing = snapshot.stats.find(row => row.type === type)
+  const daily = await recordDailyReviewAttemptWithSnapshotInTx(
+    tx,
+    {
+      ...word, skill: type, isCorrect, now,
+      hadPriorPractice: (existing?.practiceCount ?? 0) > 0,
+      allowRepeat: typeof familiar === 'boolean' ? !familiar && isCorrect : undefined
+    },
+    snapshot,
+    true // 认读练习同时写入 TrainingRecord，筛选和拼读不写。
+  )
 
-    const where = { learnerId_wordId_type: key }
-    const select = { wordId: true }
-    // 当天已结算的词只累计计数；未结算的复习词等交卷再推进 FSRS。
-    if (existing && daily.settledAt) {
-      const fields = settledPracticeFields(existing, isCorrect, now)
-      const { practiceCount, correctCount, lastPractice } = fields
-      await tx.vocabularyStat.update({ where, select, data: { practiceCount, correctCount, lastPractice } })
-      return toPracticeResult(wordId, type, fields)
-    }
-    if (existing && daily.wasReview) {
-      return toPracticeResult(wordId, type, deferredPracticeFields(existing, daily, now))
-    }
-    const fields = processPractice(existing ?? {}, isCorrect, now)
-    const data = fsrsWriteFields(fields)
-    if (existing) await tx.vocabularyStat.update({ where, select, data })
-    else await tx.vocabularyStat.create({ select, data: { ...key, ...data } })
+  const where = { learnerId_wordId_type: key }
+  const select = { wordId: true }
+  // 当天已结算的词只累计计数；未结算的复习词等交卷再推进 FSRS。
+  if (existing && daily.settledAt) {
+    const fields = settledPracticeFields(existing, isCorrect, now)
+    const { practiceCount, correctCount, lastPractice } = fields
+    await tx.vocabularyStat.update({ where, select, data: { practiceCount, correctCount, lastPractice } })
     return toPracticeResult(wordId, type, fields)
+  }
+  if (existing && daily.wasReview) {
+    return toPracticeResult(wordId, type, deferredPracticeFields(existing, daily, now))
+  }
+  const fields = processPractice(existing ?? {}, isCorrect, now)
+  const data = fsrsWriteFields(fields)
+  if (existing) await tx.vocabularyStat.update({ where, select, data })
+  else await tx.vocabularyStat.create({ select, data: { ...key, ...data } })
+  return toPracticeResult(wordId, type, fields)
+}
+
+export async function practice(userId: string, dto: PracticeDto): Promise<PracticeResult> {
+  return runStudyWrite('practice', tx => practiceInTx(tx, userId, dto), userId)
+}
+
+/** Batch variant for clients that submit a short run of answers together. */
+export async function practiceBatch(userId: string, dtos: PracticeDto[]): Promise<PracticeResult[]> {
+  if (dtos.length === 0 || dtos.length > 50) throw new Error('Invalid practice batch')
+  return runStudyWrite('practice', async tx => {
+    const results: PracticeResult[] = []
+    for (const dto of dtos) results.push(await practiceInTx(tx, userId, dto))
+    return results
   }, userId)
 }
 
@@ -202,7 +219,14 @@ export async function getTrainingHistory(userId: string, page: number = 1, limit
 
   return prisma.trainingRecord.findMany({
     where: { learnerId: userId, type: { in: TRAINING_TYPES } },
-    include: { word: true },
+    select: {
+      id: true,
+      wordId: true,
+      type: true,
+      isCorrect: true,
+      createdAt: true,
+      word: { select: { id: true, word: true, meaning: true, displayWord: true, phonetic: true } }
+    },
     orderBy: { createdAt: 'desc' },
     skip,
     take: limit

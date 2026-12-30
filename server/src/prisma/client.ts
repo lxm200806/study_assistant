@@ -1,8 +1,10 @@
 import { PrismaClient } from '@prisma/client'
 
-/** 2 核机器的默认连接池只有 5 条；并发高时请求都在等连接。可用 DATABASE_URL 的 connection_limit 覆盖。 */
-const DEFAULT_CONNECTION_LIMIT = 10
-const DEFAULT_POOL_TIMEOUT_SECONDS = 15
+/** Conservative defaults for a small server; DATABASE_URL can override them. */
+const DEFAULT_CONNECTION_LIMIT = Math.max(2, Number(process.env.DB_POOL_CONNECTION_LIMIT ?? 10))
+const DEFAULT_POOL_TIMEOUT_SECONDS = Math.max(2, Number(process.env.DB_POOL_TIMEOUT_SECONDS ?? 15))
+const TX_MAX_WAIT_MS = Math.max(1_000, Number(process.env.DB_TX_MAX_WAIT_MS ?? 10_000))
+const TX_TIMEOUT_MS = Math.max(TX_MAX_WAIT_MS, Number(process.env.DB_TX_TIMEOUT_MS ?? 15_000))
 
 function withPoolDefaults(url: string): string {
   try {
@@ -24,7 +26,7 @@ const datasourceUrl = process.env.DATABASE_URL ? withPoolDefaults(process.env.DA
 const prisma = new PrismaClient({
   ...(datasourceUrl ? { datasourceUrl } : {}),
   // 并发时段里排队等事务开始的时间会超过默认 2s，导致大量 500；放宽等待，执行超时也一并放宽。
-  transactionOptions: { maxWait: 10_000, timeout: 15_000 }
+  transactionOptions: { maxWait: TX_MAX_WAIT_MS, timeout: TX_TIMEOUT_MS }
 })
 
 export default prisma

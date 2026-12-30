@@ -9,9 +9,16 @@ import {
 } from './daily-review.service'
 
 type Source = 'session_lazy' | 'typing_lazy'
-type Scope = { has(wordId: string): boolean }
+type Scope = { has(wordId: string): boolean; ids?: readonly string[] }
 const MAX_LEARNERS = 1024
 const BATCH = 64
+
+function scopeWordIds(scope: Scope): string[] | undefined {
+  if (!scope.ids || scope.ids.length === 0) return undefined
+  // Keep the query parameter bounded even if a caller accidentally passes a
+  // repeated/oversized scope. The book cache is already the source of truth.
+  return [...new Set(scope.ids)].slice(0, 20_000)
+}
 // 这里只存唤醒提示。未落分的日行是持久化依据，交卷/再次取词也能捡起。
 type ScoreHint = Pick<DailyWordReview, 'wordId' | 'date' | 'skill' | 'updatedAt'>
 const jobs = new Map<string, Map<string, ScoreHint>>()
@@ -43,8 +50,16 @@ export async function loadQueueDaily(
   const today = todayKey(now)
   const settleSkill = source === 'typing_lazy' ? 'typing' : undefined
   const pending = pendingSettlementWhere(learnerId, { skill: settleSkill }, today)
+  const wordIds = scopeWordIds(scope)
+  const scopeFilter = wordIds ? { wordId: { in: wordIds } } : {}
   const rows = await prisma.dailyWordReview.findMany({
-    where: smart ? { learnerId, OR: [{ date: today, ...(skill ? { skill } : {}) }, pending] } : pending,
+    where: smart
+      ? {
+          learnerId,
+          ...scopeFilter,
+          OR: [{ date: today, ...(skill ? { skill } : {}) }, pending]
+        }
+      : { ...pending, ...scopeFilter },
     select: {
       wordId: true, skill: true, date: true, lastCorrect: true, modeStats: true,
       wasReview: true, settledAt: true, scoreSettledAt: true, updatedAt: true

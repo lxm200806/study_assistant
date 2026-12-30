@@ -124,10 +124,13 @@ export function authMiddleware(req: Request, res: Response, next: NextFunction) 
       if (decoded.sid) {
         if (isAuthCacheEnabled()) {
           const cached = await readSessionCache(decoded.sid, decoded.userId)
+          // A session cache hit without its version cache is not sufficient:
+          // the version key can be evicted independently after logout-all or a
+          // Redis partial failure. Fall through to the database in that case.
           if (cached.ver != null && cached.ver !== expectedVersion) {
             return res.status(401).json(apiErrorBody('Session revoked', 'SESSION_REVOKED'))
           }
-          if (cached.session && cached.session.userId === decoded.userId) {
+          if (cached.ver != null && cached.session && cached.session.userId === decoded.userId) {
             req.userId = cached.session.userId
             req.sessionId = decoded.sid
             req.learnerId = cached.session.learnerId ?? undefined

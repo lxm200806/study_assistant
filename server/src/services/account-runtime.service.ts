@@ -342,7 +342,12 @@ export function applyPenaltyEvent(
   }
   const list = pendingByAccount.get(status.accountId) ?? []
   list.push(event)
+  // Never let a burst of answers grow without bound on a small server. The
+  // oldest events remain the first ones flushed; the current balance already
+  // reflects every accepted event, so dropping an event would be incorrect.
+  // Flush immediately when the soft batch threshold is reached.
   pendingByAccount.set(status.accountId, list)
+  if (list.length >= 32) void flushZhidouForAccount(status.accountId)
   return event
 }
 

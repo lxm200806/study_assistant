@@ -56,5 +56,7 @@ export class StudyGate {
   }
 }
 
-// 默认池 10 个连接，留出余量给取词等只读请求。小池仍受 Prisma 自身上限约束。
-export const studyGate = new StudyGate(8)
+// Keep a small reserve for read requests. Tune together with DB_POOL_CONNECTION_LIMIT.
+const poolLimit = Math.max(2, Number(process.env.DB_POOL_CONNECTION_LIMIT ?? 10))
+const readReserve = Math.max(1, Number(process.env.DB_POOL_READ_RESERVE ?? 2))
+export const studyGate = new StudyGate(Math.max(1, poolLimit - readReserve))

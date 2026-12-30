@@ -63,6 +63,7 @@ import {
   wechatBindQuerySchema,
   pointIdParamsSchema,
   practiceBodySchema,
+  practiceBatchBodySchema,
   randomCountQuerySchema,
   refreshBodySchema,
   registerBodySchema,
@@ -300,6 +301,7 @@ export const ttsQuery = registry.register('TtsQuery', ttsQuerySchema)
 export const chatSendBody = registry.register('ChatSendBody', chatSendBodySchema)
 export const chatHistoryQuery = registry.register('ChatHistoryQuery', chatHistoryQuerySchema)
 export const practiceBody = registry.register('PracticeBody', practiceBodySchema)
+export const practiceBatchBody = registry.register('PracticeBatchBody', practiceBatchBodySchema)
 export const startVstSessionBody = registry.register(
   'StartVstSessionBody',
   startVstSessionBodySchema
@@ -419,6 +421,7 @@ export const bookRandomResponse = registry.register('BookRandomResponse', bookRa
 export const bookSessionResponse = registry.register('BookSessionResponse', bookSessionResponseSchema)
 export const bookMapResponse = registry.register('BookMapResponse', bookMapResponseSchema)
 export const practiceResponse = registry.register('PracticeResponse', practiceResponseSchema)
+export const practiceBatchResponse = registry.register('PracticeBatchResponse', practiceBatchResponseSchema)
 export const completeSessionResponse = registry.register(
   'CompleteSessionResponse',
   completeSessionResponseSchema

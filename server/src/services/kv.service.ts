@@ -7,6 +7,9 @@ interface MemoryEntry {
 
 const REDIS_URL = process.env.REDIS_URL?.trim()
 const memory = new Map<string, MemoryEntry>()
+const MAX_MEMORY_ENTRIES = Math.max(1_000, Number(process.env.KV_MEMORY_MAX_ENTRIES ?? 20_000))
+const MEMORY_PRUNE_INTERVAL_MS = 30_000
+let lastMemoryPruneAt = 0
 
 const client = REDIS_URL
   ? new Redis(REDIS_URL, {
@@ -38,6 +41,24 @@ function pruneMemory(now: number) {
   for (const [key, entry] of memory) {
     if (entry.expiresAt <= now) memory.delete(key)
   }
+  while (memory.size > MAX_MEMORY_ENTRIES) {
+    const oldest = memory.keys().next().value
+    if (oldest === undefined) break
+    memory.delete(oldest)
+  }
+  lastMemoryPruneAt = now
+}
+
+function maybePruneMemory(now = Date.now()) {
+  if (now - lastMemoryPruneAt >= MEMORY_PRUNE_INTERVAL_MS || memory.size > MAX_MEMORY_ENTRIES) {
+    pruneMemory(now)
+  }
+}
+
+function setMemory(key: string, entry: MemoryEntry) {
+  memory.delete(key)
+  memory.set(key, entry)
+  maybePruneMemory()
 }
 
 /** 固定窗口计数；Redis 不可用时退回进程内 Map。 */
@@ -58,15 +79,15 @@ export async function kvIncrWindow(
     }
   }
 
-  pruneMemory(now)
+  maybePruneMemory(now)
   const existing = memory.get(key)
   if (!existing || existing.expiresAt <= now) {
     const resetAt = now + windowMs
-    memory.set(key, { value: '1', expiresAt: resetAt })
+    setMemory(key, { value: '1', expiresAt: resetAt })
     return { count: 1, resetAt }
   }
   const count = Number(existing.value) + 1
-  memory.set(key, { value: String(count), expiresAt: existing.expiresAt })
+  setMemory(key, { value: String(count), expiresAt: existing.expiresAt })
   return { count, resetAt: existing.expiresAt }
 }
 
@@ -91,6 +112,7 @@ export async function kvMget<T>(keys: string[]): Promise<Array<T | null>> {
       // fall through
     }
   }
+  maybePruneMemory()
   return keys.map(key => {
     const entry = memory.get(key)
     if (!entry) return null
@@ -112,6 +134,7 @@ export async function kvGet<T>(key: string): Promise<T | null> {
       // fall through
     }
   }
+  maybePruneMemory()
   const entry = memory.get(key)
   if (!entry) return null
   if (entry.expiresAt <= Date.now()) {
@@ -137,7 +160,7 @@ export async function kvSet(key: string, value: unknown, ttlMs: number): Promise
       // fall through
     }
   }
-  memory.set(key, { value: payload, expiresAt })
+  setMemory(key, { value: payload, expiresAt })
 }
 
 /** 自增计数键并返回自增后的值；Redis 不可用时退回进程内 Map。 */
@@ -154,7 +177,7 @@ export async function kvIncr(key: string): Promise<number> {
   const entry = memory.get(key)
   const current = entry && entry.expiresAt > now ? Number(entry.value) || 0 : 0
   const next = current + 1
-  memory.set(key, { value: String(next), expiresAt: now + 10 * 365 * 86400 * 1000 })
+  setMemory(key, { value: String(next), expiresAt: now + 10 * 365 * 86400 * 1000 })
   return next
 }
 
@@ -173,6 +196,7 @@ export async function kvTake<T>(key: string): Promise<T | null> {
       // fall through
     }
   }
+  maybePruneMemory()
   const entry = memory.get(key)
   if (!entry) return null
   memory.delete(key)
@@ -207,12 +231,16 @@ function prunePresence(now: number) {
   for (const [id, seen] of presence) {
     if (now - seen >= PRESENCE_WINDOW_MS) presence.delete(id)
   }
+  for (const [id, touched] of presenceTouched) {
+    if (now - touched >= PRESENCE_WINDOW_MS) presenceTouched.delete(id)
+  }
 }
 
 export async function touchPresence(userId: string, now = Date.now()): Promise<void> {
   const touched = presenceTouched.get(userId)
   if (touched != null && now - touched < PRESENCE_TOUCH_MS) return
   presenceTouched.set(userId, now)
+  if (presenceTouched.size > MAX_MEMORY_ENTRIES) prunePresence(now)
 
   const redis = await readyClient()
   if (redis) {
@@ -225,6 +253,7 @@ export async function touchPresence(userId: string, now = Date.now()): Promise<v
     }
   }
   presence.set(userId, now)
+  if (presence.size > MAX_MEMORY_ENTRIES) prunePresence(now)
 }
 
 export async function countPresence(now = Date.now()): Promise<number | null> {
@@ -271,6 +300,12 @@ export async function touchStudying(learnerId: string, kind: StudyKind, now = Da
   const touched = studyingTouched.get(key)
   if (touched != null && now - touched < PRESENCE_TOUCH_MS) return
   studyingTouched.set(key, now)
+  if (studyingTouched.size > MAX_MEMORY_ENTRIES) {
+    for (const [touchedKey, touchedAt] of studyingTouched) {
+      if (now - touchedAt >= PRESENCE_WINDOW_MS) studyingTouched.delete(touchedKey)
+      if (studyingTouched.size <= MAX_MEMORY_ENTRIES) break
+    }
+  }
 
   const redis = await readyClient()
   if (redis) {
@@ -284,6 +319,12 @@ export async function touchStudying(learnerId: string, kind: StudyKind, now = Da
     }
   }
   studyingSeen.set(key, now)
+  if (studyingSeen.size > MAX_MEMORY_ENTRIES) {
+    for (const [seenKey, seenAt] of studyingSeen) {
+      if (now - seenAt >= PRESENCE_WINDOW_MS) studyingSeen.delete(seenKey)
+      if (studyingSeen.size <= MAX_MEMORY_ENTRIES) break
+    }
+  }
 }
 
 export async function countStudyingPresence(now = Date.now()): Promise<{ english: number; typing: number; chinese: number } | null> {

@@ -250,7 +250,15 @@ export async function getTypingQueue(
     })
     const [marks, todayOverview, loadedStats] = await Promise.all([
       prisma.learnerWordMark.findMany({ where }),
-      source === 'smart' ? loadQueueDaily(learnerId, 'typing_lazy', linkById, 'typing', new Date()) : null,
+      source === 'smart'
+        ? loadQueueDaily(
+            learnerId,
+            'typing_lazy',
+            { has: linkById.has.bind(linkById), ids: wordIds },
+            'typing',
+            new Date()
+          )
+        : null,
       loadStats()
     ])
     const stats = todayOverview?.settled ? await loadStats() : loadedStats

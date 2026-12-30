@@ -1,4 +1,4 @@
-import { registry, vocabListQuery, wordScoresQuery, randomCountQuery, globalMapQuery, dueCountQuery, bookSessionQuery, bookPreferencesBody, bookMapQuery, screeningQueueQuery, screeningAnswerBody, reviewQuery, historyQuery, idParams, practiceBody, completeSessionBody, bookParams, bookUnitParams, vocabListResponse, vocabDetailResponse, vocabStatsResponse, wordScoresResponse, globalMapResponse, bookProgressResponse, dueCountResponse, bookRandomResponse, bookSessionResponse, bookMapResponse, practiceResponse, completeSessionResponse, screeningQueueResponse, screeningAnswerResponse, bookListResponse, bookDetailResponse, bookUnitsResponse, bookUnitResponse, bookPreferencesResponse, reviewResponse, historyResponse, badRequest, success } from './registry'
+import { registry, vocabListQuery, wordScoresQuery, randomCountQuery, globalMapQuery, dueCountQuery, bookSessionQuery, bookPreferencesBody, bookMapQuery, screeningQueueQuery, screeningAnswerBody, reviewQuery, historyQuery, idParams, practiceBody, practiceBatchBody, completeSessionBody, practiceBatchResponse, bookParams, bookUnitParams, vocabListResponse, vocabDetailResponse, vocabStatsResponse, wordScoresResponse, globalMapResponse, bookProgressResponse, dueCountResponse, bookRandomResponse, bookSessionResponse, bookMapResponse, practiceResponse, completeSessionResponse, screeningQueueResponse, screeningAnswerResponse, bookListResponse, bookDetailResponse, bookUnitsResponse, bookUnitResponse, bookPreferencesResponse, reviewResponse, historyResponse, badRequest, success } from './registry'
 
 export function registerLearningPaths(): void {
   registry.registerPath({
@@ -160,6 +160,15 @@ export function registerLearningPaths(): void {
     security: [{ bearerAuth: [] }],
     request: { body: { content: { 'application/json': { schema: practiceBody } } } },
     responses: { 200: success(practiceResponse), 400: badRequest }
+  })
+  registry.registerPath({
+    method: 'post',
+    path: '/api/training/practice/batch',
+    tags: ['training'],
+    summary: '批量提交练习',
+    security: [{ bearerAuth: [] }],
+    request: { body: { content: { 'application/json': { schema: practiceBatchBody } } } },
+    responses: { 200: success(practiceBatchResponse), 400: badRequest }
   })
   registry.registerPath({
     method: 'post',
