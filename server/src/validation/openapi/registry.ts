@@ -127,6 +127,7 @@ import {
   globalMapResponseSchema,
   historyResponseSchema,
   practiceResponseSchema,
+  practiceBatchResponseSchema,
   profileResponseSchema,
   pushTokenRegistrationResponseSchema,
   pushTokenRemovalResponseSchema,

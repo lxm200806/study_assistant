@@ -2331,6 +2331,53 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/training/practice/batch": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** 批量提交练习 */
+        post: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody?: {
+                content: {
+                    "application/json": components["schemas"]["PracticeBatchBody"];
+                };
+            };
+            responses: {
+                /** @description 成功 */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["PracticeBatchResponse"];
+                    };
+                };
+                /** @description 请求参数不正确 */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+            };
+        };
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/api/training/session/complete": {
         parameters: {
             query?: never;
@@ -6959,6 +7006,15 @@ export interface components {
             isCorrect: boolean;
             familiar?: boolean;
         };
+        PracticeBatchBody: {
+            items: {
+                wordId: string;
+                /** @enum {string} */
+                type: "listening" | "speaking" | "reading" | "writing";
+                isCorrect: boolean;
+                familiar?: boolean;
+            }[];
+        };
         StartVstSessionBody: {
             /** @enum {string} */
             mode: "listening" | "reading";
@@ -7939,6 +7995,39 @@ export interface components {
                 scheduledDays?: number;
                 status?: string;
                 weakReason?: string | null;
+            };
+        };
+        PracticeBatchResponse: {
+            /** @enum {boolean} */
+            success: true;
+            data: {
+                results: {
+                    wordId: string;
+                    /** @enum {string} */
+                    type: "listening" | "speaking" | "reading" | "writing";
+                    practiceCount?: number;
+                    correctCount?: number;
+                    lastPractice?: string | null;
+                    mastery: number;
+                    due?: string | null;
+                    stability?: number;
+                    difficulty?: number;
+                    reps?: number;
+                    lapses?: number;
+                    fsrsState?: string;
+                    lastReview?: string | null;
+                    retrievability?: number;
+                    recentLapse?: boolean;
+                    learningSteps?: number;
+                    scheduledDays?: number;
+                    status?: string;
+                    weakReason?: string | null;
+                }[];
+                zhidou: {
+                    balance: number;
+                    member: boolean;
+                    canPlay: boolean;
+                }[];
             };
         };
         CompleteSessionResponse: {

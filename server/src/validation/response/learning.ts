@@ -109,6 +109,20 @@ export const practiceResponseSchema = z.object({
   data: practiceDataSchema
 })
 
+export const zhidouStatusSchema = z.object({
+  balance: z.number(),
+  member: z.boolean(),
+  canPlay: z.boolean()
+})
+
+export const practiceBatchResponseSchema = z.object({
+  success: z.literal(true),
+  data: z.object({
+    results: z.array(practiceDataSchema),
+    zhidou: z.array(zhidouStatusSchema)
+  })
+})
+
 export const completeSessionDataSchema = z.object({
   newlyCovered: z.number(),
   newlyCoveredWords: z.number().optional(),
