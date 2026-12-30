@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
-import { studyThroughput } from './throughput.mjs'
+import { studyThroughput, transactionDelta } from './throughput.mjs'
 
 test('only successful answers count, CPU cost uses student API and DB in the same stage', () => {
   const summary = {
@@ -18,4 +18,34 @@ test('only successful answers count, CPU cost uses student API and DB in the sam
   })
   assert.equal(studyThroughput(summary, null).apiDbCpuMsPerAnswer, null)
   assert.equal(studyThroughput({ seconds: 1, endpoints: {} }, { containers }).apiDbCpuMsPerAnswer, null)
+})
+
+test('transaction counts and wait averages use stage deltas; separate logical calls and attempts', () => {
+  const scrape = (n, start = 1234) => `
+process_start_time_seconds ${start}
+process_cpu_seconds_total ${n}
+study_tx_requests_total{operation="practice"} ${2*n}
+study_tx_retries_total{operation="practice"} ${n}
+study_tx_failed_total{operation="practice"} ${n}
+study_tx_enter_ms_count{operation="practice"} ${3*n}
+study_tx_enter_ms_sum{operation="practice"} ${6*n}
+study_tx_work_ms_count{operation="practice"} ${3*n}
+study_tx_work_ms_sum{operation="practice"} ${12*n}
+study_tx_admission_ms_count{operation="practice"} ${3*n}
+study_tx_admission_ms_sum{operation="practice"} ${9*n}
+study_fetch_daily_ms_count{source="session_lazy",path="read"} ${n}
+study_fetch_daily_ms_sum{source="session_lazy",path="read"} ${5*n}
+study_score_queue_learners 7`
+  const before = scrape(10)
+  const after = scrape(12) + '\nstudy_tx_requests_total{operation="typing_flush"} 2'
+  const delta = transactionDelta(before, after)
+  assert.deepEqual(delta.operations.practice, {
+    requests: 4, retries: 2, failed: 2, entered: 6, admissionMs: 3, enterMs: 2, workMs: 4
+  })
+  assert.equal(delta.operations.typing_flush.requests, 2)
+  assert.deepEqual(delta.fetches['session_lazy:read'], { count: 2, avgMs: 5 })
+  assert.equal(delta.apiCpuSeconds, 2)
+  assert.equal(delta.queuedLearners, 7)
+  assert.equal(transactionDelta(before, scrape(12, 5678)), null)
+  assert.equal(transactionDelta(before, ''), null)
 })

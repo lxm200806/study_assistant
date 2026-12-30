@@ -22,13 +22,30 @@ function part(parts: Intl.DateTimeFormatPart[], type: Intl.DateTimeFormatPartTyp
   return Number(parts.find(item => item.type === type)?.value ?? 0)
 }
 
+// Intl 格式化较贵，FSRS 每推进一次要调用多次。时区切换都落在 15 分钟整点上，按段缓存偏移。
+const OFFSET_SLOT_MS = 15 * 60_000
+const offsetCache = new Map<number, number>()
+
 /** 返回应用时区（默认 Asia/Shanghai）下的 YYYY-MM-DD。 */
 export function todayKey(date: Date = new Date()): string {
+  const wall = toAppWallClock(date)
+  const year = wall.getUTCFullYear()
+  if (year >= 1000 && year <= 9999) return wall.toISOString().slice(0, 10)
   const parts = dayFormatter.formatToParts(date)
   return `${part(parts, 'year')}-${String(part(parts, 'month')).padStart(2, '0')}-${String(part(parts, 'day')).padStart(2, '0')}`
 }
 
 function timezoneOffsetMs(date: Date): number {
+  const slot = Math.floor(date.getTime() / OFFSET_SLOT_MS)
+  const cached = offsetCache.get(slot)
+  if (cached !== undefined) return cached
+  const offset = readTimezoneOffsetMs(date)
+  if (offsetCache.size >= 4096) offsetCache.clear()
+  offsetCache.set(slot, offset)
+  return offset
+}
+
+function readTimezoneOffsetMs(date: Date): number {
   const parts = offsetFormatter.formatToParts(date)
   const asUtc = Date.UTC(
     part(parts, 'year'),

@@ -2,21 +2,9 @@ import { beforeEach, describe, expect, it, vi } from 'vitest'
 
 const prismaMock = vi.hoisted(() => {
   const tx = {
-    vocabularyStat: {
-      findUnique: vi.fn(),
-      findMany: vi.fn(),
-      update: vi.fn(),
-      create: vi.fn()
-    },
-    typingModeStat: { findMany: vi.fn() },
-    dailyWordReview: {
-      findUnique: vi.fn(),
-      findMany: vi.fn(),
-      update: vi.fn(),
-      create: vi.fn()
-    },
-    wordScore: { upsert: vi.fn() },
-    trainingRecord: { create: vi.fn() }
+    vocabularyStat: { update: vi.fn(), create: vi.fn() },
+    $queryRaw: vi.fn(),
+    $executeRaw: vi.fn()
   }
   return {
     book: { findUnique: vi.fn() },
@@ -39,24 +27,9 @@ function runTransaction(
 
 beforeEach(() => {
   vi.clearAllMocks()
-  prismaMock.tx.vocabularyStat.findUnique.mockResolvedValue(null)
-  prismaMock.tx.vocabularyStat.findMany.mockResolvedValue([])
+  prismaMock.tx.$queryRaw.mockResolvedValue([{ stats: null, typingStats: null, todayRows: null, mark: null }])
   prismaMock.tx.vocabularyStat.create.mockResolvedValue({ wordId: 'w1' })
   prismaMock.tx.vocabularyStat.update.mockResolvedValue({ wordId: 'w1' })
-  prismaMock.tx.typingModeStat.findMany.mockResolvedValue([])
-  prismaMock.tx.dailyWordReview.findMany.mockResolvedValue([])
-  prismaMock.tx.wordScore.upsert.mockResolvedValue({ wordId: 'w1' })
-  prismaMock.tx.trainingRecord.create.mockResolvedValue({ id: 'r1' })
-  prismaMock.tx.dailyWordReview.findUnique.mockResolvedValue(null)
-  prismaMock.tx.dailyWordReview.create.mockImplementation(async ({ data }) => ({
-    id: 'd1',
-    settledAt: null,
-    ...data
-  }))
-  prismaMock.tx.dailyWordReview.update.mockImplementation(async ({ data }) => ({
-    id: 'd1',
-    ...data
-  }))
   runTransaction(async fn => fn(prismaMock.tx))
 })
 
@@ -67,9 +40,10 @@ describe('practice', () => {
     expect(prismaMock.$transaction).toHaveBeenCalledTimes(1)
     expect(prismaMock.$transaction.mock.calls[0][1]).toEqual({ isolationLevel: 'Serializable' })
     expect(prismaMock.tx.vocabularyStat.create).toHaveBeenCalledTimes(1)
-    expect(prismaMock.tx.trainingRecord.create).toHaveBeenCalledWith({
-      data: { learnerId: 'learner-1', wordId: 'w1', type: 'reading', isCorrect: true }
-    })
+    expect(prismaMock.tx.$queryRaw).toHaveBeenCalledOnce()
+    const statement = prismaMock.tx.$executeRaw.mock.calls[0][0]
+    expect(statement.sql).toContain('INSERT INTO zy_log_training_record')
+    expect(statement.values).toEqual(expect.arrayContaining(['learner-1', 'w1', 'reading', true]))
     expect(result.wordId).toBe('w1')
   })
 
@@ -82,14 +56,17 @@ describe('practice', () => {
     await practice('learner-1', { wordId: 'w1', type: 'reading', isCorrect: true })
 
     expect(prismaMock.$transaction).toHaveBeenCalledTimes(2)
-    expect(prismaMock.tx.trainingRecord.create).toHaveBeenCalledTimes(1)
+    expect(prismaMock.tx.$executeRaw).toHaveBeenCalledTimes(1)
     const metrics = renderMetrics()
+    expect(metrics).toContain('study_tx_requests_total{operation="practice"} 1')
+    expect(metrics).toContain('study_tx_failed_total{operation="practice"} 0')
     expect(metrics).toContain('study_tx_retries_total{operation="practice"} 1')
     expect(metrics).toContain('study_tx_enter_ms_count{operation="practice"} 1')
     expect(metrics).toContain('study_tx_work_ms_count{operation="practice"} 1')
   })
 
   it('前台答题连续冲突后能恢复，且持续失败时有限退出', async () => {
+    resetMetrics()
     vi.useFakeTimers()
     try {
       const conflict = { code: 'P2034' }
@@ -98,12 +75,14 @@ describe('practice', () => {
       const recovered = expect(answer()).resolves.toMatchObject({ wordId: 'w1' })
       await vi.runAllTimersAsync()
       await recovered
-      expect(prismaMock.tx.trainingRecord.create).toHaveBeenCalledOnce()
+      expect(prismaMock.tx.$executeRaw).toHaveBeenCalledOnce()
       prismaMock.$transaction.mockClear().mockRejectedValue(conflict)
       const failed = expect(answer()).rejects.toBe(conflict)
       await vi.runAllTimersAsync()
       await failed
       expect(prismaMock.$transaction).toHaveBeenCalledTimes(6)
+      expect(renderMetrics()).toContain('study_tx_requests_total{operation="practice"} 2')
+      expect(renderMetrics()).toContain('study_tx_failed_total{operation="practice"} 1')
     } finally {
       vi.useRealTimers()
     }

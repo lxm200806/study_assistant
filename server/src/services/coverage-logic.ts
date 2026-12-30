@@ -2,6 +2,7 @@ import { loadCurriculumUnits } from '../data/vocabulary/curriculum-units'
 import { isPhraseWord } from '../utils/word-kind'
 import {
   getPriorityScore,
+  UNPRACTICED_MASTERY,
   type AggregatedWordMastery,
   type WordStatEntry
 } from './mastery-aggregate.service'
@@ -268,6 +269,8 @@ export interface SmartCoverageCandidateArgs<T extends { wordId: string; sortOrde
   remedialIds: Set<string>
   finishedIds: Set<string>
   eligibleRepeatIds: Set<string>
+  /** 只保留 pickSmartQueue 可能选中的词；false 时跳过无统计的新词。不传则全部构建。 */
+  prune?: { includeNew: boolean }
 }
 
 /** 智能模式候选：排除当天必做/已掌握词，带分数与到期/薄弱/最近错标记。 */
@@ -286,38 +289,44 @@ export function buildSmartCoverageCandidates<T extends { wordId: string; sortOrd
     now,
     remedialIds,
     finishedIds,
-    eligibleRepeatIds
+    eligibleRepeatIds,
+    prune
   } = args
-  return bookWords
-    .filter(bv => !remedialIds.has(bv.wordId) && !finishedIds.has(bv.wordId))
-    .map(bv => {
-      const mastery = aggregated.get(bv.wordId)!
-      const inCycle = coveredSet.has(bv.wordId)
-      const fsrs = smartFields(statsMap, bv.wordId, trainingType, now)
-      const due = fsrs?.due != null && fsrs.due.getTime() <= now.getTime()
-      const practiced = isPracticed(bv.wordId)
-      return {
-        id: bv.wordId,
-        order: bv.sortOrder,
-        score: computeSmartCoverageScore(
-          userId,
-          bv.wordId,
-          statsMap,
-          mastery,
-          practiced,
-          inCycle,
-          trainingType,
-          dayKey,
-          now,
-          fsrs
-        ),
-        isNew: !practiced,
-        due,
-        weak: due || eligibleRepeatIds.has(bv.wordId) || (fsrs ? getWeakReason(fsrs, now) != null : false),
-        recentWrong: fsrs?.recentLapse === true,
-        lapses: fsrs?.lapses ?? 0
-      }
+  const candidates: SmartQueueCandidate[] = []
+  for (const bv of bookWords) {
+    if (prune && !prune.includeNew && !statsMap.has(bv.wordId)) continue
+    if (remedialIds.has(bv.wordId) || finishedIds.has(bv.wordId)) continue
+    const fsrs = smartFields(statsMap, bv.wordId, trainingType, now)
+    const due = fsrs?.due != null && fsrs.due.getTime() <= now.getTime()
+    const practiced = isPracticed(bv.wordId)
+    const weak = due || eligibleRepeatIds.has(bv.wordId) || (fsrs ? getWeakReason(fsrs, now) != null : false)
+    const recentWrong = fsrs?.recentLapse === true
+    if (prune && (practiced ? !weak && !recentWrong : !prune.includeNew)) continue
+    const mastery = aggregated.get(bv.wordId) ?? UNPRACTICED_MASTERY
+    const inCycle = coveredSet.has(bv.wordId)
+    candidates.push({
+      id: bv.wordId,
+      order: bv.sortOrder,
+      score: computeSmartCoverageScore(
+        userId,
+        bv.wordId,
+        statsMap,
+        mastery,
+        practiced,
+        inCycle,
+        trainingType,
+        dayKey,
+        now,
+        fsrs
+      ),
+      isNew: !practiced,
+      due,
+      weak,
+      recentWrong,
+      lapses: fsrs?.lapses ?? 0
     })
+  }
+  return candidates
 }
 
 export interface BookProgressCounts {
@@ -328,24 +337,32 @@ export interface BookProgressCounts {
   practicedCount: number
 }
 
-/** 统计一本词书的单词/短语数量与已练数量。 */
+type ProgressLink = { wordId: string; word: { word: string } }
+// 词表是静态的：短语集合跟随缓存的词表对象。
+const phraseIndexes = new WeakMap<ProgressLink[], Set<string>>()
+
+/** 统计一本词书的单词/短语数量与已练数量。aggregated 只需包含本书有统计的词。 */
 export function summarizeBookProgress(
-  vocabulary: Array<{ wordId: string; word: { word: string } }>,
+  vocabulary: ProgressLink[],
   aggregated: Map<string, AggregatedWordMastery>
 ): BookProgressCounts {
-  let singleWordCount = 0
-  let phraseCount = 0
-  let practicedSingleWordCount = 0
-  let practicedPhraseCount = 0
-  for (const bv of vocabulary) {
-    const phrase = isPhraseWord(bv.word.word)
-    if (phrase) phraseCount += 1
-    else singleWordCount += 1
-    if (aggregated.get(bv.wordId)?.practiced) {
-      if (phrase) practicedPhraseCount += 1
-      else practicedSingleWordCount += 1
-    }
+  let phrases = phraseIndexes.get(vocabulary)
+  if (!phrases) {
+    phrases = new Set(vocabulary.filter(bv => isPhraseWord(bv.word.word)).map(bv => bv.wordId))
+    phraseIndexes.set(vocabulary, phrases)
   }
-  const practicedCount = [...aggregated.values()].filter(m => m.practiced).length
-  return { singleWordCount, phraseCount, practicedSingleWordCount, practicedPhraseCount, practicedCount }
+  let practicedCount = 0
+  let practicedPhraseCount = 0
+  for (const [wordId, mastery] of aggregated) {
+    if (!mastery.practiced) continue
+    practicedCount += 1
+    if (phrases.has(wordId)) practicedPhraseCount += 1
+  }
+  return {
+    singleWordCount: vocabulary.length - phrases.size,
+    phraseCount: phrases.size,
+    practicedSingleWordCount: practicedCount - practicedPhraseCount,
+    practicedPhraseCount,
+    practicedCount
+  }
 }

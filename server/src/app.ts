@@ -138,6 +138,14 @@ export function createApp() {
     res.json({ success: true, data: { status: 'ok' } })
   })
 
+  // 容量探测：不登录、不查库，只确认请求到达接口进程。
+  app.get('/api/ping', (_req, res) => {
+    res.json({ success: true, data: { ack: true } })
+  })
+  app.get('/api/v1/ping', (_req, res) => {
+    res.json({ success: true, data: { ack: true } })
+  })
+
   app.get('/metrics', (req, res) => {
     const token = process.env.METRICS_TOKEN
     if (token) {

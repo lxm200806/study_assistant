@@ -4,17 +4,25 @@ import { runSerializable } from '../prisma/tx'
 import type { Prisma } from '@prisma/client'
 import { getWordScoreSummary } from './word-score.service'
 
-async function streakFromPreviousDay(
-  tx: Prisma.TransactionClient,
-  userId: string,
-  today: string
-): Promise<number> {
-  const yesterday = addDaysToKey(today, -1)
-  const prev = await tx.dailyStudyLog.findUnique({
-    where: { learnerId_date: { learnerId: userId, date: yesterday } }
-  })
-  const hadStudy = prev != null && prev.wordCount + prev.phraseCount > 0
-  return hadStudy && prev ? prev.streak + 1 : 1
+type StudyCounts = { wordCount: number; phraseCount: number; streak: number }
+
+/** 累加后的当日学习量。prev 只在今天还没有连续天数时用到。 */
+export function nextDailyStudy(
+  existing: StudyCounts | null | undefined,
+  prev: StudyCounts | null | undefined,
+  wordCount: number,
+  phraseCount: number
+): StudyCounts {
+  const next = {
+    wordCount: (existing?.wordCount ?? 0) + wordCount,
+    phraseCount: (existing?.phraseCount ?? 0) + phraseCount,
+    streak: existing?.streak ?? 0
+  }
+  // 当天行可能先被计时/知语分快照以 streak=0 建出来；首次真正学词时补算连续天数。
+  if (!existing || (next.streak <= 0 && next.wordCount + next.phraseCount > 0)) {
+    next.streak = prev && prev.wordCount + prev.phraseCount > 0 ? prev.streak + 1 : 1
+  }
+  return next
 }
 
 /** 在调用方事务内累加当日学习量；单词和短语分开累计。 */
@@ -29,24 +37,21 @@ export async function recordDailyStudyInTx(
   const existing = await tx.dailyStudyLog.findUnique({
     where: { learnerId_date: { learnerId: userId, date: today } }
   })
+  const prev = existing && existing.streak > 0 ? null : await tx.dailyStudyLog.findUnique({
+    where: { learnerId_date: { learnerId: userId, date: addDaysToKey(today, -1) } }
+  })
+  const { streak } = nextDailyStudy(existing, prev, wordCount, phraseCount)
 
   if (existing) {
-    const hasStudyAfter = existing.wordCount + existing.phraseCount + wordCount + phraseCount > 0
-    // 当天行可能先被计时/知语分快照以 streak=0 建出来；首次真正学词时补算连续天数。
-    const streak = hasStudyAfter && existing.streak <= 0
-      ? await streakFromPreviousDay(tx, userId, today)
-      : undefined
     return tx.dailyStudyLog.update({
       where: { learnerId_date: { learnerId: userId, date: today } },
       data: {
         wordCount: { increment: wordCount },
         phraseCount: { increment: phraseCount },
-        ...(streak != null ? { streak } : {})
+        ...(streak !== existing.streak ? { streak } : {})
       }
     })
   }
-
-  const streak = await streakFromPreviousDay(tx, userId, today)
 
   return tx.dailyStudyLog.create({
     data: { learnerId: userId, date: today, wordCount, phraseCount, streak }

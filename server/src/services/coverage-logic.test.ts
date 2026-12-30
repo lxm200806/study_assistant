@@ -18,6 +18,7 @@ import {
   type WordStatEntry
 } from './mastery-aggregate.service'
 import { buildFsrsFieldsFromStat, computeWeakPriorityScore } from './review-engine.service'
+import { pickSmartQueue } from './smart-queue'
 
 function agg(practiced: boolean, mastery = practiced ? 5 : 0): AggregatedWordMastery {
   return {
@@ -342,6 +343,37 @@ describe('coverage logic', () => {
       recentWrong: false,
       lapses: 0
     })
+  })
+
+  it('prunes unselectable candidates without changing the picked queue', () => {
+    const now = new Date('2026-12-24T04:00:00Z')
+    const bookWords = Array.from({ length: 200 }, (_, i) => bv(`w${i}`, i))
+    const statsMap = new Map<string, WordStatEntry[]>()
+    for (let i = 0; i < 120; i++) {
+      statsMap.set(`w${i}`, [stat({
+        wordId: `w${i}`, type: i % 7 === 0 ? 'writing' : 'reading', reps: 3, stability: 20, difficulty: 5,
+        fsrsState: 'Review', lapses: i % 4, recentLapse: i % 11 === 0,
+        lastReview: new Date(+now - 86_400_000), due: new Date(+now + ((i % 5) - 1) * 86_400_000)
+      })])
+    }
+    const base = {
+      userId: 'u1', bookWords, statsMap, coveredSet: new Set(['w150']), trainingType: 'reading',
+      isPracticed: (id: string) => practicedForType(statsMap.get(id) ?? [], 'reading'),
+      dayKey: '2026-12-24', now, remedialIds: new Set(['w0']), finishedIds: new Set(['w5']),
+      eligibleRepeatIds: new Set(['w3'])
+    }
+    const full = buildSmartCoverageCandidates({
+      ...base, aggregated: aggregateBookWordStats(bookWords.map(w => w.wordId), statsMap)
+    })
+    for (const dailyNewRemaining of [0, 4, 10]) {
+      const pruned = buildSmartCoverageCandidates({
+        ...base, aggregated: aggregateBookWordStats([...statsMap.keys()], statsMap),
+        prune: { includeNew: dailyNewRemaining > 0 }
+      })
+      expect(pruned.length).toBeLessThan(full.length)
+      expect(pickSmartQueue(pruned, { count: 10, dailyNewRemaining }))
+        .toEqual(pickSmartQueue(full, { count: 10, dailyNewRemaining }))
+    }
   })
 
   it('summarizes book progress for words and phrases', () => {

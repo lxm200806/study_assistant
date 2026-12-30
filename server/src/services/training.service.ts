@@ -17,6 +17,7 @@ import {
 } from './daily-review.service'
 import { todayKey } from '../utils/date-key'
 import { runStudyWrite } from '../prisma/tx'
+import { loadAnswerSnapshot } from './answer-store'
 export { isRetryableTxError as isRetryableTransactionError } from '../prisma/tx'
 
 export interface PracticeResult extends FsrsStatFields {
@@ -49,12 +50,8 @@ export async function practice(userId: string, dto: PracticeDto): Promise<Practi
   return runStudyWrite('practice', async tx => {
     const now = new Date()
     // 词级预读同时用于调度、当天去重和词分快照。
-    const [stats, typingStats, todayRows] = await Promise.all([
-      tx.vocabularyStat.findMany({ where: word }),
-      tx.typingModeStat.findMany({ where: word, select: { mode: true, score: true, practiceCount: true } }),
-      tx.dailyWordReview.findMany({ where: { ...word, date: todayKey(now) } })
-    ])
-    const existing = stats.find(row => row.type === type)
+    const snapshot = await loadAnswerSnapshot(tx, userId, wordId, todayKey(now), false)
+    const existing = snapshot.stats.find(row => row.type === type)
     const daily = await recordDailyReviewAttemptWithSnapshotInTx(
       tx,
       {
@@ -62,9 +59,9 @@ export async function practice(userId: string, dto: PracticeDto): Promise<Practi
         hadPriorPractice: (existing?.practiceCount ?? 0) > 0,
         allowRepeat: typeof familiar === 'boolean' ? !familiar && isCorrect : undefined
       },
-      { existing: todayRows.find(row => row.skill === type) ?? null, stats, typingStats, todayRows }
+      snapshot,
+      true // 认读练习同时写入 TrainingRecord，筛选和拼读不写。
     )
-    await tx.trainingRecord.create({ data: { ...key, isCorrect } })
 
     const where = { learnerId_wordId_type: key }
     const select = { wordId: true }
@@ -83,7 +80,7 @@ export async function practice(userId: string, dto: PracticeDto): Promise<Practi
     if (existing) await tx.vocabularyStat.update({ where, select, data })
     else await tx.vocabularyStat.create({ select, data: { ...key, ...data } })
     return toPracticeResult(wordId, type, fields)
-  })
+  }, userId)
 }
 
 export interface ReviewWordsOptions {

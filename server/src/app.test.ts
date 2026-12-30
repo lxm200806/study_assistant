@@ -22,6 +22,15 @@ describe('createApp', () => {
     60_000
   )
 
+  it('acks ping without login or database', async () => {
+    vi.stubEnv('JWT_SECRET', 'test_secret_at_least_32_characters_long')
+    const { createApp } = await import('./app')
+    const res = await request(createApp()).get('/api/ping')
+
+    expect(res.status).toBe(200)
+    expect(res.body).toEqual({ success: true, data: { ack: true } })
+  })
+
   it('exposes machine status without login or study counts', async () => {
     vi.stubEnv('JWT_SECRET', 'test_secret_at_least_32_characters_long')
     const { createApp } = await import('./app')

@@ -2,6 +2,7 @@ import { Prisma, type DailyWordReview, type TypingModeStat, type VocabularyStat 
 import { Rating, type Grade } from 'ts-fsrs'
 import prisma from '../prisma/client'
 import { isRetryableTxError, runSerializable } from '../prisma/tx'
+import type { SettlementOperation } from '../prisma/tx-metrics'
 import { todayKey } from '../utils/date-key'
 import {
   buildFsrsFieldsFromStat,
@@ -15,7 +16,11 @@ import { gradeDailyReview } from './screening-logic'
 import { TYPING_MODE_ORDER } from './typing-logic'
 import { normalizeModeStats, withScoredModes, type ModeAttempt, type ModeStats } from './mode-stats'
 import { nextDailyScore } from './word-score'
-import { applyScoreForDailyRowsInTx, refreshWordScoreInTx } from './word-score.service'
+import { applyScoreForDailyRows, type SettlementState } from './word-score.service'
+import {
+  anyWord, loadAnswerSnapshot, loadSettlementSnapshot, saveAnswerSnapshot, saveSettlementWrites,
+  type SettlementWrites
+} from './answer-store'
 import { buildWordScoreRefreshSnapshot } from './word-score-logic'
 
 export type { ModeAttempt, ModeStats }
@@ -83,6 +88,8 @@ export interface SettleDailyReviewsOptions {
   now?: Date
   /** 内部：Serializable 事务冲突重试次数；惰性取词路径少试几次，失败直接跳过。 */
   maxTxAttempts?: number
+  /** 后台只能补新词的认读类分数，且不处理队列预检之后又作答的行。 */
+  scoreOnly?: Array<Pick<DailyWordReview, 'wordId' | 'date' | 'skill' | 'updatedAt'>>
 }
 
 export { normalizeModeStats }
@@ -103,13 +110,12 @@ function mergeModeStats(
   return { ...flags, ...stats } as unknown as Prisma.InputJsonValue
 }
 
-async function writeDailyReviewAttemptInTx(
-  tx: Prisma.TransactionClient,
+function nextDailyAttempt(
   params: RecordDailyReviewParams,
-  existing: DailyWordReview | null
-): Promise<DailyWordReview> {
-  const now = params.now ?? new Date()
-  const date = todayKey(now)
+  existing: DailyWordReview | undefined,
+  now: Date,
+  date: string
+): DailyWordReview {
   const modeStats =
     params.mode || params.allowRepeat !== undefined
       ? withAllowRepeat(
@@ -124,44 +130,34 @@ async function writeDailyReviewAttemptInTx(
     // 当天记过分后又换了一种拼读方式：重新打开记分，只给新方式记。
     const earlierModes = Object.keys(normalizeModeStats(existing.modeStats))
     const reopen = params.mode != null && existing.scoreSettledAt != null && !earlierModes.includes(params.mode)
-    return tx.dailyWordReview.update({
-      where: {
-        learnerId_wordId_skill_date: {
-          learnerId: existing.learnerId,
-          wordId: existing.wordId,
-          skill: existing.skill,
-          date: existing.date
-        }
-      },
-      data: {
-        attempts: { increment: 1 },
-        ...(params.isCorrect ? { correctCount: { increment: 1 } } : {}),
-        lastCorrect: params.isCorrect,
-        dailyScore: nextDailyScore(existing.dailyScore, params.isCorrect, existing.correctCount),
-        // 结算按这个时间算，跟作答时间走，不用数据库自动生成的时间。
-        updatedAt: now,
-        ...(modeStats ? { modeStats: reopen ? withScoredModes(modeStats, earlierModes) : modeStats } : {}),
-        ...(reopen ? { scoreSettledAt: null } : {})
-      }
-    })
-  }
-
-  return tx.dailyWordReview.create({
-    data: {
-      learnerId: params.learnerId,
-      wordId: params.wordId,
-      skill: params.skill,
-      date,
-      attempts: 1,
-      correctCount: params.isCorrect ? 1 : 0,
-      firstTryCorrect: params.firstTryCorrect ?? params.isCorrect,
+    return {
+      ...existing,
+      attempts: existing.attempts + 1,
+      correctCount: existing.correctCount + Number(params.isCorrect),
       lastCorrect: params.isCorrect,
-      dailyScore: nextDailyScore(0, params.isCorrect, 0),
-      wasReview: params.hadPriorPractice,
+      dailyScore: nextDailyScore(existing.dailyScore, params.isCorrect, existing.correctCount),
       updatedAt: now,
-      modeStats: modeStats ?? {}
+      modeStats: (reopen ? withScoredModes(modeStats, earlierModes) : modeStats ?? existing.modeStats) as Prisma.JsonValue,
+      scoreSettledAt: reopen ? null : existing.scoreSettledAt
     }
-  })
+  }
+  return {
+    learnerId: params.learnerId,
+    wordId: params.wordId,
+    skill: params.skill,
+    date,
+    attempts: 1,
+    correctCount: Number(params.isCorrect),
+    firstTryCorrect: params.firstTryCorrect ?? params.isCorrect,
+    lastCorrect: params.isCorrect,
+    dailyScore: nextDailyScore(0, params.isCorrect, 0),
+    wasReview: params.hadPriorPractice,
+    createdAt: now,
+    updatedAt: now,
+    modeStats: (modeStats ?? {}) as Prisma.JsonValue,
+    settledAt: null,
+    scoreSettledAt: null
+  }
 }
 
 /**
@@ -173,24 +169,11 @@ export async function recordDailyReviewAttemptInTx(
   params: RecordDailyReviewParams
 ): Promise<DailyWordReview> {
   const now = params.now ?? new Date()
-  const date = todayKey(now)
-  const existing = await tx.dailyWordReview.findUnique({
-    where: {
-      learnerId_wordId_skill_date: {
-        learnerId: params.learnerId,
-        wordId: params.wordId,
-        skill: params.skill,
-        date
-      }
-    }
-  })
-  const daily = await writeDailyReviewAttemptInTx(tx, params, existing)
-  await refreshWordScoreInTx(tx, params.learnerId, params.wordId, now)
-  return daily
+  const snapshot = await loadAnswerSnapshot(tx, params.learnerId, params.wordId, todayKey(now), false)
+  return recordDailyReviewAttemptWithSnapshotInTx(tx, { ...params, now }, snapshot)
 }
 
 export interface DailyReviewAttemptPreload {
-  existing: DailyWordReview | null
   /** 本次作答之前该词的技能统计（WordScore 刷新用）。 */
   stats: Array<{ type: string; score: number; practiceCount: number }>
   typingStats: Array<{ mode: string; score: number; practiceCount: number }>
@@ -205,19 +188,16 @@ export interface DailyReviewAttemptPreload {
 export async function recordDailyReviewAttemptWithSnapshotInTx(
   tx: Prisma.TransactionClient,
   params: RecordDailyReviewParams,
-  preload: DailyReviewAttemptPreload
+  preload: DailyReviewAttemptPreload,
+  recordTraining = false
 ): Promise<DailyWordReview> {
   const now = params.now ?? new Date()
   const today = todayKey(now)
-  const daily = await writeDailyReviewAttemptInTx(tx, params, preload.existing)
+  const existing = preload.todayRows.find(row => row.skill === params.skill)
+  const daily = nextDailyAttempt(params, existing, now, today)
   const todayRows = [...preload.todayRows.filter(row => row.skill !== daily.skill), daily]
   const snapshot = buildWordScoreRefreshSnapshot(preload.stats, preload.typingStats, todayRows, today)
-  await tx.wordScore.upsert({
-    select: { wordId: true },
-    where: { learnerId_wordId: { learnerId: params.learnerId, wordId: params.wordId } },
-    create: { learnerId: params.learnerId, wordId: params.wordId, ...snapshot.data },
-    update: snapshot.data
-  })
+  await saveAnswerSnapshot(tx, daily, snapshot.data, recordTraining)
   return daily
 }
 
@@ -341,101 +321,23 @@ function typingStatInputForMode(
   }
 }
 
-async function writeVocabularyStatsBatch(
-  tx: Prisma.TransactionClient,
-  stats: VocabularyStat[]
-): Promise<void> {
-  if (stats.length === 0) return
-  const values = stats.map(
-    stat =>
-      Prisma.sql`(${stat.learnerId}, ${stat.wordId}, ${stat.type}, ${stat.practiceCount}, ${stat.correctCount}, ${stat.lastPractice}, ${stat.score}, ${stat.scoreSuccesses}, ${stat.wrongStreak}, ${stat.wrongStreakHigh}, ${stat.due}, ${stat.stability}, ${stat.difficulty}, ${stat.reps}, ${stat.lapses}, ${stat.fsrsState}, ${stat.lastReview}, ${stat.retrievability}, ${stat.recentLapse}, ${stat.learningSteps}, ${stat.scheduledDays})`
-  )
-  await tx.$executeRaw(Prisma.sql`
-    INSERT INTO "zy_usr_vocabulary_stat"
-      ("learner_id", "word_id", "type", "practice_count", "correct_count", "last_practice",
-       "score", "score_successes", "wrong_streak", "wrong_streak_high",
-       "due", "stability", "difficulty", "reps", "lapses", "fsrs_state",
-       "last_review", "retrievability", "recent_lapse", "learning_steps", "scheduled_days")
-    VALUES ${Prisma.join(values)}
-    ON CONFLICT ("learner_id", "word_id", "type") DO UPDATE SET
-      "practice_count" = EXCLUDED."practice_count",
-      "correct_count" = EXCLUDED."correct_count",
-      "last_practice" = EXCLUDED."last_practice",
-      "score" = EXCLUDED."score",
-      "score_successes" = EXCLUDED."score_successes",
-      "wrong_streak" = EXCLUDED."wrong_streak",
-      "wrong_streak_high" = EXCLUDED."wrong_streak_high",
-      "due" = EXCLUDED."due",
-      "stability" = EXCLUDED."stability",
-      "difficulty" = EXCLUDED."difficulty",
-      "reps" = EXCLUDED."reps",
-      "lapses" = EXCLUDED."lapses",
-      "fsrs_state" = EXCLUDED."fsrs_state",
-      "last_review" = EXCLUDED."last_review",
-      "retrievability" = EXCLUDED."retrievability",
-      "recent_lapse" = EXCLUDED."recent_lapse",
-      "learning_steps" = EXCLUDED."learning_steps",
-      "scheduled_days" = EXCLUDED."scheduled_days"
-  `)
-}
-
-async function writeTypingStatsBatch(
-  tx: Prisma.TransactionClient,
-  stats: TypingModeStat[]
-): Promise<void> {
-  if (stats.length === 0) return
-  const values = stats.map(
-    stat =>
-      Prisma.sql`(${stat.learnerId}, ${stat.wordId}, ${stat.mode}, ${stat.practiceCount}, ${stat.correctCount}, ${stat.lastPractice}, ${stat.score}, ${stat.scoreSuccesses}, ${stat.wrongStreak}, ${stat.wrongStreakHigh}, ${stat.due}, ${stat.stability}, ${stat.difficulty}, ${stat.reps}, ${stat.lapses}, ${stat.fsrsState}, ${stat.lastReview}, ${stat.retrievability}, ${stat.recentLapse}, ${stat.learningSteps}, ${stat.scheduledDays})`
-  )
-  await tx.$executeRaw(Prisma.sql`
-    INSERT INTO "zy_usr_typing_mode_stat"
-      ("learner_id", "word_id", "mode", "practice_count", "correct_count", "last_practice",
-       "score", "score_successes", "wrong_streak", "wrong_streak_high",
-       "due", "stability", "difficulty", "reps", "lapses", "fsrs_state",
-       "last_review", "retrievability", "recent_lapse", "learning_steps", "scheduled_days")
-    VALUES ${Prisma.join(values)}
-    ON CONFLICT ("learner_id", "word_id", "mode") DO UPDATE SET
-      "practice_count" = EXCLUDED."practice_count",
-      "correct_count" = EXCLUDED."correct_count",
-      "last_practice" = EXCLUDED."last_practice",
-      "score" = EXCLUDED."score",
-      "score_successes" = EXCLUDED."score_successes",
-      "wrong_streak" = EXCLUDED."wrong_streak",
-      "wrong_streak_high" = EXCLUDED."wrong_streak_high",
-      "due" = EXCLUDED."due",
-      "stability" = EXCLUDED."stability",
-      "difficulty" = EXCLUDED."difficulty",
-      "reps" = EXCLUDED."reps",
-      "lapses" = EXCLUDED."lapses",
-      "fsrs_state" = EXCLUDED."fsrs_state",
-      "last_review" = EXCLUDED."last_review",
-      "retrievability" = EXCLUDED."retrievability",
-      "recent_lapse" = EXCLUDED."recent_lapse",
-      "learning_steps" = EXCLUDED."learning_steps",
-      "scheduled_days" = EXCLUDED."scheduled_days"
-  `)
-}
-
 /**
  * 批量结算待落 FSRS 的每日行：用预读的技能/拼读状态在内存里顺序推进，
- * 最后一次性 upsert 改动的统计行并批量标记 settledAt，不再逐词查询更新。
+ * 改动的统计行和 settledAt 留给调用方一次落库。
  */
-async function settleFsrsRows(
-  tx: Prisma.TransactionClient,
-  rows: DailyWordReview[],
-  maps: { vocabulary: Map<string, VocabularyStat>; typing: Map<string, TypingModeStat> },
-  now: Date
-): Promise<number> {
-  const dirtyVocabulary = new Map<string, VocabularyStat>()
-  const dirtyTyping = new Map<string, TypingModeStat>()
-  const appliedRows: DailyWordReview[] = []
+function settleFsrsRows(rows: DailyWordReview[], maps: SettlementState, now: Date): number {
+  let applied = 0
+  const mark = (row: DailyWordReview) => {
+    row.settledAt = now
+    maps.dirtyDaily.add(row)
+    applied++
+  }
 
   for (const row of rows) {
     const grade = settleGrade(row)
     if (row.skill === 'typing') {
       const modes = normalizeModeStats(row.modeStats)
-      let applied = false
+      let touched = false
       for (const mode of TYPING_MODE_ORDER) {
         const attempt = modes[mode]
         if (!attempt || attempt.attempts <= 0) continue
@@ -449,34 +351,33 @@ async function settleFsrsRows(
           settlementTime(row, input.lastReview)
         )
         const { practiceCount: _practice, correctCount: _correct, ...schedule } = fsrsWriteFields(fields)
-        const next = existing ?? defaultTypingStat(row.learnerId, row.wordId, mode)
+        const next = existing ?? maps.newTyping(row.wordId, mode)
         Object.assign(next, schedule, {
           practiceCount: (input.practiceCount ?? 0) + attempt.attempts,
           correctCount: (input.correctCount ?? 0) + attempt.correct
         })
         maps.typing.set(key, next)
-        dirtyTyping.set(key, next)
+        maps.dirtyTyping.add(next)
 
         // 和现有拼读逻辑一致：默写/听写同步到「会写」统计。
         if (mode === 'recall' || mode === 'dictation') {
           const writingKey = `${row.wordId}:writing`
           const writing = maps.vocabulary.get(writingKey)
-          const nextWriting = writing ?? defaultVocabularyStat(row.learnerId, row.wordId, 'writing')
+          const nextWriting = writing ?? maps.newVocabulary(row.wordId, 'writing')
           Object.assign(nextWriting, schedule, {
             practiceCount: (writing?.practiceCount ?? 0) + attempt.attempts,
             correctCount: (writing?.correctCount ?? 0) + attempt.correct
           })
           maps.vocabulary.set(writingKey, nextWriting)
-          dirtyVocabulary.set(writingKey, nextWriting)
+          maps.dirtyVocabulary.add(nextWriting)
         }
-        applied = true
+        touched = true
       }
-      if (applied) appliedRows.push(row)
+      if (touched) mark(row)
       continue
     }
 
-    const key = `${row.wordId}:${row.skill}`
-    const stat = maps.vocabulary.get(key)
+    const stat = maps.vocabulary.get(`${row.wordId}:${row.skill}`)
     if (!stat) continue
     const fields = processPracticeWithRating(
       stat,
@@ -489,23 +390,10 @@ async function settleFsrsRows(
       practiceCount: stat.practiceCount + row.attempts,
       correctCount: stat.correctCount + row.correctCount
     })
-    dirtyVocabulary.set(key, stat)
-    appliedRows.push(row)
+    maps.dirtyVocabulary.add(stat)
+    mark(row)
   }
-
-  await writeVocabularyStatsBatch(tx, [...dirtyVocabulary.values()])
-  await writeTypingStatsBatch(tx, [...dirtyTyping.values()])
-  if (appliedRows.length > 0) {
-    await tx.dailyWordReview.updateMany({
-      where: {
-        learnerId: rows[0].learnerId,
-        settledAt: null,
-        OR: appliedRows.map(row => ({ wordId: row.wordId, skill: row.skill, date: row.date }))
-      },
-      data: { settledAt: now }
-    })
-  }
-  return appliedRows.length
+  return applied
 }
 
 /**
@@ -518,58 +406,88 @@ export async function settleDailyReviewsInTx(
   learnerId: string,
   options: SettleDailyReviewsOptions = {}
 ): Promise<number> {
+  if (options.wordIds?.length === 0) return 0
   const now = options.now ?? new Date()
-  const today = todayKey(now)
-  const settleOnlyFinished = options.settleOnlyFinished !== false
-  // FSRS 待结算行与待落分行合并为一次查询（筛选条件与 pendingSettlementWhere 一致）。
-  const rows = await tx.dailyWordReview.findMany({
-    where: pendingSettlementWhere(learnerId, options, today),
-    orderBy: [{ date: 'asc' }, { createdAt: 'asc' }]
-  })
-  if (rows.length === 0) return 0
-
-  const fsrsRows = rows.filter(row => row.wasReview && row.settledAt == null)
-  const scoreRows = rows.filter(row => row.scoreSettledAt == null)
-  const wordIds = [...new Set(rows.map(row => row.wordId))]
-  const dates = [...new Set([...rows.map(row => row.date), today])]
-
-  // 预读一次：FSRS 推进、分数结算和词分快照共用同一份数据。
-  const [vocabularyStats, typingStats, dailyRows] = await Promise.all([
-    tx.vocabularyStat.findMany({ where: { learnerId, wordId: { in: wordIds } } }),
-    tx.typingModeStat.findMany({ where: { learnerId, wordId: { in: wordIds } } }),
-    tx.dailyWordReview.findMany({
-      where: { learnerId, wordId: { in: wordIds }, date: { in: dates } },
-      orderBy: [{ date: 'asc' }, { createdAt: 'asc' }]
-    })
-  ])
-  const vocabByKey = new Map<string, VocabularyStat>()
-  for (const stat of vocabularyStats) vocabByKey.set(`${stat.wordId}:${stat.type}`, { ...stat })
-  const typingByKey = new Map<string, TypingModeStat>()
-  for (const stat of typingStats) typingByKey.set(`${stat.wordId}:${stat.mode}`, { ...stat })
-
-  const settled =
-    fsrsRows.length > 0
-      ? await settleFsrsRows(tx, fsrsRows, { vocabulary: vocabByKey, typing: typingByKey }, now)
-      : 0
-
-  // 终身掌握分每天也只结算一次；新词没有 FSRS 延迟结算，同样在这里落分。
-  const pendingScoreRows = scoreRows.filter(
-    row => !(row.date === today && settleOnlyFinished && !row.lastCorrect)
-  )
-  await applyScoreForDailyRowsInTx(tx, pendingScoreRows, now, {
-    stats: [...vocabByKey.values()],
-    typingStats: [...typingByKey.values()],
-    dailyRows
-  })
-
+  const snapshot = await loadPendingSettlement(tx, learnerId, options, todayKey(now))
+  const { settled, writes } = planSettlement(learnerId, snapshot, options, now)
+  await saveSettlementWrites(tx, learnerId, now, writes)
   return settled
 }
 
-/**
- * 与 settleDailyReviewsInTx 的筛选条件保持一致：会真正被结算的行
- * （待落 FSRS 的 Review 行，或待落分的行，且满足今日/已完成过滤）。
- */
-function pendingSettlementWhere(
+/** 一条语句预读待结算词的全部状态；extra 并入同一事务的其它预读。 */
+export function loadPendingSettlement<E extends object = object>(
+  tx: Prisma.TransactionClient,
+  learnerId: string,
+  options: SettleDailyReviewsOptions,
+  today: string,
+  extra?: Prisma.Sql
+) {
+  return loadSettlementSnapshot<E>(tx, learnerId, pendingSettlementSql(options, today), today, extra)
+}
+
+export function planSettlement(
+  learnerId: string,
+  snapshot: { stats: VocabularyStat[]; typingStats: TypingModeStat[]; dailyRows: DailyWordReview[] },
+  options: SettleDailyReviewsOptions,
+  now: Date
+): { settled: number; writes: SettlementWrites | null } {
+  const today = todayKey(now)
+  const rows = snapshot.dailyRows.filter(row => isPendingSettlement(row, options, today))
+  if (rows.length === 0) return { settled: 0, writes: null }
+
+  const state: SettlementState = {
+    vocabulary: new Map(snapshot.stats.map(stat => [`${stat.wordId}:${stat.type}`, stat])),
+    typing: new Map(snapshot.typingStats.map(stat => [`${stat.wordId}:${stat.mode}`, stat])),
+    dirtyVocabulary: new Set(),
+    dirtyTyping: new Set(),
+    dirtyDaily: new Set(),
+    newVocabulary: (wordId, type) => defaultVocabularyStat(learnerId, wordId, type),
+    newTyping: (wordId, mode) => defaultTypingStat(learnerId, wordId, mode)
+  }
+  const settled = settleFsrsRows(rows.filter(row => row.wasReview && row.settledAt == null), state, now)
+  // 终身掌握分每天也只结算一次；新词没有 FSRS 延迟结算，同样在这里落分。
+  const scores = applyScoreForDailyRows(rows.filter(row => row.scoreSettledAt == null), now, state, snapshot.dailyRows)
+  return {
+    settled,
+    writes: {
+      stats: [...state.dirtyVocabulary],
+      typingStats: [...state.dirtyTyping],
+      dailyRows: [...state.dirtyDaily],
+      scores
+    }
+  }
+}
+
+/** 会真正被结算的行（待落 FSRS 的 Review 行，或待落分的行，且满足今日/已完成过滤）。 */
+function isPendingSettlement(row: DailyWordReview, options: SettleDailyReviewsOptions, today: string) {
+  if (!((row.wasReview && row.settledAt == null) || row.scoreSettledAt == null)) return false
+  if (options.skill && row.skill !== options.skill) return false
+  if (options.scoreOnly) {
+    if (row.wasReview || row.skill === 'typing' || !row.lastCorrect || readAllowRepeat(row.modeStats)) return false
+    const fresh = options.scoreOnly.some(hint => hint.wordId === row.wordId && hint.skill === row.skill &&
+      hint.date === row.date && hint.updatedAt.getTime() === row.updatedAt.getTime())
+    if (!fresh) return false
+  }
+  if (row.date < today) return true
+  return row.date === today && options.includeToday !== false && (options.settleOnlyFinished === false || row.lastCorrect)
+}
+
+/** isPendingSettlement 的 SQL 预筛，只用来确定要读哪些词。 */
+function pendingSettlementSql(options: SettleDailyReviewsOptions, today: string): Prisma.Sql {
+  const wordIds = options.wordIds ?? (options.scoreOnly && [...new Set(options.scoreOnly.map(hint => hint.wordId))])
+  const open = Prisma.sql`((was_review AND settled_at IS NULL) OR score_settled_at IS NULL)`
+  // 指定了词时让规划器走主键。settled_at 二级索引的位图扫描会升级成整表谓词锁，牵连其他学生。
+  const and = wordIds ? [anyWord(wordIds), Prisma.sql`CASE WHEN ${open} THEN true ELSE false END`] : [open]
+  if (options.skill) and.push(Prisma.sql`skill = ${options.skill}`)
+  if (options.scoreOnly) and.push(Prisma.sql`NOT was_review AND skill <> 'typing' AND last_correct`)
+  if (options.includeToday === false) and.push(Prisma.sql`date < ${today}`)
+  else if (options.settleOnlyFinished === false) and.push(Prisma.sql`date <= ${today}`)
+  else and.push(Prisma.sql`(date < ${today} OR (date = ${today} AND last_correct))`)
+  return Prisma.join(and, ' AND ')
+}
+
+/** 与 isPendingSettlement 一致的 Prisma 条件，供事务外预检。 */
+export function pendingSettlementWhere(
   learnerId: string,
   options: SettleDailyReviewsOptions,
   today: string
@@ -607,13 +525,25 @@ export async function hasPendingDailySettlement(
 /** 已确认有待结算行时直接跑结算事务；Serializable 冲突失败返回 0，留给交卷/flush/下一次补。 */
 export async function settlePendingDailyReviews(
   learnerId: string,
-  options: SettleDailyReviewsOptions = {}
+  options: SettleDailyReviewsOptions = {},
+  operation: SettlementOperation = 'settle'
 ): Promise<number> {
+  if (!options.wordIds) {
+    // 在事务外找出待结算的词，事务内只按主键读这些词。
+    const rows = await prisma.dailyWordReview.findMany({
+      where: pendingSettlementWhere(learnerId, options, todayKey(options.now)),
+      select: { wordId: true },
+      distinct: ['wordId']
+    })
+    if (!rows.length) return 0
+    options = { ...options, wordIds: rows.map(row => row.wordId) }
+  }
   try {
     return await runSerializable(
       tx => settleDailyReviewsInTx(tx, learnerId, options),
       options.maxTxAttempts ?? 2,
-      'settle'
+      operation,
+      learnerId
     )
   } catch (error) {
     if (isRetryableTxError(error)) return 0
@@ -626,7 +556,7 @@ export async function settleDailyReviews(
   options: SettleDailyReviewsOptions = {}
 ): Promise<number> {
   if (!(await hasPendingDailySettlement(learnerId, options))) return 0
-  return runSerializable(tx => settleDailyReviewsInTx(tx, learnerId, options), options.maxTxAttempts, 'settle')
+  return runSerializable(tx => settleDailyReviewsInTx(tx, learnerId, options), options.maxTxAttempts, 'settle', learnerId)
 }
 
 /**
@@ -687,34 +617,4 @@ export async function getTodayDailyReviews(
       updatedAt: true
     }
   })
-}
-
-/**
- * 一次查询同时得到：当天该技能的日聚合行（按词过滤）和当天新词数（新词上限用）。
- * 取词/队列加载两条用途都共享这份数据，比 count + findMany 两次查询少一次库往返。
- */
-export async function loadTodayDailyOverview(
-  learnerId: string,
-  skill: DailyReviewSkill | undefined,
-  wanted: { has(wordId: string): boolean } | null,
-  now: Date = new Date()
-) {
-  const rows = await prisma.dailyWordReview.findMany({
-    where: {
-      learnerId,
-      date: todayKey(now),
-      ...(skill ? { skill } : {})
-    },
-    select: {
-      wordId: true,
-      lastCorrect: true,
-      modeStats: true,
-      settledAt: true,
-      wasReview: true
-    }
-  })
-  return {
-    rows: wanted ? rows.filter(row => wanted.has(row.wordId)) : [],
-    newWordsToday: rows.filter(row => !row.wasReview && row.settledAt == null).length
-  }
 }

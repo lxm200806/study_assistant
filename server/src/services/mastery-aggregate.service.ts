@@ -170,6 +170,11 @@ export function aggregateWordMastery(stats: WordStatEntry[]): AggregatedWordMast
   }
 }
 
+export const UNPRACTICED_MASTERY: AggregatedWordMastery = Object.freeze({
+  wordId: '', mastery: 0, practiced: false, practiceCount: 0, byType: {},
+  recognize: null, write: null, skill: 'none', skillLabel: '未练习', lastPractice: null
+})
+
 export function aggregateBookWordStats(
   wordIds: string[],
   statsByWordId: Map<string, WordStatEntry[]>

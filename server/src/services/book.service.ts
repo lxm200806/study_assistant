@@ -312,6 +312,13 @@ export function getBookWordIndex(book: BookWithVocabulary) {
   return index
 }
 
+/** 小集合直接查主键；大词书用关联表的 (book_id, word_id) 索引，避免每次传数千个参数。 */
+export function bookWordFilter(bookId: string, wordIds: string[]) {
+  return wordIds.length <= 100
+    ? { wordId: { in: wordIds } }
+    : { word: { bookVocabulary: { some: { bookId } } } }
+}
+
 export function clearBooksCache(): void {
   booksCache.clear()
   bookByCodeCache.clear()

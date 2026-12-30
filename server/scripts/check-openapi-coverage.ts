@@ -69,6 +69,8 @@ const ALLOWLIST: string[] = [
   'POST /api/feedback',
   'GET /api/feedback/mine',
   'GET /api/public/site',
+  // 容量探测：空 ACK，不进入学习接口契约
+  'GET /api/ping',
   // auth 额外入口与微信支付回调
   'POST /api/auth/guest/phone',
   'POST /api/auth/sms/send',

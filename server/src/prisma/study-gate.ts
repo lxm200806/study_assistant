@@ -1,0 +1,60 @@
+type Waiter = { learner?: string; exclusive: boolean; start: () => void }
+
+/**
+ * 只控制学习写事务的重叠，不替代数据库隔离。等候期间不持有连接。
+ * - 同一学生的写事务在进程内串行，避免真实冲突；
+ * - 多次冲突的重试独占执行，避免长事务被反复挤掉；
+ * - 平时只限制总并发，给只读请求留连接。
+ */
+export class StudyGate {
+  private readonly queue: Waiter[] = []
+  private readonly learners = new Set<string>()
+  private exclusive = false
+  running = 0
+
+  constructor(readonly limit: number) {}
+
+  get waiting() {
+    return this.queue.length
+  }
+
+  enter(learner?: string, exclusive = false): Promise<void> {
+    return new Promise(resolve => {
+      const waiter: Waiter = {
+        learner, exclusive,
+        start: () => {
+          this.running++
+          if (exclusive) this.exclusive = true
+          if (learner) this.learners.add(learner)
+          resolve()
+        }
+      }
+      if (exclusive) this.queue.unshift(waiter)
+      else this.queue.push(waiter)
+      this.pump()
+    })
+  }
+
+  leave(learner?: string) {
+    this.running--
+    this.exclusive = false
+    if (learner) this.learners.delete(learner)
+    this.pump()
+  }
+
+  private pump() {
+    for (let i = 0; i < this.queue.length && !this.exclusive && this.running < this.limit;) {
+      const waiter = this.queue[i]
+      if (waiter.exclusive && this.running > 0) return
+      if (waiter.learner && this.learners.has(waiter.learner)) {
+        i++
+        continue
+      }
+      this.queue.splice(i, 1)
+      waiter.start()
+    }
+  }
+}
+
+// 默认池 10 个连接，留出余量给取词等只读请求。小池仍受 Prisma 自身上限约束。
+export const studyGate = new StudyGate(8)

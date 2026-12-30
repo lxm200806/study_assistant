@@ -58,6 +58,7 @@ node scripts/loadtest/study-loadtest.mjs \
 | `--think-scale <x>` | 每题思考间隔倍率（实际间隔 = 随机 2.5–5s × 倍率） | `1` |
 | `--rest-scale <x>` | 轮间休息倍率（实际休息 = 随机 2–5s × 倍率） | `1` |
 | `--login-concurrency <n>` | 登录并发数 | `4` |
+| `--metrics-url <url>` | 可选：每档前后抓取 `/metrics`，输出事务差值。仅限 HTTPS 或本机回环；令牌放 `LOADTEST_METRICS_TOKEN` | 不采集 |
 | `--ssh <user@host>` | 可选：通过 SSH 采样服务器 `loadavg` 和 `docker stats` | 不采样 |
 | `--ssh-key <path>` | SSH 私钥路径（Windows 建议用正斜杠绝对路径） | 默认 ssh key |
 | `--sample-ms <ms>` | SSH 采样间隔（最小 1000） | `5000` |

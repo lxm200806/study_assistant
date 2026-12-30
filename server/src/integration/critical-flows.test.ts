@@ -2,7 +2,7 @@ import 'dotenv/config'
 import { execFileSync } from 'node:child_process'
 import fs from 'node:fs'
 import path from 'node:path'
-import { afterAll, beforeAll, describe, expect, it } from 'vitest'
+import { afterAll, beforeAll, describe, expect, it, vi } from 'vitest'
 import request from 'supertest'
 import { PrismaClient } from '@prisma/client'
 import { generateTotp } from '../utils/totp'
@@ -863,6 +863,98 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
     }
   })
 
+  it('bounds SQL per answer and preserves concurrent attempts, schedules and rollback', async () => {
+    const db = new PrismaClient({
+      datasourceUrl: testUrl(TEST_BASE_URL, schema),
+      log: [{ level: 'query', emit: 'event' }]
+    })
+    let statements = 0
+    db.$on('query', event => {
+      if (/^(SELECT|INSERT|UPDATE|DELETE|WITH)\b/i.test(event.query.trim())) statements++
+    })
+    const { practice } = await import('../services/training.service')
+    const { submitTypingAnswer } = await import('../services/typing.service')
+    const learner = await db.learner.create({
+      data: { name: 'sql-count', account: { create: { username: 'sql-count', passwordHash: 'unused' } } }
+    })
+    const wordId = vocabularyContentId('sql-count')
+    const where = { learnerId: learner.id, wordId }
+    await db.vocabulary.create({ data: { id: wordId, word: 'sql-count', meaning: 'test' } })
+    const txSpy = vi.spyOn(prisma, '$transaction').mockImplementation(db.$transaction.bind(db))
+    try {
+      const answer = () => practice(learner.id, { wordId, type: 'reading', isCorrect: true })
+      statements = 0
+      await answer()
+      const reading = statements
+      statements = 0
+      await submitTypingAnswer(learner.id, wordId, true, 'follow')
+      const typing = statements
+      console.info(`SQL per new answer: reading=${reading}, follow=${typing}`)
+      await Promise.all([answer(), answer()])
+      const daily = () => db.dailyWordReview.findFirstOrThrow({ where: { ...where, skill: 'reading' } })
+      expect(await daily()).toMatchObject({ attempts: 3, correctCount: 3, dailyScore: 80 })
+      expect(await db.trainingRecord.count({ where })).toBe(3)
+      expect(await db.vocabularyStat.findFirst({ where })).toMatchObject({ practiceCount: 3, due: expect.any(Date) })
+      // 在最后一次调度写入时失败，之前的日行、词分和流水必须一起回滚。
+      const before = await db.wordScore.findFirst({ where })
+      await db.$executeRaw`ALTER TABLE zy_usr_vocabulary_stat ADD CONSTRAINT test_attempt_cap CHECK (practice_count < 4) NOT VALID`
+      try {
+        await expect(answer()).rejects.toThrow()
+      } finally {
+        await db.$executeRaw`ALTER TABLE zy_usr_vocabulary_stat DROP CONSTRAINT test_attempt_cap`
+      }
+      expect((await daily()).attempts).toBe(3)
+      expect(await db.wordScore.findFirst({ where })).toEqual(before)
+      expect(await db.trainingRecord.count({ where })).toBe(3)
+      expect([reading, typing]).toEqual([3, 3])
+    } finally {
+      txSpy.mockRestore()
+      await db.user.delete({ where: { id: learner.accountId } })
+      await db.$disconnect()
+    }
+  })
+
+  it('coalesces new-word score hints, rejects stale hints and recovers after memory loss', async () => {
+    const { loadQueueDaily, drainScoreJob, recoverScoreJobs, stopScoreJobs, scoreJobMetrics } =
+      await import('../services/queue-settlement')
+    await stopScoreJobs()
+    const student = await prisma.learner.create({
+      data: { name: 'recover', account: { create: { username: 'recover-test', passwordHash: 'unused' } } }
+    })
+    const now = new Date('2025-02-01T03:00:00Z')
+    const ids = ['recover-a', 'recover-b', 'recover-c'].map(name => vocabularyContentId(name))
+    const keys = ids.map(wordId => ({ learnerId: student.id, wordId }))
+    try {
+      await prisma.vocabulary.createMany({ data: ids.map(id => ({ id, word: id, meaning: id })) })
+      await prisma.vocabularyStat.createMany({ data: keys.map(key => ({ ...key, type: 'reading', practiceCount: 1 })) })
+      await prisma.dailyWordReview.createMany({ data: keys.map(key => ({
+        ...key, skill: 'reading', date: todayKey(now), attempts: 1, correctCount: 1, firstTryCorrect: true,
+        lastCorrect: true, dailyScore: 60, updatedAt: now
+      })) })
+      const load = () => loadQueueDaily(student.id, 'session_lazy', new Set(ids), 'reading', now)
+      await Promise.all([load(), load()])
+      expect(scoreJobMetrics()).toContain('study_score_queue_learners 1')
+      const pending = () => prisma.dailyWordReview.count({ where: { learnerId: student.id, scoreSettledAt: null } })
+      expect(await pending()).toBe(3)
+      // 入队后重新作答或改错，不得按旧快照落分。
+      await prisma.dailyWordReview.updateMany({ where: keys[1], data: { updatedAt: new Date(+now + 1000) } })
+      await prisma.dailyWordReview.updateMany({ where: keys[2], data: { lastCorrect: false, updatedAt: now } })
+      await Promise.all([drainScoreJob(), drainScoreJob()])
+      expect(await pending()).toBe(2)
+      await stopScoreJobs()
+      await recoverScoreJobs(new Date(+now + 3600_000))
+      await drainScoreJob()
+      expect(await pending()).toBe(1)
+      expect(await prisma.vocabularyStat.count({
+        where: { learnerId: student.id, score: 60, scoreSuccesses: 1, practiceCount: 1 }
+      })).toBe(2)
+      expect(await prisma.dailyWordReview.findFirst({ where: keys[2] })).toMatchObject({ scoreSettledAt: null })
+    } finally {
+      await stopScoreJobs()
+      await prisma.user.delete({ where: { id: student.accountId } })
+    }
+  })
+
   it('settles ten follow words in a bounded SQL batch, preserving scores across days and replays', async () => {
     const db = new PrismaClient({
       datasourceUrl: testUrl(TEST_BASE_URL, schema),
@@ -912,10 +1004,73 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
       expect(await db.typingModeStat.findFirst({ where: keys[0] })).toMatchObject({
         score: 24, scoreSuccesses: 3, practiceCount: 1
       })
-      expect(batchStatements).toBeGreaterThan(0)
-      expect(batchStatements).toBeLessThanOrEqual(8)
+      expect(batchStatements).toBe(2)
     } finally {
       await db.user.delete({ where: { id: owner.id } })
+      await db.$disconnect()
+    }
+  })
+
+  it('completes a session in two statements and keeps progress, streak and scores consistent', async () => {
+    const db = new PrismaClient({
+      datasourceUrl: testUrl(TEST_BASE_URL, schema),
+      log: [{ level: 'query', emit: 'event' }]
+    })
+    let statements = 0
+    db.$on('query', event => {
+      if (/^(SELECT|INSERT|UPDATE|DELETE|WITH)\b/i.test(event.query.trim())) statements++
+    })
+    const { completeBookSession, getSessionWords } = await import('../services/coverage.service')
+    const { practice } = await import('../services/training.service')
+    const code = 'it-complete-batch'
+    const bookId = bookContentId(code)
+    // 超过 100 词，覆盖大词书的关联过滤。
+    const words = Array.from({ length: 101 }, (_, i) => (i === 0 ? 'batch phrase' : `batchword${i}`))
+    const ids = words.map(word => vocabularyContentId(word))
+    const student = await db.learner.create({
+      data: { name: 'complete', account: { create: { username: 'complete-batch', passwordHash: 'unused' } } }
+    })
+    const today = todayKey()
+    const where = { learnerId: student.id }
+    try {
+      await db.book.create({ data: { id: bookId, name: code, code, level: 'test', wordCount: 101, isFree: true } })
+      await db.vocabulary.createMany({ data: words.map((word, i) => ({ id: ids[i], word, meaning: word })) })
+      await db.bookVocabulary.createMany({ data: ids.map((wordId, sortOrder) => ({ bookId, wordId, sortOrder })) })
+      await db.dailyStudyLog.create({ data: { ...where, date: addDaysToKey(today, -1), wordCount: 3, streak: 4 } })
+      const old = new Date(Date.now() - 10 * 86_400_000)
+      await db.vocabularyStat.create({ data: {
+        ...where, wordId: ids[2], type: 'reading', practiceCount: 2, correctCount: 2, reps: 2,
+        stability: 3, difficulty: 5, fsrsState: 'Review', lastReview: old, lastPractice: old, due: old
+      } })
+      for (const wordId of ids.slice(0, 3)) await practice(student.id, { wordId, type: 'reading', isCorrect: true })
+      await completeBookSession(student.id, code, [])
+      const txSpy = vi.spyOn(prisma, '$transaction').mockImplementation(db.$transaction.bind(db))
+      try {
+        statements = 0
+        expect(await completeBookSession(student.id, code, ids.slice(0, 2))).toMatchObject({
+          newlyCovered: 2, newlyCoveredWords: 1, newlyCoveredPhrases: 1, cycleReset: false,
+          dailyWordCount: 1, dailyPhraseCount: 1, streak: 5
+        })
+        expect(statements).toBe(2)
+      } finally {
+        txSpy.mockRestore()
+      }
+      // 取词必须先同步结算复习词，再按新状态选词。
+      const session = await getSessionWords(student.id, code, 5, 'smart', 'reading')
+      expect(session.progress).toMatchObject({ wordCount: 101, practicedCount: 3, practicedPhraseCount: 1 })
+      expect(await db.vocabularyStat.findFirst({ where: { ...where, wordId: ids[2] } }))
+        .toMatchObject({ practiceCount: 3, reps: 3, score: 60 })
+      const both = await Promise.all([1, 2].map(() => completeBookSession(student.id, code, ids)))
+      expect(both.map(r => r.newlyCovered).sort((a, b) => a - b)).toEqual([0, 99])
+      expect(both.every(r => r.cycleReset)).toBe(true)
+      expect(await db.dailyStudyLog.findFirst({ where: { ...where, date: today } }))
+        .toMatchObject({ wordCount: 100, phraseCount: 1, streak: 5 })
+      expect((await db.bookStudyProgress.findFirstOrThrow({ where })).practicedWordIds).toEqual(ids)
+      expect(await db.dailyWordReview.count({ where: { ...where, scoreSettledAt: null } })).toBe(0)
+    } finally {
+      await db.user.delete({ where: { id: student.accountId } })
+      await db.bookVocabulary.deleteMany({ where: { bookId } })
+      await db.book.deleteMany({ where: { id: bookId } })
       await db.$disconnect()
     }
   })

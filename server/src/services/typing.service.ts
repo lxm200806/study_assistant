@@ -1,8 +1,10 @@
 import prisma from '../prisma/client'
 import { Prisma } from '@prisma/client'
 import { runSerializable, runStudyWrite } from '../prisma/tx'
+import { loadAnswerSnapshot } from './answer-store'
 import { assertBookAccess } from './book-access.service'
-import { getBookByCode, getBookWordIndex } from './book.service'
+import { bookWordFilter, getBookByCode, getBookWordIndex } from './book.service'
+import { loadQueueDaily } from './queue-settlement'
 import { recordDailyStudy } from './daily-study.service'
 import { formatBookWord, formatWordForClient } from '../utils/wordFormat'
 import type { WordExample } from '../data/vocabulary/types'
@@ -35,11 +37,8 @@ import { cardInputFrom, scheduleCard } from './typing-schedule'
 import { fsrsWriteFields } from './review-engine.service'
 import { pickSmartQueue, planDailyNew } from './smart-queue'
 import {
-  hasPendingDailySettlement,
-  loadTodayDailyOverview,
   readAllowRepeat,
-  recordDailyReviewAttemptWithSnapshotInTx,
-  settlePendingDailyReviews
+  recordDailyReviewAttemptWithSnapshotInTx
 } from './daily-review.service'
 import { todayKey } from '../utils/date-key'
 
@@ -244,37 +243,17 @@ export async function getTypingQueue(
     const book = await getBookByCode(bookCode!)
     if (!book) throw new Error('Book not found')
     const { wordIds, byId: linkById } = getBookWordIndex(book)
-    const settleNow = new Date()
-    const settleOptions = {
-      skill: 'typing' as const,
-      wordIds,
-      includeToday: true,
-      settleOnlyFinished: true,
-      now: settleNow
-    }
-    // 第 1 轮并行：跳过标记 + 结算只读预检。
-    const [marks, pendingSettle] = await Promise.all([
-      prisma.learnerWordMark.findMany({
-        where: { learnerId, wordId: { in: wordIds } }
-      }),
-      source === 'smart'
-        ? hasPendingDailySettlement(learnerId, settleOptions)
-        : Promise.resolve(false)
+    const where = { learnerId, ...bookWordFilter(book.id, wordIds) }
+    const loadStats = () => prisma.typingModeStat.findMany({
+      where,
+      select: { wordId: true, mode: true, lastReview: true, practiceCount: true, due: true, recentLapse: true }
+    })
+    const [marks, todayOverview, loadedStats] = await Promise.all([
+      prisma.learnerWordMark.findMany({ where }),
+      source === 'smart' ? loadQueueDaily(learnerId, 'typing_lazy', linkById, 'typing', new Date()) : null,
+      loadStats()
     ])
-    if (pendingSettle) {
-      // 先把这些词已完成的每日聚合落成 FSRS，再按最新状态选词。
-      await settlePendingDailyReviews(learnerId, { ...settleOptions, maxTxAttempts: 2 })
-    }
-    // 第 2 轮并行：拼读统计 + 今日复习汇总。
-    const [stats, todayOverview] = await Promise.all([
-      prisma.typingModeStat.findMany({
-        where: { learnerId, wordId: { in: wordIds } },
-        select: { wordId: true, mode: true, lastReview: true, practiceCount: true, due: true, recentLapse: true }
-      }),
-      source === 'smart'
-        ? loadTodayDailyOverview(learnerId, 'typing', linkById, settleNow)
-        : Promise.resolve(null)
-    ])
+    const stats = todayOverview?.settled ? await loadStats() : loadedStats
     const statById = mergeModeStats(stats)
     const markById = new Map(marks.map(mark => [mark.wordId, typingFlagsFrom(mark)]))
     const now = Date.now()
@@ -428,19 +407,10 @@ export async function submitTypingAnswer(
   isCorrect: boolean,
   mode: TypingMode
 ) {
-  await requireWord(wordId)
   return runStudyWrite('typing', async tx => {
     const now = new Date()
-    const today = todayKey(now)
-    // 一次读出该词的拼读/技能/当天日聚合：既用于判断是否已练过，也供作答后刷新词分缓存。
-    const [typingRows, statRows, todayRows] = await Promise.all([
-      tx.typingModeStat.findMany({ where: { learnerId, wordId } }),
-      tx.vocabularyStat.findMany({
-        where: { learnerId, wordId },
-        select: { type: true, score: true, practiceCount: true }
-      }),
-      tx.dailyWordReview.findMany({ where: { learnerId, wordId, date: today } })
-    ])
+    const snapshot = await loadAnswerSnapshot(tx, learnerId, wordId, todayKey(now), true)
+    const { typingStats: typingRows, stats: statRows, mark: existing } = snapshot
     const existingStat = typingRows.find(row => row.mode === mode) ?? null
     const priorStat = existingStat
       ? null
@@ -462,17 +432,9 @@ export async function submitTypingAnswer(
           (writingStat?.practiceCount ?? 0) > 0,
         now
       },
-      {
-        existing: todayRows.find(row => row.skill === 'typing') ?? null,
-        stats: statRows,
-        typingStats: typingRows,
-        todayRows
-      }
+      snapshot
     )
 
-    const existing = await tx.learnerWordMark.findUnique({
-      where: { learnerId_wordId: { learnerId, wordId } }
-    })
     const wrongState = nextWrongBookState(
       { inWrongBook: existing?.inWrongBook ?? false, wrongStreak: existing?.wrongStreak ?? 0 },
       isCorrect
@@ -552,7 +514,7 @@ export async function submitTypingAnswer(
       })
     }
     return { review, ...flags }
-  })
+  }, learnerId)
 }
 
 export async function updateTypingMark(

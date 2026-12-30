@@ -1,8 +1,10 @@
 import type { RequestHandler } from 'express'
 import { monitorEventLoopDelay } from 'node:perf_hooks'
 import { renderStudyTxMetrics, resetStudyTxMetrics } from '../prisma/tx-metrics'
+import { scoreJobMetrics } from '../services/queue-settlement'
 
 const loopDelay = monitorEventLoopDelay({ resolution: 20 })
+const processStart = (Date.now() - process.uptime() * 1000) / 1000
 const requestCounts = new Map<string, number>()
 const buckets = [50, 100, 250, 500, 1000, 2500, 5000, 10_000]
 const bucketCounts = new Array(buckets.length + 1).fill(0)
@@ -61,6 +63,8 @@ export function renderMetrics(): string {
   lines.push('# HELP process_uptime_seconds Process uptime in seconds.')
   lines.push('# TYPE process_uptime_seconds gauge')
   lines.push(`process_uptime_seconds ${process.uptime()}`)
+  lines.push('# TYPE process_start_time_seconds gauge')
+  lines.push(`process_start_time_seconds ${processStart}`)
   const cpu = process.cpuUsage()
   lines.push('# TYPE process_cpu_seconds_total counter')
   lines.push(`process_cpu_seconds_total ${(cpu.user + cpu.system) / 1e6}`)
@@ -68,7 +72,7 @@ export function renderMetrics(): string {
   lines.push('# TYPE node_event_loop_delay_p95_ms gauge')
   lines.push(`node_event_loop_delay_p95_ms ${loopDelay.count ? loopDelay.percentile(95) / 1e6 : 0}`)
   loopDelay.reset()
-  lines.push(...renderStudyTxMetrics())
+  lines.push(...renderStudyTxMetrics(), ...scoreJobMetrics())
   return `${lines.join('\n')}\n`
 }
 

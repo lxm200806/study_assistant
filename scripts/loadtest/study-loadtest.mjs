@@ -13,6 +13,7 @@
  *     --stages 50,100,200,400 --stage-seconds 60 --stage-gap 5 \
  *     --books pep-g3a-2024,pep-g4a-2025,jt-g3a-2024,pu-1,xsw-1,kew1200 \
  *     --ssh zhiyu@tx.muxizhiyu.cn --ssh-key ~/.ssh/id_ed25519-zhiyu
+ * 可选 --metrics-url http://127.0.0.1:3004/metrics 记录每档事务差值（令牌放 LOADTEST_METRICS_TOKEN）。
  *
  * 账号需先用种子脚本准备（同一前缀、统一密码，premium）：
  *   node dist/cli/seed-test-accounts.js --prefix stress --count 400 --password 'Stress@2026'
@@ -20,7 +21,7 @@
 import { execFile } from 'node:child_process'
 import { mkdir, writeFile } from 'node:fs/promises'
 import { dirname } from 'node:path'
-import { studyThroughput } from './throughput.mjs'
+import { studyThroughput, transactionDelta } from './throughput.mjs'
 
 const sleep = ms => new Promise(resolve => setTimeout(resolve, Math.max(0, ms)))
 
@@ -71,6 +72,7 @@ function parseConfig() {
     thinkScale: Math.max(0, numberArg(args['think-scale'], 1)),
     restScale: Math.max(0, numberArg(args['rest-scale'], 1)),
     loginConcurrency: Math.max(1, Math.floor(numberArg(args['login-concurrency'], 4))),
+    metricsUrl: typeof args['metrics-url'] === 'string' ? args['metrics-url'] : '',
     ssh: typeof args.ssh === 'string' && args.ssh.length > 0 ? args.ssh : '',
     sshKey:
       typeof args['ssh-key'] === 'string' && args['ssh-key'].length > 0 ? args['ssh-key'] : '',
@@ -510,6 +512,15 @@ function printStageSummary(label, summary, server) {
       `${key.padEnd(width)}${String(e.n).padStart(7)}${String(e.err).padStart(5)}${fmtMs(e.avg).padStart(8)}${fmtMs(e.p50).padStart(8)}${fmtMs(e.p95).padStart(8)}${fmtMs(e.p99).padStart(8)}${fmtMs(e.max).padStart(8)}  ${codes}`
     )
   }
+  const tx = summary.transactions
+  if (tx) {
+    const ms = value => (value == null ? '-' : fmtMs(value))
+    for (const [op, t] of Object.entries(tx.operations)) {
+      console.log(`事务 ${op}：请求 ${t.requests} 重试 ${t.retries} 最终失败 ${t.failed}，排队 ${ms(t.admissionMs)} 进入 ${ms(t.enterMs)} 执行 ${ms(t.workMs)}`)
+    }
+    for (const [path, f] of Object.entries(tx.fetches)) console.log(`取词日行 ${path}：${f.count} 次，平均 ${ms(f.avgMs)}`)
+    console.log(`API CPU ${tx.apiCpuSeconds.toFixed(1)}s，档末待补偿学生 ${tx.queuedLearners ?? '-'}`)
+  }
   if (server) {
     const parts = []
     for (const [name, data] of Object.entries(server.containers)) {
@@ -524,6 +535,22 @@ function printStageSummary(label, summary, server) {
     }
     console.log(`服务器（采样 ${server.samples} 次）：${parts.join(' · ')}`)
   }
+}
+
+async function scrapeMetrics(url) {
+  if (!url) return null
+  const target = new URL(url)
+  if (target.protocol !== 'https:' && !(target.protocol === 'http:' && ['127.0.0.1', 'localhost', '[::1]'].includes(target.hostname))) {
+    throw new Error('--metrics-url 仅允许 HTTPS 或本机回环地址')
+  }
+  const token = process.env.LOADTEST_METRICS_TOKEN
+  const response = await fetch(target, {
+    headers: token ? { Authorization: `Bearer ${token}` } : {},
+    redirect: 'error',
+    signal: AbortSignal.timeout(5000)
+  })
+  if (!response.ok) throw new Error(`读取 /metrics 失败：HTTP ${response.status}`)
+  return response.text()
 }
 
 async function main() {
@@ -579,6 +606,11 @@ async function main() {
 
   try {
     for (let i = 0; i < config.stages.length; i++) {
+      const before = await scrapeMetrics(config.metricsUrl).catch(error => {
+        if (i === 0) throw error
+        console.warn(`[warn] ${error.message}`)
+        return null
+      })
       ctx.stageIndex = i
       ctx.activeCount = config.stages[i]
       ctx.stats.reset()
@@ -590,6 +622,12 @@ async function main() {
       await Promise.allSettled(ctx.inFlight)
       const summary = ctx.stats.summary()
       ctx.stageIndex = -1
+      if (config.metricsUrl) {
+        // 采集失败不能丢掉整份压测报告。
+        const after = await scrapeMetrics(config.metricsUrl).catch(error => { console.warn(`[warn] ${error.message}`); return null })
+        summary.transactions = transactionDelta(before, after)
+        if (!summary.transactions) console.warn('[warn] 进程重启或缺少启动时间指标，本档无事务差值')
+      }
       // 等最后一次采样落入本档
       if (config.ssh) await sleep(Math.min(1200, config.sampleMs))
       const server = summarizeServer(sampler.samples, i)

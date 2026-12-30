@@ -1,4 +1,5 @@
 import { flushAllPendingZhidou } from './services/account-runtime.service'
+import { startScoreJobs, stopScoreJobs } from './services/queue-settlement'
 import 'dotenv/config'
 import './instrument'
 import { createApp } from './app'
@@ -18,7 +19,9 @@ const server = app.listen(PORT, '0.0.0.0', () => {
   if (!isProduction()) {
     console.log(`API 文档: http://localhost:${PORT}/api-docs`)
   }
-  void bootstrap()
+  void bootstrap().then(() => {
+    if (!shuttingDown) startScoreJobs()
+  })
 })
 
 let shuttingDown = false
@@ -34,6 +37,7 @@ async function shutdown(signal: string) {
   forceExit.unref()
   server.close(() => {
     void (async () => {
+      await stopScoreJobs()
       try {
         await flushAllPendingZhidou()
       } catch (error) {

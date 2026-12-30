@@ -1,7 +1,7 @@
 import type { RequestHandler } from 'express'
 import { log } from '../utils/logger'
 
-const SKIP_PATHS = new Set(['/health', '/ready'])
+const SKIP_PATHS = new Set(['/health', '/ready', '/api/ping', '/api/v1/ping'])
 
 /** 记录请求方法、路径、状态和耗时；健康检查与 Swagger 静态资源不记录。 */
 export function accessLog(): RequestHandler {

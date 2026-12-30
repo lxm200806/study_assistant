@@ -1,27 +1,28 @@
 import prisma from '../prisma/client'
 import { WORD_TYPES } from '../types'
-import { todayKey } from '../utils/date-key'
+import { addDaysToKey, todayKey } from '../utils/date-key'
 import { formatBookWord } from '../utils/wordFormat'
 import { isPhraseWord } from '../utils/word-kind'
 import {
   aggregateBookWordStats,
   getMasteryStatus,
   practicedForType,
+  UNPRACTICED_MASTERY,
   type WordStatEntry
 } from './mastery-aggregate.service'
 import { buildFsrsFieldsFromStat } from './review-engine.service'
 import { pickSmartQueue, planDailyNew } from './smart-queue'
-import { getBookByCode, getBookWordIndex } from './book.service'
+import { bookWordFilter, getBookByCode, getBookWordIndex } from './book.service'
+import { loadQueueDaily } from './queue-settlement'
 import { loadCurriculumUnits } from '../data/vocabulary/curriculum-units'
 import { runStudyWrite } from '../prisma/tx'
-import { recordDailyStudyInTx } from './daily-study.service'
+import { nextDailyStudy } from './daily-study.service'
+import { saveSettlementWrites } from './answer-store'
 import {
-  hasPendingDailySettlement,
-  loadTodayDailyOverview,
+  loadPendingSettlement,
+  planSettlement,
   readAllowRepeat,
   sameDayRepeatRole,
-  settleDailyReviewsInTx,
-  settlePendingDailyReviews,
   type DailyReviewSkill
 } from './daily-review.service'
 import {
@@ -37,7 +38,7 @@ import {
   summarizeBookProgress,
   type SessionMode
 } from './coverage-logic'
-import type { Prisma } from '@prisma/client'
+import { Prisma } from '@prisma/client'
 
 export type { SessionMode } from './coverage-logic'
 
@@ -97,17 +98,22 @@ export async function getBookProgress(userId: string, bookCode: string): Promise
   }
 
   const { wordIds } = getBookWordIndex(book)
-  const stats = await loadUserWordStats(userId, wordIds)
-  const aggregated = aggregateBookWordStats(wordIds, stats)
+  const stats = await loadUserWordStats(userId, book.id, wordIds)
+  const aggregated = aggregateBookWordStats([...stats.keys()], stats)
   const progress = await prisma.bookStudyProgress.findUnique({
     where: { learnerId_bookId: { learnerId: userId, bookId: book.id } }
   })
   return buildProgressInfo(bookCode, book.vocabulary, aggregated, progress)
 }
 
-async function loadUserWordStats(userId: string, wordIds: string[]): Promise<Map<string, WordStatEntry[]>> {
+async function loadUserWordStats(userId: string, bookId: string, wordIds: string[]): Promise<Map<string, WordStatEntry[]>> {
   const stats = await prisma.vocabularyStat.findMany({
-    where: { learnerId: userId, wordId: { in: wordIds }, type: { in: WORD_TYPES } }
+    where: { learnerId: userId, ...bookWordFilter(bookId, wordIds), type: { in: WORD_TYPES } },
+    select: {
+      wordId: true, type: true, practiceCount: true, correctCount: true, lastPractice: true,
+      due: true, stability: true, difficulty: true, reps: true, lapses: true, fsrsState: true,
+      lastReview: true, recentLapse: true, learningSteps: true, scheduledDays: true
+    }
   })
 
   const map = new Map<string, WordStatEntry[]>()
@@ -195,63 +201,38 @@ export async function getSessionWords(
     ? bookWordsAll.filter(bv => bv.word.topic === topic)
     : bookWordsAll
   const now = new Date()
-  const settleOptions = {
-    // 包含已跳过的词，避免它们的待结算行一直悬着。
-    wordIds: topic ? topicWords.map(bv => bv.wordId) : wordIds,
-    includeToday: true,
-    settleOnlyFinished: true,
-    now
-  }
-  // 第 1 轮并行：skipMastered 标记 + 每日结算只读预检（都只读，互不依赖）。
-  const [skipMarks, pendingSettle] = await Promise.all([
+  const scope = topic ? new Set(topicWords.map(bv => bv.wordId)) : byId
+  // 统计与日行同时读；只有真的同步结算过才重读。
+  const [skipMarks, todayOverview, progress, loadedStats] = await Promise.all([
     topicWords.length
       ? prisma.learnerWordMark.findMany({
           where: {
             learnerId: userId,
-            wordId: { in: settleOptions.wordIds },
+            ...bookWordFilter(book.id, wordIds),
             skipMastered: true
           },
           select: { wordId: true }
         })
       : Promise.resolve([]),
-    hasPendingDailySettlement(userId, settleOptions)
+    loadQueueDaily(userId, 'session_lazy', scope, trainingType as DailyReviewSkill | undefined, now, mode === 'smart'),
+    prisma.bookStudyProgress.findUnique({
+      where: { learnerId_bookId: { learnerId: userId, bookId: book.id } },
+      select: { practicedWordIds: true }
+    }),
+    loadUserWordStats(userId, book.id, wordIds)
   ])
   // Screening marks known words as skipMastered; never schedule them again in
   // smart/coverage/weak/review queues.
   const skippedWordIds = new Set(skipMarks.map(mark => mark.wordId))
   const bookWords = skipMarks.length ? topicWords.filter(bv => !skippedWordIds.has(bv.wordId)) : topicWords
-  // 有待结算行时先把已完成/之前未结算的每日聚合落成 FSRS，再用最新状态选词。
-  if (pendingSettle) {
-    await settlePendingDailyReviews(userId, { ...settleOptions, maxTxAttempts: 2 })
-  }
-  // 第 2 轮并行：本书词统计 + 学习进度 + 今日复习汇总（都依赖结算完成后的最新状态）。
-  const [statsMap, foundProgress, todayOverview] = await Promise.all([
-    loadUserWordStats(userId, wordIds),
-    prisma.bookStudyProgress.findUnique({
-      where: { learnerId_bookId: { learnerId: userId, bookId: book.id } }
-    }),
-    mode === 'smart'
-      ? loadTodayDailyOverview(
-          userId,
-          trainingType as DailyReviewSkill | undefined,
-          trainingType ? (topic || skipMarks.length ? new Set(bookWords.map(bv => bv.wordId)) : byId) : null,
-          now
-        )
-      : Promise.resolve(null)
-  ])
-  const aggregated = aggregateBookWordStats(wordIds, statsMap)
-
-  let progress = foundProgress
-  if (!progress) {
-    progress = await prisma.bookStudyProgress.create({
-      data: { learnerId: userId, bookId: book.id, practicedWordIds: [] }
-    })
-  }
+  const statsMap = todayOverview.settled ? await loadUserWordStats(userId, book.id, wordIds) : loadedStats
+  // 没有统计的词不建聚合对象，按未练习处理。
+  const aggregated = aggregateBookWordStats([...statsMap.keys()], statsMap)
 
   const practicedByType = (wordId: string) =>
     practicedForType(statsMap.get(wordId) ?? [], trainingType)
   // 全局已练（同一技能）= 跨书已学过，覆盖/新学时视同本轮已勾选
-  const coveredSet = buildCoveredSet(progress.practicedWordIds, aggregated, practicedByType)
+  const coveredSet = buildCoveredSet(progress?.practicedWordIds ?? [], aggregated, practicedByType)
   // 进度按整书计算；主题和跳过标记只影响候选，不再为进度重查一次整书统计。
   const progressInfo = buildProgressInfo(bookCode, bookWordsAll, aggregated, progress)
 
@@ -259,7 +240,7 @@ export async function getSessionWords(
     const dayKey = todayKey(now)
     // 答错：下一组必须再出现。熟悉且答对：当天不再出现。
     // 不熟悉但答对：可以再出现，不占必须名额。
-    const dailyRows = todayOverview?.rows ?? []
+    const dailyRows = todayOverview.rows.filter(row => !skippedWordIds.has(row.wordId))
     const repeatRole = (row: (typeof dailyRows)[number]) =>
       sameDayRepeatRole(row.lastCorrect, readAllowRepeat(row.modeStats))
     const remedialWords = dailyRows
@@ -276,7 +257,11 @@ export async function getSessionWords(
       dailyRows.filter(row => repeatRole(row) === 'eligible').map(row => row.wordId)
     )
 
+    // 复习词最多约占一组的七成；没有到期或不稳的词时，整组都是新词（受每日上限约束）。
+    const remaining = Math.max(0, count - remedialWords.length)
+    const newPlan = { count: remaining, learnedToday: todayOverview.newWordsToday, extraNew: opts?.extraNew }
     const candidates = buildSmartCoverageCandidates({
+      prune: { includeNew: planDailyNew([], newPlan).dailyNewRemaining > 0 },
       userId,
       bookWords,
       statsMap,
@@ -290,13 +275,9 @@ export async function getSessionWords(
       finishedIds,
       eligibleRepeatIds
     })
-    // 复习词最多约占一组的七成；没有到期或不稳的词时，整组都是新词（受每日上限约束）。
-    const remaining = Math.max(0, count - remedialWords.length)
-    const { dailyNewRemaining, newLimitReached } = planDailyNew(candidates, {
-      count: remaining,
-      learnedToday: todayOverview?.newWordsToday ?? 0,
-      extraNew: opts?.extraNew
-    })
+    const { dailyNewRemaining } = planDailyNew([], newPlan)
+    const newLimitReached = planDailyNew([{ isNew: true }], newPlan).newLimitReached &&
+      bookWords.some(bv => !remedialIds.has(bv.wordId) && !finishedIds.has(bv.wordId) && !practicedByType(bv.wordId))
     const selectedIds = remaining
       ? pickSmartQueue(candidates, { count: remaining, dailyNewRemaining })
       : []
@@ -322,7 +303,7 @@ export async function getSessionWords(
     computeCoverageScore(
       bv.wordId,
       statsMap,
-      aggregated.get(bv.wordId)!,
+      aggregated.get(bv.wordId) ?? UNPRACTICED_MASTERY,
       coveredSet.has(bv.wordId),
       scoreMode,
       trainingType,
@@ -383,62 +364,20 @@ export async function getSessionWords(
   }
 }
 
-interface AppliedPractice {
-  newlyCovered: number
-  newWordIds: string[]
-  cycleReset: boolean
-}
-
-/** 在事务内合并已练词，并计算本次真正新增的覆盖数。 */
-async function applyPracticedWords(
-  tx: Prisma.TransactionClient,
-  userId: string,
-  bookId: string,
-  wordIds: string[],
-  bookWordCount: number
-): Promise<AppliedPractice> {
-  const uniqueWordIds = [...new Set(wordIds)]
-  const progress = await tx.bookStudyProgress.findUnique({
-    where: { learnerId_bookId: { learnerId: userId, bookId } }
-  })
-  const previous = new Set(progress?.practicedWordIds || [])
+/** 合并已练词，并计算本次真正新增的覆盖数。 */
+function applyPracticedWords(practiced: string[], uniqueWordIds: string[], bookWordCount: number) {
+  const previous = new Set(practiced)
   const newWordIds = uniqueWordIds.filter(id => !previous.has(id))
-  const newlyCovered = newWordIds.length
-
-  if (!progress) {
-    await tx.bookStudyProgress.create({
-      data: { learnerId: userId, bookId, practicedWordIds: uniqueWordIds }
-    })
-    return { newlyCovered, newWordIds, cycleReset: false }
-  }
-
-  const merged = [...new Set([...progress.practicedWordIds, ...uniqueWordIds])]
-
-  if (merged.length >= bookWordCount) {
-    await tx.bookStudyProgress.update({
-      where: {
-        learnerId_bookId: { learnerId: progress.learnerId, bookId: progress.bookId }
-      },
-      data: {
-        practicedWordIds: uniqueWordIds,
-        cycleStartedAt: new Date()
-      }
-    })
-    return { newlyCovered, newWordIds, cycleReset: true }
-  }
-
-  await tx.bookStudyProgress.update({
-    where: {
-      learnerId_bookId: { learnerId: progress.learnerId, bookId: progress.bookId }
-    },
-    data: { practicedWordIds: merged }
-  })
-  return { newlyCovered, newWordIds, cycleReset: false }
+  const merged = [...new Set([...practiced, ...uniqueWordIds])]
+  const cycleReset = merged.length >= bookWordCount
+  return { newlyCovered: newWordIds.length, newWordIds, cycleReset, next: cycleReset ? uniqueWordIds : merged }
 }
+
+type StudyLogRow = { date: string; wordCount: number; phraseCount: number; streak: number }
 
 /**
  * 完成一次词汇练习会话：
- * - 已练词合并与当日学习量写入在同一事务内完成，避免并发覆盖；
+ * - 结算、已练词合并与当日学习量在同一事务内一次读出、一次写入，避免并发覆盖；
  * - 当日学习量只累加本次真正新增的词，重复提交同一批词不再重复计数。
  */
 export async function completeBookSession(userId: string, bookCode: string, wordIds: string[]) {
@@ -446,24 +385,39 @@ export async function completeBookSession(userId: string, bookCode: string, word
   const book = await getBookByCode(bookCode)
   if (!book) throw new Error('Book not found')
   const { byId } = getBookWordIndex(book)
+  const uniqueWordIds = [...new Set(wordIds)]
+  const phraseIds = new Set(uniqueWordIds.filter(id => byId.has(id) && isPhraseWord(byId.get(id)!.word.word)))
+  const outside = uniqueWordIds.filter(id => !byId.has(id))
+  if (outside.length) {
+    const rows = await prisma.vocabulary.findMany({ where: { id: { in: outside } }, select: { id: true, word: true } })
+    for (const row of rows) if (isPhraseWord(row.word)) phraseIds.add(row.id)
+  }
 
   return runStudyWrite('complete', async tx => {
+    const now = new Date()
+    const today = todayKey(now)
+    const yesterday = addDaysToKey(today, -1)
     // 会话结束是 Review 词当天最后一次结算机会：把已改对/已完成的词各落一次 FSRS。
-    await settleDailyReviewsInTx(tx, userId, {
-      wordIds,
-      includeToday: true,
-      settleOnlyFinished: true
-    })
-
-    const { newlyCovered, newWordIds, cycleReset } = await applyPracticedWords(
-      tx,
-      userId,
-      book.id,
-      wordIds,
-      book.vocabulary.length
+    const snapshot = await loadPendingSettlement<{ practiced: string[] | null; logs: StudyLogRow[] | null }>(
+      tx, userId, { wordIds: uniqueWordIds }, today, Prisma.sql`,
+      (SELECT to_json(practiced_word_ids) FROM zy_usr_book_study_progress
+        WHERE learner_id = ${userId} AND book_id = ${book.id}) AS practiced,
+      (SELECT json_agg(l) FROM (
+        SELECT date, word_count AS "wordCount", phrase_count AS "phraseCount", streak FROM zy_log_daily_study_log
+        WHERE learner_id = ${userId} AND date IN (${today}, ${yesterday})
+      ) l) AS logs`
     )
+    const { writes } = planSettlement(userId, snapshot, {}, now)
+    const { newlyCovered, newWordIds, cycleReset, next } =
+      applyPracticedWords(snapshot.extra.practiced ?? [], uniqueWordIds, book.vocabulary.length)
+    const extra = [Prisma.sql`
+      INSERT INTO zy_usr_book_study_progress (learner_id, book_id, cycle_started_at, practiced_word_ids)
+      VALUES (${userId}, ${book.id}, ${now}, ARRAY(SELECT jsonb_array_elements_text(${JSON.stringify(next)}::jsonb)))
+      ON CONFLICT (learner_id, book_id) DO UPDATE SET practiced_word_ids = EXCLUDED.practiced_word_ids
+        ${cycleReset ? Prisma.sql`, cycle_started_at = EXCLUDED.cycle_started_at` : Prisma.empty}`]
 
     if (newlyCovered === 0) {
+      await saveSettlementWrites(tx, userId, now, writes, extra)
       return {
         newlyCovered,
         newlyCoveredWords: 0,
@@ -476,23 +430,16 @@ export async function completeBookSession(userId: string, bookCode: string, word
       }
     }
 
-    let newlyCoveredPhrases: number
-    if (newWordIds.length && newWordIds.every(id => byId.has(id))) {
-      // 全部词都在缓存的词表里：直接判断单词/短语，不再回库查 vocabulary。
-      newlyCoveredPhrases = newWordIds.filter(id => isPhraseWord(byId.get(id)!.word.word)).length
-    } else {
-      const newRows = newWordIds.length
-        ? await tx.vocabulary.findMany({
-            where: { id: { in: newWordIds } },
-            select: { id: true, word: true }
-          })
-        : []
-      const phraseIds = new Set(newRows.filter(row => isPhraseWord(row.word)).map(row => row.id))
-      newlyCoveredPhrases = newWordIds.filter(id => phraseIds.has(id)).length
-    }
+    const newlyCoveredPhrases = newWordIds.filter(id => phraseIds.has(id)).length
     const newlyCoveredWords = newlyCovered - newlyCoveredPhrases
-
-    const log = await recordDailyStudyInTx(tx, userId, newlyCoveredWords, newlyCoveredPhrases)
+    const logOn = (date: string) => snapshot.extra.logs?.find(row => row.date === date)
+    const log = nextDailyStudy(logOn(today), logOn(yesterday), newlyCoveredWords, newlyCoveredPhrases)
+    extra.push(Prisma.sql`
+      INSERT INTO zy_log_daily_study_log (learner_id, date, word_count, phrase_count, streak, created_at)
+      VALUES (${userId}, ${today}, ${log.wordCount}, ${log.phraseCount}, ${log.streak}, ${now})
+      ON CONFLICT (learner_id, date) DO UPDATE SET
+        word_count = EXCLUDED.word_count, phrase_count = EXCLUDED.phrase_count, streak = EXCLUDED.streak`)
+    await saveSettlementWrites(tx, userId, now, writes, extra)
     return {
       newlyCovered,
       newlyCoveredWords,
@@ -503,7 +450,7 @@ export async function completeBookSession(userId: string, bookCode: string, word
       dailyPhraseCount: log.phraseCount,
       streak: log.streak
     }
-  })
+  }, userId)
 }
 
 export { getMasteryStatus }

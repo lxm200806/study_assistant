@@ -212,13 +212,13 @@ export async function typingFlushReviewsHandler(req: Request, res: Response) {
   try {
     const learnerId = studyOrReply(req, res)
     if (!learnerId) return
-    // 拼读一圈结束的结算点：尽力而为，Serializable 冲突重试 2 次仍失败返回 0（未结算行留给下次队列/交卷补）。
+    // 独立于取词惰性结算计数；最多尝试两次，冲突留给后续结算。
     const settled = await settlePendingDailyReviews(learnerId, {
       skill: 'typing',
       includeToday: true,
       settleOnlyFinished: true,
       maxTxAttempts: 2
-    })
+    }, 'typing_flush')
     // 拼读一圈结束的结算点：把缓存在内存里的答错扣豆落库。
     await flushPendingZhidouForUser(learnerId)
     res.status(200).json({ success: true, data: { settled } })
