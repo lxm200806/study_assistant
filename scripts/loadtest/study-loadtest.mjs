@@ -519,7 +519,10 @@ function printStageSummary(label, summary, server) {
       console.log(`事务 ${op}：请求 ${t.requests} 重试 ${t.retries} 最终失败 ${t.failed}，排队 ${ms(t.admissionMs)} 进入 ${ms(t.enterMs)} 执行 ${ms(t.workMs)}`)
     }
     for (const [path, f] of Object.entries(tx.fetches)) console.log(`取词日行 ${path}：${f.count} 次，平均 ${ms(f.avgMs)}`)
-    console.log(`API CPU ${tx.apiCpuSeconds.toFixed(1)}s，档末待补偿学生 ${tx.queuedLearners ?? '-'}`)
+    console.log(
+      `API CPU ${tx.apiCpuSeconds.toFixed(1)}s，档末待补偿学生 ${tx.queuedLearners ?? '-'}` +
+        (tx.eventLoopDelayP95Ms == null ? '' : `，Node 事件循环延迟 P95 ${ms(tx.eventLoopDelayP95Ms)}`)
+    )
   }
   if (server) {
     const parts = []

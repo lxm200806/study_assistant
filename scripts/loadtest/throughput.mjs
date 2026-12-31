@@ -23,7 +23,7 @@ export function transactionDelta(before, after) {
   const parse = text => {
     const metrics = new Map()
     for (const line of text.split('\n')) {
-      const hit = line.match(/^(study_tx_\w+\{operation="\w+"\}|study_fetch_daily_ms_\w+\{source="\w+",path="\w+"\}|process_start_time_seconds|process_cpu_seconds_total|study_score_queue_learners)\s+([\d.eE+-]+)\s*$/)
+      const hit = line.match(/^(study_tx_\w+\{operation="\w+"\}|study_fetch_daily_ms_\w+\{source="\w+",path="\w+"\}|process_start_time_seconds|process_cpu_seconds_total|study_score_queue_learners|node_event_loop_delay_p95_ms)\s+([\d.eE+-]+)\s*$/)
       if (hit) metrics.set(hit[1], Number(hit[2]))
     }
     return metrics
@@ -61,6 +61,7 @@ export function transactionDelta(before, after) {
     operations,
     fetches,
     apiCpuSeconds: b.get('process_cpu_seconds_total') - a.get('process_cpu_seconds_total'),
-    queuedLearners: b.get('study_score_queue_learners')
+    queuedLearners: b.get('study_score_queue_learners'),
+    eventLoopDelayP95Ms: b.has('node_event_loop_delay_p95_ms') ? b.get('node_event_loop_delay_p95_ms') : null
   }
 }

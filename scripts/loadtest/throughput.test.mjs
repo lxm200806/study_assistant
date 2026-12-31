@@ -35,7 +35,8 @@ study_tx_admission_ms_count{operation="practice"} ${3*n}
 study_tx_admission_ms_sum{operation="practice"} ${9*n}
 study_fetch_daily_ms_count{source="session_lazy",path="read"} ${n}
 study_fetch_daily_ms_sum{source="session_lazy",path="read"} ${5*n}
-study_score_queue_learners 7`
+study_score_queue_learners 7
+node_event_loop_delay_p95_ms ${n}`
   const before = scrape(10)
   const after = scrape(12) + '\nstudy_tx_requests_total{operation="typing_flush"} 2'
   const delta = transactionDelta(before, after)
@@ -46,6 +47,7 @@ study_score_queue_learners 7`
   assert.deepEqual(delta.fetches['session_lazy:read'], { count: 2, avgMs: 5 })
   assert.equal(delta.apiCpuSeconds, 2)
   assert.equal(delta.queuedLearners, 7)
+  assert.equal(delta.eventLoopDelayP95Ms, 12)
   assert.equal(transactionDelta(before, scrape(12, 5678)), null)
   assert.equal(transactionDelta(before, ''), null)
 })
