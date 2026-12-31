@@ -265,7 +265,7 @@ import {
   saveRecognitionSoundEnabled
 } from '@/utils/recognition-settings'
 import { screeningAPI } from '@/services/screening'
-import { statsAPI, vocabularyAPI } from '@/services/learning'
+import { statsAPI, trainingAPI, vocabularyAPI } from '@/services/learning'
 import { formatPhonetics, hasPhonetics } from '@/utils/phonetic'
 import {
   parseSyllablePhonetics,
@@ -375,7 +375,14 @@ const isWide = computed(() => windowWidth.value >= 768)
 const soundEnabled = ref(loadRecognitionSoundEnabled())
 const showExampleZh = ref(loadRecognitionExampleZhEnabled())
 const settingsOpen = ref(false)
-let pendingPractice: Array<Promise<unknown>> = []
+let pendingPractice: Array<{
+  wordId: string
+  type: 'reading'
+  isCorrect: boolean
+  familiar?: boolean
+}> = []
+let practiceFlush: Promise<void> | null = null
+const PRACTICE_BATCH_SIZE = 5
 let roundStartedAt = 0
 
 function openSettings(): void {
@@ -683,6 +690,7 @@ async function startTraining(): Promise<void> {
     if (unitCode.value.length === 0) vocabStore.setSessionMode('smart')
     vocabStore.resetSessionTokens()
     pendingPractice = []
+    practiceFlush = null
     familiarity.value = {}
     roundCorrect.value = {}
     roundReport.value = []
@@ -779,28 +787,26 @@ function selectOption(index: number): void {
         skill: 'reading',
         ...result
       })
-      .then(() => {
-        if (!isCorrect.value) return markZhidouAfterWrong()
+      .then((response) => {
+        if (!isCorrect.value && response.data?.zhidou != null) {
+          if (!response.data.zhidou.canPlay) zhidouEmpty.value = true
+        } else if (!isCorrect.value) {
+          return markZhidouAfterWrong()
+        }
       })
       .catch(() => uni.showToast({ title: '这题结果没有保存成功，请重试', icon: 'none' }))
     return
   }
 
   const familiar = familiarity.value[current.id]
-  pendingPractice.push(
-    vocabStore.practiceWord(
-      current.id,
-      'reading',
-      isCorrect.value,
-      typeof familiar === 'boolean' ? familiar : undefined
-    ).then(() => {
-      if (!isCorrect.value) return markZhidouAfterWrong()
-      return null
-    }).catch(() => {
-      uni.showToast({ title: '这题记录暂未保存，请重试', icon: 'none' })
-      return null
-    })
-  )
+  const answerCorrect = isCorrect.value
+  pendingPractice.push({
+    wordId: current.id,
+    type: 'reading',
+    isCorrect: answerCorrect,
+    ...(typeof familiar === 'boolean' ? { familiar } : {})
+  })
+  if (pendingPractice.length >= PRACTICE_BATCH_SIZE) void flushPracticeQueue()
 }
 
 function advanceQuiz(): void {
@@ -811,6 +817,8 @@ function advanceQuiz(): void {
 }
 
 async function markZhidouAfterWrong(): Promise<void> {
+  // The answer API returns the authoritative wallet state. This fallback is
+  // retained only for old/screening responses that do not include it.
   try {
     const status = await zhidouAPI.status()
     if (status.data != null && !status.data.canPlay) zhidouEmpty.value = true
@@ -827,12 +835,36 @@ function nextAfterReview(): void {
   advanceQuiz()
 }
 
+async function drainPracticeQueue(): Promise<void> {
+  while (pendingPractice.length > 0) {
+    const batch = pendingPractice.splice(0, PRACTICE_BATCH_SIZE)
+    try {
+      const results = await trainingAPI.practiceBatch(batch)
+      const wrong = results.data?.zhidou ?? []
+      const last = wrong[wrong.length - 1] as { canPlay?: boolean } | undefined
+      if (last && last.canPlay === false) zhidouEmpty.value = true
+    } catch (_) {
+      // Keep failed items for the next flush; do not silently lose study facts.
+      pendingPractice.unshift(...batch)
+      uni.showToast({ title: '部分答题记录暂未保存，将重试', icon: 'none' })
+      return
+    }
+  }
+}
+
+function flushPracticeQueue(): Promise<void> {
+  if (practiceFlush == null) {
+    practiceFlush = drainPracticeQueue().finally(() => { practiceFlush = null })
+  }
+  return practiceFlush
+}
+
 function finishTraining(): void {
   void (async () => {
     if (finishing.value) return
     finishing.value = true
     try {
-      await Promise.all(pendingPractice)
+      await flushPracticeQueue()
       const wordIds = words.value.map((word: Vocabulary) => word.id)
       let newIds: string[] = []
       if (!screenMode.value) {
@@ -930,9 +962,10 @@ onShow(async () => {
   syncPageTitle()
   preloadWordAtlasIndex()
   vocabStore.loadSettings()
-  await vocabStore.loadBooks()
-  await vocabStore.loadServerStats()
-  readingStats.value = vocabStore.getTypeStats('reading')
+  // Header stats are not needed to request the first session.
+  void Promise.all([vocabStore.loadBooks(), vocabStore.loadServerStats()])
+    .then(() => { readingStats.value = vocabStore.getTypeStats('reading') })
+    .catch(() => undefined)
   if (groupCounts.indexOf(vocabStore.studySettings.wordsPerGroup) < 0) {
     vocabStore.setStudySettings({ wordsPerGroup: 10, groupCount: 1 })
   }

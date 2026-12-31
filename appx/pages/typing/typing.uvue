@@ -221,7 +221,7 @@ import { screeningAPI } from '@/services/screening'
 import { isTtsSupported, speakTts, stopTts, unlockTtsPlayback } from '@/platform/tts'
 import { onWindowKeydown } from '@/platform/window'
 import { requireEnglishStudent } from '@/utils/subject'
-import { ensureCanPlay, zhidouAPI } from '@/services/zhidou'
+import { ensureCanPlay } from '@/services/zhidou'
 import { articlePracticeEnabled } from '@/utils/article-access'
 import { useUserStore } from '@/stores/user'
 import { isBookAccessible } from '@/utils/book-access'
@@ -692,10 +692,11 @@ function onTypingComplete(payload: { typed: string; correct: boolean; typos: num
           eventuallyCorrect: correct
         })
       } else {
-        await typingAPI.answer(wordId, correct, mode)
-        if (!correct && (mode === 'recall' || mode === 'dictation')) {
-          const status = await zhidouAPI.status()
-          if (status.data != null && !status.data.canPlay) zhidouEmpty.value = true
+        const answer = await typingAPI.answer(wordId, correct, mode)
+        // The answer response already carries the authoritative wallet state;
+        // avoid a second /zhidou request on every wrong spelling card.
+        if (!correct && (mode === 'recall' || mode === 'dictation') && answer.data?.zhidou != null) {
+          if (!answer.data.zhidou.canPlay) zhidouEmpty.value = true
         }
       }
     } catch (_) {
@@ -973,13 +974,13 @@ onShow(async () => {
   if (lane.value === 'article') return
   syncTitle()
   vocabStore.loadSettings()
-  await vocabStore.loadBooks()
-  await vocabStore.loadServerStats()
-  writingStats.value = vocabStore.getTypeStats('writing')
+  // Header-only data must not block the first queue request.
+  void Promise.all([vocabStore.loadBooks(), vocabStore.loadServerStats()])
+    .then(() => { writingStats.value = vocabStore.getTypeStats('writing') })
+    .catch(() => undefined)
   if (groupCounts.indexOf(vocabStore.studySettings.wordsPerGroup) < 0) {
     vocabStore.setStudySettings({ wordsPerGroup: 10, groupCount: 1 })
   }
-  await loadSummary()
   if (autoStart.value) {
     autoStart.value = false
     void startWords().finally(() => {

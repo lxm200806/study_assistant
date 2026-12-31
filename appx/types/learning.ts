@@ -151,5 +151,6 @@ export interface PracticeResult {
   correctCount?: number
   due?: string
   retrievability?: number
+  zhidou?: { balance: number; canPlay: boolean; member: boolean } | null
 }
 

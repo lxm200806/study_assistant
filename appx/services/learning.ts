@@ -115,6 +115,18 @@ export const trainingAPI = {
     return request<PracticeResult>('/training/practice', 'POST', body)
   },
 
+  practiceBatch(
+    items: Array<{ wordId: string; type: SkillType; isCorrect: boolean; familiar?: boolean }>,
+    idempotencyKey?: string
+  ): Promise<ApiResponse<{ results: PracticeResult[]; zhidou: unknown[] }>> {
+    return request<{ results: PracticeResult[]; zhidou: unknown[] }>(
+      '/training/practice/batch',
+      'POST',
+      { items },
+      idempotencyKey ? { 'Idempotency-Key': idempotencyKey } : undefined
+    )
+  },
+
   completeSession(
     bookCode: string,
     wordIds: string[],

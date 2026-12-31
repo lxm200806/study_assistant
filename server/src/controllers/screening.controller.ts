@@ -47,10 +47,10 @@ export async function screeningAnswerHandler(
     const body = req.body as ScreeningAnswerBody
     const data = await submitScreenAnswer(learnerId, body)
     noteStudying(learnerId, body.skill === 'typing' ? 'typing' : 'english')
-    if (body.skill === 'reading' && !body.firstTryCorrect) {
-      await chargeZhidou(learnerId, { kind: 'recognition', wordId: body.wordId, wrong: true })
-    }
-    res.status(200).json({ success: true, data })
+    const zhidou = body.skill === 'reading' && !body.firstTryCorrect
+      ? await chargeZhidou(learnerId, { kind: 'recognition', wordId: body.wordId, wrong: true })
+      : null
+    res.status(200).json({ success: true, data: { ...data, zhidou } })
   } catch (error) {
     if (!sendScreenError(res, error)) next(error)
   }

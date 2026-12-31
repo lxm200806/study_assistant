@@ -12,13 +12,8 @@ type Source = 'session_lazy' | 'typing_lazy'
 type Scope = { has(wordId: string): boolean; ids?: readonly string[] }
 const MAX_LEARNERS = 1024
 const BATCH = 64
-
-function scopeWordIds(scope: Scope): string[] | undefined {
-  if (!scope.ids || scope.ids.length === 0) return undefined
-  // Keep the query parameter bounded even if a caller accidentally passes a
-  // repeated/oversized scope. The book cache is already the source of truth.
-  return [...new Set(scope.ids)].slice(0, 20_000)
-}
+const PENDING_ROW_LIMIT = 2_000
+const PENDING_SCOPE_LIMIT = 20_000
 // 这里只存唤醒提示。未落分的日行是持久化依据，交卷/再次取词也能捡起。
 type ScoreHint = Pick<DailyWordReview, 'wordId' | 'date' | 'skill' | 'updatedAt'>
 const jobs = new Map<string, Map<string, ScoreHint>>()
@@ -46,7 +41,7 @@ function enqueue(learnerId: string, { wordId, date, skill, updatedAt }: ScoreHin
   jobs.set(learnerId, words)
 }
 
-/** 日上限按全部词书统计；补救、结算仅限本书。调度、跨技能联动、隔日行仍先同步。 */
+/** 日上限按全部词书统计；补救和后台结算仅限当前范围。 */
 export async function loadQueueDaily(
   learnerId: string, source: Source, scope: Scope, skill: DailyReviewSkill | undefined,
   now: Date, smart = true
@@ -54,35 +49,38 @@ export async function loadQueueDaily(
   const started = performance.now()
   const today = todayKey(now)
   const settleSkill = source === 'typing_lazy' ? 'typing' : undefined
-  const pending = pendingSettlementWhere(learnerId, { skill: settleSkill }, today)
-  const wordIds = scopeWordIds(scope)
-  const scopeFilter = wordIds ? { wordId: { in: wordIds } } : {}
-  const rows = await prisma.dailyWordReview.findMany({
-    where: smart
-      ? {
-          learnerId,
-          // 日上限按全部词书统计，当日行不按本书过滤；只把待结算行收窄到本书。
-          OR: [{ date: today, ...(skill ? { skill } : {}) }, { ...pending, ...scopeFilter }]
-        }
-      : { ...pending, ...scopeFilter },
-    take: 2_000,
-    select: {
-      wordId: true, skill: true, date: true, lastCorrect: true, modeStats: true,
-      wasReview: true, settledAt: true, scoreSettledAt: true, updatedAt: true
-    }
-  })
+  const wordIds = scope.ids && [...new Set(scope.ids)]
+  const emptyScope = wordIds?.length === 0
+  const todayWhere = { learnerId, date: today, ...(skill ? { skill } : {}) }
+  const daily = prisma.dailyWordReview
+  const [newWordsToday, current, pendingRows] = await Promise.all([
+    // Do not filter by book or limit the count. Both correct and incorrect new attempts count.
+    smart ? daily.count({ where: { ...todayWhere, wasReview: false, settledAt: null } }) : 0,
+    // All current rows are needed for same-day remediation / repeat rules, even
+    // when there is a large pending backlog. For a has-only or oversized scope,
+    // use the learner/day/skill index and apply the scope in memory.
+    smart && skill && !emptyScope ? daily.findMany({
+      where: {
+        ...todayWhere,
+        ...(wordIds && wordIds.length <= PENDING_SCOPE_LIMIT ? { wordId: { in: wordIds } } : {})
+      },
+      select: { wordId: true, lastCorrect: true, modeStats: true }
+    }) : [],
+    !emptyScope ? daily.findMany({
+      where: {
+        ...pendingSettlementWhere(learnerId, { skill: settleSkill }, today),
+        ...(wordIds ? { wordId: { in: wordIds.slice(0, PENDING_SCOPE_LIMIT) } } : {})
+      },
+      // Drain older rows first; rows beyond this batch remain recoverable from disk.
+      orderBy: [{ date: 'asc' }, { wordId: 'asc' }, { skill: 'asc' }],
+      take: PENDING_ROW_LIMIT,
+      select: { wordId: true, skill: true, date: true, wasReview: true, modeStats: true, updatedAt: true }
+    }) : []
+  ])
   const required = new Set<string>()
   const later: ScoreHint[] = []
-  const current: typeof rows = []
-  let newWordsToday = 0
-  for (const row of rows) {
-    const inBook = scope.has(row.wordId)
-    if (row.date === today && (!skill || row.skill === skill)) {
-      if (!row.wasReview && !row.settledAt) newWordsToday++
-      if (skill && inBook) current.push(row)
-    }
-    if (!inBook || (row.date === today && !row.lastCorrect)) continue
-    if (row.scoreSettledAt && (!row.wasReview || row.settledAt)) continue
+  for (const row of pendingRows) {
+    if (!scope.has(row.wordId)) continue
     if (smart && row.date === today && !row.wasReview && row.skill !== 'typing' && !readAllowRepeat(row.modeStats)) {
       later.push(row)
     } else {
@@ -107,7 +105,7 @@ export async function loadQueueDaily(
   fetchTotals.set(metric, total)
   for (const row of later) if (!required.has(row.wordId)) enqueue(learnerId, row)
   return {
-    rows: current,
+    rows: current.filter(row => scope.has(row.wordId)),
     newWordsToday,
     settled: false,
     settlementQueued: required.size > 0,

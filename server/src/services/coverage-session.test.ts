@@ -5,7 +5,7 @@ import { todayKey } from '../utils/date-key'
 const db = vi.hoisted(() => ({
   book: { findUnique: vi.fn() },
   learnerWordMark: { findMany: vi.fn() },
-  dailyWordReview: { findFirst: vi.fn(), findMany: vi.fn() },
+  dailyWordReview: { findFirst: vi.fn(), findMany: vi.fn(), count: vi.fn() },
   vocabularyStat: { findMany: vi.fn() },
   bookStudyProgress: { findUnique: vi.fn(), create: vi.fn() },
   $transaction: vi.fn()
@@ -23,6 +23,7 @@ it('loads full progress once without reintroducing skipped or off-topic remedial
   })
   db.learnerWordMark.findMany.mockResolvedValue([{ wordId: 'skip' }])
   db.dailyWordReview.findFirst.mockResolvedValue(null)
+  db.dailyWordReview.count.mockResolvedValue(3)
   db.dailyWordReview.findMany.mockResolvedValue(ids.map(wordId => ({
     wordId, date: todayKey(), skill: 'reading', lastCorrect: false
   })))
@@ -35,7 +36,9 @@ it('loads full progress once without reintroducing skipped or off-topic remedial
   expect(db.vocabularyStat.findMany.mock.calls[0][0].where.wordId.in).toEqual(ids)
   expect(db.bookStudyProgress.findUnique).toHaveBeenCalledOnce()
   expect(db.dailyWordReview.findFirst).not.toHaveBeenCalled()
-  expect(db.dailyWordReview.findMany).toHaveBeenCalledOnce()
+  expect(db.dailyWordReview.count).toHaveBeenCalledOnce()
+  // 当日行（补救/同日重复）与待结算行分两条查询并行。
+  expect(db.dailyWordReview.findMany).toHaveBeenCalledTimes(2)
 })
 
 it('keeps first session read-only, including a completed new word awaiting score only', async () => {
@@ -45,6 +48,7 @@ it('keeps first session read-only, including a completed new word awaiting score
   }))
   db.book.findUnique.mockResolvedValue({ id: 'big', vocabulary })
   db.learnerWordMark.findMany.mockResolvedValue([])
+  db.dailyWordReview.count.mockResolvedValue(1)
   db.dailyWordReview.findMany.mockResolvedValue([{
     wordId: 'w0', skill: 'reading', date: todayKey(), wasReview: false, lastCorrect: true,
     modeStats: {}, scoreSettledAt: null, settledAt: null

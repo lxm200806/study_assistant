@@ -51,6 +51,7 @@ export interface TypingAnswerData {
   mastery?: number
   practiceCount?: number
   correctCount?: number
+  zhidou?: { balance: number; canPlay: boolean; member: boolean }
 }
 
 export interface TypingArticleSentence {

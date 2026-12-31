@@ -10,6 +10,14 @@ export interface ScreeningQueueData {
   total?: number
 }
 
+export interface ScreeningAnswerData {
+  grade?: string
+  skipMastered?: boolean
+  inWrongBook?: boolean
+  due?: string | null
+  zhidou?: { balance: number; canPlay: boolean; member: boolean } | null
+}
+
 export interface ScreeningAnswerBody {
   bookCode: string
   wordId: string
@@ -31,7 +39,7 @@ export const screeningAPI = {
     )
   },
 
-  answer(body: ScreeningAnswerBody): Promise<ApiResponse<unknown>> {
-    return request<unknown>('/screening/answer', 'POST', body)
+  answer(body: ScreeningAnswerBody): Promise<ApiResponse<ScreeningAnswerData>> {
+    return request<ScreeningAnswerData>('/screening/answer', 'POST', body)
   }
 }
