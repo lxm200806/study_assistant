@@ -544,7 +544,7 @@ export async function submitTypingAnswer(
       })
     }
     return { review, ...flags }
-  }, learnerId)
+  }, learnerId, `${learnerId}:${wordId}`)
 }
 
 export async function updateTypingMark(

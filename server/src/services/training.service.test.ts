@@ -70,7 +70,8 @@ describe('practice', () => {
     vi.useFakeTimers()
     try {
       const conflict = { code: 'P2034' }
-      for (let i = 0; i < 4; i++) prismaMock.$transaction.mockRejectedValueOnce(conflict)
+      // practice 共 3 次尝试（含首次）：连续 2 次冲突后仍能恢复。
+      for (let i = 0; i < 2; i++) prismaMock.$transaction.mockRejectedValueOnce(conflict)
       const answer = () => practice('l', { wordId: 'w1', type: 'reading', isCorrect: true })
       const recovered = expect(answer()).resolves.toMatchObject({ wordId: 'w1' })
       await vi.runAllTimersAsync()
@@ -80,7 +81,7 @@ describe('practice', () => {
       const failed = expect(answer()).rejects.toBe(conflict)
       await vi.runAllTimersAsync()
       await failed
-      expect(prismaMock.$transaction).toHaveBeenCalledTimes(6)
+      expect(prismaMock.$transaction).toHaveBeenCalledTimes(3)
       expect(renderMetrics()).toContain('study_tx_requests_total{operation="practice"} 2')
       expect(renderMetrics()).toContain('study_tx_failed_total{operation="practice"} 1')
     } finally {

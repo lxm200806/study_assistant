@@ -21,9 +21,11 @@ function sleep(ms: number): Promise<void> {
 export function runStudyWrite<T>(
   operation: 'practice' | 'typing' | 'complete',
   fn: (tx: Prisma.TransactionClient) => Promise<T>,
-  learnerId?: string
+  learnerId?: string,
+  resourceKey?: string
 ): Promise<T> {
-  return runSerializable(fn, 6, operation, learnerId)
+  const attempts = operation === 'complete' ? 4 : 3
+  return runSerializable(fn, attempts, operation, learnerId, resourceKey)
 }
 
 /**
@@ -34,14 +36,15 @@ export async function runSerializable<T>(
   fn: (tx: Prisma.TransactionClient) => Promise<T>,
   attempts = 4,
   operation?: StudyOperation,
-  learnerId?: string
+  learnerId?: string,
+  resourceKey?: string
 ): Promise<T> {
   let lastError: unknown
   // 必须提交的前台事务连续冲突两次后，改为独占重试，不再空等退避。
   const guarded = (attempt: number) => !!operation && attempts > 2 && attempt >= 2
   for (let attempt = 0; attempt < attempts; attempt++) {
     const queuedAt = performance.now()
-    if (operation) await studyGate.enter(learnerId, guarded(attempt))
+    if (operation) await studyGate.enter(resourceKey || learnerId, guarded(attempt))
     try {
       const work = operation ? timedStudyTx(operation, attempt > 0, fn, queuedAt) : fn
       return await prisma.$transaction(work, {
@@ -54,7 +57,7 @@ export async function runSerializable<T>(
         throw error
       }
     } finally {
-      if (operation) studyGate.leave(learnerId)
+      if (operation) studyGate.leave(resourceKey || learnerId)
     }
     if (!guarded(attempt + 1)) await sleep(15 * 2 ** attempt + Math.floor(Math.random() * 25))
   }

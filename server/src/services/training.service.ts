@@ -87,7 +87,7 @@ async function practiceInTx(
 }
 
 export async function practice(userId: string, dto: PracticeDto): Promise<PracticeResult> {
-  return runStudyWrite('practice', tx => practiceInTx(tx, userId, dto), userId)
+  return runStudyWrite('practice', tx => practiceInTx(tx, userId, dto), userId, `${userId}:${dto.wordId}`)
 }
 
 /** Batch variant for clients that submit a short run of answers together. */

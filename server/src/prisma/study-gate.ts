@@ -1,4 +1,4 @@
-type Waiter = { learner?: string; exclusive: boolean; start: () => void }
+type Waiter = { resource?: string; exclusive: boolean; start: () => void }
 
 /**
  * 只控制学习写事务的重叠，不替代数据库隔离。等候期间不持有连接。
@@ -8,7 +8,7 @@ type Waiter = { learner?: string; exclusive: boolean; start: () => void }
  */
 export class StudyGate {
   private readonly queue: Waiter[] = []
-  private readonly learners = new Set<string>()
+  private readonly resources = new Set<string>()
   private exclusive = false
   running = 0
 
@@ -18,14 +18,14 @@ export class StudyGate {
     return this.queue.length
   }
 
-  enter(learner?: string, exclusive = false): Promise<void> {
+  enter(resource?: string, exclusive = false): Promise<void> {
     return new Promise(resolve => {
       const waiter: Waiter = {
-        learner, exclusive,
+        resource, exclusive,
         start: () => {
           this.running++
           if (exclusive) this.exclusive = true
-          if (learner) this.learners.add(learner)
+          if (resource) this.resources.add(resource)
           resolve()
         }
       }
@@ -35,10 +35,10 @@ export class StudyGate {
     })
   }
 
-  leave(learner?: string) {
+  leave(resource?: string) {
     this.running--
     this.exclusive = false
-    if (learner) this.learners.delete(learner)
+    if (resource) this.resources.delete(resource)
     this.pump()
   }
 
@@ -46,7 +46,7 @@ export class StudyGate {
     for (let i = 0; i < this.queue.length && !this.exclusive && this.running < this.limit;) {
       const waiter = this.queue[i]
       if (waiter.exclusive && this.running > 0) return
-      if (waiter.learner && this.learners.has(waiter.learner)) {
+      if (waiter.resource && this.resources.has(waiter.resource)) {
         i++
         continue
       }

@@ -464,8 +464,10 @@ function isPendingSettlement(row: DailyWordReview, options: SettleDailyReviewsOp
   if (options.skill && row.skill !== options.skill) return false
   if (options.scoreOnly) {
     if (row.wasReview || row.skill === 'typing' || !row.lastCorrect || readAllowRepeat(row.modeStats)) return false
-    const fresh = options.scoreOnly.some(hint => hint.wordId === row.wordId && hint.skill === row.skill &&
-      hint.date === row.date && hint.updatedAt.getTime() === row.updatedAt.getTime())
+    const hintMap = new Map(options.scoreOnly.map(hint => [
+      `${hint.wordId}:${hint.skill}:${hint.date}`, hint.updatedAt.getTime()
+    ]))
+    const fresh = hintMap.get(`${row.wordId}:${row.skill}:${row.date}`) === row.updatedAt.getTime()
     if (!fresh) return false
   }
   if (row.date < today) return true
