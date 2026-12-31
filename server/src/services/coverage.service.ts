@@ -203,26 +203,37 @@ export async function getSessionWords(
     : bookWordsAll
   const now = new Date()
   const scope = topic ? new Set(topicWords.map(bv => bv.wordId)) : byId
-  // 统计与日行同时读；只有真的同步结算过才重读。
+  // Smart mode needs today's rows for same-day remediation. Other modes only
+  // need pending settlement; avoiding today's full-row scan keeps the common
+  // coverage path cheap under concurrent learners.
   const [skipMarks, todayOverview, progress, loadedStats] = await Promise.all([
     topicWords.length
       ? prisma.learnerWordMark.findMany({
           where: {
             learnerId: userId,
-            ...bookWordFilter(book.id, wordIds),
+            ...bookWordFilter(book.id, topic ? topicWords.map(word => word.wordId) : wordIds),
             skipMastered: true
           },
           select: { wordId: true }
         })
       : Promise.resolve([]),
-    loadQueueDaily(
-      userId,
-      'session_lazy',
-      { has: scope.has.bind(scope), ids: topic ? topicWords.map(word => word.wordId) : wordIds },
-      trainingType as DailyReviewSkill | undefined,
-      now,
-      mode === 'smart'
-    ),
+    mode === 'smart'
+      ? loadQueueDaily(
+          userId,
+          'session_lazy',
+          { has: scope.has.bind(scope), ids: topic ? topicWords.map(word => word.wordId) : wordIds },
+          trainingType as DailyReviewSkill | undefined,
+          now,
+          true
+        )
+      : loadQueueDaily(
+          userId,
+          'session_lazy',
+          { has: scope.has.bind(scope), ids: topic ? topicWords.map(word => word.wordId) : wordIds },
+          trainingType as DailyReviewSkill | undefined,
+          now,
+          false
+        ),
     prisma.bookStudyProgress.findUnique({
       where: { learnerId_bookId: { learnerId: userId, bookId: book.id } },
       select: { practicedWordIds: true }
@@ -233,7 +244,17 @@ export async function getSessionWords(
   // smart/coverage/weak/review queues.
   const skippedWordIds = new Set(skipMarks.map(mark => mark.wordId))
   const bookWords = skipMarks.length ? topicWords.filter(bv => !skippedWordIds.has(bv.wordId)) : topicWords
-  const statsMap = todayOverview.settled ? await loadUserWordStats(userId, book.id, wordIds) : loadedStats
+  // Refresh only words actually settled by the lazy pass, rather than reading
+  // VocabularyStat for the entire book a second time.
+  const statsMap = loadedStats
+  if (todayOverview.settled && todayOverview.settledWordIds?.length) {
+    const settledIds = new Set(todayOverview.settledWordIds)
+    const refreshed = await loadUserWordStats(userId, book.id, todayOverview.settledWordIds)
+    for (const wordId of settledIds) {
+      if (refreshed.has(wordId)) statsMap.set(wordId, refreshed.get(wordId)!)
+      else statsMap.delete(wordId)
+    }
+  }
   // 没有统计的词不建聚合对象，按未练习处理。
   const aggregated = aggregateBookWordStats([...statsMap.keys()], statsMap)
 

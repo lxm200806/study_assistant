@@ -60,6 +60,7 @@ export async function loadQueueDaily(
           OR: [{ date: today, ...(skill ? { skill } : {}) }, pending]
         }
       : { ...pending, ...scopeFilter },
+    take: 2_000,
     select: {
       wordId: true, skill: true, date: true, lastCorrect: true, modeStats: true,
       wasReview: true, settledAt: true, scoreSettledAt: true, updatedAt: true
@@ -93,7 +94,12 @@ export async function loadQueueDaily(
   total.ms += performance.now() - started
   fetchTotals.set(metric, total)
   for (const row of later) if (!required.has(row.wordId)) enqueue(learnerId, row)
-  return { rows: current, newWordsToday, settled: required.size > 0 }
+  return {
+    rows: current,
+    newWordsToday,
+    settled: required.size > 0,
+    settledWordIds: [...required]
+  }
 }
 
 /** 从持久日行分批恢复重启/冲突后遗漏的提示，不碰正在答题的活跃行。 */

@@ -244,12 +244,24 @@ export async function getTypingQueue(
     if (!book) throw new Error('Book not found')
     const { wordIds, byId: linkById } = getBookWordIndex(book)
     const where = { learnerId, ...bookWordFilter(book.id, wordIds) }
-    const loadStats = () => prisma.typingModeStat.findMany({
-      where,
+    const loadStats = (wordIdFilter?: string[]) => prisma.typingModeStat.findMany({
+      where: wordIdFilter?.length
+        ? { learnerId, wordId: { in: wordIdFilter } }
+        : where,
       select: { wordId: true, mode: true, lastReview: true, practiceCount: true, due: true, recentLapse: true }
     })
     const [marks, todayOverview, loadedStats] = await Promise.all([
-      prisma.learnerWordMark.findMany({ where }),
+      prisma.learnerWordMark.findMany({
+        where,
+        select: {
+          wordId: true,
+          favorite: true,
+          skipMastered: true,
+          inWrongBook: true,
+          wrongSource: true,
+          wrongStreak: true
+        }
+      }),
       source === 'smart'
         ? loadQueueDaily(
             learnerId,
@@ -261,7 +273,17 @@ export async function getTypingQueue(
         : null,
       loadStats()
     ])
-    const stats = todayOverview?.settled ? await loadStats() : loadedStats
+    // Avoid a second full-book typing stat query after lazy settlement. The
+    // queue's daily rows are current; the next answer/flush will persist the
+    // settled stat and the next queue request will pick it up.
+    let stats = loadedStats
+    if (todayOverview?.settled && todayOverview.settledWordIds?.length) {
+      const settledIds = new Set(todayOverview.settledWordIds)
+      stats = [
+        ...loadedStats.filter(row => !settledIds.has(row.wordId)),
+        ...(await loadStats(todayOverview.settledWordIds))
+      ]
+    }
     const statById = mergeModeStats(stats)
     const markById = new Map(marks.map(mark => [mark.wordId, typingFlagsFrom(mark)]))
     const now = Date.now()

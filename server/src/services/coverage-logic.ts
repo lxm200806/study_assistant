@@ -169,24 +169,25 @@ export interface ReviewPickArgs<T> {
 /** 复习模式选词：到期词优先；不足时按薄弱度补（已学词优先，整本未学退回新词兜底）。 */
 export function pickReviewWords<T extends { wordId: string }>(args: ReviewPickArgs<T>): T[] {
   const { bookWords, count, isDue, isPracticed, scoreOf } = args
-  const dueWords = bookWords.filter(bv => isDue(bv))
-  const practicedBookWords = bookWords.filter(bv => isPracticed(bv))
-
-  let selected = dueWords.slice(0, count)
-
-  if (selected.length < count) {
-    const dueIds = new Set(selected.map(bv => bv.wordId))
-    // 整本从未学过时没有可复习的词，退回新学兜底，避免空会话
-    const fallbackPool = practicedBookWords.length > 0
-      ? practicedBookWords
-      : bookWords.filter(bv => !isPracticed(bv))
-    const scored = fallbackPool
-      .filter(bv => !dueIds.has(bv.wordId))
-      .map(bv => ({ bv, score: scoreOf(bv, 'weak') }))
-      .sort((a, b) => b.score - a.score)
-    selected = [...selected, ...scored.slice(0, count - selected.length).map(s => s.bv)]
+  const dueWords: T[] = []
+  const practicedBookWords: T[] = []
+  for (const bv of bookWords) {
+    if (isDue(bv)) dueWords.push(bv)
+    if (isPracticed(bv)) practicedBookWords.push(bv)
   }
-  return selected
+
+  const selected = dueWords.slice(0, count)
+  if (selected.length >= count) return selected
+
+  const dueIds = new Set(selected.map(bv => bv.wordId))
+  const fallbackPool = practicedBookWords.length
+    ? practicedBookWords
+    : bookWords.filter(bv => !isPracticed(bv))
+  const scored = fallbackPool
+    .filter(bv => !dueIds.has(bv.wordId))
+    .map(bv => ({ bv, score: scoreOf(bv, 'weak') }))
+    .sort((a, b) => b.score - a.score)
+  return [...selected, ...scored.slice(0, count - selected.length).map(s => s.bv)]
 }
 
 export interface WeakPickArgs<T> {
