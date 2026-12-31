@@ -9,7 +9,8 @@ import {
 import {
   buildFsrsFieldsFromStat,
   computeWeakPriorityScore,
-  getWeakReason
+  getWeakReason,
+  type FsrsStatFields
 } from './review-engine.service'
 import { stableUnit, type SmartQueueCandidate } from './smart-queue'
 
@@ -63,7 +64,12 @@ const SMART_LAPSE_WEIGHT = 30
 const SMART_LAPSE_CAP = 180
 const SMART_JITTER = 10
 
-function smartFields(statsMap: Map<string, WordStatEntry[]>, wordId: string, type: string | undefined, now: Date) {
+function smartFields(
+  statsMap: Map<string, WordStatEntry[]>,
+  wordId: string,
+  type: string | undefined,
+  now: Date
+): FsrsStatFields | null {
   const stat = getTypeStat(statsMap, wordId, type)
   return stat ? buildFsrsFieldsFromStat(stat, now) : null
 }
@@ -79,7 +85,7 @@ export function computeSmartCoverageScore(
   trainingType: string | undefined,
   dayKey: string,
   now: Date = new Date(),
-  fsrs = smartFields(statsMap, bvWordId, trainingType, now)
+  fsrs: FsrsStatFields | null = smartFields(statsMap, bvWordId, trainingType, now)
 ): number {
   const due = fsrs?.due != null && fsrs.due.getTime() <= now.getTime()
   const overdueHours = due ? (now.getTime() - fsrs!.due!.getTime()) / 3_600_000 : 0

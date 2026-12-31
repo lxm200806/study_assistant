@@ -172,11 +172,16 @@ export async function getReviewWords(userId: string, options: ReviewWordsOptions
         Math.max(1, Math.ceil(limit / TRAINING_TYPES.length))
       )).slice(0, limit)
 
-  return selected.map(stat => ({
-    ...stat,
-    status: getMasteryStatus(buildFsrsFieldsFromStat(stat, now)),
-    weakReason: getWeakReason(buildFsrsFieldsFromStat(stat, now))
-  }))
+  return selected.map(stat => {
+    // FSRS retrievability is the expensive part; build the derived fields once
+    // and reuse them for both labels instead of running the scheduler twice.
+    const fields = buildFsrsFieldsFromStat(stat, now)
+    return {
+      ...stat,
+      status: getMasteryStatus(fields),
+      weakReason: getWeakReason(fields)
+    }
+  })
 }
 
 function dedupeReviewStatsByWord<T extends { wordId: string; due: Date | null }>(stats: T[]): T[] {

@@ -163,9 +163,12 @@ export function pickQueueIds(
     return takeIds(copy, limit)
   }
 
+  const seedValues = options?.dailySeed
+    ? new Map(pool.map(row => [row.id, stableUnit(`${options.dailySeed}:${row.id}`)] as const))
+    : null
   const seededOrder = (a: QueueCandidate, b: QueueCandidate) => {
-    if (!options?.dailySeed) return byOrder(a, b)
-    const delta = stableUnit(`${options.dailySeed}:${a.id}`) - stableUnit(`${options.dailySeed}:${b.id}`)
+    if (!seedValues) return byOrder(a, b)
+    const delta = seedValues.get(a.id)! - seedValues.get(b.id)!
     return delta || byOrder(a, b)
   }
   const lapses = pool.filter(row => row.recentLapse).sort(byDueThenOrder)

@@ -79,12 +79,19 @@ export function createApp() {
     ['/api/wechat/oa', '/api/v1/wechat/oa'],
     express.text({ type: ['text/xml', 'application/xml'], limit: '256kb' })
   )
-  // 语音接口需要上传 base64 音频分片；其余接口限制为 2MB，避免大包拖垮进程
+  // 语音接口需要上传 base64 音频分片；其余接口限制为 2MB。
+  // Only payment callbacks need the original JSON bytes for signature verification;
+  // keeping a second raw-body string for every study request creates avoidable GC work.
   app.use(
     ['/api/speech', '/api/v1/speech'],
-    express.json({ limit: '15mb', verify: captureRawBody })
+    express.json({ limit: '15mb' })
   )
-  app.use(express.json({ limit: '2mb', verify: captureRawBody }))
+  app.use(
+    ['/api/billing/wechat/notify', '/api/billing/wechat/refund-notify',
+      '/api/v1/billing/wechat/notify', '/api/v1/billing/wechat/refund-notify'],
+    express.json({ limit: '2mb', verify: captureRawBody })
+  )
+  app.use(express.json({ limit: '2mb' }))
 
   // `/api` 保持不变；同时提供 `/api/v1` 别名，便于新客户端固定版本。
   const mountApi = (base: string) => {

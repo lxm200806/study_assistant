@@ -6,6 +6,13 @@ const DEFAULT_POOL_TIMEOUT_SECONDS = Math.max(2, Number(process.env.DB_POOL_TIME
 const TX_MAX_WAIT_MS = Math.max(1_000, Number(process.env.DB_TX_MAX_WAIT_MS ?? 10_000))
 const TX_TIMEOUT_MS = Math.max(TX_MAX_WAIT_MS, Number(process.env.DB_TX_TIMEOUT_MS ?? 15_000))
 
+export const databaseRuntimeConfig = {
+  connectionLimit: DEFAULT_CONNECTION_LIMIT,
+  poolTimeoutSeconds: DEFAULT_POOL_TIMEOUT_SECONDS,
+  txMaxWaitMs: TX_MAX_WAIT_MS,
+  txTimeoutMs: TX_TIMEOUT_MS
+}
+
 function withPoolDefaults(url: string): string {
   try {
     const parsed = new URL(url)

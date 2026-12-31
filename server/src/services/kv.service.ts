@@ -8,6 +8,9 @@ interface MemoryEntry {
 const REDIS_URL = process.env.REDIS_URL?.trim()
 const memory = new Map<string, MemoryEntry>()
 const MAX_MEMORY_ENTRIES = Math.max(1_000, Number(process.env.KV_MEMORY_MAX_ENTRIES ?? 20_000))
+const REDIS_CONNECT_COOLDOWN_MS = Math.max(250, Number(process.env.REDIS_CONNECT_COOLDOWN_MS ?? 2_000))
+let redisCooldownUntil = 0
+let redisProbe: Promise<Redis | null> | undefined
 const MEMORY_PRUNE_INTERVAL_MS = 30_000
 let lastMemoryPruneAt = 0
 
@@ -22,19 +25,36 @@ const client = REDIS_URL
   : null
 
 client?.on('error', error => {
-  console.error('[kv] redis error, falling back to memory:', error.message)
+  // Keep the log compact: Redis errors can otherwise flood stdout during an
+  // outage and compete with the study requests for CPU and I/O.
+  console.error('[kv] redis error:', error.message)
 })
 
 export const redisEnabled = Boolean(client)
 
 async function readyClient(): Promise<Redis | null> {
   if (!client) return null
-  try {
-    if (client.status === 'wait') await client.connect()
-    return client.status === 'ready' ? client : null
-  } catch {
-    return null
-  }
+  if (client.status === 'ready') return client
+  const now = Date.now()
+  if (now < redisCooldownUntil) return null
+  if (redisProbe) return redisProbe
+  const probe = (async () => {
+    try {
+      if (client.status === 'wait') await client.connect()
+      if (client.status === 'ready') return client
+      redisCooldownUntil = Date.now() + REDIS_CONNECT_COOLDOWN_MS
+      return null
+    } catch {
+      redisCooldownUntil = Date.now() + REDIS_CONNECT_COOLDOWN_MS
+      return null
+    }
+  })()
+  redisProbe = probe
+  void probe.then(
+    () => { if (redisProbe === probe) redisProbe = undefined },
+    () => { if (redisProbe === probe) redisProbe = undefined }
+  )
+  return probe
 }
 
 function pruneMemory(now: number) {

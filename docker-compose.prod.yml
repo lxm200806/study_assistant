@@ -64,6 +64,7 @@ services:
       PORT: "3004"
       NODE_ENV: production
       REDIS_URL: redis://redis:6379
+      UV_THREADPOOL_SIZE: ${UV_THREADPOOL_SIZE:-2}
       OPS_WEB_URL: http://web/
       OBJECT_STORAGE_DIR: /app/data/object-store
     depends_on:
@@ -102,6 +103,7 @@ services:
       PORT: "3004"
       NODE_ENV: production
       REDIS_URL: redis://redis:6379
+      UV_THREADPOOL_SIZE: ${UV_THREADPOOL_SIZE:-4}
       ZHIYU_PROCESS: admin
       OPS_WEB_URL: http://web/
       OPS_API_URL: http://api:3004/ready

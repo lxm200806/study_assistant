@@ -175,7 +175,9 @@ export async function login(dto: LoginDto, context?: SessionContext): Promise<To
     }
   }
 
-  await recordUserLogin(user.id, passwordLoginSource(context))
+  // Login metadata is non-critical; do not make the token response wait for a
+  // second database update under a login burst.
+  void recordUserLogin(user.id, passwordLoginSource(context))
   const tokens = await issueSessionTokens(user, context)
   return {
     ...tokens,
@@ -216,7 +218,7 @@ export async function loginWithPhone(
   if (user.twoFactorEnabled) {
     throw new Error('该账号已开启两步验证，请使用用户名密码登录')
   }
-  await recordUserLogin(user.id, phoneLoginSource(context))
+  void recordUserLogin(user.id, phoneLoginSource(context))
   const tokens = await issueSessionTokens(user, context)
   return {
     ...tokens,
@@ -483,7 +485,7 @@ export async function loginWithWechatIdentity(
   context?: SessionContext
 ) {
   const user = await findOrCreateWechatUser(identity)
-  await recordUserLogin(user.id, identity.source)
+  void recordUserLogin(user.id, identity.source)
   const tokens = await issueSessionTokens(user, context)
   return { ...tokens, user: await withFamily(user) }
 }

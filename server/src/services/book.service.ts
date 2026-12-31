@@ -293,7 +293,10 @@ type BookWithVocabulary = Prisma.BookGetPayload<{
 type BookAccessMeta = { id: string; code: string; isFree: boolean }
 const booksCache = new TtlCache<string, BooksResult>(60_000)
 // 整本书的词表读一次要拼 1000+ 行，取词/取进度/拼读每次都读同一份，缓存后避免重复查库。
-const bookByCodeCache = new TtlCache<string, BookWithVocabulary>(60_000, 20)
+const bookByCodeCache = new TtlCache<string, BookWithVocabulary>(
+  Math.max(10_000, Number(process.env.BOOK_CACHE_TTL_MS ?? 60_000)),
+  Math.max(2, Number(process.env.BOOK_CACHE_MAX_BOOKS ?? 8))
+)
 // 权限校验只关心「这本书存不存在、是不是免费书」，用小元数据缓存覆盖全部词书。
 const bookAccessMetaCache = new TtlCache<string, BookAccessMeta>(60_000, 300)
 const bookLoadPromises = new Map<string, Promise<BookWithVocabulary | null>>()
