@@ -124,7 +124,7 @@ export async function loadSettlementSnapshot<E extends object = object>(
 }
 
 export const anyWord = (wordIds: string[]) =>
-  Prisma.sql`word_id = ANY(ARRAY(SELECT jsonb_array_elements_text(${JSON.stringify(wordIds)}::jsonb)))`
+  wordIds.length ? Prisma.sql`word_id IN (${Prisma.join(wordIds)})` : Prisma.sql`false`
 
 export interface SettlementWrites {
   stats: VocabularyStat[]
