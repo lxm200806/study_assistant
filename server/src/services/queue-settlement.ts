@@ -7,6 +7,7 @@ import {
   pendingSettlementWhere, readAllowRepeat, settleDailyReviewsInTx, settlePendingDailyReviews,
   type DailyReviewSkill
 } from './daily-review.service'
+import { drainLearningProjectionJob } from './learning-projection.service'
 
 type Source = 'session_lazy' | 'typing_lazy'
 type Scope = { has(wordId: string): boolean; ids?: readonly string[] }
@@ -118,6 +119,7 @@ export async function recoverScoreJobs(now = new Date()) {
   const rows = await prisma.dailyWordReview.findMany({
     where: {
       wasReview: false, scoreSettledAt: null, lastCorrect: true, skill: { not: 'typing' },
+      date: { lt: todayKey(now) },
       updatedAt: { lt: new Date(now.getTime() - 15 * 60_000) }
     },
     ...(cursor ? { cursor: { learnerId_wordId_skill_date: cursor }, skip: 1 } : {}),
@@ -162,6 +164,7 @@ async function drainLazySettlementJob() {
 
 /** 一次只占一个事务。再次检查时间、最后一次对错和结算标记，绝不重放旧快照。 */
 export async function drainScoreJob() {
+  void drainLearningProjectionJob().catch(error => log('warn', 'learning_projection_failed', { error: (error as Error).message }))
   await drainLazySettlementJob()
   if (active) return active
   const next = jobs.entries().next().value

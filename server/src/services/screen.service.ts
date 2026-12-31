@@ -2,10 +2,8 @@ import prisma from '../prisma/client'
 import { runSerializable } from '../prisma/tx'
 import { assertBookAccess } from './book-access.service'
 import { getBookByCode } from './book.service'
-import { fsrsWriteFields, processPracticeWithRating } from './review-engine.service'
+import { settledPracticeFields, recordDailyReviewAttemptInTx } from './daily-review.service'
 import { gradeScreeningAnswer, placeScreeningAnswer, type ScreenSkill } from './screening-logic'
-import { recordDailyReviewAttemptInTx } from './daily-review.service'
-import { applyScoreForDailyRowInTx } from './word-score.service'
 import { formatBookWord } from '../utils/wordFormat'
 import { todayKey } from '../utils/date-key'
 
@@ -21,17 +19,6 @@ export interface ScreenAnswerInput {
 
 const SCREEN_TYPING_MODE = 'recall'
 
-function emptyStat() {
-  return {
-    practiceCount: 0,
-    correctCount: 0,
-    reps: 0,
-    lapses: 0,
-    fsrsState: 'New',
-    recentLapse: false
-  }
-}
-
 async function practicedWordIds(
   learnerId: string,
   wordIds: string[],
@@ -44,7 +31,6 @@ async function practicedWordIds(
         where: { learnerId, wordId: { in: wordIds }, practiceCount: { gt: 0 } },
         select: { wordId: true }
       }),
-      // 拼读的默写/听写会镜像到「会写」；在别处练过写的词也不再重复筛选。
       prisma.vocabularyStat.findMany({
         where: {
           learnerId,
@@ -70,9 +56,7 @@ async function practicedWordIds(
 }
 
 /**
- * 快速筛选按书序取还没练过的词；已掌握、错词本和已经练过的词都不再出现。
- * 筛选是一次性摸底，不替代智能推荐的日常复习。
- */
+ * 闂婎偄娴傞崑濠囧焵椤掑倸鏋旈柣鈽嗗亰閺屽懏寰勭€ｎ亞妯嗘繛鎴炴缁犳垹鑺遍銏犵煑闁哄稁鍓涚粻閿嬬箾瀹€瀣？缂侇喖鏈濠氬炊閳哄倻鏆犻柣鐘叉搐缁嬪嫮妲愰崡鐑嗗晠闁告瑥顦粭渚€鏌熺€癸附澹嬮崑鎾寸瑹閳ь剟寮繝鍕珰鐎广儱妫欓幏閬嶆煕濠婂啳瀚伴柛鎴磿缁辨帟绠涢弴鐘电厐闁哄鏅涘ú銊モ枔閹寸姵瀚氱€广儱顦崢鏉戔槈閹惧磭孝闁哥啿鍋撻梺鍛婂灱濞咃綁鐛崶顒€违? * 缂備焦绋掗惄顖炲焵椤掆偓椤︽澘危閸涘﹦鈻旈柍褜鍓欓埢搴ㄥ焺閸愶絽浜剧憸搴ㄥ箠濠婂嫭鍎熼柡鍥朵簽缁€澶娾槈閹惧磭校婵炲瓨绋掔粋鎺楁晲閸℃﹩浠梺鐓庣枃婵倗鏁ぐ鎺撳殥闁归偊鍠楅悾閬嶆煛閸愶箑鍔氶柣鏍煐瀵板嫬顓奸崟顓犳闂? */
 export async function getScreenQueue(
   learnerId: string,
   bookCode: string,
@@ -110,7 +94,6 @@ export async function getScreenQueue(
     ...marks
       .filter(mark => mark.skipMastered || mark.inWrongBook)
       .map(mark => mark.wordId),
-    // 今天已经在智能练习里出现过的词，不再进入快速筛选。
     ...practicedToday.map(row => row.wordId)
   ])
   const available = book.vocabulary
@@ -148,20 +131,15 @@ export async function submitScreenAnswer(
     const existingMark = await tx.learnerWordMark.findUnique({
       where: { learnerId_wordId: { learnerId, wordId: input.wordId } }
     })
-    // 一次选对不永久跳过，到期后再复习。最终没对进入错词本。
     const inWrongBook = eventuallyCorrect
-      ? firstTryCorrect
-        ? false
-        : (existingMark?.inWrongBook ?? false)
+      ? firstTryCorrect ? false : (existingMark?.inWrongBook ?? false)
       : true
     const flags = {
       favorite: existingMark?.favorite ?? false,
       skipMastered: existingMark?.skipMastered ?? false,
       inWrongBook,
       wrongSource: inWrongBook
-        ? eventuallyCorrect
-          ? (existingMark?.wrongSource || '')
-          : 'word'
+        ? (eventuallyCorrect ? (existingMark?.wrongSource || '') : 'word')
         : '',
       wrongStreak: inWrongBook ? (existingMark?.wrongStreak ?? 0) : 0
     }
@@ -171,149 +149,125 @@ export async function submitScreenAnswer(
       update: flags
     })
 
+    const skill: 'typing' | 'reading' = input.skill === 'typing' ? 'typing' : 'reading'
+    const existing = input.skill === 'typing'
+      ? await tx.typingModeStat.findUnique({
+          where: { learnerId_wordId_mode: { learnerId, wordId: input.wordId, mode: SCREEN_TYPING_MODE } }
+        })
+      : await tx.vocabularyStat.findUnique({
+          where: { learnerId_wordId_type: { learnerId, wordId: input.wordId, type: 'reading' } }
+        })
+    const counters = settledPracticeFields(existing, eventuallyCorrect, now)
+
     if (input.skill === 'typing') {
-      const existing = await tx.typingModeStat.findUnique({
-        where: {
-          learnerId_wordId_mode: {
-            learnerId,
-            wordId: input.wordId,
-            mode: SCREEN_TYPING_MODE
-          }
-        }
-      })
-      const next = processPracticeWithRating(
-        existing ?? emptyStat(),
-        placement.schedule,
-        eventuallyCorrect,
-        now
-      )
-      const schedule = fsrsWriteFields(next)
       await tx.typingModeStat.upsert({
-        where: {
-          learnerId_wordId_mode: {
-            learnerId,
-            wordId: input.wordId,
-            mode: SCREEN_TYPING_MODE
-          }
+        where: { learnerId_wordId_mode: { learnerId, wordId: input.wordId, mode: SCREEN_TYPING_MODE } },
+        update: {
+          practiceCount: counters.practiceCount,
+          correctCount: counters.correctCount,
+          lastPractice: counters.lastPractice
         },
-        update: schedule,
         create: {
           learnerId,
           wordId: input.wordId,
           mode: SCREEN_TYPING_MODE,
-          ...schedule
+          practiceCount: counters.practiceCount,
+          correctCount: counters.correctCount,
+          lastPractice: counters.lastPractice,
+          score: 0,
+          scoreSuccesses: 0,
+          wrongStreak: 0,
+          wrongStreakHigh: false,
+          due: null,
+          stability: 0,
+          difficulty: 0,
+          reps: 0,
+          lapses: 0,
+          fsrsState: 'New',
+          lastReview: null,
+          retrievability: 0,
+          recentLapse: false,
+          learningSteps: 0,
+          scheduledDays: 0
         }
       })
-      // 和默写/听写一致：拼读调度同步镜像到「会写」统计。
-      const { practiceCount: _practiceCount, correctCount: _correctCount, ...writingSchedule } = schedule
       await tx.vocabularyStat.upsert({
-        where: {
-          learnerId_wordId_type: {
-            learnerId,
-            wordId: input.wordId,
-            type: 'writing'
-          }
-        },
+        where: { learnerId_wordId_type: { learnerId, wordId: input.wordId, type: 'writing' } },
         create: {
           learnerId,
           wordId: input.wordId,
           type: 'writing',
           practiceCount: 1,
           correctCount: eventuallyCorrect ? 1 : 0,
-          ...writingSchedule
+          lastPractice: now,
+          score: 0,
+          scoreSuccesses: 0,
+          wrongStreak: 0,
+          wrongStreakHigh: false,
+          due: null,
+          stability: 0,
+          difficulty: 0,
+          reps: 0,
+          lapses: 0,
+          fsrsState: 'New',
+          lastReview: null,
+          retrievability: 0,
+          recentLapse: false,
+          learningSteps: 0,
+          scheduledDays: 0
         },
         update: {
           practiceCount: { increment: 1 },
           ...(eventuallyCorrect ? { correctCount: { increment: 1 } } : {}),
-          ...writingSchedule
+          lastPractice: now
         }
       })
-      // 筛选已经落过一次 FSRS，写一条当天已结算的聚合行：
-      // 今天不再结算第二次；Hard/Again 仍留在智能队列里补救。
-      const daily = await recordDailyReviewAttemptInTx(tx, {
-        learnerId,
-        wordId: input.wordId,
-        skill: 'typing',
-        isCorrect: placement.lastCorrect,
-        firstTryCorrect,
-        allowRepeat: placement.allowRepeat,
-        hadPriorPractice: (existing?.practiceCount ?? 0) > 0,
-        mode: SCREEN_TYPING_MODE,
-        now
-      })
-      await tx.dailyWordReview.update({
-        where: {
-          learnerId_wordId_skill_date: {
-            learnerId: daily.learnerId,
-            wordId: daily.wordId,
-            skill: daily.skill,
-            date: daily.date
-          }
+    } else {
+      await tx.vocabularyStat.upsert({
+        where: { learnerId_wordId_type: { learnerId, wordId: input.wordId, type: 'reading' } },
+        update: {
+          practiceCount: counters.practiceCount,
+          correctCount: counters.correctCount,
+          lastPractice: counters.lastPractice
         },
-        data: { settledAt: now }
+        create: {
+          learnerId,
+          wordId: input.wordId,
+          type: 'reading',
+          practiceCount: counters.practiceCount,
+          correctCount: counters.correctCount,
+          lastPractice: counters.lastPractice,
+          score: 0,
+          scoreSuccesses: 0,
+          wrongStreak: 0,
+          wrongStreakHigh: false,
+          due: null,
+          stability: 0,
+          difficulty: 0,
+          reps: 0,
+          lapses: 0,
+          fsrsState: 'New',
+          lastReview: null,
+          retrievability: 0,
+          recentLapse: false,
+          learningSteps: 0,
+          scheduledDays: 0
+        }
       })
-      // 筛选的评级包含 Hard（改对），日聚合行只保存 firstTry，必须用筛选评级落分。
-      await applyScoreForDailyRowInTx(tx, daily, now, name)
-      return { due: next.due, flags }
     }
 
-    const existing = await tx.vocabularyStat.findUnique({
-      where: {
-        learnerId_wordId_type: {
-          learnerId,
-          wordId: input.wordId,
-          type: 'reading'
-        }
-      }
-    })
-    const next = processPracticeWithRating(
-      existing ?? emptyStat(),
-      placement.schedule,
-      eventuallyCorrect,
-      now
-    )
-    await tx.vocabularyStat.upsert({
-      where: {
-        learnerId_wordId_type: {
-          learnerId,
-          wordId: input.wordId,
-          type: 'reading'
-        }
-      },
-      update: fsrsWriteFields(next),
-      create: {
-        learnerId,
-        wordId: input.wordId,
-        type: 'reading',
-        ...fsrsWriteFields(next)
-      }
-    })
-    // 筛选已经落过一次 FSRS，写一条当天已结算的聚合行：
-    // 今天不再结算第二次；Hard/Again 仍留在智能队列里补救。
-    const daily = await recordDailyReviewAttemptInTx(tx, {
+    await recordDailyReviewAttemptInTx(tx, {
       learnerId,
       wordId: input.wordId,
-      skill: 'reading',
-      isCorrect: placement.lastCorrect,
+      skill,
+      isCorrect: eventuallyCorrect,
       firstTryCorrect,
       allowRepeat: placement.allowRepeat,
       hadPriorPractice: (existing?.practiceCount ?? 0) > 0,
+      mode: input.skill === 'typing' ? SCREEN_TYPING_MODE : undefined,
       now
     })
-    await tx.dailyWordReview.update({
-      where: {
-        learnerId_wordId_skill_date: {
-          learnerId: daily.learnerId,
-          wordId: daily.wordId,
-          skill: daily.skill,
-          date: daily.date
-        }
-      },
-      data: { settledAt: now }
-    })
-    // 筛选已经按 Good/Hard/Again 落过一次 FSRS，分数用同一评级立即结算。
-    await applyScoreForDailyRowInTx(tx, daily, now, name)
-    return { due: next.due, flags }
+    return { due: existing?.due ?? null, flags }
   })
 
   return {

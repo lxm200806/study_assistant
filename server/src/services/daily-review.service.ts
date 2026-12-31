@@ -352,10 +352,7 @@ function settleFsrsRows(rows: DailyWordReview[], maps: SettlementState, now: Dat
         )
         const { practiceCount: _practice, correctCount: _correct, ...schedule } = fsrsWriteFields(fields)
         const next = existing ?? maps.newTyping(row.wordId, mode)
-        Object.assign(next, schedule, {
-          practiceCount: (input.practiceCount ?? 0) + attempt.attempts,
-          correctCount: (input.correctCount ?? 0) + attempt.correct
-        })
+        Object.assign(next, schedule)
         maps.typing.set(key, next)
         maps.dirtyTyping.add(next)
 
@@ -364,10 +361,7 @@ function settleFsrsRows(rows: DailyWordReview[], maps: SettlementState, now: Dat
           const writingKey = `${row.wordId}:writing`
           const writing = maps.vocabulary.get(writingKey)
           const nextWriting = writing ?? maps.newVocabulary(row.wordId, 'writing')
-          Object.assign(nextWriting, schedule, {
-            practiceCount: (writing?.practiceCount ?? 0) + attempt.attempts,
-            correctCount: (writing?.correctCount ?? 0) + attempt.correct
-          })
+          Object.assign(nextWriting, schedule)
           maps.vocabulary.set(writingKey, nextWriting)
           maps.dirtyVocabulary.add(nextWriting)
         }
@@ -386,10 +380,7 @@ function settleFsrsRows(rows: DailyWordReview[], maps: SettlementState, now: Dat
       settlementTime(row, stat.lastReview)
     )
     const { practiceCount: _practice, correctCount: _correct, ...schedule } = fsrsWriteFields(fields)
-    Object.assign(stat, schedule, {
-      practiceCount: stat.practiceCount + row.attempts,
-      correctCount: stat.correctCount + row.correctCount
-    })
+    Object.assign(stat, schedule)
     maps.dirtyVocabulary.add(stat)
     mark(row)
   }
@@ -444,7 +435,7 @@ export function planSettlement(
     newVocabulary: (wordId, type) => defaultVocabularyStat(learnerId, wordId, type),
     newTyping: (wordId, mode) => defaultTypingStat(learnerId, wordId, mode)
   }
-  const settled = settleFsrsRows(rows.filter(row => row.wasReview && row.settledAt == null), state, now)
+  const settled = settleFsrsRows(rows.filter(row => row.settledAt == null), state, now)
   // 终身掌握分每天也只结算一次；新词没有 FSRS 延迟结算，同样在这里落分。
   const scores = applyScoreForDailyRows(rows.filter(row => row.scoreSettledAt == null), now, state, snapshot.dailyRows)
   return {
@@ -470,8 +461,7 @@ function isPendingSettlement(row: DailyWordReview, options: SettleDailyReviewsOp
     const fresh = hintMap.get(`${row.wordId}:${row.skill}:${row.date}`) === row.updatedAt.getTime()
     if (!fresh) return false
   }
-  if (row.date < today) return true
-  return row.date === today && options.includeToday !== false && (options.settleOnlyFinished === false || row.lastCorrect)
+  return row.date < today
 }
 
 /** isPendingSettlement 的 SQL 预筛，只用来确定要读哪些词。 */
@@ -482,9 +472,7 @@ function pendingSettlementSql(options: SettleDailyReviewsOptions, today: string)
   const and = wordIds ? [anyWord(wordIds), Prisma.sql`CASE WHEN ${open} THEN true ELSE false END`] : [open]
   if (options.skill) and.push(Prisma.sql`skill = ${options.skill}`)
   if (options.scoreOnly) and.push(Prisma.sql`NOT was_review AND skill <> 'typing' AND last_correct`)
-  if (options.includeToday === false) and.push(Prisma.sql`date < ${today}`)
-  else if (options.settleOnlyFinished === false) and.push(Prisma.sql`date <= ${today}`)
-  else and.push(Prisma.sql`(date < ${today} OR (date = ${today} AND last_correct))`)
+  and.push(Prisma.sql`date < ${today}`)
   return Prisma.join(and, ' AND ')
 }
 
@@ -494,19 +482,12 @@ export function pendingSettlementWhere(
   options: SettleDailyReviewsOptions,
   today: string
 ): Prisma.DailyWordReviewWhereInput {
-  const includeToday = options.includeToday !== false
-  const settleOnlyFinished = options.settleOnlyFinished !== false
   const and: Prisma.DailyWordReviewWhereInput[] = [
     { OR: [{ wasReview: true, settledAt: null }, { scoreSettledAt: null }] }
   ]
   if (options.skill) and.push({ skill: options.skill })
   if (options.wordIds?.length) and.push({ wordId: { in: options.wordIds } })
-  if (settleOnlyFinished && includeToday) {
-    // 今天还没改对的行留到当天补救，不算待结算。
-    and.push({ OR: [{ date: { lt: today } }, { date: today, lastCorrect: true }] })
-  } else {
-    and.push({ date: includeToday ? { lte: today } : { lt: today } })
-  }
+  and.push({ date: { lt: today } })
   return { learnerId, AND: and }
 }
 

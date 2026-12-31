@@ -4,15 +4,12 @@ import { PracticeDto, WordType } from '../types'
 
 const TRAINING_TYPES: WordType[] = ['listening', 'speaking', 'reading', 'writing']
 import {
-  processPractice,
-  fsrsWriteFields,
-  buildFsrsFieldsFromStat,
   getMasteryStatus,
+  buildFsrsFieldsFromStat,
   getWeakReason,
   type FsrsStatFields
 } from './review-engine.service'
 import {
-  deferredPracticeFields,
   recordDailyReviewAttemptWithSnapshotInTx,
   settledPracticeFields
 } from './daily-review.service'
@@ -53,10 +50,9 @@ async function practiceInTx(
   const word = { learnerId: userId, wordId }
   const key = { ...word, type }
   const now = new Date()
-  // 词级预读同时用于调度、当天去重和词分快照。
   const snapshot = await loadAnswerSnapshot(tx, userId, wordId, todayKey(now), false)
   const existing = snapshot.stats.find(row => row.type === type)
-  const daily = await recordDailyReviewAttemptWithSnapshotInTx(
+  await recordDailyReviewAttemptWithSnapshotInTx(
     tx,
     {
       ...word, skill: type, isCorrect, now,
@@ -64,30 +60,33 @@ async function practiceInTx(
       allowRepeat: typeof familiar === 'boolean' ? !familiar && isCorrect : undefined
     },
     snapshot,
-    true // 认读练习同时写入 TrainingRecord，筛选和拼读不写。
+    true
   )
 
   const where = { learnerId_wordId_type: key }
   const select = { wordId: true }
-  // 当天已结算的词只累计计数；未结算的复习词等交卷再推进 FSRS。
-  if (existing && daily.settledAt) {
-    const fields = settledPracticeFields(existing, isCorrect, now)
-    const { practiceCount, correctCount, lastPractice } = fields
+  // 鐟滅増鎸搁妵澶愬矗椤忓棛鏌堥悹渚婄磿閻＄喐锛愬Ο娲诲仹闁轰礁搴滅槐婊稴RS 缂備胶鍠嶇粩鎾捶閵婏富鍋ч柡鍐﹀劤缁劎绮诲灏栧亾?
+  const fields = settledPracticeFields(existing, isCorrect, now)
+  const { practiceCount, correctCount, lastPractice } = fields
+  if (existing) {
     await tx.vocabularyStat.update({ where, select, data: { practiceCount, correctCount, lastPractice } })
-    return toPracticeResult(wordId, type, fields)
+  } else {
+    await tx.vocabularyStat.create({
+      select,
+      data: {
+        ...key, practiceCount, correctCount, lastPractice,
+        score: 0, scoreSuccesses: 0, wrongStreak: 0, wrongStreakHigh: false,
+        due: null, stability: 0, difficulty: 0, reps: 0, lapses: 0,
+        fsrsState: 'New', lastReview: null, retrievability: 0, recentLapse: false,
+        learningSteps: 0, scheduledDays: 0
+      }
+    })
   }
-  if (existing && daily.wasReview) {
-    return toPracticeResult(wordId, type, deferredPracticeFields(existing, daily, now))
-  }
-  const fields = processPractice(existing ?? {}, isCorrect, now)
-  const data = fsrsWriteFields(fields)
-  if (existing) await tx.vocabularyStat.update({ where, select, data })
-  else await tx.vocabularyStat.create({ select, data: { ...key, ...data } })
   return toPracticeResult(wordId, type, fields)
 }
 
 export async function practice(userId: string, dto: PracticeDto): Promise<PracticeResult> {
-  return runStudyWrite('practice', tx => practiceInTx(tx, userId, dto), userId, `${userId}:${dto.wordId}`)
+  return runStudyWrite('practice', tx => practiceInTx(tx, userId, dto), userId, userId + ':' + dto.wordId)
 }
 
 /** Batch variant for clients that submit a short run of answers together. */

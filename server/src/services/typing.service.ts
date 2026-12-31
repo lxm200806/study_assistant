@@ -33,14 +33,15 @@ import {
   type TypingSessionInput,
   type TypingSource
 } from './typing-logic'
-import { cardInputFrom, scheduleCard } from './typing-schedule'
-import { fsrsWriteFields } from './review-engine.service'
 import { pickSmartQueue, planDailyNew } from './smart-queue'
 import {
   readAllowRepeat,
-  recordDailyReviewAttemptWithSnapshotInTx
+  recordDailyReviewAttemptWithSnapshotInTx,
+  settledPracticeFields
 } from './daily-review.service'
 import { todayKey } from '../utils/date-key'
+import { getEnglishDailyNewWordTargetForLearner } from './settings.service'
+import { enqueueLearningProjectionRefresh, loadLearningProjection } from './learning-projection.service'
 
 
 export interface TypingWord {
@@ -72,7 +73,7 @@ export interface TypingWord {
   due?: string | null
   practiced?: boolean
   recentLapse?: boolean
-  /** 拼写分，用来决定跟写 / 闪记 / 默写 / 听写。 */
+  /** 闁归鍘ч崯鎾诲礆閸☆厾绀夐柣顫妽濞肩敻宕橀崘鑼毎閻犺櫣鍠庨崯?/ 闂傚偆浜ｉ?/ 濮掓稒锚閸?/ 闁告凹鍓欓崯鎾诲Υ?*/
   writeScore?: number
 }
 
@@ -242,6 +243,7 @@ export async function getTypingQueue(
   if (source === 'smart' || source === 'random') {
     const book = await getBookByCode(bookCode!)
     if (!book) throw new Error('Book not found')
+    enqueueLearningProjectionRefresh(learnerId, book.vocabulary.map(link => link.wordId))
     const { wordIds, byId: linkById } = getBookWordIndex(book)
     const where = { learnerId, ...bookWordFilter(book.id, wordIds) }
     const loadStats = (wordIdFilter?: string[]) => prisma.typingModeStat.findMany({
@@ -250,7 +252,7 @@ export async function getTypingQueue(
         : where,
       select: { wordId: true, mode: true, lastReview: true, practiceCount: true, due: true, recentLapse: true }
     })
-    const [marks, todayOverview, loadedStats] = await Promise.all([
+    const [marks, todayOverview, loadedStats, projectionRows] = await Promise.all([
       prisma.learnerWordMark.findMany({
         where,
         select: {
@@ -271,7 +273,8 @@ export async function getTypingQueue(
             new Date()
           )
         : null,
-      loadStats()
+      loadStats(),
+      loadLearningProjection(learnerId, wordIds)
     ])
     // Avoid a second full-book typing stat query after lazy settlement. The
     // queue's daily rows are current; the next answer/flush will persist the
@@ -295,9 +298,19 @@ export async function getTypingQueue(
       const dayFlags = new Map(
         dailyRows.map(row => [row.wordId, typingDayFlags(row.lastCorrect, readAllowRepeat(row.modeStats))])
       )
-      const eligible = marks.length ? book.vocabulary.filter(link => !markById.get(link.wordId)?.skipMastered) : book.vocabulary
+      const markedEligible = marks.length ? book.vocabulary.filter(link => !markById.get(link.wordId)?.skipMastered) : book.vocabulary
+      const projectionById = new Map(projectionRows.map(row => [row.wordId, row]))
+      const projectionReady = projectionRows.length === wordIds.length
+      const sameDayIds = new Set(dailyRows.map(row => row.wordId))
+      const eligible = projectionReady
+        ? markedEligible.filter(link => {
+            const row = projectionById.get(link.wordId)
+            if (!row) return true
+            const due = row.dueAt != null && row.dueAt.getTime() <= now
+            return !row.practiceTypes.includes('typing') || row.weak || due || sameDayIds.has(link.wordId)
+          })
+        : markedEligible
       const { mustIds, excludedIds } = classifyTypingDayRows(dailyRows, dayFlags)
-      // 缓存词表已按 sortOrder 升序。
       const remedialLinks = mustIds.size ? eligible.filter(link => mustIds.has(link.wordId)).slice(0, count) : []
       const remaining = Math.max(0, count - remedialLinks.length)
       const smartCandidates = buildTypingSmartCandidates({
@@ -312,7 +325,8 @@ export async function getTypingQueue(
       const plan = planDailyNew(smartCandidates, {
         count: remaining,
         learnedToday: todayOverview?.newWordsToday ?? 0,
-        extraNew: options.extraNew
+        extraNew: options.extraNew,
+        dailyTarget: await getEnglishDailyNewWordTargetForLearner(learnerId)
       })
       newLimitReached = plan.newLimitReached
       const picked = remaining
@@ -444,26 +458,21 @@ export async function submitTypingAnswer(
     const existingStat = typingRows.find(row => row.mode === mode) ?? null
     const priorStat = existingStat
       ? null
-      : (typingRows
-          .filter(row => row.mode !== mode && row.practiceCount > 0)
-          .sort((a, b) => b.reps - a.reps)[0] ?? null)
+      : (typingRows.filter(row => row.mode !== mode && row.practiceCount > 0)
+        .sort((a, b) => b.reps - a.reps)[0] ?? null)
     const writingStat = statRows.find(row => row.type === 'writing') ?? null
-    const daily = await recordDailyReviewAttemptWithSnapshotInTx(
-      tx,
-      {
-        learnerId,
-        wordId,
-        skill: 'typing',
-        isCorrect,
-        mode,
-        hadPriorPractice:
-          (existingStat?.practiceCount ?? 0) > 0 ||
-          (priorStat?.practiceCount ?? 0) > 0 ||
-          (writingStat?.practiceCount ?? 0) > 0,
-        now
-      },
-      snapshot
-    )
+    await recordDailyReviewAttemptWithSnapshotInTx(tx, {
+      learnerId,
+      wordId,
+      skill: 'typing',
+      isCorrect,
+      mode,
+      hadPriorPractice:
+        (existingStat?.practiceCount ?? 0) > 0 ||
+        (priorStat?.practiceCount ?? 0) > 0 ||
+        (writingStat?.practiceCount ?? 0) > 0,
+      now
+    }, snapshot)
 
     const wrongState = nextWrongBookState(
       { inWrongBook: existing?.inWrongBook ?? false, wrongStreak: existing?.wrongStreak ?? 0 },
@@ -478,75 +487,56 @@ export async function submitTypingAnswer(
         : '',
       wrongStreak: wrongState.wrongStreak
     }
-    // 查过且没有标记，答对不会产生标记；已有收藏仍按原规则更新排序时间。
     if (existing || !isCorrect) await saveFlags(tx, learnerId, wordId, flags)
 
-    // Review 词当天不逐次推进 FSRS，等每日结算按当天表现落一次；
-    // 当天已经结算过（例如快速筛选）也不再改 FSRS。
-    if (daily.wasReview || daily.settledAt) {
-      return { review: existingStat ?? {}, ...flags }
+    const review = settledPracticeFields(existingStat ?? priorStat, isCorrect, now)
+    const counterData = {
+      practiceCount: review.practiceCount,
+      correctCount: review.correctCount,
+      lastPractice: review.lastPractice
     }
-
-    const review = scheduleCard(
-      existingStat
-        ? cardInputFrom(existingStat)
-        : priorStat
-          ? {
-              practiceCount: 0,
-              correctCount: 0,
-              stability: priorStat.stability,
-              difficulty: priorStat.difficulty,
-              reps: Math.min(1, priorStat.reps),
-              lapses: priorStat.lapses,
-              fsrsState: 'Learning',
-              lastReview: priorStat.lastReview,
-              lastPractice: priorStat.lastPractice,
-              retrievability: priorStat.retrievability,
-              recentLapse: false,
-              learningSteps: 0,
-              scheduledDays: 0
-            }
-          : { practiceCount: 0, correctCount: 0 },
-      isCorrect
-    )
-    const schedule = fsrsWriteFields(review)
     if (existingStat) {
       await tx.typingModeStat.update({
         select: { wordId: true },
         where: { learnerId_wordId_mode: { learnerId, wordId, mode } },
-        data: schedule
+        data: counterData
       })
     } else {
       await tx.typingModeStat.create({
         select: { wordId: true },
-        data: { learnerId, wordId, mode, ...schedule }
+        data: {
+          learnerId, wordId, mode, ...counterData,
+          score: 0, scoreSuccesses: 0, wrongStreak: 0, wrongStreakHigh: false,
+          due: null, stability: 0, difficulty: 0, reps: 0, lapses: 0,
+          fsrsState: 'New', lastReview: null, retrievability: 0, recentLapse: false,
+          learningSteps: 0, scheduledDays: 0
+        }
       })
     }
-    // 跟写、自测只记在拼读方式里。默写和听写同时把同一份调度写入「会写」统计，
-    // 只镜像拼读算出的下次复习时间，不再单独跑一次 FSRS，避免两套到期时间互相打架。
     if (mode === 'recall' || mode === 'dictation') {
-      const { practiceCount: _practiceCount, correctCount: _correctCount, ...writingSchedule } = schedule
+      const writing = settledPracticeFields(writingStat, isCorrect, now)
       await tx.vocabularyStat.upsert({
         where: { learnerId_wordId_type: { learnerId, wordId, type: 'writing' } },
         create: {
-          learnerId,
-          wordId,
-          type: 'writing',
-          practiceCount: 1,
-          correctCount: isCorrect ? 1 : 0,
-          ...writingSchedule
+          learnerId, wordId, type: 'writing',
+          practiceCount: writing.practiceCount,
+          correctCount: writing.correctCount,
+          lastPractice: writing.lastPractice,
+          score: 0, scoreSuccesses: 0, wrongStreak: 0, wrongStreakHigh: false,
+          due: null, stability: 0, difficulty: 0, reps: 0, lapses: 0,
+          fsrsState: 'New', lastReview: null, retrievability: 0, recentLapse: false,
+          learningSteps: 0, scheduledDays: 0
         },
         update: {
-          practiceCount: { increment: 1 },
-          ...(isCorrect ? { correctCount: { increment: 1 } } : {}),
-          ...writingSchedule
+          practiceCount: writing.practiceCount,
+          correctCount: writing.correctCount,
+          lastPractice: writing.lastPractice
         }
       })
     }
     return { review, ...flags }
-  }, learnerId, `${learnerId}:${wordId}`)
+  }, learnerId, learnerId + ':' + wordId)
 }
-
 export async function updateTypingMark(
   learnerId: string,
   wordId: string,
