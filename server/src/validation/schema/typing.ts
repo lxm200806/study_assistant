@@ -27,6 +27,10 @@ export const typingAnswerBodySchema = z.object({
   mode: typingModeSchema.optional()
 })
 
+export const typingAnswerBatchBodySchema = z.object({
+  items: z.array(typingAnswerBodySchema).min(1).max(50)
+})
+
 export const typingMarkBodySchema = z.object({
   wordId: z.string().min(1, '缺少 wordId'),
   favorite: z.boolean().optional(),
@@ -66,6 +70,7 @@ export const typingDueQuerySchema = z.object({
 export type TypingQueueQuery = z.infer<typeof typingQueueQuerySchema>
 export type TypingSummaryQuery = z.infer<typeof typingSummaryQuerySchema>
 export type TypingAnswerBody = z.infer<typeof typingAnswerBodySchema>
+export type TypingAnswerBatchBody = z.infer<typeof typingAnswerBatchBodySchema>
 export type TypingMarkBody = z.infer<typeof typingMarkBodySchema>
 export type TypingActivityBody = z.infer<typeof typingActivityBodySchema>
 export type TypingHistoryQuery = z.infer<typeof typingHistoryQuerySchema>

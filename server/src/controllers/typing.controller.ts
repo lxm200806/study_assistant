@@ -19,6 +19,7 @@ import {
   recordTypingActivity,
   recordTypingSession,
   submitTypingAnswer,
+  submitTypingAnswerBatch,
   updateTypingMark
 } from '../services/typing.service'
 import { settlePendingDailyReviews } from '../services/daily-review.service'
@@ -108,6 +109,18 @@ export async function typingAnswerHandler(req: Request, res: Response) {
     const data = await submitTypingAnswer(learnerId, wordId, isCorrect, mode)
     noteStudying(learnerId, 'typing')
     res.status(200).json({ success: true, data })
+  } catch (error) {
+    sendTypingError(res, error)
+  }
+}
+
+export async function typingAnswerBatchHandler(req: Request, res: Response) {
+  try {
+    const learnerId = studyOrReply(req, res)
+    if (!learnerId) return
+    const data = await submitTypingAnswerBatch(learnerId, req.body.items)
+    noteStudying(learnerId, 'typing')
+    res.status(200).json({ success: true, data: { results: data } })
   } catch (error) {
     sendTypingError(res, error)
   }

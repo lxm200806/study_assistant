@@ -1,9 +1,10 @@
 import { Router } from 'express'
-import { screeningAnswerHandler, screeningQueueHandler } from '../controllers/screening.controller'
+import { screeningAnswerBatchHandler, screeningAnswerHandler, screeningQueueHandler } from '../controllers/screening.controller'
 import { authMiddleware } from '../middleware/auth'
 import { requireScreeningPermission } from '../middleware/entitlement'
 import {
   screeningAnswerBodySchema,
+  screeningAnswerBatchBodySchema,
   screeningQueueQuerySchema
 } from '../validation/schemas'
 import { validateBody, validateQuery } from '../validation/validate'
@@ -23,6 +24,13 @@ router.post(
   validateBody(screeningAnswerBodySchema),
   requireScreeningPermission,
   screeningAnswerHandler
+)
+router.post(
+  '/answer/batch',
+  authMiddleware,
+  validateBody(screeningAnswerBatchBodySchema),
+  requireScreeningPermission,
+  screeningAnswerBatchHandler
 )
 
 export default router

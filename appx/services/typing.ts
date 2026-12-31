@@ -54,6 +54,26 @@ export interface TypingAnswerData {
   zhidou?: { balance: number; canPlay: boolean; member: boolean }
 }
 
+const pendingWordAnswers: Array<{ wordId: string; isCorrect: boolean; mode: string }> = []
+let answerBatchFlush: Promise<void> | null = null
+
+async function drainAnswerBatch(): Promise<void> {
+  while (pendingWordAnswers.length > 0) {
+    const batch = pendingWordAnswers.splice(0, 5)
+    try {
+      await request<{ results: TypingAnswerData[] }>('/typing/answer/batch', 'POST', { items: batch })
+    } catch (error) {
+      pendingWordAnswers.unshift(...batch)
+      throw error
+    }
+  }
+}
+
+function flushAnswerBatch(): Promise<void> {
+  if (answerBatchFlush == null) answerBatchFlush = drainAnswerBatch().finally(() => { answerBatchFlush = null })
+  return answerBatchFlush
+}
+
 export interface TypingArticleSentence {
   index: number
   text: string
@@ -136,8 +156,18 @@ export const typingAPI = {
     isCorrect: boolean,
     mode = 'follow'
   ): Promise<ApiResponse<TypingAnswerData>> {
-    return request<TypingAnswerData>('/typing/answer', 'POST', { wordId, isCorrect, mode })
+    pendingWordAnswers.push({ wordId, isCorrect, mode })
+    if (pendingWordAnswers.length >= 5) void flushAnswerBatch().catch(() => {})
+    return Promise.resolve({ success: true, data: {} as TypingAnswerData })
   },
+
+  answerBatch(
+    items: Array<{ wordId: string; isCorrect: boolean; mode: string }>
+  ): Promise<ApiResponse<{ results: TypingAnswerData[] }>> {
+    return request<{ results: TypingAnswerData[] }>('/typing/answer/batch', 'POST', { items })
+  },
+
+  flushAnswerBatch,
 
   article(id: string): Promise<ApiResponse<TypingArticleData>> {
     return request<TypingArticleData>(`/typing/articles/${encodeURIComponent(id)}`, 'GET')

@@ -7,6 +7,7 @@ import {
   idParamsSchema,
   typingActivityBodySchema,
   typingAnswerBodySchema,
+  typingAnswerBatchBodySchema,
   typingArticleAnswerBodySchema,
   typingDueQuerySchema,
   typingHistoryQuerySchema,
@@ -18,6 +19,7 @@ import {
 import {
   typingActivityHandler,
   typingAnswerHandler,
+  typingAnswerBatchHandler,
   typingArticleHandler,
   typingArticlesHandler,
   typingArticleAnswerHandler,
@@ -37,6 +39,7 @@ const articleGate = [authMiddleware, requirePermission(PERMISSIONS.ENGLISH_ARTIC
 router.get('/summary', ...typingGate, validateQuery(typingSummaryQuerySchema), typingSummaryHandler)
 router.get('/queue', ...typingGate, validateQuery(typingQueueQuerySchema), typingQueueHandler)
 router.post('/answer', ...typingGate, validateBody(typingAnswerBodySchema), typingAnswerHandler)
+router.post('/answer/batch', ...typingGate, validateBody(typingAnswerBatchBodySchema), typingAnswerBatchHandler)
 router.put('/marks', ...typingGate, validateBody(typingMarkBodySchema), typingMarkHandler)
 router.post('/activity', ...typingGate, validateBody(typingActivityBodySchema), typingActivityHandler)
 router.get('/history', ...typingGate, validateQuery(typingHistoryQuerySchema), typingHistoryHandler)

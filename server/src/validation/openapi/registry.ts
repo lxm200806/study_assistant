@@ -72,6 +72,7 @@ import {
   reviewQuerySchema,
   roleBodySchema,
   screeningAnswerBodySchema,
+  screeningAnswerBatchBodySchema,
   screeningQueueQuerySchema,
   setActiveStudentBodySchema,
   startVstSessionBodySchema,
@@ -84,6 +85,7 @@ import {
   updateProfileBodySchema,
   typingActivityBodySchema,
   typingAnswerBodySchema,
+  typingAnswerBatchBodySchema,
   typingArticleAnswerBodySchema,
   typingDueQuerySchema,
   typingHistoryQuerySchema,
@@ -233,6 +235,10 @@ export const screeningAnswerBody = registry.register(
   'ScreeningAnswerBody',
   screeningAnswerBodySchema
 )
+export const screeningAnswerBatchBody = registry.register(
+  'ScreeningAnswerBatchBody',
+  screeningAnswerBatchBodySchema
+)
 export const chineseTodayQuery = registry.register('ChineseTodayQuery', chineseTodayQuerySchema)
 export const reviewQuery = registry.register('ReviewQuery', reviewQuerySchema)
 export const historyQuery = registry.register('HistoryQuery', historyQuerySchema)
@@ -338,6 +344,7 @@ export const paymentOrderParams = registry.register(
   z.object({ id: z.string().min(1) })
 )
 export const typingAnswerBody = registry.register('TypingAnswerBody', typingAnswerBodySchema)
+export const typingAnswerBatchBody = registry.register('TypingAnswerBatchBody', typingAnswerBatchBodySchema)
 export const chineseReviewBody = registry.register('ChineseReviewBody', chineseReviewBodySchema)
 export const bookParams = registry.register('BookCodeParams', z.object({ code: z.string().min(1) }))
 export const bookUnitParams = registry.register('BookUnitParams', bookUnitParamsSchema)
@@ -429,6 +436,10 @@ export const completeSessionResponse = registry.register(
 )
 export const typingQueueResponse = registry.register('TypingQueueResponse', typingQueueResponseSchema)
 export const typingAnswerResponse = registry.register('TypingAnswerResponse', typingAnswerResponseSchema)
+export const typingAnswerBatchResponse = registry.register(
+  'TypingAnswerBatchResponse',
+  z.object({ results: z.array(typingAnswerResponseSchema) })
+)
 export const typingFlushReviewsResponse = registry.register(
   'TypingFlushReviewsResponse',
   typingFlushReviewsResponseSchema
@@ -440,6 +451,10 @@ export const screeningQueueResponse = registry.register(
 export const screeningAnswerResponse = registry.register(
   'ScreeningAnswerResponse',
   screeningAnswerResponseSchema
+)
+export const screeningAnswerBatchResponse = registry.register(
+  'ScreeningAnswerBatchResponse',
+  z.object({ results: z.array(screeningAnswerResponseSchema) })
 )
 export const chineseTodayResponse = registry.register('ChineseTodayResponse', chineseTodayResponseSchema)
 export const chineseReviewResponse = registry.register('ChineseReviewResponse', chineseReviewResponseSchema)

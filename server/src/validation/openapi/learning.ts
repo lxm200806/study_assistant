@@ -1,4 +1,4 @@
-import { registry, vocabListQuery, wordScoresQuery, randomCountQuery, globalMapQuery, dueCountQuery, bookSessionQuery, bookPreferencesBody, bookMapQuery, screeningQueueQuery, screeningAnswerBody, reviewQuery, historyQuery, idParams, practiceBody, practiceBatchBody, completeSessionBody, practiceBatchResponse, bookParams, bookUnitParams, vocabListResponse, vocabDetailResponse, vocabStatsResponse, wordScoresResponse, globalMapResponse, bookProgressResponse, dueCountResponse, bookRandomResponse, bookSessionResponse, bookMapResponse, practiceResponse, completeSessionResponse, screeningQueueResponse, screeningAnswerResponse, bookListResponse, bookDetailResponse, bookUnitsResponse, bookUnitResponse, bookPreferencesResponse, reviewResponse, historyResponse, badRequest, success } from './registry'
+import { registry, vocabListQuery, wordScoresQuery, randomCountQuery, globalMapQuery, dueCountQuery, bookSessionQuery, bookPreferencesBody, bookMapQuery, screeningQueueQuery, screeningAnswerBody, screeningAnswerBatchBody, reviewQuery, historyQuery, idParams, practiceBody, practiceBatchBody, completeSessionBody, practiceBatchResponse, bookParams, bookUnitParams, vocabListResponse, vocabDetailResponse, vocabStatsResponse, wordScoresResponse, globalMapResponse, bookProgressResponse, dueCountResponse, bookRandomResponse, bookSessionResponse, bookMapResponse, practiceResponse, completeSessionResponse, screeningQueueResponse, screeningAnswerResponse, screeningAnswerBatchResponse, bookListResponse, bookDetailResponse, bookUnitsResponse, bookUnitResponse, bookPreferencesResponse, reviewResponse, historyResponse, badRequest, success } from './registry'
 
 export function registerLearningPaths(): void {
   registry.registerPath({
@@ -214,5 +214,14 @@ export function registerLearningPaths(): void {
     security: [{ bearerAuth: [] }],
     request: { body: { content: { 'application/json': { schema: screeningAnswerBody } } } },
     responses: { 200: success(screeningAnswerResponse), 400: badRequest }
+  })
+  registry.registerPath({
+    method: 'post',
+    path: '/api/screening/answer/batch',
+    tags: ['training'],
+    summary: '批量提交快速筛选答案',
+    security: [{ bearerAuth: [] }],
+    request: { body: { content: { 'application/json': { schema: screeningAnswerBatchBody } } } },
+    responses: { 200: success(screeningAnswerBatchResponse), 400: badRequest }
   })
 }

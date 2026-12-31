@@ -45,6 +45,10 @@ export const screeningAnswerBodySchema = z.object({
   eventuallyCorrect: z.boolean().optional()
 })
 
+export const screeningAnswerBatchBodySchema = z.object({
+  items: z.array(screeningAnswerBodySchema).min(1).max(50)
+})
+
 export const bookCodeParamsSchema = z.object({
   code: z.string().trim().min(1, '缺少词书编码').max(64)
 })
@@ -138,6 +142,7 @@ export type BookMapQuery = z.infer<typeof bookMapQuerySchema>
 export type BookMapPageQuery = z.infer<typeof bookMapPageQuerySchema>
 export type ScreeningQueueQuery = z.infer<typeof screeningQueueQuerySchema>
 export type ScreeningAnswerBody = z.infer<typeof screeningAnswerBodySchema>
+export type ScreeningAnswerBatchBody = z.infer<typeof screeningAnswerBatchBodySchema>
 export type BookCodeParams = z.infer<typeof bookCodeParamsSchema>
 export type BookPreferencesBody = z.infer<typeof bookPreferencesBodySchema>
 export type BookUnitParams = z.infer<typeof bookUnitParamsSchema>

@@ -841,6 +841,7 @@ function finishTraining(): void {
     finishing.value = true
     try {
       await flushPracticeQueue()
+      if (screenMode.value) await screeningAPI.flushAnswers()
       const wordIds = words.value.map((word: Vocabulary) => word.id)
       let newIds: string[] = []
       if (!screenMode.value) {

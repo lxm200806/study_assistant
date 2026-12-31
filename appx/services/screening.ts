@@ -26,6 +26,26 @@ export interface ScreeningAnswerBody {
   eventuallyCorrect: boolean
 }
 
+const pendingScreenAnswers: ScreeningAnswerBody[] = []
+let screenAnswerFlush: Promise<void> | null = null
+
+async function drainScreenAnswers(): Promise<void> {
+  while (pendingScreenAnswers.length > 0) {
+    const batch = pendingScreenAnswers.splice(0, 5)
+    try {
+      await request<{ results: ScreeningAnswerData[] }>('/screening/answer/batch', 'POST', { items: batch })
+    } catch (error) {
+      pendingScreenAnswers.unshift(...batch)
+      throw error
+    }
+  }
+}
+
+function flushScreenAnswers(): Promise<void> {
+  if (screenAnswerFlush == null) screenAnswerFlush = drainScreenAnswers().finally(() => { screenAnswerFlush = null })
+  return screenAnswerFlush
+}
+
 export const screeningAPI = {
   queue(
     bookCode: string,
@@ -40,6 +60,16 @@ export const screeningAPI = {
   },
 
   answer(body: ScreeningAnswerBody): Promise<ApiResponse<ScreeningAnswerData>> {
-    return request<ScreeningAnswerData>('/screening/answer', 'POST', body)
-  }
+    pendingScreenAnswers.push(body)
+    if (pendingScreenAnswers.length >= 5) void flushScreenAnswers().catch(() => {})
+    return Promise.resolve({ success: true, data: {} as ScreeningAnswerData })
+  },
+
+  answerBatch(
+    items: ScreeningAnswerBody[]
+  ): Promise<ApiResponse<{ results: ScreeningAnswerData[] }>> {
+    return request<{ results: ScreeningAnswerData[] }>('/screening/answer/batch', 'POST', { items })
+  },
+
+  flushAnswers: flushScreenAnswers
 }

@@ -1,4 +1,4 @@
-import { registry, typingQueueQuery, typingSummaryQuery, typingMarkBody, typingActivityBody, typingHistoryQuery, typingSessionBody, typingArticleAnswerBody, typingDueQuery, idParams, typingAnswerBody, typingQueueResponse, typingAnswerResponse, typingFlushReviewsResponse, typingSummaryResponse, typingMarkResponse, typingActivityResponse, typingHistoryResponse, typingSessionResponse, typingArticlesResponse, typingArticleResponse, typingDueArticlesResponse, typingArticleAnswerResponse, badRequest, success } from './registry'
+import { registry, typingQueueQuery, typingSummaryQuery, typingMarkBody, typingActivityBody, typingHistoryQuery, typingSessionBody, typingArticleAnswerBody, typingDueQuery, idParams, typingAnswerBody, typingAnswerBatchBody, typingQueueResponse, typingAnswerResponse, typingAnswerBatchResponse, typingFlushReviewsResponse, typingSummaryResponse, typingMarkResponse, typingActivityResponse, typingHistoryResponse, typingSessionResponse, typingArticlesResponse, typingArticleResponse, typingDueArticlesResponse, typingArticleAnswerResponse, badRequest, success } from './registry'
 
 export function registerTypingPaths(): void {
   registry.registerPath({
@@ -27,6 +27,15 @@ export function registerTypingPaths(): void {
     security: [{ bearerAuth: [] }],
     request: { body: { content: { 'application/json': { schema: typingAnswerBody } } } },
     responses: { 200: success(typingAnswerResponse), 400: badRequest }
+  })
+  registry.registerPath({
+    method: 'post',
+    path: '/api/typing/answer/batch',
+    tags: ['typing'],
+    summary: '批量提交拼读答案',
+    security: [{ bearerAuth: [] }],
+    request: { body: { content: { 'application/json': { schema: typingAnswerBatchBody } } } },
+    responses: { 200: success(typingAnswerBatchResponse), 400: badRequest }
   })
   registry.registerPath({
     method: 'post',

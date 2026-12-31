@@ -277,3 +277,15 @@ export async function submitScreenAnswer(
     due: result.due
   }
 }
+
+export async function submitScreenAnswerBatch(
+  learnerId: string,
+  items: ScreenAnswerInput[]
+) {
+  if (items.length === 0 || items.length > 50) throw new Error('Invalid answer batch')
+  const results = []
+  for (const item of items) {
+    results.push(await submitScreenAnswer(learnerId, item))
+  }
+  return results
+}
