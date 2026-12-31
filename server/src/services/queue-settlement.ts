@@ -61,8 +61,8 @@ export async function loadQueueDaily(
     where: smart
       ? {
           learnerId,
-          ...scopeFilter,
-          OR: [{ date: today, ...(skill ? { skill } : {}) }, pending]
+          // 日上限按全部词书统计，当日行不按本书过滤；只把待结算行收窄到本书。
+          OR: [{ date: today, ...(skill ? { skill } : {}) }, { ...pending, ...scopeFilter }]
         }
       : { ...pending, ...scopeFilter },
     take: 2_000,

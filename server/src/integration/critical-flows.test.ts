@@ -1055,8 +1055,10 @@ describe.skipIf(!DB_TESTS_ENABLED || !TEST_BASE_URL)('critical API flows', () =>
       } finally {
         txSpy.mockRestore()
       }
-      // 取词必须先同步结算复习词，再按新状态选词。
+      // 取词把待结算的复习词交给后台队列；排空队列后再按新状态断言。
       const session = await getSessionWords(student.id, code, 5, 'smart', 'reading')
+      const { drainScoreJob } = await import('../services/queue-settlement')
+      await drainScoreJob()
       expect(session.progress).toMatchObject({ wordCount: 101, practicedCount: 3, practicedPhraseCount: 1 })
       expect(await db.vocabularyStat.findFirst({ where: { ...where, wordId: ids[2] } }))
         .toMatchObject({ practiceCount: 3, reps: 3, score: 60 })
