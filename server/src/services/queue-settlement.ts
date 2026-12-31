@@ -22,11 +22,16 @@ function scopeWordIds(scope: Scope): string[] | undefined {
 // 这里只存唤醒提示。未落分的日行是持久化依据，交卷/再次取词也能捡起。
 type ScoreHint = Pick<DailyWordReview, 'wordId' | 'date' | 'skill' | 'updatedAt'>
 const jobs = new Map<string, Map<string, ScoreHint>>()
-/** 取词里读日行这一段的耗时，按是否触发同步结算分开。 */
+// Lazy settlement must never hold the session/typing queue response open.
+// Coalesce repeated requests by learner and let the background worker retry.
+const lazySettlementJobs = new Map<string, Set<string>>()
+/** 取词里读日行这一段的耗时，按是否触发后台结算分开。 */
 const fetchTotals = new Map<string, { count: number; ms: number }>()
 let active: Promise<void> | undefined
+let lazyActive: Promise<void> | undefined
 let timer: ReturnType<typeof setInterval> | undefined
 let overflow = 0
+let lazySettlementOverflow = 0
 let nextRecovery = 0
 let cursor: Pick<DailyWordReview, 'learnerId' | 'wordId' | 'skill' | 'date'> | undefined
 
@@ -85,10 +90,17 @@ export async function loadQueueDaily(
     }
   }
   if (required.size) {
-    // 只把实际有待结算行的词带进 Serializable，不在事务内扫整本书。
-    await settlePendingDailyReviews(learnerId, { skill: settleSkill, wordIds: [...required], now }, source)
+    const pending = lazySettlementJobs.get(learnerId) ?? new Set<string>()
+    for (const wordId of required) {
+      if (pending.size >= 256) {
+        lazySettlementOverflow++
+        break
+      }
+      pending.add(`${settleSkill ?? 'all'}:${wordId}`)
+    }
+    lazySettlementJobs.set(learnerId, pending)
   }
-  const metric = `${source}:${required.size ? 'settle' : 'read'}`
+  const metric = `${source}:${required.size ? 'enqueue' : 'read'}`
   const total = fetchTotals.get(metric) ?? { count: 0, ms: 0 }
   total.count++
   total.ms += performance.now() - started
@@ -97,8 +109,9 @@ export async function loadQueueDaily(
   return {
     rows: current,
     newWordsToday,
-    settled: required.size > 0,
-    settledWordIds: [...required]
+    settled: false,
+    settlementQueued: required.size > 0,
+    settledWordIds: []
   }
 }
 
@@ -120,8 +133,38 @@ export async function recoverScoreJobs(now = new Date()) {
   nextRecovery = Date.now() + (cursor ? 1000 : 300_000)
 }
 
+/** Drain one coalesced lazy-settlement learner outside the request path. */
+async function drainLazySettlementJob() {
+  if (lazyActive) return lazyActive
+  const next = lazySettlementJobs.entries().next().value as [string, Set<string>] | undefined
+  if (!next) return
+  const [learnerId, hints] = next
+  lazySettlementJobs.delete(learnerId)
+  const bySkill = new Map<DailyReviewSkill | undefined, string[]>()
+  for (const value of hints) {
+    const separator = value.indexOf(':')
+    const skill: DailyReviewSkill | undefined = value.slice(0, separator) === 'typing' ? 'typing' : undefined
+    const wordId = value.slice(separator + 1)
+    if (!wordId) continue
+    const ids = bySkill.get(skill) ?? []
+    ids.push(wordId)
+    bySkill.set(skill, ids)
+  }
+  lazyActive = (async () => {
+    for (const [skill, wordIds] of bySkill) {
+      await settlePendingDailyReviews(
+        learnerId,
+        { skill, wordIds, now: new Date(), maxTxAttempts: 2 },
+        'background'
+      )
+    }
+  })().finally(() => { lazyActive = undefined })
+  return lazyActive
+}
+
 /** 一次只占一个事务。再次检查时间、最后一次对错和结算标记，绝不重放旧快照。 */
 export async function drainScoreJob() {
+  await drainLazySettlementJob()
   if (active) return active
   const next = jobs.entries().next().value
   if (!next) {
@@ -144,6 +187,9 @@ export function scoreJobMetrics() {
     `study_score_queue_learners ${jobs.size}`,
     `study_score_queue_active ${Number(!!active)}`,
     `study_score_queue_overflow_total ${overflow}`,
+    `study_lazy_settlement_queue_learners ${lazySettlementJobs.size}`,
+    `study_lazy_settlement_overflow_total ${lazySettlementOverflow}`,
+    `study_lazy_settlement_active ${Number(!!lazyActive)}`,
     ...[...fetchTotals].flatMap(([metric, total]) => {
       const [source, path] = metric.split(':')
       const label = `{source="${source}",path="${path}"}`
@@ -166,5 +212,6 @@ export async function stopScoreJobs() {
   timer = undefined
   await active?.catch(() => {})
   jobs.clear()
+  lazySettlementJobs.clear()
   cursor = undefined
 }

@@ -278,7 +278,7 @@ export async function getTypingQueue(
     // settled stat and the next queue request will pick it up.
     let stats = loadedStats
     if (todayOverview?.settled && todayOverview.settledWordIds?.length) {
-      const settledIds = new Set(todayOverview.settledWordIds)
+      const settledIds = new Set<string>(todayOverview.settledWordIds)
       stats = [
         ...loadedStats.filter(row => !settledIds.has(row.wordId)),
         ...(await loadStats(todayOverview.settledWordIds))
