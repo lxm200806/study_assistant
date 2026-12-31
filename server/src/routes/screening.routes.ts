@@ -1,6 +1,7 @@
 import { Router } from 'express'
 import { screeningAnswerBatchHandler, screeningAnswerHandler, screeningQueueHandler } from '../controllers/screening.controller'
 import { authMiddleware } from '../middleware/auth'
+import { idempotency } from '../middleware/idempotency'
 import { requireScreeningPermission } from '../middleware/entitlement'
 import {
   screeningAnswerBodySchema,
@@ -30,6 +31,7 @@ router.post(
   authMiddleware,
   validateBody(screeningAnswerBatchBodySchema),
   requireScreeningPermission,
+  idempotency(),
   screeningAnswerBatchHandler
 )
 

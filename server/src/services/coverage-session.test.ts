@@ -8,6 +8,9 @@ const db = vi.hoisted(() => ({
   dailyWordReview: { findFirst: vi.fn(), findMany: vi.fn(), count: vi.fn() },
   vocabularyStat: { findMany: vi.fn() },
   bookStudyProgress: { findUnique: vi.fn(), create: vi.fn() },
+  learner: { findUnique: vi.fn() },
+  systemSetting: { findUnique: vi.fn() },
+  learningWordProjection: { findMany: vi.fn() },
   $transaction: vi.fn()
 }))
 vi.mock('../prisma/client', () => ({ default: db }))
@@ -29,6 +32,9 @@ it('loads full progress once without reintroducing skipped or off-topic remedial
   })))
   db.vocabularyStat.findMany.mockResolvedValue([{ wordId: 'other', type: 'reading', practiceCount: 1 }])
   db.bookStudyProgress.findUnique.mockResolvedValue({ practicedWordIds: ['other'] })
+  db.learningWordProjection.findMany.mockResolvedValue([])
+  db.learner.findUnique.mockResolvedValue({ dailyNewWordTarget: null })
+  db.systemSetting.findUnique.mockResolvedValue(null)
   const session = await getSessionWords('student', 'sample', 10, 'smart', 'reading', 'daily')
   expect(session.words.map(word => word.id)).toEqual(['wanted'])
   expect(session.progress).toMatchObject({ wordCount: 3, practicedCount: 1 })
@@ -55,6 +61,9 @@ it('keeps first session read-only, including a completed new word awaiting score
   }])
   db.vocabularyStat.findMany.mockResolvedValue([])
   db.bookStudyProgress.findUnique.mockResolvedValue(null)
+  db.learningWordProjection.findMany.mockResolvedValue([])
+  db.learner.findUnique.mockResolvedValue({ dailyNewWordTarget: null })
+  db.systemSetting.findUnique.mockResolvedValue(null)
   const result = await getSessionWords('student', 'big', 10, 'smart', 'reading')
   expect(result.words).toHaveLength(10)
   expect(result.words.map(w => w.id)).not.toContain('w0')

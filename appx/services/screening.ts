@@ -26,14 +26,27 @@ export interface ScreeningAnswerBody {
   eventuallyCorrect: boolean
 }
 
-const pendingScreenAnswers: ScreeningAnswerBody[] = []
+type PendingScreenAnswer = ScreeningAnswerBody & { idempotencyKey?: string }
+
+const pendingScreenAnswers: PendingScreenAnswer[] = []
 let screenAnswerFlush: Promise<void> | null = null
+let screenAnswerSequence = 0
+
+function nextScreenAnswerBatchKey(): string {
+  screenAnswerSequence += 1
+  return `screening-${Date.now().toString(36)}-${screenAnswerSequence.toString(36)}`
+}
 
 async function drainScreenAnswers(): Promise<void> {
   while (pendingScreenAnswers.length > 0) {
     const batch = pendingScreenAnswers.splice(0, 5)
+    const idempotencyKey = batch.find(item => item.idempotencyKey)?.idempotencyKey ?? nextScreenAnswerBatchKey()
+    for (const item of batch) item.idempotencyKey = idempotencyKey
     try {
-      await request<{ results: ScreeningAnswerData[] }>('/screening/answer/batch', 'POST', { items: batch })
+      const items = batch.map(({ idempotencyKey: _, ...item }) => item)
+      await request<{ results: ScreeningAnswerData[] }>('/screening/answer/batch', 'POST', { items }, {
+        'Idempotency-Key': idempotencyKey
+      })
     } catch (error) {
       pendingScreenAnswers.unshift(...batch)
       throw error
@@ -68,7 +81,9 @@ export const screeningAPI = {
   answerBatch(
     items: ScreeningAnswerBody[]
   ): Promise<ApiResponse<{ results: ScreeningAnswerData[] }>> {
-    return request<{ results: ScreeningAnswerData[] }>('/screening/answer/batch', 'POST', { items })
+    return request<{ results: ScreeningAnswerData[] }>('/screening/answer/batch', 'POST', { items }, {
+      'Idempotency-Key': nextScreenAnswerBatchKey()
+    })
   },
 
   flushAnswers: flushScreenAnswers

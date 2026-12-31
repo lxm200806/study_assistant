@@ -54,14 +54,27 @@ export interface TypingAnswerData {
   zhidou?: { balance: number; canPlay: boolean; member: boolean }
 }
 
-const pendingWordAnswers: Array<{ wordId: string; isCorrect: boolean; mode: string }> = []
+type PendingTypingAnswer = { wordId: string; isCorrect: boolean; mode: string; idempotencyKey?: string }
+
+const pendingWordAnswers: PendingTypingAnswer[] = []
 let answerBatchFlush: Promise<void> | null = null
+let answerBatchSequence = 0
+
+function nextAnswerBatchKey(prefix: string): string {
+  answerBatchSequence += 1
+  return `${prefix}-${Date.now().toString(36)}-${answerBatchSequence.toString(36)}`
+}
 
 async function drainAnswerBatch(): Promise<void> {
   while (pendingWordAnswers.length > 0) {
     const batch = pendingWordAnswers.splice(0, 5)
+    const idempotencyKey = batch.find(item => item.idempotencyKey)?.idempotencyKey ?? nextAnswerBatchKey('typing')
+    for (const item of batch) item.idempotencyKey = idempotencyKey
     try {
-      await request<{ results: TypingAnswerData[] }>('/typing/answer/batch', 'POST', { items: batch })
+      const items = batch.map(({ idempotencyKey: _, ...item }) => item)
+      await request<{ results: TypingAnswerData[] }>('/typing/answer/batch', 'POST', { items }, {
+        'Idempotency-Key': idempotencyKey
+      })
     } catch (error) {
       pendingWordAnswers.unshift(...batch)
       throw error
@@ -164,7 +177,9 @@ export const typingAPI = {
   answerBatch(
     items: Array<{ wordId: string; isCorrect: boolean; mode: string }>
   ): Promise<ApiResponse<{ results: TypingAnswerData[] }>> {
-    return request<{ results: TypingAnswerData[] }>('/typing/answer/batch', 'POST', { items })
+    return request<{ results: TypingAnswerData[] }>('/typing/answer/batch', 'POST', { items }, {
+      'Idempotency-Key': nextAnswerBatchKey('typing-direct')
+    })
   },
 
   flushAnswerBatch,

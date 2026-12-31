@@ -445,23 +445,23 @@ export async function getTypingQueue(
   }
 }
 
-export async function submitTypingAnswer(
+async function submitTypingAnswerInTx(
+  tx: Prisma.TransactionClient,
   learnerId: string,
   wordId: string,
   isCorrect: boolean,
   mode: TypingMode
 ) {
-  return runStudyWrite('typing', async tx => {
-    const now = new Date()
-    const snapshot = await loadAnswerSnapshot(tx, learnerId, wordId, todayKey(now), true)
-    const { typingStats: typingRows, stats: statRows, mark: existing } = snapshot
-    const existingStat = typingRows.find(row => row.mode === mode) ?? null
-    const priorStat = existingStat
-      ? null
-      : (typingRows.filter(row => row.mode !== mode && row.practiceCount > 0)
-        .sort((a, b) => b.reps - a.reps)[0] ?? null)
-    const writingStat = statRows.find(row => row.type === 'writing') ?? null
-    await recordDailyReviewAttemptWithSnapshotInTx(tx, {
+  const now = new Date()
+  const snapshot = await loadAnswerSnapshot(tx, learnerId, wordId, todayKey(now), true)
+  const { typingStats: typingRows, stats: statRows, mark: existing } = snapshot
+  const existingStat = typingRows.find(row => row.mode === mode) ?? null
+  const priorStat = existingStat
+    ? null
+    : (typingRows.filter(row => row.mode !== mode && row.practiceCount > 0)
+      .sort((a, b) => b.reps - a.reps)[0] ?? null)
+  const writingStat = statRows.find(row => row.type === 'writing') ?? null
+  await recordDailyReviewAttemptWithSnapshotInTx(tx, {
       learnerId,
       wordId,
       skill: 'typing',
@@ -472,7 +472,7 @@ export async function submitTypingAnswer(
         (priorStat?.practiceCount ?? 0) > 0 ||
         (writingStat?.practiceCount ?? 0) > 0,
       now
-    }, snapshot)
+  }, snapshot)
 
     const wrongState = nextWrongBookState(
       { inWrongBook: existing?.inWrongBook ?? false, wrongStreak: existing?.wrongStreak ?? 0 },
@@ -530,8 +530,16 @@ export async function submitTypingAnswer(
         }
       })
     }
-    return { review, ...flags }
-  }, learnerId, learnerId + ':' + wordId)
+  return { review, ...flags }
+}
+
+export async function submitTypingAnswer(
+  learnerId: string,
+  wordId: string,
+  isCorrect: boolean,
+  mode: TypingMode
+) {
+  return runStudyWrite('typing', tx => submitTypingAnswerInTx(tx, learnerId, wordId, isCorrect, mode), learnerId, learnerId + ':' + wordId)
 }
 
 export async function submitTypingAnswerBatch(
@@ -539,11 +547,13 @@ export async function submitTypingAnswerBatch(
   items: Array<{ wordId: string; isCorrect: boolean; mode: TypingMode }>
 ) {
   if (items.length === 0 || items.length > 50) throw new Error('Invalid answer batch')
-  const results = []
-  for (const item of items) {
-    results.push(await submitTypingAnswer(learnerId, item.wordId, item.isCorrect, item.mode))
-  }
-  return results
+  return runStudyWrite('typing', async tx => {
+    const results = []
+    for (const item of items) {
+      results.push(await submitTypingAnswerInTx(tx, learnerId, item.wordId, item.isCorrect, item.mode))
+    }
+    return results
+  }, learnerId, learnerId + ':batch')
 }
 export async function updateTypingMark(
   learnerId: string,

@@ -1,4 +1,5 @@
 import prisma from '../prisma/client'
+import { Prisma } from '@prisma/client'
 import { runSerializable } from '../prisma/tx'
 import { assertBookAccess } from './book-access.service'
 import { getBookByCode } from './book.service'
@@ -119,15 +120,31 @@ export async function submitScreenAnswer(
   const eventuallyCorrect = firstTryCorrect || !!input.eventuallyCorrect
   const { name } = gradeScreeningAnswer(firstTryCorrect, eventuallyCorrect)
   const placement = placeScreeningAnswer(firstTryCorrect, eventuallyCorrect)
-  const now = new Date()
-
   await assertBookAccess(learnerId, input.bookCode)
   const book = await getBookByCode(input.bookCode)
   if (!book) throw new Error('Book not found')
   const link = book.vocabulary.find(item => item.wordId === input.wordId)
   if (!link) throw new Error('WORD_NOT_FOUND')
 
-  const result = await runSerializable(async tx => {
+  const result = await runSerializable(tx => submitScreenAnswerInTx(tx, learnerId, input, new Date(), placement))
+
+  return {
+    grade: name,
+    skipMastered: result.flags.skipMastered,
+    inWrongBook: result.flags.inWrongBook,
+    due: result.due
+  }
+}
+
+async function submitScreenAnswerInTx(
+  tx: Prisma.TransactionClient,
+  learnerId: string,
+  input: ScreenAnswerInput,
+  now: Date,
+  placement: ReturnType<typeof placeScreeningAnswer>
+) {
+    const firstTryCorrect = !!input.firstTryCorrect
+    const eventuallyCorrect = firstTryCorrect || !!input.eventuallyCorrect
     const existingMark = await tx.learnerWordMark.findUnique({
       where: { learnerId_wordId: { learnerId, wordId: input.wordId } }
     })
@@ -268,14 +285,6 @@ export async function submitScreenAnswer(
       now
     })
     return { due: existing?.due ?? null, flags }
-  })
-
-  return {
-    grade: name,
-    skipMastered: result.flags.skipMastered,
-    inWrongBook: result.flags.inWrongBook,
-    due: result.due
-  }
 }
 
 export async function submitScreenAnswerBatch(
@@ -283,9 +292,33 @@ export async function submitScreenAnswerBatch(
   items: ScreenAnswerInput[]
 ) {
   if (items.length === 0 || items.length > 50) throw new Error('Invalid answer batch')
-  const results = []
+  const books = new Map<string, Awaited<ReturnType<typeof getBookByCode>>>()
   for (const item of items) {
-    results.push(await submitScreenAnswer(learnerId, item))
+    if (!books.has(item.bookCode)) {
+      await assertBookAccess(learnerId, item.bookCode)
+      const book = await getBookByCode(item.bookCode)
+      if (!book) throw new Error('Book not found')
+      books.set(item.bookCode, book)
+    }
+    if (!books.get(item.bookCode)?.vocabulary.some(link => link.wordId === item.wordId)) {
+      throw new Error('WORD_NOT_FOUND')
+    }
   }
-  return results
+  return runSerializable(async tx => {
+    const results = []
+    for (const item of items) {
+      const firstTryCorrect = !!item.firstTryCorrect
+      const eventuallyCorrect = firstTryCorrect || !!item.eventuallyCorrect
+      const { name } = gradeScreeningAnswer(firstTryCorrect, eventuallyCorrect)
+      const placement = placeScreeningAnswer(firstTryCorrect, eventuallyCorrect)
+      const result = await submitScreenAnswerInTx(tx, learnerId, item, new Date(), placement)
+      results.push({
+        grade: name,
+        skipMastered: result.flags.skipMastered,
+        inWrongBook: result.flags.inWrongBook,
+        due: result.due
+      })
+    }
+    return results
+  })
 }
