@@ -7,7 +7,6 @@
     </view>
 
     <template v-else>
-      <text v-if="zhidouText.length > 0" class="zhidou">{{ zhidouText }}</text>
 
       <view class="group-card">
         <view class="group-head">
@@ -122,7 +121,6 @@ import { useVocabularyStore } from '@/stores/vocabulary'
 import { requireEnglishStudent } from '@/utils/subject'
 import { isBookAccessible } from '@/utils/book-access'
 import { countLabel } from '@/utils/wordKind'
-import { ensureCanPlay, zhidouAPI, type ZhiDouStatus } from '@/services/zhidou'
 import type { Book } from '@/types/learning'
 
 type PracticeMode = 'recognition' | 'typing'
@@ -134,13 +132,6 @@ const vocabStore = useVocabularyStore()
 // 先用本地存储同步初始化，避免每次进页面都先闪一下「第一次使用，先选一本词汇书」
 vocabStore.loadSettings()
 const hasChosen = ref(readChosenBook().length > 0)
-const zhidou = ref<ZhiDouStatus | null>(null)
-const zhidouText = computed(() => {
-  const data = zhidou.value
-  if (data == null) return ''
-  if (data.member) return '会员 · 不消耗知豆'
-  return `知豆 ${data.balance}`
-})
 const lastMode = ref<PracticeMode | ''>(readLastMode())
 
 const book = computed<Book | null>(() => vocabStore.getCurrentBook)
@@ -166,12 +157,6 @@ const progressText = computed(() => {
 
 onShow(async () => {
   if (!(await requireEnglishStudent())) return
-  try {
-    const status = await zhidouAPI.status()
-    zhidou.value = status.data ?? null
-  } catch (_) {
-    zhidou.value = null
-  }
   vocabStore.loadSettings()
   await vocabStore.loadBooks()
   await vocabStore.syncBookPreferences(userStore.activeLearnerId, { force: true })
@@ -238,9 +223,6 @@ function start(mode: PracticeMode): void {
       pickBook()
       return
     }
-    const status = await ensureCanPlay()
-    zhidou.value = status
-    if (status == null || !status.canPlay) return
     uni.setStorageSync(MODE_KEY, mode)
     lastMode.value = mode
     uni.navigateTo({

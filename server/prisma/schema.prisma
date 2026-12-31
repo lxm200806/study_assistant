@@ -131,6 +131,8 @@ model Learner {
   activeBookCode String    @default("") @map("active_book_code")
   /// 课本词书编码（按单元学），空串表示跟随刷词词书
   unitBookCode   String    @default("") @map("unit_book_code")
+  /// 个人每日新词目标，0 表示使用后台默认值
+  dailyNewWordTarget Int    @default(0) @map("daily_new_word_target")
   archivedAt     DateTime? @map("archived_at")
   createdAt      DateTime  @default(now()) @map("created_at")
   updatedAt      DateTime  @updatedAt @map("updated_at")
@@ -153,6 +155,7 @@ model Learner {
   dailyWordReviews    DailyWordReview[]
   vstSessions         VstSession[]
   wordScores          WordScore[]
+  learningProjections LearningWordProjection[]
 
   @@index([accountId])
   @@map("zy_usr_learner")
@@ -245,6 +248,7 @@ model Vocabulary {
   typingModeStats  TypingModeStat[]
   dailyWordReviews DailyWordReview[]
   wordScores       WordScore[]
+  learningProjections LearningWordProjection[]
 
   @@unique([word, senseKey])
   @@map("zy_cf_vocabulary")
@@ -261,6 +265,26 @@ model BookStudyProgress {
 
   @@id([learnerId, bookId])
   @@map("zy_usr_book_study_progress")
+}
+
+/// 个人取题投影。它是可重建的加速数据，FSRS stat 和 TrainingRecord 仍是事实来源。
+model LearningWordProjection {
+  learnerId String    @map("learner_id")
+  wordId    String    @map("word_id")
+  practiced Boolean   @default(false)
+  dueAt     DateTime? @map("due_at")
+  weak      Boolean   @default(false)
+  score     Int       @default(0)
+  practiceTypes String[] @default([]) @map("practice_types")
+  updatedAt DateTime  @updatedAt @map("updated_at")
+
+  learner Learner    @relation(fields: [learnerId], references: [id], onDelete: Cascade)
+  word    Vocabulary @relation(fields: [wordId], references: [id], onDelete: Cascade)
+
+  @@id([learnerId, wordId])
+  @@index([learnerId, practiced, dueAt])
+  @@index([learnerId, weak, updatedAt])
+  @@map("zy_usr_learning_word_projection")
 }
 
 // FSRS 状态；practiceCount/correctCount 是随练习更新的展示缓存，流水以 TrainingRecord 为准。

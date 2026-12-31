@@ -221,7 +221,6 @@ import { screeningAPI } from '@/services/screening'
 import { isTtsSupported, speakTts, stopTts, unlockTtsPlayback } from '@/platform/tts'
 import { onWindowKeydown } from '@/platform/window'
 import { requireEnglishStudent } from '@/utils/subject'
-import { ensureCanPlay } from '@/services/zhidou'
 import { articlePracticeEnabled } from '@/utils/article-access'
 import { useUserStore } from '@/stores/user'
 import { isBookAccessible } from '@/utils/book-access'
@@ -301,7 +300,6 @@ const index = ref(0)
 const typed = ref('')
 const answered = ref(false)
 const isCorrect = ref(false)
-const zhidouEmpty = ref(false)
 const reportOpen = ref(false)
 const wordResults = ref<Record<string, SpellWordResult>>({})
 const correctCount = ref(0)
@@ -508,8 +506,6 @@ async function startWords(): Promise<void> {
   if (busy.value) return
   busy.value = true
   try {
-    const zhidou = await ensureCanPlay()
-    if (zhidou == null || !zhidou.canPlay) return
     if (!(await requireEnglishStudent())) return
     const fromList = listIds.value.length > 0
     if (!fromList && !(await ensureAccessibleCurrentBook())) return
@@ -692,12 +688,7 @@ function onTypingComplete(payload: { typed: string; correct: boolean; typos: num
           eventuallyCorrect: correct
         })
       } else {
-        const answer = await typingAPI.answer(wordId, correct, mode)
-        // The answer response already carries the authoritative wallet state;
-        // avoid a second /zhidou request on every wrong spelling card.
-        if (!correct && (mode === 'recall' || mode === 'dictation') && answer.data?.zhidou != null) {
-          if (!answer.data.zhidou.canPlay) zhidouEmpty.value = true
-        }
+        await typingAPI.answer(wordId, correct, mode)
       }
     } catch (_) {
       uni.showToast({ title: '这题记录暂未保存，请重试', icon: 'none' })
@@ -785,20 +776,6 @@ function armSelf(): void {
 
 function nextStep(): void {
   if (!hasNextStep.value) return
-  if (zhidouEmpty.value && !screenMode.value) {
-    const currentCard = cards.value[cardIndex.value]
-    const nextSame = findNextCardForWord(cards.value, cardIndex.value, currentCard?.wordIndex)
-    if (nextSame < 0) {
-      finish()
-      return
-    }
-    cardIndex.value = nextSame
-    typed.value = ''
-    answered.value = false
-    isCorrect.value = false
-    armSelf()
-    return
-  }
   if (screenMode.value) index.value += 1
   else cardIndex.value += 1
   typed.value = ''

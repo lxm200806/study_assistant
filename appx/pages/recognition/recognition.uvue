@@ -253,7 +253,6 @@ import { computed, onMounted, onUnmounted, ref, watch } from 'vue'
 import BookSwitcher from '@/components/BookSwitcher.uvue'
 import { useVocabularyStore } from '@/stores/vocabulary'
 import { requireEnglishStudent } from '@/utils/subject'
-import { ensureCanPlay, zhidouAPI } from '@/services/zhidou'
 import { isBookAccessible } from '@/utils/book-access'
 import { buildMeaningOptions, type QuizOption } from '@/utils/quiz-options'
 import { displayHeadword } from '@/utils/headword'
@@ -346,7 +345,6 @@ const options = ref<QuizOption[]>([])
 const selectedIndex = ref(-1)
 const answered = ref(false)
 const isCorrect = ref(false)
-const zhidouEmpty = ref(false)
 const missed = ref(false)
 const wrongIndexes = ref<number[]>([])
 const correctCount = ref(0)
@@ -681,8 +679,6 @@ async function startTraining(): Promise<void> {
   starting.value = true
   try {
     if (!(await requireEnglishStudent())) return
-    const zhidou = await ensureCanPlay()
-    if (zhidou == null || !zhidou.canPlay) return
     if (!(await ensureAccessibleCurrentBook())) return
     const bookCode = activeBookCode.value
     await vocabStore.loadBookProgress(bookCode)
@@ -787,13 +783,7 @@ function selectOption(index: number): void {
         skill: 'reading',
         ...result
       })
-      .then((response) => {
-        if (!isCorrect.value && response.data?.zhidou != null) {
-          if (!response.data.zhidou.canPlay) zhidouEmpty.value = true
-        } else if (!isCorrect.value) {
-          return markZhidouAfterWrong()
-        }
-      })
+      .then(() => undefined)
       .catch(() => uni.showToast({ title: '这题结果没有保存成功，请重试', icon: 'none' }))
     return
   }
@@ -816,19 +806,8 @@ function advanceQuiz(): void {
   prepareQuizCard()
 }
 
-async function markZhidouAfterWrong(): Promise<void> {
-  // The answer API returns the authoritative wallet state. This fallback is
-  // retained only for old/screening responses that do not include it.
-  try {
-    const status = await zhidouAPI.status()
-    if (status.data != null && !status.data.canPlay) zhidouEmpty.value = true
-  } catch (_) {
-    // 余额没刷新不影响这题的对错。
-  }
-}
-
 function nextAfterReview(): void {
-  if (isLastQuiz.value || zhidouEmpty.value) {
+  if (isLastQuiz.value) {
     finishTraining()
     return
   }
@@ -840,9 +819,6 @@ async function drainPracticeQueue(): Promise<void> {
     const batch = pendingPractice.splice(0, PRACTICE_BATCH_SIZE)
     try {
       const results = await trainingAPI.practiceBatch(batch)
-      const wrong = results.data?.zhidou ?? []
-      const last = wrong[wrong.length - 1] as { canPlay?: boolean } | undefined
-      if (last && last.canPlay === false) zhidouEmpty.value = true
     } catch (_) {
       // Keep failed items for the next flush; do not silently lose study facts.
       pendingPractice.unshift(...batch)

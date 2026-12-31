@@ -7,7 +7,6 @@ import { assertBookAccess } from '../services/book-access.service'
 import { verifySessionToken } from '../services/session-token'
 import { studyUserId } from '../middleware/auth'
 import { internalError } from '../utils/http-errors'
-import { chargeZhidou } from '../services/zhidou.service'
 import { noteStudying } from '../services/kv.service'
 import { validatedQuery } from '../validation/validate'
 import type { HistoryQuery, PracticeBatchBody, ReviewQuery } from '../validation/schemas'
@@ -40,10 +39,7 @@ export async function practiceHandler(req: Request, res: Response) {
       ...(typeof familiar === 'boolean' ? { familiar } : {})
     })
     noteStudying(userId, 'english')
-    const zhidou = type === 'reading' && !isCorrect
-      ? await chargeZhidou(userId, { kind: 'recognition', wordId, wrong: true })
-      : null
-    res.status(200).json({ success: true, data: { ...result, zhidou } })
+    res.status(200).json({ success: true, data: result })
   } catch (error) {
     internalError(res, error)
   }
@@ -56,18 +52,7 @@ export async function practiceBatchHandler(req: Request, res: Response) {
     const items = (req.body as PracticeBatchBody).items
     const results = await practiceBatch(userId, items)
     noteStudying(userId, 'english')
-    const wrongReading = items.filter(
-      (item): item is { type: 'reading'; wordId: string; isCorrect: boolean } =>
-        typeof item === 'object' && item !== null &&
-        (item as { type?: unknown }).type === 'reading' &&
-        (item as { isCorrect?: unknown }).isCorrect === false &&
-        typeof (item as { wordId?: unknown }).wordId === 'string'
-    )
-    const zhidou = []
-    for (const item of wrongReading) {
-      zhidou.push(await chargeZhidou(userId, { kind: 'recognition', wordId: item.wordId, wrong: true }))
-    }
-    res.status(200).json({ success: true, data: { results, zhidou } })
+    res.status(200).json({ success: true, data: { results } })
   } catch (error) {
     internalError(res, error)
   }

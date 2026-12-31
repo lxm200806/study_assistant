@@ -52,9 +52,10 @@ export const bookCodeParamsSchema = z.object({
 export const bookPreferencesBodySchema = z
   .object({
     activeBookCode: z.string().trim().min(1, '缺少词书编码').max(64).optional(),
-    unitBookCode: z.string().trim().max(64).optional()
+    unitBookCode: z.string().trim().max(64).optional(),
+    dailyNewWordTarget: z.number().int().min(0).max(200).optional()
   })
-  .refine(value => value.activeBookCode !== undefined || value.unitBookCode !== undefined, {
+  .refine(value => value.activeBookCode !== undefined || value.unitBookCode !== undefined || value.dailyNewWordTarget !== undefined, {
     message: 'activeBookCode or unitBookCode is required',
     path: ['activeBookCode']
   })

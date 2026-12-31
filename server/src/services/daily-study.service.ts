@@ -3,6 +3,7 @@ import { addDaysToKey, todayKey } from '../utils/date-key'
 import { runSerializable } from '../prisma/tx'
 import type { Prisma } from '@prisma/client'
 import { getWordScoreSummary } from './word-score.service'
+import { getEnglishDailyNewWordTargetForLearner } from './settings.service'
 
 type StudyCounts = { wordCount: number; phraseCount: number; streak: number }
 
@@ -75,7 +76,7 @@ export async function getDailyStats(userId: string) {
     where: { learnerId_date: { learnerId: userId, date: today } }
   })
 
-  const goal = 30
+  const goal = await getEnglishDailyNewWordTargetForLearner(userId)
   const wordCount = todayLog?.wordCount || 0
   const phraseCount = todayLog?.phraseCount || 0
   const streak = todayLog?.streak || await computeStreak(userId)

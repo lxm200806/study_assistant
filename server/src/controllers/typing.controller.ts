@@ -22,7 +22,6 @@ import {
   updateTypingMark
 } from '../services/typing.service'
 import { settlePendingDailyReviews } from '../services/daily-review.service'
-import { assertCanPlay, chargeZhidou } from '../services/zhidou.service'
 import { noteStudying } from '../services/kv.service'
 
 function studyOrReply(req: Request, res: Response) {
@@ -70,7 +69,6 @@ export async function typingQueueHandler(req: Request, res: Response) {
   try {
     const learnerId = studyOrReply(req, res)
     if (!learnerId) return
-    await assertCanPlay(learnerId)
     const query = validatedQuery<TypingQueueQuery>(res)
     const data = await getTypingQueue(learnerId, {
       bookCode: query.bookCode,
@@ -109,8 +107,7 @@ export async function typingAnswerHandler(req: Request, res: Response) {
     }
     const data = await submitTypingAnswer(learnerId, wordId, isCorrect, mode)
     noteStudying(learnerId, 'typing')
-    const zhidou = await chargeZhidou(learnerId, { kind: 'spelling', wordId, mode, wrong: !isCorrect })
-    res.status(200).json({ success: true, data: { ...data, zhidou } })
+    res.status(200).json({ success: true, data })
   } catch (error) {
     sendTypingError(res, error)
   }

@@ -49,6 +49,10 @@
         <text class="row-label">能读懂多少</text>
         <text class="row-value">分析一段英文 ›</text>
       </view>
+      <view v-if="!userStore.isChinese" class="row" @tap="editDailyNewWordTarget">
+        <text class="row-label">每日新词目标</text>
+        <text class="row-value">点击设置 →</text>
+      </view>
       <view class="row" @tap="goLedger">
         <text class="row-label">知豆</text>
         <text class="row-value">{{ zhidouText }} ›</text>
@@ -82,6 +86,7 @@ import StudentNav from '@/components/StudentNav.uvue'
 import { useUserStore } from '@/stores/user'
 import { authAPI, type AccountBindings } from '@/services/auth'
 import { feedbackAPI } from '@/services/feedback'
+import { bookAPI } from '@/services/learning'
 import { zhidouAPI, type ZhiDouStatus } from '@/services/zhidou'
 import { useEntitlementsStore } from '@/stores/entitlements'
 import { PERMISSIONS } from '@/utils/permissions'
@@ -199,6 +204,30 @@ async function loadSiteInfo(): Promise<void> {
 
 function openPage(url: string): void {
   uni.navigateTo({ url })
+}
+
+function editDailyNewWordTarget(): void {
+  const current = Number(uni.getStorageSync('dailyNewWordTarget') || 0)
+  uni.showModal({
+    title: '每日新词目标',
+    editable: true,
+    content: current > 0 ? String(current) : '30',
+    placeholderText: '请输入 0-200，0 表示跟随后台默认值',
+    success: (result) => {
+      if (!result.confirm || result.content == null) return
+      const value = Number(result.content)
+      if (!Number.isInteger(value) || value < 0 || value > 200) {
+        uni.showToast({ title: '请输入 0 到 200 的整数', icon: 'none' })
+        return
+      }
+      void bookAPI.savePreferences({ dailyNewWordTarget: value }).then(() => {
+        uni.setStorageSync('dailyNewWordTarget', value)
+        uni.showToast({ title: '已保存', icon: 'success' })
+      }).catch(() => {
+        uni.showToast({ title: '保存失败，请重试', icon: 'none' })
+      })
+    }
+  })
 }
 
 function goLedger(): void {

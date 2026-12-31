@@ -200,6 +200,7 @@ export const adminSettingsPutBodySchema = z
     classDailyZhidou: z.number().int().min(0).max(100_000).optional(),
     classDefaultCapacity: z.number().int().min(0).max(1_000_000).optional(),
     classDefaultGroupQuota: z.number().int().min(0).max(100).optional(),
+    englishDailyNewWordTarget: z.number().int().min(0).max(200).optional(),
     classCapacityPrices: z.array(classCapacityPriceBodySchema).min(1).max(20).optional(),
     classVipCodePackages: classVipCodePackagesBodySchema.optional(),
     announcement: z.string().trim().max(500, '公告过长').optional(),
@@ -213,6 +214,7 @@ export const adminSettingsPutBodySchema = z
       value.classDailyZhidou !== undefined ||
       value.classDefaultCapacity !== undefined ||
       value.classDefaultGroupQuota !== undefined ||
+      value.englishDailyNewWordTarget !== undefined ||
       value.classCapacityPrices !== undefined ||
       value.classVipCodePackages !== undefined ||
       value.announcement !== undefined ||

@@ -35,6 +35,7 @@ export interface BookProgress {
 export interface BookPreferences {
   activeBookCode: string
   unitBookCode: string
+  dailyNewWordTarget: number
 }
 
 export interface DueCount {
@@ -122,6 +123,9 @@ export interface BookSessionData {
   sessionToken?: string
   unit?: SessionUnitMeta | null
   newLimitReached?: boolean
+  todayNewWords?: number
+  dailyNewTarget?: number
+  todayStatus?: 'continue_new_words' | 'priority_review' | 'today_goal_completed' | 'today_complete'
 }
 
 export interface BookUnitMeta {

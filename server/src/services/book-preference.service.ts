@@ -1,19 +1,21 @@
 import prisma from '../prisma/client'
 import type { BookPreferencesBody } from '../validation/schemas'
+import { clearEnglishDailyNewWordTargetCache } from './settings.service'
 
 export interface BookPreferences {
   activeBookCode: string
   unitBookCode: string
+  dailyNewWordTarget: number
 }
 
-function toPreferences(row: { activeBookCode: string; unitBookCode: string }): BookPreferences {
-  return { activeBookCode: row.activeBookCode, unitBookCode: row.unitBookCode }
+function toPreferences(row: { activeBookCode: string; unitBookCode: string; dailyNewWordTarget: number }): BookPreferences {
+  return { activeBookCode: row.activeBookCode, unitBookCode: row.unitBookCode, dailyNewWordTarget: row.dailyNewWordTarget }
 }
 
 export async function getBookPreferences(learnerId: string): Promise<BookPreferences> {
   const learner = await prisma.learner.findUnique({
     where: { id: learnerId },
-    select: { activeBookCode: true, unitBookCode: true }
+    select: { activeBookCode: true, unitBookCode: true, dailyNewWordTarget: true }
   })
   if (!learner) throw new Error('LEARNER_NOT_FOUND')
   return toPreferences(learner)
@@ -40,13 +42,15 @@ export async function updateBookPreferences(
     if (missing != null) throw new Error('BOOK_NOT_FOUND')
   }
 
-  const data: { activeBookCode?: string; unitBookCode?: string } = {}
+  const data: { activeBookCode?: string; unitBookCode?: string; dailyNewWordTarget?: number } = {}
   if (patch.activeBookCode != null) data.activeBookCode = patch.activeBookCode
   if (patch.unitBookCode != null) data.unitBookCode = patch.unitBookCode
+  if (patch.dailyNewWordTarget != null) data.dailyNewWordTarget = patch.dailyNewWordTarget
   const learner = await prisma.learner.update({
     where: { id: learnerId },
     data,
-    select: { activeBookCode: true, unitBookCode: true }
+    select: { activeBookCode: true, unitBookCode: true, dailyNewWordTarget: true }
   })
+  if (patch.dailyNewWordTarget != null) clearEnglishDailyNewWordTargetCache(learnerId)
   return toPreferences(learner)
 }

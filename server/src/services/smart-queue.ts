@@ -33,10 +33,11 @@ export const DAILY_NEW_WORD_LIMIT = 30
  */
 export function planDailyNew(
   candidates: Array<Pick<SmartQueueCandidate, 'isNew'>>,
-  options: { count: number; learnedToday: number; extraNew?: boolean }
+  options: { count: number; learnedToday: number; extraNew?: boolean; dailyTarget?: number }
 ): { dailyNewRemaining: number; newLimitReached: boolean } {
   if (options.extraNew) return { dailyNewRemaining: options.count, newLimitReached: false }
-  const left = Math.max(0, DAILY_NEW_WORD_LIMIT - options.learnedToday)
+  const target = Math.max(0, Math.floor(options.dailyTarget ?? DAILY_NEW_WORD_LIMIT))
+  const left = Math.max(0, target - options.learnedToday)
   return {
     dailyNewRemaining: Math.min(options.count, left),
     newLimitReached: left === 0 && candidates.some(candidate => candidate.isNew)

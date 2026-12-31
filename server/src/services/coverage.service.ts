@@ -39,6 +39,9 @@ import {
   type SessionMode
 } from './coverage-logic'
 import { Prisma } from '@prisma/client'
+import { getEnglishDailyNewWordTargetForLearner } from './settings.service'
+import { enqueueLearningProjectionRefresh } from './learning-projection.service'
+import { loadLearningProjection } from './learning-projection.service'
 
 export type { SessionMode } from './coverage-logic'
 
@@ -96,6 +99,7 @@ export async function getBookProgress(userId: string, bookCode: string): Promise
   if (!book) {
     throw new Error('Book not found')
   }
+  enqueueLearningProjectionRefresh(userId, book.vocabulary.map(item => item.wordId))
 
   const { wordIds } = getBookWordIndex(book)
   const stats = await loadUserWordStats(userId, book.id, wordIds)
@@ -206,7 +210,7 @@ export async function getSessionWords(
   // Smart mode needs today's rows for same-day remediation. Other modes only
   // need pending settlement; avoiding today's full-row scan keeps the common
   // coverage path cheap under concurrent learners.
-  const [skipMarks, todayOverview, progress, loadedStats] = await Promise.all([
+  const [skipMarks, todayOverview, progress, projectionRows] = await Promise.all([
     topicWords.length
       ? prisma.learnerWordMark.findMany({
           where: {
@@ -238,15 +242,51 @@ export async function getSessionWords(
       where: { learnerId_bookId: { learnerId: userId, bookId: book.id } },
       select: { practicedWordIds: true }
     }),
-    loadUserWordStats(userId, book.id, wordIds)
+    loadLearningProjection(userId, wordIds)
   ])
   // Screening marks known words as skipMastered; never schedule them again in
   // smart/coverage/weak/review queues.
   const skippedWordIds = new Set(skipMarks.map(mark => mark.wordId))
   const bookWords = skipMarks.length ? topicWords.filter(bv => !skippedWordIds.has(bv.wordId)) : topicWords
+  const projectionById = new Map(projectionRows.map(row => [row.wordId, row]))
+  const projectionReady = projectionRows.length === wordIds.length
+  const projectionDailyRows = todayOverview.rows.filter(row => !skippedWordIds.has(row.wordId))
+  const projectionSameDayIds = new Set(projectionDailyRows.map(row => row.wordId))
+  const queueBookWords = projectionReady && mode === 'smart'
+    ? bookWords.filter(bv => {
+        const row = projectionById.get(bv.wordId)
+        if (!row) return true
+        const practicedForLane = trainingType ? row.practiceTypes.includes(trainingType) : row.practiced
+        const due = row.dueAt != null && row.dueAt.getTime() <= now.getTime()
+        return !practicedForLane || row.weak || due || projectionSameDayIds.has(bv.wordId)
+      })
+    : bookWords
+  const statWordIds = projectionReady && mode === 'smart'
+    ? [...new Set(queueBookWords.map(bv => bv.wordId))]
+    : wordIds
+  const loadedStats = await loadUserWordStats(userId, book.id, statWordIds)
   // Refresh only words actually settled by the lazy pass, rather than reading
   // VocabularyStat for the entire book a second time.
   const statsMap = loadedStats
+  if (projectionReady && mode === 'smart') {
+    for (const row of projectionRows) {
+      if (!row.practiced || statsMap.has(row.wordId)) continue
+      const types = row.practiceTypes.length > 0 ? row.practiceTypes : ['reading']
+      statsMap.set(row.wordId, types.map(rawType => ({
+        wordId: row.wordId,
+        type: (rawType === 'listening' || rawType === 'speaking' || rawType === 'reading' || rawType === 'writing'
+          ? rawType
+          : 'writing') as WordStatEntry['type'],
+        practiceCount: 1,
+        correctCount: 1,
+        mastery: Math.max(1, Math.round(row.score / 25)),
+        lastPractice: null,
+        due: row.dueAt,
+        lastReview: null,
+        recentLapse: false
+      })))
+    }
+  }
   if (todayOverview.settled && todayOverview.settledWordIds?.length) {
     const settledIds = new Set(todayOverview.settledWordIds)
     const refreshed = await loadUserWordStats(userId, book.id, todayOverview.settledWordIds)
@@ -266,6 +306,7 @@ export async function getSessionWords(
   const progressInfo = buildProgressInfo(bookCode, bookWordsAll, aggregated, progress)
 
   if (mode === 'smart') {
+    const dailyNewTarget = await getEnglishDailyNewWordTargetForLearner(userId)
     const dayKey = todayKey(now)
     // 答错：下一组必须再出现。熟悉且答对：当天不再出现。
     // 不熟悉但答对：可以再出现，不占必须名额。
@@ -288,11 +329,16 @@ export async function getSessionWords(
 
     // 复习词最多约占一组的七成；没有到期或不稳的词时，整组都是新词（受每日上限约束）。
     const remaining = Math.max(0, count - remedialWords.length)
-    const newPlan = { count: remaining, learnedToday: todayOverview.newWordsToday, extraNew: opts?.extraNew }
+    const newPlan = {
+      count: remaining,
+      learnedToday: todayOverview.newWordsToday,
+      extraNew: opts?.extraNew,
+      dailyTarget: dailyNewTarget
+    }
     const candidates = buildSmartCoverageCandidates({
       prune: { includeNew: planDailyNew([], newPlan).dailyNewRemaining > 0 },
       userId,
-      bookWords,
+      bookWords: queueBookWords,
       statsMap,
       aggregated,
       coveredSet,
@@ -306,7 +352,7 @@ export async function getSessionWords(
     })
     const { dailyNewRemaining } = planDailyNew([], newPlan)
     const newLimitReached = planDailyNew([{ isNew: true }], newPlan).newLimitReached &&
-      bookWords.some(bv => !remedialIds.has(bv.wordId) && !finishedIds.has(bv.wordId) && !practicedByType(bv.wordId))
+      queueBookWords.some(bv => !remedialIds.has(bv.wordId) && !finishedIds.has(bv.wordId) && !practicedByType(bv.wordId))
     const selectedIds = remaining
       ? pickSmartQueue(candidates, { count: remaining, dailyNewRemaining })
       : []
@@ -316,6 +362,14 @@ export async function getSessionWords(
         .map(id => byId.get(id))
         .filter((bv): bv is (typeof bookWords)[number] => !!bv)
     ].slice(0, count)
+    const selectedHasNew = selected.some(bv => !practicedByType(bv.wordId))
+    const todayStatus = todayOverview.newWordsToday >= dailyNewTarget
+      ? 'today_goal_completed'
+      : selected.length === 0
+        ? 'today_complete'
+        : selectedHasNew
+          ? 'continue_new_words'
+          : 'priority_review'
 
     return {
       words: selected.map(bv => ({
@@ -324,7 +378,10 @@ export async function getSessionWords(
       })),
       progress: progressInfo,
       mode,
-      newLimitReached
+      newLimitReached,
+      todayNewWords: todayOverview.newWordsToday,
+      dailyNewTarget,
+      todayStatus
     }
   }
 
@@ -413,6 +470,7 @@ export async function completeBookSession(userId: string, bookCode: string, word
   // 书的 id 与词表长度（判断是否完成一轮）都从进程内缓存的词书拿，不在事务里再查。
   const book = await getBookByCode(bookCode)
   if (!book) throw new Error('Book not found')
+  enqueueLearningProjectionRefresh(userId, book.vocabulary.map(item => item.wordId))
   const { byId } = getBookWordIndex(book)
   const uniqueWordIds = [...new Set(wordIds)]
   const phraseIds = new Set(uniqueWordIds.filter(id => byId.has(id) && isPhraseWord(byId.get(id)!.word.word)))

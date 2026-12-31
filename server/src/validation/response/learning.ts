@@ -30,7 +30,10 @@ export const bookSessionDataSchema = z
     mode: z.string(),
     sessionToken: z.string(),
     /** 智能推荐：今天新词到上限、词书里还有新词时为 true。 */
-    newLimitReached: z.boolean().optional()
+    newLimitReached: z.boolean().optional(),
+    todayNewWords: z.number().int().min(0).optional(),
+    dailyNewTarget: z.number().int().min(0).optional(),
+    todayStatus: z.enum(['continue_new_words', 'priority_review', 'today_goal_completed', 'today_complete']).optional()
   })
   .passthrough()
 
@@ -219,7 +222,8 @@ export const bookUnitResponseSchema = z.object({
 
 export const bookPreferencesDataSchema = z.object({
   activeBookCode: z.string(),
-  unitBookCode: z.string()
+  unitBookCode: z.string(),
+  dailyNewWordTarget: z.number().int().min(0).max(200)
 })
 
 export const bookPreferencesResponseSchema = z.object({

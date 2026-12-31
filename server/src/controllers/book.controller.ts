@@ -6,7 +6,6 @@ import { signSessionToken } from '../services/session-token'
 import { getDueCount } from '../services/training.service'
 import { assertBookAccess } from '../services/book-access.service'
 import { getBookPreferences, updateBookPreferences } from '../services/book-preference.service'
-import { assertCanPlay } from '../services/zhidou.service'
 import { noteStudying } from '../services/kv.service'
 import { formatBookWord } from '../utils/wordFormat'
 import { countWordKinds } from '../utils/word-kind'
@@ -207,7 +206,6 @@ export async function getBookSessionHandler(req: Request, res: Response) {
       .filter(Boolean)
 
     await assertBookAccess(userId, code)
-    await assertCanPlay(userId)
     const extraNew = query.extraNew === '1' || query.extraNew === 'true'
     const result = await getSessionWords(userId, code, count, mode, type, topic, { unitId, excludeIds, extraNew })
     noteStudying(userId, 'english')

@@ -165,7 +165,8 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
     const unit = readStoredText(UNIT_BOOK_STORAGE_KEY)
     return {
       activeBookCode: active.length > 0 ? canonicalBookCode(active) : '',
-      unitBookCode: unit.length > 0 ? canonicalBookCode(unit) : ''
+      unitBookCode: unit.length > 0 ? canonicalBookCode(unit) : '',
+      dailyNewWordTarget: Number(unwrapStorage<number>(uni.getStorageSync('dailyNewWordTarget')) || 0)
     }
   }
 
@@ -206,7 +207,8 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
       const unit = typeof data.unitBookCode === 'string' ? data.unitBookCode.trim() : ''
       return {
         activeBookCode: active.length > 0 ? canonicalBookCode(active) : '',
-        unitBookCode: unit.length > 0 ? canonicalBookCode(unit) : ''
+        unitBookCode: unit.length > 0 ? canonicalBookCode(unit) : '',
+        dailyNewWordTarget: Number(data.dailyNewWordTarget || 0)
       }
     } catch (_) {
       return null
@@ -217,6 +219,7 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
     const seq = prefChangeSeq
     const snapshot = readLocalPreferences()
     const patch: Partial<BookPreferences> = { unitBookCode: snapshot.unitBookCode }
+    if (snapshot.dailyNewWordTarget > 0) patch.dailyNewWordTarget = snapshot.dailyNewWordTarget
     if (snapshot.activeBookCode.length > 0) patch.activeBookCode = snapshot.activeBookCode
     try {
       await bookAPI.savePreferences(patch)
@@ -280,12 +283,15 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
           const merged: BookPreferences = {
             activeBookCode:
               remote.activeBookCode.length > 0 ? remote.activeBookCode : local.activeBookCode,
-            unitBookCode: remote.unitBookCode.length > 0 ? remote.unitBookCode : local.unitBookCode
+            unitBookCode: remote.unitBookCode.length > 0 ? remote.unitBookCode : local.unitBookCode,
+            dailyNewWordTarget: remote.dailyNewWordTarget > 0 ? remote.dailyNewWordTarget : local.dailyNewWordTarget
           }
           applyLocalPreferences(merged.activeBookCode, merged.unitBookCode)
+          if (merged.dailyNewWordTarget > 0) uni.setStorageSync('dailyNewWordTarget', merged.dailyNewWordTarget)
           if (
             merged.activeBookCode !== remote.activeBookCode ||
             merged.unitBookCode !== remote.unitBookCode
+            || merged.dailyNewWordTarget !== remote.dailyNewWordTarget
           ) {
             const uploaded = await pushLocalPreferences()
             if (!uploaded) return
@@ -302,6 +308,7 @@ export const useVocabularyStore = defineStore('vocabulary', () => {
           const remote = await fetchRemotePreferences()
           if (remote == null) return
           applyLocalPreferences(remote.activeBookCode, remote.unitBookCode)
+          uni.setStorageSync('dailyNewWordTarget', remote.dailyNewWordTarget)
         }
         uni.setStorageSync(BOOK_PREFS_OWNER_KEY, learner)
       } finally {

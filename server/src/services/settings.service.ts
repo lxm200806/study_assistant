@@ -38,6 +38,10 @@ export const CLASS_DEFAULT_GROUP_QUOTA_KEY = 'class.default_group_quota'
 export const DEFAULT_CLASS_DEFAULT_GROUP_QUOTA = 1
 export const MAX_CLASS_DEFAULT_GROUP_QUOTA = 100
 
+export const ENGLISH_DAILY_NEW_WORD_TARGET_KEY = 'english.daily_new_word_target'
+export const DEFAULT_ENGLISH_DAILY_NEW_WORD_TARGET = 30
+export const MAX_ENGLISH_DAILY_NEW_WORD_TARGET = 200
+
 export const SITE_ANNOUNCEMENT_KEY = 'site.announcement'
 export const MAX_SITE_ANNOUNCEMENT_LENGTH = 500
 
@@ -51,10 +55,12 @@ export const DEFAULT_FEATURE_FLAGS: Record<string, boolean> = {
 const MAX_FEATURE_FLAG_KEYS = 30
 
 const settingsCache = new TtlCache<string, number>(30_000)
+const learnerDailyTargetCache = new TtlCache<string, number>(30_000)
 const featureFlagsCache = new TtlCache<string, Record<string, boolean>>(10_000)
 
 export function clearSettingsCache(): void {
   settingsCache.clear()
+  learnerDailyTargetCache.clear()
   featureFlagsCache.clear()
 }
 
@@ -89,6 +95,32 @@ export async function getClassDefaultCapacity(): Promise<number> {
 /** 每位群主默认可创建的班级数量（用户单独配置 classGroupQuota 时以用户配置为准）。 */
 export async function getClassDefaultGroupQuota(): Promise<number> {
   return getNumberSetting(CLASS_DEFAULT_GROUP_QUOTA_KEY, DEFAULT_CLASS_DEFAULT_GROUP_QUOTA)
+}
+
+export async function getEnglishDailyNewWordTarget(): Promise<number> {
+  return getNumberSetting(ENGLISH_DAILY_NEW_WORD_TARGET_KEY, DEFAULT_ENGLISH_DAILY_NEW_WORD_TARGET)
+}
+
+export async function getEnglishDailyNewWordTargetForLearner(learnerId: string): Promise<number> {
+  const cached = learnerDailyTargetCache.get(learnerId)
+  if (cached != null) return cached
+  const learner = await prisma.learner.findUnique({
+    where: { id: learnerId },
+    select: { dailyNewWordTarget: true }
+  })
+  if (learner?.dailyNewWordTarget && learner.dailyNewWordTarget > 0) {
+    const value = Math.min(MAX_ENGLISH_DAILY_NEW_WORD_TARGET, learner.dailyNewWordTarget)
+    learnerDailyTargetCache.set(learnerId, value)
+    return value
+  }
+  const value = await getEnglishDailyNewWordTarget()
+  learnerDailyTargetCache.set(learnerId, value)
+  return value
+}
+
+export function clearEnglishDailyNewWordTargetCache(learnerId?: string): void {
+  if (learnerId) learnerDailyTargetCache.delete(learnerId)
+  else learnerDailyTargetCache.clear()
 }
 
 export interface ClassCapacityPrice {
@@ -182,6 +214,7 @@ export interface AppSettings {
   classDailyZhidou: number
   classDefaultCapacity: number
   classDefaultGroupQuota: number
+  englishDailyNewWordTarget: number
   classCapacityPrices: ClassCapacityPrice[]
   classVipCodePackages: ClassVipCodePackageList
   announcement: string
@@ -253,6 +286,7 @@ export async function getAppSettings(): Promise<AppSettings> {
     classDailyZhidou,
     classDefaultCapacity,
     classDefaultGroupQuota,
+    englishDailyNewWordTarget,
     classCapacityPrices,
     classVipCodePackages,
     announcement,
@@ -261,6 +295,7 @@ export async function getAppSettings(): Promise<AppSettings> {
     getClassDailyZhidou(),
     getClassDefaultCapacity(),
     getClassDefaultGroupQuota(),
+    getEnglishDailyNewWordTarget(),
     getClassCapacityPrices(),
     getClassVipCodePackages(),
     getSiteAnnouncement(),
@@ -270,6 +305,7 @@ export async function getAppSettings(): Promise<AppSettings> {
     classDailyZhidou,
     classDefaultCapacity,
     classDefaultGroupQuota,
+    englishDailyNewWordTarget,
     classCapacityPrices,
     classVipCodePackages,
     announcement,
@@ -281,6 +317,7 @@ export interface AppSettingsPatch {
   classDailyZhidou?: number
   classDefaultCapacity?: number
   classDefaultGroupQuota?: number
+  englishDailyNewWordTarget?: number
   classCapacityPrices?: ClassCapacityPrice[]
   classVipCodePackages?: ClassVipCodePackageList
   announcement?: string
@@ -332,6 +369,10 @@ export async function updateAppSettings(patch: AppSettingsPatch): Promise<AppSet
       Math.min(MAX_CLASS_DEFAULT_GROUP_QUOTA, Math.trunc(patch.classDefaultGroupQuota))
     )
     await setNumberSetting(CLASS_DEFAULT_GROUP_QUOTA_KEY, value)
+  }
+  if (patch.englishDailyNewWordTarget != null) {
+    const value = Math.max(0, Math.min(MAX_ENGLISH_DAILY_NEW_WORD_TARGET, Math.trunc(patch.englishDailyNewWordTarget)))
+    await setNumberSetting(ENGLISH_DAILY_NEW_WORD_TARGET_KEY, value)
   }
   if (patch.classCapacityPrices != null) {
     for (const item of patch.classCapacityPrices) {

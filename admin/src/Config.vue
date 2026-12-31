@@ -12,6 +12,7 @@ type SettingsResponse = {
   classDailyZhidou: number
   classDefaultCapacity: number
   classDefaultGroupQuota: number
+  englishDailyNewWordTarget: number
   classCapacityPrices: Array<{ members: number; priceCents: number }>
   classVipCodePackages: {
     month: Array<{ quantity: number; priceCents: number }>
@@ -31,6 +32,7 @@ const knownFlags: Array<{ key: string; label: string; desc: string }> = [
 const dailyZhidou = ref(200)
 const defaultCapacity = ref(10)
 const defaultGroupQuota = ref(1)
+const dailyNewWordTarget = ref(30)
 const priceRows = ref<PriceRow[]>([])
 const vipMonthRows = ref<PackageRow[]>([])
 const vipYearRows = ref<PackageRow[]>([])
@@ -80,6 +82,7 @@ function applySettings(data: SettingsResponse) {
   dailyZhidou.value = data.classDailyZhidou
   defaultCapacity.value = data.classDefaultCapacity
   defaultGroupQuota.value = data.classDefaultGroupQuota ?? 1
+  dailyNewWordTarget.value = data.englishDailyNewWordTarget ?? 30
   priceRows.value = (data.classCapacityPrices || []).map(item => ({
     members: item.members,
     yuan: item.priceCents / 100
@@ -270,6 +273,7 @@ async function saveSettings() {
         classDailyZhidou: Number(dailyZhidou.value),
         classDefaultCapacity: Number(defaultCapacity.value),
         classDefaultGroupQuota: Number(defaultGroupQuota.value),
+        englishDailyNewWordTarget: Number(dailyNewWordTarget.value),
         classCapacityPrices: priceRows.value.map(row => ({
           members: Number(row.members),
           priceCents: Math.round(Number(row.yuan) * 100)
@@ -337,6 +341,9 @@ onMounted(() => {
     </label>
     <label>每位群主默认可创建班级数（默认 1；可在「用户」里给单个用户单独设置）
       <input v-model.number="defaultGroupQuota" type="number" min="0" max="100" step="1" />
+    </label>
+    <label>英语每日新词目标（个）
+      <input v-model.number="dailyNewWordTarget" type="number" min="0" max="200" step="1" />
     </label>
   </section>
 

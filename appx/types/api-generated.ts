@@ -6665,6 +6665,7 @@ export interface components {
         BookPreferencesBody: {
             activeBookCode?: string;
             unitBookCode?: string;
+            dailyNewWordTarget?: number;
         };
         CreateClassGroupBody: {
             name: string;
@@ -6702,6 +6703,7 @@ export interface components {
             classDailyZhidou?: number;
             classDefaultCapacity?: number;
             classDefaultGroupQuota?: number;
+            englishDailyNewWordTarget?: number;
             classCapacityPrices?: {
                 members: number;
                 priceCents: number;
@@ -7947,6 +7949,10 @@ export interface components {
                 mode: string;
                 sessionToken: string;
                 newLimitReached?: boolean;
+                todayNewWords?: number;
+                dailyNewTarget?: number;
+                /** @enum {string} */
+                todayStatus?: "continue_new_words" | "priority_review" | "today_goal_completed" | "today_complete";
             };
         };
         BookMapResponse: {
@@ -8300,6 +8306,7 @@ export interface components {
             data: {
                 activeBookCode: string;
                 unitBookCode: string;
+                dailyNewWordTarget: number;
             };
         };
         ReviewResponse: {

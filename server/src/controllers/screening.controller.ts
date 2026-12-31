@@ -1,7 +1,6 @@
 import { NextFunction, Request, Response } from 'express'
 import { studyUserId } from '../middleware/auth'
 import { getScreenQueue, submitScreenAnswer } from '../services/screen.service'
-import { assertCanPlay, chargeZhidou } from '../services/zhidou.service'
 import { noteStudying } from '../services/kv.service'
 import { validatedQuery } from '../validation/validate'
 import type { ScreeningAnswerBody, ScreeningQueueQuery } from '../validation/schemas'
@@ -27,7 +26,6 @@ export async function screeningQueueHandler(
 ) {
   try {
     const learnerId = studyUserId(req)
-    await assertCanPlay(learnerId)
     const query = validatedQuery<ScreeningQueueQuery>(res)
     const data = await getScreenQueue(learnerId, query.bookCode, query.skill, query.count)
     noteStudying(learnerId, query.skill === 'typing' ? 'typing' : 'english')
@@ -47,10 +45,7 @@ export async function screeningAnswerHandler(
     const body = req.body as ScreeningAnswerBody
     const data = await submitScreenAnswer(learnerId, body)
     noteStudying(learnerId, body.skill === 'typing' ? 'typing' : 'english')
-    const zhidou = body.skill === 'reading' && !body.firstTryCorrect
-      ? await chargeZhidou(learnerId, { kind: 'recognition', wordId: body.wordId, wrong: true })
-      : null
-    res.status(200).json({ success: true, data: { ...data, zhidou } })
+    res.status(200).json({ success: true, data })
   } catch (error) {
     if (!sendScreenError(res, error)) next(error)
   }
